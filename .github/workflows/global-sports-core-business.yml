@@ -1,0 +1,46 @@
+name: Global Sports CORE and Bada Business Tests
+
+on:
+  push:
+    branches: ["**"]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/global_sports_core_ecosystem/**"
+      - "backend/core/global_ecosystem/global_core_ecosystem/global_bada_business_core_ecosystem/global_sports_service_work_business_core_ecosystem/**"
+      - ".github/workflows/global-sports-core-business.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/global_sports_core_ecosystem/**"
+      - "backend/core/global_ecosystem/global_core_ecosystem/global_bada_business_core_ecosystem/global_sports_service_work_business_core_ecosystem/**"
+      - ".github/workflows/global-sports-core-business.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sports-core-and-business:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install backend test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt
+      - name: Compile both sports ecosystems
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m compileall -q backend/core/global_ecosystem/global_core_ecosystem/global_sports_core_ecosystem
+          python -m compileall -q backend/core/global_ecosystem/global_core_ecosystem/global_bada_business_core_ecosystem/global_sports_service_work_business_core_ecosystem
+      - name: Run both sports ecosystem test suites
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest -q backend/core/global_ecosystem/global_core_ecosystem/global_sports_core_ecosystem/tests
+          python -m pytest -q backend/core/global_ecosystem/global_core_ecosystem/global_bada_business_core_ecosystem/global_sports_service_work_business_core_ecosystem/tests
