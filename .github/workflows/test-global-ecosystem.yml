@@ -41,9 +41,11 @@ jobs:
 
       - name: Run backend/test PHP tests
         run: |
-          php backend/test/php/global_algorithm_kernel_test.php
-          php backend/test/php/global_model_ecosystem_test.php
-          php backend/test/php/infrastructure_manager_test.php
+          php backend/test/global_test_ecosystem/global_php_ecosystem/global_algorithm_kernel_test.php
+          php backend/test/global_test_ecosystem/global_php_ecosystem/global_model_ecosystem_test.php
+          php backend/test/global_test_ecosystem/global_php_ecosystem/infrastructure_manager_test.php
+          php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_global_affiliate_marketing_core_ecosystem.php
+          php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_global_domain_core_ecosystem.php
 
   python-quality:
     name: Python syntax checks
@@ -113,8 +115,8 @@ jobs:
         env:
           PYTHONPATH: .
         run: |
-          python -m pip install "pytest>=8.0,<9.0"
-          python -m pytest backend/core/global_ecosystem/global_core_ecosystem/global_security_core_ecosystem/test -q
+          python -m pip install -r backend/requirements.txt "starlette<1.0" "pytest>=8.0,<9.0"
+          python -m pytest backend/core/global_ecosystem/global_core_ecosystem/global_security_core_ecosystem/tests -q
           python -m pytest backend/test/test_infrastructure_global_ecosystem_migration.py -q
 
       - name: Install API test dependencies
@@ -122,7 +124,21 @@ jobs:
           python -m pip install "fastapi>=0.115,<1.0" "pydantic>=2.7,<3.0"
 
       - name: Run Affiliate Marketing CORE and DATABASE Workflow Tests
-        run: python -m unittest discover -s tests -p "test_global_affiliate_marketing.py" -v
+        run: |
+          python -m unittest discover \
+            -s backend/test \
+            -t . \
+            -p "test_global_affiliate_marketing.py" \
+            -v
+          test_file="backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_global_affiliate_marketing_core_ecosystem.py"
+          if [[ -f "$test_file" ]]; then
+            python -m unittest discover \
+              -s backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem \
+              -p "test_global_affiliate_marketing_core_ecosystem.py" \
+              -v
+          else
+            echo "SKIP: Python CORE test file is not present in this branch yet."
+          fi
 
       - name: Run GLOBAL CORE ECOSYSTEM Tests
         run: |
@@ -141,6 +157,7 @@ jobs:
         run: |
           python -m unittest discover \
             -s backend/test \
+            -t . \
             -p "test_*.py" \
             -v
           python -m unittest \
@@ -154,7 +171,7 @@ jobs:
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py -q
 
       - name: Run Culture Service Work Business Layer Tests
-        run: python -m unittest discover -s tests -p "test_global_culture_service_work_business_ecosystem.py" -v
+        run: python -m pytest backend/core/global_ecosystem/global_core_ecosystem/global_vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_core_ecosystem/test_cultural_core_domains.py -q
 
       - name: Run SUPREME UPDATE SERVER tests
         run: |
@@ -165,6 +182,7 @@ jobs:
         run: |
           python -m unittest discover \
             -s backend/test \
+            -t . \
             -p "test_global_ecosystem_api.py" \
             -v
 
@@ -203,11 +221,11 @@ jobs:
 
       - name: Run India and Global Domain Registry Tests
         run: |
-          python -m unittest discover -s tests -p "test_global_business_domain_registry.py" -v
+          python -m unittest discover -s backend/test -p "test_global_business_domain_registry.py" -v
 
       - name: Run Domain Package Layer Tests
         run: |
-          python -m unittest discover -s tests -p "test_domain_package_layers.py" -v
+          python -m unittest discover -s backend/test -p "test_domain_package_layers.py" -v
 
       - name: Run Freelance Work-Type Package Tests
         run: |
