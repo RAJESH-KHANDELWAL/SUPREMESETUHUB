@@ -1,36 +1,22 @@
-# GLOBAL YOUTAG BUSINESS CORE ECOSYSTEM
+# YOUTAG Team & Dual-App Referral Registry
 
-CORE identity: `GLOBAL-YOUTAG-BUSINESS-ECOSYSTEM`
+This directory maintains one YOUTAG business identity with two separate app channels.
 
-YOUTAG is one business/company ecosystem. YOUTAG WELLNESS and YOUTAG RECHARGES are separate app/platform identities under that shared business identity.
+## Registration order
+1. **Primary:** YOUTAG Wellness Business App (`com.youtagindia.business`) — use the member's own Member ID in the campaign parameter.
+2. **Secondary:** YOUTAG Recharge & Bill Payment App (`app.youtagindia.com`) — use the same member's own Member ID in the campaign parameter.
 
-## Canonical owner referral profile
+## Data files
+- `owner_profile.json`: Rajesh Khandelwal's owner profile and both owner-supplied links.
+- `team/team_members.json`: team roster, owner-supplied relationships, available join/DOP details, and both generated app URLs for each member.
 
-Profile ID: `YOUTAG-REFERRAL-RAJESH-KHANDELWAL`
+## Referral URL construction and verification
+The URLs follow the exact structure supplied by the owner, replacing only the package ID and `utm_campaign` Member ID. A generated URL is **not** proof that YOUTAG's backend recognizes that ID for both apps. Every generated member link is marked `generated_unverified` until a real test or company-side confirmation verifies attribution.
 
-Canonical profile path:
-`backend/global_ecosystem/global_bada_business_ecosystem/global_network_marketing_direct_selling_business_ecosystem/global_youtag_business_ecosystem/referral_profiles/rajesh_khandelwal.json`
+Do not claim registration, login, referral credit, commission, or account linking from URL construction alone. Keep the Wellness app first in the user journey; show the Recharge app second.
 
-CORE rules:
-- Keep one YOUTAG business identity and two distinct app IDs.
-- Treat Referral ID `2043272` as public attribution metadata, never as an authentication secret.
-- Preserve the exact owner-supplied referral URL; do not silently rewrite its query string.
-- Keep referral ownership, consent, app context and verification status explicit.
-- Do not mark a registration, commission or referral conversion successful without verified provider evidence.
-
-CORE owns identity and domain invariants; API transports data, ENGINE orchestrates workflows, and DATABASE persists records.
-
-## Owner-provided YOUTAG referral link
-
-- Owner: Rajesh Khandelwal
-- Referral ID: `2043272`
-- Registration link: [Install YOUTAG Business and register with referral ID 2043272](https://play.google.com/store/apps/details?id=com.youtagindia.business&referrer=utm_source%3Dgoogle%26utm_campaign%3D2043272)
-- App package: `com.youtagindia.business`
-- Owner-declared scope: YOUTAG WELLNESS and YOUTAG RECHARGES; separate app attribution is not independently verified.
-- Canonical source of truth: `backend/global_ecosystem/global_bada_business_ecosystem/global_network_marketing_direct_selling_business_ecosystem/global_youtag_business_ecosystem/referral_profiles/rajesh_khandelwal.json`
-
-Preserve the URL exactly. It is owner-provided public referral metadata, not an API credential or proof of registration, commission, provider partnership or live integration. Read the canonical profile rather than creating alternate referral records.
-
-## Company knowledge reference
-
-Canonical 2026 Hinglish source: `backend/global_ecosystem/global_bada_business_ecosystem/global_network_marketing_direct_selling_business_ecosystem/global_youtag_business_ecosystem/company_knowledge/YOUTAG_WELLNESS_BASIC_KNOWLEDGE_2026_HINGLISH.md`. Keep source-derived company facts, plan statements and unverified earnings/benefit claims distinguishable. Do not treat the source document as proof of current legal status, payout entitlement or guaranteed income.
+## Data hygiene
+- Preserve distinct members even when names match (the two Shubham Sharma records have different IDs).
+- Member `13250808` has no confirmed name in the supplied text; keep the name null until confirmed.
+- Tanisha Rath (`21685207`) and Priti Kumari (`48310189`) are excluded from this curated roster at the owner's request. Their YOUTAG accounts are not deleted.
+- Do not infer missing join dates, DOP, or relationships.
