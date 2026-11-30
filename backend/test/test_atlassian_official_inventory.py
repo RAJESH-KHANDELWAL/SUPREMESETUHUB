@@ -15,13 +15,13 @@ def test_atlassian_core_inventory_and_root_managers():
     catalog = get_atlassian_core_catalog()
     offerings = list_atlassian_offerings()
     assert catalog["provider"] == "atlassian"
-    assert len(catalog["children"]) == 23
-    assert len(offerings) == 23
+    assert len(catalog["children"]) == 27
+    assert len(offerings) == 27
     manager = get_core_manager()
     assert manager.status()["success"] is True
-    assert manager.health()["product_family_count"] == 23
-    assert manager.list_products()["count"] == 23
-    assert manager.list_offerings()["count"] == 23
+    assert manager.health()["product_family_count"] == 27
+    assert manager.list_products()["count"] == 27
+    assert manager.list_offerings()["count"] == 27
     assert manager.health()["live_connections_verified"] == 0
 
 
@@ -37,10 +37,10 @@ def test_every_official_product_family_has_python_and_php_managers():
 
 def test_atlassian_api_inventory_and_root_managers():
     catalog = get_atlassian_api_ecosystem()
-    assert len(catalog["api_family_paths"]) == 12
-    assert len(catalog["products"]) == 12
+    assert len(catalog["api_family_paths"]) == 20
+    assert len(catalog["products"]) == 20
     manager = get_api_manager()
-    assert manager.status()["api_family_count"] == 12
+    assert manager.status()["api_family_count"] == 20
     assert manager.status()["live_connection_verified"] is False
 
 
@@ -61,7 +61,7 @@ def test_new_core_package_exports_resolve():
         "jira_product_discovery", "jira_align", "loom", "rovo", "rovo_dev",
         "trello", "compass", "statuspage", "bamboo", "sourcetree",
         "pipelines", "dx", "focus", "talent", "guard", "assets",
-        "customer_service_management", "opsgenie",
+        "customer_service_management", "opsgenie", "crowd", "fisheye", "crucible", "platform_experiences",
     ):
         package = importlib.import_module(f"{root}.atlassian_{slug}_core_ecosystem")
         manager = package.get_manager()
