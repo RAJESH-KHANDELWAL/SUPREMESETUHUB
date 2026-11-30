@@ -5,7 +5,7 @@ PROVIDER_API_ECOSYSTEM = {
     "provider_id": "atlassian",
     "name": "ATLASSIAN API ECOSYSTEM",
     "vendor": "Atlassian",
-    "families": ["BUSINESS", "DEVELOPER", "TOOLS", "PLATFORM", "ADMINISTRATION", "OPERATIONS", "AI_AGENT_PROTOCOLS", "MIGRATION"],
+    "families": ["BUSINESS", "DEVELOPER", "TOOLS", "PLATFORM", "ADMINISTRATION", "OPERATIONS", "AI_AGENT_PROTOCOLS", "MIGRATION", "DATA_CENTER"],
     "products": [
         "Jira Cloud Platform REST API",
         "Jira Software Cloud REST API",
@@ -27,6 +27,9 @@ PROVIDER_API_ECOSYSTEM = {
         "Atlassian Rovo MCP Server",
         "Atlassian Rovo A2A Gateway",
         "Jira Service Management Operations REST API",
+        "Crowd Data Center REST API",
+        "Fisheye REST API",
+        "Crucible REST API",
     ],
     "api_family_paths": [
         "atlassian_jira_api_ecosystem",
@@ -49,6 +52,9 @@ PROVIDER_API_ECOSYSTEM = {
         "atlassian_rovo_mcp_api_ecosystem",
         "atlassian_rovo_a2a_api_ecosystem",
         "atlassian_jira_service_management_ops_api_ecosystem",
+        "atlassian_crowd_api_ecosystem",
+        "atlassian_fisheye_api_ecosystem",
+        "atlassian_crucible_api_ecosystem",
     ],
     "scope": (
         "Official Atlassian product REST APIs, GraphQL APIs, developer platform "
