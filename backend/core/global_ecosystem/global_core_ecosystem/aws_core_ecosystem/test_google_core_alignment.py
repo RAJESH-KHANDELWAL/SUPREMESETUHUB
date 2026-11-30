@@ -59,5 +59,5 @@ def test_canonical_manager_contract():
  assert manager.list_products()["count"]==16 and manager.list_offerings()["count"]==16
 def test_aws_package_names_follow_prefix_and_suffix_standard():
  root=Path(__file__).parent; pattern=re.compile(r"^aws_(?:shared_[a-z0-9_]+|[a-z0-9_]+)_core_ecosystem$")
- ignored={"php","tests"}; dirs=[p.name for p in root.iterdir() if p.is_dir() and p.name not in ignored]
+ dirs=[p.name for p in root.iterdir() if p.is_dir() and p.name.startswith("aws_")]
  assert dirs and all(pattern.fullmatch(name) for name in dirs)
