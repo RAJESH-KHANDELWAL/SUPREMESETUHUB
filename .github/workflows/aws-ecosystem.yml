@@ -36,8 +36,8 @@ jobs:
         env:
           PYTHONPATH: .
         run: |
-          python -m pytest -q backend/test/test_aws_official_inventory_parity.py \\
-            backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/tests/test_catalog.py \\
+          python -m pytest -q backend/test/test_aws_official_inventory_parity.py \
+            backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/tests/test_catalog.py \
             backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/test_google_core_alignment.py
 
   php-manager-syntax:
@@ -49,6 +49,6 @@ jobs:
           php-version: "8.2"
       - name: Lint all AWS Core and API managers
         run: |
-          find backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem \\
-               backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem \\
+          find backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem \
+               backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem \
                -type f -name 'manager.php' -print0 | xargs -0 -r -n1 php -l
