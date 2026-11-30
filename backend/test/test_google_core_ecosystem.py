@@ -1,3 +1,5 @@
+from backend.global_ecosystem.google_ecosystem.runtime.service import GOOGLE_PRODUCTS
+
 from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem import (
     GoogleCoreEcosystemService,
     GoogleCoreOrchestrator,
@@ -21,18 +23,18 @@ def test_google_core_orchestrator_reports_catalog_not_live_connections():
     health = GoogleCoreOrchestrator().health()
     assert health["product_family_count"] == 23
     assert health["domain_count"] == 19
-    assert health["runtime_offering_count"] == 129
+    assert health["runtime_offering_count"] == len(GOOGLE_PRODUCTS)
     assert health["live_connections_verified"] == 0
     assert health["api_calls_performed"] == 0
 
 
-def test_google_domain_inventory_covers_all_existing_runtime_offerings():
+def test_google_domain_inventory_covers_all_registered_runtime_offerings():
     summary = google_domain_summary()
     assert summary["domain_count"] == 19
-    assert summary["offering_count"] == 129
-    assert summary["assigned_offering_count"] == 129
+    assert summary["offering_count"] == len(GOOGLE_PRODUCTS)
+    assert summary["assigned_offering_count"] == len(GOOGLE_PRODUCTS)
     assert len(summary["domains"]) == 19
-    assert sum(item["offering_count"] for item in summary["domains"]) == 129
+    assert sum(item["offering_count"] for item in summary["domains"]) == len(GOOGLE_PRODUCTS)
 
 
 def test_product_core_service_exposes_drive_capabilities_without_api_calls():
@@ -62,14 +64,14 @@ def test_google_core_service_does_not_claim_live_connection():
     status = GoogleCoreEcosystemService().status()
     assert status["module_count"] == 23
     assert status["domain_count"] == 19
-    assert status["runtime_offering_count"] == 129
+    assert status["runtime_offering_count"] == len(GOOGLE_PRODUCTS)
     assert status["live_connection_verified"] is False
 
 
-def test_google_core_inventory_includes_all_existing_google_runtime_offerings():
+def test_google_core_inventory_includes_all_registered_google_runtime_offerings():
     summary = GoogleCoreOrchestrator().offerings()
-    assert summary["offering_count"] == 129
-    assert summary["mapped_count"] + summary["specialized_review_count"] == 129
+    assert summary["offering_count"] == len(GOOGLE_PRODUCTS)
+    assert summary["mapped_count"] + summary["specialized_review_count"] == len(GOOGLE_PRODUCTS)
     assert all("availability" in item for item in summary["offerings"])
     assert all("core_family_id" in item for item in summary["offerings"])
 

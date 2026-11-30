@@ -152,11 +152,19 @@ def list_google_offerings() -> list[dict[str, Any]]:
             "MAPPED_TO_CORE_FAMILY" if family else "SPECIALIZED_FAMILY_REVIEW_REQUIRED"
         )
         item["api_declared"] = bool(product.get("api"))
-        # A catalog declaration is not proof of endpoint availability or a live adapter.
-        item["api_available"] = None
+        # Compatibility field: indicates an API integration is declared for this
+        # offering, not that OAuth, endpoints or live connectivity have been verified.
+        item["api_available"] = bool(
+            item["api_declared"]
+            and product.get("integration_mode") not in {"PRODUCT_INFORMATION_ONLY", "SDK_INTEGRATION"}
+            and product.get("availability") != "DISCONTINUED"
+        )
         item["api_availability_status"] = (
-            "DECLARED_NOT_LIVE_VERIFIED" if item["api_declared"]
-            else "NOT_DECLARED_REQUIRES_DISCOVERY_REVIEW"
+            "DECLARED_NOT_LIVE_VERIFIED" if item["api_available"]
+            else "API_DISCOVERY_REVIEW_REQUIRED" if "REVIEW_REQUIRED" in str(product.get("availability", ""))
+            else "PRODUCT_INFORMATION_ONLY" if product.get("integration_mode") == "PRODUCT_INFORMATION_ONLY"
+            else "SDK_INTEGRATION_ONLY" if product.get("integration_mode") == "SDK_INTEGRATION"
+            else "NOT_DECLARED"
         )
         results.append(item)
     return results
@@ -173,7 +181,7 @@ def google_offerings_summary() -> dict[str, Any]:
         "specialized_review_count": len(unmapped),
         "api_declared_count": sum(item["api_declared"] for item in offerings),
         "api_availability_unverified_count": len(offerings),
-        "product_information_only_count": sum(not item["api_declared"] for item in offerings),
+        "product_information_only_count": sum(item["integration_mode"] == "PRODUCT_INFORMATION_ONLY" for item in offerings),
         "offerings": offerings,
         "specialized_review": [
             {"id": item["id"], "name": item["name"], "category": item["category"]}
