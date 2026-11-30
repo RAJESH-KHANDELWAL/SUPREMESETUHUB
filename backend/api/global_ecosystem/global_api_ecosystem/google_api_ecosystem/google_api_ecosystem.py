@@ -17,6 +17,13 @@ GOOGLE_API_ECOSYSTEM = {
         "business_profile", "ads", "analytics", "search_console", "cloud",
         "firebase", "identity_oauth", "vertex_ai", "gemini",
     ],
+    "api_service_groups": {
+        "GOOGLE_WORKSPACE_APIS": ["gmail", "drive", "calendar", "contacts", "sheets", "docs", "slides", "forms", "chat", "meet", "admin_sdk", "people"],
+        "GOOGLE_CLOUD_AND_DEVELOPER_APIS": ["cloud", "firebase", "identity_oauth", "vertex_ai", "gemini"],
+        "GOOGLE_MAPS_AND_LOCATION_APIS": ["maps"],
+        "GOOGLE_BUSINESS_ADVERTISING_AND_MEASUREMENT_APIS": ["business_profile", "ads", "analytics"],
+        "GOOGLE_SEARCH_AND_MEDIA_APIS": ["search_console", "youtube"],
+    },
     "children": [
         {"id": "gmail", "name": "GOOGLE GMAIL API ECOSYSTEM", "folder": "google_gmail_api_ecosystem", "status": "adapter_scaffold"},
         {"id": "drive", "name": "GOOGLE DRIVE API ECOSYSTEM", "folder": "google_drive_api_ecosystem", "status": "catalog_only"},
@@ -50,6 +57,27 @@ GOOGLE_API_ECOSYSTEM = {
     "adapter_path": "backend/integrations/providers/google.py",
     "credential_source": "environment_or_managed_secret_store",
 }
+
+
+def list_google_api_groups() -> dict[str, object]:
+    """Return Google -> APIs Google exposes -> existing API ecosystem packages."""
+    groups = []
+    children_by_id = {item["id"]: dict(item) for item in GOOGLE_API_ECOSYSTEM["children"]}
+    for group_id, api_ids in GOOGLE_API_ECOSYSTEM["api_service_groups"].items():
+        groups.append({
+            "group_id": group_id,
+            "name": group_id.replace("_", " ").title(),
+            "apis": [children_by_id[api_id] for api_id in api_ids if api_id in children_by_id],
+        })
+    return {
+        "provider": "Google",
+        "provider_id": "google",
+        "provider_api_work": "Google APIs, developer interfaces and integration services",
+        "api_ecosystem": GOOGLE_API_ECOSYSTEM["name"],
+        "api_path": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem",
+        "group_count": len(groups),
+        "groups": groups,
+    }
 
 
 def list_google_api_ecosystems() -> dict[str, object]:
