@@ -39,7 +39,7 @@ def test_every_registered_api_has_one_existing_package_directory():
 def test_api_groups_cover_every_registered_api_exactly_once():
     groups = GOOGLE_API_ECOSYSTEM["api_service_groups"]
     grouped_ids = [api_id for api_ids in groups.values() for api_id in api_ids]
-    registered_ids = [item["id"] for item in GOOGLE_API_ECOSYSTEM["children"]]
+    registered_ids = [item["id"] for item in GOOGLE_API_ECOSYSTEM["children"] if item.get("status") != "COMPATIBILITY_ALIAS"]
 
     assert len(grouped_ids) == len(set(grouped_ids))
     assert set(grouped_ids) == set(registered_ids)
@@ -48,9 +48,12 @@ def test_api_groups_cover_every_registered_api_exactly_once():
 def test_api_manager_does_not_claim_live_connectivity():
     manager = get_manager()
     status = manager.status()
-    assert status["api_count"] == 23
+    assert status["api_count"] == 22
+    assert status["registered_package_count"] == 23
+    assert status["compatibility_alias_count"] == 1
     assert status["live_connection_verified"] is False
     assert manager.get_api("gmail")["folder"] == "google_gmail_api_ecosystem"
+    assert manager.get_api("contacts")["alias_of"] == "people"
     assert manager.get_api("unknown-google-api") is None
 
 

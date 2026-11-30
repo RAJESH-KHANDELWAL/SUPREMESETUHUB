@@ -51,7 +51,9 @@ def test_all_api_families_have_matching_core_product_packages():
 
 def test_google_api_registry_remains_catalog_only_until_live_verification():
     status = get_manager().status()
-    assert status["api_count"] == 23
+    assert status["api_count"] == 22
+    assert status["registered_package_count"] == 23
+    assert status["compatibility_alias_count"] == 1
     assert status["live_connection_verified"] is False
     assert status["api_calls_performed"] == 0
 

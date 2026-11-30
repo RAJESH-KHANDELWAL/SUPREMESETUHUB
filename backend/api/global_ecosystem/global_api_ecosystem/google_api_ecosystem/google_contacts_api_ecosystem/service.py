@@ -1,12 +1,13 @@
-"""Google Contacts product-specific REST API adapter."""
+"""Compatibility import for the canonical Google People API adapter.
+
+Google Contacts uses the People API; this package intentionally re-exports the
+same adapter rather than maintaining a duplicate transport implementation.
+"""
 from __future__ import annotations
-from ..transport import GoogleRESTAPIService
 
+from ..google_people_api_ecosystem.service import GooglePeopleAPIService
 
-class GoogleContactsAPIService(GoogleRESTAPIService):
-    SERVICE_NAME = "Google Contacts"
-    API_ROOT = "https://people.googleapis.com/v1"
+GoogleContactsAPIService = GooglePeopleAPIService
+APIService = GooglePeopleAPIService
 
-
-APIService = GoogleContactsAPIService
 __all__ = ["GoogleContactsAPIService", "APIService"]

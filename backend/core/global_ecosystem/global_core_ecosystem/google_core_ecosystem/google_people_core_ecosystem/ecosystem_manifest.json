@@ -3,14 +3,16 @@
   "provider": "google",
   "product_id": "contacts",
   "product_name": "Google Contacts",
-  "core_family": "Google People",
+  "core_family": "Google Contacts",
   "category": "CONTACTS",
   "api": "People API",
   "integration_mode": "USER_OAUTH",
   "availability": "API_AVAILABLE",
   "authentication": {
     "method": "Google OAuth 2.0",
-    "scopes": ["https://www.googleapis.com/auth/contacts.readonly"],
+    "scopes": [
+      "https://www.googleapis.com/auth/contacts.readonly"
+    ],
     "least_privilege": true
   },
   "live_connection": false,
@@ -21,5 +23,7 @@
     "database": "persistence and migrations",
     "runtime": "jobs and queues",
     "application": "sessions, consent and user interface"
-  }
+  },
+  "package_role": "COMPATIBILITY_ALIAS",
+  "alias_of": "google_contacts_core_ecosystem"
 }

@@ -14,7 +14,7 @@ EXACT = {
     "google_chat": "GOOGLE-CHAT-CORE-ECOSYSTEM",
     "meet": "GOOGLE-MEET-CORE-ECOSYSTEM",
     "calendar": "GOOGLE-CALENDAR-CORE-ECOSYSTEM",
-    "contacts": "GOOGLE-PEOPLE-CORE-ECOSYSTEM",
+    "contacts": "GOOGLE-CONTACTS-CORE-ECOSYSTEM",
     "drive": "GOOGLE-DRIVE-CORE-ECOSYSTEM",
     "docs": "GOOGLE-DOCS-CORE-ECOSYSTEM",
     "sheets": "GOOGLE-SHEETS-CORE-ECOSYSTEM",
@@ -58,7 +58,7 @@ CATEGORY = {
     "COLLABORATION": "GOOGLE-CHAT-CORE-ECOSYSTEM",
     "VIDEO_MEETINGS": "GOOGLE-MEET-CORE-ECOSYSTEM",
     "SCHEDULING": "GOOGLE-CALENDAR-CORE-ECOSYSTEM",
-    "CONTACTS": "GOOGLE-PEOPLE-CORE-ECOSYSTEM",
+    "CONTACTS": "GOOGLE-CONTACTS-CORE-ECOSYSTEM",
     "STORAGE": "GOOGLE-DRIVE-CORE-ECOSYSTEM",
     "PRODUCTIVITY": "GOOGLE-DOCS-CORE-ECOSYSTEM",
     "FORMS_AND_SURVEYS": "GOOGLE-FORMS-CORE-ECOSYSTEM",
@@ -164,7 +164,7 @@ CATEGORY = {
 
 
 def list_google_offerings() -> list[dict[str, Any]]:
-    """Return the 129-source Google product inventory with Core routing."""
+    """Return the runtime Google product inventory with Core routing."""
     results = []
     for product in GoogleEcosystemService().catalog():
         item = dict(product)
@@ -173,7 +173,13 @@ def list_google_offerings() -> list[dict[str, Any]]:
         item["core_mapping_status"] = (
             "MAPPED_TO_CORE_FAMILY" if family else "SPECIALIZED_FAMILY_REVIEW_REQUIRED"
         )
-        item["api_available"] = product.get("integration_mode") not in {"PRODUCT_INFORMATION_ONLY", "SDK_INTEGRATION"} and product.get("availability") != "DISCONTINUED"
+        item["api_declared"] = bool(product.get("api"))
+        # A catalog declaration is not proof of endpoint availability or a live adapter.
+        item["api_available"] = None
+        item["api_availability_status"] = (
+            "DECLARED_NOT_LIVE_VERIFIED" if item["api_declared"]
+            else "NOT_DECLARED_REQUIRES_DISCOVERY_REVIEW"
+        )
         results.append(item)
     return results
 
@@ -187,11 +193,13 @@ def google_offerings_summary() -> dict[str, Any]:
         "offering_count": len(offerings),
         "mapped_count": len(mapped),
         "specialized_review_count": len(unmapped),
-        "product_information_only_count": sum(not item["api_available"] for item in offerings),
+        "api_declared_count": sum(item["api_declared"] for item in offerings),
+        "api_availability_unverified_count": len(offerings),
+        "product_information_only_count": sum(not item["api_declared"] for item in offerings),
         "offerings": offerings,
         "specialized_review": [
             {"id": item["id"], "name": item["name"], "category": item["category"]}
             for item in unmapped
         ],
-        "note": "A catalog listing does not imply a supported public API or a live integration.",
+        "note": "API declarations require official Discovery-directory and product-documentation verification; catalog metadata does not prove a live integration.",
     }
