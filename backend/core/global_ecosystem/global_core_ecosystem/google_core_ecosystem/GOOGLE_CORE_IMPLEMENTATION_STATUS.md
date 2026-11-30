@@ -5,8 +5,10 @@
 - Root: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
 - Branch: `main`
 - Domain taxonomy: 19 registered domains in `domain_catalog.py`.
-- Product packages: 130 existing `google_*_core_ecosystem/` directories were present before the domain-package implementation.
-- Domain packages: 19 `google_*_core_ecosystem` domain-level packages are implemented as classification/discovery facades over the canonical runtime offering inventory.
+- Direct child directories: 162 `google_*_core_ecosystem/` folders are present in the current repository tree.
+- Domain packages: 19 registered domain-level packages are implemented as classification/discovery facades over the canonical runtime offering inventory.
+- Other product/service/shared packages: 143 direct child directories remain after separating the 19 domain facades. This directory count is not the same metric as the 129 canonical runtime offerings.
+- Primary product-family packages: 23 Google Core service packages map one-to-one to the 23 registered Google API family packages.
 - Shared domain runtime: `domain_runtime.py`.
 - Python tests: `test_google_core_domains.py` added; execution is still required in the repository environment.
 - PHP interoperability: `manager.php`, `google_php_core_ecosystem/GoogleCoreContract.php`, and `google_php_core_ecosystem/GoogleCoreDomainContract.php` provide metadata contract handling only.
