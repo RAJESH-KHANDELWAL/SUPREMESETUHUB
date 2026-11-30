@@ -13,7 +13,7 @@ PROVIDER_API_ECOSYSTEM = {
         "Bitbucket Cloud",
         "Cloud Administration and Identity",
         "Trello REST API",
-        "Compass GraphQL API",
+        "Compass REST and GraphQL API",
         "Statuspage REST API",
         "Opsgenie REST API",
         "Assets / CMDB REST API",
