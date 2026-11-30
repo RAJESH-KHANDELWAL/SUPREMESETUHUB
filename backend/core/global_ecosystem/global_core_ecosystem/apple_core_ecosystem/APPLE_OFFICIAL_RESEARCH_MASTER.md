@@ -98,3 +98,10 @@
 3. Expand inventories with evidence and normalized metadata; create distinct mappings.
 4. Build/update offering-specific Python and PHP managers and tests (not repeated generic boilerplate).
 5. Validate mapping and run Python/PHP checks before merge.
+
+
+## Research findings checked 2026-11-30
+
+Apple's official Technologies index enumerates tools (including App Store Connect, CloudKit Console, Core AI Debugger, Feedback Assistant, Game Porting Toolkit, Icon Composer, Maps Tools, Metal Developer Tools, Pass Designer, Push Notifications Console, Reality Composer Pro, SF Symbols, Swift Playgrounds, TestFlight, Transporter, Xcode, and Xcode Cloud), languages/frameworks, capabilities/system integrations, commerce, privacy/security, media/services, and graphics/games/spatial technologies. Apple's India apps page also exposes a wide first-party app list across platform and consumer use cases. These official catalogues were used to expand the baseline indexes; exact availability, lifecycle and all detailed subitems remain to be verified.
+
+Official sources: https://developer.apple.com/technologies/ ; https://developer.apple.com/documentation/TechnologyOverviews/ ; https://www.apple.com/in/apps/ ; https://www.apple.com/in/sitemap/ .
