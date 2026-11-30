@@ -1,4 +1,4 @@
-"""Catalog manager for a documented Apple SDK/API family."""
+"""Catalog manager for Core Location."""
 from __future__ import annotations
 
 class AppleSDKFamilyManager:
@@ -6,7 +6,7 @@ class AppleSDKFamilyManager:
     STATUS = "DOCUMENTATION_CATALOG_ONLY"
     ECOSYSTEM_ID = "core_location"
     DISPLAY_NAME = "Core Location"
-    OFFICIAL_DOCS = "https://developer.apple.com/documentation/corelocation"}"
+    OFFICIAL_DOCS = "https://developer.apple.com/documentation/corelocation"
 
     def status(self) -> dict[str, object]:
         return {"success": True, "ecosystem_id": self.ECOSYSTEM_ID,
