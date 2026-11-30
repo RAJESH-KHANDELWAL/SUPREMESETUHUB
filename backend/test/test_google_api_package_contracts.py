@@ -54,3 +54,18 @@ def test_google_api_registry_remains_catalog_only_until_live_verification():
     assert status["api_count"] == 23
     assert status["live_connection_verified"] is False
     assert status["api_calls_performed"] == 0
+
+
+
+def test_all_23_core_packages_follow_the_shared_product_layout():
+    required_directories = (
+        "authentication", "capabilities", "docs", "events", "lifecycle",
+        "models", "schemas", "security", "services", "tests",
+    )
+    for item in GOOGLE_API_ECOSYSTEM["children"]:
+        core_folder = item["folder"].removesuffix("_api_ecosystem") + "_core_ecosystem"
+        core_package = CORE_ROOT / core_folder
+        for filename in ("__init__.py", "ecosystem_config.py", "ecosystem_manifest.json", "service.py"):
+            assert (core_package / filename).is_file(), f"{core_folder}/{filename}"
+        for directory in required_directories:
+            assert (core_package / directory).is_dir(), f"{core_folder}/{directory}"
