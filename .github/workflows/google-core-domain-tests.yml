@@ -35,4 +35,5 @@ jobs:
           PYTHONPATH: .
         run: |
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py -q
+          python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py -q
           python -m pytest backend/test/test_google_core_ecosystem.py -q
