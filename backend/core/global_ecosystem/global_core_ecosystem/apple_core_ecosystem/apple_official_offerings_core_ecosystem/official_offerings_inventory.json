@@ -20,7 +20,12 @@
     "https://www.apple.com/in/store",
     "https://business.apple.com/hi-in/",
     "https://ads.apple.com/",
-    "https://developer.apple.com/documentation/foundationmodels"
+    "https://developer.apple.com/documentation/foundationmodels",
+    "https://developer.apple.com/documentation/applemusicapi",
+    "https://developer.apple.com/documentation/musickit",
+    "https://developer.apple.com/documentation/shazamkit",
+    "https://developer.apple.com/documentation/soundanalysis",
+    "https://developer.apple.com/documentation/appintents"
   ],
   "category_count": 15,
   "offering_count": 187,
@@ -726,7 +731,7 @@
           "official_source_url": "https://www.apple.com/services/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: apple_music_api;musickit;apple_music_feed"
         },
         {
           "id": "apple_tv_plus",
@@ -806,7 +811,7 @@
           "official_source_url": "https://www.apple.com/services/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: apple_maps_server;mapkit;mapkit_js"
         },
         {
           "id": "shazam",
@@ -843,7 +848,7 @@
           "official_source_url": "https://developer.apple.com/technologies/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: app_store_connect;app_store_server;storekit"
         },
         {
           "id": "mac_app_store",
@@ -883,7 +888,7 @@
           "official_source_url": "https://developer.apple.com/technologies/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "documented_family_in_apple_api_inventory"
+          "api_relationship": "documented_families: apple_pay;passkit"
         },
         {
           "id": "apple_wallet",
@@ -960,7 +965,7 @@
           "official_source_url": "https://developer.apple.com/security/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "documented_family_in_apple_api_inventory"
+          "api_relationship": "documented_families: sign_in_with_apple;authentication_services"
         },
         {
           "id": "face_id",
@@ -1417,7 +1422,7 @@
           "official_source_url": "https://www.apple.com/apps/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: apple_music_api;musickit"
         },
         {
           "id": "apple_store_app",
@@ -1484,7 +1489,7 @@
           "official_source_url": "https://www.apple.com/healthcare/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: healthkit"
         },
         {
           "id": "fitness_app",
@@ -1504,7 +1509,7 @@
           "official_source_url": "https://www.apple.com/healthcare/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: homekit"
         },
         {
           "id": "apple_home_app",
@@ -1514,7 +1519,7 @@
           "official_source_url": "https://www.apple.com/healthcare/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: homekit"
         },
         {
           "id": "carplay",
@@ -1571,7 +1576,7 @@
           "official_source_url": "https://www.apple.com/education/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "documented_family_in_apple_api_inventory"
+          "api_relationship": "documented_families: apple_school_manager;apple_school_roster"
         },
         {
           "id": "schoolwork",
@@ -1638,7 +1643,7 @@
           "official_source_url": "https://www.apple.com/business/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "documented_family_in_apple_api_inventory"
+          "api_relationship": "documented_families: apple_business"
         },
         {
           "id": "apple_device_enrollment_program",
@@ -1812,7 +1817,7 @@
           "official_source_url": "https://developer.apple.com/technologies/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: foundation_models"
         },
         {
           "id": "private_cloud_compute",
@@ -1852,7 +1857,7 @@
           "official_source_url": "https://developer.apple.com/technologies/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: foundation_models"
         },
         {
           "id": "writing_tools",
@@ -1862,7 +1867,7 @@
           "official_source_url": "https://developer.apple.com/technologies/",
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
-          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+          "api_relationship": "documented_families: foundation_models;app_intents"
         }
       ]
     },
