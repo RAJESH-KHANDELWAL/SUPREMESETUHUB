@@ -35,6 +35,14 @@ def test_every_official_product_family_has_python_and_php_managers():
         compile(py_manager.read_text(encoding="utf-8"), str(py_manager), "exec")
 
 
+def test_atlassian_lifecycle_sensitive_products_are_explicit():
+    by_id = {item["id"]: item for item in list_atlassian_offerings()}
+    assert by_id["ATLASSIAN-OPSGENIE-CORE-ECOSYSTEM"]["end_of_support_date"] == "2027-04-05"
+    assert by_id["ATLASSIAN-FISHEYE-CORE-ECOSYSTEM"]["end_of_support_date"] == "2028-05-15"
+    assert by_id["ATLASSIAN-CRUCIBLE-CORE-ECOSYSTEM"]["end_of_support_date"] == "2028-05-15"
+    assert by_id["ATLASSIAN-PLATFORM-EXPERIENCES-CORE-ECOSYSTEM"]["lifecycle_status"] == "ATLAS_BRAND_RETIRED_FEATURES_MIGRATED"
+
+
 def test_atlassian_api_inventory_and_root_managers():
     catalog = get_atlassian_api_ecosystem()
     assert len(catalog["api_family_paths"]) == 20
