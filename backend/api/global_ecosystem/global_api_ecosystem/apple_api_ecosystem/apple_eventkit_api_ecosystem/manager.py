@@ -1,4 +1,4 @@
-"""Catalog manager for a documented Apple SDK/API family."""
+"""Catalog manager for EventKit."""
 from __future__ import annotations
 
 class AppleSDKFamilyManager:
@@ -6,7 +6,7 @@ class AppleSDKFamilyManager:
     STATUS = "DOCUMENTATION_CATALOG_ONLY"
     ECOSYSTEM_ID = "eventkit"
     DISPLAY_NAME = "EventKit"
-    OFFICIAL_DOCS = "https://developer.apple.com/documentation/eventkit"}"
+    OFFICIAL_DOCS = "https://developer.apple.com/documentation/eventkit"
 
     def status(self) -> dict[str, object]:
         return {"success": True, "ecosystem_id": self.ECOSYSTEM_ID,
