@@ -12,6 +12,22 @@ require_once __DIR__ . '/google_php_core_ecosystem/GoogleCoreDomainContract.php'
 
 final class GoogleCoreManager
 {
+    /**
+     * Return the provider -> Google work -> Core hierarchy using the existing
+     * Core domain registry. PHP exposes the same stable hierarchy labels.
+     */
+    public static function providerHierarchy(): array
+    {
+        return [
+            'provider' => 'Google',
+            'provider_work' => 'Google products, platforms, services and operations',
+            'core_ecosystem' => 'GOOGLE CORE ECOSYSTEM',
+            'core_path' => 'backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem',
+            'domain_registry' => 'domain_catalog.py',
+            'manager' => 'manager.py',
+        ];
+    }
+
     public static function normalizeResult(array $payload): array
     {
         return GoogleCoreContract::fromArray($payload)->toArray();
