@@ -70,3 +70,23 @@ Gemini Developer API is separate from Google Workspace OAuth. Configure `GOOGLE_
 `NEEDS_CONFIGURATION` means required environment settings are absent.  
 `CONFIGURED_NOT_VERIFIED` means settings are present, not that a provider call succeeded.  
 Only successful deployment-level authorization and API smoke tests may mark an integration connected.
+
+
+## Current API family inventory (0 registered families)
+
+
+
+## Canonical folder rule and API manager contract
+
+Each product API package is a direct folder named `google_<product_slug>_api_ecosystem/` containing `manager.py` and `manager.php` only for the requested product-manager structure. Do not add nested `google/`, product-name, `api_ecosystem/`, endpoints, methods or features folders. Preserve correct existing files and audit actual paths before creating or changing anything.
+
+API managers should document only verified official APIs: canonical name, docs/source verification date, status/version, official endpoints/methods, auth/OAuth scopes/permissions, data models, request/response, pagination, quotas/rate limits, billing, SDKs, lifecycle, errors, country/region/eligibility restrictions, privacy/security, and live-connection status. Python/PHP contracts must remain equivalent. Never invent an API or endpoint; use `NO_OFFICIAL_API`, `NOT_VERIFIED` or `LIMITED_ACCESS` as appropriate.
+
+**Catalog entry is not a live integration.** The existing family registry is 0 families, not the entirety of Google's APIs. Core's product index currently lists 129 offerings; product-to-API mapping must be verified rather than blindly one-to-one.
+
+## Official sources
+
+- https://developers.google.com/apis-explorer
+- https://developers.google.com/
+- https://cloud.google.com/products
+- https://docs.cloud.google.com/docs/product-list
