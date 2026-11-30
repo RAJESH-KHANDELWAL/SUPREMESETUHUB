@@ -20,6 +20,11 @@ Shared integration registration: `backend/integrations/registry.py` (provider ke
 
 ## API family overview
 
+The canonical inventory contains **43 documented API/SDK/framework/protocol families**. It includes web-service APIs, native frameworks, JavaScript/Android SDK surfaces, and bulk catalogue feeds. The family folders are catalog managers only unless a separate implementation and live smoke test are explicitly recorded.
+
+Recently added official families: Apple Music API, MusicKit, Apple Music Feed, ShazamKit, Sound Analysis, Foundation Models, and App Intents.
+
+
 | Family | Main purpose | Typical authentication boundary |
 |---|---|---|
 | App Store Connect | App metadata, users, builds, TestFlight and reporting | App Store Connect API key |
