@@ -46,7 +46,12 @@ class GoogleCoreOfferingManager:
             "name": record.get("name"),
             "category": record.get("category"),
             "details": details,
-            "detail_status": "COMPLETE" if not missing else "DETAILS_PENDING",
+            "detail_status": (
+                "DETAILS_PENDING" if missing
+                else "SOURCE_CATALOG_SUMMARY_NOT_PRODUCT_VERIFIED"
+                if record.get("detail_granularity") == "SOURCE_CATALOG_SUMMARY"
+                else "PRODUCT_SPECIFIC_DETAILS_VERIFIED"
+            ),
             "missing_detail_fields": missing,
             "api_reference": record.get("api"),
             "api_availability": record.get("availability"),

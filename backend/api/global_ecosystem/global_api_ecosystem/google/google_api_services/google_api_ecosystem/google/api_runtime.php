@@ -25,15 +25,24 @@ final class GoogleAPIOfferingManager
                 continue;
             }
             $apiName = $item['api'] ?? null;
+            $availability = $item['availability'] ?? 'UNKNOWN';
+            $apiStatus = $apiName
+                ? 'API_DECLARED_ADAPTER_VALIDATION_REQUIRED'
+                : (str_contains($availability, 'REVIEW_REQUIRED')
+                    ? 'API_DISCOVERY_REVIEW_REQUIRED'
+                    : 'NO_PUBLIC_API_DECLARED');
             return [
                 'success' => true,
                 'provider' => 'google',
                 'layer' => 'API',
                 'offering_id' => $this->offeringId,
                 'api_name' => $apiName,
-                'api_status' => $apiName ? 'API_DECLARED_ADAPTER_VALIDATION_REQUIRED' : 'NO_PUBLIC_API_DECLARED',
-                'availability' => $item['availability'] ?? 'UNKNOWN',
+                'api_status' => $apiStatus,
+                'availability' => $availability,
                 'endpoint_inventory' => [],
+                'endpoint_inventory_status' => $apiName
+                    ? 'NOT_ENUMERATED_USE_OFFICIAL_API_DISCOVERY'
+                    : (str_contains($availability, 'REVIEW_REQUIRED') ? 'PENDING_DISCOVERY' : 'NOT_APPLICABLE'),
                 'live_connection_verified' => false,
             ];
         }

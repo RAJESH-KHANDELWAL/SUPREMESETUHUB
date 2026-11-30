@@ -67,6 +67,6 @@ def test_products_without_public_apis_are_not_given_fake_endpoints():
             status = module.get_manager().status()
             assert status["api_status"] in {
                 "NO_PUBLIC_API_DECLARED", "SDK_INTEGRATION_ONLY",
-                "DISCONTINUED", "REPLACED",
+                "API_DISCOVERY_REVIEW_REQUIRED", "DISCONTINUED", "REPLACED",
             }
             assert status["endpoint_inventory"] == []

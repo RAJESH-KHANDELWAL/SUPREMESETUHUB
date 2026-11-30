@@ -15,7 +15,8 @@
     "why_it_exists": "Mobile operating system and application platform",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "android_auto": {
     "name": "Android Auto",
@@ -33,7 +34,8 @@
     "why_it_exists": "Connect compatible Android apps and services with supported vehicle displays",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "android_tv": {
     "name": "Android TV",
@@ -51,7 +53,8 @@
     "why_it_exists": "Smart television platform for streaming and television applications",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "cars_with_google_built_in": {
     "name": "Cars with Google built-in",
@@ -69,7 +72,8 @@
     "why_it_exists": "Built-in Google Maps, Assistant and Play experiences in supported vehicles",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "chrome": {
     "name": "Google Chrome",
@@ -87,7 +91,8 @@
     "why_it_exists": "Web browser and web platform for browsing, web applications and developer workflows",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "chromeos": {
     "name": "Chromebook and ChromeOS",
@@ -105,7 +110,8 @@
     "why_it_exists": "Operating system and computing platform for Chromebooks",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "digital_wellbeing": {
     "name": "Digital Wellbeing",
@@ -123,7 +129,8 @@
     "why_it_exists": "Tools to understand and manage device usage and digital habits",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "files_by_google": {
     "name": "Files by Google",
@@ -141,7 +148,8 @@
     "why_it_exists": "Android file management, storage cleanup, sharing and offline access",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_finance": {
     "name": "Google Finance",
@@ -159,7 +167,8 @@
     "why_it_exists": "Financial market information, watchlists and portfolio tracking",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "find_hub": {
     "name": "Find Hub",
@@ -177,7 +186,8 @@
     "why_it_exists": "Find supported devices and accessories and manage recovery actions",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "fitbit": {
     "name": "Fitbit",
@@ -195,7 +205,8 @@
     "why_it_exists": "Wearable devices and activity, fitness and health tracking services",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "gboard": {
     "name": "Gboard",
@@ -213,7 +224,8 @@
     "why_it_exists": "Multilingual keyboard input, typing assistance and voice typing",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_assistant": {
     "name": "Google Assistant",
@@ -231,7 +243,8 @@
     "why_it_exists": "Voice assistant for information, device controls and supported actions",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_beam": {
     "name": "Google Beam",
@@ -249,7 +262,8 @@
     "why_it_exists": "Immersive real-time communication and collaboration experience",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "googlebook": {
     "name": "Googlebook",
@@ -267,7 +281,8 @@
     "why_it_exists": "Google laptop category designed around Gemini and Android device integration",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cast": {
     "name": "Google Cast",
@@ -285,7 +300,8 @@
     "why_it_exists": "Cast supported media and app experiences to compatible screens and speakers",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_fi_wireless": {
     "name": "Google Fi Wireless",
@@ -303,7 +319,8 @@
     "why_it_exists": "Mobile wireless service, connectivity and cellular plans",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_fit": {
     "name": "Google Fit",
@@ -321,7 +338,8 @@
     "why_it_exists": "Fitness activity tracking and personal activity insights",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_home": {
     "name": "Google Home",
@@ -339,7 +357,8 @@
     "why_it_exists": "Manage and automate supported smart-home devices and routines",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_messages": {
     "name": "Google Messages",
@@ -357,7 +376,8 @@
     "why_it_exists": "Messaging service with SMS and RCS communication experiences",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_play": {
     "name": "Google Play",
@@ -375,7 +395,8 @@
     "why_it_exists": "Android app, game and digital-content distribution platform",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_play_pass": {
     "name": "Google Play Pass",
@@ -393,7 +414,8 @@
     "why_it_exists": "Subscription access to selected apps and games",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_play_protect": {
     "name": "Google Play Protect",
@@ -411,7 +433,8 @@
     "why_it_exists": "App scanning and Android device security protections",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_trends": {
     "name": "Google Trends",
@@ -429,7 +452,8 @@
     "why_it_exists": "Explore search-interest patterns across time and regions",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_tv": {
     "name": "Google TV",
@@ -447,7 +471,8 @@
     "why_it_exists": "Streaming discovery and entertainment interface",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_tv_streamer": {
     "name": "Google TV Streamer",
@@ -465,7 +490,8 @@
     "why_it_exists": "Streaming hardware for Google TV entertainment experiences",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_lens": {
     "name": "Google Lens",
@@ -483,7 +509,8 @@
     "why_it_exists": "Visual search and information discovery using a camera or images",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "notebooklm": {
     "name": "NotebookLM",
@@ -501,7 +528,8 @@
     "why_it_exists": "AI research assistant for working with user-provided source material",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "pixel_buds": {
     "name": "Pixel Buds",
@@ -519,7 +547,8 @@
     "why_it_exists": "Wireless audio devices with Google ecosystem and assistant features",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "pixel_tablet": {
     "name": "Pixel Tablet",
@@ -537,7 +566,8 @@
     "why_it_exists": "Google tablet device for Android apps and smart-home use cases",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "pixel_watch": {
     "name": "Pixel Watch",
@@ -555,7 +585,8 @@
     "why_it_exists": "Wearable smartwatch with health, fitness and Android integration",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_scholar": {
     "name": "Google Scholar",
@@ -573,7 +604,8 @@
     "why_it_exists": "Search scholarly literature, research papers and citations",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "waze": {
     "name": "Waze",
@@ -591,7 +623,8 @@
     "why_it_exists": "Community-driven navigation, traffic information and route guidance",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "wear_os": {
     "name": "Wear OS by Google",
@@ -609,7 +642,8 @@
     "why_it_exists": "Wearable operating system and app development platform",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "youtube_kids": {
     "name": "YouTube Kids",
@@ -627,7 +661,8 @@
     "why_it_exists": "Child-focused video discovery and viewing experience",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "youtube_music": {
     "name": "YouTube Music",
@@ -645,7 +680,8 @@
     "why_it_exists": "Music streaming, discovery and personal music library experience",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "youtube_tv": {
     "name": "YouTube TV",
@@ -663,7 +699,8 @@
     "why_it_exists": "Live television streaming subscription service",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "android_enterprise": {
     "name": "Android Enterprise",
@@ -681,7 +718,8 @@
     "why_it_exists": "Enterprise Android device management, work profiles and managed deployments",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "chrome_enterprise": {
     "name": "Chrome Enterprise",
@@ -699,7 +737,8 @@
     "why_it_exists": "Enterprise browser and ChromeOS management offerings",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "demand_gen": {
     "name": "Demand Gen",
@@ -717,7 +756,8 @@
     "why_it_exists": "Google Ads campaign format for demand creation across visual placements",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_marketing_platform": {
     "name": "Google Marketing Platform",
@@ -735,7 +775,8 @@
     "why_it_exists": "Enterprise advertising, campaign management and measurement suite",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "local_services_ads": {
     "name": "Local Services Ads",
@@ -753,7 +794,8 @@
     "why_it_exists": "Lead-generation advertising for eligible local service providers",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "manufacturer_center": {
     "name": "Manufacturer Center",
@@ -771,7 +813,8 @@
     "why_it_exists": "Manage manufacturer product data and brand content",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "performance_max": {
     "name": "Performance Max",
@@ -789,7 +832,8 @@
     "why_it_exists": "Goal-based Google Ads campaign type across eligible Google inventory",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "pixel_for_business": {
     "name": "Pixel for Business",
@@ -807,7 +851,8 @@
     "why_it_exists": "Pixel device and support offerings for business customers",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "search_ads": {
     "name": "Search Ads",
@@ -825,7 +870,8 @@
     "why_it_exists": "Search advertising campaign format and placement management",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "shopping_ads": {
     "name": "Shopping Ads",
@@ -843,7 +889,8 @@
     "why_it_exists": "Product listing and shopping advertising format",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "youtube_ads": {
     "name": "YouTube Ads",
@@ -861,7 +908,8 @@
     "why_it_exists": "Video advertising campaign delivery across YouTube inventory",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "ai_for_developers": {
     "name": "AI for Developers",
@@ -879,7 +927,8 @@
     "why_it_exists": "Developer resources for building with Google's AI models and tools",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "flutter": {
     "name": "Flutter",
@@ -897,7 +946,8 @@
     "why_it_exists": "UI toolkit for building cross-platform applications",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_identity_platform": {
     "name": "Google Identity Platform",
@@ -915,7 +965,8 @@
     "why_it_exists": "Customer identity and access management for applications",
     "source_catalog": "Google Products and Services; Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "interactive_media_ads": {
     "name": "Interactive Media Ads",
@@ -933,7 +984,8 @@
     "why_it_exists": "SDKs and tools for monetizing video content with interactive advertising",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "tensorflow": {
     "name": "TensorFlow",
@@ -951,7 +1003,8 @@
     "why_it_exists": "Open-source machine-learning framework and developer tooling",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_web": {
     "name": "Web",
@@ -969,7 +1022,8 @@
     "why_it_exists": "Web developer platform, browser capabilities and web standards tooling",
     "source_catalog": "Google Products and Services",
     "source_url": "https://about.google/products/",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_access_approval": {
     "name": "Access Approval",
@@ -987,7 +1041,8 @@
     "why_it_exists": "Require explicit consent before eligible Google personnel access customer data.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_billing": {
     "name": "Cloud Billing",
@@ -1005,7 +1060,8 @@
     "why_it_exists": "Manage cloud billing accounts, costs, budgets and billing exports.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_hub": {
     "name": "Cloud Hub",
@@ -1023,7 +1079,8 @@
     "why_it_exists": "Centralize Google Cloud resource management and operational visibility.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_marketplace": {
     "name": "Cloud Marketplace",
@@ -1041,7 +1098,8 @@
     "why_it_exists": "Discover and deploy software solutions that integrate with Google Cloud.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_quotas": {
     "name": "Cloud Quotas",
@@ -1059,7 +1117,8 @@
     "why_it_exists": "View and manage service quotas and usage limits across cloud projects.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_config_connector": {
     "name": "Config Connector",
@@ -1077,7 +1136,8 @@
     "why_it_exists": "Manage Google Cloud resources through Kubernetes-style configuration.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_gcloud_cli": {
     "name": "Google Cloud CLI (gcloud)",
@@ -1095,7 +1155,8 @@
     "why_it_exists": "Manage Google Cloud resources and services from command-line workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_infra_manager": {
     "name": "Infrastructure Manager",
@@ -1113,7 +1174,8 @@
     "why_it_exists": "Automate infrastructure deployment and lifecycle using declarative configuration.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_managed_microsoft_ad": {
     "name": "Managed Microsoft AD",
@@ -1131,7 +1193,8 @@
     "why_it_exists": "Run managed Microsoft Active Directory workloads on Google Cloud.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_recommender": {
     "name": "Recommender",
@@ -1149,7 +1212,8 @@
     "why_it_exists": "Generate recommendations and insights for cloud usage, cost, security and operations.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_service_catalog": {
     "name": "Service Catalog",
@@ -1167,7 +1231,8 @@
     "why_it_exists": "Publish and govern approved enterprise cloud solutions for internal users.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_service_usage": {
     "name": "Service Usage",
@@ -1185,7 +1250,8 @@
     "why_it_exists": "Enable, disable and inspect APIs and services in Google Cloud projects.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_agent_platform_vision": {
     "name": "Agent Platform Vision",
@@ -1203,7 +1269,8 @@
     "why_it_exists": "Ingest, analyze and store video data for AI and visual workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_tpu": {
     "name": "Cloud TPU",
@@ -1221,7 +1288,8 @@
     "why_it_exists": "Accelerate machine-learning workloads with Google's tensor processing hardware.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_colab_enterprise": {
     "name": "Colab Enterprise",
@@ -1239,7 +1307,8 @@
     "why_it_exists": "Provide managed enterprise notebooks for data science and machine-learning workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_deep_learning_containers": {
     "name": "Deep Learning Containers",
@@ -1257,7 +1326,8 @@
     "why_it_exists": "Use preconfigured containers for machine-learning development and deployment.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_deep_learning_vm": {
     "name": "Deep Learning VM",
@@ -1275,7 +1345,8 @@
     "why_it_exists": "Use preconfigured virtual machines for deep-learning workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_enterprise_knowledge_graph": {
     "name": "Enterprise Knowledge Graph",
@@ -1293,7 +1364,8 @@
     "why_it_exists": "Consolidate and reconcile organizational knowledge for enterprise discovery.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_gemini_cloud_assist": {
     "name": "Gemini Cloud Assist",
@@ -1311,7 +1383,8 @@
     "why_it_exists": "Use AI assistance to understand, operate and troubleshoot Google Cloud environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_gemini_enterprise_agent_platform": {
     "name": "Gemini Enterprise Agent Platform",
@@ -1329,7 +1402,8 @@
     "why_it_exists": "Build, manage and operate enterprise AI agents.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_live_stream_api": {
     "name": "Live Stream API",
@@ -1347,7 +1421,8 @@
     "why_it_exists": "Ingest and transcode live video streams for distribution.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_tensorflow_enterprise": {
     "name": "TensorFlow Enterprise",
@@ -1365,7 +1440,8 @@
     "why_it_exists": "Use an enterprise-supported TensorFlow development and production experience.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_transcoder_api": {
     "name": "Transcoder API",
@@ -1383,7 +1459,8 @@
     "why_it_exists": "Convert video files into formats suitable for web and streaming playback.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_video_stitcher_api": {
     "name": "Video Stitcher API",
@@ -1401,7 +1478,8 @@
     "why_it_exists": "Insert and manage dynamic advertising in video streams.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_api_gateway": {
     "name": "API Gateway",
@@ -1419,7 +1497,8 @@
     "why_it_exists": "Publish, secure and monitor APIs through a managed gateway.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_apigee": {
     "name": "Apigee",
@@ -1437,7 +1516,8 @@
     "why_it_exists": "Design, secure, publish and analyze APIs through an API management platform.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_app_design_center": {
     "name": "App Design Center",
@@ -1455,7 +1535,8 @@
     "why_it_exists": "Design cloud application architectures using reusable patterns and templates.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_app_hub": {
     "name": "App Hub",
@@ -1473,7 +1554,8 @@
     "why_it_exists": "Discover, organize and understand application resources and dependencies.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_application_integration": {
     "name": "Application Integration",
@@ -1491,7 +1573,8 @@
     "why_it_exists": "Connect enterprise applications and orchestrate business integrations.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_artifact_analysis": {
     "name": "Artifact Analysis",
@@ -1509,7 +1592,8 @@
     "why_it_exists": "Scan and analyze software artifacts for vulnerabilities and supply-chain risks.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_code": {
     "name": "Cloud Code",
@@ -1527,7 +1611,8 @@
     "why_it_exists": "Develop and debug cloud-native applications from supported IDEs.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_deploy": {
     "name": "Cloud Deploy",
@@ -1545,7 +1630,8 @@
     "why_it_exists": "Automate continuous delivery for applications deployed to Google Kubernetes Engine.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_scheduler": {
     "name": "Cloud Scheduler",
@@ -1563,7 +1649,8 @@
     "why_it_exists": "Run scheduled jobs and recurring HTTP or service tasks.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_shell": {
     "name": "Cloud Shell",
@@ -1581,7 +1668,8 @@
     "why_it_exists": "Use a browser-based terminal with Google Cloud command-line tools.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_source_repositories": {
     "name": "Cloud Source Repositories",
@@ -1599,7 +1687,8 @@
     "why_it_exists": "Host and manage private source-code repositories in Google Cloud; access status requires verification.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_tasks": {
     "name": "Cloud Tasks",
@@ -1617,7 +1706,8 @@
     "why_it_exists": "Queue and execute asynchronous work reliably.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_workstations": {
     "name": "Cloud Workstations",
@@ -1635,7 +1725,8 @@
     "why_it_exists": "Provision managed cloud development workstations.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_developer_connect": {
     "name": "Developer Connect",
@@ -1653,7 +1744,8 @@
     "why_it_exists": "Connect source-control systems and development tools to Google Cloud.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_developer_device_platform": {
     "name": "Developer Device Platform",
@@ -1671,7 +1763,8 @@
     "why_it_exists": "Orchestrate remote devices for development and testing workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_eventarc": {
     "name": "Eventarc",
@@ -1689,7 +1782,8 @@
     "why_it_exists": "Deliver events from Google Cloud and connected sources to event-driven services.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_integration_connectors": {
     "name": "Integration Connectors",
@@ -1707,7 +1801,8 @@
     "why_it_exists": "Connect enterprise applications and data sources to integration workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_secure_source_manager": {
     "name": "Secure Source Manager",
@@ -1725,7 +1820,8 @@
     "why_it_exists": "Host source code in a managed, single-tenant repository service.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_service_infrastructure": {
     "name": "Service Infrastructure",
@@ -1743,7 +1839,8 @@
     "why_it_exists": "Provide foundational service-management infrastructure for Google Cloud services.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_software_supply_chain_security": {
     "name": "Software Supply Chain Security",
@@ -1761,7 +1858,8 @@
     "why_it_exists": "Secure software build, artifact and deployment supply chains.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_workflows": {
     "name": "Workflows",
@@ -1779,7 +1877,8 @@
     "why_it_exists": "Orchestrate HTTP services and cloud tasks as managed workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_blockchain_node_engine": {
     "name": "Blockchain Node Engine",
@@ -1797,7 +1896,8 @@
     "why_it_exists": "Run fully managed blockchain nodes on Google Cloud.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_buildpacks": {
     "name": "Buildpacks",
@@ -1815,7 +1915,8 @@
     "why_it_exists": "Transform application source code into deployable container images.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_ai_hypercomputer": {
     "name": "AI Hypercomputer",
@@ -1833,7 +1934,8 @@
     "why_it_exists": "Run large-scale AI workloads on integrated high-performance compute infrastructure.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_batch": {
     "name": "Batch",
@@ -1851,7 +1953,8 @@
     "why_it_exists": "Schedule and run large-scale batch computing jobs.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_capacity_planner": {
     "name": "Capacity Planner",
@@ -1869,7 +1972,8 @@
     "why_it_exists": "View and forecast compute capacity and resource usage.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cluster_director": {
     "name": "Cluster Director",
@@ -1887,7 +1991,8 @@
     "why_it_exists": "Manage fleets of Kubernetes clusters and their lifecycle.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cluster_toolkit": {
     "name": "Cluster Toolkit",
@@ -1905,7 +2010,8 @@
     "why_it_exists": "Deploy high-performance computing, AI and machine-learning workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_container_optimized_os": {
     "name": "Container-Optimized OS",
@@ -1923,7 +2029,8 @@
     "why_it_exists": "Run container workloads on an operating system optimized for containers.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_oracle_on_google_cloud": {
     "name": "Oracle on Google Cloud",
@@ -1941,7 +2048,8 @@
     "why_it_exists": "Run Oracle database and application workloads on Google Cloud infrastructure.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_shielded_vms": {
     "name": "Shielded VMs",
@@ -1959,7 +2067,8 @@
     "why_it_exists": "Protect virtual machines with verified boot and integrity controls.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_vm_manager": {
     "name": "VM Manager",
@@ -1977,7 +2086,8 @@
     "why_it_exists": "Manage operating-system configuration, patching and inventories across VM fleets.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_vmware_engine": {
     "name": "VMware Engine",
@@ -1995,7 +2105,8 @@
     "why_it_exists": "Run VMware workloads on Google Cloud infrastructure.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_workload_manager": {
     "name": "Workload Manager",
@@ -2013,7 +2124,8 @@
     "why_it_exists": "Evaluate enterprise workloads against operational and configuration best practices.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_blockchain_analytics": {
     "name": "Blockchain Analytics",
@@ -2031,7 +2143,8 @@
     "why_it_exists": "Analyze blockchain data through managed analytics services.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_data_fusion": {
     "name": "Cloud Data Fusion",
@@ -2049,7 +2162,8 @@
     "why_it_exists": "Build and operate data integration pipelines with a managed service.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cortex_framework": {
     "name": "Cortex Framework",
@@ -2067,7 +2181,8 @@
     "why_it_exists": "Accelerate data and analytics solutions with reusable architecture patterns.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_data_agent_kit": {
     "name": "Data Agent Kit",
@@ -2085,7 +2200,8 @@
     "why_it_exists": "Build data agents and natural-language workflows over enterprise data.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_dataform": {
     "name": "Dataform",
@@ -2103,7 +2219,8 @@
     "why_it_exists": "Develop, test and orchestrate SQL-based data transformation workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_dataproc_metastore": {
     "name": "Dataproc Metastore",
@@ -2121,7 +2238,8 @@
     "why_it_exists": "Manage metadata for data lakes and analytics workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_datastream": {
     "name": "Datastream",
@@ -2139,7 +2257,8 @@
     "why_it_exists": "Replicate change data from operational sources into analytics destinations.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_knowledge_catalog": {
     "name": "Knowledge Catalog",
@@ -2157,7 +2276,8 @@
     "why_it_exists": "Discover, govern and manage enterprise data assets and metadata.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_lakehouse": {
     "name": "Lakehouse",
@@ -2175,7 +2295,8 @@
     "why_it_exists": "Unify data lake and warehouse patterns for analytics and AI workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_managed_service_for_apache_airflow": {
     "name": "Managed Service for Apache Airflow",
@@ -2193,7 +2314,8 @@
     "why_it_exists": "Orchestrate data and application workflows with managed Apache Airflow.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_managed_service_for_apache_kafka": {
     "name": "Managed Service for Apache Kafka",
@@ -2211,7 +2333,8 @@
     "why_it_exists": "Operate Apache Kafka clusters as a managed event-streaming service.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_managed_service_for_apache_spark": {
     "name": "Managed Service for Apache Spark",
@@ -2229,7 +2352,8 @@
     "why_it_exists": "Run Apache Spark analytics and processing workloads as a managed service.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_manufacturing_data_engine": {
     "name": "Manufacturing Data Engine",
@@ -2247,7 +2371,8 @@
     "why_it_exists": "Unify manufacturing data for operational analytics and AI.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_orchestration_pipelines": {
     "name": "Orchestration Pipelines",
@@ -2265,7 +2390,8 @@
     "why_it_exists": "Build and operate orchestrated data and AI pipelines.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_alloydb": {
     "name": "AlloyDB",
@@ -2283,7 +2409,8 @@
     "why_it_exists": "Run PostgreSQL-compatible transactional and analytical database workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_alloydb_omni": {
     "name": "AlloyDB Omni",
@@ -2301,7 +2428,8 @@
     "why_it_exists": "Run AlloyDB database capabilities in customer-managed environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_bigtable": {
     "name": "Bigtable",
@@ -2319,7 +2447,8 @@
     "why_it_exists": "Store and serve large-scale, low-latency operational data.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_database_migration_service": {
     "name": "Database Migration Service",
@@ -2337,7 +2466,8 @@
     "why_it_exists": "Migrate databases to Google Cloud with managed migration workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_firestore_mongodb_compatibility": {
     "name": "Firestore with MongoDB compatibility",
@@ -2355,7 +2485,8 @@
     "why_it_exists": "Use Firestore database capabilities with MongoDB-compatible interfaces.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_firestore_datastore_mode": {
     "name": "Firestore in Datastore mode",
@@ -2373,7 +2504,8 @@
     "why_it_exists": "Run Datastore-compatible workloads on Firestore in Datastore mode.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_memorystore_redis_cluster": {
     "name": "Memorystore for Redis Cluster",
@@ -2391,7 +2523,8 @@
     "why_it_exists": "Operate Redis-compatible in-memory data stores with managed clustering.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_memorystore_valkey": {
     "name": "Memorystore for Valkey",
@@ -2409,7 +2542,8 @@
     "why_it_exists": "Operate Valkey-compatible in-memory data stores as a managed service.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_spanner": {
     "name": "Spanner",
@@ -2427,7 +2561,8 @@
     "why_it_exists": "Run globally distributed relational database workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_spanner_omni": {
     "name": "Spanner Omni",
@@ -2445,7 +2580,8 @@
     "why_it_exists": "Use Spanner database capabilities across supported customer environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_location_finder": {
     "name": "Cloud Location Finder",
@@ -2463,7 +2599,8 @@
     "why_it_exists": "Discover Google Cloud locations and service availability information.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_config_controller": {
     "name": "Config Controller",
@@ -2481,7 +2618,8 @@
     "why_it_exists": "Manage infrastructure configuration using Kubernetes-style APIs.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_config_sync": {
     "name": "Config Sync",
@@ -2499,7 +2637,8 @@
     "why_it_exists": "Synchronize Kubernetes and cloud configuration from source control.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_gke_multi_cloud": {
     "name": "GKE Multi-Cloud",
@@ -2517,7 +2656,8 @@
     "why_it_exists": "Manage Kubernetes clusters across supported cloud environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_policy_controller": {
     "name": "Policy Controller",
@@ -2535,7 +2675,8 @@
     "why_it_exists": "Enforce policy and configuration guardrails across Kubernetes environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_service_directory": {
     "name": "Service Directory",
@@ -2553,7 +2694,8 @@
     "why_it_exists": "Register, discover and connect services across environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_anti_money_laundering_ai": {
     "name": "Anti Money Laundering AI",
@@ -2571,7 +2713,8 @@
     "why_it_exists": "Detect suspicious financial activity and support anti-money-laundering investigations.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_healthcare_data_engine": {
     "name": "Healthcare Data Engine",
@@ -2589,7 +2732,8 @@
     "why_it_exists": "Integrate healthcare data for analytics and clinical workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_talent_solutions": {
     "name": "Talent Solutions",
@@ -2607,7 +2751,8 @@
     "why_it_exists": "Apply Google's talent and workforce data solutions to hiring workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_telecom_network_automation": {
     "name": "Telecom Network Automation",
@@ -2625,7 +2770,8 @@
     "why_it_exists": "Automate telecom network operations and lifecycle workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_telecom_subscriber_insights": {
     "name": "Telecom Subscriber Insights API",
@@ -2643,7 +2789,8 @@
     "why_it_exists": "Analyze telecom subscriber data through a managed insights API.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_vision_product_search": {
     "name": "Vision API Product Search",
@@ -2661,7 +2808,8 @@
     "why_it_exists": "Build visual product search experiences from catalog images.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_dual_run": {
     "name": "Dual Run",
@@ -2679,7 +2827,8 @@
     "why_it_exists": "Validate mainframe modernization by comparing legacy and target workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_mainframe_assessment_tool": {
     "name": "Mainframe Assessment Tool",
@@ -2697,7 +2846,8 @@
     "why_it_exists": "Assess mainframe estates and plan modernization journeys.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_mainframe_connector": {
     "name": "Mainframe Connector",
@@ -2715,7 +2865,8 @@
     "why_it_exists": "Connect mainframe data and workloads to Google Cloud services.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_migrate_to_containers": {
     "name": "Migrate to Containers",
@@ -2733,7 +2884,8 @@
     "why_it_exists": "Move supported VM-based applications into container environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_migrate_to_vms": {
     "name": "Migrate to VMs",
@@ -2751,7 +2903,8 @@
     "why_it_exists": "Migrate virtual machines and workloads to Google Cloud.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_migration_center": {
     "name": "Migration Center",
@@ -2769,7 +2922,8 @@
     "why_it_exists": "Discover, assess and plan infrastructure and application migrations.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_domains": {
     "name": "Cloud Domains",
@@ -2787,7 +2941,8 @@
     "why_it_exists": "Register and manage domain names for cloud workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_ids": {
     "name": "Cloud IDS",
@@ -2805,7 +2960,8 @@
     "why_it_exists": "Detect network threats using managed intrusion detection.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_interconnect": {
     "name": "Cloud Interconnect",
@@ -2823,7 +2979,8 @@
     "why_it_exists": "Connect on-premises networks to Google Cloud with dedicated connectivity.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_nat": {
     "name": "Cloud NAT",
@@ -2841,7 +2998,8 @@
     "why_it_exists": "Provide outbound network address translation for private cloud resources.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_ngfw": {
     "name": "Cloud Next Generation Firewall",
@@ -2859,7 +3017,8 @@
     "why_it_exists": "Protect cloud networks with managed next-generation firewall capabilities.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_router": {
     "name": "Cloud Router",
@@ -2877,7 +3036,8 @@
     "why_it_exists": "Exchange routes dynamically between Google Cloud and connected networks.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_service_mesh": {
     "name": "Cloud Service Mesh",
@@ -2895,7 +3055,8 @@
     "why_it_exists": "Manage service-to-service communication, security and observability.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_vpn": {
     "name": "Cloud VPN",
@@ -2913,7 +3074,8 @@
     "why_it_exists": "Connect remote networks to Google Cloud through encrypted VPN tunnels.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_data_transfer_essentials": {
     "name": "Data Transfer Essentials",
@@ -2931,7 +3093,8 @@
     "why_it_exists": "Move eligible data between networks and cloud environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_media_cdn": {
     "name": "Media CDN",
@@ -2949,7 +3112,8 @@
     "why_it_exists": "Deliver high-throughput media content with a managed content delivery network.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_network_connectivity_center": {
     "name": "Network Connectivity Center",
@@ -2967,7 +3131,8 @@
     "why_it_exists": "Manage and connect distributed network resources centrally.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_network_intelligence_center": {
     "name": "Network Intelligence Center",
@@ -2985,7 +3150,8 @@
     "why_it_exists": "Monitor, diagnose and optimize cloud network connectivity.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_network_security_integration": {
     "name": "Network Security Integration",
@@ -3003,7 +3169,8 @@
     "why_it_exists": "Integrate network security services and controls across cloud environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_network_service_tiers": {
     "name": "Network Service Tiers",
@@ -3021,7 +3188,8 @@
     "why_it_exists": "Choose network performance and cost tiers for cloud traffic.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_secure_access": {
     "name": "Secure Access",
@@ -3039,7 +3207,8 @@
     "why_it_exists": "Apply secure access controls to users and cloud resources.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_secure_web_proxy": {
     "name": "Secure Web Proxy",
@@ -3057,7 +3226,8 @@
     "why_it_exists": "Control and inspect outbound web traffic from cloud workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_service_extensions": {
     "name": "Service Extensions",
@@ -3075,7 +3245,8 @@
     "why_it_exists": "Extend supported cloud networking and load-balancing services with custom logic.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_vpc_service_controls": {
     "name": "VPC Service Controls",
@@ -3093,7 +3264,8 @@
     "why_it_exists": "Create security perimeters around supported Google Cloud resources.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_error_reporting": {
     "name": "Error Reporting",
@@ -3111,7 +3283,8 @@
     "why_it_exists": "Aggregate and inspect application errors across cloud services.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_observability": {
     "name": "Google Cloud Observability",
@@ -3129,7 +3302,8 @@
     "why_it_exists": "Monitor, log, trace and troubleshoot applications and infrastructure.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_profiler": {
     "name": "Cloud Profiler",
@@ -3147,7 +3321,8 @@
     "why_it_exists": "Analyze application CPU and memory usage to identify performance bottlenecks.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_trace": {
     "name": "Cloud Trace",
@@ -3165,7 +3340,8 @@
     "why_it_exists": "Trace distributed requests and diagnose latency across services.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_access_context_manager": {
     "name": "Access Context Manager",
@@ -3183,7 +3359,8 @@
     "why_it_exists": "Define access levels and service perimeters for cloud resources.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_access_transparency": {
     "name": "Access Transparency",
@@ -3201,7 +3378,8 @@
     "why_it_exists": "Review logs of eligible Google personnel access to customer data.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_advisory_notifications": {
     "name": "Advisory Notifications",
@@ -3219,7 +3397,8 @@
     "why_it_exists": "Receive security and operational advisories for cloud environments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_assured_oss": {
     "name": "Assured Open Source Software",
@@ -3237,7 +3416,8 @@
     "why_it_exists": "Use curated and verified open-source software packages.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_assured_workloads": {
     "name": "Assured Workloads",
@@ -3255,7 +3435,8 @@
     "why_it_exists": "Create controlled cloud environments for regulatory and compliance requirements.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_audit_manager": {
     "name": "Audit Manager",
@@ -3273,7 +3454,8 @@
     "why_it_exists": "Collect and organize evidence for cloud compliance audits.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_binary_authorization": {
     "name": "Binary Authorization",
@@ -3291,7 +3473,8 @@
     "why_it_exists": "Enforce deployment policies for trusted container images.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_certificate_authority_service": {
     "name": "Certificate Authority Service",
@@ -3309,7 +3492,8 @@
     "why_it_exists": "Deploy and manage private certificate authorities and PKI.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_certificate_manager": {
     "name": "Certificate Manager",
@@ -3327,7 +3511,8 @@
     "why_it_exists": "Provision, manage and renew TLS certificates for cloud services.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_chrome_enterprise_premium": {
     "name": "Chrome Enterprise Premium",
@@ -3345,7 +3530,8 @@
     "why_it_exists": "Apply enterprise security and access controls to browser-based work.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_asset_inventory": {
     "name": "Cloud Asset Inventory",
@@ -3363,7 +3549,8 @@
     "why_it_exists": "Search and analyze asset metadata and configuration across cloud projects.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_fraud_defense": {
     "name": "Fraud Defense",
@@ -3381,7 +3568,8 @@
     "why_it_exists": "Detect and reduce fraud in digital transactions and customer journeys.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_secops": {
     "name": "Google Security Operations",
@@ -3399,7 +3587,8 @@
     "why_it_exists": "Investigate threats and coordinate security operations across telemetry.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_identity_aware_proxy": {
     "name": "Identity-Aware Proxy",
@@ -3417,7 +3606,8 @@
     "why_it_exists": "Enforce identity-based access to applications and cloud resources.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_model_armor": {
     "name": "Model Armor",
@@ -3435,7 +3625,8 @@
     "why_it_exists": "Help protect AI applications from unsafe prompts and model interactions.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_policy_intelligence": {
     "name": "Policy Intelligence",
@@ -3453,7 +3644,8 @@
     "why_it_exists": "Analyze IAM policies and recommend least-privilege access changes.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_resource_manager": {
     "name": "Resource Manager",
@@ -3471,7 +3663,8 @@
     "why_it_exists": "Organize cloud resources and apply organization, folder and project policies.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_security_command_center": {
     "name": "Security Command Center",
@@ -3489,7 +3682,8 @@
     "why_it_exists": "Manage cloud security posture, findings and threat detection.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_sensitive_data_protection": {
     "name": "Sensitive Data Protection",
@@ -3507,7 +3701,8 @@
     "why_it_exists": "Discover, classify and protect sensitive data across supported systems.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_service_health": {
     "name": "Service Health",
@@ -3525,7 +3720,8 @@
     "why_it_exists": "View service incidents and health information affecting cloud workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_spectrum_access_system": {
     "name": "Spectrum Access System",
@@ -3543,7 +3739,8 @@
     "why_it_exists": "Coordinate shared spectrum access for eligible wireless deployments.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_unified_maintenance": {
     "name": "Unified Maintenance",
@@ -3561,7 +3758,8 @@
     "why_it_exists": "Coordinate maintenance events and operational scheduling for cloud resources.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_web_risk": {
     "name": "Web Risk",
@@ -3579,7 +3777,8 @@
     "why_it_exists": "Identify unsafe web resources and protect applications from web threats.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_backup_and_dr_service": {
     "name": "Backup and DR Service",
@@ -3597,7 +3796,8 @@
     "why_it_exists": "Protect workloads with managed backup and disaster-recovery capabilities.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_cloud_ftp": {
     "name": "Cloud FTP",
@@ -3615,7 +3815,8 @@
     "why_it_exists": "Transfer files between external systems and Google Cloud storage workflows.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_filestore": {
     "name": "Filestore",
@@ -3633,7 +3834,8 @@
     "why_it_exists": "Run managed file storage for applications and shared workloads.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   },
   "google_netapp_volumes": {
     "name": "NetApp Volumes",
@@ -3651,6 +3853,7 @@
     "why_it_exists": "Run enterprise file workloads on managed NetApp storage.",
     "source_catalog": "Google Cloud products at a glance",
     "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
-    "source_verified_at": "2026-11-30"
+    "source_verified_at": "2026-11-30",
+    "detail_granularity": "SOURCE_CATALOG_SUMMARY"
   }
 }
