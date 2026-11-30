@@ -1,4 +1,7 @@
-"""Contract tests for the complete registered Google product offering layer tree."""
+"""Contract tests for every entry in the expanded official Google offering registry.
+
+The same registry drives the Core and API nested manager package inventories.
+"""
 from __future__ import annotations
 
 import importlib
