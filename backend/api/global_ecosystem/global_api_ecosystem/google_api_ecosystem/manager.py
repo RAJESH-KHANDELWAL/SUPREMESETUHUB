@@ -21,7 +21,7 @@ class GoogleAPIEcosystemManager:
     PROVIDER = "Google"
     ROOT_PATH = (
         "backend/api/global_ecosystem/global_api_ecosystem/"
-        "google/google_api_services/google_api_ecosystem"
+        "google_api_ecosystem"
     )
 
     def hierarchy(self) -> dict[str, Any]:
