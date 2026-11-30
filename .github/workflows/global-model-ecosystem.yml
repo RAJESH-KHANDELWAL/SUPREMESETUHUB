@@ -4,14 +4,14 @@ on:
   push:
     branches: [main]
     paths:
-      - "backend/infrastructure/model/**"
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/**"
       - "backend/test/test_global_model_ecosystem.py"
       - "backend/test/global_test_ecosystem/global_php_ecosystem/global_model_ecosystem_test.php"
       - ".github/workflows/global-model-ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
-      - "backend/infrastructure/model/**"
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/**"
       - "backend/test/test_global_model_ecosystem.py"
       - "backend/test/global_test_ecosystem/global_php_ecosystem/global_model_ecosystem_test.php"
       - ".github/workflows/global-model-ecosystem.yml"
@@ -36,7 +36,7 @@ jobs:
         run: python -m pytest -q backend/test/test_global_model_ecosystem.py
 
   php-contract-tests:
-    if: ${{ hashFiles('backend/infrastructure/model/global_ecosystem/global_model_ecosystem/**/*.php', 'backend/test/global_test_ecosystem/global_php_ecosystem/global_model_ecosystem_test.php') != '' }}
+    if: ${{ hashFiles('backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/**/*.php', 'backend/test/global_test_ecosystem/global_php_ecosystem/global_model_ecosystem_test.php') != '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -49,7 +49,7 @@ jobs:
       - name: Lint PHP model files and test
         run: |
           set -euo pipefail
-          find backend/infrastructure/model/global_ecosystem/global_model_ecosystem -name '*.php' -print0 | while IFS= read -r -d '' file; do php -l "$file"; done
+          find backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem -name '*.php' -print0 | while IFS= read -r -d '' file; do php -l "$file"; done
           php -l backend/test/global_test_ecosystem/global_php_ecosystem/global_model_ecosystem_test.php
       - name: Run PHP model contract tests
         run: php backend/test/global_test_ecosystem/global_php_ecosystem/global_model_ecosystem_test.php
