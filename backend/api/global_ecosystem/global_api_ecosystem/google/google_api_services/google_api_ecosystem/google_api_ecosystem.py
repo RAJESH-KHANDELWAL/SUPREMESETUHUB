@@ -74,7 +74,7 @@ def list_google_api_groups() -> dict[str, object]:
         "provider_id": "google",
         "provider_api_work": "Google APIs, developer interfaces and integration services",
         "api_ecosystem": GOOGLE_API_ECOSYSTEM["name"],
-        "api_path": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem",
+        "api_path": "backend/api/global_ecosystem/global_api_ecosystem/google/google_api_services/google_api_ecosystem",
         "group_count": len(groups),
         "groups": groups,
     }
