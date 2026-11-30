@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "provider": "apple",
-  "inventory_scope": "Developer-facing API, protocol, SDK, framework and integration catalogue. The kind field distinguishes web APIs from native frameworks, SDKs, bulk feeds and protocol integrations; entries are not all REST APIs. Family-level index only, not every symbol, endpoint, entitlement or OS-version availability.",
+  "inventory_scope": "Developer-facing API, protocol, SDK, framework and integration catalogue. The kind field distinguishes web APIs from native frameworks, SDKs, bulk feeds and protocol integrations; entries are not all REST APIs. Family-level index only, not every symbol, endpoint, entitlement or OS-version availability. Expanded with official Apple Technologies and Technology Overviews index items. Not exhaustive endpoint/symbol/API coverage; entries require item-level verification.",
   "source": "https://developer.apple.com/documentation/",
   "source_checked_on": "2026-11-30",
   "entries": [
@@ -391,6 +391,420 @@
       "transport": "Native Apple platform SDK and system integration schemas",
       "official_docs": "https://developer.apple.com/documentation/appintents",
       "status": "documented_sdk_framework"
+    },
+    {
+      "id": "swiftui",
+      "name": "SwiftUI",
+      "folder": "apple_swiftui_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/swiftui",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "swiftdata",
+      "name": "SwiftData",
+      "folder": "apple_swiftdata_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/swiftdata",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "swift_testing",
+      "name": "Swift Testing",
+      "folder": "apple_swift_testing_api_ecosystem",
+      "kind": "TESTING_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/testing",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "appkit",
+      "name": "AppKit",
+      "folder": "apple_appkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/appkit",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "uikit",
+      "name": "UIKit",
+      "folder": "apple_uikit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/uikit",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "webkit",
+      "name": "WebKit",
+      "folder": "apple_webkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/webkit",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "app_clips",
+      "name": "App Clips",
+      "folder": "apple_app_clips_api_ecosystem",
+      "kind": "PLATFORM_CAPABILITY_AND_SDK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/app-clips/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "app_extensions",
+      "name": "App Extensions",
+      "folder": "apple_app_extensions_api_ecosystem",
+      "kind": "EXTENSION_FRAMEWORKS",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "widgets",
+      "name": "WidgetKit",
+      "folder": "apple_widgets_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/widgetkit",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility APIs",
+      "folder": "apple_accessibility_api_ecosystem",
+      "kind": "PLATFORM_FRAMEWORKS",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/accessibility",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "core_ai",
+      "name": "Core AI",
+      "folder": "apple_core_ai_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "core_graphics",
+      "name": "Core Graphics",
+      "folder": "apple_core_graphics_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/coregraphics",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "core_animation",
+      "name": "Core Animation",
+      "folder": "apple_core_animation_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/quartzcore",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "accelerate",
+      "name": "Accelerate",
+      "folder": "apple_accelerate_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/accelerate",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "game_center",
+      "name": "Game Center",
+      "folder": "apple_game_center_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK_AND_SERVICE",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/game-center/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "metal",
+      "name": "Metal",
+      "folder": "apple_metal_api_ecosystem",
+      "kind": "GRAPHICS_API",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/metal/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "realitykit",
+      "name": "RealityKit",
+      "folder": "apple_realitykit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/realitykit",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "swift_playgrounds",
+      "name": "Swift Playgrounds",
+      "folder": "apple_swift_playgrounds_api_ecosystem",
+      "kind": "DEVELOPER_TOOL_SDK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/swift-playgrounds/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "xcode_cloud",
+      "name": "Xcode Cloud",
+      "folder": "apple_xcode_cloud_api_ecosystem",
+      "kind": "CI_SERVICE_API_AND_INTEGRATION",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/xcode-cloud/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "testflight",
+      "name": "TestFlight",
+      "folder": "apple_testflight_api_ecosystem",
+      "kind": "APP_TESTING_DISTRIBUTION_SERVICE",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/testflight/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "apple_ads",
+      "name": "Apple Ads API",
+      "folder": "apple_apple_ads_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://ads.apple.com/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "app_clips_invocation",
+      "name": "App Clips invocation and experience APIs",
+      "folder": "apple_app_clips_invocation_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/app-clips/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "in_app_purchase",
+      "name": "In-App Purchase integration",
+      "folder": "apple_in_app_purchase_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK_AND_COMMERCE_API",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/in-app-purchase/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "tap_to_pay",
+      "name": "Tap to Pay on iPhone integration",
+      "folder": "apple_tap_to_pay_api_ecosystem",
+      "kind": "SDK_AND_PAYMENT_INTEGRATION",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/tap-to-pay/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "carplay",
+      "name": "CarPlay frameworks",
+      "folder": "apple_carplay_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/carplay/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "accessory_development",
+      "name": "Accessory development and MFi integration",
+      "folder": "apple_accessory_development_api_ecosystem",
+      "kind": "ACCESSORY_PROGRAM_AND_TECHNOLOGY",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/accessories/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "apple_news_format",
+      "name": "Apple News Format",
+      "folder": "apple_apple_news_format_api_ecosystem",
+      "kind": "CONTENT_FORMAT_AND_PUBLISHING_TOOLS",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/news-publisher/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "http_live_streaming",
+      "name": "HTTP Live Streaming (HLS)",
+      "folder": "apple_http_live_streaming_api_ecosystem",
+      "kind": "STREAMING_PROTOCOL_AND_SPECIFICATION",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/streaming/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "siri",
+      "name": "Siri integration APIs",
+      "folder": "apple_siri_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/siri/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "shareplay",
+      "name": "SharePlay APIs",
+      "folder": "apple_shareplay_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/shareplay/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "app_tracking_transparency",
+      "name": "App Tracking Transparency",
+      "folder": "apple_app_tracking_transparency_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/apptrackingtransparency",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "privacy_manifest",
+      "name": "Privacy manifests and required reason APIs",
+      "folder": "apple_privacy_manifest_api_ecosystem",
+      "kind": "DEVELOPER_POLICY_AND_MANIFEST_INTEGRATION",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/bundleresources/privacy_manifest_files",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "passkeys",
+      "name": "Passkeys and Authentication APIs",
+      "folder": "apple_passkeys_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/authenticationservices",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "nfc",
+      "name": "Core NFC",
+      "folder": "apple_nfc_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/corenfc",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "accessibility_frameworks",
+      "name": "Accessibility frameworks and APIs",
+      "folder": "apple_accessibility_frameworks_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/accessibility",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "apple_immersive_video",
+      "name": "Apple Immersive Video developer integration",
+      "folder": "apple_apple_immersive_video_api_ecosystem",
+      "kind": "MEDIA_FORMAT_AND_PLATFORM_CAPABILITY",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/technologies/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "app_store_server_notifications",
+      "name": "App Store Server Notifications",
+      "folder": "apple_app_store_server_notifications_api_ecosystem",
+      "kind": "WEBHOOK_AND_EVENT_API",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/appstoreservernotifications",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "apple_music",
+      "name": "Apple Music API",
+      "folder": "apple_apple_music_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/applemusicapi",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "cloudkit",
+      "name": "CloudKit",
+      "folder": "apple_cloudkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK_AND_WEB_SERVICE",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/icloud/cloudkit/",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "core_audio",
+      "name": "Core Audio",
+      "folder": "apple_core_audio_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/coreaudio",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "core_video",
+      "name": "Core Video",
+      "folder": "apple_core_video_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/corevideo",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "core_image",
+      "name": "Core Image",
+      "folder": "apple_core_image_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/coreimage",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "core_data",
+      "name": "Core Data",
+      "folder": "apple_core_data_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/coredata",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "core_foundation",
+      "name": "Core Foundation",
+      "folder": "apple_core_foundation_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/corefoundation",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "file_provider",
+      "name": "File Provider framework",
+      "folder": "apple_file_provider_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/fileprovider",
+      "status": "official_source_indexed; item-level surface and availability verification required"
+    },
+    {
+      "id": "background_tasks",
+      "name": "Background Tasks",
+      "folder": "apple_background_tasks_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "verify_in_official_documentation",
+      "official_docs": "https://developer.apple.com/documentation/backgroundtasks",
+      "status": "official_source_indexed; item-level surface and availability verification required"
     }
   ],
   "notes": [
