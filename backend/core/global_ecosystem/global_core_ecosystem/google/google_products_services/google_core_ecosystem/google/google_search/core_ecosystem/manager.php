@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 require_once dirname(__DIR__, 2) . '/core_runtime.php';
 
-final class GoogleCoreGoogleSearchManager extends \\SupremeSetuHub\\Google\\Core\\GoogleCoreOfferingManager
+final class GoogleCoreGoogleSearchManager extends \SupremeSetuHub\Google\Core\GoogleCoreOfferingManager
 {
     public function __construct()
     {
