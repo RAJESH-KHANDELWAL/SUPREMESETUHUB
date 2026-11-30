@@ -38,3 +38,12 @@ These values describe catalog/control-plane state only. They do not establish AW
 - All 11 shared Core support packages now have Python and PHP manager entry points.
 - A dated snapshot of 269 named entries from the official AWS General Reference service endpoints and quotas index is maintained at `backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/aws_official_service_inventory.json`.
 - A dedicated workflow validates inventory, Python manager imports/contracts and PHP syntax. Passing CI remains a separate verification requirement.
+
+
+## Official catalog reconciliation — 2026-11-30
+
+- Captured 203 named entries across 25 categories from AWS Documentation Overview in the API provider's `aws_official_documentation_inventory.json`.
+- AWS homepage states “over 240” services; this is not an exact catalogue count.
+- Product-directory membership is not yet individually verified for all 203 documentation entries.
+- API/SDK status remains `NOT_VERIFIED` until checked against AWS official API and SDK references.
+- The existing 16 Core/API service-family packages are not equivalent to one package per AWS product. Product-level Core/API parity remains pending; no placeholder integrations are counted as implemented.
