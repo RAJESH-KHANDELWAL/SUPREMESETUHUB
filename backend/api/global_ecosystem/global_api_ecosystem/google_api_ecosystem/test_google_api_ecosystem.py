@@ -9,7 +9,6 @@ from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem impo
 )
 
 
-REPOSITORY_ROOT = Path(__file__).resolve().parents[6]
 
 
 def test_google_api_hierarchy_has_provider_work_and_api_ecosystem():
