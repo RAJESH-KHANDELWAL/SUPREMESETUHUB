@@ -16,9 +16,9 @@ class TestAtlassianCoreCatalog(unittest.TestCase):
     def test_provider_inventory_and_safe_readiness(self):
         catalog = get_atlassian_core_catalog()
         self.assertEqual(catalog["provider"], "atlassian")
-        self.assertEqual(len(catalog["children"]), 23)
+        self.assertEqual(len(catalog["children"]), 27)
         offerings = list_atlassian_offerings()
-        self.assertEqual(len(offerings), 23)
+        self.assertEqual(len(offerings), 27)
         self.assertTrue(all(item["api_available"] in (None, True, False) for item in offerings))
         self.assertTrue(all(item["live_connection_verified"] is False for item in offerings))
 
