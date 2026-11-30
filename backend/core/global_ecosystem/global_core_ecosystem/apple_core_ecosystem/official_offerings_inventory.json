@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "provider": "apple",
   "inventory_name": "Apple official offerings ecosystem inventory",
-  "inventory_scope": "Official Apple product and service families, platforms, developer tools, software, business, education, support and services. Catalog-level taxonomy, not every hardware SKU, regional offer, app feature, framework symbol, API endpoint, or third-party App Store app.",
+  "inventory_scope": "Official Apple product and service families, platforms, developer tools, software, business, education, support and services. Catalog-level taxonomy, not every hardware SKU, regional offer, app feature, framework symbol, API endpoint, or third-party App Store app. Expanded with official technology domains and ecosystem feature/program index. This expansion is taxonomy-level and not exhaustive SKU/app/framework/API symbol coverage.",
   "source_checked_on": "2026-11-30",
   "sources": [
     "https://www.apple.com/store",
@@ -27,8 +27,8 @@
     "https://developer.apple.com/documentation/soundanalysis",
     "https://developer.apple.com/documentation/appintents"
   ],
-  "category_count": 15,
-  "offering_count": 187,
+  "category_count": 16,
+  "offering_count": 232,
   "categories": [
     {
       "id": "hardware_products",
@@ -2002,6 +2002,463 @@
           "regional_availability": "verify_by_country_or_region",
           "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
           "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        }
+      ]
+    },
+    {
+      "id": "apps_and_platform_features",
+      "name": "Apps, platform capabilities, technology domains and ecosystem programs (expanded source index)",
+      "source": "https://developer.apple.com/technologies/",
+      "items": [
+        {
+          "id": "app_clips",
+          "name": "App Clips",
+          "kind": "lightweight_app_experiences",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "app_extensions",
+          "name": "App Extensions",
+          "kind": "platform_extension_frameworks",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "widgets",
+          "name": "Widgets",
+          "kind": "interactive_home_screen_widgets",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "imessage_apps_stickers",
+          "name": "iMessage Apps and Stickers",
+          "kind": "messages_extension_ecosystem",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "live_photos",
+          "name": "Live Photos",
+          "kind": "photo_capture_and_media_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "mac_catalyst",
+          "name": "Mac Catalyst",
+          "kind": "cross_platform_app_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "localization",
+          "name": "Localization",
+          "kind": "globalization_and_localization_tools",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "voiceover",
+          "name": "VoiceOver",
+          "kind": "accessibility_assistive_technology",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "accessibility_technologies",
+          "name": "Accessibility Technologies",
+          "kind": "platform_accessibility_capabilities",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "child_safety",
+          "name": "Child Safety Technologies",
+          "kind": "safety_and_parental_controls",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "always_on",
+          "name": "Always On",
+          "kind": "display_and_device_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "accessories",
+          "name": "Accessories Integration",
+          "kind": "hardware_accessory_integration",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "nfc",
+          "name": "NFC Technologies",
+          "kind": "near_field_communication_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "safari_web",
+          "name": "Safari and Web Technologies",
+          "kind": "web_platform_and_browser_capabilities",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_immersive_video",
+          "name": "Apple Immersive Video",
+          "kind": "immersive_media_format_and_experience",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_news_format",
+          "name": "Apple News Format",
+          "kind": "publisher_content_format",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "http_live_streaming",
+          "name": "HTTP Live Streaming",
+          "kind": "streaming_media_technology",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_arcade_developer",
+          "name": "Apple Arcade Developer Ecosystem",
+          "kind": "game_development_and_distribution",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "game_center",
+          "name": "Game Center",
+          "kind": "gaming_social_and_services",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "games_technology",
+          "name": "Games Technologies",
+          "kind": "gaming_frameworks_and_tools",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "augmented_reality",
+          "name": "Augmented Reality",
+          "kind": "ar_capabilities",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "graphics_drawing_animation",
+          "name": "Graphics Drawing and Animation",
+          "kind": "graphics_and_rendering_technologies",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/technologyoverviews/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "data_management_technologies",
+          "name": "Data Management Technologies",
+          "kind": "data_storage_and_management",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/technologyoverviews/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "hardware_networking_sensors",
+          "name": "Hardware Networking and Sensors",
+          "kind": "hardware_and_sensor_integrations",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/technologyoverviews/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "app_design_ui",
+          "name": "App Design and UI Technologies",
+          "kind": "user_interface_and_design",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/technologyoverviews/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "app_distribution",
+          "name": "Tools and Distribution Technologies",
+          "kind": "app_build_test_distribution",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/technologyoverviews/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "generative_ai",
+          "name": "Generative AI Technologies",
+          "kind": "generative_ai_capabilities",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "privacy_security_technologies",
+          "name": "Privacy and Security Technologies",
+          "kind": "privacy_security_capabilities",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "health_fitness",
+          "name": "Health and Fitness Technologies",
+          "kind": "health_fitness_platform_and_features",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "maps_location",
+          "name": "Maps and Location Technologies",
+          "kind": "location_and_mapping_capabilities",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "audio_video",
+          "name": "Audio and Video Technologies",
+          "kind": "audio_video_capture_processing_and_playback",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "developer_support",
+          "name": "Developer Support and Community",
+          "kind": "developer_support_resources",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "developer_events",
+          "name": "Developer Events and Learning",
+          "kind": "events_training_and_learning",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "developer_downloads",
+          "name": "Developer Downloads and SDKs",
+          "kind": "sdk_downloads_and_beta_access",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "human_interface_guidelines",
+          "name": "Human Interface Guidelines",
+          "kind": "design_guidelines_and_platform_conventions",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_programs",
+          "name": "Apple Developer Programs",
+          "kind": "developer_enrollment_programs",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_partnerships",
+          "name": "Apple Partner Ecosystem",
+          "kind": "partner_and_accessory_programs",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_retail",
+          "name": "Apple Retail and Store Services",
+          "kind": "retail_store_and_purchase_services",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_support",
+          "name": "Apple Support and Service",
+          "kind": "support_service_and_repair",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/support/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "applecare",
+          "name": "AppleCare",
+          "kind": "coverage_support_and_service_plans",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/support/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_security",
+          "name": "Apple Platform Security",
+          "kind": "security_architecture_and_controls",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_privacy",
+          "name": "Apple Privacy",
+          "kind": "privacy_principles_and_controls",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/privacy/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_research",
+          "name": "ResearchKit and CareKit",
+          "kind": "health_research_frameworks",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_enterprise",
+          "name": "Enterprise and IT Deployment",
+          "kind": "business_device_management_and_deployment",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
+        },
+        {
+          "id": "apple_education",
+          "name": "Education Ecosystem",
+          "kind": "education_products_programs_and_deployment",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/education/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_domain_confirmed; individual offering status and scope require item-level verification",
+          "api_relationship": "verify_against_official_developer_documentation"
         }
       ]
     }
