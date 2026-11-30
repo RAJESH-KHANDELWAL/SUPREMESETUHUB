@@ -1,23 +1,53 @@
 # GOOGLE API ECOSYSTEM
 
-Canonical provider root for Google-owned APIs and products in SUPREMESETUHUB.
+**Parent:** GLOBAL API ECOSYSTEM  
+**Provider:** Google  
+**Root:** `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/`
 
-## Provider structure
+## Provider-to-API hierarchy
 
-- `google_api_ecosystem.py` — provider registry and child catalog metadata.
-- `google_gemini_api_ecosystem/` — Gemini Developer API adapter scaffold.
-- `google_vertex_ai_api_ecosystem/` — Vertex AI catalog and future adapter boundary.
-- Other `google_*_api_ecosystem/` folders — product-specific API catalogs.
+The existing package represents this hierarchy without adding another Google folder:
 
-## Integration contract
+```text
+Google
+└── What Google exposes for programmatic access
+    ├── Workspace APIs
+    │   ├── Gmail, Drive, Calendar, Contacts
+    │   ├── Docs, Sheets, Slides, Forms
+    │   ├── Chat, Meet, Admin SDK and People
+    ├── Cloud and developer APIs
+    │   ├── Google Cloud, Firebase
+    │   └── Vertex AI and Gemini
+    ├── Maps and location APIs
+    │   └── Google Maps Platform
+    ├── Business, advertising and measurement APIs
+    │   ├── Business Profile and Google Ads
+    │   └── Google Analytics
+    └── Search and media APIs
+        ├── Search Console
+        └── YouTube
+        ↓
+    Google API Ecosystem
+        ├── Provider API registry
+        └── Existing product-specific API packages
+```
 
-Provider metadata is catalog information, not proof of live connectivity. The shared backend provider adapter lives at:
+This is a logical grouping of the existing API packages. The current folders remain at their existing paths; no parallel `google/` or `google_api_services/` directory is required.
 
-`backend/integrations/providers/google.py`
+## Existing provider structure
 
-Its health response reports whether OAuth configuration is present. A successful health response does not prove that Google OAuth consent, token refresh or an API operation succeeded.
+- `google_api_ecosystem.py` — provider registry, API-family list, child catalog and integration metadata.
+- `google_*_api_ecosystem/` — existing product-specific API catalogs and adapter boundaries.
+- The registry currently lists 23 API-family packages. A listed family is catalog metadata; it is not proof that every endpoint, scope or account entitlement is available.
+- The shared provider adapter is `backend/integrations/providers/google.py`.
 
-## Setup
+## Core/API responsibility boundary
+
+- **Google Core** owns Google's provider/product inventory, what each product does, domain classification, capabilities, lifecycle, policy and readiness.
+- **Google API Ecosystem** owns programmatic access: API families, endpoints and versions, OAuth/API-key authentication boundaries, scopes, SDK/client adapters, request/response handling, quotas and API-specific errors.
+- A Google product may exist in Core even if it has no public API or supported API adapter. Core catalog presence must never be treated as API availability.
+
+## Integration setup
 
 Configure server-side environment variables in the deployment secret manager:
 
@@ -37,6 +67,6 @@ Gemini Developer API is separate from Google Workspace OAuth. Configure `GOOGLE_
 
 ## Status semantics
 
-`NEEDS_CONFIGURATION` means required environment settings are absent.
-`CONFIGURED_NOT_VERIFIED` means settings are present, not that a provider call succeeded.
+`NEEDS_CONFIGURATION` means required environment settings are absent.  
+`CONFIGURED_NOT_VERIFIED` means settings are present, not that a provider call succeeded.  
 Only successful deployment-level authorization and API smoke tests may mark an integration connected.
