@@ -15,10 +15,15 @@
     "https://www.apple.com/business/",
     "https://www.apple.com/support/",
     "https://www.apple.com/security/",
-    "https://www.apple.com/in/newsroom/2026/03/introducing-apple-business/"
+    "https://www.apple.com/in/newsroom/2026/03/introducing-apple-business/",
+    "https://www.apple.com/in/apps/",
+    "https://www.apple.com/in/store",
+    "https://business.apple.com/hi-in/",
+    "https://ads.apple.com/",
+    "https://developer.apple.com/documentation/foundationmodels"
   ],
-  "category_count": 12,
-  "offering_count": 132,
+  "category_count": 15,
+  "offering_count": 187,
   "categories": [
     {
       "id": "hardware_products",
@@ -28,57 +33,182 @@
         {
           "id": "iphone",
           "name": "iPhone",
-          "kind": "smartphone"
+          "kind": "smartphone",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "mac",
           "name": "Mac",
-          "kind": "personal_computer"
+          "kind": "personal_computer",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "ipad",
           "name": "iPad",
-          "kind": "tablet"
+          "kind": "tablet",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_watch",
           "name": "Apple Watch",
-          "kind": "wearable"
+          "kind": "wearable",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_vision_pro",
           "name": "Apple Vision Pro",
-          "kind": "spatial_computing_device"
+          "kind": "spatial_computing_device",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "airpods",
           "name": "AirPods",
-          "kind": "audio_accessory"
+          "kind": "audio_accessory",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_tv_4k",
           "name": "Apple TV 4K",
-          "kind": "home_media_device"
+          "kind": "home_media_device",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "homepod",
           "name": "HomePod",
-          "kind": "smart_speaker"
+          "kind": "smart_speaker",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "airtag",
           "name": "AirTag",
-          "kind": "item_tracker"
+          "kind": "item_tracker",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_displays",
           "name": "Apple displays",
-          "kind": "display_accessory"
+          "kind": "display_accessory",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_accessories",
           "name": "Apple accessories",
-          "kind": "accessory_family"
+          "kind": "accessory_family",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "beats",
+          "name": "Beats",
+          "kind": "audio_hardware_brand",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_pencil",
+          "name": "Apple Pencil",
+          "kind": "tablet_input_accessory",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "magic_keyboard",
+          "name": "Magic Keyboard",
+          "kind": "computer_input_accessory",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "magic_mouse",
+          "name": "Magic Mouse",
+          "kind": "computer_input_accessory",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "magic_trackpad",
+          "name": "Magic Trackpad",
+          "kind": "computer_input_accessory",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "studio_display",
+          "name": "Studio Display",
+          "kind": "external_display",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "pro_display_xdr",
+          "name": "Pro Display XDR",
+          "kind": "professional_display",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/store",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -90,37 +220,72 @@
         {
           "id": "ios",
           "name": "iOS",
-          "kind": "operating_system"
+          "kind": "operating_system",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/os/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "ipados",
           "name": "iPadOS",
-          "kind": "operating_system"
+          "kind": "operating_system",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/os/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "macos",
           "name": "macOS",
-          "kind": "operating_system"
+          "kind": "operating_system",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/os/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "watchos",
           "name": "watchOS",
-          "kind": "operating_system"
+          "kind": "operating_system",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/os/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "tvos",
           "name": "tvOS",
-          "kind": "operating_system"
+          "kind": "operating_system",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/os/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "visionos",
           "name": "visionOS",
-          "kind": "operating_system"
+          "kind": "operating_system",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/os/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "homepod_software",
           "name": "HomePod software",
-          "kind": "platform_software"
+          "kind": "platform_software",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/os/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -132,82 +297,182 @@
         {
           "id": "xcode",
           "name": "Xcode",
-          "kind": "ide"
+          "kind": "ide",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "xcode_cloud",
           "name": "Xcode Cloud",
-          "kind": "ci_cd_service"
+          "kind": "ci_cd_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "app_store_connect",
           "name": "App Store Connect",
-          "kind": "developer_portal"
+          "kind": "developer_portal",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "testflight",
           "name": "TestFlight",
-          "kind": "beta_distribution"
+          "kind": "beta_distribution",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "transporter",
           "name": "Transporter",
-          "kind": "app_delivery_tool"
+          "kind": "app_delivery_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "swift_playgrounds",
           "name": "Swift Playgrounds",
-          "kind": "learning_development_tool"
+          "kind": "learning_development_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "command_line_tools",
           "name": "Command Line Tools",
-          "kind": "developer_tool"
+          "kind": "developer_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "sf_symbols",
           "name": "SF Symbols",
-          "kind": "design_tool"
+          "kind": "design_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "reality_composer_pro",
           "name": "Reality Composer Pro",
-          "kind": "spatial_authoring_tool"
+          "kind": "spatial_authoring_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "game_porting_toolkit",
           "name": "Game Porting Toolkit",
-          "kind": "developer_tool"
+          "kind": "developer_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "feedback_assistant",
           "name": "Feedback Assistant",
-          "kind": "developer_feedback_tool"
+          "kind": "developer_feedback_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "icon_composer",
           "name": "Icon Composer",
-          "kind": "design_tool"
+          "kind": "design_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "maps_tools",
           "name": "Maps Tools",
-          "kind": "developer_tool"
+          "kind": "developer_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "metal_developer_tools",
           "name": "Metal Developer Tools",
-          "kind": "developer_tool"
+          "kind": "developer_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "push_notifications_console",
           "name": "Push Notifications Console",
-          "kind": "developer_tool"
+          "kind": "developer_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "cloudkit_console",
           "name": "CloudKit Console",
-          "kind": "developer_tool"
+          "kind": "developer_tool",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_developer_program",
+          "name": "Apple Developer Program",
+          "kind": "developer_membership_program",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_developer_app",
+          "name": "Apple Developer app",
+          "kind": "developer_education_and_events_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -219,92 +484,222 @@
         {
           "id": "swift",
           "name": "Swift",
-          "kind": "programming_language"
+          "kind": "programming_language",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "objective_c",
           "name": "Objective-C",
-          "kind": "programming_language"
+          "kind": "programming_language",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "cpp",
           "name": "C++",
-          "kind": "programming_language"
+          "kind": "programming_language",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "swiftui",
           "name": "SwiftUI",
-          "kind": "ui_framework"
+          "kind": "ui_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "uikit",
           "name": "UIKit",
-          "kind": "ui_framework"
+          "kind": "ui_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "appkit",
           "name": "AppKit",
-          "kind": "app_framework"
+          "kind": "app_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "swiftdata",
           "name": "SwiftData",
-          "kind": "data_framework"
+          "kind": "data_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "swift_testing",
           "name": "Swift Testing",
-          "kind": "testing_framework"
+          "kind": "testing_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "webkit",
           "name": "WebKit",
-          "kind": "web_framework"
+          "kind": "web_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "metal",
           "name": "Metal",
-          "kind": "graphics_framework"
+          "kind": "graphics_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "realitykit",
           "name": "RealityKit",
-          "kind": "spatial_framework"
+          "kind": "spatial_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "arkit",
           "name": "ARKit",
-          "kind": "augmented_reality_framework"
+          "kind": "augmented_reality_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "coreml",
           "name": "Core ML",
-          "kind": "machine_learning_framework"
+          "kind": "machine_learning_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "vision",
           "name": "Vision",
-          "kind": "computer_vision_framework"
+          "kind": "computer_vision_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "avfoundation",
           "name": "AVFoundation",
-          "kind": "media_framework"
+          "kind": "media_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "healthkit",
           "name": "HealthKit",
-          "kind": "health_framework"
+          "kind": "health_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "homekit",
           "name": "HomeKit",
-          "kind": "home_automation_framework"
+          "kind": "home_automation_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "cloudkit",
           "name": "CloudKit",
-          "kind": "cloud_framework"
+          "kind": "cloud_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "foundation_models",
+          "name": "Foundation Models framework",
+          "kind": "on_device_ai_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "core_ai",
+          "name": "Core AI",
+          "kind": "machine_learning_development_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "swift_charts",
+          "name": "Swift Charts",
+          "kind": "data_visualization_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "app_intents",
+          "name": "App Intents",
+          "kind": "system_integration_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/documentation/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -316,57 +711,122 @@
         {
           "id": "icloud_plus",
           "name": "iCloud+",
-          "kind": "cloud_subscription_service"
+          "kind": "cloud_subscription_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_music",
           "name": "Apple Music",
-          "kind": "music_streaming_service"
+          "kind": "music_streaming_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_tv_plus",
           "name": "Apple TV+",
-          "kind": "video_streaming_service"
+          "kind": "video_streaming_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_arcade",
           "name": "Apple Arcade",
-          "kind": "gaming_subscription_service"
+          "kind": "gaming_subscription_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_fitness_plus",
           "name": "Apple Fitness+",
-          "kind": "fitness_subscription_service"
+          "kind": "fitness_subscription_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_news_plus",
           "name": "Apple News+",
-          "kind": "news_subscription_service"
+          "kind": "news_subscription_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_one",
           "name": "Apple One",
-          "kind": "service_bundle"
+          "kind": "service_bundle",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_podcasts",
           "name": "Apple Podcasts",
-          "kind": "podcast_service"
+          "kind": "podcast_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_books",
           "name": "Apple Books",
-          "kind": "book_store_and_reader"
+          "kind": "book_store_and_reader",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_maps",
           "name": "Apple Maps",
-          "kind": "mapping_service"
+          "kind": "mapping_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "shazam",
           "name": "Shazam",
-          "kind": "music_identification_service"
+          "kind": "music_identification_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_creator_studio",
+          "name": "Apple Creator Studio",
+          "kind": "creative_software_subscription",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/services/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -378,52 +838,102 @@
         {
           "id": "app_store",
           "name": "App Store",
-          "kind": "app_distribution_platform"
+          "kind": "app_distribution_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "mac_app_store",
           "name": "Mac App Store",
-          "kind": "app_distribution_platform"
+          "kind": "app_distribution_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "in_app_purchase",
           "name": "In-App Purchase",
-          "kind": "commerce_capability"
+          "kind": "commerce_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "storekit",
           "name": "StoreKit",
-          "kind": "commerce_framework"
+          "kind": "commerce_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "apple_pay",
           "name": "Apple Pay",
-          "kind": "payment_platform"
+          "kind": "payment_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "apple_wallet",
           "name": "Apple Wallet",
-          "kind": "digital_wallet"
+          "kind": "digital_wallet",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "tap_to_pay_iphone",
           "name": "Tap to Pay on iPhone",
-          "kind": "payment_acceptance"
+          "kind": "payment_acceptance",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_card",
           "name": "Apple Card",
-          "kind": "financial_product"
+          "kind": "financial_product",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_cash",
           "name": "Apple Cash",
-          "kind": "financial_service"
+          "kind": "financial_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_gift_cards",
           "name": "Apple Gift Cards",
-          "kind": "stored_value_product"
+          "kind": "stored_value_product",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -435,52 +945,102 @@
         {
           "id": "apple_account",
           "name": "Apple Account",
-          "kind": "identity_account"
+          "kind": "identity_account",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "sign_in_with_apple",
           "name": "Sign in with Apple",
-          "kind": "identity_service"
+          "kind": "identity_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "face_id",
           "name": "Face ID",
-          "kind": "biometric_authentication"
+          "kind": "biometric_authentication",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "touch_id",
           "name": "Touch ID",
-          "kind": "biometric_authentication"
+          "kind": "biometric_authentication",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "passkeys",
           "name": "Passkeys",
-          "kind": "authentication_standard"
+          "kind": "authentication_standard",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "icloud_private_relay",
           "name": "iCloud Private Relay",
-          "kind": "privacy_service"
+          "kind": "privacy_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "advanced_data_protection",
           "name": "Advanced Data Protection for iCloud",
-          "kind": "security_feature"
+          "kind": "security_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "find_my",
           "name": "Find My",
-          "kind": "device_and_item_location_service"
+          "kind": "device_and_item_location_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "lockdown_mode",
           "name": "Lockdown Mode",
-          "kind": "security_feature"
+          "kind": "security_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "app_tracking_transparency",
           "name": "App Tracking Transparency",
-          "kind": "privacy_framework"
+          "kind": "privacy_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/security/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -492,97 +1052,422 @@
         {
           "id": "final_cut_pro",
           "name": "Final Cut Pro",
-          "kind": "video_creation_software"
+          "kind": "video_creation_software",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "logic_pro",
           "name": "Logic Pro",
-          "kind": "audio_creation_software"
+          "kind": "audio_creation_software",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "motion",
           "name": "Motion",
-          "kind": "motion_graphics_software"
+          "kind": "motion_graphics_software",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "compressor",
           "name": "Compressor",
-          "kind": "media_encoding_software"
+          "kind": "media_encoding_software",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "mainstage",
           "name": "MainStage",
-          "kind": "music_performance_software"
+          "kind": "music_performance_software",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "pages",
           "name": "Pages",
-          "kind": "productivity_app"
+          "kind": "productivity_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "numbers",
           "name": "Numbers",
-          "kind": "productivity_app"
+          "kind": "productivity_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "keynote",
           "name": "Keynote",
-          "kind": "productivity_app"
+          "kind": "productivity_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "freeform",
           "name": "Freeform",
-          "kind": "collaboration_app"
+          "kind": "collaboration_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "garageband",
           "name": "GarageBand",
-          "kind": "music_creation_app"
+          "kind": "music_creation_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "imovie",
           "name": "iMovie",
-          "kind": "video_editing_app"
+          "kind": "video_editing_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "photos",
           "name": "Photos",
-          "kind": "photo_management_app"
+          "kind": "photo_management_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "safari",
           "name": "Safari",
-          "kind": "web_browser"
+          "kind": "web_browser",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "messages",
           "name": "Messages",
-          "kind": "communication_app"
+          "kind": "communication_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "facetime",
           "name": "FaceTime",
-          "kind": "communication_app"
+          "kind": "communication_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "mail",
           "name": "Mail",
-          "kind": "communication_app"
+          "kind": "communication_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "calendar",
           "name": "Calendar",
-          "kind": "productivity_app"
+          "kind": "productivity_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "notes",
           "name": "Notes",
-          "kind": "productivity_app"
+          "kind": "productivity_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "reminders",
           "name": "Reminders",
-          "kind": "productivity_app"
+          "kind": "productivity_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_invites",
+          "name": "Apple Invites",
+          "kind": "event_invitation_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "phone",
+          "name": "Phone",
+          "kind": "communication_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "contacts",
+          "name": "Contacts",
+          "kind": "contact_management_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
+        },
+        {
+          "id": "walkie_talkie",
+          "name": "Walkie-Talkie",
+          "kind": "wearable_communication_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "image_playground",
+          "name": "Image Playground",
+          "kind": "ai_image_creation_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "final_cut_camera",
+          "name": "Final Cut Camera",
+          "kind": "video_capture_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "voice_memos",
+          "name": "Voice Memos",
+          "kind": "audio_recording_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "camera",
+          "name": "Camera",
+          "kind": "camera_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "stocks",
+          "name": "Stocks",
+          "kind": "financial_information_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "finder",
+          "name": "Finder",
+          "kind": "file_management_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "files",
+          "name": "Files",
+          "kind": "file_management_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "shortcuts",
+          "name": "Shortcuts",
+          "kind": "automation_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "passwords",
+          "name": "Passwords",
+          "kind": "credential_management_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "weather",
+          "name": "Weather",
+          "kind": "weather_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "translate",
+          "name": "Translate",
+          "kind": "translation_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_games",
+          "name": "Apple Games",
+          "kind": "game_discovery_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_tv_app",
+          "name": "Apple TV app",
+          "kind": "media_discovery_and_playback_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_music_classical",
+          "name": "Apple Music Classical",
+          "kind": "classical_music_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_store_app",
+          "name": "Apple Store app",
+          "kind": "retail_shopping_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_support_app",
+          "name": "Apple Support app",
+          "kind": "customer_support_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "journal",
+          "name": "Journal",
+          "kind": "journaling_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "calculator",
+          "name": "Calculator",
+          "kind": "calculator_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "clock",
+          "name": "Clock",
+          "kind": "time_and_alarm_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -594,42 +1479,82 @@
         {
           "id": "health_app",
           "name": "Health app",
-          "kind": "health_app"
+          "kind": "health_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/healthcare/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "fitness_app",
           "name": "Fitness app",
-          "kind": "fitness_app"
+          "kind": "fitness_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/healthcare/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_home",
           "name": "Apple Home",
-          "kind": "smart_home_platform"
+          "kind": "smart_home_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/healthcare/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_home_app",
           "name": "Apple Home app",
-          "kind": "smart_home_app"
+          "kind": "smart_home_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/healthcare/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "carplay",
           "name": "CarPlay",
-          "kind": "in_vehicle_platform"
+          "kind": "in_vehicle_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/healthcare/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_fitness_services",
           "name": "Apple Watch health and fitness features",
-          "kind": "device_capability"
+          "kind": "device_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/healthcare/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "researchkit",
           "name": "ResearchKit",
-          "kind": "research_framework"
+          "kind": "research_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/healthcare/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "carekit",
           "name": "CareKit",
-          "kind": "care_framework"
+          "kind": "care_framework",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/healthcare/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -641,32 +1566,62 @@
         {
           "id": "apple_school_manager",
           "name": "Apple School Manager",
-          "kind": "education_device_and_content_management"
+          "kind": "education_device_and_content_management",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/education/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "schoolwork",
           "name": "Schoolwork",
-          "kind": "education_app"
+          "kind": "education_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/education/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "classroom",
           "name": "Classroom",
-          "kind": "education_app"
+          "kind": "education_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/education/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "everyone_can_code",
           "name": "Everyone Can Code",
-          "kind": "education_program"
+          "kind": "education_program",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/education/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "everyone_can_create",
           "name": "Everyone Can Create",
-          "kind": "education_program"
+          "kind": "education_program",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/education/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_teacher",
           "name": "Apple Teacher",
-          "kind": "educator_learning_program"
+          "kind": "educator_learning_program",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/education/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -678,52 +1633,102 @@
         {
           "id": "apple_business",
           "name": "Apple Business",
-          "kind": "business_platform"
+          "kind": "business_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "documented_family_in_apple_api_inventory"
         },
         {
           "id": "apple_device_enrollment_program",
           "name": "Automated Device Enrollment",
-          "kind": "device_deployment_program"
+          "kind": "device_deployment_program",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "applecare_enterprise",
           "name": "AppleCare for Enterprise",
-          "kind": "enterprise_support"
+          "kind": "enterprise_support",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_professional_services",
           "name": "Apple Professional Services",
-          "kind": "deployment_consulting"
+          "kind": "deployment_consulting",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_partner_network",
           "name": "Apple Partner Network",
-          "kind": "partner_program"
+          "kind": "partner_program",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_professional_training",
           "name": "Apple Professional Training",
-          "kind": "training_service"
+          "kind": "training_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_business_app",
           "name": "Apple Business app",
-          "kind": "business_companion_app"
+          "kind": "business_companion_app",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_business_blueprints",
           "name": "Apple Business Blueprints",
-          "kind": "device_deployment_capability"
+          "kind": "device_deployment_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_business_email_calendar_directory",
           "name": "Apple Business email, calendar and directory",
-          "kind": "business_collaboration_service"
+          "kind": "business_collaboration_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_business_brand_and_location_management",
           "name": "Apple Business brand and location management",
-          "kind": "business_presence_capability"
+          "kind": "business_presence_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/business/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     },
@@ -735,32 +1740,263 @@
         {
           "id": "applecare_plus",
           "name": "AppleCare+",
-          "kind": "extended_support_plan"
+          "kind": "extended_support_plan",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/support/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "applecare_one",
           "name": "AppleCare One",
-          "kind": "support_bundle"
+          "kind": "support_bundle",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/support/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_store_genius_bar",
           "name": "Genius Bar",
-          "kind": "technical_support_service"
+          "kind": "technical_support_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/support/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_repair",
           "name": "Apple repair services",
-          "kind": "repair_service"
+          "kind": "repair_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/support/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_trade_in",
           "name": "Apple Trade In",
-          "kind": "trade_in_program"
+          "kind": "trade_in_program",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/support/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         },
         {
           "id": "apple_financing",
           "name": "Apple financing options",
-          "kind": "financing_service"
+          "kind": "financing_service",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/support/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        }
+      ]
+    },
+    {
+      "id": "ai_and_intelligence",
+      "name": "Artificial intelligence, silicon and intelligent platform capabilities",
+      "source": "https://developer.apple.com/technologies/",
+      "items": [
+        {
+          "id": "apple_intelligence",
+          "name": "Apple Intelligence",
+          "kind": "on_device_and_private_cloud_ai_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "private_cloud_compute",
+          "name": "Private Cloud Compute",
+          "kind": "privacy_preserving_cloud_compute_architecture",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_silicon",
+          "name": "Apple silicon",
+          "kind": "custom_system_on_chip_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "neural_engine",
+          "name": "Apple Neural Engine",
+          "kind": "on_device_machine_learning_hardware",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "image_playground_capability",
+          "name": "Image Playground technology",
+          "kind": "generative_image_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "writing_tools",
+          "name": "Writing Tools",
+          "kind": "system_intelligence_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://developer.apple.com/technologies/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        }
+      ]
+    },
+    {
+      "id": "ecosystem_features_and_connectivity",
+      "name": "Cross-device ecosystem features and connectivity",
+      "source": "https://www.apple.com/in/apps/",
+      "items": [
+        {
+          "id": "continuity",
+          "name": "Continuity",
+          "kind": "cross_device_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "airdrop",
+          "name": "AirDrop",
+          "kind": "peer_to_peer_sharing_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "airplay",
+          "name": "AirPlay",
+          "kind": "wireless_media_streaming_protocol",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "handoff",
+          "name": "Handoff",
+          "kind": "cross_device_workflow_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "universal_control",
+          "name": "Universal Control",
+          "kind": "cross_device_input_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "sidecar",
+          "name": "Sidecar",
+          "kind": "cross_device_display_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "universal_clipboard",
+          "name": "Universal Clipboard",
+          "kind": "cross_device_clipboard_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "family_sharing",
+          "name": "Family Sharing",
+          "kind": "account_and_subscription_sharing_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "shareplay",
+          "name": "SharePlay",
+          "kind": "shared_media_and_activity_feature",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "siri",
+          "name": "Siri",
+          "kind": "voice_assistant_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://www.apple.com/in/apps/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        }
+      ]
+    },
+    {
+      "id": "advertising_and_business_discovery",
+      "name": "Advertising and business discovery services",
+      "source": "https://ads.apple.com/",
+      "items": [
+        {
+          "id": "apple_ads",
+          "name": "Apple Ads",
+          "kind": "advertising_platform",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://ads.apple.com/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
+        },
+        {
+          "id": "apple_maps_ads",
+          "name": "Ads on Apple Maps",
+          "kind": "local_search_advertising_capability",
+          "core_mapping": "apple_core_ecosystem",
+          "official_source_url": "https://ads.apple.com/",
+          "regional_availability": "verify_by_country_or_region",
+          "lifecycle_status": "official_family_catalogued; current lifecycle requires item-level verification",
+          "api_relationship": "no_separate_api_family_confirmed_from_this_master_catalog"
         }
       ]
     }
@@ -771,5 +2007,6 @@
     "Developer tools and services are distinct from frameworks and APIs.",
     "Consumer subscriptions and business/education services are recorded separately from developer SDKs.",
     "Availability, naming and entitlements may vary by country, operating system version and account type."
-  ]
+  ],
+  "inventory_note": "Expanded official-source family inventory. It is a broad catalogue of Apple product/service/platform/tool/feature families, not an exhaustive SKU, localized plan, app-feature, framework-symbol, API-endpoint, or entitlement enumeration. Regional availability and lifecycle must be verified per item before implementation."
 }
