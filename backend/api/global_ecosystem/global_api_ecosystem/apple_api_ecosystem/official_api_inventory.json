@@ -578,7 +578,7 @@
       "folder": "apple_apple_ads_api_ecosystem",
       "kind": "REST_API",
       "transport": "verify_in_official_documentation",
-      "official_docs": "https://ads.apple.com/",
+      "official_docs": "https://developer.apple.com/documentation/apple_ads_api",
       "status": "official_source_indexed; item-level surface and availability verification required"
     },
     {
