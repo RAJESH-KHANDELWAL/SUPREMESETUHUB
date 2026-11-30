@@ -1,34 +1,60 @@
 # GOOGLE CORE ECOSYSTEM
 
 **Parent:** GLOBAL CORE ECOSYSTEM  
+**Provider:** Google  
 **Root:** `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
+
+## Provider-to-Core hierarchy
+
+The existing package represents this hierarchy without adding another Google folder:
+
+```text
+Google
+└── What Google does
+    ├── Company and provider operations
+    │   ├── Product and service development
+    │   ├── Cloud, compute, storage and networking
+    │   ├── Search, discovery and information services
+    │   ├── Workspace, communication and productivity
+    │   ├── AI, machine learning and developer platforms
+    │   ├── Advertising, commerce and monetization
+    │   ├── Maps, geospatial and location services
+    │   ├── Android, devices and smart-home products
+    │   ├── Media, video and publishing
+    │   ├── Business, education and local services
+    │   ├── Identity, security, privacy and compliance
+    │   └── Payments, subscriptions, accessibility and other services
+    └── Google Core Ecosystem
+        ├── Provider catalog and manager
+        ├── 19 existing Core responsibility/domain packages
+        └── Existing product-specific Core packages
+```
+
+The 19 responsibility domains are the classification layer for the existing Google product inventory. They are not additional Google companies and do not duplicate product implementations. Product-specific directories remain at their current paths; domain managers discover and classify them through the canonical inventory.
 
 ## Mission
 
 Google Core is the provider-level control plane and canonical capability inventory for Google products and services. It coordinates provider identity, product registration, domain classification, capability metadata, tenant context, policy boundaries, discovery, dependency mapping and readiness.
 
-## Structure
+## Existing package structure
 
 - `manager.py`: canonical Python entry point for status, product/domain discovery, offering inventory and dependency metadata.
-- `manager.php`: thin PHP interoperability facade over the shared result contract.
-- `catalog.py`: provider identity and the curated product-family registry.
+- `manager.php`: PHP interoperability facade over the shared result contract.
+- `catalog.py`: Google provider identity, product-family registry and Core-to-API references.
 - `product_catalog.py`: registered Google runtime offerings and their routing metadata.
-- `domain_catalog.py`: cross-product domain taxonomy and coverage summary.
+- `product_ecosystem_index.json`: product inventory index with existing Core paths and API availability metadata.
+- `domain_catalog.py`: 19-domain taxonomy and coverage summary.
+- `domain_runtime.py`: shared read-only implementation used by the domain managers.
 - `contracts.py`: tenant context, secret references, readiness and result contracts.
 - `policy.py`: Core metadata and capability guardrails.
 - `module_service.py`: reusable read-only service for individual product Core packages.
 - `orchestrator.py`: product/domain discovery, health and dependency metadata.
 - `service.py`: public ecosystem status and global registry integration.
-- `google_php_core_ecosystem/GoogleCoreContract.php`: PHP 8+ result-contract validation and sanitization.
-- `google_php_core_ecosystem/GoogleCoreDomainContract.php`: PHP 8+ domain-result contract validation and sanitization.
-- `domain_runtime.py`: shared read-only implementation used by all 19 domain managers.
-- `test_google_core_domains.py`: structural and behavior tests for the 19 domain packages.
-- `google_*_core_ecosystem/`: existing product-specific Core packages (130 product package directories at the time of this update).
-- The 19 domain packages (`google_provider_governance_core_ecosystem/` through `google_specialty_services_core_ecosystem/`) group existing products by Core responsibility; they do not duplicate product implementations.
+- `google_*_core_ecosystem/`: existing product-specific and domain-level Core packages.
 
-Product packages should contain only files required by that product's real Core responsibilities. Do not generate a fixed set of empty subfolders or duplicate shared managers in every product package.
+**Physical-layout rule:** Keep the current root and existing directories. Do not create a second `google/`, `google_services/` or parallel product tree. Do not move product packages merely to make the conceptual hierarchy look nested; the domain catalog and index provide the logical grouping while preserving import paths.
 
-## Coverage domains
+## Coverage domains — what Google does
 
 1. Provider governance and product lifecycle
 2. Identity, access and administration
@@ -54,8 +80,8 @@ Product packages should contain only files required by that product's real Core 
 
 | Layer | Owns |
 |---|---|
-| Google Core | Product identity, domain classification, capability metadata, lifecycle, policy and readiness |
-| Google API Ecosystem | OAuth flows, Google SDK clients, API transport and response normalization |
+| Google Core | Provider/product identity, domain classification, capability metadata, lifecycle, policy and readiness |
+| Google API Ecosystem | Google API catalogs, OAuth flows, SDK clients, API transport and response normalization |
 | Google Storage Ecosystem | Durable records, tenant isolation, retention and backups |
 | Google Database Ecosystem | Database engines, schemas, queries, migrations and transactions |
 | Google Runtime/Engine | Jobs, retries, queues, scheduling and execution |
