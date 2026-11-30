@@ -19,7 +19,7 @@ def test_official_reference_snapshot_has_269_unique_entries():
     names=[item["official_name"].casefold() for item in data["entries"]]
     assert data["official_reference_entry_count"]==269
     assert len(names)==269 and len(set(names))==269
-    assert data["inventory_type"]=="OFFICIAL_AWS_GENERAL_REFERENCE_SERVICE_ENDPOINTS_AND_QUOTAS"
+    assert data["inventory_type"]=="AWS_GENERAL_REFERENCE_ENDPOINTS_AND_QUOTAS_SNAPSHOT"
     assert all(item["source"]=="AWS_GENERAL_REFERENCE" and item["live_connection_verified"] is False for item in data["entries"])
 
 def test_api_root_manager_matches_all_sixteen_families():
