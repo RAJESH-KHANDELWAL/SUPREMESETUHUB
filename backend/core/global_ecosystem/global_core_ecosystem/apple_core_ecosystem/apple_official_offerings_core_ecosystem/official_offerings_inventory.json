@@ -14,10 +14,11 @@
     "https://www.apple.com/education/",
     "https://www.apple.com/business/",
     "https://www.apple.com/support/",
-    "https://www.apple.com/security/"
+    "https://www.apple.com/security/",
+    "https://www.apple.com/in/newsroom/2026/03/introducing-apple-business/"
   ],
   "category_count": 12,
-  "offering_count": 131,
+  "offering_count": 132,
   "categories": [
     {
       "id": "hardware_products",
@@ -680,21 +681,6 @@
           "kind": "business_platform"
         },
         {
-          "id": "apple_business_manager",
-          "name": "Apple Business Manager",
-          "kind": "device_and_content_management"
-        },
-        {
-          "id": "apple_business_essentials",
-          "name": "Apple Business Essentials",
-          "kind": "business_device_management_service"
-        },
-        {
-          "id": "apple_business_connect",
-          "name": "Apple Business Connect",
-          "kind": "business_presence_platform"
-        },
-        {
           "id": "apple_device_enrollment_program",
           "name": "Automated Device Enrollment",
           "kind": "device_deployment_program"
@@ -718,6 +704,26 @@
           "id": "apple_professional_training",
           "name": "Apple Professional Training",
           "kind": "training_service"
+        },
+        {
+          "id": "apple_business_app",
+          "name": "Apple Business app",
+          "kind": "business_companion_app"
+        },
+        {
+          "id": "apple_business_blueprints",
+          "name": "Apple Business Blueprints",
+          "kind": "device_deployment_capability"
+        },
+        {
+          "id": "apple_business_email_calendar_directory",
+          "name": "Apple Business email, calendar and directory",
+          "kind": "business_collaboration_service"
+        },
+        {
+          "id": "apple_business_brand_and_location_management",
+          "name": "Apple Business brand and location management",
+          "kind": "business_presence_capability"
         }
       ]
     },
