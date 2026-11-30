@@ -10,8 +10,8 @@ OFFERINGS = ROOT / "official_offerings_inventory.json"
 def test_official_offerings_inventory_is_broad_and_well_classified():
     data = json.loads(OFFERINGS.read_text(encoding="utf-8"))
     assert data["provider"] == "apple"
-    assert data["category_count"] == len(data["categories"]) == 15
-    assert data["offering_count"] == sum(len(c["items"]) for c in data["categories"]) == 187
+    assert data["category_count"] == len(data["categories"]) == 16
+    assert data["offering_count"] == sum(len(c["items"]) for c in data["categories"]) == 232
     ids = [item["id"] for category in data["categories"] for item in category["items"]]
     assert len(ids) == len(set(ids))
     assert all(item["name"] and item["kind"] for c in data["categories"] for item in c["items"])
