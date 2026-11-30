@@ -1,17 +1,17 @@
-from backend.infrastructure.model.global_ecosystem.global_model_ecosystem import (
+from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.model.global_ecosystem.global_model_ecosystem import (
     MODEL_CATALOG,
     MODEL_FAMILY,
     STATUS,
     get_model_catalog,
     validate_resource_record,
 )
-from backend.infrastructure.model.global_ecosystem.global_model_ecosystem.relationships import (
+from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.model.global_ecosystem.global_model_ecosystem.relationships import (
     RELATIONSHIP_TYPES,
 )
-from backend.infrastructure.model.global_ecosystem.global_model_ecosystem.resources import (
+from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.model.global_ecosystem.global_model_ecosystem.resources import (
     RESOURCE_CATEGORIES,
 )
-from backend.infrastructure.model.global_ecosystem.global_model_ecosystem.schemas import (
+from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.model.global_ecosystem.global_model_ecosystem.schemas import (
     GlobalProviderReference,
     GlobalResourceCapacity,
     GlobalResourceIdentity,
