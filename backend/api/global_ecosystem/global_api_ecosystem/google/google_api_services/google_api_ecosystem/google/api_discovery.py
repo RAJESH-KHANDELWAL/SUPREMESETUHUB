@@ -52,8 +52,13 @@ class GoogleAPIDiscoveryService:
         return {
             "success": True,
             "source": self.DIRECTORY_URL,
+            "coverage_scope": (
+                "APIs and versions published in Google's Discovery directory; "
+                "this does not enumerate every Google product SDK, private API or non-Discovery surface."
+            ),
             "discovery_version": payload.get("discoveryVersion"),
             "api_count": len(normalized),
+            "unique_api_count": len({item["name"] for item in normalized}),
             "apis": normalized,
         }
 

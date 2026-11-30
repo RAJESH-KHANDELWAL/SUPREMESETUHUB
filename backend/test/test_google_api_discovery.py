@@ -54,3 +54,31 @@ def test_discovery_document_rejects_non_google_hosts():
         assert "GOOGLE_HTTPS_HOST" in str(exc)
     else:
         raise AssertionError("non-Google discovery URL must be rejected")
+
+
+def test_product_api_manager_returns_reviewable_candidates_not_automatic_mapping():
+    from unittest.mock import patch
+    from backend.api.global_ecosystem.global_api_ecosystem.google.google_api_services.google_api_ecosystem.google.api_runtime import (
+        GoogleAPIOfferingManager,
+    )
+
+    directory = {
+        "success": True,
+        "source": "https://discovery.googleapis.com/discovery/v1/apis",
+        "coverage_scope": "test discovery directory",
+        "api_count": 1,
+        "apis": [{
+            "id": "drive:v3", "name": "drive", "version": "v3",
+            "title": "Google Drive API", "description": "Manage Drive files",
+            "preferred": True,
+        }],
+    }
+    with patch(
+        "backend.api.global_ecosystem.global_api_ecosystem.google.google_api_services.google_api_ecosystem.google.api_runtime.GoogleAPIDiscoveryService.list_apis",
+        return_value=directory,
+    ):
+        result = GoogleAPIOfferingManager("drive").discover_api_candidates()
+    assert result["candidate_count"] == 1
+    assert result["candidates"][0]["id"] == "drive:v3"
+    assert result["automatic_mapping"] is False
+    assert result["review_required"] is True

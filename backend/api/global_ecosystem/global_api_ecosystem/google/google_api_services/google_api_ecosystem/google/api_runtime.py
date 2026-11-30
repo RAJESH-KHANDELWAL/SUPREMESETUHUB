@@ -5,6 +5,7 @@ from importlib import import_module
 from typing import Any
 
 from backend.global_ecosystem.google_ecosystem.runtime.service import GoogleEcosystemService
+from .api_discovery import GoogleAPIDiscoveryService
 
 
 API_FAMILY_BY_PRODUCT_ID = {
@@ -64,6 +65,37 @@ class GoogleAPIOfferingManager:
             return False, module_name
         return callable(getattr(module, "APIService", None)), module_name
 
+    def discover_api_candidates(self, *, preferred: bool = False) -> dict[str, Any]:
+        """Query Google's public Discovery directory and return reviewable API candidates."""
+        record = self.offering()
+        directory = GoogleAPIDiscoveryService().list_apis(preferred=preferred)
+        query_text = str(record.get("api") or record.get("name") or self.offering_id).lower()
+        ignored = {"google", "api", "apis", "service", "services", "platform", "cloud", "the", "for"}
+        query_tokens = {
+            token for token in __import__("re").findall(r"[a-z0-9]+", query_text)
+            if len(token) > 2 and token not in ignored
+        }
+        candidates = []
+        for api in directory["apis"]:
+            haystack = " ".join(str(api.get(field) or "") for field in ("name", "title", "description")).lower()
+            haystack_tokens = set(__import__("re").findall(r"[a-z0-9]+", haystack))
+            overlap = query_tokens.intersection(haystack_tokens)
+            score = (len(overlap) / len(query_tokens)) if query_tokens else 0.0
+            if score >= 0.5:
+                candidates.append({**api, "match_score": round(score, 3), "match_status": "CANDIDATE_REQUIRES_REVIEW"})
+        candidates.sort(key=lambda item: (item["match_score"], item.get("preferred", False)), reverse=True)
+        return {
+            "success": True,
+            "offering_id": self.offering_id,
+            "source": directory["source"],
+            "coverage_scope": directory["coverage_scope"],
+            "directory_api_version_count": directory["api_count"],
+            "candidate_count": len(candidates),
+            "candidates": candidates[:25],
+            "automatic_mapping": False,
+            "review_required": True,
+        }
+
     def status(self) -> dict[str, Any]:
         record = self.offering()
         api_name = record.get("api")
@@ -110,8 +142,9 @@ class GoogleAPIOfferingManager:
             "adapter_status": adapter_status,
             "endpoint_inventory": [],
             "endpoint_inventory_status": (
-                "NOT_ENUMERATED_USE_OFFICIAL_API_DISCOVERY"
-                if api_name else "NOT_APPLICABLE"
+                "NOT_ENUMERATED_USE_OFFICIAL_API_DISCOVERY" if api_name
+                else "PENDING_DISCOVERY" if "REVIEW_REQUIRED" in availability
+                else "NOT_APPLICABLE"
             ),
             "discovery_directory_url": "https://discovery.googleapis.com/discovery/v1/apis",
             "api_calls_performed": 0,

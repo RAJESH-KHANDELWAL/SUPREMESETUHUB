@@ -1,34 +1,34 @@
 # GOOGLE CORE ECOSYSTEM — IMPLEMENTATION STATUS
 
-## Repository state
+## Repository state (feature branch)
 
-- Root: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
-- Branch: `main`
-- Domain taxonomy: 19 registered domains in `domain_catalog.py`.
-- Direct child directories: 162 `google_*_core_ecosystem/` folders are present in the current repository tree.
-- Domain packages: 19 registered domain-level packages are implemented as classification/discovery facades over the canonical runtime offering inventory.
-- Other product/service/shared packages: 143 direct child directories remain after separating the 19 domain facades. This directory count is not the same metric as the 129 canonical runtime offerings.
-- Primary product-family packages: 23 Google Core service packages map one-to-one to the 23 registered Google API family packages.
-- Shared domain runtime: `domain_runtime.py`.
-- Python tests: `test_google_core_domains.py` added; execution is still required in the repository environment.
-- PHP interoperability: `manager.php`, `google_php_core_ecosystem/GoogleCoreContract.php`, and `google_php_core_ecosystem/GoogleCoreDomainContract.php` provide metadata contract handling only.
+- Canonical Google offering registry: **332 offerings**.
+- Official catalogue inputs cross-checked into the registry:
+  - Google Products and Services: 54 additional first-party product/service entries.
+  - Google Cloud products at a glance: 149 additional first-party Cloud entries.
+  - Existing 129 registry entries retained.
+- Direct Core root directories: **365** (332 offering packages + 19 domain packages + 14 shared packages).
+- Domain taxonomy: 19 registered domains.
+- Product-specific Core packages: 332; existing packages retained, 203 new source-catalogue-backed packages added.
+- Nested per-offering Core package path:
+  `google/<offering>/core_ecosystem/`
+- Each of the 332 nested Core packages has `__init__.py`, `manager.py`, and `manager.php`.
+- The 203 new Core package facades have `service.py`, `ecosystem_config.py`, and `ecosystem_manifest.json`.
+- The Core manager reads the canonical runtime registry and reports missing what/when/where/how/why detail fields rather than inventing them.
+- No live Google account connection, OAuth consent, or product operation is claimed as verified.
 
-## Domain package layout
+## API boundary and status
 
-Each of the 19 domain directories contains:
-- `__init__.py`: stable package exports.
-- `manager.py`: domain-specific manager backed by the shared domain runtime.
-- `README.md`: purpose, boundaries and package ownership.
-
-## Scope and limitations
-
-- Domain managers filter the canonical offering inventory by `core_domain_id`.
-- Product-specific logic remains in existing product Core packages.
-- OAuth, Google API calls, token storage, database writes, queues, billing and UI are not implemented in this Core domain layer.
-- Domain membership does not prove API availability, user authorization, entitlement or live connection.
-- No live Google connection is verified by this implementation.
+- API product-offering managers: 332 nested packages under `google/<offering>/api_ecosystem/`.
+- Each nested API package has `manager.py` and `manager.php`.
+- Direct API family packages: 23 compatibility packages; 22 canonical families plus the Contacts-to-People compatibility alias.
+- API availability is not inferred from folder presence. Products with no declared API but pending directory checks are marked `API_DISCOVERY_REVIEW_REQUIRED`.
+- The official Google API Discovery client reads all versions published in the Discovery directory (`preferred=false` by default); this directory is not claimed to include every SDK, private API, or non-Discovery surface.
+- API candidate matching is advisory only; no automatic mapping or endpoint call is claimed.
 
 ## Validation
 
-- Git tree and file creation can be verified from the committed repository tree.
-- Python and PHP runtime tests have not been executed in this environment. Do not treat the test suite as passed until CI or a local run reports success.
+- The 129-offering manager contract suite passed on an earlier feature-branch commit.
+- The 332-offering expansion and latest API alias changes still require a fresh CI run.
+- PHP syntax validation for all newly generated managers is pending the latest CI result.
+- No merge to `main` has been performed.
