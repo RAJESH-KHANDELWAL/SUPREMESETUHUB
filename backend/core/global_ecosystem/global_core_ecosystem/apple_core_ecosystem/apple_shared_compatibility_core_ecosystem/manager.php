@@ -1,18 +1,10 @@
 <?php
-declare(strict_types=1);
-
-/** Metadata manager for Apple's shared compatibility core component; no live service connection. */
-final class AppleSharedCompatibilityCoreManager
-{
-    public static function status(): array
-    {
-        return [
-            'success' => true,
-            'name' => 'APPLE SHARED COMPATIBILITY CORE ECOSYSTEM',
-            'ecosystem_id' => 'APPLE-SHARED-COMPATIBILITY-CORE-ECOSYSTEM',
-            'status' => 'CATALOG_ONLY',
-            'component_type' => 'SHARED_CORE_COMPONENT',
-            'live_connection_verified' => false,
-        ];
-    }
+/** Shared Apple Core inventory-backed manager. */
+final class AppleCoreOfferingManager {
+ public function status(): array {
+  $id=basename(__DIR__);$id=substr($id,6,-15); // strip apple_ and _core_ecosystem
+  $data=json_decode((string)file_get_contents(dirname(__DIR__).'/official_offerings_inventory.json'),true,512,JSON_THROW_ON_ERROR);
+  foreach(($data['categories']??[]) as $cat)foreach(($cat['items']??[]) as $item)if(($item['id']??null)===$id)return ['success'=>true,'provider'=>'Apple','id'=>$id,'name'=>$item['name']??null,'kind'=>$item['kind']??null,'official_source_url'=>$item['official_source_url']??null,'regional_availability'=>$item['regional_availability']??null,'lifecycle_status'=>$item['lifecycle_status']??null,'api_relationship'=>$item['api_relationship']??null,'catalog_only'=>true,'live_connection_verified'=>false,'api_calls_performed'=>0];
+  throw new RuntimeException('Apple Core inventory ID not found: '.$id);
+ }
 }
