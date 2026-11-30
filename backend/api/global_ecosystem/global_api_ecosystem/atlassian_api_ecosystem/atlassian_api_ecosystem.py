@@ -7,8 +7,7 @@ PROVIDER_API_ECOSYSTEM = {
     "vendor": "Atlassian",
     "families": ["BUSINESS", "DEVELOPER", "TOOLS", "PLATFORM", "ADMINISTRATION", "OPERATIONS"],
     "products": [
-        "Jira Cloud Platform",
-        "Jira Software Cloud",
+        "Jira Cloud Platform and Jira Software Cloud",
         "Confluence Cloud",
         "Jira Service Management",
         "Bitbucket Cloud",
