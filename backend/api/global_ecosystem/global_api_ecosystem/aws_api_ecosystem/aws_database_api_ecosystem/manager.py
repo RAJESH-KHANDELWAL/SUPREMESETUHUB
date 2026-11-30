@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing import Any
 
 class AwsDatabaseApiManager:
-    FAMILY_ID = "database"
+    FAMILY_ID = "rds_dynamodb"
     PACKAGE = "aws_database_api_ecosystem"
     PROVIDER = "aws"
 
