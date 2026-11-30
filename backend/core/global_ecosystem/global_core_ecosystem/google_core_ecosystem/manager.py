@@ -38,7 +38,7 @@ class GoogleCoreManager:
         return self._orchestrator.get_product(ecosystem_id)
 
     def provider_work_map(self) -> dict[str, Any]:
-        \"\"\"Return Google -> what Google does -> existing Core domain packages.\"\"\"
+        """Return Google -> what Google does -> existing Core domain packages."""
         return google_provider_work_map()
 
     def list_domains(self) -> dict[str, Any]:
