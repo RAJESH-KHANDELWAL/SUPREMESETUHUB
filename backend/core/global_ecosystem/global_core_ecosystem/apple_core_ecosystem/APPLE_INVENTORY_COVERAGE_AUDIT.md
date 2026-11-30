@@ -83,3 +83,12 @@ Sample Core managers for iPhone and Mac were identical generic inventory lookup 
 3. Generate/check folder mappings; preserve existing valid packages; add missing directories and offering-specific manager metadata.
 4. Ensure each leaf has `manager.py` and `manager.php`; test mapping, source metadata, duplicates, missing files and behavior.
 5. Review CI and test results; only then propose merge.
+
+
+## Latest expansion (2026-11-30)
+
+- Core inventory: 16 categories / 232 offering/domain records (45 added from Apple's official Developer Technologies and Technology Overviews indexes).
+- API inventory: 89 API/framework/SDK/tool/service integration records (46 added from official Apple technology indexes; types intentionally distinguish REST, frameworks, protocols, tools, and formats).
+- New Core direct family managers: 45 offering/domain families, with both Python and PHP manager files. Inventory-backed shared manager implementation is used; per-offering metadata comes from inventory.
+- New API direct family managers: 46 families, with both Python and PHP manager files. Inventory-backed shared manager implementation is used; live API calls are not implemented.
+- Current baseline still requires deeper item-by-item official evidence, exact lifecycle/availability, API documentation completeness, endpoint/symbol enumeration where applicable, and duplicate/alias review.
