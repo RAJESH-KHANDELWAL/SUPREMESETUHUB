@@ -21,6 +21,6 @@ def list_atlassian_domain_inventory()->list[dict[str,Any]]:
  return results
 def atlassian_domain_summary()->dict[str,Any]:
  offerings=list_atlassian_offerings(); inventory=list_atlassian_domain_inventory()
- domains=[{**definition,"offering_count":len({item["id"] for item in inventory if item["core_domain_id"]==domain_id})} for domain_id,definition in DOMAIN_DEFINITIONS.items()]
+ domains=[{"domain_id":domain_id,**definition,"offering_count":len({item["id"] for item in inventory if item["core_domain_id"]==domain_id})} for domain_id,definition in DOMAIN_DEFINITIONS.items()]
  return {"success":True,"domain_count":len(domains),"offering_count":len(offerings),"live_connections_verified":0,"domains":domains}
 __all__=["DOMAIN_DEFINITIONS","DOMAINS","DOMAIN_FAMILY_MAP","list_atlassian_domain_inventory","atlassian_domain_summary"]
