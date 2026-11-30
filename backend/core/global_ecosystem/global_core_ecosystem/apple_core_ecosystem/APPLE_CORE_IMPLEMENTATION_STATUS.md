@@ -13,8 +13,8 @@
 
 ## API inventory and technical classification
 
-- The separate Apple API inventory currently contains **36 documented API, SDK, framework and protocol families**.
-- It is not a list of 36 REST APIs. The current classifications distinguish REST APIs, OAuth integrations, APNs HTTP/2 provider API, device-management protocol, JavaScript API, native client frameworks, CloudKit framework/web services, and Apple Pay integration surfaces.
+- The separate Apple API inventory currently contains **43 documented API, SDK, framework and protocol families**.
+- It is not a list of 36 REST APIs. The current classifications distinguish REST APIs, OAuth integrations, APNs HTTP/2 provider API, device-management protocol, JavaScript API, native client frameworks, bulk catalogue feed, CloudKit framework/web services, and Apple Pay integration surfaces. Seven recently added documented families cover Apple Music API, MusicKit, Apple Music Feed, ShazamKit, Sound Analysis, Foundation Models, and App Intents.
 - Core records describe Apple offerings and capabilities; API records describe documented integration surfaces. An offering may map to one or more API families, or to none.
 - A catalog entry does not imply credentials, entitlement, merchant approval, device enrollment, API access, regional availability, or live connectivity.
 
