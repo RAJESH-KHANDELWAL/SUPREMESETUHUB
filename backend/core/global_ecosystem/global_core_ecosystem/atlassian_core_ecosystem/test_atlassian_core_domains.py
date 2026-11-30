@@ -26,8 +26,8 @@ def test_inventory_counts_match_summary():
 def test_canonical_manager_contract():
  from .manager import get_manager
  manager=get_manager()
- assert manager.status()["success"] and manager.health()["product_family_count"]==5
- assert manager.list_products()["count"]==5 and manager.list_offerings()["count"]==5 and manager.list_domains()["domain_count"]==8
+ assert manager.status()["success"] and manager.health()["product_family_count"]==27
+ assert manager.list_products()["count"]==27 and manager.list_offerings()["count"]==27 and manager.list_domains()["domain_count"]==8
 def test_package_directory_names_follow_provider_standard():
  root=Path(__file__).parent
  pattern=re.compile(r"^atlassian_(?:shared_[a-z0-9_]+|[a-z0-9_]+)_core_ecosystem$")

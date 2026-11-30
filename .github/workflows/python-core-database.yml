@@ -125,7 +125,7 @@ jobs:
           PYTHONPATH: .
         run: python -m unittest backend.core.global_ecosystem.global_core_ecosystem.apple_core_ecosystem.tests.test_catalog -v
 
-      - name: Run Atlassian Core catalog and five product-family tests
+      - name: Run Atlassian Core catalog and 27 product-family inventory tests
         env:
           PYTHONPATH: .
         run: |
@@ -136,6 +136,7 @@ jobs:
             backend.core.global_ecosystem.global_core_ecosystem.atlassian_core_ecosystem.atlassian_confluence_core_ecosystem.tests.test_manifest \
             backend.core.global_ecosystem.global_core_ecosystem.atlassian_core_ecosystem.atlassian_jira_core_ecosystem.tests.test_manifest \
             backend.core.global_ecosystem.global_core_ecosystem.atlassian_core_ecosystem.atlassian_jira_service_management_core_ecosystem.tests.test_manifest -v
+          python -m pytest -q backend.test.test_atlassian_official_inventory
 
       - name: Run AWS Core catalog and sixteen service-family tests
         env:
