@@ -1,6 +1,7 @@
 """Tests for the broad Apple official offerings inventory."""
 import json
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 OFFERINGS = ROOT / "apple_official_offerings_core_ecosystem" / "official_offerings_inventory.json"
@@ -15,7 +16,8 @@ def test_official_offerings_inventory_is_broad_and_well_classified():
     ids = [item["id"] for category in data["categories"] for item in category["items"]]
     assert len(ids) == len(set(ids))
     assert all(item["name"] and item["kind"] for c in data["categories"] for item in c["items"])
-    assert all(url.startswith("https://www.apple.com/") or url.startswith("https://developer.apple.com/") for url in data["sources"])
+    official_apple_hosts = {"www.apple.com", "apple.com", "developer.apple.com", "business.apple.com", "ads.apple.com", "support.apple.com"}
+    assert all(urlparse(url).scheme == "https" and urlparse(url).hostname in official_apple_hosts for url in data["sources"])
 
 def test_hardware_platforms_services_and_business_are_separate_domains():
     data = json.loads(OFFERINGS.read_text(encoding="utf-8"))
