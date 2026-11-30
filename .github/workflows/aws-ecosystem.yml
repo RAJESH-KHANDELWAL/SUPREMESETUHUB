@@ -1,0 +1,54 @@
+name: AWS Ecosystem Inventory and Manager Parity
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/**"
+      - "backend/test/test_aws_official_inventory_parity.py"
+      - ".github/workflows/aws-ecosystem.yml"
+  push:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/**"
+      - "backend/test/test_aws_official_inventory_parity.py"
+      - ".github/workflows/aws-ecosystem.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inventory-and-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt pytest
+      - name: Run AWS inventory and manager parity tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest -q backend/test/test_aws_official_inventory_parity.py \\
+            backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/tests/test_catalog.py \\
+            backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/test_google_core_alignment.py
+
+  php-manager-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
+      - name: Lint all AWS Core and API managers
+        run: |
+          find backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem \\
+               backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem \\
+               -type f -name 'manager.php' -print0 | xargs -0 -r -n1 php -l
