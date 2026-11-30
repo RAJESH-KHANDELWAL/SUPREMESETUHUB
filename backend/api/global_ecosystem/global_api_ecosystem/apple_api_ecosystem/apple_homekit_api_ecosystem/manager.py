@@ -1,4 +1,4 @@
-"""Catalog manager for a documented Apple SDK/API family."""
+"""Catalog manager for HomeKit."""
 from __future__ import annotations
 
 class AppleSDKFamilyManager:
@@ -6,7 +6,7 @@ class AppleSDKFamilyManager:
     STATUS = "DOCUMENTATION_CATALOG_ONLY"
     ECOSYSTEM_ID = "homekit"
     DISPLAY_NAME = "HomeKit"
-    OFFICIAL_DOCS = "https://developer.apple.com/documentation/homekit"}"
+    OFFICIAL_DOCS = "https://developer.apple.com/documentation/homekit"
 
     def status(self) -> dict[str, object]:
         return {"success": True, "ecosystem_id": self.ECOSYSTEM_ID,
