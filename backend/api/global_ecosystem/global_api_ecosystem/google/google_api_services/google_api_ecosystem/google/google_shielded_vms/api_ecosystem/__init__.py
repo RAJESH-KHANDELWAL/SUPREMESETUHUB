@@ -1,0 +1,4 @@
+"""Google API ecosystem package for google_shielded_vms."""
+from .manager import get_manager
+
+__all__ = ["get_manager"]
