@@ -13,9 +13,9 @@ class AppleOfficialOfferingsInventoryTests(unittest.TestCase):
         self.inventory = self.manager.provider_work_map()
 
     def test_declared_counts_match_catalogue(self):
-        self.assertEqual(self.inventory["category_count"], 15)
-        self.assertEqual(self.inventory["offering_count"], 187)
-        self.assertEqual(sum(x["offering_count"] for x in self.inventory["categories"]), 187)
+        self.assertEqual(self.inventory["category_count"], 16)
+        self.assertEqual(self.inventory["offering_count"], 232)
+        self.assertEqual(sum(x["offering_count"] for x in self.inventory["categories"]), 232)
 
     def test_category_and_offering_ids_are_unique(self):
         categories = self.manager.list_official_categories()
