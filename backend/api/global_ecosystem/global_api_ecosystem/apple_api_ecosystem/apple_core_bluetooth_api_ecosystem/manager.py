@@ -1,4 +1,4 @@
-"""Catalog manager for a documented Apple SDK/API family."""
+"""Catalog manager for Core Bluetooth."""
 from __future__ import annotations
 
 class AppleSDKFamilyManager:
@@ -6,7 +6,7 @@ class AppleSDKFamilyManager:
     STATUS = "DOCUMENTATION_CATALOG_ONLY"
     ECOSYSTEM_ID = "core_bluetooth"
     DISPLAY_NAME = "Core Bluetooth"
-    OFFICIAL_DOCS = "https://developer.apple.com/documentation/corebluetooth"}"
+    OFFICIAL_DOCS = "https://developer.apple.com/documentation/corebluetooth"
 
     def status(self) -> dict[str, object]:
         return {"success": True, "ecosystem_id": self.ECOSYSTEM_ID,
