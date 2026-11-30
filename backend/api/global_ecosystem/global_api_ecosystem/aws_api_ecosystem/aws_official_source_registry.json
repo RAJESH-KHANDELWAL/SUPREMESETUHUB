@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "aws",
+  "generated_at": "2026-11-30",
+  "sources": [
+    {
+      "id": "products",
+      "title": "AWS Products",
+      "url": "https://aws.amazon.com/products/",
+      "scope": "Commercial product and service directory",
+      "ingestion_status": "REGISTERED_NOT_INGESTED"
+    },
+    {
+      "id": "documentation",
+      "title": "AWS Documentation Overview",
+      "url": "https://aws.amazon.com/documentation-overview/",
+      "scope": "Documented services by category",
+      "ingestion_status": "REGISTERED_NOT_INGESTED"
+    },
+    {
+      "id": "general_reference",
+      "title": "AWS General Reference",
+      "url": "https://docs.aws.amazon.com/general/latest/gr/aws-service-information.html",
+      "scope": "Service endpoints and quotas",
+      "ingestion_status": "SNAPSHOT_PRESENT"
+    },
+    {
+      "id": "service_authorization",
+      "title": "AWS Service Authorization Reference",
+      "url": "https://docs.aws.amazon.com/service-authorization/latest/reference/service-reference.html",
+      "data_url": "https://servicereference.us-east-1.amazonaws.com/v1/service-list.json",
+      "scope": "IAM actions, resource types, condition keys, SDK mappings",
+      "ingestion_status": "REGISTERED_NOT_INGESTED"
+    },
+    {
+      "id": "cloudformation_types",
+      "title": "AWS CloudFormation resource types",
+      "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-template-resource-type-ref.html",
+      "scope": "Resource types and properties",
+      "ingestion_status": "REGISTERED_NOT_INGESTED"
+    },
+    {
+      "id": "cloudformation_spec",
+      "title": "AWS CloudFormation resource specification",
+      "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/cfn-resource-specification.html",
+      "scope": "Machine-readable regional resource specifications",
+      "ingestion_status": "REGISTERED_NOT_INGESTED"
+    }
+  ],
+  "caveats": [
+    "General Reference entry count is not the count of distinct commercial AWS products.",
+    "The source families are separate datasets and must be reconciled by canonical service identifiers.",
+    "Generated manager files are metadata-only; they do not implement or claim live API connectivity."
+  ]
+}

@@ -1,0 +1,5 @@
+<?php
+/** Metadata-only Core registry entry for CodeGuru Profiler. */
+final class AwsCoreServiceManager {
+    public function status(): array { return ['provider'=>'aws','name'=>"CodeGuru Profiler",'slug'=>"codeguru_profiler",'inventory_class'=>'GENERAL_REFERENCE_ENTRY','api_available'=>null,'live_connection_verified'=>false,'network_requests_enabled'=>false]; }
+}
