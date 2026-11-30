@@ -8,6 +8,7 @@
 - **15 categories and 187 offering-family records** are currently registered in the Core master catalogue.
 - Coverage spans hardware, operating systems, developer tools, programming languages/frameworks, consumer services, commerce/payments, identity/security/privacy, apps and creative software, health/home/automotive, education, business/enterprise, support/repair, AI and silicon, cross-device capabilities, and advertising/business discovery.
 - Each record has a stable ID, offering type, official-source URL, Core mapping, regional-availability verification flag, lifecycle-verification status, and an API relationship classification.
+- Every one of the 187 offering records now has a corresponding Core child package with both `manager.py` and `manager.php`; each package resolves its metadata from the canonical JSON inventory.
 - This is a **family-level catalogue**, not an exhaustive enumeration of every hardware SKU, regional plan, Apple app feature, framework symbol, API endpoint, entitlement, third-party app, or private API.
 - Official Apple Apps and Store pages are dynamic. The catalogue must be reviewed periodically as products, apps, names, bundles and regional availability change.
 

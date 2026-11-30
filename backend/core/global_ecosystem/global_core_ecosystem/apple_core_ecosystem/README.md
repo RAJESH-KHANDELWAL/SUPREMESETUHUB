@@ -11,7 +11,7 @@ Apple Core is a read-only provider control plane for Apple provider identity, pr
 - `manager.php`: PHP interoperability contract facade; sanitizes sensitive fields and validates response shape.
 - `catalog.py`: provider identity and 8 registered product families.
 - `product_catalog.py`: eight integration-focused product-family registrations; these are not the complete Apple offering catalogue.
-- `apple_official_offerings_core_ecosystem/`: canonical 15-category, 187-record official offering-family catalogue, including hardware, operating systems, apps, services, business, education, AI, cross-device features and support. Its Python and PHP managers provide category/offering lookup.
+- `apple_official_offerings_core_ecosystem/`: canonical 15-category, 187-record official offering-family catalogue. Each offering has its own `apple_<offering>_core_ecosystem/` package with both `manager.py` and `manager.php`; shared inventory managers provide category/offering lookup.
 - `domain_catalog.py`: six responsibility domains and product routing.
 - `contracts.py`: tenant context, secret references, readiness and result contracts.
 - `policy.py`: metadata-only capability guardrails.
