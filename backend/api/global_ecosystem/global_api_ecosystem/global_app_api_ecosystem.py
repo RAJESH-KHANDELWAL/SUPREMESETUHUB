@@ -1,8 +1,16 @@
-"""Name-matching module for the global_app_api_ecosystem package."""
+"""Compatibility facade for the GLOBAL APP API ECOSYSTEM package."""
+
+from pathlib import Path
+
+__path__ = [str(Path(__file__).with_suffix(""))]
+
+from .global_app_api_ecosystem.routes import router
 
 ECOSYSTEM_NAME = "global_app_api_ecosystem"
 
 
 def get_ecosystem_info() -> dict[str, str]:
-    """Return basic metadata for this ecosystem package."""
-    return {"name": ECOSYSTEM_NAME, "status": "scaffold"}
+    return {"name": ECOSYSTEM_NAME, "status": "router_available"}
+
+
+__all__ = ["router", "ECOSYSTEM_NAME", "get_ecosystem_info"]
