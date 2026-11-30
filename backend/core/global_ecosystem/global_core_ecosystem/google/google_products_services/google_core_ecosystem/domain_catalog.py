@@ -200,7 +200,7 @@ def google_provider_work_map() -> dict[str, Any]:
             "core_package": package_name,
             "core_path": (
                 "backend/core/global_ecosystem/global_core_ecosystem/"
-                "google_core_ecosystem/" + package_name
+                "google/google_products_services/google_core_ecosystem/" + package_name
             ),
         })
     return {
@@ -210,7 +210,7 @@ def google_provider_work_map() -> dict[str, Any]:
         "core_ecosystem": "GOOGLE CORE ECOSYSTEM",
         "core_path": (
             "backend/core/global_ecosystem/global_core_ecosystem/"
-            "google_core_ecosystem"
+            "google/google_products_services/google_core_ecosystem"
         ),
         "work_area_count": len(domains),
         "work_areas": domains,
