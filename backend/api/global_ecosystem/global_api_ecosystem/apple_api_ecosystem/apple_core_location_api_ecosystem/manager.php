@@ -1,18 +1,10 @@
 <?php
-/** Catalog manager for a documented Apple SDK/API family. */
-final class AppleSDKFamilyManager
-{
-    public const NAME = 'APPLE SDK API FAMILY';
-    public const STATUS = 'DOCUMENTATION_CATALOG_ONLY';
-    public const ECOSYSTEM_ID = 'core_location';
-    public const DISPLAY_NAME = 'Core Location';
-    public const OFFICIAL_DOCS = 'https://developer.apple.com/documentation/corelocation';
-
-    public function status(): array
-    {
-        return ['success' => true, 'ecosystem_id' => self::ECOSYSTEM_ID,
-            'name' => self::DISPLAY_NAME, 'status' => self::STATUS,
-            'official_docs' => self::OFFICIAL_DOCS,
-            'live_connection_verified' => false, 'api_calls_performed' => 0];
-    }
+/** Shared Apple API inventory-backed manager. */
+final class AppleAPIFamilyManager {
+ public function status(): array {
+  $id=basename(__DIR__);$id=substr($id,6,-14); // strip apple_ and _api_ecosystem
+  $data=json_decode((string)file_get_contents(dirname(__DIR__).'/official_api_inventory.json'),true,512,JSON_THROW_ON_ERROR);
+  foreach(($data['entries']??[]) as $item)if(($item['id']??null)===$id)return ['success'=>true,'provider'=>'Apple','id'=>$id,'name'=>$item['name']??null,'kind'=>$item['kind']??null,'official_docs'=>$item['official_docs']??null,'transport'=>$item['transport']??null,'status'=>$item['status']??null,'catalog_only'=>true,'live_connection_verified'=>false,'api_calls_performed'=>0];
+  throw new RuntimeException('Apple API inventory ID not found: '.$id);
+ }
 }

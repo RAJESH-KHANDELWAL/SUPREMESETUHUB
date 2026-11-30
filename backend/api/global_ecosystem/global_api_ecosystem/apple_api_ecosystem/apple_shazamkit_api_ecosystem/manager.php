@@ -1,40 +1,10 @@
 <?php
-/** Generic catalogue-only manager for a documented Apple API/SDK family. */
-final class AppleSDKFamilyManager
-{
-    public const NAME = 'APPLE API / SDK FAMILY';
-    public const STATUS = 'DOCUMENTATION_CATALOG_ONLY';
-
-    private function entry(): array
-    {
-        $folder = basename(__DIR__);
-        $path = dirname(__DIR__) . '/official_api_inventory.json';
-        $contents = file_get_contents($path);
-        if ($contents === false) {
-            throw new RuntimeException('Unable to read Apple API inventory.');
-        }
-        $data = json_decode($contents, true, 512, JSON_THROW_ON_ERROR);
-        foreach ($data['entries'] as $entry) {
-            if ($entry['folder'] === $folder) {
-                return $entry;
-            }
-        }
-        throw new RuntimeException('Apple API family is missing from the canonical inventory.');
-    }
-
-    public function status(): array
-    {
-        $entry = $this->entry();
-        return [
-            'success' => true,
-            'ecosystem_id' => $entry['id'],
-            'name' => $entry['name'],
-            'family_kind' => $entry['kind'],
-            'transport' => $entry['transport'],
-            'status' => self::STATUS,
-            'official_docs' => $entry['official_docs'],
-            'live_connection_verified' => false,
-            'api_calls_performed' => 0,
-        ];
-    }
+/** Shared Apple API inventory-backed manager. */
+final class AppleAPIFamilyManager {
+ public function status(): array {
+  $id=basename(__DIR__);$id=substr($id,6,-14); // strip apple_ and _api_ecosystem
+  $data=json_decode((string)file_get_contents(dirname(__DIR__).'/official_api_inventory.json'),true,512,JSON_THROW_ON_ERROR);
+  foreach(($data['entries']??[]) as $item)if(($item['id']??null)===$id)return ['success'=>true,'provider'=>'Apple','id'=>$id,'name'=>$item['name']??null,'kind'=>$item['kind']??null,'official_docs'=>$item['official_docs']??null,'transport'=>$item['transport']??null,'status'=>$item['status']??null,'catalog_only'=>true,'live_connection_verified'=>false,'api_calls_performed'=>0];
+  throw new RuntimeException('Apple API inventory ID not found: '.$id);
+ }
 }
