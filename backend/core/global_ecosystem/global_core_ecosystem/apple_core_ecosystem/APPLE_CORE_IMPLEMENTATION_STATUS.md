@@ -1,23 +1,25 @@
 # Apple Core Implementation Status
 
 **Last source review:** 2026-11-30  
-**Canonical offering inventory:** `apple_official_offerings_core_ecosystem/official_offerings_inventory.json`
+**Canonical offering inventory:** `official_offerings_inventory.json`
 
 ## Official offerings master catalogue
 
-- **15 categories and 187 offering-family records** are currently registered in the Core master catalogue.
-- Coverage spans hardware, operating systems, developer tools, programming languages/frameworks, consumer services, commerce/payments, identity/security/privacy, apps and creative software, health/home/automotive, education, business/enterprise, support/repair, AI and silicon, cross-device capabilities, and advertising/business discovery.
-- Each record has a stable ID, offering type, official-source URL, Core mapping, regional-availability verification flag, lifecycle-verification status, and an API relationship classification.
-- Every one of the 187 offering records now has a corresponding Core child package with both `manager.py` and `manager.php`; each package resolves its metadata from the canonical JSON inventory.
+- **15 categories and 187 offering-family records** are registered in the Core master catalogue.
+- All 187 family packages are direct children of `apple_core_ecosystem/`, following the Google-style provider pattern: `apple_<offering>_core_ecosystem/`.
+- 183 family directories were promoted from the previous nested catalogue directory. Four existing direct Core packages (App Store Connect, Apple Pay, Sign in with Apple and StoreKit) are reused to avoid duplicate folder identities.
+- Every one of the 187 offering records resolves to a direct Core package with both `manager.py` and `manager.php`.
+- The provider-level Python and PHP managers expose category/offering lookup and the Apple → offerings → Core package work map.
 - This is a **family-level catalogue**, not an exhaustive enumeration of every hardware SKU, regional plan, Apple app feature, framework symbol, API endpoint, entitlement, third-party app, or private API.
-- Official Apple Apps and Store pages are dynamic. The catalogue must be reviewed periodically as products, apps, names, bundles and regional availability change.
+- Country availability, launch/retirement dates, pricing, features and API relationships remain explicitly verification-scoped; catalog presence does not imply universal availability.
 
 ## API inventory and technical classification
 
-- The separate Apple API inventory currently contains **43 documented API, SDK, framework and protocol families**.
-- It is not a list of 36 REST APIs. The current classifications distinguish REST APIs, OAuth integrations, APNs HTTP/2 provider API, device-management protocol, JavaScript API, native client frameworks, bulk catalogue feed, CloudKit framework/web services, and Apple Pay integration surfaces. Seven recently added documented families cover Apple Music API, MusicKit, Apple Music Feed, ShazamKit, Sound Analysis, Foundation Models, and App Intents.
+- The separate Apple API inventory contains **43 documented API, SDK, framework and protocol families**.
+- All 43 API-family directories are direct children of `apple_api_ecosystem/`, named `apple_<family>_api_ecosystem/`, and have both `manager.py` and `manager.php`.
+- Classifications distinguish REST APIs, OAuth integrations, APNs HTTP/2 provider API, device-management protocol, JavaScript API, native client frameworks, bulk catalogue feeds, CloudKit framework/web services and Apple Pay integration surfaces.
 - Core records describe Apple offerings and capabilities; API records describe documented integration surfaces. An offering may map to one or more API families, or to none.
-- A catalog entry does not imply credentials, entitlement, merchant approval, device enrollment, API access, regional availability, or live connectivity.
+- A catalogue entry does not imply credentials, entitlement, merchant approval, device enrollment, API access, regional availability or live connectivity.
 
 ## Current platform lifecycle notes
 
@@ -40,7 +42,8 @@
 
 ## Validation boundaries
 
-- Python and PHP inventory managers read the same JSON catalogue and expose category/offering lookup.
+- Python and PHP managers read the same canonical JSON catalogue.
+- Structural tests assert 187 Core offering records have direct Python/PHP managers and 43 API families have direct Python/PHP managers.
 - Manager status verifies internal inventory counts only. It deliberately reports `live_connection_verified: false` and `api_calls_performed: 0`.
-- Official-source presence is not proof that every detail has been independently revalidated. Item-level feature descriptions, launch/retirement dates, pricing, country availability, and API linkage remain explicit audit work.
+- Official-source presence is not proof that every detail has been independently revalidated. Item-level feature descriptions, launch/retirement dates, pricing, country availability and API linkage remain explicit audit work.
 - GitHub CI must validate the changed inventory, Python manager, PHP manager and tests before merge.
