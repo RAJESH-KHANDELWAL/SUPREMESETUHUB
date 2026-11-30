@@ -38,6 +38,19 @@ class AppleOfficialOfferingsInventoryTests(unittest.TestCase):
         self.assertIsNone(self.manager.get_category("not-a-category"))
         self.assertIsNone(self.manager.get_offering("not-an-offering"))
 
+    def test_every_offering_has_python_and_php_family_managers(self):
+        from pathlib import Path
+
+        family_root = (
+            Path(__file__).resolve().parents[1]
+            / "apple_official_offerings_core_ecosystem"
+        )
+        for offering in self.manager.list_offerings():
+            slug = offering["id"].removeprefix("apple_")
+            folder = family_root / f"apple_{slug}_core_ecosystem"
+            self.assertTrue((folder / "manager.py").is_file(), offering["id"])
+            self.assertTrue((folder / "manager.php").is_file(), offering["id"])
+
     def test_status_is_catalog_only_and_count_consistent(self):
         status = self.manager.status()
         self.assertTrue(status["success"])
