@@ -1,30 +1,18 @@
 # Apple Core Implementation Status
 
-## Inventory
-- Product families: 8
-- Responsibility domains: 6
-- Shared support areas: 11 (directory inventory; contents require separate audit)
-- Apple Core registry package: 1
-- Directory naming audit: all 24 Apple package/domain/shared/registry directories follow `apple_*_core_ecosystem`; `php/` and `tests/` are intentional non-Apple package support directories.
-- API family references: 8
-- Live connections verified: 0
-- API calls performed by Core: 0
+## Official inventory snapshot (2026-11-30)
+- Official Apple Developer Technologies page represented in the registry by 7 normalized categories.
+- Inventory includes languages/frameworks, developer tools, system capabilities, commerce, privacy/security, media/services, and graphics/games/spatial technologies.
+- The inventory is a documented-page snapshot, not a claim to enumerate every Apple SDK symbol, private API, or consumer-facing Apple service.
+- Python and PHP registry managers read the same `official_inventory.json` source.
 
-## Implemented structure
-- Provider catalog, contracts, policy, product/domain inventory, orchestrator, service and canonical Python manager.
-- PHP interoperability facade.
-- Eight product-family packages with manager exports and package README files.
-- Six responsibility-domain packages with manager exports; domain README documentation has been added.
-- Shared read-only domain runtime.
-- Structural and behavior tests covering catalog counts, domain/package consistency, domain README presence, product-family manager exports, lookups and dependency-map coverage.
+## API classification
+- API inventory contains 11 documented API/protocol/framework integration families.
+- Each entry carries a classification and transport so native SDKs and platform integrations are not mislabeled as REST APIs.
+- Python and PHP API managers read the same `official_api_inventory.json` source.
+- StoreKit is classified as a native client framework; Apple Pay as a platform SDK/payment integration; APNs as HTTP/2 provider API; WeatherKit and Apple Maps Server as REST APIs.
 
-## Validation status
-- GitHub file/commit updates are confirmed.
-- Python tests have **not** been executed in the repository environment; test success is not claimed.
-- CI workflow execution on the current commit remains unverified.
-- No Apple account, merchant, device enrollment, entitlement or production API connection is claimed.
-
-## Remaining audit
-- Inspect all 11 `apple_shared_*` directories for actual files, ownership and missing/duplicate responsibilities.
-- Validate every product-family service and capability contract against the actual API-layer packages.
-- Run Python tests and PHP contract checks in CI and repair any failures before declaring implementation complete.
+## Validation boundaries
+- Catalog metadata only; no Apple credentials, entitlements, merchant accounts, device enrollment, or live API calls are configured.
+- Official inventory coverage is limited to the Apple Developer Technologies page snapshot and the API families listed in the API inventory. Broader consumer Apple services and full API-reference symbol enumeration remain separate audit scopes.
+- GitHub CI must validate the committed files before this work is considered merged.

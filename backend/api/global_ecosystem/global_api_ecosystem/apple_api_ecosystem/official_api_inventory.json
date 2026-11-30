@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "apple",
+  "inventory_scope": "Developer-facing API, protocol, SDK, and integration catalog. The category field distinguishes callable web APIs from client frameworks and protocol-based integrations; not every entry is a REST API.",
+  "source": "https://developer.apple.com/documentation/",
+  "source_checked_on": "2026-11-30",
+  "entries": [
+    {
+      "id": "app_store_connect",
+      "name": "App Store Connect API",
+      "folder": "apple_app_store_connect_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "HTTPS/JSON",
+      "official_docs": "https://developer.apple.com/documentation/appstoreconnectapi",
+      "status": "documented_api"
+    },
+    {
+      "id": "app_store_server",
+      "name": "App Store Server API",
+      "folder": "apple_app_store_server_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "HTTPS/JSON",
+      "official_docs": "https://developer.apple.com/documentation/appstoreserverapi",
+      "status": "documented_api"
+    },
+    {
+      "id": "sign_in_with_apple",
+      "name": "Sign in with Apple REST endpoints and authorization",
+      "folder": "apple_sign_in_with_apple_api_ecosystem",
+      "kind": "REST_AND_OAUTH_INTEGRATION",
+      "transport": "HTTPS/OAuth 2.0",
+      "official_docs": "https://developer.apple.com/sign-in-with-apple/",
+      "status": "documented_integration"
+    },
+    {
+      "id": "apns",
+      "name": "Apple Push Notification service provider API",
+      "folder": "apple_push_notification_api_ecosystem",
+      "kind": "HTTP2_PROVIDER_API",
+      "transport": "HTTP/2 over TLS",
+      "official_docs": "https://developer.apple.com/documentation/usernotifications/setting_up_a_remote_notification_server",
+      "status": "documented_api"
+    },
+    {
+      "id": "device_management",
+      "name": "Apple Device Management / MDM protocol",
+      "folder": "apple_device_management_api_ecosystem",
+      "kind": "DEVICE_MANAGEMENT_PROTOCOL",
+      "transport": "HTTPS; command and declaration protocol",
+      "official_docs": "https://developer.apple.com/documentation/devicemanagement",
+      "status": "documented_protocol"
+    },
+    {
+      "id": "weatherkit",
+      "name": "WeatherKit REST API",
+      "folder": "apple_weatherkit_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "HTTPS/JSON",
+      "official_docs": "https://developer.apple.com/weatherkit/",
+      "status": "documented_api"
+    },
+    {
+      "id": "apple_maps_server",
+      "name": "Apple Maps Server API",
+      "folder": "apple_maps_server_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "HTTPS/JSON",
+      "official_docs": "https://developer.apple.com/documentation/applemapsserverapi",
+      "status": "documented_api"
+    },
+    {
+      "id": "mapkit_js",
+      "name": "MapKit JS",
+      "folder": "apple_mapkit_js_api_ecosystem",
+      "kind": "JAVASCRIPT_API",
+      "transport": "JavaScript SDK with web services",
+      "official_docs": "https://developer.apple.com/documentation/mapkitjs",
+      "status": "documented_api"
+    },
+    {
+      "id": "icloud_cloudkit",
+      "name": "CloudKit framework and CloudKit Web Services",
+      "folder": "apple_icloud_cloudkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK_AND_WEB_SERVICE",
+      "transport": "Apple SDK; HTTPS web services",
+      "official_docs": "https://developer.apple.com/icloud/cloudkit/",
+      "status": "framework_and_web_service; verify individual endpoint lifecycle"
+    },
+    {
+      "id": "storekit",
+      "name": "StoreKit",
+      "folder": "apple_storekit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK",
+      "official_docs": "https://developer.apple.com/documentation/storekit",
+      "status": "framework_not_generic_rest_api"
+    },
+    {
+      "id": "apple_pay",
+      "name": "Apple Pay APIs and payment integrations",
+      "folder": "apple_pay_api_ecosystem",
+      "kind": "PLATFORM_SDK_AND_PAYMENT_INTEGRATION",
+      "transport": "PassKit / Apple Pay JS / payment processor integration",
+      "official_docs": "https://developer.apple.com/apple-pay/",
+      "status": "integration_not_generic_rest_api"
+    }
+  ],
+  "notes": [
+    "Only entries explicitly typed REST_API, REST_AND_OAUTH_INTEGRATION, HTTP2_PROVIDER_API, or REST-style web service should be described as web endpoints; StoreKit is a native client framework.",
+    "Apple Pay integrations depend on platform APIs and payment processors; do not invent a generic Apple Pay REST endpoint.",
+    "CloudKit Web Services endpoint lifecycle must be checked against current Apple documentation before implementing a live connector."
+  ]
+}
