@@ -38,8 +38,9 @@ class AppleCoreManagerTests(unittest.TestCase):
         self.manager = get_manager()
 
     def test_apple_package_directories_follow_name_pattern(self):
+        ignored_directories = {"php", "tests", "__pycache__"}
         for directory in PACKAGE_ROOT.iterdir():
-            if not directory.is_dir() or directory.name in {"php", "tests"}:
+            if not directory.is_dir() or directory.name in ignored_directories:
                 continue
             self.assertRegex(
                 directory.name,
