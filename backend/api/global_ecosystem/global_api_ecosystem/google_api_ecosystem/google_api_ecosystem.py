@@ -89,5 +89,6 @@ def list_google_api_ecosystems() -> dict[str, object]:
         "status": GOOGLE_API_ECOSYSTEM["status"],
         "live_connection_verified": False,
         "count": len(children),
+        "service_groups": list_google_api_groups()["groups"],
         "ecosystems": children,
     }
