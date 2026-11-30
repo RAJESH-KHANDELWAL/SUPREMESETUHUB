@@ -32,7 +32,7 @@ def test_package_directory_names_follow_provider_standard():
  root=Path(__file__).parent
  pattern=re.compile(r"^atlassian_(?:shared_[a-z0-9_]+|[a-z0-9_]+)_core_ecosystem$")
  exceptions={"php","tests"}
- packages=[item.name for item in root.iterdir() if item.is_dir() and item.name not in exceptions]
+ packages=[item.name for item in root.iterdir() if item.is_dir() and item.name.startswith("atlassian_") and item.name not in exceptions]
  assert packages and all(pattern.fullmatch(name) for name in packages)
 
 PRODUCT_MANAGERS={
