@@ -6,59 +6,37 @@ runtime catalog. This module does not invent endpoints or API availability.
 from __future__ import annotations
 
 from typing import Any
+import json
+from pathlib import Path
 
 from backend.global_ecosystem.google_ecosystem.runtime.service import GoogleEcosystemService
 
-EXACT = {
-    "gmail": "GOOGLE-GMAIL-CORE-ECOSYSTEM",
-    "google_chat": "GOOGLE-CHAT-CORE-ECOSYSTEM",
-    "meet": "GOOGLE-MEET-CORE-ECOSYSTEM",
-    "calendar": "GOOGLE-CALENDAR-CORE-ECOSYSTEM",
-    "contacts": "GOOGLE-PEOPLE-CORE-ECOSYSTEM",
-    "drive": "GOOGLE-DRIVE-CORE-ECOSYSTEM",
-    "docs": "GOOGLE-DOCS-CORE-ECOSYSTEM",
-    "sheets": "GOOGLE-SHEETS-CORE-ECOSYSTEM",
-    "google_slides": "GOOGLE-SLIDES-CORE-ECOSYSTEM",
-    "google_forms": "GOOGLE-FORMS-CORE-ECOSYSTEM",
-    "google_workspace_admin": "GOOGLE-ADMIN-SDK-CORE-ECOSYSTEM",
-    "google_groups": "GOOGLE-ADMIN-SDK-CORE-ECOSYSTEM",
-    "google_ads": "GOOGLE-ADS-CORE-ECOSYSTEM",
-    "google_ad_manager": "GOOGLE-ADS-CORE-ECOSYSTEM",
-    "google_adsense": "GOOGLE-ADS-CORE-ECOSYSTEM",
-    "google_admob": "GOOGLE-ADS-CORE-ECOSYSTEM",
-    "google_merchant_center": "GOOGLE-ADS-CORE-ECOSYSTEM",
-    "analytics": "GOOGLE-ANALYTICS-CORE-ECOSYSTEM",
-    "google_tag_manager": "GOOGLE-ANALYTICS-CORE-ECOSYSTEM",
-    "youtube_analytics": "GOOGLE-ANALYTICS-CORE-ECOSYSTEM",
-    "google_business_profile": "GOOGLE-BUSINESS-PROFILE-CORE-ECOSYSTEM",
-    "cloud": "GOOGLE-CLOUD-CORE-ECOSYSTEM",
-    "firebase": "GOOGLE-FIREBASE-CORE-ECOSYSTEM",
-    "google_gemini": "GOOGLE-GEMINI-CORE-ECOSYSTEM",
-    "google_ai_studio": "GOOGLE-GEMINI-CORE-ECOSYSTEM",
-    "vertex_ai": "GOOGLE-VERTEX-AI-CORE-ECOSYSTEM",
-    "google_vertex_ai_search": "GOOGLE-VERTEX-AI-CORE-ECOSYSTEM",
-    "maps": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_places": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_routes": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_geocoding": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_earth": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_street_view": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_maps_elevation": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_maps_time_zone": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_maps_directions_legacy": "GOOGLE-MAPS-CORE-ECOSYSTEM",
-    "google_search_console": "GOOGLE-SEARCH-CONSOLE-CORE-ECOSYSTEM",
-    "google_search": "GOOGLE-SEARCH-CONSOLE-CORE-ECOSYSTEM",
-    "youtube": "GOOGLE-YOUTUBE-CORE-ECOSYSTEM",
-    "google_identity": "GOOGLE-IDENTITY-OAUTH-CORE-ECOSYSTEM",
-    "google_cloud_identity": "GOOGLE-IDENTITY-OAUTH-CORE-ECOSYSTEM",
-}
+def _load_exact_core_routes() -> dict[str, str]:
+    """Resolve every offering to its actual package path from the canonical index."""
+    try:
+        data = json.loads(
+            Path(__file__).with_name("product_ecosystem_index.json").read_text(encoding="utf-8")
+        )
+    except (OSError, json.JSONDecodeError):
+        return {}
+    routes = {}
+    for item in data.get("product_ecosystems", []):
+        product_id = item.get("product_id")
+        core_path = item.get("core_path")
+        if product_id and core_path:
+            package_name = Path(core_path).name
+            routes[product_id] = package_name.upper().replace("_", "-")
+    return routes
+
+
+EXACT = _load_exact_core_routes()
 
 CATEGORY = {
     "COMMUNICATION": "GOOGLE-CHAT-CORE-ECOSYSTEM",
     "COLLABORATION": "GOOGLE-CHAT-CORE-ECOSYSTEM",
     "VIDEO_MEETINGS": "GOOGLE-MEET-CORE-ECOSYSTEM",
     "SCHEDULING": "GOOGLE-CALENDAR-CORE-ECOSYSTEM",
-    "CONTACTS": "GOOGLE-PEOPLE-CORE-ECOSYSTEM",
+    "CONTACTS": "GOOGLE-CONTACTS-CORE-ECOSYSTEM",
     "STORAGE": "GOOGLE-DRIVE-CORE-ECOSYSTEM",
     "PRODUCTIVITY": "GOOGLE-DOCS-CORE-ECOSYSTEM",
     "FORMS_AND_SURVEYS": "GOOGLE-FORMS-CORE-ECOSYSTEM",
@@ -164,7 +142,7 @@ CATEGORY = {
 
 
 def list_google_offerings() -> list[dict[str, Any]]:
-    """Return the 129-source Google product inventory with Core routing."""
+    """Return the runtime Google product inventory with Core routing."""
     results = []
     for product in GoogleEcosystemService().catalog():
         item = dict(product)
@@ -173,7 +151,21 @@ def list_google_offerings() -> list[dict[str, Any]]:
         item["core_mapping_status"] = (
             "MAPPED_TO_CORE_FAMILY" if family else "SPECIALIZED_FAMILY_REVIEW_REQUIRED"
         )
-        item["api_available"] = product.get("integration_mode") not in {"PRODUCT_INFORMATION_ONLY", "SDK_INTEGRATION"} and product.get("availability") != "DISCONTINUED"
+        item["api_declared"] = bool(product.get("api"))
+        # Compatibility field: indicates an API integration is declared for this
+        # offering, not that OAuth, endpoints or live connectivity have been verified.
+        item["api_available"] = bool(
+            item["api_declared"]
+            and product.get("integration_mode") not in {"PRODUCT_INFORMATION_ONLY", "SDK_INTEGRATION"}
+            and product.get("availability") != "DISCONTINUED"
+        )
+        item["api_availability_status"] = (
+            "DECLARED_NOT_LIVE_VERIFIED" if item["api_available"]
+            else "API_DISCOVERY_REVIEW_REQUIRED" if "REVIEW_REQUIRED" in str(product.get("availability", ""))
+            else "PRODUCT_INFORMATION_ONLY" if product.get("integration_mode") == "PRODUCT_INFORMATION_ONLY"
+            else "SDK_INTEGRATION_ONLY" if product.get("integration_mode") == "SDK_INTEGRATION"
+            else "NOT_DECLARED"
+        )
         results.append(item)
     return results
 
@@ -187,11 +179,13 @@ def google_offerings_summary() -> dict[str, Any]:
         "offering_count": len(offerings),
         "mapped_count": len(mapped),
         "specialized_review_count": len(unmapped),
-        "product_information_only_count": sum(not item["api_available"] for item in offerings),
+        "api_declared_count": sum(item["api_declared"] for item in offerings),
+        "api_availability_unverified_count": len(offerings),
+        "product_information_only_count": sum(item["integration_mode"] == "PRODUCT_INFORMATION_ONLY" for item in offerings),
         "offerings": offerings,
         "specialized_review": [
             {"id": item["id"], "name": item["name"], "category": item["category"]}
             for item in unmapped
         ],
-        "note": "A catalog listing does not imply a supported public API or a live integration.",
+        "note": "API declarations require official Discovery-directory and product-documentation verification; catalog metadata does not prove a live integration.",
     }

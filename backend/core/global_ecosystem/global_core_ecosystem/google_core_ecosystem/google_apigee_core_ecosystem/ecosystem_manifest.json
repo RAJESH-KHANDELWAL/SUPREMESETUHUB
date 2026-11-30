@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "google_apigee",
+  "product_name": "Apigee",
+  "ecosystem_id": "GOOGLE-APIGEE-CORE-ECOSYSTEM",
+  "category": "CLOUD_INFRASTRUCTURE",
+  "api": null,
+  "integration_mode": "CLOUD_PROJECT_CREDENTIALS",
+  "availability": "API_DIRECTORY_REVIEW_REQUIRED",
+  "authentication": {
+    "method": "Google Cloud IAM and project identity; service-specific permissions and scopes require verification",
+    "scopes": []
+  },
+  "live_connection": false,
+  "purpose": "Design, secure, publish and analyze APIs through an API management platform.",
+  "when_to_use": "When a cloud workload needs design, secure, publish and analyze APIs through an API management platform..",
+  "where_available": "Google Cloud service; region, edition, project eligibility and quotas vary by product and must be checked in the service documentation.",
+  "how_accessed": "Google Cloud Console and supported gcloud, SDK or REST interfaces; exact API and IAM permissions require verification.",
+  "why_it_exists": "Design, secure, publish and analyze APIs through an API management platform.",
+  "source_catalog": "Google Cloud products at a glance",
+  "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "API discovery, authentication, endpoints and transport",
+    "storage": "durable files and records",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}

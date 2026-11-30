@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "android_tv",
+  "product_name": "Android TV",
+  "ecosystem_id": "GOOGLE-ANDROID-TV-CORE-ECOSYSTEM",
+  "category": "MEDIA",
+  "api": null,
+  "integration_mode": "PRODUCT_INFORMATION_ONLY",
+  "availability": "PRODUCT_CATALOG_LISTED_API_REVIEW_REQUIRED",
+  "authentication": {
+    "method": "Product-specific Google account, device, region and eligibility requirements; verify before enabling",
+    "scopes": []
+  },
+  "live_connection": false,
+  "purpose": "Smart television platform for streaming and television applications",
+  "when_to_use": "When users need smart television platform for streaming and television applications.",
+  "where_available": "Country, device, subscription and eligibility availability vary; Google notes that products are not available in all countries.",
+  "how_accessed": "Official Google app, website, supported device or developer SDK as applicable; exact integration path requires verification.",
+  "why_it_exists": "Smart television platform for streaming and television applications",
+  "source_catalog": "Google Products and Services",
+  "source_url": "https://about.google/products/",
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "API discovery, authentication, endpoints and transport",
+    "storage": "durable files and records",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}

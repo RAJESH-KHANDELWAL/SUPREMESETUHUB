@@ -12,13 +12,13 @@ GOOGLE_API_ECOSYSTEM = {
         "Google Ads", "Google Business Profile", "YouTube",
     ],
     "api_families": [
-        "gmail", "drive", "calendar", "contacts", "sheets", "docs", "slides",
+        "gmail", "drive", "calendar", "sheets", "docs", "slides",
         "forms", "chat", "meet", "admin_sdk", "people", "youtube", "maps",
         "business_profile", "ads", "analytics", "search_console", "cloud",
         "firebase", "identity_oauth", "vertex_ai", "gemini",
     ],
     "api_service_groups": {
-        "GOOGLE_WORKSPACE_APIS": ["gmail", "drive", "calendar", "contacts", "sheets", "docs", "slides", "forms", "chat", "meet", "admin_sdk", "people"],
+        "GOOGLE_WORKSPACE_APIS": ["gmail", "drive", "calendar", "sheets", "docs", "slides", "forms", "chat", "meet", "admin_sdk", "people"],
         "GOOGLE_CLOUD_AND_DEVELOPER_APIS": ["cloud", "firebase", "identity_oauth", "vertex_ai", "gemini"],
         "GOOGLE_MAPS_AND_LOCATION_APIS": ["maps"],
         "GOOGLE_BUSINESS_ADVERTISING_AND_MEASUREMENT_APIS": ["business_profile", "ads", "analytics"],
@@ -28,7 +28,7 @@ GOOGLE_API_ECOSYSTEM = {
         {"id": "gmail", "name": "GOOGLE GMAIL API ECOSYSTEM", "folder": "google_gmail_api_ecosystem", "status": "product_adapter_scaffold_not_live_verified"},
         {"id": "drive", "name": "GOOGLE DRIVE API ECOSYSTEM", "folder": "google_drive_api_ecosystem", "status": "transport_adapter_scaffold_not_live_verified"},
         {"id": "calendar", "name": "GOOGLE CALENDAR API ECOSYSTEM", "folder": "google_calendar_api_ecosystem", "status": "transport_adapter_scaffold_not_live_verified"},
-        {"id": "contacts", "name": "GOOGLE CONTACTS API ECOSYSTEM", "folder": "google_contacts_api_ecosystem", "status": "transport_adapter_scaffold_not_live_verified"},
+        {"id": "contacts", "name": "GOOGLE CONTACTS API COMPATIBILITY ALIAS", "folder": "google_contacts_api_ecosystem", "status": "COMPATIBILITY_ALIAS", "alias_of": "people"},
         {"id": "sheets", "name": "GOOGLE SHEETS API ECOSYSTEM", "folder": "google_sheets_api_ecosystem", "status": "transport_adapter_scaffold_not_live_verified"},
         {"id": "docs", "name": "GOOGLE DOCS API ECOSYSTEM", "folder": "google_docs_api_ecosystem", "status": "transport_adapter_scaffold_not_live_verified"},
         {"id": "slides", "name": "GOOGLE SLIDES API ECOSYSTEM", "folder": "google_slides_api_ecosystem", "status": "transport_adapter_scaffold_not_live_verified"},
@@ -83,12 +83,15 @@ def list_google_api_groups() -> dict[str, object]:
 def list_google_api_ecosystems() -> dict[str, object]:
     """List child Google API catalogs; this does not assert live connectivity."""
     children = [dict(item) for item in GOOGLE_API_ECOSYSTEM["children"]]
+    canonical = [item for item in children if item.get("status") != "COMPATIBILITY_ALIAS"]
     return {
         "success": True,
         "provider": GOOGLE_API_ECOSYSTEM["name"],
         "status": GOOGLE_API_ECOSYSTEM["status"],
         "live_connection_verified": False,
-        "count": len(children),
+        "count": len(canonical),
+        "package_count": len(children),
+        "compatibility_alias_count": len(children) - len(canonical),
         "service_groups": list_google_api_groups()["groups"],
         "ecosystems": children,
     }

@@ -171,6 +171,11 @@ GOOGLE_PRODUCTS: dict[str, dict[str, Any]] = {
     "google_nest": _product("Google Nest", "SMART_HOME", "Google Home APIs (eligible device/project use cases)", "OAUTH_OR_DEVICE_API", "API_AVAILABLE_WITH_DEVICE_AND_PROJECT_ELIGIBILITY"),
 }
 
+# Extend the provider registry with products independently listed in Google's official catalog.
+from .official_catalog import GOOGLE_OFFICIAL_PRODUCT_EXTENSIONS
+GOOGLE_PRODUCTS.update(GOOGLE_OFFICIAL_PRODUCT_EXTENSIONS)
+
+
 
 class GoogleEcosystemService:
     """Expose safe product metadata without claiming live connectivity."""

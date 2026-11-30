@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "android_enterprise",
+  "product_name": "Android Enterprise",
+  "ecosystem_id": "GOOGLE-ANDROID-ENTERPRISE-CORE-ECOSYSTEM",
+  "category": "ANDROID_ENTERPRISE",
+  "api": null,
+  "integration_mode": "CLOUD_PROJECT_CREDENTIALS",
+  "availability": "API_DIRECTORY_REVIEW_REQUIRED",
+  "authentication": {
+    "method": "Google Cloud IAM and project identity; service-specific permissions and scopes require verification",
+    "scopes": []
+  },
+  "live_connection": false,
+  "purpose": "Enterprise Android device management, work profiles and managed deployments",
+  "when_to_use": "When users need enterprise Android device management, work profiles and managed deployments.",
+  "where_available": "Country, device, subscription and eligibility availability vary; Google notes that products are not available in all countries.",
+  "how_accessed": "Google Cloud Console and supported developer interfaces; exact service APIs and permissions require verification",
+  "why_it_exists": "Enterprise Android device management, work profiles and managed deployments",
+  "source_catalog": "Google Products and Services",
+  "source_url": "https://about.google/products/",
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "API discovery, authentication, endpoints and transport",
+    "storage": "durable files and records",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}

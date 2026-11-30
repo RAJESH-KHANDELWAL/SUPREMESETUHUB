@@ -1,3 +1,6 @@
-"""Compatibility import path for the canonical Google API Ecosystem package."""
+"""Compatibility import path plus the per-offering Google API package tree."""
 from pathlib import Path
-__path__ = [str(Path(__file__).resolve().parents[2] / "google_api_ecosystem")]
+
+_alias_root = Path(__file__).resolve().parent
+_canonical_root = _alias_root.parents[3] / "google_api_ecosystem"
+__path__ = [str(_alias_root), str(_canonical_root)]

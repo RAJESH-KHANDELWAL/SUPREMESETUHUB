@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "chrome_enterprise",
+  "product_name": "Chrome Enterprise",
+  "ecosystem_id": "GOOGLE-CHROME-ENTERPRISE-CORE-ECOSYSTEM",
+  "category": "DEVELOPER_RESOURCES",
+  "api": null,
+  "integration_mode": "CLOUD_PROJECT_CREDENTIALS",
+  "availability": "API_DIRECTORY_REVIEW_REQUIRED",
+  "authentication": {
+    "method": "Google Cloud IAM and project identity; service-specific permissions and scopes require verification",
+    "scopes": []
+  },
+  "live_connection": false,
+  "purpose": "Enterprise browser and ChromeOS management offerings",
+  "when_to_use": "When users need enterprise browser and ChromeOS management offerings.",
+  "where_available": "Country, device, subscription and eligibility availability vary; Google notes that products are not available in all countries.",
+  "how_accessed": "Google Cloud Console and supported developer interfaces; exact service APIs and permissions require verification",
+  "why_it_exists": "Enterprise browser and ChromeOS management offerings",
+  "source_catalog": "Google Products and Services",
+  "source_url": "https://about.google/products/",
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "API discovery, authentication, endpoints and transport",
+    "storage": "durable files and records",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}

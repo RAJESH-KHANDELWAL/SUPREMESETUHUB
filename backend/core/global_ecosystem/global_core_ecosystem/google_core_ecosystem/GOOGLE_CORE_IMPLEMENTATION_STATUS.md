@@ -1,32 +1,30 @@
 # GOOGLE CORE ECOSYSTEM — IMPLEMENTATION STATUS
 
-## Repository state
+## Repository state (feature branch)
 
-- Root: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
-- Branch: `main`
-- Domain taxonomy: 19 registered domains in `domain_catalog.py`.
-- Product packages: 130 existing `google_*_core_ecosystem/` directories were present before the domain-package implementation.
-- Domain packages: 19 `google_*_core_ecosystem` domain-level packages are implemented as classification/discovery facades over the canonical runtime offering inventory.
-- Shared domain runtime: `domain_runtime.py`.
-- Python tests: `test_google_core_domains.py` added; execution is still required in the repository environment.
-- PHP interoperability: `manager.php`, `google_php_core_ecosystem/GoogleCoreContract.php`, and `google_php_core_ecosystem/GoogleCoreDomainContract.php` provide metadata contract handling only.
+- Canonical Google offering registry: **332 offerings**.
+- Source catalogue additions: 54 from Google Products and Services and 149 from Google Cloud products at a glance; the original 129 entries are retained.
+- Direct Core root directories: **365** (332 offering packages + 19 domain packages + 14 shared packages).
+- Domain taxonomy: 19 registered domains.
+- Product-specific Core packages: 332.
+- Nested per-offering Core package path: `google/<offering>/core_ecosystem/`.
+- Every registered offering has nested `manager.py` and `manager.php` entry points.
+- The 203 new source-catalogue entries have Core `service.py`, configuration and manifest files.
+- Core manager reads the canonical runtime registry and exposes what/when/where/how/why fields.
+- The 203 new entries are source-catalogue summaries, not yet product-by-product operational verification. The original 129 entries still need detail enrichment where fields are missing.
+- No live Google account connection, OAuth consent, product operation or production readiness is claimed.
 
-## Domain package layout
+## API boundary and status
 
-Each of the 19 domain directories contains:
-- `__init__.py`: stable package exports.
-- `manager.py`: domain-specific manager backed by the shared domain runtime.
-- `README.md`: purpose, boundaries and package ownership.
-
-## Scope and limitations
-
-- Domain managers filter the canonical offering inventory by `core_domain_id`.
-- Product-specific logic remains in existing product Core packages.
-- OAuth, Google API calls, token storage, database writes, queues, billing and UI are not implemented in this Core domain layer.
-- Domain membership does not prove API availability, user authorization, entitlement or live connection.
-- No live Google connection is verified by this implementation.
+- API offering managers: 332 nested packages under `google/<offering>/api_ecosystem/`.
+- Each nested API package has `manager.py` and `manager.php`.
+- Direct API family packages: 23 compatibility packages, comprising 22 canonical families and one Contacts-to-People compatibility alias.
+- API availability is not inferred from folder presence. Unverified product surfaces are marked `API_DISCOVERY_REVIEW_REQUIRED`; no endpoint is fabricated.
+- Official API Discovery client reads all versions published in Google's Discovery directory (`preferred=false` by default). This directory does not enumerate every SDK, private API or non-Discovery surface.
+- API candidate matching is advisory; no automatic API mapping or live endpoint call is claimed.
 
 ## Validation
 
-- Git tree and file creation can be verified from the committed repository tree.
-- Python and PHP runtime tests have not been executed in this environment. Do not treat the test suite as passed until CI or a local run reports success.
+- The 129-offering package-contract suite passed on an earlier feature-branch commit.
+- The latest 332-offering inventory, API discovery candidate tests and PHP syntax checks still require a fresh CI run.
+- No merge to `main` has been performed.

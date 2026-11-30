@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "google_identity_platform",
+  "product_name": "Google Identity Platform",
+  "ecosystem_id": "GOOGLE-IDENTITY-PLATFORM-CORE-ECOSYSTEM",
+  "category": "IDENTITY_AND_ACCESS_MANAGEMENT",
+  "api": null,
+  "integration_mode": "CLOUD_PROJECT_CREDENTIALS",
+  "availability": "API_DIRECTORY_REVIEW_REQUIRED",
+  "authentication": {
+    "method": "Google Cloud IAM and project identity; service-specific permissions and scopes require verification",
+    "scopes": []
+  },
+  "live_connection": false,
+  "purpose": "Customer identity and access management for applications",
+  "when_to_use": "When users need customer identity and access management for applications.",
+  "where_available": "Country, device, subscription and eligibility availability vary; Google notes that products are not available in all countries.",
+  "how_accessed": "Google Cloud Console and supported developer interfaces; exact service APIs and permissions require verification",
+  "why_it_exists": "Customer identity and access management for applications",
+  "source_catalog": "Google Products and Services",
+  "source_url": "https://about.google/products/",
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "API discovery, authentication, endpoints and transport",
+    "storage": "durable files and records",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}
