@@ -1,4 +1,14 @@
-"""Google Gmail API integration package."""
-from .service import GmailAPIService
+"""Public package interface for the Google Gmail API adapter."""
+from .service import (
+    APIService,
+    GmailAPIService,
+    GmailConfigurationError,
+    GmailNotConnectedError,
+)
 
-__all__ = ["GmailAPIService"]
+__all__ = [
+    "APIService",
+    "GmailAPIService",
+    "GmailConfigurationError",
+    "GmailNotConnectedError",
+]
