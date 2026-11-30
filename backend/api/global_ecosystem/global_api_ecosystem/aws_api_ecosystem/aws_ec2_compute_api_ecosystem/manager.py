@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing import Any
 
 class AwsEc2ComputeApiManager:
-    FAMILY_ID = "ec2_compute"
+    FAMILY_ID = "compute_ec2"
     PACKAGE = "aws_ec2_compute_api_ecosystem"
     PROVIDER = "aws"
 
