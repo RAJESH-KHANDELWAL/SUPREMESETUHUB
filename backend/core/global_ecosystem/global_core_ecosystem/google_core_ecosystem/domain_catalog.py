@@ -163,3 +163,32 @@ def google_domain_summary() -> dict[str, Any]:
         "live_connections_verified": 0,
         "note": "Domain assignment is Core classification only; it is not API availability, entitlement, authorization or live connectivity.",
     }
+
+
+def google_provider_work_map() -> dict[str, Any]:
+    """Expose Google -> work areas -> existing Core domains as a code-level hierarchy."""
+    domains = []
+    for domain_id, definition in DOMAIN_DEFINITIONS.items():
+        package_name = "google_" + domain_id.lower() + "_core_ecosystem"
+        domains.append({
+            "domain_id": domain_id,
+            "name": definition["name"],
+            "purpose": definition["purpose"],
+            "core_package": package_name,
+            "core_path": (
+                "backend/core/global_ecosystem/global_core_ecosystem/"
+                "google_core_ecosystem/" + package_name
+            ),
+        })
+    return {
+        "provider": "Google",
+        "provider_id": "google",
+        "provider_work": "Google products, platforms, services and operations",
+        "core_ecosystem": "GOOGLE CORE ECOSYSTEM",
+        "core_path": (
+            "backend/core/global_ecosystem/global_core_ecosystem/"
+            "google_core_ecosystem"
+        ),
+        "work_area_count": len(domains),
+        "work_areas": domains,
+    }
