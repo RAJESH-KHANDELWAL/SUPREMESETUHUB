@@ -21,3 +21,6 @@ def test_hardware_platforms_services_and_business_are_separate_domains():
     data = json.loads(OFFERINGS.read_text(encoding="utf-8"))
     ids = {category["id"] for category in data["categories"]}
     assert {"hardware_products", "operating_systems", "consumer_services", "business_enterprise", "education", "developer_tools"} <= ids
+    offerings = {item["id"] for category in data["categories"] for item in category["items"]}
+    assert {"apple_business", "apple_business_app", "apple_business_blueprints", "apple_business_email_calendar_directory"} <= offerings
+    assert not {"apple_business_manager", "apple_business_essentials", "apple_business_connect"} & offerings
