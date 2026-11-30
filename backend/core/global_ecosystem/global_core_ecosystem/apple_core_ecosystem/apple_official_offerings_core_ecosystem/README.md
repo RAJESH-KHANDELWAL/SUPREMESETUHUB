@@ -8,6 +8,10 @@ The JSON inventory groups official Apple offerings into 15 domains and currently
 
 This is a broad family catalogue, not an exhaustive list of every hardware SKU, country-specific plan, app feature, framework symbol, API endpoint, entitlement, or third-party App Store app.
 
+## Folder structure
+
+Each of the 187 offering-family records has its own direct child package named `apple_<offering_slug>_core_ecosystem/`, containing both `manager.py` and `manager.php`. These are Core metadata managers, not API clients.
+
 ## Files
 
 - `official_offerings_inventory.json` — canonical source-of-truth inventory and source register.
