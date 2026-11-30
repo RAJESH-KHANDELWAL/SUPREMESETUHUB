@@ -45,10 +45,10 @@ def test_atlassian_lifecycle_sensitive_products_are_explicit():
 
 def test_atlassian_api_inventory_and_root_managers():
     catalog = get_atlassian_api_ecosystem()
-    assert len(catalog["api_family_paths"]) == 20
-    assert len(catalog["products"]) == 20
+    assert len(catalog["api_family_paths"]) == 23
+    assert len(catalog["products"]) == 23
     manager = get_api_manager()
-    assert manager.status()["api_family_count"] == 20
+    assert manager.status()["api_family_count"] == 23
     assert manager.status()["live_connection_verified"] is False
 
 
