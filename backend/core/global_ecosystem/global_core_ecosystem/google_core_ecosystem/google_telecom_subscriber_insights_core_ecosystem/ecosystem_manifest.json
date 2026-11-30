@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "google_telecom_subscriber_insights",
+  "product_name": "Telecom Subscriber Insights API",
+  "ecosystem_id": "GOOGLE-TELECOM-SUBSCRIBER-INSIGHTS-CORE-ECOSYSTEM",
+  "category": "NETWORKING",
+  "api": null,
+  "integration_mode": "CLOUD_PROJECT_CREDENTIALS",
+  "availability": "API_DIRECTORY_REVIEW_REQUIRED",
+  "authentication": {
+    "method": "Google Cloud IAM and project identity; service-specific permissions and scopes require verification",
+    "scopes": []
+  },
+  "live_connection": false,
+  "purpose": "Analyze telecom subscriber data through a managed insights API.",
+  "when_to_use": "When a cloud workload needs analyze telecom subscriber data through a managed insights API..",
+  "where_available": "Google Cloud service; region, edition, project eligibility and quotas vary by product and must be checked in the service documentation.",
+  "how_accessed": "Google Cloud Console and supported gcloud, SDK or REST interfaces; exact API and IAM permissions require verification.",
+  "why_it_exists": "Analyze telecom subscriber data through a managed insights API.",
+  "source_catalog": "Google Cloud products at a glance",
+  "source_url": "https://docs.cloud.google.com/docs/product-list?hl=en",
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "API discovery, authentication, endpoints and transport",
+    "storage": "durable files and records",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}
