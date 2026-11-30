@@ -25,6 +25,8 @@ class GmailNotConnectedError(RuntimeError):
 class GmailAPIService:
     """Gmail send adapter for one explicitly authorized Google mailbox."""
 
+    API_ROOT = "https://gmail.googleapis.com/gmail/v1"
+
     def __init__(self, token_path: str | None = None) -> None:
         self.client_id = os.getenv("GOOGLE_CLIENT_ID", "").strip()
         self.client_secret = os.getenv("GOOGLE_CLIENT_SECRET", "").strip()
@@ -131,3 +133,6 @@ class GmailAPIService:
         service = build("gmail", "v1", credentials=self._credentials(), cache_discovery=False)
         result = service.users().messages().send(userId="me", body={"raw": raw}).execute()
         return {"message_id": str(result.get("id", "")), "thread_id": str(result.get("threadId", ""))}
+
+
+APIService = GmailAPIService

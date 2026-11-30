@@ -31,7 +31,9 @@ def test_every_registered_api_has_one_existing_package_directory():
 
     api_root = Path(__file__).resolve().parent
     for folder in folders:
-        assert (api_root / folder).is_dir(), f"Missing registered API package: {folder}"
+        package = api_root / folder
+        assert package.is_dir(), f"Missing registered API package: {folder}"
+        assert (package / "service.py").is_file(), f"Missing API service implementation: {folder}"
 
 
 def test_api_groups_cover_every_registered_api_exactly_once():
@@ -50,3 +52,41 @@ def test_api_manager_does_not_claim_live_connectivity():
     assert status["live_connection_verified"] is False
     assert manager.get_api("gmail")["folder"] == "google_gmail_api_ecosystem"
     assert manager.get_api("unknown-google-api") is None
+
+
+
+def test_every_registered_api_exports_a_product_adapter():
+    import importlib
+
+    package_root = (
+        "backend.api.global_ecosystem.global_api_ecosystem."
+        "google_api_ecosystem"
+    )
+    for item in GOOGLE_API_ECOSYSTEM["children"]:
+        module = importlib.import_module(
+            f"{package_root}.{item['folder']}.service"
+        )
+        adapter = getattr(module, "APIService")
+        assert adapter.API_ROOT.startswith("https://"), item["id"]
+        assert callable(adapter), item["id"]
+
+
+def test_api_catalog_uses_the_canonical_root_path():
+    groups = get_manager().list_groups()
+    expected = (
+        "backend/api/global_ecosystem/global_api_ecosystem/"
+        "google_api_ecosystem"
+    )
+    assert groups["api_path"] == expected
+
+
+def test_shared_transport_rejects_absolute_and_traversal_paths():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    adapter = GoogleRESTAPIService()
+    adapter.API_ROOT = "https://example.googleapis.com/v1"
+    with pytest.raises(ValueError, match="API_PATH_MUST_BE_RELATIVE"):
+        adapter.build_url("../other")
+    with pytest.raises(ValueError, match="API_PATH_MUST_BE_RELATIVE"):
+        adapter.build_url("https://attacker.example/path")
