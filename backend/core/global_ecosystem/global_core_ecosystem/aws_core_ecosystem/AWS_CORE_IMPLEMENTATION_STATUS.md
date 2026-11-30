@@ -30,3 +30,11 @@
 - AWS API calls performed by Core: 0.
 
 These values describe catalog/control-plane state only. They do not establish AWS account authorization, regional service availability, deployed adapter readiness or production connectivity. Test files have been updated; CI execution and passing status must be verified separately.
+
+## 2026-11-30 parity update
+
+- AWS API provider root and all 16 API family packages now have Python and PHP manager entry points.
+- All 16 Core service-family packages now have PHP manager parity alongside their existing Python managers.
+- All 11 shared Core support packages now have Python and PHP manager entry points.
+- A dated snapshot of 269 named entries from the official AWS General Reference service endpoints and quotas index is maintained at `backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/aws_official_service_inventory.json`.
+- A dedicated workflow validates inventory, Python manager imports/contracts and PHP syntax. Passing CI remains a separate verification requirement.
