@@ -1,10 +1,15 @@
 <?php
-/** Adobe Core package manager; anonymous class avoids global class-name collisions. */
-return new class {
-    public function getMetadata(): array
-    {
-        $package = basename(__DIR__);
-        $slug = preg_replace('/_core_ecosystem$/', '', preg_replace('/^adobe_/', '', $package));
-        return ['vendor'=>'Adobe','product_slug'=>$slug,'source_url'=>'https://www.adobe.com/products/catalog.html','catalogue_snapshot_date'=>'2026-11-30','api_status'=>'NOT_ASSESSED','live_connection_verified'=>false];
+declare(strict_types=1);
+/** PHP interoperability facade for Adobe Core contracts; no provider API calls. */
+require_once __DIR__ . '/php/AdobeCoreContract.php';
+final class AdobeCoreManager {
+    public static function normalizeResult(array $payload): array {
+        return AdobeCoreContract::fromArray($payload)->toArray();
     }
-};
+    public static function normalizeJson(string $json): string {
+        return AdobeCoreContract::fromJson($json)->toJson();
+    }
+    public static function isLiveConnectionVerified(array $payload): bool {
+        return AdobeCoreContract::fromArray($payload)->isLiveConnectionVerified();
+    }
+}
