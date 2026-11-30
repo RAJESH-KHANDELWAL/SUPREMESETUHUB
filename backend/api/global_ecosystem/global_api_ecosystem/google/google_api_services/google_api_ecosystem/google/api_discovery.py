@@ -16,7 +16,7 @@ class GoogleAPIDiscoveryService:
     DIRECTORY_URL = "https://discovery.googleapis.com/discovery/v1/apis"
     TIMEOUT_SECONDS = 20
 
-    def list_apis(self, *, preferred: bool = True, name: str | None = None) -> dict[str, Any]:
+    def list_apis(self, *, preferred: bool = False, name: str | None = None) -> dict[str, Any]:
         query: dict[str, str] = {"preferred": "true" if preferred else "false"}
         if name:
             query["name"] = name.strip()

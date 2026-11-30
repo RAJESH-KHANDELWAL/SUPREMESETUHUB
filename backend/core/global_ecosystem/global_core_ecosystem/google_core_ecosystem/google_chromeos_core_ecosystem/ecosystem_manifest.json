@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "chromeos",
+  "product_name": "Chromebook and ChromeOS",
+  "ecosystem_id": "GOOGLE-CHROMEOS-CORE-ECOSYSTEM",
+  "category": "ANDROID_PLATFORM",
+  "api": null,
+  "integration_mode": "SDK_INTEGRATION",
+  "availability": "SDK_CATALOG_LISTED_API_REVIEW_REQUIRED",
+  "authentication": {
+    "method": "Product-specific Google account, device, region and eligibility requirements; verify before enabling",
+    "scopes": []
+  },
+  "live_connection": false,
+  "purpose": "Operating system and computing platform for Chromebooks",
+  "when_to_use": "When users need operating system and computing platform for Chromebooks.",
+  "where_available": "Country, device, subscription and eligibility availability vary; Google notes that products are not available in all countries.",
+  "how_accessed": "Official Google app, website, supported device or developer SDK as applicable; exact integration path requires verification.",
+  "why_it_exists": "Operating system and computing platform for Chromebooks",
+  "source_catalog": "Google Products and Services",
+  "source_url": "https://about.google/products/",
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "API discovery, authentication, endpoints and transport",
+    "storage": "durable files and records",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}

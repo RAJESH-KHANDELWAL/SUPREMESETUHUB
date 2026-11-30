@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "wear_os",
+  "product_name": "Wear OS by Google",
+  "ecosystem_id": "GOOGLE-WEAR-OS-CORE-ECOSYSTEM",
+  "category": "ANDROID_PLATFORM",
+  "api": null,
+  "integration_mode": "SDK_INTEGRATION",
+  "availability": "SDK_CATALOG_LISTED_API_REVIEW_REQUIRED",
+  "authentication": {
+    "method": "Product-specific Google account, device, region and eligibility requirements; verify before enabling",
+    "scopes": []
+  },
+  "live_connection": false,
+  "purpose": "Wearable operating system and app development platform",
+  "when_to_use": "When users need wearable operating system and app development platform.",
+  "where_available": "Country, device, subscription and eligibility availability vary; Google notes that products are not available in all countries.",
+  "how_accessed": "Official Google app, website, supported device or developer SDK as applicable; exact integration path requires verification.",
+  "why_it_exists": "Wearable operating system and app development platform",
+  "source_catalog": "Google Products and Services",
+  "source_url": "https://about.google/products/",
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "API discovery, authentication, endpoints and transport",
+    "storage": "durable files and records",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}

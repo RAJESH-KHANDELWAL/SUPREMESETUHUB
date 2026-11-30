@@ -75,13 +75,17 @@ class GoogleAPIOfferingManager:
             api_status = "DISCONTINUED"
         elif "REPLACED" in availability:
             api_status = "REPLACED"
+        elif not api_name and "REVIEW_REQUIRED" in availability:
+            api_status = "API_DISCOVERY_REVIEW_REQUIRED"
         elif not api_name and integration_mode == "SDK_INTEGRATION":
             api_status = "SDK_INTEGRATION_ONLY"
         elif not api_name:
             api_status = "NO_PUBLIC_API_DECLARED"
         else:
             api_status = "API_DECLARED"
-        if not api_name:
+        if not api_name and "REVIEW_REQUIRED" in availability:
+            adapter_status = "DISCOVERY_REVIEW_REQUIRED"
+        elif not api_name:
             adapter_status = "NOT_APPLICABLE_NO_API_DECLARED"
         elif adapter_available:
             adapter_status = "PRODUCT_FAMILY_ADAPTER_AVAILABLE_NOT_LIVE_VERIFIED"
