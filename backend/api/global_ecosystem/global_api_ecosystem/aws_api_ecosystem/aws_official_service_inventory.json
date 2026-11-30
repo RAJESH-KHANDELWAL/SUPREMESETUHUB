@@ -1,0 +1,1898 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "aws",
+  "snapshot_date": "2026-11-30",
+  "inventory_type": "OFFICIAL_AWS_GENERAL_REFERENCE_SERVICE_ENDPOINTS_AND_QUOTAS",
+  "source_page": "https://docs.aws.amazon.com/general/latest/gr/aws-service-information.html",
+  "source_markdown": "https://docs.aws.amazon.com/general/latest/gr/aws-service-information.md",
+  "official_products_directory": "https://aws.amazon.com/products/",
+  "official_service_categories_reference": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/amazon-web-services-cloud-platform.html",
+  "official_reference_entry_count": 269,
+  "existing_api_family_count": 16,
+  "entries": [
+    {
+      "official_name": "Account access management",
+      "documentation_slug": "account-access",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon AI Operations",
+      "documentation_slug": "aiops_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amplify",
+      "documentation_slug": "amplify",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "API Gateway",
+      "documentation_slug": "apigateway",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS AppConfig",
+      "documentation_slug": "appconfig",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AppFabric",
+      "documentation_slug": "appfabric",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "ARC",
+      "documentation_slug": "arc",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "App Mesh",
+      "documentation_slug": "appmesh",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "App Runner",
+      "documentation_slug": "apprunner",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon AppFlow",
+      "documentation_slug": "appflow",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Application Auto Scaling",
+      "documentation_slug": "as-app",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Application Discovery Service",
+      "documentation_slug": "appdiscserv",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "MGN",
+      "documentation_slug": "mgn",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "WorkSpaces Applications",
+      "documentation_slug": "aas2",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS App Studio",
+      "documentation_slug": "appstudio",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS AppSync",
+      "documentation_slug": "appsync",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Athena",
+      "documentation_slug": "athena",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Audit Manager",
+      "documentation_slug": "audit-manager",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon A2I",
+      "documentation_slug": "a2i",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Aurora",
+      "documentation_slug": "aurora",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Aurora DSQL",
+      "documentation_slug": "dsql",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Auto Scaling",
+      "documentation_slug": "autoscaling_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS MCP Server",
+      "documentation_slug": "aws-mcp",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "B2B Data Interchange",
+      "documentation_slug": "b2bi-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Backup",
+      "documentation_slug": "bk",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Batch",
+      "documentation_slug": "batch",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Bedrock",
+      "documentation_slug": "bedrock",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Bedrock AgentCore",
+      "documentation_slug": "bedrock_agentcore",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Billing and Cost Management",
+      "documentation_slug": "billing",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Billing Conductor",
+      "documentation_slug": "billingconductor",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Braket",
+      "documentation_slug": "braket",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Certificate Manager",
+      "documentation_slug": "acm",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Chime",
+      "documentation_slug": "chime",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Chime SDK",
+      "documentation_slug": "chime-sdk",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Clean Rooms",
+      "documentation_slug": "clean-rooms",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Clean Rooms ML",
+      "documentation_slug": "clean-rooms-ml",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Cloud Control API",
+      "documentation_slug": "cloudcontrolapi",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Cloud9",
+      "documentation_slug": "cloud9",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Cloud Directory",
+      "documentation_slug": "clouddirectory",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Cloud WAN",
+      "documentation_slug": "cloudwan",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudFormation",
+      "documentation_slug": "cfn",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudFront",
+      "documentation_slug": "cf_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS CloudHSM",
+      "documentation_slug": "cloudhsm",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Cloud Map",
+      "documentation_slug": "cloud_map",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon CloudSearch",
+      "documentation_slug": "cloudsearch",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudShell",
+      "documentation_slug": "cloudshell",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon CodeCatalyst",
+      "documentation_slug": "codecatalyst",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Control Catalog",
+      "documentation_slug": "controlcatalog",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudTrail",
+      "documentation_slug": "ct",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch",
+      "documentation_slug": "cw_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Application Insights",
+      "documentation_slug": "applicationinsights",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Application Signals",
+      "documentation_slug": "cwApplicationSignals_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Events",
+      "documentation_slug": "cwe_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Internet Monitor",
+      "documentation_slug": "cwim_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Logs",
+      "documentation_slug": "cwl_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Network Synthetic Monitor",
+      "documentation_slug": "cwnm_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch OAM",
+      "documentation_slug": "cloudwatchoam",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Observability Admin",
+      "documentation_slug": "cwobsadmin",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Omni",
+      "documentation_slug": "cwomni",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch RUM",
+      "documentation_slug": "cw_rum_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CloudWatch Synthetics",
+      "documentation_slug": "cw-synthetics_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CodeArtifact",
+      "documentation_slug": "codeartifact",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CodeBuild",
+      "documentation_slug": "codebuild",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CodeCommit",
+      "documentation_slug": "codecommit",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS CodeConnections",
+      "documentation_slug": "codeconnections",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CodeDeploy",
+      "documentation_slug": "codedeploy",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CodeGuru Profiler",
+      "documentation_slug": "codeguru-profiler",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CodeGuru Reviewer",
+      "documentation_slug": "codeguru-reviewer",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CodeGuru Security",
+      "documentation_slug": "codeguru-security",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "CodePipeline",
+      "documentation_slug": "codepipeline",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS CodeStar Connections",
+      "documentation_slug": "codestar_connections",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS CodeStar Notifications",
+      "documentation_slug": "codestar_notifications",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Cognito",
+      "documentation_slug": "cognito",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Comprehend",
+      "documentation_slug": "comprehend",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Comprehend Medical",
+      "documentation_slug": "comprehend-med_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Compute Optimizer",
+      "documentation_slug": "compute-optimizer",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Config",
+      "documentation_slug": "awsconfig",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Connect Customer",
+      "documentation_slug": "connect_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Connect Health",
+      "documentation_slug": "connecthealth",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Control Tower",
+      "documentation_slug": "controltower",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Data Exchange",
+      "documentation_slug": "dataexchange",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon DataZone",
+      "documentation_slug": "datazone",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Data Lifecycle Manager",
+      "documentation_slug": "dlm",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Data Pipeline",
+      "documentation_slug": "datapipeline",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "DataSync",
+      "documentation_slug": "datasync",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS DMS",
+      "documentation_slug": "dms",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Deadline Cloud",
+      "documentation_slug": "deadlinecloud",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS DeepRacer",
+      "documentation_slug": "deepracer",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Detective",
+      "documentation_slug": "detective",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "DevOps Guru",
+      "documentation_slug": "devops-guru",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Device Farm",
+      "documentation_slug": "devicefarm",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Direct Connect",
+      "documentation_slug": "dc",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Directory Service",
+      "documentation_slug": "ds_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon DocumentDB",
+      "documentation_slug": "amazondocdb",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "DynamoDB",
+      "documentation_slug": "ddb",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Elastic Beanstalk",
+      "documentation_slug": "elasticbeanstalk",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon EBS",
+      "documentation_slug": "ebs-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon EC2",
+      "documentation_slug": "ec2-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon EC2 Auto Scaling",
+      "documentation_slug": "as",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "EC2 Image Builder",
+      "documentation_slug": "imagebuilder",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "EC2 Instance Connect",
+      "documentation_slug": "ec2-instance-connect",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon ECR",
+      "documentation_slug": "ecr",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon ECR Public",
+      "documentation_slug": "ecr-public",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon ECS",
+      "documentation_slug": "ecs-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon EKS",
+      "documentation_slug": "eks",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon EFS",
+      "documentation_slug": "elasticfilesystem",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Elastic Load Balancing",
+      "documentation_slug": "elb",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Elastic Disaster Recovery",
+      "documentation_slug": "drs",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "ElastiCache",
+      "documentation_slug": "elasticache-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Elemental Inference",
+      "documentation_slug": "elemental-inference",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon MemoryDB",
+      "documentation_slug": "memorydb-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Entity Resolution",
+      "documentation_slug": "entity-resolution",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS End User Messaging",
+      "documentation_slug": "end-user-messaging",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon EMR",
+      "documentation_slug": "emr",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "EventBridge",
+      "documentation_slug": "ev",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "EventBridge Pipes",
+      "documentation_slug": "ev_pipes",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "EventBridge Scheduler",
+      "documentation_slug": "eventbridgescheduler",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "EventBridge Schemas",
+      "documentation_slug": "eventbridgeschemas",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon EVS",
+      "documentation_slug": "evs",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "FinSpace",
+      "documentation_slug": "finspace",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS FIS",
+      "documentation_slug": "fis",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Firehose",
+      "documentation_slug": "fh",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Firewall Manager",
+      "documentation_slug": "firewallmanager",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Forecast",
+      "documentation_slug": "forecast",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Fraud Detector",
+      "documentation_slug": "fraud-detector",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "FreeRTOS",
+      "documentation_slug": "amazon-freertos",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon FSx",
+      "documentation_slug": "fsxn",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon GameLift Servers",
+      "documentation_slug": "gamelift",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon GameLift Streams",
+      "documentation_slug": "gameliftstreams",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Global Accelerator",
+      "documentation_slug": "global_accelerator",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Global Networks for Transit Gateways",
+      "documentation_slug": "network_manager",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Glue",
+      "documentation_slug": "glue",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "DataBrew",
+      "documentation_slug": "gluedatabrew",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Managed Grafana",
+      "documentation_slug": "grafana-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Ground Station",
+      "documentation_slug": "gs",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "GuardDuty",
+      "documentation_slug": "guardduty",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Health",
+      "documentation_slug": "awshealth",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "HealthImaging",
+      "documentation_slug": "healthimaging",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "HealthLake",
+      "documentation_slug": "Amazon-HealthLake",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS HealthOmics",
+      "documentation_slug": "healthomics-quotas",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "IAM",
+      "documentation_slug": "iam-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "IAM Access Analyzer",
+      "documentation_slug": "access-analyzer",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "IAM Identity Center",
+      "documentation_slug": "sso",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "IAM Roles Anywhere",
+      "documentation_slug": "rolesanywhere",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Incident Manager",
+      "documentation_slug": "incident-manager",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Inspector",
+      "documentation_slug": "inspector2",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT Core",
+      "documentation_slug": "iot-core",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT Device Defender",
+      "documentation_slug": "iot_device_defender",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT Device Management",
+      "documentation_slug": "iot_device_management",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT FleetWise",
+      "documentation_slug": "iotfleetwise",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT Wireless",
+      "documentation_slug": "iot-lorawan",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT Greengrass V1",
+      "documentation_slug": "greengrass",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT Greengrass V2",
+      "documentation_slug": "greengrassv2",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT SiteWise",
+      "documentation_slug": "iot-sitewise",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS IoT TwinMaker",
+      "documentation_slug": "iot-twinmaker",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon IVS",
+      "documentation_slug": "ivs",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Kendra",
+      "documentation_slug": "kendra",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Keyspaces",
+      "documentation_slug": "keyspaces",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS KMS",
+      "documentation_slug": "kms",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Kinesis Data Streams",
+      "documentation_slug": "ak",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Kinesis Video Streams",
+      "documentation_slug": "akv",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Lake Formation",
+      "documentation_slug": "lake-formation",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Lambda",
+      "documentation_slug": "lambda-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Launch Wizard",
+      "documentation_slug": "launchwizard",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Lex",
+      "documentation_slug": "lex",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "License Manager",
+      "documentation_slug": "licensemanager",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Lightsail",
+      "documentation_slug": "lightsail",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Location Service",
+      "documentation_slug": "location",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Lookout for Equipment",
+      "documentation_slug": "lookoutequipment",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Macie",
+      "documentation_slug": "macie",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Mainframe Modernization",
+      "documentation_slug": "m2",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon ML",
+      "documentation_slug": "machinelearning",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Managed Blockchain",
+      "documentation_slug": "managedblockchain",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Managed Service for Apache Flink",
+      "documentation_slug": "ka",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Managed Services",
+      "documentation_slug": "managedservices",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Management Console",
+      "documentation_slug": "mgmt-console",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon MWAA",
+      "documentation_slug": "mwaa",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Marketplace",
+      "documentation_slug": "aws-marketplace",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon MSK",
+      "documentation_slug": "msk",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon MSK Connect",
+      "documentation_slug": "msk-connect",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "MediaConnect",
+      "documentation_slug": "mediaconnect",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "MediaConvert",
+      "documentation_slug": "mediaconvert",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "MediaLive",
+      "documentation_slug": "medialive_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "MediaPackage",
+      "documentation_slug": "mediapackage",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "MediaTailor",
+      "documentation_slug": "mediatailor",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Migration Hub",
+      "documentation_slug": "migrationhubn",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Migration Hub Orchestrator",
+      "documentation_slug": "migrationhuborchestrator",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Migration Hub Refactor Spaces",
+      "documentation_slug": "migrationhub-refactor-spaces",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Migration Hub Strategy Recommendations",
+      "documentation_slug": "migrationhubstrategy",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Monitron",
+      "documentation_slug": "monitron",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon MQ",
+      "documentation_slug": "amazon-mq",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Neptune",
+      "documentation_slug": "neptune",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Network Firewall",
+      "documentation_slug": "network-firewall",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Network Security Manager",
+      "documentation_slug": "network-security-manager",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "OpenSearch Service",
+      "documentation_slug": "opensearch-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Oracle Database@AWS",
+      "documentation_slug": "odb-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Organizations",
+      "documentation_slug": "ao",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Outposts",
+      "documentation_slug": "outposts_region",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Payment Cryptography",
+      "documentation_slug": "payment-cryptography",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS PCS",
+      "documentation_slug": "pcs",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Personalize",
+      "documentation_slug": "personalize",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Pinpoint",
+      "documentation_slug": "pinpoint",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Polly",
+      "documentation_slug": "pol",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Private CA",
+      "documentation_slug": "pca",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Managed Service for Prometheus",
+      "documentation_slug": "prometheus-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Proton",
+      "documentation_slug": "proton",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Q Business",
+      "documentation_slug": "amazonq",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Q Developer",
+      "documentation_slug": "amazonqdev",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Quick Setup",
+      "documentation_slug": "quick-setup",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Quick Sight",
+      "documentation_slug": "quicksight",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS RAM",
+      "documentation_slug": "ram",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Recycle Bin",
+      "documentation_slug": "rbin",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Redshift",
+      "documentation_slug": "redshift-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Rekognition",
+      "documentation_slug": "rekognition",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon RDS",
+      "documentation_slug": "rds-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS re:Post Private",
+      "documentation_slug": "repostprivate",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Resilience Hub",
+      "documentation_slug": "resiliencehub",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Resource Explorer",
+      "documentation_slug": "arex",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Resource Groups and Tagging",
+      "documentation_slug": "arg",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Red Hat OpenShift Service on AWS",
+      "documentation_slug": "rosa",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Route 53",
+      "documentation_slug": "r53",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "SageMaker AI",
+      "documentation_slug": "sagemaker",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Secrets Manager",
+      "documentation_slug": "asm",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Security Lake",
+      "documentation_slug": "securitylake",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Security Hub CSPM",
+      "documentation_slug": "sechub",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Security Incident Response",
+      "documentation_slug": "securityir",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Service Quotas",
+      "documentation_slug": "servicequotas",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Serverless Application Repository",
+      "documentation_slug": "serverlessrepo",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Service Catalog endpoints and quotas",
+      "documentation_slug": "servicecatalog",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Shield Advanced",
+      "documentation_slug": "shield",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon S3",
+      "documentation_slug": "s3",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Glacier",
+      "documentation_slug": "s3glacier",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon SES",
+      "documentation_slug": "ses",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Signer",
+      "documentation_slug": "signer",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Sign-In",
+      "documentation_slug": "signin-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon SimpleDB",
+      "documentation_slug": "sdb",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon SNS",
+      "documentation_slug": "sns",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon SQS",
+      "documentation_slug": "sqs-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS STS",
+      "documentation_slug": "sts",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon SWF",
+      "documentation_slug": "swf-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Snow Family",
+      "documentation_slug": "snowball",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Step Functions",
+      "documentation_slug": "step-functions",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Storage Gateway",
+      "documentation_slug": "sg",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Support",
+      "documentation_slug": "awssupport",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Systems Manager",
+      "documentation_slug": "ssm",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Systems Manager for SAP",
+      "documentation_slug": "ssm-sap",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Textract",
+      "documentation_slug": "textract",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Timestream",
+      "documentation_slug": "timestream",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS TNB",
+      "documentation_slug": "tnb",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Transform",
+      "documentation_slug": "aws-transform",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Transcribe",
+      "documentation_slug": "transcribe",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Transfer Family",
+      "documentation_slug": "transfer-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon Translate",
+      "documentation_slug": "translate-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Trusted Advisor API",
+      "documentation_slug": "trustedadvisor-pas",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "User Notifications",
+      "documentation_slug": "notifications",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS User Experience Customization",
+      "documentation_slug": "uxc",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Verified Access",
+      "documentation_slug": "verified-access-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Verified Permissions",
+      "documentation_slug": "verifiedpermissions",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon VPC",
+      "documentation_slug": "vpc-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "VPC Lattice",
+      "documentation_slug": "vpc-lattice-service",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS WAF",
+      "documentation_slug": "waf",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS WAF Classic",
+      "documentation_slug": "waf-classic",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Well-Architected",
+      "documentation_slug": "wellarchitected",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "AWS Wickr",
+      "documentation_slug": "wickr",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon WorkMail",
+      "documentation_slug": "workmail",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon WorkSpaces",
+      "documentation_slug": "wsp",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon WorkSpaces Instances",
+      "documentation_slug": "wsp-instances",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "Amazon WorkSpaces Secure Browser",
+      "documentation_slug": "workspacesweb",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    },
+    {
+      "official_name": "X-Ray",
+      "documentation_slug": "xray",
+      "source": "AWS_GENERAL_REFERENCE",
+      "catalog_only": true,
+      "live_connection_verified": false
+    }
+  ],
+  "completeness_note": "This file transcribes the AWS General Reference service endpoints and quotas index as a dated snapshot. It is an official technical reference list, not the entire AWS product catalogue and not proof that every listed item has a dedicated manager, API entitlement, regional availability, or live integration. AWS describes its overall portfolio as 200+ services. Product discovery and lifecycle should also be checked against the AWS products directory and AWS documentation categories."
+}

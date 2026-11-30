@@ -86,3 +86,10 @@ Core does not authenticate to AWS, resolve credentials, sign requests, call AWS 
 Prefer IAM roles, workload identity federation and short-lived credentials. Never store raw AWS keys, session tokens or private keys in Core. Opaque credential references and trusted tenant/account context only. Least-privilege IAM and resource ownership checks remain mandatory in the API/application layers. Elevated, destructive, write, deploy, rotation, revocation and spend-affecting operations require explicit approval and audit. Core capability metadata is not an IAM grant.
 
 All 16 families remain `CORE_CATALOG_ONLY`; API availability is unverified (`null`), live connections verified: 0, credentials stored: 0, AWS API calls performed by Core: 0. These are metadata/control-plane claims only, not proof of account authorization or production connectivity.
+
+## Manager parity and official service reference
+- All 16 AWS Core service-family packages expose both `manager.py` and `manager.php`.
+- All 11 `aws_shared_*_core_ecosystem` support packages expose both Python and PHP manager entry points.
+- The AWS API provider root exposes `manager.py` and `manager.php`; each of its 16 API family packages also exposes both manager files.
+- `backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/aws_official_service_inventory.json` snapshots 269 named entries from the official AWS General Reference service endpoints and quotas index (2026-11-30).
+- The 269-entry file is a dated technical-reference snapshot, not a claim that it is the entire AWS product catalogue or that every item has a dedicated integration. AWS describes its wider portfolio as 200+ services; official product and documentation indexes remain the source of truth for ongoing discovery.
