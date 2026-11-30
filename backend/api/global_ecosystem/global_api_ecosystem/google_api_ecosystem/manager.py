@@ -14,7 +14,7 @@ class GoogleAPIEcosystemManager:
 
     def status(self) -> dict[str, Any]:
         catalog = GOOGLE_API_ECOSYSTEM
-        return {"success": True, "provider": self.PROVIDER, "name": self.NAME, "status": catalog["status"], "api_count": len(catalog["children"]), "api_family_count": len(catalog["children"]), "product_count": len(GOOGLE_API_PRODUCTS), "live_connection_verified": False, "api_calls_performed": 0}
+        return {"success": True, "provider": self.PROVIDER, "name": self.NAME, "status": catalog["status"], "api_count": len(GOOGLE_API_PRODUCTS), "product_count": len(GOOGLE_API_PRODUCTS), "api_family_count": len(catalog["children"]), "adapter_family_count": len(catalog["children"]), "live_connection_verified": False, "api_calls_performed": 0}
 
     def list_groups(self) -> dict[str, Any]:
         return list_google_api_groups()
