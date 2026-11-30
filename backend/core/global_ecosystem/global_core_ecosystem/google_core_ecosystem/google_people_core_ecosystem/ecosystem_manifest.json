@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "google",
+  "product_id": "contacts",
+  "product_name": "Google Contacts",
+  "core_family": "Google People",
+  "category": "CONTACTS",
+  "api": "People API",
+  "integration_mode": "USER_OAUTH",
+  "availability": "API_AVAILABLE",
+  "authentication": {
+    "method": "Google OAuth 2.0",
+    "scopes": ["https://www.googleapis.com/auth/contacts.readonly"],
+    "least_privilege": true
+  },
+  "live_connection": false,
+  "layer_boundaries": {
+    "core": "provider identity, capability metadata, lifecycle, policy and readiness",
+    "api": "People API OAuth and HTTP transport",
+    "storage": "durable contact records and files",
+    "database": "persistence and migrations",
+    "runtime": "jobs and queues",
+    "application": "sessions, consent and user interface"
+  }
+}
