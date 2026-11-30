@@ -1,0 +1,775 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "apple",
+  "inventory_name": "Apple official offerings ecosystem inventory",
+  "inventory_scope": "Official Apple product and service families, platforms, developer tools, software, business, education, support and services. Catalog-level taxonomy, not every hardware SKU, regional offer, app feature, framework symbol, API endpoint, or third-party App Store app.",
+  "source_checked_on": "2026-11-30",
+  "sources": [
+    "https://www.apple.com/store",
+    "https://www.apple.com/os/",
+    "https://developer.apple.com/technologies/",
+    "https://developer.apple.com/documentation/",
+    "https://www.apple.com/services/",
+    "https://www.apple.com/apps/",
+    "https://www.apple.com/education/",
+    "https://www.apple.com/business/",
+    "https://www.apple.com/support/",
+    "https://www.apple.com/security/",
+    "https://www.apple.com/in/newsroom/2026/03/introducing-apple-business/"
+  ],
+  "category_count": 12,
+  "offering_count": 132,
+  "categories": [
+    {
+      "id": "hardware_products",
+      "name": "Hardware product families",
+      "source": "https://www.apple.com/store",
+      "items": [
+        {
+          "id": "iphone",
+          "name": "iPhone",
+          "kind": "smartphone"
+        },
+        {
+          "id": "mac",
+          "name": "Mac",
+          "kind": "personal_computer"
+        },
+        {
+          "id": "ipad",
+          "name": "iPad",
+          "kind": "tablet"
+        },
+        {
+          "id": "apple_watch",
+          "name": "Apple Watch",
+          "kind": "wearable"
+        },
+        {
+          "id": "apple_vision_pro",
+          "name": "Apple Vision Pro",
+          "kind": "spatial_computing_device"
+        },
+        {
+          "id": "airpods",
+          "name": "AirPods",
+          "kind": "audio_accessory"
+        },
+        {
+          "id": "apple_tv_4k",
+          "name": "Apple TV 4K",
+          "kind": "home_media_device"
+        },
+        {
+          "id": "homepod",
+          "name": "HomePod",
+          "kind": "smart_speaker"
+        },
+        {
+          "id": "airtag",
+          "name": "AirTag",
+          "kind": "item_tracker"
+        },
+        {
+          "id": "apple_displays",
+          "name": "Apple displays",
+          "kind": "display_accessory"
+        },
+        {
+          "id": "apple_accessories",
+          "name": "Apple accessories",
+          "kind": "accessory_family"
+        }
+      ]
+    },
+    {
+      "id": "operating_systems",
+      "name": "Operating systems and platform software",
+      "source": "https://www.apple.com/os/",
+      "items": [
+        {
+          "id": "ios",
+          "name": "iOS",
+          "kind": "operating_system"
+        },
+        {
+          "id": "ipados",
+          "name": "iPadOS",
+          "kind": "operating_system"
+        },
+        {
+          "id": "macos",
+          "name": "macOS",
+          "kind": "operating_system"
+        },
+        {
+          "id": "watchos",
+          "name": "watchOS",
+          "kind": "operating_system"
+        },
+        {
+          "id": "tvos",
+          "name": "tvOS",
+          "kind": "operating_system"
+        },
+        {
+          "id": "visionos",
+          "name": "visionOS",
+          "kind": "operating_system"
+        },
+        {
+          "id": "homepod_software",
+          "name": "HomePod software",
+          "kind": "platform_software"
+        }
+      ]
+    },
+    {
+      "id": "developer_tools",
+      "name": "Developer tools and distribution",
+      "source": "https://developer.apple.com/technologies/",
+      "items": [
+        {
+          "id": "xcode",
+          "name": "Xcode",
+          "kind": "ide"
+        },
+        {
+          "id": "xcode_cloud",
+          "name": "Xcode Cloud",
+          "kind": "ci_cd_service"
+        },
+        {
+          "id": "app_store_connect",
+          "name": "App Store Connect",
+          "kind": "developer_portal"
+        },
+        {
+          "id": "testflight",
+          "name": "TestFlight",
+          "kind": "beta_distribution"
+        },
+        {
+          "id": "transporter",
+          "name": "Transporter",
+          "kind": "app_delivery_tool"
+        },
+        {
+          "id": "swift_playgrounds",
+          "name": "Swift Playgrounds",
+          "kind": "learning_development_tool"
+        },
+        {
+          "id": "command_line_tools",
+          "name": "Command Line Tools",
+          "kind": "developer_tool"
+        },
+        {
+          "id": "sf_symbols",
+          "name": "SF Symbols",
+          "kind": "design_tool"
+        },
+        {
+          "id": "reality_composer_pro",
+          "name": "Reality Composer Pro",
+          "kind": "spatial_authoring_tool"
+        },
+        {
+          "id": "game_porting_toolkit",
+          "name": "Game Porting Toolkit",
+          "kind": "developer_tool"
+        },
+        {
+          "id": "feedback_assistant",
+          "name": "Feedback Assistant",
+          "kind": "developer_feedback_tool"
+        },
+        {
+          "id": "icon_composer",
+          "name": "Icon Composer",
+          "kind": "design_tool"
+        },
+        {
+          "id": "maps_tools",
+          "name": "Maps Tools",
+          "kind": "developer_tool"
+        },
+        {
+          "id": "metal_developer_tools",
+          "name": "Metal Developer Tools",
+          "kind": "developer_tool"
+        },
+        {
+          "id": "push_notifications_console",
+          "name": "Push Notifications Console",
+          "kind": "developer_tool"
+        },
+        {
+          "id": "cloudkit_console",
+          "name": "CloudKit Console",
+          "kind": "developer_tool"
+        }
+      ]
+    },
+    {
+      "id": "languages_frameworks",
+      "name": "Programming languages and developer frameworks",
+      "source": "https://developer.apple.com/documentation/",
+      "items": [
+        {
+          "id": "swift",
+          "name": "Swift",
+          "kind": "programming_language"
+        },
+        {
+          "id": "objective_c",
+          "name": "Objective-C",
+          "kind": "programming_language"
+        },
+        {
+          "id": "cpp",
+          "name": "C++",
+          "kind": "programming_language"
+        },
+        {
+          "id": "swiftui",
+          "name": "SwiftUI",
+          "kind": "ui_framework"
+        },
+        {
+          "id": "uikit",
+          "name": "UIKit",
+          "kind": "ui_framework"
+        },
+        {
+          "id": "appkit",
+          "name": "AppKit",
+          "kind": "app_framework"
+        },
+        {
+          "id": "swiftdata",
+          "name": "SwiftData",
+          "kind": "data_framework"
+        },
+        {
+          "id": "swift_testing",
+          "name": "Swift Testing",
+          "kind": "testing_framework"
+        },
+        {
+          "id": "webkit",
+          "name": "WebKit",
+          "kind": "web_framework"
+        },
+        {
+          "id": "metal",
+          "name": "Metal",
+          "kind": "graphics_framework"
+        },
+        {
+          "id": "realitykit",
+          "name": "RealityKit",
+          "kind": "spatial_framework"
+        },
+        {
+          "id": "arkit",
+          "name": "ARKit",
+          "kind": "augmented_reality_framework"
+        },
+        {
+          "id": "coreml",
+          "name": "Core ML",
+          "kind": "machine_learning_framework"
+        },
+        {
+          "id": "vision",
+          "name": "Vision",
+          "kind": "computer_vision_framework"
+        },
+        {
+          "id": "avfoundation",
+          "name": "AVFoundation",
+          "kind": "media_framework"
+        },
+        {
+          "id": "healthkit",
+          "name": "HealthKit",
+          "kind": "health_framework"
+        },
+        {
+          "id": "homekit",
+          "name": "HomeKit",
+          "kind": "home_automation_framework"
+        },
+        {
+          "id": "cloudkit",
+          "name": "CloudKit",
+          "kind": "cloud_framework"
+        }
+      ]
+    },
+    {
+      "id": "consumer_services",
+      "name": "Consumer digital services",
+      "source": "https://www.apple.com/services/",
+      "items": [
+        {
+          "id": "icloud_plus",
+          "name": "iCloud+",
+          "kind": "cloud_subscription_service"
+        },
+        {
+          "id": "apple_music",
+          "name": "Apple Music",
+          "kind": "music_streaming_service"
+        },
+        {
+          "id": "apple_tv_plus",
+          "name": "Apple TV+",
+          "kind": "video_streaming_service"
+        },
+        {
+          "id": "apple_arcade",
+          "name": "Apple Arcade",
+          "kind": "gaming_subscription_service"
+        },
+        {
+          "id": "apple_fitness_plus",
+          "name": "Apple Fitness+",
+          "kind": "fitness_subscription_service"
+        },
+        {
+          "id": "apple_news_plus",
+          "name": "Apple News+",
+          "kind": "news_subscription_service"
+        },
+        {
+          "id": "apple_one",
+          "name": "Apple One",
+          "kind": "service_bundle"
+        },
+        {
+          "id": "apple_podcasts",
+          "name": "Apple Podcasts",
+          "kind": "podcast_service"
+        },
+        {
+          "id": "apple_books",
+          "name": "Apple Books",
+          "kind": "book_store_and_reader"
+        },
+        {
+          "id": "apple_maps",
+          "name": "Apple Maps",
+          "kind": "mapping_service"
+        },
+        {
+          "id": "shazam",
+          "name": "Shazam",
+          "kind": "music_identification_service"
+        }
+      ]
+    },
+    {
+      "id": "commerce_payments",
+      "name": "Commerce, payments and distribution",
+      "source": "https://developer.apple.com/technologies/",
+      "items": [
+        {
+          "id": "app_store",
+          "name": "App Store",
+          "kind": "app_distribution_platform"
+        },
+        {
+          "id": "mac_app_store",
+          "name": "Mac App Store",
+          "kind": "app_distribution_platform"
+        },
+        {
+          "id": "in_app_purchase",
+          "name": "In-App Purchase",
+          "kind": "commerce_capability"
+        },
+        {
+          "id": "storekit",
+          "name": "StoreKit",
+          "kind": "commerce_framework"
+        },
+        {
+          "id": "apple_pay",
+          "name": "Apple Pay",
+          "kind": "payment_platform"
+        },
+        {
+          "id": "apple_wallet",
+          "name": "Apple Wallet",
+          "kind": "digital_wallet"
+        },
+        {
+          "id": "tap_to_pay_iphone",
+          "name": "Tap to Pay on iPhone",
+          "kind": "payment_acceptance"
+        },
+        {
+          "id": "apple_card",
+          "name": "Apple Card",
+          "kind": "financial_product"
+        },
+        {
+          "id": "apple_cash",
+          "name": "Apple Cash",
+          "kind": "financial_service"
+        },
+        {
+          "id": "apple_gift_cards",
+          "name": "Apple Gift Cards",
+          "kind": "stored_value_product"
+        }
+      ]
+    },
+    {
+      "id": "identity_security_privacy",
+      "name": "Identity, security and privacy",
+      "source": "https://developer.apple.com/security/",
+      "items": [
+        {
+          "id": "apple_account",
+          "name": "Apple Account",
+          "kind": "identity_account"
+        },
+        {
+          "id": "sign_in_with_apple",
+          "name": "Sign in with Apple",
+          "kind": "identity_service"
+        },
+        {
+          "id": "face_id",
+          "name": "Face ID",
+          "kind": "biometric_authentication"
+        },
+        {
+          "id": "touch_id",
+          "name": "Touch ID",
+          "kind": "biometric_authentication"
+        },
+        {
+          "id": "passkeys",
+          "name": "Passkeys",
+          "kind": "authentication_standard"
+        },
+        {
+          "id": "icloud_private_relay",
+          "name": "iCloud Private Relay",
+          "kind": "privacy_service"
+        },
+        {
+          "id": "advanced_data_protection",
+          "name": "Advanced Data Protection for iCloud",
+          "kind": "security_feature"
+        },
+        {
+          "id": "find_my",
+          "name": "Find My",
+          "kind": "device_and_item_location_service"
+        },
+        {
+          "id": "lockdown_mode",
+          "name": "Lockdown Mode",
+          "kind": "security_feature"
+        },
+        {
+          "id": "app_tracking_transparency",
+          "name": "App Tracking Transparency",
+          "kind": "privacy_framework"
+        }
+      ]
+    },
+    {
+      "id": "media_creativity_productivity",
+      "name": "Media, creativity and productivity apps",
+      "source": "https://www.apple.com/apps/",
+      "items": [
+        {
+          "id": "final_cut_pro",
+          "name": "Final Cut Pro",
+          "kind": "video_creation_software"
+        },
+        {
+          "id": "logic_pro",
+          "name": "Logic Pro",
+          "kind": "audio_creation_software"
+        },
+        {
+          "id": "motion",
+          "name": "Motion",
+          "kind": "motion_graphics_software"
+        },
+        {
+          "id": "compressor",
+          "name": "Compressor",
+          "kind": "media_encoding_software"
+        },
+        {
+          "id": "mainstage",
+          "name": "MainStage",
+          "kind": "music_performance_software"
+        },
+        {
+          "id": "pages",
+          "name": "Pages",
+          "kind": "productivity_app"
+        },
+        {
+          "id": "numbers",
+          "name": "Numbers",
+          "kind": "productivity_app"
+        },
+        {
+          "id": "keynote",
+          "name": "Keynote",
+          "kind": "productivity_app"
+        },
+        {
+          "id": "freeform",
+          "name": "Freeform",
+          "kind": "collaboration_app"
+        },
+        {
+          "id": "garageband",
+          "name": "GarageBand",
+          "kind": "music_creation_app"
+        },
+        {
+          "id": "imovie",
+          "name": "iMovie",
+          "kind": "video_editing_app"
+        },
+        {
+          "id": "photos",
+          "name": "Photos",
+          "kind": "photo_management_app"
+        },
+        {
+          "id": "safari",
+          "name": "Safari",
+          "kind": "web_browser"
+        },
+        {
+          "id": "messages",
+          "name": "Messages",
+          "kind": "communication_app"
+        },
+        {
+          "id": "facetime",
+          "name": "FaceTime",
+          "kind": "communication_app"
+        },
+        {
+          "id": "mail",
+          "name": "Mail",
+          "kind": "communication_app"
+        },
+        {
+          "id": "calendar",
+          "name": "Calendar",
+          "kind": "productivity_app"
+        },
+        {
+          "id": "notes",
+          "name": "Notes",
+          "kind": "productivity_app"
+        },
+        {
+          "id": "reminders",
+          "name": "Reminders",
+          "kind": "productivity_app"
+        }
+      ]
+    },
+    {
+      "id": "health_fitness_home_automotive",
+      "name": "Health, fitness, home and automotive ecosystem",
+      "source": "https://www.apple.com/healthcare/",
+      "items": [
+        {
+          "id": "health_app",
+          "name": "Health app",
+          "kind": "health_app"
+        },
+        {
+          "id": "fitness_app",
+          "name": "Fitness app",
+          "kind": "fitness_app"
+        },
+        {
+          "id": "apple_home",
+          "name": "Apple Home",
+          "kind": "smart_home_platform"
+        },
+        {
+          "id": "apple_home_app",
+          "name": "Apple Home app",
+          "kind": "smart_home_app"
+        },
+        {
+          "id": "carplay",
+          "name": "CarPlay",
+          "kind": "in_vehicle_platform"
+        },
+        {
+          "id": "apple_fitness_services",
+          "name": "Apple Watch health and fitness features",
+          "kind": "device_capability"
+        },
+        {
+          "id": "researchkit",
+          "name": "ResearchKit",
+          "kind": "research_framework"
+        },
+        {
+          "id": "carekit",
+          "name": "CareKit",
+          "kind": "care_framework"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education products and programs",
+      "source": "https://www.apple.com/education/",
+      "items": [
+        {
+          "id": "apple_school_manager",
+          "name": "Apple School Manager",
+          "kind": "education_device_and_content_management"
+        },
+        {
+          "id": "schoolwork",
+          "name": "Schoolwork",
+          "kind": "education_app"
+        },
+        {
+          "id": "classroom",
+          "name": "Classroom",
+          "kind": "education_app"
+        },
+        {
+          "id": "everyone_can_code",
+          "name": "Everyone Can Code",
+          "kind": "education_program"
+        },
+        {
+          "id": "everyone_can_create",
+          "name": "Everyone Can Create",
+          "kind": "education_program"
+        },
+        {
+          "id": "apple_teacher",
+          "name": "Apple Teacher",
+          "kind": "educator_learning_program"
+        }
+      ]
+    },
+    {
+      "id": "business_enterprise",
+      "name": "Business and enterprise offerings",
+      "source": "https://www.apple.com/business/",
+      "items": [
+        {
+          "id": "apple_business",
+          "name": "Apple Business",
+          "kind": "business_platform"
+        },
+        {
+          "id": "apple_device_enrollment_program",
+          "name": "Automated Device Enrollment",
+          "kind": "device_deployment_program"
+        },
+        {
+          "id": "applecare_enterprise",
+          "name": "AppleCare for Enterprise",
+          "kind": "enterprise_support"
+        },
+        {
+          "id": "apple_professional_services",
+          "name": "Apple Professional Services",
+          "kind": "deployment_consulting"
+        },
+        {
+          "id": "apple_partner_network",
+          "name": "Apple Partner Network",
+          "kind": "partner_program"
+        },
+        {
+          "id": "apple_professional_training",
+          "name": "Apple Professional Training",
+          "kind": "training_service"
+        },
+        {
+          "id": "apple_business_app",
+          "name": "Apple Business app",
+          "kind": "business_companion_app"
+        },
+        {
+          "id": "apple_business_blueprints",
+          "name": "Apple Business Blueprints",
+          "kind": "device_deployment_capability"
+        },
+        {
+          "id": "apple_business_email_calendar_directory",
+          "name": "Apple Business email, calendar and directory",
+          "kind": "business_collaboration_service"
+        },
+        {
+          "id": "apple_business_brand_and_location_management",
+          "name": "Apple Business brand and location management",
+          "kind": "business_presence_capability"
+        }
+      ]
+    },
+    {
+      "id": "support_repair_finance",
+      "name": "Support, repair and financial services",
+      "source": "https://www.apple.com/support/",
+      "items": [
+        {
+          "id": "applecare_plus",
+          "name": "AppleCare+",
+          "kind": "extended_support_plan"
+        },
+        {
+          "id": "applecare_one",
+          "name": "AppleCare One",
+          "kind": "support_bundle"
+        },
+        {
+          "id": "apple_store_genius_bar",
+          "name": "Genius Bar",
+          "kind": "technical_support_service"
+        },
+        {
+          "id": "apple_repair",
+          "name": "Apple repair services",
+          "kind": "repair_service"
+        },
+        {
+          "id": "apple_trade_in",
+          "name": "Apple Trade In",
+          "kind": "trade_in_program"
+        },
+        {
+          "id": "apple_financing",
+          "name": "Apple financing options",
+          "kind": "financing_service"
+        }
+      ]
+    }
+  ],
+  "classification_rules": [
+    "Hardware product families are not API integrations.",
+    "Operating systems are platforms, not independent APIs.",
+    "Developer tools and services are distinct from frameworks and APIs.",
+    "Consumer subscriptions and business/education services are recorded separately from developer SDKs.",
+    "Availability, naming and entitlements may vary by country, operating system version and account type."
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "provider": "apple",
-  "inventory_scope": "Developer-facing API, protocol, SDK, and integration catalog. The category field distinguishes callable web APIs from client frameworks and protocol-based integrations; not every entry is a REST API.",
+  "inventory_scope": "Developer-facing API, protocol, SDK, and integration catalog. The category field distinguishes callable web APIs from client frameworks and protocol-based integrations; not every entry is a REST API. This catalog now includes documented native Apple SDK/framework API families in addition to web APIs and protocols. It remains a family-level index, not an enumeration of every class, method, symbol, endpoint, entitlement, or OS-version availability. Includes the Apple Business API, Apple School Manager API, and School Manager Roster API as separately documented web-service families.",
   "source": "https://developer.apple.com/documentation/",
   "source_checked_on": "2026-11-30",
   "entries": [
@@ -103,11 +103,238 @@
       "transport": "PassKit / Apple Pay JS / payment processor integration",
       "official_docs": "https://developer.apple.com/apple-pay/",
       "status": "integration_not_generic_rest_api"
+    },
+    {
+      "id": "core_location",
+      "name": "Core Location",
+      "folder": "apple_core_location_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/corelocation",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "mapkit",
+      "name": "MapKit",
+      "folder": "apple_mapkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/mapkit",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "healthkit",
+      "name": "HealthKit",
+      "folder": "apple_healthkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/healthkit",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "homekit",
+      "name": "HomeKit",
+      "folder": "apple_homekit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/homekit",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "core_bluetooth",
+      "name": "Core Bluetooth",
+      "folder": "apple_core_bluetooth_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/corebluetooth",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "core_nfc",
+      "name": "Core NFC",
+      "folder": "apple_core_nfc_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/corenfc",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "core_motion",
+      "name": "Core Motion",
+      "folder": "apple_core_motion_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/coremotion",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "eventkit",
+      "name": "EventKit",
+      "folder": "apple_eventkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/eventkit",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "contacts",
+      "name": "Contacts framework",
+      "folder": "apple_contacts_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/contacts",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "photos",
+      "name": "Photos framework",
+      "folder": "apple_photos_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/photos",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "avfoundation",
+      "name": "AVFoundation",
+      "folder": "apple_avfoundation_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/avfoundation",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "vision",
+      "name": "Vision",
+      "folder": "apple_vision_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/vision",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "core_ml",
+      "name": "Core ML",
+      "folder": "apple_core_ml_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/coreml",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "natural_language",
+      "name": "Natural Language",
+      "folder": "apple_natural_language_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/naturallanguage",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "speech",
+      "name": "Speech",
+      "folder": "apple_speech_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/speech",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "arkit",
+      "name": "ARKit",
+      "folder": "apple_arkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/arkit",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "nearby_interaction",
+      "name": "Nearby Interaction",
+      "folder": "apple_nearby_interaction_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/nearbyinteraction",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "authentication_services",
+      "name": "Authentication Services",
+      "folder": "apple_authentication_services_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/authenticationservices",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "network",
+      "name": "Network framework",
+      "folder": "apple_network_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/network",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "multipeer_connectivity",
+      "name": "Multipeer Connectivity",
+      "folder": "apple_multipeer_connectivity_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/multipeerconnectivity",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "roomplan",
+      "name": "RoomPlan",
+      "folder": "apple_roomplan_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/roomplan",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "passkit",
+      "name": "PassKit",
+      "folder": "apple_passkit_api_ecosystem",
+      "kind": "CLIENT_FRAMEWORK",
+      "transport": "Native Apple platform SDK; callable APIs depend on platform and entitlement availability",
+      "official_docs": "https://developer.apple.com/documentation/passkit",
+      "status": "documented_sdk_framework"
+    },
+    {
+      "id": "apple_business",
+      "name": "Apple Business API",
+      "folder": "apple_business_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "HTTPS/JSON; OAuth 2.0 bearer token",
+      "official_docs": "https://developer.apple.com/documentation/applebusinessapi",
+      "status": "documented_api"
+    },
+    {
+      "id": "apple_school_manager",
+      "name": "Apple School Manager API",
+      "folder": "apple_school_manager_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "HTTPS/JSON; OAuth 2.0 bearer token",
+      "official_docs": "https://developer.apple.com/documentation/appleschoolmanagerapi",
+      "status": "documented_api"
+    },
+    {
+      "id": "apple_school_roster",
+      "name": "Apple School Manager Roster API",
+      "folder": "apple_school_roster_api_ecosystem",
+      "kind": "REST_API",
+      "transport": "HTTPS/JSON; organization-authorized roster integration",
+      "official_docs": "https://developer.apple.com/documentation/rosterapi",
+      "status": "documented_api"
     }
   ],
   "notes": [
     "Only entries explicitly typed REST_API, REST_AND_OAUTH_INTEGRATION, HTTP2_PROVIDER_API, or REST-style web service should be described as web endpoints; StoreKit is a native client framework.",
     "Apple Pay integrations depend on platform APIs and payment processors; do not invent a generic Apple Pay REST endpoint.",
-    "CloudKit Web Services endpoint lifecycle must be checked against current Apple documentation before implementing a live connector."
+    "CloudKit Web Services endpoint lifecycle must be checked against current Apple documentation before implementing a live connector.",
+    "Client framework entries represent native SDK API surfaces, not standalone REST endpoints. Verify platform availability, entitlements, privacy permissions and OS-version constraints against each linked documentation page before implementation.",
+    "Apple Business launched in April 2026 and replaced Apple Business Essentials, Apple Business Manager, and Apple Business Connect as standalone services; their capabilities are represented under Apple Business, not as current separate products."
   ]
 }
