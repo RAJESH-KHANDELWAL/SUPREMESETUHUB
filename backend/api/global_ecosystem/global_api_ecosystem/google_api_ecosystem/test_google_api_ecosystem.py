@@ -48,7 +48,10 @@ def test_api_groups_cover_every_registered_api_exactly_once():
 def test_api_manager_does_not_claim_live_connectivity():
     manager = get_manager()
     status = manager.status()
-    assert status["api_count"] == 23
+    assert status["api_count"] == 129
+    assert status["product_count"] == 129
+    assert status["api_family_count"] == 23
+    assert manager.list_products()["count"] == 129
     assert status["live_connection_verified"] is False
     assert manager.get_api("gmail")["folder"] == "google_gmail_api_ecosystem"
     assert manager.get_api("unknown-google-api") is None
