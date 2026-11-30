@@ -35,3 +35,11 @@ def test_api_catalog_does_not_claim_unverified_apis_or_live_connections():
     for item in catalog.GOOGLE_API_PRODUCTS:
         assert item["live_connection_verified"] is False
         assert item["api_status"] in {"NOT_VERIFIED", "NO_OFFICIAL_API_RECORDED"}
+
+
+def test_provider_managers_report_equal_129_product_coverage():
+    from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.manager import get_manager as get_core_manager
+    from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.manager import get_manager as get_api_manager
+
+    assert get_core_manager().status()["product_count"] == 129
+    assert get_api_manager().status()["product_count"] == 129
