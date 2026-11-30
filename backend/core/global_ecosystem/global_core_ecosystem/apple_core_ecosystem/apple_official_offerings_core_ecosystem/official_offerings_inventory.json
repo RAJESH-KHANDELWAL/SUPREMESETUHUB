@@ -149,7 +149,7 @@
           "kind": "beta_distribution"
         },
         {
-          "id": "transport​​er",
+          "id": "transporter",
           "name": "Transporter",
           "kind": "app_delivery_tool"
         },
@@ -606,9 +606,9 @@
           "kind": "smart_home_platform"
         },
         {
-          "id": "homekit",
-          "name": "HomeKit",
-          "kind": "smart_home_framework"
+          "id": "apple_home_app",
+          "name": "Apple Home app",
+          "kind": "smart_home_app"
         },
         {
           "id": "carplay",
