@@ -1,19 +1,8 @@
 <?php
-/** Product-level Google API manager; never assumes undocumented endpoints. */
+/** Product-level Google API manager; official API contract is verified separately. */
 final class GoogleProductAPIManager
 {
-    public const API = {
-    'provider' => "google",
-    'product_id' => "google_document_ai",
-    'product_name' => "Google Cloud Document AI",
-    'api_folder' => "google_document_ai_api_ecosystem",
-    'official_api_name' => "Document AI API",
-    'api_status' => "NOT_VERIFIED",
-    'official_documentation_url' => null,
-    'verification_note' => "API name carried forward from the legacy product index; verify against current official documentation before implementing methods or scopes.",
-    'live_connection_verified' => false
-};
-    public static function getApi(): array { return self::API; }
+    public static function getApi(): array { return ['provider' => 'google', 'product_id' => 'google_document_ai', 'product_name' => 'Google Cloud Document AI', 'api_folder' => 'google_document_ai_api_ecosystem', 'official_api_name' => 'Document AI API', 'api_status' => 'NOT_VERIFIED', 'official_documentation_url' => null, 'verification_note' => 'Legacy index mapping only; verify the current official documentation before adding endpoints, scopes or methods.', 'live_connection_verified' => false]; }
     public static function status(): array { return ['success' => true, 'api_calls_performed' => 0] + self::getApi(); }
-    public static function isImplementable(): bool { return self::API['api_status'] === 'VERIFIED_OFFICIAL_API'; }
+    public static function isImplementable(): bool { return self::getApi()['api_status'] === 'VERIFIED_OFFICIAL_API'; }
 }

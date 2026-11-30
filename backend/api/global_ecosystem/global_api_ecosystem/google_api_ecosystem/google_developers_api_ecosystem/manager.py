@@ -1,29 +1,16 @@
-"""Product-level Google API manager; never assumes undocumented endpoints."""
+"""Product-level Google API manager; official API contract is verified separately."""
 from __future__ import annotations
+import json
 
-API = {
-    "provider": "google",
-    "product_id": "google_developers",
-    "product_name": "Google Developers",
-    "api_folder": "google_developers_api_ecosystem",
-    "official_api_name": null,
-    "api_status": "NO_OFFICIAL_API_RECORDED",
-    "official_documentation_url": null,
-    "verification_note": "No official API is recorded in the legacy product index; do not invent endpoints or scopes.",
-    "live_connection_verified": false
-}
+API = json.loads("{\"provider\":\"google\",\"product_id\":\"google_developers\",\"product_name\":\"Google Developers\",\"api_folder\":\"google_developers_api_ecosystem\",\"official_api_name\":null,\"api_status\":\"NO_OFFICIAL_API_RECORDED\",\"official_documentation_url\":null,\"verification_note\":\"No official API is recorded in the legacy index; do not invent endpoints or scopes.\",\"live_connection_verified\":false}")
 
 class GoogleProductAPIManager:
-    """Expose API discovery metadata without claiming live connectivity."""
     def get_api(self):
         return dict(API)
-
     def status(self):
         return {"success": True, **self.get_api(), "api_calls_performed": 0}
-
     def is_implementable(self):
         return API["api_status"] == "VERIFIED_OFFICIAL_API"
-
 
 def get_manager():
     return GoogleProductAPIManager()
