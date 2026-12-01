@@ -8,10 +8,6 @@ Product/domain ownership belongs to:
 
 The API package owns HTTP transport, route handlers, request/response schemas, business taxonomy, industry registries, capability contracts and integrations. It consumes platform-owned links and program resources from the top-level Bada Business Ecosystem catalog; it must not maintain duplicate provider referral/course catalogs.
 
-## Community course API packages
-
-- `community_49_gmail_basics/` — GMAIL BASICS (Course ID 49) read-only API facade. It delegates to the matching Global Bada Business CORE package and does not duplicate the canonical provider link.
-
 ## Provider link directory
 
 - Python API manager: `manager.py`
