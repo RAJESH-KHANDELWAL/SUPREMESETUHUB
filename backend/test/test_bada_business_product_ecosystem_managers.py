@@ -50,8 +50,8 @@ from backend.api.global_ecosystem.global_api_ecosystem.bada_business_api_ecosyst
 def test_every_registered_bada_business_link_has_core_and_api_managers():
     core = BadaBusinessLinksCoreManager().list_all_links()
     api = BadaBusinessLinksAPIManager().list_all_links()
-    assert core["success"] is True and core["count"] == 43
-    assert api["success"] is True and api["count"] == 43
+    assert core["success"] is True and core["count"] == 101
+    assert api["success"] is True and api["count"] == 101
     root = Path(__file__).resolve().parents[1]
     core_root = root / "core/global_ecosystem/global_core_ecosystem/bada_business_core_ecosystem"
     api_root = root / "api/global_ecosystem/global_api_ecosystem/bada_business_api_ecosystem"
