@@ -98,6 +98,14 @@
           "category": "official_website",
           "source": "official_bada_business_domain",
           "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "business_coaching_program",
+          "name": "Business Coaching Program",
+          "url": "https://www.badabusiness.com/business-coaching",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
         }
       ]
     },
@@ -376,6 +384,14 @@
           "category": "mobile_app",
           "source": "google_play_listing",
           "verification_status": "listing_url_discovered"
+        },
+        {
+          "id": "bb_community_app_download",
+          "name": "Bada Business Community App Download",
+          "url": "https://tinyurl.com/nhav2kp6",
+          "category": "mobile_app",
+          "source": "official_bada_business_page_reference",
+          "verification_status": "official_page_published_download_shortlink"
         }
       ]
     }
