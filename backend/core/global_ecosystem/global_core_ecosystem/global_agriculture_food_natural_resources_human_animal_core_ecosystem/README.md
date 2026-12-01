@@ -1,24 +1,24 @@
-# GLOBAL AGRICULTURE, FOOD & NATURAL RESOURCES — HUMAN & ANIMAL CORE ECOSYSTEM
+# GLOBAL AGRICULTURE FOOD & NATURAL RESOURCES HUMAN ANIMAL CORE ECOSYSTEM
 
-**Ecosystem ID:** `GLOBAL-AGRICULTURE-FOOD-NATURAL-RESOURCES-HUMAN-ANIMAL-CORE-ECOSYSTEM`
+**Ecosystem ID:** GLOBAL-AGRICULTURE-FOOD-NATURAL-RESOURCES-HUMAN-ANIMAL-CORE-ECOSYSTEM  
+**API counterpart:** GLOBAL-AGRICULTURE-FOOD-NATURAL-RESOURCES-HUMAN-ANIMAL-API-ECOSYSTEM  
+**Version:** 1.2.0
 
-## Purpose
-A cross-domain, global-level CORE control plane for agriculture, food systems, natural resources, water, human communities, animals, fisheries, climate, research, technology, trade and governance.
+## CORE architecture
+The CORE owns the stable 12-domain taxonomy, official-source classifications, institutional crosswalks, standards/framework register, governance metadata, policy classification and dependency metadata. Existing domain IDs remain unchanged.
 
-## Responsibilities
-- Canonical domain taxonomy and stable identifiers.
-- Metadata contracts, capability classification and safety policy.
-- Read-only discovery, health and dependency metadata.
-- Separation of global knowledge/core capabilities from commercial service delivery.
+## Domain package architecture
 
-## Layer boundary
-This CORE package does not itself provide farming, food, veterinary, human, financial, trade or environmental services. It does not claim live data, regulatory approval, provider connectivity or operational readiness. Those belong to separately implemented resource, service, API and business layers.
+The 12 stable CORE domains now each have a dedicated package with machine-readable subdomain taxonomy, README, Python manager and PHP metadata facade. The canonical IDs remain in the root domain catalogue. These are repository-owned domain classifications and source crosswalks, not a claim of a universal taxonomy.
 
-## Business layer
-Commercial service, work and business capabilities are maintained separately at:
-`../global_bada_business_core_ecosystem/global_agriculture_food_natural_resources_human_animal_service_work_business_core_ecosystem/`
+## Official-source registers
+- official_domain_catalog.py — FAO thematic areas and FAOSTAT statistical domains as distinct classifications.
+- institution_standards_catalog.py — 25 official institutions/programmes and 7 international standards/framework records mapped to stable domain IDs.
+- OFFICIAL_DOMAIN_INVENTORY.md — human-readable domain, institution and standards inventory.
+- manager.py exposes FAO themes, FAOSTAT domains, institution lookup/listing, standards listing and inventory summaries.
+- manager.php exposes interoperability metadata.
 
-The business layer consumes this canonical taxonomy; it must not fork or redefine the domain identifiers.
+## Layer boundaries
+CORE defines taxonomy and governance. API owns provider catalogues and future adapters. Business/service ecosystems consume stable domain IDs without redefining them. No provider requests, regulatory approvals, licence grants or production-readiness claims are made here.
 
-## 2468 master catalog
-The master catalog remains the canonical read-only planning source. This package does not append numbered entries or change its target counts.
+**Verification:** documentation-linked metadata only; live data and provider connections are not verified.

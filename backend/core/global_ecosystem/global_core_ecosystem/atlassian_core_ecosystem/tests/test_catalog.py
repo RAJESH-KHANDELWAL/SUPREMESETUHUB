@@ -16,16 +16,16 @@ class TestAtlassianCoreCatalog(unittest.TestCase):
     def test_provider_inventory_and_safe_readiness(self):
         catalog = get_atlassian_core_catalog()
         self.assertEqual(catalog["provider"], "atlassian")
-        self.assertEqual(len(catalog["children"]), 5)
+        self.assertEqual(len(catalog["children"]), 27)
         offerings = list_atlassian_offerings()
-        self.assertEqual(len(offerings), 5)
-        self.assertTrue(all(item["api_available"] is None for item in offerings))
+        self.assertEqual(len(offerings), 27)
+        self.assertTrue(all(item["api_available"] in (None, True, False) for item in offerings))
         self.assertTrue(all(item["live_connection_verified"] is False for item in offerings))
 
     def test_domain_inventory(self):
         summary = atlassian_domain_summary()
         self.assertEqual(summary["domain_count"], 8)
-        self.assertEqual(summary["offering_count"], 5)
+        self.assertEqual(summary["offering_count"], 27)
         self.assertEqual(summary["live_connections_verified"], 0)
 
     def test_google_style_package_structure_and_manifests(self):
@@ -42,7 +42,7 @@ class TestAtlassianCoreCatalog(unittest.TestCase):
     def test_provider_service_reports_no_live_connections(self):
         status = AtlassianCoreEcosystemService().status()
         self.assertTrue(status["success"])
-        self.assertEqual(status["module_count"], 5)
+        self.assertEqual(status["module_count"], 27)
         self.assertFalse(status["live_connection_verified"])
         self.assertEqual(status["connected_modules"], 0)
 

@@ -1,51 +1,19 @@
 # COHERE API ECOSYSTEM
 
-Canonical provider-owned API catalog for Cohere integrations in SUPREMESETUHUB.
+Existing provider root preserved. This tree represents documented HTTP endpoints, not every product/model family.
 
-## Provider structure
-
-- `cohere_api_ecosystem.py` — provider metadata and API-family listing.
-- `cohere_command_api_ecosystem/` — Command model inference.
-- `cohere_embed_api_ecosystem/` — text and supported multimodal/document embeddings.
-- `cohere_rerank_api_ecosystem/` — search/retrieval reranking.
-- `cohere_tokenize_api_ecosystem/` — tokenization and model metadata where supported.
-- `cohere_classify_api_ecosystem/` — classification capabilities where currently supported.
-
-Shared provider adapter: `backend/integrations/providers/cohere.py`.
-
-Shared integration registration: `backend/integrations/registry.py` (provider key: `COHERE`).
-
-## API family overview
-
-| Family | Purpose | Setup boundary |
+## Documented endpoint inventory
+| Folder | Method | Path |
 |---|---|---|
-| Command | Text generation and conversational inference | Check current model availability and supported API version |
-| Embed | Text/document and supported multimodal embeddings | Validate input type, embedding dimensions and model |
-| Rerank | Relevance scoring and document reranking | Validate query/document limits and model |
-| Tokenize & metadata | Token counts/tokenization and model metadata where exposed | Do not assume every utility endpoint is available to every account |
-| Classification | Classification where supported by current Cohere APIs | Confirm endpoint, model and account entitlement before enablement |
+| `cohere_command_api_ecosystem/` | POST | `/v2/chat` |
+| `cohere_embed_api_ecosystem/` | POST | `/v2/embed` |
+| `cohere_rerank_api_ecosystem/` | POST | `/v2/rerank` |
+| `cohere_parse_api_ecosystem/` | POST | `/v2/parse` |
+| `cohere_audio_transcriptions_api_ecosystem/` | POST | `/v2/audio/transcriptions` |
+| `cohere_models_api_ecosystem/` | GET | `/v1/models` |
 
-## Configuration
+Classify remains as a deprecated v1 compatibility folder; Tokenize remains as a legacy v1 folder. Neither is counted among the six documented inventory endpoints. North and Compass are product surfaces, not standalone HTTP endpoints; Compass maps to Embed + Rerank + Parse.
 
-The readiness adapter checks the server-side environment variable:
+Official references: https://docs.cohere.com/v2/reference/chat, https://docs.cohere.com/reference/embed, https://docs.cohere.com/reference/rerank, https://docs.cohere.com/v2/reference/parse, https://docs.cohere.com/reference/create-audio-transcription, https://docs.cohere.com/reference/list-models
 
-- `COHERE_API_KEY`
-
-Supply the key only through deployment environment configuration or a managed secret store. Do not place it in source code, browser storage, frontend variables or logs.
-
-## Security and operations
-
-- Enforce tenant-level authorization and usage limits.
-- Apply bounded timeouts and retries for transient failures.
-- Handle rate limits, quota responses and API errors.
-- Validate model identifiers, input sizes and output schemas.
-- Redact authorization headers and credentials from logs.
-- Keep model access and customer data scoped to the requesting tenant.
-
-## Status semantics
-
-- `NEEDS_CONFIGURATION`: `COHERE_API_KEY` is not present.
-- `CONFIGURED_NOT_VERIFIED`: the key is present; no live request has been validated.
-- `CONNECTED`: only report after a safe authenticated request to a currently supported Cohere endpoint succeeds.
-
-The adapter currently checks only configuration presence. It does not exchange tokens or call Cohere APIs. Each API family remains a documentation/catalog scaffold until implemented and tested independently.
+All managers are metadata-only. No live requests or credential checks are performed.

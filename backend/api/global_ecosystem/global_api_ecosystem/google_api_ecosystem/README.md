@@ -1,42 +1,36 @@
 # GOOGLE API ECOSYSTEM
 
-Canonical provider root for Google-owned APIs and products in SUPREMESETUHUB.
+**Parent:** GLOBAL API ECOSYSTEM  
+**Provider:** Google  
+**Root:** `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/`
 
-## Provider structure
+## Responsibility
 
-- `google_api_ecosystem.py` — provider registry and child catalog metadata.
-- `google_gemini_api_ecosystem/` — Gemini Developer API adapter scaffold.
-- `google_vertex_ai_api_ecosystem/` — Vertex AI catalog and future adapter boundary.
-- Other `google_*_api_ecosystem/` folders — product-specific API catalogs.
+This layer owns product-specific Google API discovery metadata, verified API contracts, authentication boundaries, SDK/client adapters, transport, request/response normalization, quotas and API-specific errors. It must not duplicate Core product identity or claim a live connection from catalog presence.
 
-## Integration contract
+## Product structure
 
-Provider metadata is catalog information, not proof of live connectivity. The shared backend provider adapter lives at:
+Each Google product has a corresponding direct child folder named `google_<product_slug>_api_ecosystem/`, matching the Core product slug. Its product-level entry points are `manager.py` and `manager.php`. Preserve existing adapters and supporting files where they are correct; do not create nested product-name or parallel API trees.
 
-`backend/integrations/providers/google.py`
+## API verification rules
 
-Its health response reports whether OAuth configuration is present. A successful health response does not prove that Google OAuth consent, token refresh or an API operation succeeded.
+- `VERIFIED_OFFICIAL_API` may be used only after checking current official documentation.
+- `NOT_VERIFIED` means a legacy catalog names an API but its current product mapping and contract still require verification.
+- `NO_OFFICIAL_API_RECORDED` means no API is recorded; do not invent endpoints, scopes or SDK methods.
+- `LIMITED_ACCESS` must describe documented eligibility or access restrictions.
+- API existence, project enablement, OAuth authorization and successful live connectivity are separate states.
+- Python and PHP managers must expose equivalent metadata. Do not invent methods, scopes, quotas, billing terms or regional eligibility.
 
-## Setup
+## Root responsibilities
 
-Configure server-side environment variables in the deployment secret manager:
+- `google_api_ecosystem.py` — provider-level API family and service-group registry.
+- `manager.py` — provider-level API catalog entry point.
+- `transport.py` — shared HTTP transport safeguards.
+- Product folders — product-specific API status and verified adapter boundaries.
 
-- `GOOGLE_CLIENT_ID`
-- `GOOGLE_CLIENT_SECRET`
-- `GOOGLE_REDIRECT_URI`
+## Official references
 
-Gemini Developer API is separate from Google Workspace OAuth. Configure `GOOGLE_GEMINI_API_KEY` or use a user-supplied key only through a secure, server-side secret flow. Never commit credentials.
-
-## Security and ownership
-
-- Use least-privilege OAuth scopes and validate redirect URIs.
-- Store refresh tokens in encrypted, tenant-scoped secret storage.
-- Never log, return, or expose access tokens, refresh tokens, or API keys.
-- Implement disconnect, revocation, rotation, quota and request-timeout handling before enabling multi-user connections.
-- Keep Google-owned APIs under this provider; use cross-ecosystem references rather than duplicating catalogs.
-
-## Status semantics
-
-`NEEDS_CONFIGURATION` means required environment settings are absent.
-`CONFIGURED_NOT_VERIFIED` means settings are present, not that a provider call succeeded.
-Only successful deployment-level authorization and API smoke tests may mark an integration connected.
+- [Google Workspace API Explorer](https://workspace-api-explorer.withgoogle.com/)
+- [Google Workspace APIs and enablement](https://developers.google.com/workspace/guides/enable-apis)
+- [Google API Discovery Service](https://developers.google.com/discovery/v1/getting_started)
+- [Google for Developers](https://developers.google.com/)

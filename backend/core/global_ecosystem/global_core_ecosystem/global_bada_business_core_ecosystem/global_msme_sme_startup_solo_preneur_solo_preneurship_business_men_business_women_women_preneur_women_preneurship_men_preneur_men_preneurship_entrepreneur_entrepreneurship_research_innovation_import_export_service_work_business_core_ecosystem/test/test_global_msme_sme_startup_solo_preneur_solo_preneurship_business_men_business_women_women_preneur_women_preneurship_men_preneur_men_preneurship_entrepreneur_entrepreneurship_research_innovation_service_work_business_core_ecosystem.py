@@ -1,5 +1,5 @@
 import unittest
-from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_core_ecosystem.global_msme_sme_startup_solo_preneur_solo_preneurship_business_men_business_women_women_preneur_women_preneurship_men_preneur_men_preneurship_entrepreneur_entrepreneurship_research_innovation_service_work_business_core_ecosystem.manager import get_manager
+from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_core_ecosystem.global_msme_sme_startup_solo_preneur_solo_preneurship_business_men_business_women_women_preneur_women_preneurship_men_preneur_men_preneurship_entrepreneur_entrepreneurship_research_innovation_import_export_service_work_business_core_ecosystem.manager import get_manager
 class ExpandedBusinessCoverageTests(unittest.TestCase):
  def test_every_expanded_service_maps(self): self.assertTrue(get_manager().validate_mappings()["valid"])
  def test_expanded_service_categories(self):
@@ -11,7 +11,7 @@ class ExpandedBusinessCoverageTests(unittest.TestCase):
   self.assertTrue(item["verification_required"]); self.assertEqual(item["execution_status"],"not_executed")
 
  def test_bharat_and_global_world_views_cover_every_service(self):
-  from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_core_ecosystem.global_msme_sme_startup_solo_preneur_solo_preneurship_business_men_business_women_women_preneur_women_preneurship_men_preneur_men_preneurship_entrepreneur_entrepreneurship_research_innovation_service_work_business_core_ecosystem.manager import get_manager as get_business_manager
+  from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_core_ecosystem.global_msme_sme_startup_solo_preneur_solo_preneurship_business_men_business_women_women_preneur_women_preneurship_men_preneur_men_preneurship_entrepreneur_entrepreneurship_research_innovation_import_export_service_work_business_core_ecosystem.manager import get_manager as get_business_manager
   m=get_business_manager(); scoped=m.list_scoped_services(); self.assertEqual(len(scoped),len(m.list_services())*2)
   self.assertEqual({x["scope_id"] for x in scoped},{"bharat","global_world"})
   self.assertIsNotNone(next((x for x in scoped if x["scoped_service_id"]=="bharat_msme_development"),None))

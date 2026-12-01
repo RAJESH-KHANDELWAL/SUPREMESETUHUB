@@ -10,6 +10,7 @@ from typing import Any
 
 from .orchestrator import GoogleCoreOrchestrator
 from .domain_runtime import GoogleCoreDomainManager
+from .domain_catalog import google_provider_work_map
 from .service import GoogleCoreEcosystemService
 
 
@@ -35,6 +36,10 @@ class GoogleCoreManager:
 
     def get_product(self, ecosystem_id: str) -> dict[str, Any] | None:
         return self._orchestrator.get_product(ecosystem_id)
+
+    def provider_work_map(self) -> dict[str, Any]:
+        """Return Google -> what Google does -> existing Core domain packages."""
+        return google_provider_work_map()
 
     def list_domains(self) -> dict[str, Any]:
         return self._orchestrator.domains()

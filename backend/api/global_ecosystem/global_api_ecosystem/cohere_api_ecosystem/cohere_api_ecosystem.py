@@ -1,43 +1,58 @@
-"""Cohere provider API ecosystem metadata and family listing."""
+"""Cohere API ecosystem metadata based on the official v2 API reference."""
 
 PROVIDER_API_ECOSYSTEM = {
     "provider_id": "cohere",
     "name": "COHERE API ECOSYSTEM",
     "vendor": "Cohere",
     "families": ["AI", "DEVELOPER"],
+    "api_version": "v2",
     "api_families": [
-        "COMMAND",
+        "CHAT",
         "EMBED",
         "RERANK",
-        "TOKENIZE_AND_MODEL_METADATA",
-        "CLASSIFICATION_WHERE_SUPPORTED",
+        "PARSE",
+        "AUDIO_TRANSCRIPTIONS",
     ],
     "api_family_paths": [
-        "cohere_command_api_ecosystem",
-        "cohere_embed_api_ecosystem",
-        "cohere_rerank_api_ecosystem",
-        "cohere_tokenize_api_ecosystem",
-        "cohere_classify_api_ecosystem",
+        "/v2/chat",
+        "/v2/embed",
+        "/v2/rerank",
+        "/v2/parse",
+        "/v2/audio/transcriptions",
+    ],
+    "official_reference_urls": [
+        "https://docs.cohere.com/v2/reference/chat",
+        "https://docs.cohere.com/reference/embed",
+        "https://docs.cohere.com/reference/rerank",
+        "https://docs.cohere.com/v2/reference/parse",
+        "https://docs.cohere.com/reference/create-audio-transcription",
+    ],
+    "legacy_internal_modules": [
+        "CLASSIFY",
+        "TOKENIZE",
     ],
     "scope": (
-        "Cohere model inference, embeddings, reranking and supported related "
-        "language AI APIs. Confirm current endpoint/model availability and account access."
+        "Official documented Cohere v2 inference endpoints. Existing Classify "
+        "and Tokenize packages are retained as legacy/internal compatibility "
+        "modules and are not counted as current v2 top-level endpoints."
     ),
-    "status": "CONFIGURATION_READINESS_SCAFFOLD",
+    "status": "DOCUMENTED_CATALOG_ONLY",
     "live_connection_verified": False,
 }
 
 
 def list_cohere_api_ecosystems():
-    """Return declared Cohere API families."""
+    """Return documented Cohere v2 API families."""
     return list(PROVIDER_API_ECOSYSTEM["api_families"])
 
 
 def get_cohere_api_ecosystem():
-    """Return a safe shallow copy of Cohere provider metadata."""
+    """Return a safe copy of Cohere provider API metadata."""
     return {
         **PROVIDER_API_ECOSYSTEM,
         "families": list(PROVIDER_API_ECOSYSTEM["families"]),
         "api_families": list(PROVIDER_API_ECOSYSTEM["api_families"]),
         "api_family_paths": list(PROVIDER_API_ECOSYSTEM["api_family_paths"]),
+        "official_reference_urls": list(PROVIDER_API_ECOSYSTEM["official_reference_urls"]),
+        "legacy_internal_modules": list(PROVIDER_API_ECOSYSTEM["legacy_internal_modules"]),
     }

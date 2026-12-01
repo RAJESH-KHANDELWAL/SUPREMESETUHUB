@@ -4,40 +4,32 @@
 **Root:** `backend/core/global_ecosystem/global_core_ecosystem/apple_core_ecosystem/`
 
 ## Mission
-Apple Core is a read-only provider control plane for Apple provider identity, product-family registration, domain classification, capability metadata, policy boundaries, dependency metadata and readiness.
 
-## Canonical entry points
-- `manager.py`: public manager; status, health, product/domain/offering discovery, dependency map and domain-manager access.
-- `manager.php`: PHP interoperability contract facade; sanitizes sensitive fields and validates response shape.
-- `catalog.py`: provider identity and 8 registered product families.
-- `product_catalog.py`: offering inventory and routing metadata.
-- `domain_catalog.py`: six responsibility domains and product routing.
-- `contracts.py`: tenant context, secret references, readiness and result contracts.
-- `policy.py`: metadata-only capability guardrails.
-- `module_service.py`: reusable product-family Core service.
-- `orchestrator.py`: discovery, health and dependency metadata.
-- `service.py`: public ecosystem status and registry integration.
-- `domain_runtime.py`: shared read-only manager for responsibility domains.
-- `tests/test_apple_core_manager.py`: structural and behavior validation for catalog, domain and product-family manager contracts.
-- `apple_*_core_ecosystem/` product-family packages: eight packages with canonical `manager.py` entry points and package documentation.
-- Six responsibility-domain packages: each contains `manager.py`, `__init__.py` and `README.md`, backed by the shared runtime.
-- Naming-standard shared packages: `apple_core_registry_core_ecosystem/`, `apple_shared_compatibility_core_ecosystem/`, `apple_shared_configuration_core_ecosystem/`, `apple_shared_contracts_core_ecosystem/`, `apple_shared_documentation_core_ecosystem/`, `apple_shared_events_core_ecosystem/`, `apple_shared_exceptions_core_ecosystem/`, `apple_shared_orchestration_core_ecosystem/`, `apple_shared_security_core_ecosystem/`, `apple_shared_testing_core_ecosystem/`, `apple_shared_utilities_core_ecosystem/`, `apple_shared_validation_core_ecosystem/`. These are shared responsibility/support packages; inspect contents before adding implementation or duplicating utilities.
+Apple Core is the provider inventory and metadata layer: Apple identity, products, services, platforms, applications, technologies, capabilities, programmes, commerce, business, education, support and lifecycle metadata. It does not perform Apple API calls.
 
-## Domains
-1. App Store and Distribution
-2. App Store Commerce
-3. Device Management
-4. Cloud Data and Sync
-5. Payments and In-App Commerce
-6. Identity and Notifications
+## Canonical structure
+
+- `manager.py` and `manager.php` are the provider-level Python/PHP entry points.
+- `official_offerings_inventory.json` is the canonical 15-category, 187-record offering-family catalogue.
+- Each offering family is a direct child of this Apple Core root and uses the Google-style name `apple_<offering>_core_ecosystem/`.
+- Every official offering family has both `manager.py` and `manager.php`.
+- Four offering families reuse existing direct Core packages (App Store Connect, Apple Pay, Sign in with Apple and StoreKit) rather than creating duplicate directories.
+- The other 183 offering-family packages are direct siblings under this root.
+- `provider_work_map()` exposes Apple → official categories → offering families → direct Core package paths.
+- The separate Apple API root is `backend/api/global_ecosystem/global_api_ecosystem/apple_api_ecosystem/`; its 43 documented API/SDK/framework/protocol families are direct children ending in `_api_ecosystem`, each with both manager files.
+
+## Existing Core support and integration packages
+
+The root also retains the narrower integration/domain/support packages, including App Store and distribution, App Store commerce, device management, CloudKit, payments, identity/notifications, shared contracts, security, testing, validation, documentation, orchestration and utilities. These are not extra official offering records unless present in the canonical inventory.
 
 ## Layer boundaries
+
 | Layer | Responsibility |
 |---|---|
-| Apple Core | provider/product identity, capability metadata, domains, lifecycle policy, readiness |
-| Apple API | authentication/signing, adapters, transport and response normalization |
-| Storage/Database | durable data, schemas, migrations and transactions |
-| Runtime/Engine | queues, jobs, retries, scheduling and execution |
-| Application/UI | sessions, consent and product workflows |
+| Apple Core | What Apple offers: provider identity, product/service/app/platform metadata, categories, capability and lifecycle records |
+| Apple API | How developers integrate: documented APIs, SDKs, frameworks, protocols, authentication and transport boundaries |
+| Storage/Database | Durable data, schemas, migrations and transactions |
+| Runtime/Engine | Queues, jobs, retries, scheduling and execution |
+| Application/UI | Sessions, consent and product workflows |
 
-Core does not store credentials, private keys, payment secrets, tokens or signing material. Catalog registration does not prove entitlement, authorization, API availability or live connectivity. Apple API calls and live connections are not performed by this Core package.
+Core registration does not prove entitlement, authorization, regional availability, credentials or live connectivity. Managers are catalog-only and report no live connection and zero API calls.

@@ -1,0 +1,1 @@
+"""SnapShooter DigitalOcean CORE package."""

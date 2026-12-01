@@ -2,20 +2,44 @@
 
 Canonical provider-owned catalog for GitHub's official REST and GraphQL APIs. The provider folder follows the same root naming convention as Google, AWS, Apple, Adobe, DeepSeek and DigitalOcean.
 
+## Canonical entry points
+
+- `manager.py`: root `GitHubApiEcosystemManager` with family discovery and status metadata.
+- `manager.php`: PHP metadata facade.
+- `github_api_ecosystem.py`: provider-level metadata.
+- `official_api_catalog.py`: canonical 12-surface API catalogue plus 28 REST resource groups.
+- `OFFICIAL_API_INVENTORY.md`: human-readable API inventory.
+- `tests/`: catalogue contract tests.
+
 ## API family structure
 
 - `github_rest_api_ecosystem/` — REST API: REST resources, pagination, rate limits and endpoint-specific operations.
-- `github_graphql_api_ecosystem/` — GRAPHQL API: GraphQL queries, mutations, schemas and API versioning.
-- `github_repositories_api_ecosystem/` — REPOSITORIES API: Repositories, branches, commits, trees, blobs, contents and releases.
-- `github_issues_api_ecosystem/` — ISSUES API: Issues, labels, milestones, assignees and issue comments.
-- `github_pull_requests_api_ecosystem/` — PULL REQUESTS API: Pull requests, reviews, review comments, review requests and merge operations.
-- `github_actions_api_ecosystem/` — ACTIONS API: Workflows, workflow runs, jobs, logs, artifacts and workflow permissions.
-- `github_apps_api_ecosystem/` — APPS API: GitHub Apps, installations, app permissions and installation access tokens.
-- `github_authentication_api_ecosystem/` — AUTHENTICATION API: Fine-grained personal access tokens, OAuth flows, GitHub App authentication and token handling.
-- `github_webhooks_api_ecosystem/` — WEBHOOKS API: Webhook subscriptions, deliveries, signatures, event processing and retries.
-- `github_checks_api_ecosystem/` — CHECKS API: Check runs, check suites and commit status reporting.
-- `github_security_api_ecosystem/` — SECURITY API: Code scanning, secret scanning, Dependabot alerts and security advisories.
-- `github_organizations_api_ecosystem/` — ORGANIZATIONS API: Organizations, teams, members, roles and organization-level controls.
+- `github_graphql_api_ecosystem/` — GraphQL API: queries, mutations, schemas and API versioning.
+- `github_repositories_api_ecosystem/` — Repositories API: repositories, branches, commits, trees, blobs, contents and releases.
+- `github_issues_api_ecosystem/` — Issues API: issues, labels, milestones, assignees and issue comments.
+- `github_pull_requests_api_ecosystem/` — Pull Requests API: pull requests, reviews, review comments, review requests and merge operations.
+- `github_actions_api_ecosystem/` — Actions API: workflows, workflow runs, jobs, logs, artifacts and workflow permissions.
+- `github_apps_api_ecosystem/` — Apps API: GitHub Apps, installations, app permissions and installation access tokens.
+- `github_authentication_api_ecosystem/` — Authentication API: fine-grained personal access tokens, OAuth flows, GitHub App authentication and token handling.
+- `github_webhooks_api_ecosystem/` — Webhooks API: webhook subscriptions, deliveries, signatures, event processing and retries.
+- `github_checks_api_ecosystem/` — Checks API: check runs, check suites and commit status reporting.
+- `github_security_api_ecosystem/` — Security API: code scanning, secret scanning, Dependabot alerts and security advisories.
+- `github_organizations_api_ecosystem/` — Organizations API: organizations, teams, members, roles and organization-level controls.
+
+Every API family folder contains `manager.py`, `manager.php`, `README.md` and `__init__.py`. These managers provide discovery metadata only; they do not perform API calls.
+
+## REST resource group catalogue
+
+The 12 top-level API families are retained. The REST family additionally exposes 28 official endpoint/resource groups through `list_rest_resource_groups()` and the root manager's `list_rest_resources()` method. This keeps resource categories under REST rather than creating duplicate top-level API ecosystems.
+
+## Official source-of-truth inventory
+
+GitHub publishes REST API descriptions in OpenAPI 3.0 and 3.1 formats and generates its GraphQL reference from the official schema:
+
+- REST OpenAPI description: https://docs.github.com/en/rest/about-the-rest-api/about-the-openapi-description-for-the-rest-api
+- REST specification repository: https://github.com/github/rest-api-description
+- GraphQL schema reference: https://docs.github.com/en/graphql/reference
+- Webhooks: https://docs.github.com/en/webhooks
 
 ## Shared category mappings
 
@@ -25,7 +49,7 @@ Canonical provider-owned catalog for GitHub's official REST and GraphQL APIs. Th
 
 ## Existing implementation boundary
 
-`backend/api/connectors.py` currently provides public-repository status checking. That must not be represented as full authenticated GitHub API connectivity. The provider catalog and family folders are architecture/documentation scaffolds; they do not execute API calls.
+`backend/api/connectors.py` and the shared integration provider implement only the documented subset of authenticated GitHub operations. This catalogue and its family folders are not proof of complete endpoint adapters, account entitlements or a live connection.
 
 ## Integration and security requirements
 
@@ -39,28 +63,4 @@ Live connection verified: **No**.
 
 ## Backend API connection
 
-The backend now includes an authenticated GitHub REST provider at `backend/integrations/providers/github.py`, registered as `GITHUB` in the integration registry.
-
-### Required runtime secret
-
-Set **one** of these environment variables in the backend hosting environment:
-
-- `GITHUB_TOKEN` (recommended), or
-- `GH_TOKEN`
-
-Use a fine-grained personal access token or GitHub App installation token. For the currently implemented read-only routes, grant access only to the required account/repositories and **Metadata: Read-only**. Add further permissions only when additional API operations are implemented. Never paste the token into source files, commit it, or send it in chat.
-
-### Implemented backend routes
-
-- `GET /api/v1/connectors/github/status` — validates the token against `GET /user` and the configured repository.
-- `GET /api/v1/connectors/github/api/user` — returns the authenticated GitHub account identity.
-- `GET /api/v1/connectors/github/api/repositories` — lists repositories visible to the token.
-- `GET /api/v1/connectors/github/api/repository/{owner}/{repo}` — reads repository metadata and granted permissions.
-
-The repository checked by the status route defaults to `RAJESH-KHANDELWAL/SUPREMESETUHUB`; override with `SUPREMESETUHUB_GITHUB_REPOSITORY` if required.
-
-### Activation and verification
-
-After setting the secret in the backend runtime, restart/redeploy the backend and call `/api/v1/connectors/github/status`. A successful authenticated response reports `status: CONNECTED` and `live_connection_verified: true`. If the token is missing, the route reports `NEEDS_CONFIGURATION`.
-
-Current implementation is read-only. Repository writes, issues, pull requests, Actions, webhooks, GraphQL and security operations require separate endpoint implementations, least-privilege permissions and tests. The 12 API-family directories remain architecture/documentation scaffolds until those operations are built.
+The backend includes an authenticated GitHub REST provider registered as `GITHUB`. Runtime secret configuration and read-only routes are documented in the integration provider documentation. Current API coverage is partial; repository writes, pull requests, Actions, webhooks, GraphQL and security operations require separate endpoint implementations, least-privilege permissions and tests.
