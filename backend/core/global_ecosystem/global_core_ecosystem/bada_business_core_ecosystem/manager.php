@@ -1,9 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/** Product-level Bada Business CORE manager; catalogue metadata only. */
-require_once dirname(__DIR__) . '/manager.php';
-
+/** Product-level Bada Business CORE metadata facade. */
 final class BadaBusinessProductCoreManager
 {
     public static function getProduct(): array
@@ -19,21 +17,14 @@ final class BadaBusinessProductCoreManager
             'live_connection_verified' => false,
         ];
     }
-
     public static function status(): array
     {
-        $catalog = bada_business_core_get_link_catalog();
-        return ['success' => true, 'link_count' => $catalog['link_count'] ?? 0,
-            'catalog_status' => $catalog['status'] ?? null] + self::getProduct();
+        return ['success' => true, 'product' => self::getProduct(),
+            'catalog_mode' => 'READ_ONLY', 'live_connection_verified' => false];
     }
-
     public static function capabilities(): array
     {
-        return [
-            'success' => true,
-            'product_id' => 'bada_business',
-            'declared' => ['read_link_catalog'],
-            'note' => 'Catalogue capabilities only; no authenticated provider operations are implemented.',
-        ];
+        return ['success' => true, 'declared' => ['read_product_metadata'],
+            'note' => 'No authenticated provider operations are implemented.'];
     }
 }
