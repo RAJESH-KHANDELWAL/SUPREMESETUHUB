@@ -18,11 +18,12 @@ GitHub Core is the provider-level control plane and canonical registry for GitHu
 - `module_service.py`: shared read-only service for family-level Core packages.
 - `orchestrator.py`: family discovery, health, offerings and dependency mapping.
 - `product_catalog.py`: unified family offering inventory.
+- `official_product_catalog.py`: separate official product/feature inventory.
 - `service.py`: provider status and service-level discovery.
 - `test_github_core_domains.py` and `tests/`: structural and contract tests.
-- `github_*_core_ecosystem/`: the 12 provider-family Core packages.
+- `github_*_core_ecosystem/`: 12 API-family Core packages plus product-level packages.
 
-## Registered families
+## Registered API families
 
 1. Actions — workflows, runs, jobs, logs, artifacts and workflow permissions
 2. Apps — GitHub Apps, installations and app permissions
@@ -37,11 +38,17 @@ GitHub Core is the provider-level control plane and canonical registry for GitHu
 11. Security — code scanning, secret scanning, Dependabot and advisories
 12. Webhooks — subscriptions, deliveries, signatures, event processing and retries
 
+## Official product inventory
+
+The 21-entry `official_product_catalog.py` is a separate inventory of GitHub products, platform features, deployment plans, client apps and community programs. Each product has its own `github_<product>_core_ecosystem/` folder with `manager.py`, `manager.php`, `README.md` and `__init__.py`. When a product and API family share the same natural folder (Actions, Apps, Issues), one package represents both classifications; no duplicate folder is created.
+
+See `OFFICIAL_PRODUCT_INVENTORY.md` for the human-readable list. Inclusion is documentation-based and does not imply plan entitlement, account enablement or runtime availability.
+
 ## Layer ownership
 
 | Layer | Responsibility |
 |---|---|
-| GitHub Core | provider/family identity, capability metadata, policy, lifecycle, readiness and orchestration |
+| GitHub Core | provider/family identity, product catalogue, capability metadata, policy, lifecycle, readiness and orchestration |
 | API / Integration | credential handling, REST/GraphQL transport, endpoint adapters and response normalization |
 | ENGINE | jobs, retries, rate-limit scheduling and webhook execution |
 | DATABASE / STORAGE | durable records, transactions, files and artifacts |
