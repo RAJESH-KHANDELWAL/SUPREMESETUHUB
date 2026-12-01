@@ -1,34 +1,29 @@
 import unittest
 from pathlib import Path
-from ..catalog import list_api_providers, get_api_provider, list_api_families, get_api_family
+from ..catalog import list_api_providers, get_api_provider, list_api_families, get_api_family, get_api_inventory_summary
 from ..manager import get_manager
-
 class AgricultureApiCatalogTests(unittest.TestCase):
-    def test_source_linked_unique_providers(self):
-        items = list_api_providers()
-        slugs = [x["slug"] for x in items]
-        self.assertGreaterEqual(len(items), 6)
-        self.assertEqual(len(slugs), len(set(slugs)))
-        self.assertTrue(all(x["docs"].startswith("https://") for x in items))
-    def test_provider_and_family_lookup(self):
-        self.assertEqual(get_api_provider("FAOSTAT")["slug"], "faostat")
-        self.assertEqual(get_api_family("nasa-power", "daily-point-and-regional")["provider_slug"], "nasa_power")
-        self.assertIsNone(get_api_family("unknown", "unknown"))
-    def test_family_keys_unique(self):
-        items = list_api_families()
-        keys = [(x["provider_slug"], x["family_slug"]) for x in items]
-        self.assertEqual(len(keys), len(set(keys)))
-        self.assertGreaterEqual(len(items), 30)
-    def test_no_runtime_claim(self):
-        status = get_manager().status()
-        self.assertFalse(status["live_connection_verified"])
-        self.assertFalse(status["requests_enabled"])
-    def test_provider_package_contract(self):
-        root = Path(__file__).resolve().parents[1]
-        for item in list_api_providers():
-            folder = root / (item["slug"] + "_api_ecosystem")
-            for name in ("__init__.py", "README.md", "manager.py", "manager.php", "service.py"):
-                self.assertTrue((folder / name).is_file(), str(folder / name))
-
-if __name__ == "__main__":
-    unittest.main()
+ def test_official_providers_are_unique_and_documented(self):
+  items=list_api_providers(); slugs=[x["slug"] for x in items]
+  self.assertGreaterEqual(len(items),10); self.assertEqual(len(slugs),len(set(slugs)))
+  self.assertTrue(all(x["docs"].startswith("https://") for x in items))
+ def test_provider_and_family_lookup(self):
+  self.assertEqual(get_api_provider("FAOSTAT")["slug"],"faostat")
+  self.assertEqual(get_api_provider("un-comtrade")["slug"],"un_comtrade")
+  self.assertEqual(get_api_family("gbif","species-and-taxonomy")["provider_slug"],"gbif")
+  self.assertIsNone(get_api_family("unknown","unknown"))
+ def test_family_inventory_and_core_domain_mapping(self):
+  items=list_api_families(); keys=[(x["provider_slug"],x["family_slug"]) for x in items]
+  self.assertGreaterEqual(len(items),55); self.assertEqual(len(keys),len(set(keys)))
+  valid={"agriculture_and_farming","food_systems","natural_resources","water_and_irrigation","human_and_communities","animal_and_livestock","fisheries_and_aquaculture","climate_and_environment","research_and_knowledge","technology_and_innovation","trade_and_market_access","governance_and_standards"}
+  self.assertTrue(all(set(p["domains"]).issubset(valid) for p in list_api_providers()))
+ def test_manager_reports_documented_not_live(self):
+  m=get_manager(); self.assertEqual(m.inventory_summary()["provider_count"],10)
+  self.assertFalse(m.status()["runtime_verified"]); self.assertFalse(m.status()["requests_enabled"])
+ def test_provider_package_contract(self):
+  root=Path(__file__).resolve().parents[1]
+  for item in list_api_providers():
+   folder=root/(item["slug"]+"_api_ecosystem")
+   for name in ("__init__.py","README.md","manager.py","manager.php","service.py"):
+    self.assertTrue((folder/name).is_file(),str(folder/name))
+if __name__=="__main__": unittest.main()

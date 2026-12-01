@@ -1,123 +1,27 @@
-"""Official-source-linked agriculture and natural resources API inventory; metadata only."""
+"""Official documentation-linked Agriculture/Food API provider catalogue; metadata only."""
 from copy import deepcopy
 API_PROVIDERS = [
-    {
-        "slug": "faostat",
-        "name": "FAOSTAT API",
-        "base": "https://faostatservices.fao.org/api/v1",
-        "docs": "https://www.fao.org/faostat/en/docs/redoc-static.html",
-        "auth": "Bearer authentication; follow the current production login/token flow in the reference.",
-        "scope": "Food and agriculture statistics, crops, livestock, fisheries, forestry, trade, land, inputs and food security.",
-        "families": [
-            "data",
-            "codes_and_dimensions",
-            "domains_and_groups",
-            "metadata_and_definitions",
-            "bulk_downloads_and_documents",
-            "rankings_and_reports",
-            "search_and_suggestions",
-            "history_updates",
-            "authentication_and_health"
-        ],
-        "note": "Use the production host and current developer reference; endpoint and domain availability can change."
-    },
-    {
-        "slug": "wapor",
-        "name": "FAO WaPOR API v3",
-        "base": "FAO WaPOR API v3",
-        "docs": "https://www.fao.org/in-action/remote-sensing-for-water-productivity/wapor-data-access/en",
-        "auth": "FAO states WaPOR v3 requires no API key/token; older v2 token instructions are outdated.",
-        "scope": "Remote-sensing water productivity, land and water productivity indicators, time series, area statistics and data retrieval.",
-        "families": [
-            "catalogue_and_metadata",
-            "map_and_raster_data",
-            "area_statistics",
-            "time_series",
-            "data_download"
-        ],
-        "note": "Do not apply WaPOR v2 token instructions to v3."
-    },
-    {
-        "slug": "nasa_power",
-        "name": "NASA POWER API",
-        "base": "https://power.larc.nasa.gov/api",
-        "docs": "https://power.larc.nasa.gov/docs/services/",
-        "auth": "Public data API; observe published request and spatial-resolution guidance.",
-        "scope": "Global solar and meteorological analysis-ready data for agriculture, energy and infrastructure.",
-        "families": [
-            "daily_point_and_regional",
-            "hourly_point_and_regional",
-            "monthly_and_climatology",
-            "parameter_dictionary_and_metadata",
-            "availability_and_release_information"
-        ],
-        "note": "Avoid repeated requests for the same grid cell or resolutions finer than the source data."
-    },
-    {
-        "slug": "world_bank_indicators",
-        "name": "World Bank Indicators API v2",
-        "base": "https://api.worldbank.org/v2",
-        "docs": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
-        "auth": "No API key or authentication required for Indicators API v2.",
-        "scope": "Agriculture, rural development, food systems, water, land, climate and development indicators.",
-        "families": [
-            "country_and_region_metadata",
-            "indicator_catalogue",
-            "indicator_time_series",
-            "sources_and_topics",
-            "income_and_lending_groups"
-        ],
-        "note": "Use v2; the official documentation states v1 is superseded."
-    },
-    {
-        "slug": "usgs_water_data",
-        "name": "USGS Water Data APIs",
-        "base": "https://api.waterdata.usgs.gov",
-        "docs": "https://api.waterdata.usgs.gov/docs/",
-        "auth": "Requirements vary by service; an API key can provide higher rate limits for some services.",
-        "scope": "Water observations, locations, water quality, statistics and imagery for irrigation, watersheds and hydrology.",
-        "families": [
-            "ogc_water_data",
-            "stac_catalogue",
-            "water_quality_samples",
-            "water_quality_portal",
-            "station_imagery_nims",
-            "water_data_statistics",
-            "legacy_water_services"
-        ],
-        "note": "Keep current API families distinct from legacy Water Services."
-    },
-    {
-        "slug": "copernicus_sentinel_hub",
-        "name": "Copernicus Data Space / Sentinel Hub APIs",
-        "base": "https://sh.dataspace.copernicus.eu",
-        "docs": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/",
-        "auth": "OAuth client credentials; account, quota or service eligibility requirements may apply.",
-        "scope": "Satellite imagery discovery, processing and statistics for crop monitoring, land cover, vegetation and parcel analysis.",
-        "families": [
-            "catalog_api",
-            "process_api",
-            "statistical_api",
-            "batch_processing_api",
-            "batch_statistical_api",
-            "ogc_services",
-            "byoc_api"
-        ],
-        "note": "Do not imply universal access or entitlement; some services have account and quota restrictions."
-    }
+ {"slug":"faostat","name":"FAOSTAT API","base":"https://faostatservices.fao.org/api/v1","docs":"https://www.fao.org/faostat/en/docs/redoc-static.html","auth":"Bearer authentication; follow current production documentation.","scope":"Agriculture, crops, livestock, fisheries, forestry, trade and food security statistics.","families":["data","codes_and_dimensions","domains_and_groups","metadata_and_definitions","bulk_downloads_and_documents","rankings_and_reports","search_and_suggestions","history_updates","authentication_and_health"],"domains":["agriculture_and_farming","food_systems","natural_resources","animal_and_livestock","fisheries_and_aquaculture","trade_and_market_access"]},
+ {"slug":"wapor","name":"FAO WaPOR API v3","base":"FAO WaPOR API v3","docs":"https://www.fao.org/in-action/remote-sensing-for-water-productivity/wapor-data-access/en","auth":"FAO documents v3 as no-token; do not reuse older v2 instructions.","scope":"Water productivity, remote-sensing indicators, raster data and time series.","families":["catalogue_and_metadata","map_and_raster_data","area_statistics","time_series","data_download"],"domains":["agriculture_and_farming","water_and_irrigation","climate_and_environment"]},
+ {"slug":"nasa_power","name":"NASA POWER API","base":"https://power.larc.nasa.gov/api","docs":"https://power.larc.nasa.gov/docs/services/","auth":"Public API; follow request-volume and spatial-resolution guidance.","scope":"Solar and meteorological data for agriculture and environment.","families":["daily_point_and_regional","hourly_point_and_regional","monthly_and_climatology","parameter_dictionary_and_metadata","availability_and_release_information"],"domains":["agriculture_and_farming","water_and_irrigation","climate_and_environment","technology_and_innovation"]},
+ {"slug":"world_bank_indicators","name":"World Bank Indicators API v2","base":"https://api.worldbank.org/v2","docs":"https://datahelpdesk.worldbank.org/knowledgebase/articles/889392","auth":"No API key required for Indicators API v2.","scope":"Agriculture, rural development, water, land, climate and development indicators.","families":["country_and_region_metadata","indicator_catalogue","indicator_time_series","sources_and_topics","income_and_lending_groups"],"domains":["agriculture_and_farming","food_systems","water_and_irrigation","human_and_communities","climate_and_environment"]},
+ {"slug":"usgs_water_data","name":"USGS Water Data APIs","base":"https://api.waterdata.usgs.gov","docs":"https://api.waterdata.usgs.gov/docs/","auth":"Requirements vary by service; some API keys provide higher rate limits.","scope":"Water observations, water quality, stations and statistics.","families":["ogc_water_data","stac_catalogue","water_quality_samples","water_quality_portal","station_imagery_nims","water_data_statistics","legacy_water_services"],"domains":["water_and_irrigation","natural_resources","climate_and_environment"]},
+ {"slug":"copernicus_sentinel_hub","name":"Copernicus Data Space / Sentinel Hub APIs","base":"https://sh.dataspace.copernicus.eu","docs":"https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/","auth":"OAuth; account and quota requirements may apply.","scope":"Satellite catalogue, imagery processing and statistics.","families":["catalog_api","process_api","statistical_api","batch_processing_api","batch_statistical_api","ogc_services","byoc_api"],"domains":["agriculture_and_farming","natural_resources","water_and_irrigation","climate_and_environment"]},
+ {"slug":"who_gho","name":"WHO Global Health Observatory OData API","base":"https://ghoapi.azureedge.net/api","docs":"https://www.who.int/data/gho/info/gho-odata-api","auth":"Public OData query interface; verify current service conditions.","scope":"Health, nutrition and food-safety indicators.","families":["dimensions","dimension_values","indicator_catalogue","indicator_data","country_and_region_data"],"domains":["food_systems","human_and_communities","animal_and_livestock"]},
+ {"slug":"gbif","name":"GBIF REST API","base":"https://api.gbif.org/v1","docs":"https://techdocs.gbif.org/en/openapi/","auth":"Most read/search requests are public; downloads and write operations require authentication.","scope":"Biodiversity occurrence, taxonomy, datasets and collections.","families":["occurrence_search_and_download","species_and_taxonomy","dataset_registry","institution_and_collection_registry","maps_and_metrics","enumerations"],"domains":["natural_resources","climate_and_environment","research_and_knowledge"]},
+ {"slug":"un_comtrade","name":"UN Comtrade API","base":"https://comtradeapi.un.org/public/v1","docs":"https://comtrade.un.org/en/api-docs","auth":"Public preview is keyless and limited; bulk/async products require subscription access.","scope":"International commodity and services trade statistics.","families":["public_trade_preview","tariff_line_preview","metadata_and_reference","release_information","bulk_data_subscription","asynchronous_data_subscription"],"domains":["trade_and_market_access","agriculture_and_farming","food_systems"]},
+ {"slug":"oecd_sdmx","name":"OECD Data API (SDMX)","base":"https://sdmx.oecd.org/public/rest/v1","docs":"https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html","auth":"Free programmatic access subject to OECD terms and rate limits.","scope":"Agriculture, food, trade and policy statistics where published.","families":["data_queries","data_structure_definitions","dataflows_and_datasets","codelists_and_concepts","reference_metadata"],"domains":["agriculture_and_farming","food_systems","trade_and_market_access","governance_and_standards"]}
 ]
-def list_api_providers():
-    return deepcopy(API_PROVIDERS)
+def list_api_providers(): return deepcopy(API_PROVIDERS)
 def get_api_provider(slug):
-    key = str(slug).strip().casefold().replace("-", "_")
-    return next((deepcopy(x) for x in API_PROVIDERS if x["slug"] == key), None)
+ key=str(slug).strip().casefold().replace("-","_")
+ return next((deepcopy(x) for x in API_PROVIDERS if x["slug"]==key),None)
 def list_api_families():
-    return [{"provider_slug": p["slug"], "provider_name": p["name"], "family_slug": f, "docs_url": p["docs"]}
-            for p in API_PROVIDERS for f in p["families"]]
-def get_api_family(provider_slug, family_slug):
-    p = get_api_provider(provider_slug)
-    key = str(family_slug).strip().casefold().replace("-", "_")
-    if not p or key not in p["families"]:
-        return None
-    return {"provider_slug": p["slug"], "provider_name": p["name"], "family_slug": key,
-            "docs_url": p["docs"], "base_url": p["base"], "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"}
+ return [{"provider_slug":p["slug"],"provider_name":p["name"],"family_slug":f,"docs_url":p["docs"]} for p in API_PROVIDERS for f in p["families"]]
+def get_api_family(provider_slug,family_slug):
+ p=get_api_provider(provider_slug); key=str(family_slug).strip().casefold().replace("-","_")
+ if not p or key not in p["families"]: return None
+ return {"provider_slug":p["slug"],"provider_name":p["name"],"family_slug":key,"docs_url":p["docs"],"base_url":p["base"],"domain_ids":list(p["domains"]),"status":"DOCUMENTED_NOT_RUNTIME_VERIFIED"}
+def get_api_inventory_summary():
+ return {"provider_count":len(API_PROVIDERS),"api_family_count":sum(len(x["families"]) for x in API_PROVIDERS),
+ "domain_ids":sorted({d for p in API_PROVIDERS for d in p["domains"]}),"runtime_verified":False,"requests_enabled":False}
