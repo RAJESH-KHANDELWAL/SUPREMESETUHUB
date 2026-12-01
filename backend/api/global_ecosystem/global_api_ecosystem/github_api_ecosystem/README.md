@@ -7,7 +7,7 @@ Canonical provider-owned catalog for GitHub's official REST and GraphQL APIs. Th
 - `manager.py`: root `GitHubApiEcosystemManager` with family discovery and status metadata.
 - `manager.php`: PHP metadata facade.
 - `github_api_ecosystem.py`: provider-level metadata.
-- `official_api_catalog.py`: canonical 12-surface API catalogue.
+- `official_api_catalog.py`: canonical 12-surface API catalogue plus 28 REST resource groups.
 - `OFFICIAL_API_INVENTORY.md`: human-readable API inventory.
 - `tests/`: catalogue contract tests.
 
@@ -27,6 +27,10 @@ Canonical provider-owned catalog for GitHub's official REST and GraphQL APIs. Th
 - `github_organizations_api_ecosystem/` — Organizations API: organizations, teams, members, roles and organization-level controls.
 
 Every API family folder contains `manager.py`, `manager.php`, `README.md` and `__init__.py`. These managers provide discovery metadata only; they do not perform API calls.
+
+## REST resource group catalogue
+
+The 12 top-level API families are retained. The REST family additionally exposes 28 official endpoint/resource groups through `list_rest_resource_groups()` and the root manager's `list_rest_resources()` method. This keeps resource categories under REST rather than creating duplicate top-level API ecosystems.
 
 ## Official source-of-truth inventory
 
