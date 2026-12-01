@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem_id": "BADA_BUSINESS_LINK_REGISTRY",
+  "provider": "Bada Business",
+  "generated_from": "Official-domain URL discovery plus existing owner-provided repository link records",
+  "updated_on": "2026-12-01",
+  "status": "LINK_CATALOG_ONLY",
+  "verification_policy": "A URL being listed does not prove that a page is currently active, a program is available, a user is entitled to access it, or an official public API exists. Verify each destination with the provider before relying on availability.",
+  "groups": [
+    {
+      "group_id": "official_website",
+      "label": "Official website and information pages",
+      "links": [
+        {
+          "id": "bada_business_home",
+          "name": "Bada Business Homepage",
+          "url": "https://www.badabusiness.com/",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "official_portal_home",
+          "name": "Bada Business Official Portal",
+          "url": "https://official.badabusiness.com/",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "about_bada_business",
+          "name": "About Bada Business",
+          "url": "https://www.badabusiness.com/about-bada-business",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "about_dr_vivek_bindra",
+          "name": "About Dr Vivek Bindra",
+          "url": "https://www.badabusiness.com/about-dr-vivek-bindra",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "customer_portal",
+          "name": "Customer / Business Coaching Portal",
+          "url": "https://www.badabusiness.com/customer",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "contact_us",
+          "name": "Contact Us",
+          "url": "https://www.badabusiness.com/contact-us",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "hindi_business_blog",
+          "name": "Hindi Business Blog",
+          "url": "https://hindi.badabusiness.com/",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "idea_to_ipo_news",
+          "name": "Idea to IPO News",
+          "url": "https://news.badabusiness.com/news/idea-to-ipo-14170.html",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "ask_a_question",
+          "name": "Ask a Question",
+          "url": "https://www.badabusiness.com/ask-a-question/",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "terms_conditions",
+          "name": "Terms and Conditions",
+          "url": "https://www.badabusiness.com/terms-and-conditions",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "app_download_page",
+          "name": "App Download Page",
+          "url": "https://www.badabusiness.com/app-download",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "business_coaching_program",
+          "name": "Business Coaching Program",
+          "url": "https://www.badabusiness.com/business-coaching",
+          "category": "official_website",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        }
+      ]
+    },
+    {
+      "group_id": "products_events",
+      "label": "Products, events and program pages",
+      "links": [
+        {
+          "id": "business_breakthrough_seminar",
+          "name": "Business Breakthrough Seminar",
+          "url": "https://www.badabusiness.com/business-breakthrough-seminar",
+          "category": "event_or_program",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "idea_to_ipo_page",
+          "name": "Idea to IPO",
+          "url": "https://www.badabusiness.com/ideatoipo?ref_code=webdmt_IPO",
+          "category": "event_or_program",
+          "source": "official_bada_business_domain",
+          "verification_status": "schedule_not_currently_verified"
+        },
+        {
+          "id": "business_multiplier",
+          "name": "Business Multiplier",
+          "url": "https://www.badabusiness.com/businessmultiplier",
+          "category": "program_or_resource",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "business_tales_page",
+          "name": "Business Tales",
+          "url": "https://www.badabusiness.com/business-tales",
+          "category": "content_or_program",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        },
+        {
+          "id": "largest_online_event",
+          "name": "Largest Online Event",
+          "url": "https://www.badabusiness.com/largestonlineevent",
+          "category": "event_or_program",
+          "source": "official_bada_business_domain",
+          "verification_status": "event_schedule_not_currently_verified"
+        },
+        {
+          "id": "digital_dukan_public_example",
+          "name": "Digital Dukan (public page example)",
+          "url": "https://www.badabusiness.com/digitaldukan/BIAY052023",
+          "category": "digital_store",
+          "source": "official_bada_business_domain",
+          "verification_status": "official_domain_url_discovered"
+        }
+      ]
+    },
+    {
+      "group_id": "partner_referral",
+      "label": "Owner referral / platform links",
+      "links": [
+        {
+          "id": "nice_analysis",
+          "name": "Nice Analysis",
+          "url": "https://www.badabusiness.com/nice-analysis?pp_code=BIRK076336",
+          "category": "program_or_resource",
+          "source": "owner_or_existing_repository",
+          "verification_status": "user_provided_url"
+        },
+        {
+          "id": "business_breakthrough_seminar_ref",
+          "name": "Business Breakthrough Seminar (referral)",
+          "url": "https://www.badabusiness.com/business-breakthrough-seminar?pp_code=BIRK076336",
+          "category": "event_or_seminar",
+          "source": "owner_or_existing_repository",
+          "verification_status": "user_provided_url"
+        },
+        {
+          "id": "idea_to_ipo_ref",
+          "name": "Idea to IPO (referral)",
+          "url": "https://www.badabusiness.com/ideatoipo/?pp_code=BIRK076336",
+          "category": "webinar_or_program",
+          "source": "owner_or_existing_repository",
+          "verification_status": "user_provided_url"
+        },
+        {
+          "id": "lfp_digital_ref",
+          "name": "LFP Digital (historical / closed)",
+          "url": "https://www.badabusiness.com/lfp?pp_code=BIRK076336",
+          "category": "program",
+          "source": "owner_or_existing_repository",
+          "verification_status": "owner_declared_closed"
+        },
+        {
+          "id": "bb_coach",
+          "name": "Bada Business Coach",
+          "url": "https://www.badabusiness.com/bb-coach?pp_code=BIRK076336",
+          "category": "coaching_or_program",
+          "source": "owner_or_existing_repository",
+          "verification_status": "user_provided_url"
+        },
+        {
+          "id": "digital_daily_event",
+          "name": "Digital Daily Event",
+          "url": "https://www.badabusiness.com/workshop/digital/daily_event?pp_code=BIRK076336",
+          "category": "workshop_or_event",
+          "source": "owner_or_existing_repository",
+          "verification_status": "user_provided_url"
+        },
+        {
+          "id": "cash_growth_profit",
+          "name": "Cash Growth Profit",
+          "url": "https://www.badabusiness.com/cash-growth-profit?pp_code=BIRK076336",
+          "category": "program",
+          "source": "owner_or_existing_repository",
+          "verification_status": "user_provided_url"
+        },
+        {
+          "id": "business_tales_ref",
+          "name": "Business Tales (referral)",
+          "url": "https://www.badabusiness.com/business-tales?pp_code=BIRK076336",
+          "category": "business_content",
+          "source": "owner_or_existing_repository",
+          "verification_status": "user_provided_url"
+        },
+        {
+          "id": "digital_dukan_ref",
+          "name": "Digital Dukan (referral)",
+          "url": "https://www.badabusiness.com/digitaldukan/BIRK076336",
+          "category": "digital_store",
+          "source": "owner_or_existing_repository",
+          "verification_status": "existing_repository_link"
+        }
+      ]
+    },
+    {
+      "group_id": "community_courses",
+      "label": "Bada Business Community course links",
+      "links": [
+        {
+          "id": "community_172_10x_growth",
+          "name": "10X Growth",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/172",
+          "category": "community_course",
+          "course_id": 172,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_148_tycoons_of_india",
+          "name": "Tycoons Of India",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/148",
+          "category": "community_course",
+          "course_id": 148,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_147_10_day_mba",
+          "name": "10 Day MBA",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/147",
+          "category": "community_course",
+          "course_id": 147,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_149_gita_in_action",
+          "name": "Gita In Action",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/149",
+          "category": "community_course",
+          "course_id": 149,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_150_vivek_bindra_show",
+          "name": "The Vivek Bindra Show",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/150",
+          "category": "community_course",
+          "course_id": 150,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_70_instagram_marketing",
+          "name": "INSTAGRAM MARKETING",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/70",
+          "category": "community_course",
+          "course_id": 70,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_60_how_to_sell",
+          "name": "HOW TO SELL ?",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/60",
+          "category": "community_course",
+          "course_id": 60,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_87_passive_income",
+          "name": "HOW TO GENERATE PASSIVE INCOME",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/87",
+          "category": "community_course",
+          "course_id": 87,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_93_personal_finance",
+          "name": "Personal Finance Progression: Youth to Young Professional",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/93",
+          "category": "community_course",
+          "course_id": 93,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_92_personality_development",
+          "name": "PERSONALITY DEVELOPMENT",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/92",
+          "category": "community_course",
+          "course_id": 92,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_103_spice",
+          "name": "Smart, Presentations for Investors, Customers and Employees (SPICE)",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/103",
+          "category": "community_course",
+          "course_id": 103,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_135_lfp_digital",
+          "name": "LFP DIGITAL by Dr. Vivek Bindra",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/135",
+          "category": "community_course",
+          "course_id": 135,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "historical_course_closed_program_reference"
+        },
+        {
+          "id": "community_136_business_documents",
+          "name": "BUSINESS DOCUMENTS",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/136",
+          "category": "community_course",
+          "course_id": 136,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        },
+        {
+          "id": "community_141_all_digital_courses",
+          "name": "All Digital Courses (1 Year)",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/141",
+          "category": "community_course",
+          "course_id": 141,
+          "source": "owner_provided_course_directory_2026_11_09",
+          "verification_status": "url_recorded_access_not_verified"
+        }
+      ]
+    },
+    {
+      "group_id": "apps",
+      "label": "Mobile applications",
+      "links": [
+        {
+          "id": "bada_business_one_app_google_play",
+          "name": "BadaBusiness One App — Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.badabusiness.oneapp",
+          "category": "mobile_app",
+          "source": "google_play_listing",
+          "verification_status": "listing_url_discovered"
+        },
+        {
+          "id": "bb_community_app_download",
+          "name": "Bada Business Community App Download",
+          "url": "https://tinyurl.com/nhav2kp6",
+          "category": "mobile_app",
+          "source": "official_bada_business_page_reference",
+          "verification_status": "official_page_published_download_shortlink"
+        }
+      ]
+    }
+  ]
+}
