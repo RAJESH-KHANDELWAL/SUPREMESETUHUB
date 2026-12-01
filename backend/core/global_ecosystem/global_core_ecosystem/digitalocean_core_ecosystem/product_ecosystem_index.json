@@ -10,6 +10,10 @@
     "digitalocean_storage_core_ecosystem",
     "digitalocean_vps_core_ecosystem"
   ],
+  "official_product_catalog": "product_catalog.py",
+  "official_product_source": "https://docs.digitalocean.com/products/",
+  "product_inventory_snapshot": "2026-12-01",
+  "product_entry_count": 49,
   "shared_package_count": 11,
   "shared_package_suffix": "_core_ecosystem",
   "live_provider_calls_enabled": false
