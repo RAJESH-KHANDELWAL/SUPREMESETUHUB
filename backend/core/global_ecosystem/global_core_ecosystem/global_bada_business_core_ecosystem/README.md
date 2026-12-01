@@ -13,7 +13,7 @@ The CORE manager exposes official website pages, product/event destinations, own
 
 ## Community course link packages
 
-- `community_courses/gmail_basics/` — GMAIL BASICS (Course ID 49) link-only package with Python/PHP read-only managers; canonical URL remains in the shared provider link registry.
+- `community_49_gmail_basics/` — GMAIL BASICS (Course ID 49) dedicated CORE package with Python/PHP read-only managers; canonical URL remains in the shared provider link registry.
 
 ## Child CORE packages
 
