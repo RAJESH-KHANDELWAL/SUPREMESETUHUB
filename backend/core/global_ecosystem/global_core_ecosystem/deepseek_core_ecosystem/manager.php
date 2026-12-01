@@ -1,26 +1,7 @@
 <?php
 declare(strict_types=1);
-
-/**
- * PHP interoperability facade for DeepSeek Core result metadata.
- * This file does not resolve credentials or call DeepSeek APIs.
- */
-require_once __DIR__ . '/deepseek_php_core_ecosystem/DeepSeekCoreContract.php';
-
-final class DeepSeekCoreManager
-{
-    public static function normalizeResult(array $payload): array
-    {
-        return DeepSeekCoreContract::fromArray($payload)->toArray();
-    }
-
-    public static function normalizeJson(string $json): string
-    {
-        return DeepSeekCoreContract::fromJson($json)->toJson();
-    }
-
-    public static function isLiveConnectionVerified(array $payload): bool
-    {
-        return DeepSeekCoreContract::fromArray($payload)->isLiveConnectionVerified();
-    }
+final class DeepSeekCoreManager {
+ public const ECOSYSTEM_ID='DEEPSEEK-CORE-ECOSYSTEM';
+ public function status(): array { return ['success'=>true,'ecosystem_id'=>self::ECOSYSTEM_ID,'status'=>'INTERFACE_ONLY','live_connection_verified'=>false,'api_calls_performed'=>0]; }
+ public function officialCatalog(): array { $v=require __DIR__.'/deepseek_official_catalog.php'; return is_array($v)?$v:[]; }
 }
