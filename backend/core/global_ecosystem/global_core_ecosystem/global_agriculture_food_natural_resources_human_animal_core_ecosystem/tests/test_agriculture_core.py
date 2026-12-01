@@ -3,6 +3,7 @@ import unittest
 from ..catalog import get_catalog
 from ..domain_catalog import list_domains, get_domain
 from ..manager import get_manager
+from ..official_source_catalog import list_official_topics, get_official_topic, official_topic_summary
 from ..policy import classify_capability, safe_metadata
 from backend.core.global_ecosystem.global_core_ecosystem.manager import get_catalog as get_global_catalog
 
@@ -18,6 +19,15 @@ class AgricultureCoreTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         for domain_id in ids:
             self.assertIsNotNone(get_domain(domain_id))
+
+    def test_fao_topic_inventory_is_source_linked_and_unique(self):
+        topics = list_official_topics()
+        slugs = [item["slug"] for item in topics]
+        self.assertGreaterEqual(len(topics), 25)
+        self.assertEqual(len(slugs), len(set(slugs)))
+        self.assertTrue(all(item["source_url"].startswith("https://www.fao.org/") for item in topics))
+        self.assertEqual(get_manager().get_official_topic("crop-production")["slug"], "crop_production")
+        self.assertEqual(official_topic_summary()["is_exhaustive_global_taxonomy"], False)
 
     def test_business_layer_is_separate(self):
         self.assertTrue(get_catalog()["business_layer_id"].startswith("GLOBAL-BADA-BUSINESS-"))

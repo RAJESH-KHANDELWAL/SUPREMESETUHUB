@@ -1,4 +1,4 @@
-"""Canonical GitHub API manager: official surfaces and resource domains."""
+"""Canonical GitHub API manager: official surfaces, REST groups and domain discovery."""
 from .github_api_ecosystem import GITHUB_API_ECOSYSTEM
 from .official_api_catalog import (
     list_official_api_surfaces, get_official_api_surface,
@@ -39,6 +39,20 @@ class GitHubApiEcosystemManager:
     def get_family(self, slug): return get_official_api_surface(slug)
     def list_rest_resources(self): return list_rest_resource_groups()
     def get_rest_resource(self, slug): return get_rest_resource_group(slug)
+    def official_api_summary(self):
+        surfaces = list_official_api_surfaces()
+        resources = list_rest_resource_groups()
+        return {"provider": "github", "official_api_surface_count": len(surfaces),
+                "rest_resource_group_count": len(resources),
+                "api_domain_count": len(_API_DOMAIN_PURPOSE),
+                "official_sources": {
+                    "rest_openapi": "https://github.com/github/rest-api-description",
+                    "rest_docs": "https://docs.github.com/en/rest",
+                    "graphql_schema_reference": "https://docs.github.com/en/graphql/reference",
+                    "webhooks": "https://docs.github.com/en/webhooks",
+                },
+                "runtime_verified": False,
+                "note": "Documentation inventory only; it does not assert complete endpoint adapters, credentials or live API execution."}
     def list_domains(self):
         surfaces = list_official_api_surfaces()
         return {"success": True, "domain_count": len(_API_DOMAIN_PURPOSE),
