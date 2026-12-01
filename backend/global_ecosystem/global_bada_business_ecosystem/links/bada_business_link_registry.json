@@ -892,6 +892,15 @@
           "course_id": 14,
           "source": "owner_provided_course_directory_2026_12_01",
           "verification_status": "url_recorded_course_name_not_provided"
+        },
+        {
+          "id": "community_49_gmail_basics",
+          "name": "GMAIL BASICS",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/49",
+          "category": "community_course",
+          "course_id": 49,
+          "source": "owner_provided_course_directory_2026_12_01",
+          "verification_status": "owner_provided_url_access_not_verified"
         }
       ]
     },
