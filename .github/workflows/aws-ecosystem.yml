@@ -7,6 +7,7 @@ on:
       - "backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/**"
       - "backend/test/test_aws_official_inventory_parity.py"
+      - "backend/test/test_aws_product_service_packages.py"
       - ".github/workflows/aws-ecosystem.yml"
   push:
     branches: [main]
@@ -14,6 +15,7 @@ on:
       - "backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/**"
       - "backend/test/test_aws_official_inventory_parity.py"
+      - "backend/test/test_aws_product_service_packages.py"
       - ".github/workflows/aws-ecosystem.yml"
   workflow_dispatch:
 
