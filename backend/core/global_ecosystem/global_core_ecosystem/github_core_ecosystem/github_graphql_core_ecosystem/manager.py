@@ -1,11 +1,9 @@
-"""Graphql Core family manager; metadata only."""
-from ..catalog import list_github_families
-FAMILY = "graphql"
+"""GitHub graphql CORE family manager; delegates to its service layer."""
+from .service import GitHubGraphqlCoreService
 class GitHubGraphqlCoreManager:
-    def metadata(self):
-        return next((item.copy() for item in list_github_families() if item.get("family") == FAMILY), None)
-    def status(self):
-        item = self.metadata()
-        return {"provider":"github","family":FAMILY,"registered":item is not None,"runtime_verified":False,"live_calls_enabled":False}
-def get_manager():
-    return GitHubGraphqlCoreManager()
+    def __init__(self): self._service = GitHubGraphqlCoreService()
+    def metadata(self): return self._service.status()
+    def status(self): return self._service.status()
+    def capabilities(self): return self._service.capabilities()
+    def authorize_capability(self, capability, context=None): return self._service.authorize_capability(capability, context)
+def get_manager(): return GitHubGraphqlCoreManager()
