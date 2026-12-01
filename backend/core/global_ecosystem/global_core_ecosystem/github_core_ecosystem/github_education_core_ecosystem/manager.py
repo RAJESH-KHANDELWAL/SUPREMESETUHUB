@@ -1,11 +1,7 @@
-"""Metadata manager for GitHub Education; no provider network calls."""
-from ..official_product_catalog import get_official_product
-PRODUCT_SLUG = "education"
+"""GitHub education product CORE manager; delegates to its service layer."""
+from .service import get_service
 class GitHubProductManager:
-    def metadata(self):
-        return get_official_product(PRODUCT_SLUG)
-    def status(self):
-        item = self.metadata()
-        return {"provider":"github","product":PRODUCT_SLUG,"registered":item is not None,"runtime_verified":False,"live_calls_enabled":False}
-def get_manager():
-    return GitHubProductManager()
+    def __init__(self): self._service = get_service()
+    def metadata(self): return self._service.metadata()
+    def status(self): return self._service.status()
+def get_manager(): return GitHubProductManager()

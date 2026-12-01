@@ -1,15 +1,9 @@
-"""Combined family/product metadata manager for GitHub issues."""
-from ..catalog import list_github_families
-from ..official_product_catalog import get_official_product
-FAMILY = "issues"
-PRODUCT_SLUG = "issues"
+"""GitHub issues CORE manager; delegates to its family service."""
+from .service import GitHubIssuesCoreService
 class GitHubIssuesCoreManager:
-    def metadata(self):
-        family = next((x.copy() for x in list_github_families() if x.get("family") == FAMILY), None)
-        product = get_official_product(PRODUCT_SLUG)
-        return {"family":family,"product":product}
-    def status(self):
-        data=self.metadata()
-        return {"provider":"github","family":FAMILY,"family_registered":data["family"] is not None,"product_registered":data["product"] is not None,"runtime_verified":False,"live_calls_enabled":False}
-def get_manager():
-    return GitHubIssuesCoreManager()
+    def __init__(self): self._service = GitHubIssuesCoreService()
+    def metadata(self): return self._service.status()
+    def status(self): return self._service.status()
+    def capabilities(self): return self._service.capabilities()
+    def authorize_capability(self, capability, context=None): return self._service.authorize_capability(capability, context)
+def get_manager(): return GitHubIssuesCoreManager()
