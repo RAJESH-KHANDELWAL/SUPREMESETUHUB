@@ -34,6 +34,15 @@ def test_official_source_registry_tracks_products_documentation_general_referenc
     assert sources["aws_products"]["status"]=="DISCOVERED_NOT_FULLY_INGESTED"
     assert registry["portfolio_claim"]["exact_count_available"] is False
 
+def test_official_smithy_api_model_snapshot_has_unique_service_ids_and_model_files():
+    data=json.loads((API_ROOT/"aws_official_api_model_inventory.json").read_text(encoding="utf-8"))
+    sdk_ids=[entry["sdk_id"] for entry in data["entries"]]
+    assert data["service_model_directory_count"]==452
+    assert data["model_json_file_count"]==452
+    assert len(sdk_ids)==452 and len(set(sdk_ids))==452
+    assert data["tree_truncated"] is False
+    assert all(entry["source"]=="AWS_API_MODELS_SMITHY" and entry["model_path"].startswith("models/") for entry in data["entries"])
+
 def test_api_root_manager_matches_all_sixteen_families():
     manager=get_api_manager()
     assert manager.status()["api_family_count"]==16
