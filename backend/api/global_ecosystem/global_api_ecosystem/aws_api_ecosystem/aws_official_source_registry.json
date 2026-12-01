@@ -65,8 +65,13 @@
       "title": "AWS API Models (Smithy)",
       "url": "https://github.com/aws/api-models-aws",
       "scope": "Official machine-readable public AWS API models; service interfaces, protocols, operation definitions, input/output shapes and errors",
-      "status": "OFFICIAL_SOURCE_DISCOVERED_NOT_INGESTED",
-      "note": "AWS announced daily model updates and states this repository contains models for all public AWS API services. Service-level SDK IDs, model versions and operation metadata must be extracted and reconciled before claiming API coverage."
+      "status": "SNAPSHOT_INGESTED",
+      "note": "Captured service SDK-ID directories and model file blob SHAs from the official AWS api-models-aws Git tree on 2026-12-01. This is an API model inventory, not a product count; human-readable service names and operation-level details remain to be extracted from individual model JSON files.",
+      "inventory_file": "aws_official_api_model_inventory.json",
+      "service_model_directory_count": 452,
+      "model_json_file_count": 452,
+      "source_tree_sha": "5f67801665323ce243c208079783ed895324e99a",
+      "snapshot_date": "2026-12-01"
     },
     {
       "id": "aws_api_models_maven",
