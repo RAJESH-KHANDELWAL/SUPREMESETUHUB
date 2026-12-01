@@ -1,9 +1,13 @@
-# GLOBAL AGRICULTURE, FOOD & NATURAL RESOURCES — HUMAN & ANIMAL API ECOSYSTEM
+# GLOBAL AGRICULTURE FOOD & NATURAL RESOURCES HUMAN ANIMAL API ECOSYSTEM
 
 **Ecosystem ID:** `GLOBAL-AGRICULTURE-FOOD-NATURAL-RESOURCES-HUMAN-ANIMAL-API-ECOSYSTEM`
 
+**Canonical subject name:** `GLOBAL AGRICULTURE FOOD & NATURAL RESOURCES HUMAN ANIMAL`
+
+**CORE counterpart:** `GLOBAL AGRICULTURE FOOD & NATURAL RESOURCES HUMAN ANIMAL CORE ECOSYSTEM`
+
 ## Purpose and boundary
-A source-linked inventory of official public-sector and intergovernmental APIs relevant to agriculture, food systems, natural resources, water, land, climate and human/animal communities.
+A source-linked inventory of official public-sector and intergovernmental APIs relevant to the same Agriculture, Food, Natural Resources, Human and Animal subject scope defined by the canonical CORE ecosystem.
 
 This is a discovery/metadata layer. It makes no live provider requests, stores no credentials, and does not claim licensing, account entitlement, operational readiness or runtime connectivity. The adjacent CORE ecosystem remains the canonical taxonomy owner; this API layer must not fork its domain identifiers.
 
