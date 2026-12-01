@@ -5,13 +5,11 @@ on:
     branches: [main]
     paths:
       - "backend/core/global_ecosystem/global_core_ecosystem/global_agriculture_food_natural_resources_human_animal_core_ecosystem/**"
-      - "backend/test/test_global_agriculture_food_natural_resources_human_animal_core_ecosystem.py"
       - ".github/workflows/agriculture-food-natural-resources-human-animal-core.yml"
   push:
     branches: [main]
     paths:
       - "backend/core/global_ecosystem/global_core_ecosystem/global_agriculture_food_natural_resources_human_animal_core_ecosystem/**"
-      - "backend/test/test_global_agriculture_food_natural_resources_human_animal_core_ecosystem.py"
       - ".github/workflows/agriculture-food-natural-resources-human-animal-core.yml"
   workflow_dispatch:
 
@@ -36,8 +34,7 @@ jobs:
         run: |
           python -m pytest -q \
             backend/core/global_ecosystem/global_core_ecosystem/global_agriculture_food_natural_resources_human_animal_core_ecosystem/test_global_agriculture_food_natural_resources_human_animal_core_ecosystem.py \
-            backend/core/global_ecosystem/global_core_ecosystem/global_agriculture_food_natural_resources_human_animal_core_ecosystem/tests/test_agriculture_core.py \
-            backend/test/test_global_agriculture_food_natural_resources_human_animal_core_ecosystem.py
+            backend/core/global_ecosystem/global_core_ecosystem/global_agriculture_food_natural_resources_human_animal_core_ecosystem/tests/test_agriculture_core.py
 
   php-manager-syntax:
     runs-on: ubuntu-latest
