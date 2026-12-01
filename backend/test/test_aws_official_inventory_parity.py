@@ -29,7 +29,7 @@ def test_official_source_registry_tracks_products_documentation_general_referenc
     assert required.issubset(sources)
     assert sources["aws_documentation"]["entry_count"]==203
     assert sources["aws_general_reference"]["entry_count"]==269
-    assert sources["aws_api_models_smithy"]["status"]=="OFFICIAL_SOURCE_DISCOVERED_NOT_INGESTED"
+    assert sources["aws_api_models_smithy"]["status"]=="SNAPSHOT_INGESTED"
     assert "Smithy" in sources["aws_api_models_smithy"]["title"]
     assert sources["aws_products"]["status"]=="DISCOVERED_NOT_FULLY_INGESTED"
     assert registry["portfolio_claim"]["exact_count_available"] is False
