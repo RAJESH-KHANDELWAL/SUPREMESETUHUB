@@ -28,8 +28,6 @@ class AgricultureApiCatalogTests(unittest.TestCase):
    folder=root/(item["slug"]+"_api_ecosystem")
    for name in ("__init__.py","README.md","manager.py","manager.php","service.py"):
     self.assertTrue((folder/name).is_file(),str(folder/name))
-if __name__=="__main__": unittest.main()
-
 class NewProviderPackageTests(unittest.TestCase):
  def test_new_provider_packages(self):
   root=Path(__file__).resolve().parents[1]
@@ -37,3 +35,5 @@ class NewProviderPackageTests(unittest.TestCase):
    folder=root/(slug+"_api_ecosystem")
    for filename in ("__init__.py","README.md","manager.py","manager.php","service.py"):
     self.assertTrue((folder/filename).is_file(),str(folder/filename))
+
+if __name__=="__main__": unittest.main()
