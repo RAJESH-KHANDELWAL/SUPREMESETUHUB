@@ -1,7 +1,7 @@
 """Dedicated CORE manager for Bada Business Community course 49."""
 from __future__ import annotations
 from typing import Any
-from ..manager import BadaBusinessLinksCoreManager
+from ..links.manager import BadaBusinessLinksCoreManager
 
 LINK_ID = "community_49_gmail_basics"
 COURSE_ID = 49
