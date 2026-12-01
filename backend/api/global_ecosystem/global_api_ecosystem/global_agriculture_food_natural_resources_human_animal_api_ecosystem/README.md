@@ -21,7 +21,7 @@ Official programmatic data interfaces relevant to the Agriculture, Food, Natural
 | UN Comtrade API | https://comtrade.un.org/en/api-docs | International commodity and services trade |
 | OECD Data API (SDMX) | https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html | Agriculture, food, trade and policy statistics |
 
-Ten official-documentation-linked providers are catalogued. This inventory is curated and non-exhaustive. Provider inclusion does not mean every endpoint is implemented or universally accessible.
+Fourteen official-documentation-linked providers are catalogued, including USDA NASS Quick Stats, USDA FoodData Central, NOAA NCEI Climate Data Online and Eurostat SDMX/statistics interfaces. This inventory is curated and non-exhaustive. Provider inclusion does not mean every endpoint is implemented or universally accessible.
 
 ## Provider package structure
 Each provider package has __init__.py, README.md, manager.py, manager.php and service.py. WHO, GBIF, UN Comtrade and OECD packages are metadata-only scaffolds until separately tested adapters are implemented.

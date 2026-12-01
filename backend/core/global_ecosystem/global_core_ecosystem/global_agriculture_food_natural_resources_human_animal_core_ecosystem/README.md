@@ -7,6 +7,10 @@
 ## CORE architecture
 The CORE owns the stable 12-domain taxonomy, official-source classifications, institutional crosswalks, standards/framework register, governance metadata, policy classification and dependency metadata. Existing domain IDs remain unchanged.
 
+## Domain package architecture
+
+The 12 stable CORE domains now each have a dedicated package with machine-readable subdomain taxonomy, README, Python manager and PHP metadata facade. The canonical IDs remain in the root domain catalogue. These are repository-owned domain classifications and source crosswalks, not a claim of a universal taxonomy.
+
 ## Official-source registers
 - official_domain_catalog.py — FAO thematic areas and FAOSTAT statistical domains as distinct classifications.
 - institution_standards_catalog.py — 25 official institutions/programmes and 7 international standards/framework records mapped to stable domain IDs.
