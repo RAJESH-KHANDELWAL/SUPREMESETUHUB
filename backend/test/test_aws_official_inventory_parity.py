@@ -22,6 +22,18 @@ def test_official_reference_snapshot_has_269_unique_entries():
     assert data["inventory_type"]=="AWS_GENERAL_REFERENCE_ENDPOINTS_AND_QUOTAS_SNAPSHOT"
     assert all(item["source"]=="AWS_GENERAL_REFERENCE" and item["live_connection_verified"] is False for item in data["entries"])
 
+def test_official_source_registry_tracks_products_documentation_general_reference_iam_smithy_and_cloudformation():
+    registry=json.loads((API_ROOT/"aws_official_source_registry.json").read_text(encoding="utf-8"))
+    sources={item["id"]:item for item in registry["sources"]}
+    required={"aws_products","aws_documentation","aws_general_reference","aws_service_authorization_reference","aws_api_models_smithy","aws_api_models_maven","aws_sdk_service_metadata","aws_cloudformation_resource_types","aws_cloudformation_specification"}
+    assert required.issubset(sources)
+    assert sources["aws_documentation"]["entry_count"]==203
+    assert sources["aws_general_reference"]["entry_count"]==269
+    assert sources["aws_api_models_smithy"]["status"]=="OFFICIAL_SOURCE_DISCOVERED_NOT_INGESTED"
+    assert "Smithy" in sources["aws_api_models_smithy"]["title"]
+    assert sources["aws_products"]["status"]=="DISCOVERED_NOT_FULLY_INGESTED"
+    assert registry["portfolio_claim"]["exact_count_available"] is False
+
 def test_api_root_manager_matches_all_sixteen_families():
     manager=get_api_manager()
     assert manager.status()["api_family_count"]==16
