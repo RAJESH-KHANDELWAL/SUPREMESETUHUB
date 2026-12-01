@@ -8,6 +8,7 @@ permissions:
   pull-requests: read
 jobs:
   changes:
+    if: github.event_name == 'pull_request'
     name: Detect Mistral and Bada Business changes
     runs-on: ubuntu-latest
     outputs:
@@ -32,7 +33,7 @@ jobs:
   targeted-core-tests:
     name: Folder-wise Mistral and Bada Business CORE tests
     needs: changes
-    if: github.event_name == 'workflow_dispatch' || needs.changes.outputs.core == 'true'
+    if: always() && (github.event_name == 'workflow_dispatch' || needs.changes.outputs.core == 'true')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
