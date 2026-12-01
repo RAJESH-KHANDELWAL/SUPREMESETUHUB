@@ -11,10 +11,6 @@ Global Bada Business CORE owns business-domain capability contracts and child ec
 
 The CORE manager exposes official website pages, product/event destinations, owner referral URLs, Community course URLs and app links. It does not duplicate or independently edit provider link records. URL presence is not proof of current availability, entitlement, endorsement or API access. The LFP destination is retained as a historical/closed reference, not an active offer.
 
-## Community course link packages
-
-- `community_49_gmail_basics/` — GMAIL BASICS (Course ID 49) dedicated CORE package with Python/PHP read-only managers; canonical URL remains in the shared provider link registry.
-
 ## Child CORE packages
 
 - `global_vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_service_work_business_core_ecosystem/` — Bada Business-facing cultural capability discovery and governance for SERVICE, WORK and BUSINESS; reuses canonical Cultural CORE taxonomy and validation, without duplicating cultural knowledge.
