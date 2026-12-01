@@ -1,15 +1,14 @@
-# BADA BUSINESS API RESOURCE COMPATIBILITY PACKAGE
+# BADA BUSINESS API ECOSYSTEM
 
-This older API-side folder is retained for backward-compatible imports only.
+This existing API package retains its backward-compatible resource catalog facade and exposes product-level API capability metadata.
 
-The canonical Bada Business resource catalog is exposed from:
+## Product-level API manager
 
-backend/global_ecosystem/global_bada_business_ecosystem/platform_resources/
+```python
+from backend.api.global_ecosystem.global_api_ecosystem.bada_business_api_ecosystem import BadaBusinessProductAPIManager
+manager = BadaBusinessProductAPIManager()
+print(manager.get_api())
+print(manager.status())
+```
 
-The API router implementation remains in:
-
-backend/api/global_ecosystem/global_api_ecosystem/global_bada_business_api_ecosystem/
-
-New platform links, program resources and referral destinations must be maintained under the top-level Bada Business Ecosystem, not duplicated here.
-
-Catalog resources are source references, not independently verified claims of current availability or live provider integration.
+The provider's public API contract has not been established. API status remains `NOT_VERIFIED`; no network/API calls, authentication, scopes or provider endpoints are implemented. The manager reads status from the matching existing CORE package. Canonical provider resources remain in `backend/global_ecosystem/global_bada_business_ecosystem/platform_resources/`.
