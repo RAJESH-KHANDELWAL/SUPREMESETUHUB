@@ -30,7 +30,7 @@ Reviewed 2026-12-01 against GitHub-owned product, pricing, feature and documenta
 | `github_spark_core_ecosystem/` | GitHub Spark | product | https://github.com/features/spark |
 | `github_mcp_registry_core_ecosystem/` | GitHub MCP Registry | platform service (public preview) | https://docs.github.com/en/copilot/concepts/customizations/mcp |
 | `github_sandbox_core_ecosystem/` | GitHub Copilot Cloud Sandboxes | Copilot platform service | https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/about-cloud-sandboxes |
-| `github_lfs_core_ecosystem/` | Git Large File Storage | product feature | https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage |
+| `github_git_lfs_core_ecosystem/` | Git Large File Storage | product feature | https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage |
 | `github_marketplace_core_ecosystem/` | GitHub Marketplace | platform service | https://github.com/marketplace |
 
 ## Official feature groups
