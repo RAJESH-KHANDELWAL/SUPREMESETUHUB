@@ -26,15 +26,17 @@ jobs:
           python-version: "3.11"
       - name: Compile GitHub CORE
         run: python -m compileall -q backend/core/global_ecosystem/global_core_ecosystem/github_core_ecosystem
-      - name: Validate package layout and manifests
+      - name: Validate product and API-family package layouts
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
+          from backend.core.global_ecosystem.global_core_ecosystem.github_core_ecosystem.official_product_catalog import list_official_products
           root=Path("backend/core/global_ecosystem/global_core_ecosystem/github_core_ecosystem")
           expected={"authentication","capabilities","docs","events","lifecycle","models","schemas","security","services","tests"}
-          packages=sorted(p for p in root.glob("github_*_core_ecosystem") if p.is_dir())
-          assert len(packages)==12, packages
+          families={"actions","apps","authentication","checks","graphql","issues","organizations","pull_requests","repositories","rest","security","webhooks"}
+          packages=[root / f"github_{family}_core_ecosystem" for family in sorted(families)]
+          assert len(packages)==12 and all(p.is_dir() for p in packages), packages
           for package in packages:
               actual={p.name for p in package.iterdir() if p.is_dir() and p.name!="__pycache__"}
               assert actual==expected, (package,actual)
@@ -42,6 +44,14 @@ jobs:
               assert manifest["live_provider_calls_enabled"] is False
               assert (package/"authentication/contract.php").is_file()
               assert not (package/"php").exists()
+              assert (package/"manager.py").is_file() and (package/"manager.php").is_file()
+          products=list_official_products()
+          assert len(products)==21
+          for item in products:
+              package=root / f"github_{item['slug']}_core_ecosystem"
+              assert package.is_dir(), package
+              for name in ("manager.py","manager.php","README.md","__init__.py"):
+                  assert (package/name).is_file(), (package,name)
           provider=json.loads((root/"ecosystem_manifest.json").read_text())
           assert provider["family_count"]==12 and provider["live_provider_calls_enabled"] is False
           PY
