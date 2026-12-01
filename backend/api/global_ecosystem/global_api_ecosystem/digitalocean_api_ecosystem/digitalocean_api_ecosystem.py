@@ -5,8 +5,6 @@ Catalog metadata only; no authentication or network requests are performed.
 """
 from __future__ import annotations
 
-from .official_api_assessment_catalog import get_api_catalog
-
 DIGITALOCEAN_API_ECOSYSTEM = {
     "provider_id": "digitalocean",
     "name": "DIGITALOCEAN API ECOSYSTEM",
@@ -18,7 +16,8 @@ DIGITALOCEAN_API_ECOSYSTEM = {
     "public_endpoint_count": 932,
     "inference_endpoint_group_count": 4,
     "inference_endpoint_count": 21,
-    "api_catalog": get_api_catalog,
+    "api_overview_url": "https://docs.digitalocean.com/reference/api/",
+    "api_reference_url": "https://docs.digitalocean.com/reference/api/reference/",
     "related_ecosystems": ["CLOUD", "HOSTING", "SERVER", "STORAGE", "VPS"],
     "provider_catalog_path": "backend/api/global_ecosystem/global_api_ecosystem/digitalocean_api_ecosystem",
     "credential_source": "environment_or_managed_secret_store",
