@@ -1,7 +1,7 @@
 """Read-only API facade for Bada Business community course 49; remote API is unverified."""
 from __future__ import annotations
 from typing import Any
-from ..manager import BadaBusinessLinksAPIManager
+from ..links.manager import BadaBusinessLinksAPIManager
 
 LINK_ID = "community_49_gmail_basics"
 COURSE_ID = 49
