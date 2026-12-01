@@ -2,7 +2,7 @@
   "source_date": "2026-12-01",
   "sources": {
     "products": "https://cohere.com/products",
-    "models": "https://docs.cohere.com/docs/models",
+    "models": "https://docs.cohere.com/v2/docs/models",
     "api": "https://docs.cohere.com/reference/about",
     "platforms": "https://docs.cohere.com/docs/get-started-installation"
   },
@@ -31,8 +31,6 @@
       "north-mini-code-1.0"
     ],
     "embed": [
-      "embed-v5.0-pro",
-      "embed-v5.0-fast",
       "embed-v4.0",
       "embed-english-v3.0",
       "embed-english-light-v3.0",
@@ -166,5 +164,5 @@
     "Java",
     "Go"
   ],
-  "coverage_note": "Dated official inventory snapshot. North and Compass are product surfaces, not separate public endpoints; Compass maps to Embed + Rerank + Parse. Legacy/deprecated endpoints are not counted as current v2 APIs. Availability varies by account and platform."
+  "coverage_note": "Dated official snapshot. Model IDs are representative documented entries; the authenticated GET /v1/models endpoint returns the live account-specific catalogue. North and Compass are product surfaces, not standalone HTTP endpoints. Legacy Classify and Tokenize are kept separately."
 }

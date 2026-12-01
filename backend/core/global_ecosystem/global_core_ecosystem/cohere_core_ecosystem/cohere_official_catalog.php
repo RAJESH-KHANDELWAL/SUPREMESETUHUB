@@ -1,12 +1,12 @@
 <?php
 declare(strict_types=1);
-/** Official Cohere product/model/API inventory snapshot, source date 2026-12-01. */
+/** Official Cohere inventory snapshot, source date 2026-12-01. */
 return json_decode(<<<'JSON'
 {
   "source_date": "2026-12-01",
   "sources": {
     "products": "https://cohere.com/products",
-    "models": "https://docs.cohere.com/docs/models",
+    "models": "https://docs.cohere.com/v2/docs/models",
     "api": "https://docs.cohere.com/reference/about",
     "platforms": "https://docs.cohere.com/docs/get-started-installation"
   },
@@ -35,8 +35,6 @@ return json_decode(<<<'JSON'
       "north-mini-code-1.0"
     ],
     "embed": [
-      "embed-v5.0-pro",
-      "embed-v5.0-fast",
       "embed-v4.0",
       "embed-english-v3.0",
       "embed-english-light-v3.0",
@@ -170,6 +168,6 @@ return json_decode(<<<'JSON'
     "Java",
     "Go"
   ],
-  "coverage_note": "Dated official inventory snapshot. North and Compass are product surfaces, not separate public endpoints; Compass maps to Embed + Rerank + Parse. Legacy/deprecated endpoints are not counted as current v2 APIs. Availability varies by account and platform."
+  "coverage_note": "Dated official snapshot. Model IDs are representative documented entries; the authenticated GET /v1/models endpoint returns the live account-specific catalogue. North and Compass are product surfaces, not standalone HTTP endpoints. Legacy Classify and Tokenize are kept separately."
 }
 JSON, true, 512, JSON_THROW_ON_ERROR);
