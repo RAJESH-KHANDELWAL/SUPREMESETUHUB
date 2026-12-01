@@ -1,4 +1,3 @@
-"""GitHub Issues CORE family."""
-from .contracts import validate_request
-from .service import GitHubIssuesCoreService
-__all__=["validate_request","GitHubIssuesCoreService"]
+"""GitHub Issues CORE product package."""
+from .manager import GitHubProductManager, get_manager
+__all__ = ["GitHubProductManager", "get_manager"]

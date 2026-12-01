@@ -1,0 +1,11 @@
+<?php
+declare(strict_types=1);
+/** Metadata-only PHP facade for GitHub Security API family. */
+final class GitHubSecurityApiManagerPhp
+{
+    public const API_FAMILY = 'security';
+    public static function metadata(): array
+    {
+        return ['provider'=>'github','api_family'=>self::API_FAMILY,'catalogue_registered'=>true,'runtime_verified'=>false,'requests_enabled'=>false];
+    }
+}

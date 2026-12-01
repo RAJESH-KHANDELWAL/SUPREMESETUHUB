@@ -1,9 +1,6 @@
 # GITHUB ISSUES CORE ECOSYSTEM
 
-**Scope:** Issues, labels, milestones, assignees and issue comments.
+**Classification:** platform_feature  
+**Official documentation:** https://docs.github.com/en/issues
 
-CORE owns family identity, capability metadata, caller-context contracts, lifecycle, policy classification and readiness. API authentication and transport remain in `backend/integration/provider/github.py` and `backend/api/connectors.py`. Persistence, queues and UI remain in their own layers.
-
-API family catalog: `backend/api/global_ecosystem/global_api_ecosystem/github_api_ecosystem/github_issues_api_ecosystem`.
-
-This package is a control-plane contract. It does not claim every family endpoint is implemented or that a live connection is verified.
+This package is part of the GitHub product inventory. `manager.py` and `manager.php` expose catalogue metadata only. No GitHub API calls, authentication, entitlement checks or live-connection claims are made here; runtime operations belong to the API/integration layer.
