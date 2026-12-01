@@ -59,3 +59,5 @@ jobs:
                backend/api/global_ecosystem/global_api_ecosystem/atlassian_api_ecosystem \
                -type f -name 'manager.php' -print0 |
           xargs -0 -r -n1 php -l
+      - name: Run Atlassian Core PHP contract tests
+        run: php backend/core/global_ecosystem/global_core_ecosystem/atlassian_core_ecosystem/tests/test_atlassian_core_ecosystem.php

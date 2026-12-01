@@ -25,7 +25,7 @@ class TestAtlassianCoreCatalog(unittest.TestCase):
     def test_domain_inventory(self):
         summary = atlassian_domain_summary()
         self.assertEqual(summary["domain_count"], 8)
-        self.assertEqual(summary["offering_count"], 23)
+        self.assertEqual(summary["offering_count"], 27)
         self.assertEqual(summary["live_connections_verified"], 0)
 
     def test_google_style_package_structure_and_manifests(self):
@@ -42,7 +42,7 @@ class TestAtlassianCoreCatalog(unittest.TestCase):
     def test_provider_service_reports_no_live_connections(self):
         status = AtlassianCoreEcosystemService().status()
         self.assertTrue(status["success"])
-        self.assertEqual(status["module_count"], 23)
+        self.assertEqual(status["module_count"], 27)
         self.assertFalse(status["live_connection_verified"])
         self.assertEqual(status["connected_modules"], 0)
 

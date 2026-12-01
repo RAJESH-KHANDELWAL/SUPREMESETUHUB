@@ -93,3 +93,12 @@ All 16 families remain `CORE_CATALOG_ONLY`; API availability is unverified (`nul
 - The AWS API provider root exposes `manager.py` and `manager.php`; each of its 16 API family packages also exposes both manager files.
 - `backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/aws_official_service_inventory.json` snapshots 269 named entries from the official AWS General Reference service endpoints and quotas index (2026-11-30).
 - The 269-entry file is a dated technical-reference snapshot, not a claim that it is the entire AWS product catalogue or that every item has a dedicated integration. AWS describes its wider portfolio as 200+ services; official product and documentation indexes remain the source of truth for ongoing discovery.
+
+
+## Official AWS catalog baseline (2026-11-30)
+
+- AWS's own Documentation Overview has been captured as **203 named documentation entries across 25 categories** in `backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/aws_official_documentation_inventory.json`.
+- These 203 entries are documentation-listed names, **not** a verified count of active commercial products. Each entry is explicitly marked for product-directory membership and API/SDK verification before a product package is generated.
+- AWS's current homepage describes its portfolio as **over 240 services**; that is a portfolio claim, not an exact machine-readable count.
+- The 269-entry General Reference snapshot remains a separate endpoint/quota reference inventory.
+- Core and API product-level package parity is **not yet complete**. Existing 16 family packages are family-level groupings, not a complete one-folder-per-product implementation.

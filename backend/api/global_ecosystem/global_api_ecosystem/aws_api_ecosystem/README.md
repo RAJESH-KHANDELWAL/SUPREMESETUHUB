@@ -57,3 +57,16 @@ Catalog presence does not imply that a service adapter is implemented or connect
 ## Non-duplication rule
 
 AWS-owned services remain canonical under this provider root. Global AI, Cloud, Database, Security, Storage, Server and Developer ecosystems should link to these canonical AWS service catalogs rather than copy their implementations.
+
+
+## Official AWS source inventories (2026-12-01)
+
+- `aws_official_documentation_inventory.json`: 203 named entries across 25 categories captured from AWS Documentation Overview. Each record distinguishes documentation presence from current product-directory membership and API/SDK verification.
+- `aws_official_service_inventory.json`: 269 named endpoint/quota reference entries from AWS General Reference. This is a technical-reference inventory, not a product catalogue.
+- `aws_official_api_model_inventory.json`: 452 unique public AWS SDK-ID service model folders and 452 JSON model files from a reproducible official `aws/api-models-aws` tree snapshot (tree SHA recorded); this is API model coverage, not a product count.
+- `aws_official_source_registry.json`: canonical source URLs, ingestion status, and classification rules; now records Smithy snapshot ingestion.
+- AWS's current homepage states “over 240” services. This is a broad portfolio claim, not an exact catalogue count. The dynamically rendered Products directory still requires full pagination/category reconciliation; 452 Smithy model IDs do not equal product count.
+
+### Reconciliation gate before product folders
+
+A documentation entry is not automatically treated as an active commercial product. Before generating matching Core/API product folders, verify its current AWS Products directory presence, canonical product name, service API reference, SDK mapping, and lifecycle status. Only then mark Core/API package parity complete. No fabricated API support or placeholder product managers are allowed.

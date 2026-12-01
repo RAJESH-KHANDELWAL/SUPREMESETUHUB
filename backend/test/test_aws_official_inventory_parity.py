@@ -19,8 +19,29 @@ def test_official_reference_snapshot_has_269_unique_entries():
     names=[item["official_name"].casefold() for item in data["entries"]]
     assert data["official_reference_entry_count"]==269
     assert len(names)==269 and len(set(names))==269
-    assert data["inventory_type"]=="OFFICIAL_AWS_GENERAL_REFERENCE_SERVICE_ENDPOINTS_AND_QUOTAS"
+    assert data["inventory_type"]=="AWS_GENERAL_REFERENCE_ENDPOINTS_AND_QUOTAS_SNAPSHOT"
     assert all(item["source"]=="AWS_GENERAL_REFERENCE" and item["live_connection_verified"] is False for item in data["entries"])
+
+def test_official_source_registry_tracks_products_documentation_general_reference_iam_smithy_and_cloudformation():
+    registry=json.loads((API_ROOT/"aws_official_source_registry.json").read_text(encoding="utf-8"))
+    sources={item["id"]:item for item in registry["sources"]}
+    required={"aws_products","aws_documentation","aws_general_reference","aws_service_authorization_reference","aws_api_models_smithy","aws_api_models_maven","aws_sdk_service_metadata","aws_cloudformation_resource_types","aws_cloudformation_specification"}
+    assert required.issubset(sources)
+    assert sources["aws_documentation"]["entry_count"]==203
+    assert sources["aws_general_reference"]["entry_count"]==269
+    assert sources["aws_api_models_smithy"]["status"]=="SNAPSHOT_INGESTED"
+    assert "Smithy" in sources["aws_api_models_smithy"]["title"]
+    assert sources["aws_products"]["status"]=="DISCOVERED_NOT_FULLY_INGESTED"
+    assert registry["portfolio_claim"]["exact_count_available"] is False
+
+def test_official_smithy_api_model_snapshot_has_unique_service_ids_and_model_files():
+    data=json.loads((API_ROOT/"aws_official_api_model_inventory.json").read_text(encoding="utf-8"))
+    sdk_ids=[entry["sdk_id"] for entry in data["entries"]]
+    assert data["service_model_directory_count"]==452
+    assert data["model_json_file_count"]==452
+    assert len(sdk_ids)==452 and len(set(sdk_ids))==452
+    assert data["tree_truncated"] is False
+    assert all(entry["source"]=="AWS_API_MODELS_SMITHY" and entry["model_path"].startswith("models/") for entry in data["entries"])
 
 def test_api_root_manager_matches_all_sixteen_families():
     manager=get_api_manager()
