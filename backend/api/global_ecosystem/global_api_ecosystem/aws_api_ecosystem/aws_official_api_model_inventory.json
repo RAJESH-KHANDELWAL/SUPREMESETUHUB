@@ -1,0 +1,3632 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "aws",
+  "snapshot_date": "2026-12-01",
+  "inventory_type": "AWS_PUBLIC_API_SMITHY_MODEL_DIRECTORY_SNAPSHOT",
+  "source_repository": "https://github.com/aws/api-models-aws",
+  "source_branch": "main",
+  "source_tree_sha": "5f67801665323ce243c208079783ed895324e99a",
+  "source_tree_url": "https://api.github.com/repos/aws/api-models-aws/git/trees/5f67801665323ce243c208079783ed895324e99a?recursive=1",
+  "tree_truncated": false,
+  "service_model_directory_count": 452,
+  "model_json_file_count": 452,
+  "exact_count_semantics": "Count of distinct service SDK-ID directories with a JSON API model in the AWS api-models-aws Git tree snapshot. This is an API model inventory, not a commercial AWS product/service count.",
+  "entries": [
+    {
+      "sdk_id": "abuse-signal",
+      "model_path": "models/abuse-signal/service/2026-01-12/abuse-signal-2026-01-12.json",
+      "model_version_directory": "service",
+      "model_file": "2026-01-12/abuse-signal-2026-01-12.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3a6fbe95d7809488d8c75f650f0b3a94ab9ffb90"
+    },
+    {
+      "sdk_id": "accessanalyzer",
+      "model_path": "models/accessanalyzer/service/2019-11-01/accessanalyzer-2019-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2019-11-01/accessanalyzer-2019-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1dbd8fe0ea2421355391fb474d1ff865a9ace980"
+    },
+    {
+      "sdk_id": "account-access-runtime",
+      "model_path": "models/account-access-runtime/service/2018-05-10/account-access-runtime-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/account-access-runtime-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c6b3202b80db580a272d064ecc6e6857480223e6"
+    },
+    {
+      "sdk_id": "account-access",
+      "model_path": "models/account-access/service/2018-05-10/account-access-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/account-access-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c54bf17adf7494ad824e3c5f0aa4faba37e6c24b"
+    },
+    {
+      "sdk_id": "account",
+      "model_path": "models/account/service/2021-02-01/account-2021-02-01.json",
+      "model_version_directory": "service",
+      "model_file": "2021-02-01/account-2021-02-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e3e873c745aa504566e557601a1e62bc047e1303"
+    },
+    {
+      "sdk_id": "acm-pca",
+      "model_path": "models/acm-pca/service/2017-08-22/acm-pca-2017-08-22.json",
+      "model_version_directory": "service",
+      "model_file": "2017-08-22/acm-pca-2017-08-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a74ece76a1462c9808e28c219f79ea8c192eadc3"
+    },
+    {
+      "sdk_id": "acm",
+      "model_path": "models/acm/service/2015-12-08/acm-2015-12-08.json",
+      "model_version_directory": "service",
+      "model_file": "2015-12-08/acm-2015-12-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "596f4685d21cfee4e0cd1d8d1bd2273dd423d5ea"
+    },
+    {
+      "sdk_id": "agent-discovery",
+      "model_path": "models/agent-discovery/service/2022-07-26/agent-discovery-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/agent-discovery-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "933bc7874b975024e5d91dc545aa55db47df3731"
+    },
+    {
+      "sdk_id": "agent-registry-control",
+      "model_path": "models/agent-registry-control/service/2025-12-01/agent-registry-control-2025-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2025-12-01/agent-registry-control-2025-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c52f93fee49f3aba10493c5ec670cf7cb8440c51"
+    },
+    {
+      "sdk_id": "agent-registry",
+      "model_path": "models/agent-registry/service/2025-12-01/agent-registry-2025-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2025-12-01/agent-registry-2025-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0e256723ce58f6014fc7908fc57c7cb151c5d6b2"
+    },
+    {
+      "sdk_id": "aiops",
+      "model_path": "models/aiops/service/2018-05-10/aiops-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/aiops-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "56311aac11d2b6398191aface4e94bff20aa5c4a"
+    },
+    {
+      "sdk_id": "amp",
+      "model_path": "models/amp/service/2020-08-01/amp-2020-08-01.json",
+      "model_version_directory": "service",
+      "model_file": "2020-08-01/amp-2020-08-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "94346b4d904cfa54b7c03cecb671008a0d279156"
+    },
+    {
+      "sdk_id": "amplify",
+      "model_path": "models/amplify/service/2017-07-25/amplify-2017-07-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-25/amplify-2017-07-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4c49dfb650d78e945391900d704db92d912886f5"
+    },
+    {
+      "sdk_id": "amplifybackend",
+      "model_path": "models/amplifybackend/service/2020-08-11/amplifybackend-2020-08-11.json",
+      "model_version_directory": "service",
+      "model_file": "2020-08-11/amplifybackend-2020-08-11.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "121519c8ab2ed35ee1661deff972424d4e75bd8d"
+    },
+    {
+      "sdk_id": "amplifyuibuilder",
+      "model_path": "models/amplifyuibuilder/service/2021-08-11/amplifyuibuilder-2021-08-11.json",
+      "model_version_directory": "service",
+      "model_file": "2021-08-11/amplifyuibuilder-2021-08-11.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "798f76e54b73b4702e1091a2d5adf4c9c92a2330"
+    },
+    {
+      "sdk_id": "api-gateway",
+      "model_path": "models/api-gateway/service/2015-07-09/api-gateway-2015-07-09.json",
+      "model_version_directory": "service",
+      "model_file": "2015-07-09/api-gateway-2015-07-09.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a1374d764fd1f98220c4159bdd63e4714bdb88d4"
+    },
+    {
+      "sdk_id": "apigatewaymanagementapi",
+      "model_path": "models/apigatewaymanagementapi/service/2018-11-29/apigatewaymanagementapi-2018-11-29.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-29/apigatewaymanagementapi-2018-11-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "963036691639d1a18af943fa4bee5255b9d92543"
+    },
+    {
+      "sdk_id": "apigatewayv2",
+      "model_path": "models/apigatewayv2/service/2018-11-29/apigatewayv2-2018-11-29.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-29/apigatewayv2-2018-11-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "05eeb0c0645d8b6ddff3c3a9f1c15ae17d3fdc05"
+    },
+    {
+      "sdk_id": "apiportal",
+      "model_path": "models/apiportal/service/2026-04-30/apiportal-2026-04-30.json",
+      "model_version_directory": "service",
+      "model_file": "2026-04-30/apiportal-2026-04-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6470baa4bd51e94401b1157f85128e3ef792de7c"
+    },
+    {
+      "sdk_id": "app-mesh",
+      "model_path": "models/app-mesh/service/2019-01-25/app-mesh-2019-01-25.json",
+      "model_version_directory": "service",
+      "model_file": "2019-01-25/app-mesh-2019-01-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "02a5682197d8be5478991d8b14d21fd3736f3b5f"
+    },
+    {
+      "sdk_id": "appconfig",
+      "model_path": "models/appconfig/service/2019-10-09/appconfig-2019-10-09.json",
+      "model_version_directory": "service",
+      "model_file": "2019-10-09/appconfig-2019-10-09.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "00220eb310669cda037f3fe6548da99f880ac894"
+    },
+    {
+      "sdk_id": "appconfigcloudextension",
+      "model_path": "models/appconfigcloudextension/service/2024-10-09/appconfigcloudextension-2024-10-09.json",
+      "model_version_directory": "service",
+      "model_file": "2024-10-09/appconfigcloudextension-2024-10-09.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3b6b294e9f1efb9dbc1d38fc821cccdf581f4da5"
+    },
+    {
+      "sdk_id": "appconfigdata",
+      "model_path": "models/appconfigdata/service/2021-11-11/appconfigdata-2021-11-11.json",
+      "model_version_directory": "service",
+      "model_file": "2021-11-11/appconfigdata-2021-11-11.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f68eed653041f686da059844e019e7e734764e81"
+    },
+    {
+      "sdk_id": "appfabric",
+      "model_path": "models/appfabric/service/2023-05-19/appfabric-2023-05-19.json",
+      "model_version_directory": "service",
+      "model_file": "2023-05-19/appfabric-2023-05-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "43b304e26812699e25de937e15d99a48d6f69ed0"
+    },
+    {
+      "sdk_id": "appflow",
+      "model_path": "models/appflow/service/2020-08-23/appflow-2020-08-23.json",
+      "model_version_directory": "service",
+      "model_file": "2020-08-23/appflow-2020-08-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2dc760b16c0db77e99089a0a867246b254d79abd"
+    },
+    {
+      "sdk_id": "appintegrations",
+      "model_path": "models/appintegrations/service/2020-07-29/appintegrations-2020-07-29.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-29/appintegrations-2020-07-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3c426984572abcba876b3c3622474dbd94276f4d"
+    },
+    {
+      "sdk_id": "application-auto-scaling",
+      "model_path": "models/application-auto-scaling/service/2016-02-06/application-auto-scaling-2016-02-06.json",
+      "model_version_directory": "service",
+      "model_file": "2016-02-06/application-auto-scaling-2016-02-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4c21069dd603cb673958d940cee4407a2ee2b1f5"
+    },
+    {
+      "sdk_id": "application-discovery-service",
+      "model_path": "models/application-discovery-service/service/2015-11-01/application-discovery-service-2015-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2015-11-01/application-discovery-service-2015-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d28b54354533b580335e511e08d6365270f68de8"
+    },
+    {
+      "sdk_id": "application-insights",
+      "model_path": "models/application-insights/service/2018-11-25/application-insights-2018-11-25.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-25/application-insights-2018-11-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e0f8bfbff69b69a40d648f140c445a9df9ec4f0a"
+    },
+    {
+      "sdk_id": "application-signals",
+      "model_path": "models/application-signals/service/2024-04-15/application-signals-2024-04-15.json",
+      "model_version_directory": "service",
+      "model_file": "2024-04-15/application-signals-2024-04-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c26847568fcc8863a0f6e99818b3788e496aafa6"
+    },
+    {
+      "sdk_id": "applicationcostprofiler",
+      "model_path": "models/applicationcostprofiler/service/2020-09-10/applicationcostprofiler-2020-09-10.json",
+      "model_version_directory": "service",
+      "model_file": "2020-09-10/applicationcostprofiler-2020-09-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e39353ffc85ba5031bc0c92a6de93b503104d194"
+    },
+    {
+      "sdk_id": "appmonetization",
+      "model_path": "models/appmonetization/service/2022-07-26/appmonetization-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/appmonetization-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4c4457cd328cf4b8255cc0fb06aa61803a9a30e9"
+    },
+    {
+      "sdk_id": "apprunner",
+      "model_path": "models/apprunner/service/2020-05-15/apprunner-2020-05-15.json",
+      "model_version_directory": "service",
+      "model_file": "2020-05-15/apprunner-2020-05-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "31d669ebcf90699aa841fec749766757b9065189"
+    },
+    {
+      "sdk_id": "appstream",
+      "model_path": "models/appstream/service/2016-12-01/appstream-2016-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2016-12-01/appstream-2016-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9b1766f1658325f336716b25ddf85ecfeb02c3a3"
+    },
+    {
+      "sdk_id": "appsync",
+      "model_path": "models/appsync/service/2017-07-25/appsync-2017-07-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-25/appsync-2017-07-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "437e240182a91cd585c757d12e99ff2cd214f0b3"
+    },
+    {
+      "sdk_id": "arc-region-switch",
+      "model_path": "models/arc-region-switch/service/2022-07-26/arc-region-switch-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/arc-region-switch-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "853612200076bac1c8ffb323077e0bbac6d6cff4"
+    },
+    {
+      "sdk_id": "arc-zonal-shift",
+      "model_path": "models/arc-zonal-shift/service/2022-10-30/arc-zonal-shift-2022-10-30.json",
+      "model_version_directory": "service",
+      "model_file": "2022-10-30/arc-zonal-shift-2022-10-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0094233782a4d6c969bfbf39f8771350df6369a4"
+    },
+    {
+      "sdk_id": "artifact",
+      "model_path": "models/artifact/service/2018-05-10/artifact-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/artifact-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "cc622c932783097978d8e2279e150588785df11a"
+    },
+    {
+      "sdk_id": "athena",
+      "model_path": "models/athena/service/2017-05-18/athena-2017-05-18.json",
+      "model_version_directory": "service",
+      "model_file": "2017-05-18/athena-2017-05-18.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a8b28d4c133d9fa27259b214787b7f53099e718c"
+    },
+    {
+      "sdk_id": "auditmanager",
+      "model_path": "models/auditmanager/service/2017-07-25/auditmanager-2017-07-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-25/auditmanager-2017-07-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "dd04f49ddcac19aaa914b062793c53c35f774335"
+    },
+    {
+      "sdk_id": "auto-scaling-plans",
+      "model_path": "models/auto-scaling-plans/service/2018-01-06/auto-scaling-plans-2018-01-06.json",
+      "model_version_directory": "service",
+      "model_file": "2018-01-06/auto-scaling-plans-2018-01-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4547174579efb2343443bcddaae98e5b074ecc0e"
+    },
+    {
+      "sdk_id": "auto-scaling",
+      "model_path": "models/auto-scaling/service/2011-01-01/auto-scaling-2011-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2011-01-01/auto-scaling-2011-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "30fa3af97ce961bd388f7b123ea8bd303ac743c9"
+    },
+    {
+      "sdk_id": "b2bi",
+      "model_path": "models/b2bi/service/2022-06-23/b2bi-2022-06-23.json",
+      "model_version_directory": "service",
+      "model_file": "2022-06-23/b2bi-2022-06-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2eabde573348bcb458875990fee0fa5b542e3616"
+    },
+    {
+      "sdk_id": "backup-external",
+      "model_path": "models/backup-external/service/2026-01-01/backup-external-2026-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2026-01-01/backup-external-2026-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "071b75a7bc080613b79c7704060174acaf8476c4"
+    },
+    {
+      "sdk_id": "backup-gateway",
+      "model_path": "models/backup-gateway/service/2021-01-01/backup-gateway-2021-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2021-01-01/backup-gateway-2021-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d6bf73a85becc5f9970ce94d904f33ebf026ecf7"
+    },
+    {
+      "sdk_id": "backup",
+      "model_path": "models/backup/service/2018-11-15/backup-2018-11-15.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-15/backup-2018-11-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f62629defafe3898e3322796df2ac4db1e30d4d0"
+    },
+    {
+      "sdk_id": "backupsearch",
+      "model_path": "models/backupsearch/service/2018-05-10/backupsearch-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/backupsearch-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "25ba699a306df076a0b15271523a3f2779f843f3"
+    },
+    {
+      "sdk_id": "batch",
+      "model_path": "models/batch/service/2016-08-10/batch-2016-08-10.json",
+      "model_version_directory": "service",
+      "model_file": "2016-08-10/batch-2016-08-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b4d14cf0296f88cd2f5687219177a01ac798440f"
+    },
+    {
+      "sdk_id": "bcm-dashboards",
+      "model_path": "models/bcm-dashboards/service/2025-08-18/bcm-dashboards-2025-08-18.json",
+      "model_version_directory": "service",
+      "model_file": "2025-08-18/bcm-dashboards-2025-08-18.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f9dd3c7ef9d6504187ba6e46acdca112c789aaf5"
+    },
+    {
+      "sdk_id": "bcm-data-exports",
+      "model_path": "models/bcm-data-exports/service/2023-11-26/bcm-data-exports-2023-11-26.json",
+      "model_version_directory": "service",
+      "model_file": "2023-11-26/bcm-data-exports-2023-11-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c79aae75f8234f769d8f5a2e45c5d8250abc2c84"
+    },
+    {
+      "sdk_id": "bcm-pricing-calculator",
+      "model_path": "models/bcm-pricing-calculator/service/2024-06-19/bcm-pricing-calculator-2024-06-19.json",
+      "model_version_directory": "service",
+      "model_file": "2024-06-19/bcm-pricing-calculator-2024-06-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0a590d76a9d1e2ffa4536767b22370ddcb0d2fbd"
+    },
+    {
+      "sdk_id": "bcm-recommended-actions",
+      "model_path": "models/bcm-recommended-actions/service/2024-11-14/bcm-recommended-actions-2024-11-14.json",
+      "model_version_directory": "service",
+      "model_file": "2024-11-14/bcm-recommended-actions-2024-11-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4bb1b2ceafaad18fb8b7c1de088015e14a6d0ee3"
+    },
+    {
+      "sdk_id": "bedrock-agent-runtime",
+      "model_path": "models/bedrock-agent-runtime/service/2023-07-26/bedrock-agent-runtime-2023-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2023-07-26/bedrock-agent-runtime-2023-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f4addbe22f9a471eeab1e4ae8ba286d463c01d36"
+    },
+    {
+      "sdk_id": "bedrock-agent",
+      "model_path": "models/bedrock-agent/service/2023-06-05/bedrock-agent-2023-06-05.json",
+      "model_version_directory": "service",
+      "model_file": "2023-06-05/bedrock-agent-2023-06-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "48660cd57bb588dba02ad295a0c5725db3197a1e"
+    },
+    {
+      "sdk_id": "bedrock-agentcore-control",
+      "model_path": "models/bedrock-agentcore-control/service/2023-06-05/bedrock-agentcore-control-2023-06-05.json",
+      "model_version_directory": "service",
+      "model_file": "2023-06-05/bedrock-agentcore-control-2023-06-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a549ef961c403cbccbd2d8146f3d9ceedc8206cd"
+    },
+    {
+      "sdk_id": "bedrock-agentcore",
+      "model_path": "models/bedrock-agentcore/service/2024-02-28/bedrock-agentcore-2024-02-28.json",
+      "model_version_directory": "service",
+      "model_file": "2024-02-28/bedrock-agentcore-2024-02-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7b839412299eb8593034e57c351889d25c3ba023"
+    },
+    {
+      "sdk_id": "bedrock-data-automation-runtime",
+      "model_path": "models/bedrock-data-automation-runtime/service/2024-06-13/bedrock-data-automation-runtime-2024-06-13.json",
+      "model_version_directory": "service",
+      "model_file": "2024-06-13/bedrock-data-automation-runtime-2024-06-13.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e77a8d1441ebcb6687edba0fde9e4861e73da7b7"
+    },
+    {
+      "sdk_id": "bedrock-data-automation",
+      "model_path": "models/bedrock-data-automation/service/2023-07-26/bedrock-data-automation-2023-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2023-07-26/bedrock-data-automation-2023-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0c8cb8ff65e8b13b542c304b99ba95aedbbbb3a7"
+    },
+    {
+      "sdk_id": "bedrock-runtime",
+      "model_path": "models/bedrock-runtime/service/2023-09-30/bedrock-runtime-2023-09-30.json",
+      "model_version_directory": "service",
+      "model_file": "2023-09-30/bedrock-runtime-2023-09-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f127303a8b8d428c441e8045524fece9f1200531"
+    },
+    {
+      "sdk_id": "bedrock",
+      "model_path": "models/bedrock/service/2023-04-20/bedrock-2023-04-20.json",
+      "model_version_directory": "service",
+      "model_file": "2023-04-20/bedrock-2023-04-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d7386747ec0718357d631c552c69af0f0048d821"
+    },
+    {
+      "sdk_id": "billing",
+      "model_path": "models/billing/service/2023-09-07/billing-2023-09-07.json",
+      "model_version_directory": "service",
+      "model_file": "2023-09-07/billing-2023-09-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ddbbd61cdfa1d17637d047f691c2103676211d59"
+    },
+    {
+      "sdk_id": "billingconductor",
+      "model_path": "models/billingconductor/service/2021-07-30/billingconductor-2021-07-30.json",
+      "model_version_directory": "service",
+      "model_file": "2021-07-30/billingconductor-2021-07-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d745a2f83d05d9089d2467d28b7cbf87583357ea"
+    },
+    {
+      "sdk_id": "braket",
+      "model_path": "models/braket/service/2019-09-01/braket-2019-09-01.json",
+      "model_version_directory": "service",
+      "model_file": "2019-09-01/braket-2019-09-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "918d8aa09e19261e66871f5d661d43bb700c4b52"
+    },
+    {
+      "sdk_id": "budgets",
+      "model_path": "models/budgets/service/2016-10-20/budgets-2016-10-20.json",
+      "model_version_directory": "service",
+      "model_file": "2016-10-20/budgets-2016-10-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c521104ee1de386f671e497892c45203cf40c283"
+    },
+    {
+      "sdk_id": "chatbot",
+      "model_path": "models/chatbot/service/2017-10-11/chatbot-2017-10-11.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-11/chatbot-2017-10-11.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3b94da7b53e33ffb6151fad654a0b135dfe7991a"
+    },
+    {
+      "sdk_id": "chime-sdk-identity",
+      "model_path": "models/chime-sdk-identity/service/2021-04-20/chime-sdk-identity-2021-04-20.json",
+      "model_version_directory": "service",
+      "model_file": "2021-04-20/chime-sdk-identity-2021-04-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "bd77e9c96e49d4b5cc8d49e49e5decc76d365171"
+    },
+    {
+      "sdk_id": "chime-sdk-media-pipelines",
+      "model_path": "models/chime-sdk-media-pipelines/service/2021-07-15/chime-sdk-media-pipelines-2021-07-15.json",
+      "model_version_directory": "service",
+      "model_file": "2021-07-15/chime-sdk-media-pipelines-2021-07-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "43760506eaa40e29f707d9c0b886a03f669d0128"
+    },
+    {
+      "sdk_id": "chime-sdk-meetings",
+      "model_path": "models/chime-sdk-meetings/service/2021-07-15/chime-sdk-meetings-2021-07-15.json",
+      "model_version_directory": "service",
+      "model_file": "2021-07-15/chime-sdk-meetings-2021-07-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "de9ff9e7b7b40230a83c7194ac05a76309838d63"
+    },
+    {
+      "sdk_id": "chime-sdk-messaging",
+      "model_path": "models/chime-sdk-messaging/service/2021-05-15/chime-sdk-messaging-2021-05-15.json",
+      "model_version_directory": "service",
+      "model_file": "2021-05-15/chime-sdk-messaging-2021-05-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1c81ad86c947228d3a0909fc458b2481e4fe941f"
+    },
+    {
+      "sdk_id": "chime-sdk-voice",
+      "model_path": "models/chime-sdk-voice/service/2022-08-03/chime-sdk-voice-2022-08-03.json",
+      "model_version_directory": "service",
+      "model_file": "2022-08-03/chime-sdk-voice-2022-08-03.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "894ffc8bf3022a62591d398d150aaf7eab091ed1"
+    },
+    {
+      "sdk_id": "chime",
+      "model_path": "models/chime/service/2018-05-01/chime-2018-05-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-01/chime-2018-05-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c4e8e48dd36453f5aa8a104b227a3540daf6675a"
+    },
+    {
+      "sdk_id": "cleanrooms",
+      "model_path": "models/cleanrooms/service/2022-02-17/cleanrooms-2022-02-17.json",
+      "model_version_directory": "service",
+      "model_file": "2022-02-17/cleanrooms-2022-02-17.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "21e6b03fb48db7e3c507cc916d98ea3b0edbb386"
+    },
+    {
+      "sdk_id": "cleanroomsml",
+      "model_path": "models/cleanroomsml/service/2023-09-06/cleanroomsml-2023-09-06.json",
+      "model_version_directory": "service",
+      "model_file": "2023-09-06/cleanroomsml-2023-09-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f0e7da7c1692755b367f7594ffe00d166b7b5f0c"
+    },
+    {
+      "sdk_id": "cloud9",
+      "model_path": "models/cloud9/service/2017-09-23/cloud9-2017-09-23.json",
+      "model_version_directory": "service",
+      "model_file": "2017-09-23/cloud9-2017-09-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3c6d817734ddc42cb236d915c14fd41dfd5135f1"
+    },
+    {
+      "sdk_id": "cloudcontrol",
+      "model_path": "models/cloudcontrol/service/2021-09-30/cloudcontrol-2021-09-30.json",
+      "model_version_directory": "service",
+      "model_file": "2021-09-30/cloudcontrol-2021-09-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c082a19a90a6920f8ea0bcbd7fcb95260e358f2e"
+    },
+    {
+      "sdk_id": "clouddirectory",
+      "model_path": "models/clouddirectory/service/2017-01-11/clouddirectory-2017-01-11.json",
+      "model_version_directory": "service",
+      "model_file": "2017-01-11/clouddirectory-2017-01-11.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a1e4cdf144325ed0bb971ee6a2c32800e781898b"
+    },
+    {
+      "sdk_id": "cloudextensions",
+      "model_path": "models/cloudextensions/service/2026-11-29/cloudextensions-2026-11-29.json",
+      "model_version_directory": "service",
+      "model_file": "2026-11-29/cloudextensions-2026-11-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8e9ddb8a7ec07653b3035273b183cbc2a8f4ea40"
+    },
+    {
+      "sdk_id": "cloudformation",
+      "model_path": "models/cloudformation/service/2010-05-15/cloudformation-2010-05-15.json",
+      "model_version_directory": "service",
+      "model_file": "2010-05-15/cloudformation-2010-05-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d46f2cff72234f920bb7d2086b8d1d62fd300dd6"
+    },
+    {
+      "sdk_id": "cloudfront-keyvaluestore",
+      "model_path": "models/cloudfront-keyvaluestore/service/2022-07-26/cloudfront-keyvaluestore-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/cloudfront-keyvaluestore-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6fc8b47fe2ff25796478e14d9f92f108975d5a3b"
+    },
+    {
+      "sdk_id": "cloudfront",
+      "model_path": "models/cloudfront/service/2020-05-31/cloudfront-2020-05-31.json",
+      "model_version_directory": "service",
+      "model_file": "2020-05-31/cloudfront-2020-05-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5c4e72612c9a9cdc4f11eddb60c484c70653c870"
+    },
+    {
+      "sdk_id": "cloudhsm-v2",
+      "model_path": "models/cloudhsm-v2/service/2017-04-28/cloudhsm-v2-2017-04-28.json",
+      "model_version_directory": "service",
+      "model_file": "2017-04-28/cloudhsm-v2-2017-04-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d5abfe47e22dcb6e3e9dd92d5e482a9f941c1e25"
+    },
+    {
+      "sdk_id": "cloudhsm",
+      "model_path": "models/cloudhsm/service/2014-05-30/cloudhsm-2014-05-30.json",
+      "model_version_directory": "service",
+      "model_file": "2014-05-30/cloudhsm-2014-05-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a15ff50c5ea46fedf1bfd80510c72e1c7f56bb80"
+    },
+    {
+      "sdk_id": "cloudsearch-domain",
+      "model_path": "models/cloudsearch-domain/service/2013-01-01/cloudsearch-domain-2013-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2013-01-01/cloudsearch-domain-2013-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b93eb41be0d31ed611551768dcca65d4ccef64d9"
+    },
+    {
+      "sdk_id": "cloudsearch",
+      "model_path": "models/cloudsearch/service/2013-01-01/cloudsearch-2013-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2013-01-01/cloudsearch-2013-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "54984ac6c1c737b0433b6a2b9f1275b17d1a7664"
+    },
+    {
+      "sdk_id": "cloudtrail-data",
+      "model_path": "models/cloudtrail-data/service/2021-08-11/cloudtrail-data-2021-08-11.json",
+      "model_version_directory": "service",
+      "model_file": "2021-08-11/cloudtrail-data-2021-08-11.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "aac958c6014f4dec862f25ffb1ffa5ef1e4497d4"
+    },
+    {
+      "sdk_id": "cloudtrail",
+      "model_path": "models/cloudtrail/service/2013-11-01/cloudtrail-2013-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2013-11-01/cloudtrail-2013-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "18921dbb0da43e4b40e084cf2a95830b3f8e5cfe"
+    },
+    {
+      "sdk_id": "cloudwatch-events",
+      "model_path": "models/cloudwatch-events/service/2015-10-07/cloudwatch-events-2015-10-07.json",
+      "model_version_directory": "service",
+      "model_file": "2015-10-07/cloudwatch-events-2015-10-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "96ab999e411a93a9e369b50d5a5c701253524a94"
+    },
+    {
+      "sdk_id": "cloudwatch-logs",
+      "model_path": "models/cloudwatch-logs/service/2014-03-28/cloudwatch-logs-2014-03-28.json",
+      "model_version_directory": "service",
+      "model_file": "2014-03-28/cloudwatch-logs-2014-03-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9648fc97c6933786b1edfe46a81fe8f4118f998c"
+    },
+    {
+      "sdk_id": "cloudwatch",
+      "model_path": "models/cloudwatch/service/2010-08-01/cloudwatch-2010-08-01.json",
+      "model_version_directory": "service",
+      "model_file": "2010-08-01/cloudwatch-2010-08-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "15206faf6c3d2fce911913cbc60d221a1d343eb9"
+    },
+    {
+      "sdk_id": "cloudwatchomni",
+      "model_path": "models/cloudwatchomni/service/2025-01-01/cloudwatchomni-2025-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2025-01-01/cloudwatchomni-2025-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a183c84329ec6caad5854dedc29060c2e4def702"
+    },
+    {
+      "sdk_id": "codeartifact",
+      "model_path": "models/codeartifact/service/2018-09-22/codeartifact-2018-09-22.json",
+      "model_version_directory": "service",
+      "model_file": "2018-09-22/codeartifact-2018-09-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ff752c82608d04a914a416568e3856c1b1b57d6b"
+    },
+    {
+      "sdk_id": "codebuild",
+      "model_path": "models/codebuild/service/2016-10-06/codebuild-2016-10-06.json",
+      "model_version_directory": "service",
+      "model_file": "2016-10-06/codebuild-2016-10-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b93cbfadb8ee48de213681a698d8abe01c3219fd"
+    },
+    {
+      "sdk_id": "codecatalyst",
+      "model_path": "models/codecatalyst/service/2022-09-28/codecatalyst-2022-09-28.json",
+      "model_version_directory": "service",
+      "model_file": "2022-09-28/codecatalyst-2022-09-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "64bc3b7642c1a483e8a468ad11ef3c03d289b1ad"
+    },
+    {
+      "sdk_id": "codecommit",
+      "model_path": "models/codecommit/service/2015-04-13/codecommit-2015-04-13.json",
+      "model_version_directory": "service",
+      "model_file": "2015-04-13/codecommit-2015-04-13.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "472487b374ef24bc9eb9587d121adcccd50c99db"
+    },
+    {
+      "sdk_id": "codeconnections",
+      "model_path": "models/codeconnections/service/2023-12-01/codeconnections-2023-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2023-12-01/codeconnections-2023-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5b70f10cf2b60ad344f583531d10e2297c8fa0da"
+    },
+    {
+      "sdk_id": "codedeploy",
+      "model_path": "models/codedeploy/service/2014-10-06/codedeploy-2014-10-06.json",
+      "model_version_directory": "service",
+      "model_file": "2014-10-06/codedeploy-2014-10-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8e7cbc6e21c887be685cb0498585054d1d5c0079"
+    },
+    {
+      "sdk_id": "codeguru-reviewer",
+      "model_path": "models/codeguru-reviewer/service/2019-09-19/codeguru-reviewer-2019-09-19.json",
+      "model_version_directory": "service",
+      "model_file": "2019-09-19/codeguru-reviewer-2019-09-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7b1983644a70a6d2d78fc710d4f0893a886af53a"
+    },
+    {
+      "sdk_id": "codeguru-security",
+      "model_path": "models/codeguru-security/service/2018-05-10/codeguru-security-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/codeguru-security-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3767cb334bca6884b18bb29e3ef5ca2244ee030e"
+    },
+    {
+      "sdk_id": "codeguruprofiler",
+      "model_path": "models/codeguruprofiler/service/2019-07-18/codeguruprofiler-2019-07-18.json",
+      "model_version_directory": "service",
+      "model_file": "2019-07-18/codeguruprofiler-2019-07-18.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8e3afc39804db26dbb84c67ede3979b84402381a"
+    },
+    {
+      "sdk_id": "codepipeline",
+      "model_path": "models/codepipeline/service/2015-07-09/codepipeline-2015-07-09.json",
+      "model_version_directory": "service",
+      "model_file": "2015-07-09/codepipeline-2015-07-09.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "79dc010684d6dee9e82fc667a5cac45efc911f8d"
+    },
+    {
+      "sdk_id": "codestar-connections",
+      "model_path": "models/codestar-connections/service/2019-12-01/codestar-connections-2019-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-01/codestar-connections-2019-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "76d48f4559e10a8806e6f2aba241c97e76259781"
+    },
+    {
+      "sdk_id": "codestar-notifications",
+      "model_path": "models/codestar-notifications/service/2019-10-15/codestar-notifications-2019-10-15.json",
+      "model_version_directory": "service",
+      "model_file": "2019-10-15/codestar-notifications-2019-10-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "76827fa417de1df1235f9211e20402db7be5a7c7"
+    },
+    {
+      "sdk_id": "cognito-identity-provider",
+      "model_path": "models/cognito-identity-provider/service/2016-04-18/cognito-identity-provider-2016-04-18.json",
+      "model_version_directory": "service",
+      "model_file": "2016-04-18/cognito-identity-provider-2016-04-18.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0ce04813781a751e7082deb17acaa04f15c44027"
+    },
+    {
+      "sdk_id": "cognito-identity",
+      "model_path": "models/cognito-identity/service/2014-06-30/cognito-identity-2014-06-30.json",
+      "model_version_directory": "service",
+      "model_file": "2014-06-30/cognito-identity-2014-06-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9d010e2962b0204b0e888d299d5954716ca8eeec"
+    },
+    {
+      "sdk_id": "cognito-sync",
+      "model_path": "models/cognito-sync/service/2014-06-30/cognito-sync-2014-06-30.json",
+      "model_version_directory": "service",
+      "model_file": "2014-06-30/cognito-sync-2014-06-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f002444a615b11286d100efa3f8a82d494ab2c8e"
+    },
+    {
+      "sdk_id": "comprehend",
+      "model_path": "models/comprehend/service/2017-11-27/comprehend-2017-11-27.json",
+      "model_version_directory": "service",
+      "model_file": "2017-11-27/comprehend-2017-11-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "880393a71067145ce7f5c0d98cb365aa79d699be"
+    },
+    {
+      "sdk_id": "comprehendmedical",
+      "model_path": "models/comprehendmedical/service/2018-10-30/comprehendmedical-2018-10-30.json",
+      "model_version_directory": "service",
+      "model_file": "2018-10-30/comprehendmedical-2018-10-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b95ba768389936880bb1d6dcff8953667ef2d5aa"
+    },
+    {
+      "sdk_id": "compute-optimizer-automation",
+      "model_path": "models/compute-optimizer-automation/service/2025-09-22/compute-optimizer-automation-2025-09-22.json",
+      "model_version_directory": "service",
+      "model_file": "2025-09-22/compute-optimizer-automation-2025-09-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8c1b07ed5026df2c6a54a3260246eb8ea4782663"
+    },
+    {
+      "sdk_id": "compute-optimizer",
+      "model_path": "models/compute-optimizer/service/2019-11-01/compute-optimizer-2019-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2019-11-01/compute-optimizer-2019-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8a7a698874dd0c2de83b760d1a06a4835c444916"
+    },
+    {
+      "sdk_id": "config-service",
+      "model_path": "models/config-service/service/2014-11-12/config-service-2014-11-12.json",
+      "model_version_directory": "service",
+      "model_file": "2014-11-12/config-service-2014-11-12.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "45dd6fabc53386024959549cc76dc08e186c748a"
+    },
+    {
+      "sdk_id": "connect-contact-lens",
+      "model_path": "models/connect-contact-lens/service/2020-08-21/connect-contact-lens-2020-08-21.json",
+      "model_version_directory": "service",
+      "model_file": "2020-08-21/connect-contact-lens-2020-08-21.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f0687aa2b65ec79d9528276a9195c80ab8ac11ed"
+    },
+    {
+      "sdk_id": "connect",
+      "model_path": "models/connect/service/2017-08-08/connect-2017-08-08.json",
+      "model_version_directory": "service",
+      "model_file": "2017-08-08/connect-2017-08-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0033479fe1344f8fc1c4b29835cc14bf022c0957"
+    },
+    {
+      "sdk_id": "connectcampaigns",
+      "model_path": "models/connectcampaigns/service/2021-01-30/connectcampaigns-2021-01-30.json",
+      "model_version_directory": "service",
+      "model_file": "2021-01-30/connectcampaigns-2021-01-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9935ec321c29b2d943986509684a24c7a2a7ef79"
+    },
+    {
+      "sdk_id": "connectcampaignsv2",
+      "model_path": "models/connectcampaignsv2/service/2024-04-23/connectcampaignsv2-2024-04-23.json",
+      "model_version_directory": "service",
+      "model_file": "2024-04-23/connectcampaignsv2-2024-04-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7533806de262983efe15f45b105c3f7d7b876b65"
+    },
+    {
+      "sdk_id": "connectcases",
+      "model_path": "models/connectcases/service/2022-10-03/connectcases-2022-10-03.json",
+      "model_version_directory": "service",
+      "model_file": "2022-10-03/connectcases-2022-10-03.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6101e0cb9285ae601d39758b6e53bbb18bacd01d"
+    },
+    {
+      "sdk_id": "connecthealth",
+      "model_path": "models/connecthealth/service/2025-01-29/connecthealth-2025-01-29.json",
+      "model_version_directory": "service",
+      "model_file": "2025-01-29/connecthealth-2025-01-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "790683629f36432a6f7f9ad748fc09606d5da32a"
+    },
+    {
+      "sdk_id": "connectparticipant",
+      "model_path": "models/connectparticipant/service/2018-09-07/connectparticipant-2018-09-07.json",
+      "model_version_directory": "service",
+      "model_file": "2018-09-07/connectparticipant-2018-09-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "41f28917b3ef5715dd0f8b64a1c05e62d1869291"
+    },
+    {
+      "sdk_id": "connectscheduling",
+      "model_path": "models/connectscheduling/service/2026-07-16/connectscheduling-2026-07-16.json",
+      "model_version_directory": "service",
+      "model_file": "2026-07-16/connectscheduling-2026-07-16.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "55f271d9632fd2d3574e7467c46c55c15b2ef7d4"
+    },
+    {
+      "sdk_id": "continuum",
+      "model_path": "models/continuum/service/2022-07-26/continuum-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/continuum-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1305b015af8ee914180c89fe421027293eafd570"
+    },
+    {
+      "sdk_id": "controlcatalog",
+      "model_path": "models/controlcatalog/service/2018-05-10/controlcatalog-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/controlcatalog-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8da830b9e5886eaa8f848072576d48be12a2ee20"
+    },
+    {
+      "sdk_id": "controltower",
+      "model_path": "models/controltower/service/2018-05-10/controltower-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/controltower-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f2c688b9d6974fb8f50e13798c9eafc536e43711"
+    },
+    {
+      "sdk_id": "cost-and-usage-report-service",
+      "model_path": "models/cost-and-usage-report-service/service/2017-01-06/cost-and-usage-report-service-2017-01-06.json",
+      "model_version_directory": "service",
+      "model_file": "2017-01-06/cost-and-usage-report-service-2017-01-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "38a75570510e8e6c9a31e68e2232cd14284cd872"
+    },
+    {
+      "sdk_id": "cost-explorer",
+      "model_path": "models/cost-explorer/service/2017-10-25/cost-explorer-2017-10-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-25/cost-explorer-2017-10-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ea6ee32d8c2165e6ff731af2f3adfb20e4665aac"
+    },
+    {
+      "sdk_id": "cost-optimization-hub",
+      "model_path": "models/cost-optimization-hub/service/2022-07-26/cost-optimization-hub-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/cost-optimization-hub-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b81ed114c9716a881e433f3d3ca7f205852610fd"
+    },
+    {
+      "sdk_id": "credentialbroker-control",
+      "model_path": "models/credentialbroker-control/service/2026-09-30/credentialbroker-control-2026-09-30.json",
+      "model_version_directory": "service",
+      "model_file": "2026-09-30/credentialbroker-control-2026-09-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b50f6dbe2ee6843022066184e7bcc8122a145159"
+    },
+    {
+      "sdk_id": "credentialbroker",
+      "model_path": "models/credentialbroker/service/2026-07-01/credentialbroker-2026-07-01.json",
+      "model_version_directory": "service",
+      "model_file": "2026-07-01/credentialbroker-2026-07-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0278318f419b309212c992ad8c58d6042a1f04ab"
+    },
+    {
+      "sdk_id": "customer-profiles",
+      "model_path": "models/customer-profiles/service/2020-08-15/customer-profiles-2020-08-15.json",
+      "model_version_directory": "service",
+      "model_file": "2020-08-15/customer-profiles-2020-08-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6822e6f4e249cadaa0350a5d4da63dab7bba4452"
+    },
+    {
+      "sdk_id": "data-pipeline",
+      "model_path": "models/data-pipeline/service/2012-10-29/data-pipeline-2012-10-29.json",
+      "model_version_directory": "service",
+      "model_file": "2012-10-29/data-pipeline-2012-10-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5857c00fe5a37e9a9ca93e01dbbc6548fd542f59"
+    },
+    {
+      "sdk_id": "database-migration-service",
+      "model_path": "models/database-migration-service/service/2016-01-01/database-migration-service-2016-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2016-01-01/database-migration-service-2016-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "25699c90718812d25c56c62a46156a5adcc71fb1"
+    },
+    {
+      "sdk_id": "databrew",
+      "model_path": "models/databrew/service/2017-07-25/databrew-2017-07-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-25/databrew-2017-07-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "aeab0a899afe050619b12ec73789a14ecb6b17fd"
+    },
+    {
+      "sdk_id": "dataexchange",
+      "model_path": "models/dataexchange/service/2017-07-25/dataexchange-2017-07-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-25/dataexchange-2017-07-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f1471f3ae12db2807c3451ecab7eade93ac35764"
+    },
+    {
+      "sdk_id": "datasync",
+      "model_path": "models/datasync/service/2018-11-09/datasync-2018-11-09.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-09/datasync-2018-11-09.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "032ff21ffb849850e9d4964924fd18fc2d12746b"
+    },
+    {
+      "sdk_id": "datazone",
+      "model_path": "models/datazone/service/2018-05-10/datazone-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/datazone-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "44fd3a3534eb4af89b767fa4070005aaba1f39e8"
+    },
+    {
+      "sdk_id": "dax",
+      "model_path": "models/dax/service/2017-04-19/dax-2017-04-19.json",
+      "model_version_directory": "service",
+      "model_file": "2017-04-19/dax-2017-04-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "919c1517fdec9d2f78d3b8da296c6e3fb11482d4"
+    },
+    {
+      "sdk_id": "deadline",
+      "model_path": "models/deadline/service/2023-10-12/deadline-2023-10-12.json",
+      "model_version_directory": "service",
+      "model_file": "2023-10-12/deadline-2023-10-12.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c4f810ed964c0f72335b63fa36bb7bf74673736c"
+    },
+    {
+      "sdk_id": "detective",
+      "model_path": "models/detective/service/2018-10-26/detective-2018-10-26.json",
+      "model_version_directory": "service",
+      "model_file": "2018-10-26/detective-2018-10-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1dedb8822364df4deaa4e1672ec01333ce2193e3"
+    },
+    {
+      "sdk_id": "device-farm",
+      "model_path": "models/device-farm/service/2015-06-23/device-farm-2015-06-23.json",
+      "model_version_directory": "service",
+      "model_file": "2015-06-23/device-farm-2015-06-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6385cbde4f06309570272c4d089c40cd566efb40"
+    },
+    {
+      "sdk_id": "devops-agent",
+      "model_path": "models/devops-agent/service/2026-01-01/devops-agent-2026-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2026-01-01/devops-agent-2026-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "449c31c8bfff814842d4db88ed08c4b2852d64b9"
+    },
+    {
+      "sdk_id": "devops-guru",
+      "model_path": "models/devops-guru/service/2020-12-01/devops-guru-2020-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2020-12-01/devops-guru-2020-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ab2e28799424d01d32d2e38490da77f194c01107"
+    },
+    {
+      "sdk_id": "direct-connect",
+      "model_path": "models/direct-connect/service/2012-10-25/direct-connect-2012-10-25.json",
+      "model_version_directory": "service",
+      "model_file": "2012-10-25/direct-connect-2012-10-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d08faae248d977640c11d017c4fdfc865d1fcebc"
+    },
+    {
+      "sdk_id": "directory-service-data",
+      "model_path": "models/directory-service-data/service/2023-05-31/directory-service-data-2023-05-31.json",
+      "model_version_directory": "service",
+      "model_file": "2023-05-31/directory-service-data-2023-05-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3a9fa1f812a963c9b462e0cf7c907b8cdc9143c2"
+    },
+    {
+      "sdk_id": "directory-service",
+      "model_path": "models/directory-service/service/2015-04-16/directory-service-2015-04-16.json",
+      "model_version_directory": "service",
+      "model_file": "2015-04-16/directory-service-2015-04-16.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7183216c1194f630b8ab63b4ee750cbd4ab8f5a3"
+    },
+    {
+      "sdk_id": "dlm",
+      "model_path": "models/dlm/service/2018-01-12/dlm-2018-01-12.json",
+      "model_version_directory": "service",
+      "model_file": "2018-01-12/dlm-2018-01-12.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "abca370793e954ca2ccd7de68fb71b74c0cf2b48"
+    },
+    {
+      "sdk_id": "docdb-elastic",
+      "model_path": "models/docdb-elastic/service/2022-11-28/docdb-elastic-2022-11-28.json",
+      "model_version_directory": "service",
+      "model_file": "2022-11-28/docdb-elastic-2022-11-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8306ca26431d79f9cc97bb6d2bf65937638081c7"
+    },
+    {
+      "sdk_id": "docdb",
+      "model_path": "models/docdb/service/2014-10-31/docdb-2014-10-31.json",
+      "model_version_directory": "service",
+      "model_file": "2014-10-31/docdb-2014-10-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "453718a52031525d20384b8ed9456972bcfd223e"
+    },
+    {
+      "sdk_id": "drs",
+      "model_path": "models/drs/service/2020-02-26/drs-2020-02-26.json",
+      "model_version_directory": "service",
+      "model_file": "2020-02-26/drs-2020-02-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "967790314c8e4c97ec1d0698acee6eca301bd842"
+    },
+    {
+      "sdk_id": "dsql",
+      "model_path": "models/dsql/service/2018-05-10/dsql-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/dsql-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "31186a9623b6ffea94d391259baa77d2b35d339f"
+    },
+    {
+      "sdk_id": "dynamodb-streams",
+      "model_path": "models/dynamodb-streams/service/2012-08-10/dynamodb-streams-2012-08-10.json",
+      "model_version_directory": "service",
+      "model_file": "2012-08-10/dynamodb-streams-2012-08-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f747983d8dd2ac21d24e20f91a8de5cd971bab01"
+    },
+    {
+      "sdk_id": "dynamodb",
+      "model_path": "models/dynamodb/service/2012-08-10/dynamodb-2012-08-10.json",
+      "model_version_directory": "service",
+      "model_file": "2012-08-10/dynamodb-2012-08-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "80db4c00dbf81f18d20c0cf438030d304eacf0ff"
+    },
+    {
+      "sdk_id": "ebs",
+      "model_path": "models/ebs/service/2019-11-02/ebs-2019-11-02.json",
+      "model_version_directory": "service",
+      "model_file": "2019-11-02/ebs-2019-11-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0f432087a6b0d0fcfa2b8fe6c3360cca0766c813"
+    },
+    {
+      "sdk_id": "ec2-instance-connect",
+      "model_path": "models/ec2-instance-connect/service/2018-04-02/ec2-instance-connect-2018-04-02.json",
+      "model_version_directory": "service",
+      "model_file": "2018-04-02/ec2-instance-connect-2018-04-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ef2cd4246e4f371c0bbb02abdf5de20e658752db"
+    },
+    {
+      "sdk_id": "ec2",
+      "model_path": "models/ec2/service/2016-11-15/ec2-2016-11-15.json",
+      "model_version_directory": "service",
+      "model_file": "2016-11-15/ec2-2016-11-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2d54a7eb12c121d51728e7f5f0589d2e2b6d63b7"
+    },
+    {
+      "sdk_id": "ecr-public",
+      "model_path": "models/ecr-public/service/2020-10-30/ecr-public-2020-10-30.json",
+      "model_version_directory": "service",
+      "model_file": "2020-10-30/ecr-public-2020-10-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7dacf4a98c3a95b43a978976c8bc3d0dcdbf8b3c"
+    },
+    {
+      "sdk_id": "ecr",
+      "model_path": "models/ecr/service/2015-09-21/ecr-2015-09-21.json",
+      "model_version_directory": "service",
+      "model_file": "2015-09-21/ecr-2015-09-21.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2233a2b0d8cf8fab1208612d76900c1b32b269f7"
+    },
+    {
+      "sdk_id": "ecs",
+      "model_path": "models/ecs/service/2014-11-13/ecs-2014-11-13.json",
+      "model_version_directory": "service",
+      "model_file": "2014-11-13/ecs-2014-11-13.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "22e295416c0a56c554f19ac273d491baa041b770"
+    },
+    {
+      "sdk_id": "efs",
+      "model_path": "models/efs/service/2015-02-01/efs-2015-02-01.json",
+      "model_version_directory": "service",
+      "model_file": "2015-02-01/efs-2015-02-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5ecd7d5a47f25f73341c6be39557334ae163a591"
+    },
+    {
+      "sdk_id": "eks-auth",
+      "model_path": "models/eks-auth/service/2023-11-26/eks-auth-2023-11-26.json",
+      "model_version_directory": "service",
+      "model_file": "2023-11-26/eks-auth-2023-11-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8469969d9f30b92b66be9195da01c117bd852a73"
+    },
+    {
+      "sdk_id": "eks",
+      "model_path": "models/eks/service/2017-11-01/eks-2017-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2017-11-01/eks-2017-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "56ebe54ca8141c03e24137b94256ebd95f2a754e"
+    },
+    {
+      "sdk_id": "elastic-beanstalk",
+      "model_path": "models/elastic-beanstalk/service/2010-12-01/elastic-beanstalk-2010-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2010-12-01/elastic-beanstalk-2010-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b98b1d1932e408e8e8c2a07cf35731399abf75d4"
+    },
+    {
+      "sdk_id": "elastic-load-balancing-v2",
+      "model_path": "models/elastic-load-balancing-v2/service/2015-12-01/elastic-load-balancing-v2-2015-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2015-12-01/elastic-load-balancing-v2-2015-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f207519c684944facba22cd4a8879daf88dc4cc3"
+    },
+    {
+      "sdk_id": "elastic-load-balancing",
+      "model_path": "models/elastic-load-balancing/service/2012-06-01/elastic-load-balancing-2012-06-01.json",
+      "model_version_directory": "service",
+      "model_file": "2012-06-01/elastic-load-balancing-2012-06-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "75961ac9dfa3f83a90ea1d5ddb863ed9e783de06"
+    },
+    {
+      "sdk_id": "elasticache",
+      "model_path": "models/elasticache/service/2015-02-02/elasticache-2015-02-02.json",
+      "model_version_directory": "service",
+      "model_file": "2015-02-02/elasticache-2015-02-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7eb7fe607de1cbd543420ac121cd8bc9f3be1043"
+    },
+    {
+      "sdk_id": "elasticsearch-service",
+      "model_path": "models/elasticsearch-service/service/2015-01-01/elasticsearch-service-2015-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2015-01-01/elasticsearch-service-2015-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "90bfd48cd8f43c807b8b6f39c5130fa3988d45cb"
+    },
+    {
+      "sdk_id": "elb-proxy",
+      "model_path": "models/elb-proxy/service/2026-11-20/elb-proxy-2026-11-20.json",
+      "model_version_directory": "service",
+      "model_file": "2026-11-20/elb-proxy-2026-11-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "80d35f5d5a41f9632f4413ad196c204d5e936dd4"
+    },
+    {
+      "sdk_id": "elementalinference",
+      "model_path": "models/elementalinference/service/2018-11-14/elementalinference-2018-11-14.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-14/elementalinference-2018-11-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7370bd1e6aa862c91554b8df280d12d6f38e345e"
+    },
+    {
+      "sdk_id": "emr-containers",
+      "model_path": "models/emr-containers/service/2020-10-01/emr-containers-2020-10-01.json",
+      "model_version_directory": "service",
+      "model_file": "2020-10-01/emr-containers-2020-10-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6d4570f0b6e27f02de3ded419d8715b88dc0be06"
+    },
+    {
+      "sdk_id": "emr-serverless",
+      "model_path": "models/emr-serverless/service/2021-07-13/emr-serverless-2021-07-13.json",
+      "model_version_directory": "service",
+      "model_file": "2021-07-13/emr-serverless-2021-07-13.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "76955b2879d35c55165c1a875c439c0d3df95f0a"
+    },
+    {
+      "sdk_id": "emr",
+      "model_path": "models/emr/service/2009-03-31/emr-2009-03-31.json",
+      "model_version_directory": "service",
+      "model_file": "2009-03-31/emr-2009-03-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "be6508c1c15f5663eec65bc30668f5080ec6af92"
+    },
+    {
+      "sdk_id": "endusermessaging",
+      "model_path": "models/endusermessaging/service/2026-09-21/endusermessaging-2026-09-21.json",
+      "model_version_directory": "service",
+      "model_file": "2026-09-21/endusermessaging-2026-09-21.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "dd49a24b41658ae95789db8f5f451bf46b366103"
+    },
+    {
+      "sdk_id": "entityresolution",
+      "model_path": "models/entityresolution/service/2018-05-10/entityresolution-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/entityresolution-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a968f7e4eb9c5704619bff4759c29be42eae15e0"
+    },
+    {
+      "sdk_id": "eventbridge",
+      "model_path": "models/eventbridge/service/2015-10-07/eventbridge-2015-10-07.json",
+      "model_version_directory": "service",
+      "model_file": "2015-10-07/eventbridge-2015-10-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2b1f4748798ee80191c01c063e0f5b75591a8e1f"
+    },
+    {
+      "sdk_id": "eventbridgev2",
+      "model_path": "models/eventbridgev2/service/2025-05-15/eventbridgev2-2025-05-15.json",
+      "model_version_directory": "service",
+      "model_file": "2025-05-15/eventbridgev2-2025-05-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "54cb4c590681776d46e5d931180841d540cc3760"
+    },
+    {
+      "sdk_id": "evs",
+      "model_path": "models/evs/service/2023-07-27/evs-2023-07-27.json",
+      "model_version_directory": "service",
+      "model_file": "2023-07-27/evs-2023-07-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d03bd5cabc04ecc735c7892e079d1fe69134f3fc"
+    },
+    {
+      "sdk_id": "firehose",
+      "model_path": "models/firehose/service/2015-08-04/firehose-2015-08-04.json",
+      "model_version_directory": "service",
+      "model_file": "2015-08-04/firehose-2015-08-04.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2db02839ef8e087fb81f3cbe826a1083b241f1c0"
+    },
+    {
+      "sdk_id": "fis",
+      "model_path": "models/fis/service/2020-12-01/fis-2020-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2020-12-01/fis-2020-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4825034b3a690d37689b7da680a7983f3fd6d821"
+    },
+    {
+      "sdk_id": "fms",
+      "model_path": "models/fms/service/2018-01-01/fms-2018-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-01-01/fms-2018-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "27ac10ec032a861eee4ed69bbe499394348c13c3"
+    },
+    {
+      "sdk_id": "forecast",
+      "model_path": "models/forecast/service/2018-06-26/forecast-2018-06-26.json",
+      "model_version_directory": "service",
+      "model_file": "2018-06-26/forecast-2018-06-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "fc065e9cbee2841fb948cc77a9f0a1fcb3fc04a8"
+    },
+    {
+      "sdk_id": "forecastquery",
+      "model_path": "models/forecastquery/service/2018-06-26/forecastquery-2018-06-26.json",
+      "model_version_directory": "service",
+      "model_file": "2018-06-26/forecastquery-2018-06-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4a53b198098af64e7f60b81b81bfb0e93ce4a38e"
+    },
+    {
+      "sdk_id": "frauddetector",
+      "model_path": "models/frauddetector/service/2019-11-15/frauddetector-2019-11-15.json",
+      "model_version_directory": "service",
+      "model_file": "2019-11-15/frauddetector-2019-11-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5bbc226c53950d9255abeb0a8738b2a055e19a3a"
+    },
+    {
+      "sdk_id": "freetier",
+      "model_path": "models/freetier/service/2023-09-07/freetier-2023-09-07.json",
+      "model_version_directory": "service",
+      "model_file": "2023-09-07/freetier-2023-09-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6cda3a3d0e28a879231cefe30ad0798fdbfe28eb"
+    },
+    {
+      "sdk_id": "fsx",
+      "model_path": "models/fsx/service/2018-03-01/fsx-2018-03-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-03-01/fsx-2018-03-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "04a62105a0414b75cc88158bce76017d5181bc79"
+    },
+    {
+      "sdk_id": "gamelift",
+      "model_path": "models/gamelift/service/2015-10-01/gamelift-2015-10-01.json",
+      "model_version_directory": "service",
+      "model_file": "2015-10-01/gamelift-2015-10-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8da60a956b39acca6f8b84ac9071efed02cb8764"
+    },
+    {
+      "sdk_id": "gameliftstreams",
+      "model_path": "models/gameliftstreams/service/2018-05-10/gameliftstreams-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/gameliftstreams-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f56b0f043608abb909ac4538fd47f9af67c793a2"
+    },
+    {
+      "sdk_id": "geo-maps",
+      "model_path": "models/geo-maps/service/2020-11-19/geo-maps-2020-11-19.json",
+      "model_version_directory": "service",
+      "model_file": "2020-11-19/geo-maps-2020-11-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "bce88efb967075e65acddbfc50932a23d9603fda"
+    },
+    {
+      "sdk_id": "geo-places",
+      "model_path": "models/geo-places/service/2020-11-19/geo-places-2020-11-19.json",
+      "model_version_directory": "service",
+      "model_file": "2020-11-19/geo-places-2020-11-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8062f420a4c89671bc0f7f4a8db3c6ed175d3948"
+    },
+    {
+      "sdk_id": "geo-routes",
+      "model_path": "models/geo-routes/service/2020-11-19/geo-routes-2020-11-19.json",
+      "model_version_directory": "service",
+      "model_file": "2020-11-19/geo-routes-2020-11-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5c06c20fbe79a8b4583f3a5bedb7fd78e63970ba"
+    },
+    {
+      "sdk_id": "glacier",
+      "model_path": "models/glacier/service/2012-06-01/glacier-2012-06-01.json",
+      "model_version_directory": "service",
+      "model_file": "2012-06-01/glacier-2012-06-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1825f518902e62677400f6cab96f1ec268452747"
+    },
+    {
+      "sdk_id": "global-accelerator",
+      "model_path": "models/global-accelerator/service/2018-08-08/global-accelerator-2018-08-08.json",
+      "model_version_directory": "service",
+      "model_file": "2018-08-08/global-accelerator-2018-08-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "19d7f661e66e330bc7e6e92f75c50fc58d8b517f"
+    },
+    {
+      "sdk_id": "glue",
+      "model_path": "models/glue/service/2017-03-31/glue-2017-03-31.json",
+      "model_version_directory": "service",
+      "model_file": "2017-03-31/glue-2017-03-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1951cc5f30272fce9d30879e85dd9972c25a1ee5"
+    },
+    {
+      "sdk_id": "grafana",
+      "model_path": "models/grafana/service/2020-08-18/grafana-2020-08-18.json",
+      "model_version_directory": "service",
+      "model_file": "2020-08-18/grafana-2020-08-18.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e4e084102bbfa47d2cbf793e38d9855bd65d0c2c"
+    },
+    {
+      "sdk_id": "greengrass",
+      "model_path": "models/greengrass/service/2017-06-07/greengrass-2017-06-07.json",
+      "model_version_directory": "service",
+      "model_file": "2017-06-07/greengrass-2017-06-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6c68098c8fcaba19a4a1769b1c6cadf957887731"
+    },
+    {
+      "sdk_id": "greengrassv2",
+      "model_path": "models/greengrassv2/service/2020-11-30/greengrassv2-2020-11-30.json",
+      "model_version_directory": "service",
+      "model_file": "2020-11-30/greengrassv2-2020-11-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6b4392918aeb040d8e8585aed65034dc2e31f052"
+    },
+    {
+      "sdk_id": "groundstation",
+      "model_path": "models/groundstation/service/2019-05-23/groundstation-2019-05-23.json",
+      "model_version_directory": "service",
+      "model_file": "2019-05-23/groundstation-2019-05-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7a0d470d4515c04536497820d1d363fabd3da595"
+    },
+    {
+      "sdk_id": "guardduty",
+      "model_path": "models/guardduty/service/2017-11-28/guardduty-2017-11-28.json",
+      "model_version_directory": "service",
+      "model_file": "2017-11-28/guardduty-2017-11-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "fc16ac1b4dbda18f51c0a34a686240854a5cc9d3"
+    },
+    {
+      "sdk_id": "health",
+      "model_path": "models/health/service/2016-08-04/health-2016-08-04.json",
+      "model_version_directory": "service",
+      "model_file": "2016-08-04/health-2016-08-04.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "af80e852d15a7a4ecc53082d0a948e4c392e434b"
+    },
+    {
+      "sdk_id": "healthlake",
+      "model_path": "models/healthlake/service/2017-07-01/healthlake-2017-07-01.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-01/healthlake-2017-07-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c3f0c9396dfb928c6974e5b55d0f1ee7727f1cfd"
+    },
+    {
+      "sdk_id": "iam-toolbox",
+      "model_path": "models/iam-toolbox/service/2018-05-10/iam-toolbox-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/iam-toolbox-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1f0b3f61cb0c2011970308da2ca915ef8647a86e"
+    },
+    {
+      "sdk_id": "iam",
+      "model_path": "models/iam/service/2010-05-08/iam-2010-05-08.json",
+      "model_version_directory": "service",
+      "model_file": "2010-05-08/iam-2010-05-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3636dbf7965dac2c01c727d4ef36c997b3f62c31"
+    },
+    {
+      "sdk_id": "identitystore",
+      "model_path": "models/identitystore/service/2020-06-15/identitystore-2020-06-15.json",
+      "model_version_directory": "service",
+      "model_file": "2020-06-15/identitystore-2020-06-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0285dc16aa86fa0cc3c97bb05bffcd068a9e46c3"
+    },
+    {
+      "sdk_id": "imagebuilder",
+      "model_path": "models/imagebuilder/service/2019-12-02/imagebuilder-2019-12-02.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-02/imagebuilder-2019-12-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "547c88bc662eaa831a61a728f513225baa45e9b8"
+    },
+    {
+      "sdk_id": "inspector-scan",
+      "model_path": "models/inspector-scan/service/2023-08-08/inspector-scan-2023-08-08.json",
+      "model_version_directory": "service",
+      "model_file": "2023-08-08/inspector-scan-2023-08-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d9d9e91edb4f1421692940c6ef77cc3ebf3a2ad6"
+    },
+    {
+      "sdk_id": "inspector",
+      "model_path": "models/inspector/service/2016-02-16/inspector-2016-02-16.json",
+      "model_version_directory": "service",
+      "model_file": "2016-02-16/inspector-2016-02-16.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f07912db5fef2a579d88a12ee28f3e784cdf6091"
+    },
+    {
+      "sdk_id": "inspector2",
+      "model_path": "models/inspector2/service/2020-06-08/inspector2-2020-06-08.json",
+      "model_version_directory": "service",
+      "model_file": "2020-06-08/inspector2-2020-06-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "10a7b31546df188b555ef015d23cb07945f4e6ce"
+    },
+    {
+      "sdk_id": "interconnect",
+      "model_path": "models/interconnect/service/2022-07-26/interconnect-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/interconnect-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e6a9a41bcc9a9c74c39fdfc8e8d3059cf66d8717"
+    },
+    {
+      "sdk_id": "internetmonitor",
+      "model_path": "models/internetmonitor/service/2021-06-03/internetmonitor-2021-06-03.json",
+      "model_version_directory": "service",
+      "model_file": "2021-06-03/internetmonitor-2021-06-03.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9db7c8d592bfa766943e199ec515ea438abf02c8"
+    },
+    {
+      "sdk_id": "invoicing",
+      "model_path": "models/invoicing/service/2024-12-01/invoicing-2024-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2024-12-01/invoicing-2024-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8897f235c14ca80cbb0db592534ae8865377c38f"
+    },
+    {
+      "sdk_id": "iot-data-plane",
+      "model_path": "models/iot-data-plane/service/2015-05-28/iot-data-plane-2015-05-28.json",
+      "model_version_directory": "service",
+      "model_file": "2015-05-28/iot-data-plane-2015-05-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b190881d1f2c12eac87c5e4a94d69f352d63901f"
+    },
+    {
+      "sdk_id": "iot-jobs-data-plane",
+      "model_path": "models/iot-jobs-data-plane/service/2017-09-29/iot-jobs-data-plane-2017-09-29.json",
+      "model_version_directory": "service",
+      "model_file": "2017-09-29/iot-jobs-data-plane-2017-09-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "24afd093a019a538171010d94a4a95ecb844d5e7"
+    },
+    {
+      "sdk_id": "iot-managed-integrations",
+      "model_path": "models/iot-managed-integrations/service/2025-03-03/iot-managed-integrations-2025-03-03.json",
+      "model_version_directory": "service",
+      "model_file": "2025-03-03/iot-managed-integrations-2025-03-03.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a231451861ea82b7601cf0f8d7121ecd74826fcd"
+    },
+    {
+      "sdk_id": "iot-wireless",
+      "model_path": "models/iot-wireless/service/2020-11-22/iot-wireless-2020-11-22.json",
+      "model_version_directory": "service",
+      "model_file": "2020-11-22/iot-wireless-2020-11-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "229af99ac173324c0ed32836e98e73ec57218ec7"
+    },
+    {
+      "sdk_id": "iot",
+      "model_path": "models/iot/service/2015-05-28/iot-2015-05-28.json",
+      "model_version_directory": "service",
+      "model_file": "2015-05-28/iot-2015-05-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "edbeac03f0606dbf2dedf87dbec03cc0d58af22d"
+    },
+    {
+      "sdk_id": "iotdeviceadvisor",
+      "model_path": "models/iotdeviceadvisor/service/2020-09-18/iotdeviceadvisor-2020-09-18.json",
+      "model_version_directory": "service",
+      "model_file": "2020-09-18/iotdeviceadvisor-2020-09-18.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "45ed7a23af730823579c4996c43e4935c0a97a72"
+    },
+    {
+      "sdk_id": "iotfleetwise",
+      "model_path": "models/iotfleetwise/service/2021-06-17/iotfleetwise-2021-06-17.json",
+      "model_version_directory": "service",
+      "model_file": "2021-06-17/iotfleetwise-2021-06-17.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b4068c41a73a908b6cb5838f489c3e3b279ed890"
+    },
+    {
+      "sdk_id": "iotsecuretunneling",
+      "model_path": "models/iotsecuretunneling/service/2018-10-05/iotsecuretunneling-2018-10-05.json",
+      "model_version_directory": "service",
+      "model_file": "2018-10-05/iotsecuretunneling-2018-10-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "012ddd7636b03045ea0138b1f40463938d7ef5aa"
+    },
+    {
+      "sdk_id": "iotsitewise",
+      "model_path": "models/iotsitewise/service/2019-12-02/iotsitewise-2019-12-02.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-02/iotsitewise-2019-12-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "430e8a6e30cca999ac80e832b0d31af5ae793c8d"
+    },
+    {
+      "sdk_id": "iotthingsgraph",
+      "model_path": "models/iotthingsgraph/service/2018-09-06/iotthingsgraph-2018-09-06.json",
+      "model_version_directory": "service",
+      "model_file": "2018-09-06/iotthingsgraph-2018-09-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7128d381360572734d6af150c6fc6737925d530f"
+    },
+    {
+      "sdk_id": "iottwinmaker",
+      "model_path": "models/iottwinmaker/service/2021-11-29/iottwinmaker-2021-11-29.json",
+      "model_version_directory": "service",
+      "model_file": "2021-11-29/iottwinmaker-2021-11-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b99cd48b27b64af468812d9091ef768ba686aa36"
+    },
+    {
+      "sdk_id": "ivs-realtime",
+      "model_path": "models/ivs-realtime/service/2020-07-14/ivs-realtime-2020-07-14.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-14/ivs-realtime-2020-07-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "13109a8ebc14833c13228c09fd7567ed7a25e832"
+    },
+    {
+      "sdk_id": "ivs",
+      "model_path": "models/ivs/service/2020-07-14/ivs-2020-07-14.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-14/ivs-2020-07-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2b39274ef670c63135fab90c3b828c006d7fd755"
+    },
+    {
+      "sdk_id": "ivschat",
+      "model_path": "models/ivschat/service/2020-07-14/ivschat-2020-07-14.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-14/ivschat-2020-07-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e4be7264e6198313a841ab41f8daa5e1c470c10d"
+    },
+    {
+      "sdk_id": "kafka",
+      "model_path": "models/kafka/service/2018-11-14/kafka-2018-11-14.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-14/kafka-2018-11-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1c35d5d689efdb6c6b40bcf24c790f5fc0509db0"
+    },
+    {
+      "sdk_id": "kafkaconnect",
+      "model_path": "models/kafkaconnect/service/2021-09-14/kafkaconnect-2021-09-14.json",
+      "model_version_directory": "service",
+      "model_file": "2021-09-14/kafkaconnect-2021-09-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d9f603eedf2f5e20d20d7d58c685d6b9b5b4b005"
+    },
+    {
+      "sdk_id": "kendra-ranking",
+      "model_path": "models/kendra-ranking/service/2022-10-19/kendra-ranking-2022-10-19.json",
+      "model_version_directory": "service",
+      "model_file": "2022-10-19/kendra-ranking-2022-10-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a0ac5fabb1a6595f7dcd339e26af3da896d7e77d"
+    },
+    {
+      "sdk_id": "kendra",
+      "model_path": "models/kendra/service/2019-02-03/kendra-2019-02-03.json",
+      "model_version_directory": "service",
+      "model_file": "2019-02-03/kendra-2019-02-03.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "90a46f8a85deec1000f5ef19ccd0e785f1474168"
+    },
+    {
+      "sdk_id": "keyspaces",
+      "model_path": "models/keyspaces/service/2022-02-10/keyspaces-2022-02-10.json",
+      "model_version_directory": "service",
+      "model_file": "2022-02-10/keyspaces-2022-02-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a2dbb96bf3355b3fdf871375c69a296bffe96be9"
+    },
+    {
+      "sdk_id": "keyspacesstreams",
+      "model_path": "models/keyspacesstreams/service/2024-09-09/keyspacesstreams-2024-09-09.json",
+      "model_version_directory": "service",
+      "model_file": "2024-09-09/keyspacesstreams-2024-09-09.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "13d516b27f3da9fca6a79299b93b36debecef5d3"
+    },
+    {
+      "sdk_id": "kinesis-analytics-v2",
+      "model_path": "models/kinesis-analytics-v2/service/2018-05-23/kinesis-analytics-v2-2018-05-23.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-23/kinesis-analytics-v2-2018-05-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e210694904375af4b25feedbc0aefccc6bfd9222"
+    },
+    {
+      "sdk_id": "kinesis-analytics",
+      "model_path": "models/kinesis-analytics/service/2015-08-14/kinesis-analytics-2015-08-14.json",
+      "model_version_directory": "service",
+      "model_file": "2015-08-14/kinesis-analytics-2015-08-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "35b05486b8b8eb8ae313580552d28f466dde36d8"
+    },
+    {
+      "sdk_id": "kinesis-video-archived-media",
+      "model_path": "models/kinesis-video-archived-media/service/2017-09-30/kinesis-video-archived-media-2017-09-30.json",
+      "model_version_directory": "service",
+      "model_file": "2017-09-30/kinesis-video-archived-media-2017-09-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9374fb2b747a9cc282a1e94dcf1177e05882c93f"
+    },
+    {
+      "sdk_id": "kinesis-video-media",
+      "model_path": "models/kinesis-video-media/service/2017-09-30/kinesis-video-media-2017-09-30.json",
+      "model_version_directory": "service",
+      "model_file": "2017-09-30/kinesis-video-media-2017-09-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f0a6b6263097d562446630144bb2f4c886ebbd55"
+    },
+    {
+      "sdk_id": "kinesis-video-signaling",
+      "model_path": "models/kinesis-video-signaling/service/2019-12-04/kinesis-video-signaling-2019-12-04.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-04/kinesis-video-signaling-2019-12-04.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d15d971f6eb5505273a0a92dc6d2d5407aa729fe"
+    },
+    {
+      "sdk_id": "kinesis-video-webrtc-storage",
+      "model_path": "models/kinesis-video-webrtc-storage/service/2018-05-10/kinesis-video-webrtc-storage-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/kinesis-video-webrtc-storage-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "db12aac48710b4ea78bfaa6f3e3939cb46a0b48d"
+    },
+    {
+      "sdk_id": "kinesis-video",
+      "model_path": "models/kinesis-video/service/2017-09-30/kinesis-video-2017-09-30.json",
+      "model_version_directory": "service",
+      "model_file": "2017-09-30/kinesis-video-2017-09-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a287c2acf99ffb509469fa8178515e2ab4d371c0"
+    },
+    {
+      "sdk_id": "kinesis",
+      "model_path": "models/kinesis/service/2013-12-02/kinesis-2013-12-02.json",
+      "model_version_directory": "service",
+      "model_file": "2013-12-02/kinesis-2013-12-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f4949864d40e33b7bc4c31418b90744e81fd7559"
+    },
+    {
+      "sdk_id": "kms",
+      "model_path": "models/kms/service/2014-11-01/kms-2014-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2014-11-01/kms-2014-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1dde58d57b49e62cfd8fa828f74c0ddfdea0cab2"
+    },
+    {
+      "sdk_id": "lakeformation",
+      "model_path": "models/lakeformation/service/2017-03-31/lakeformation-2017-03-31.json",
+      "model_version_directory": "service",
+      "model_file": "2017-03-31/lakeformation-2017-03-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3954b0827a8449043638325b2317a729bb8c03a2"
+    },
+    {
+      "sdk_id": "lambda-core",
+      "model_path": "models/lambda-core/service/2026-04-30/lambda-core-2026-04-30.json",
+      "model_version_directory": "service",
+      "model_file": "2026-04-30/lambda-core-2026-04-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1637fb44d65b7ea1594f3169e565973ca10411b5"
+    },
+    {
+      "sdk_id": "lambda-microvms",
+      "model_path": "models/lambda-microvms/service/2025-09-09/lambda-microvms-2025-09-09.json",
+      "model_version_directory": "service",
+      "model_file": "2025-09-09/lambda-microvms-2025-09-09.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6806a93d8f689c9f889e02b5666e2e926660eff8"
+    },
+    {
+      "sdk_id": "lambda-web",
+      "model_path": "models/lambda-web/service/2025-03-07/lambda-web-2025-03-07.json",
+      "model_version_directory": "service",
+      "model_file": "2025-03-07/lambda-web-2025-03-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8300d9c62070eb6a1e0211c06ba6144a6acee4d8"
+    },
+    {
+      "sdk_id": "lambda",
+      "model_path": "models/lambda/service/2015-03-31/lambda-2015-03-31.json",
+      "model_version_directory": "service",
+      "model_file": "2015-03-31/lambda-2015-03-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "165a366603433ada1b53fddff0fbc3cdb8f983cc"
+    },
+    {
+      "sdk_id": "launch-wizard",
+      "model_path": "models/launch-wizard/service/2018-05-10/launch-wizard-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/launch-wizard-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "acde950b3e1353d3ef72ceb383687061dc9b4895"
+    },
+    {
+      "sdk_id": "lex-model-building-service",
+      "model_path": "models/lex-model-building-service/service/2017-04-19/lex-model-building-service-2017-04-19.json",
+      "model_version_directory": "service",
+      "model_file": "2017-04-19/lex-model-building-service-2017-04-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ad99845d95fa383df7a4d137aaac643da6afb1eb"
+    },
+    {
+      "sdk_id": "lex-models-v2",
+      "model_path": "models/lex-models-v2/service/2020-08-07/lex-models-v2-2020-08-07.json",
+      "model_version_directory": "service",
+      "model_file": "2020-08-07/lex-models-v2-2020-08-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "21a8e5837c403878875966dac7aa1d749b2ffc49"
+    },
+    {
+      "sdk_id": "lex-runtime-service",
+      "model_path": "models/lex-runtime-service/service/2016-11-28/lex-runtime-service-2016-11-28.json",
+      "model_version_directory": "service",
+      "model_file": "2016-11-28/lex-runtime-service-2016-11-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "92508c64e65a7f32734bbc8e4242661dcd08f615"
+    },
+    {
+      "sdk_id": "lex-runtime-v2",
+      "model_path": "models/lex-runtime-v2/service/2020-08-07/lex-runtime-v2-2020-08-07.json",
+      "model_version_directory": "service",
+      "model_file": "2020-08-07/lex-runtime-v2-2020-08-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d5c6cb1c81f536c20bac927bac2665b4fa3637f5"
+    },
+    {
+      "sdk_id": "license-manager-linux-subscriptions",
+      "model_path": "models/license-manager-linux-subscriptions/service/2018-05-10/license-manager-linux-subscriptions-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/license-manager-linux-subscriptions-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "576b2b8923d4fde1402b3e4c30aff055918adf5a"
+    },
+    {
+      "sdk_id": "license-manager-user-subscriptions",
+      "model_path": "models/license-manager-user-subscriptions/service/2018-05-10/license-manager-user-subscriptions-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/license-manager-user-subscriptions-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9caf26ccac23ff129f7b5520354ea81c421f8cc0"
+    },
+    {
+      "sdk_id": "license-manager",
+      "model_path": "models/license-manager/service/2018-08-01/license-manager-2018-08-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-08-01/license-manager-2018-08-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3997901a167224dd59de8b09b5f592d6ebd113e1"
+    },
+    {
+      "sdk_id": "lightsail",
+      "model_path": "models/lightsail/service/2016-11-28/lightsail-2016-11-28.json",
+      "model_version_directory": "service",
+      "model_file": "2016-11-28/lightsail-2016-11-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b867bfc275f290a8bc9aaa703221a56c0eda885a"
+    },
+    {
+      "sdk_id": "location",
+      "model_path": "models/location/service/2020-11-19/location-2020-11-19.json",
+      "model_version_directory": "service",
+      "model_file": "2020-11-19/location-2020-11-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5d1fb9d01f221f0057369bdb341bf469a961815f"
+    },
+    {
+      "sdk_id": "lookoutequipment",
+      "model_path": "models/lookoutequipment/service/2020-12-15/lookoutequipment-2020-12-15.json",
+      "model_version_directory": "service",
+      "model_file": "2020-12-15/lookoutequipment-2020-12-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3898737560c263080c7d3c865ae79382ae6708ec"
+    },
+    {
+      "sdk_id": "m2",
+      "model_path": "models/m2/service/2021-04-28/m2-2021-04-28.json",
+      "model_version_directory": "service",
+      "model_file": "2021-04-28/m2-2021-04-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c38b8a4313c639c561060a682ef25e6cba2b88e9"
+    },
+    {
+      "sdk_id": "machine-learning",
+      "model_path": "models/machine-learning/service/2014-12-12/machine-learning-2014-12-12.json",
+      "model_version_directory": "service",
+      "model_file": "2014-12-12/machine-learning-2014-12-12.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "cf2d62875301c9420075c0e9fe63ea4385041941"
+    },
+    {
+      "sdk_id": "macie2",
+      "model_path": "models/macie2/service/2020-01-01/macie2-2020-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2020-01-01/macie2-2020-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a7be77769b1aced1c4cf2d6c31e3229ff9b89555"
+    },
+    {
+      "sdk_id": "mailmanager",
+      "model_path": "models/mailmanager/service/2023-10-17/mailmanager-2023-10-17.json",
+      "model_version_directory": "service",
+      "model_file": "2023-10-17/mailmanager-2023-10-17.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "62cb25b806216e792acfe7a2b1983a87c3cd33c6"
+    },
+    {
+      "sdk_id": "managedblockchain-query",
+      "model_path": "models/managedblockchain-query/service/2023-05-04/managedblockchain-query-2023-05-04.json",
+      "model_version_directory": "service",
+      "model_file": "2023-05-04/managedblockchain-query-2023-05-04.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0e6d52a3faf1059c36f45829b1ab276b96fac937"
+    },
+    {
+      "sdk_id": "managedblockchain",
+      "model_path": "models/managedblockchain/service/2018-09-24/managedblockchain-2018-09-24.json",
+      "model_version_directory": "service",
+      "model_file": "2018-09-24/managedblockchain-2018-09-24.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2ef448ef8a6902dbcf31520a18b97a20429efa4f"
+    },
+    {
+      "sdk_id": "marketplace-agreement",
+      "model_path": "models/marketplace-agreement/service/2020-03-01/marketplace-agreement-2020-03-01.json",
+      "model_version_directory": "service",
+      "model_file": "2020-03-01/marketplace-agreement-2020-03-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5497eaa14718237ee475b3b2efaad815b4af2b2f"
+    },
+    {
+      "sdk_id": "marketplace-catalog",
+      "model_path": "models/marketplace-catalog/service/2018-09-17/marketplace-catalog-2018-09-17.json",
+      "model_version_directory": "service",
+      "model_file": "2018-09-17/marketplace-catalog-2018-09-17.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "972bbcf0dd1a203e5504bb073eaa39a0cfba023e"
+    },
+    {
+      "sdk_id": "marketplace-commerce-analytics",
+      "model_path": "models/marketplace-commerce-analytics/service/2015-07-01/marketplace-commerce-analytics-2015-07-01.json",
+      "model_version_directory": "service",
+      "model_file": "2015-07-01/marketplace-commerce-analytics-2015-07-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4318945f4726871d52e4086a22b7cff996cd3559"
+    },
+    {
+      "sdk_id": "marketplace-deployment",
+      "model_path": "models/marketplace-deployment/service/2023-01-25/marketplace-deployment-2023-01-25.json",
+      "model_version_directory": "service",
+      "model_file": "2023-01-25/marketplace-deployment-2023-01-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b8064469dd2ab98aec38c0da5b0b83f93212cba1"
+    },
+    {
+      "sdk_id": "marketplace-discovery",
+      "model_path": "models/marketplace-discovery/service/2026-02-05/marketplace-discovery-2026-02-05.json",
+      "model_version_directory": "service",
+      "model_file": "2026-02-05/marketplace-discovery-2026-02-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "fdc3ecbdcb7281443c8c4355efd7d90e7f363b3b"
+    },
+    {
+      "sdk_id": "marketplace-entitlement-service",
+      "model_path": "models/marketplace-entitlement-service/service/2017-01-11/marketplace-entitlement-service-2017-01-11.json",
+      "model_version_directory": "service",
+      "model_file": "2017-01-11/marketplace-entitlement-service-2017-01-11.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "04b428da5e9abbfe15f3517bbb73449ef5596108"
+    },
+    {
+      "sdk_id": "marketplace-metering",
+      "model_path": "models/marketplace-metering/service/2016-01-14/marketplace-metering-2016-01-14.json",
+      "model_version_directory": "service",
+      "model_file": "2016-01-14/marketplace-metering-2016-01-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4eac2e8eca1f6c25de59d5dd59cb72908bf0ed89"
+    },
+    {
+      "sdk_id": "marketplace-reporting",
+      "model_path": "models/marketplace-reporting/service/2018-05-10/marketplace-reporting-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/marketplace-reporting-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "47608d6344df43f125af2858195662dac5acb51d"
+    },
+    {
+      "sdk_id": "mediaconnect",
+      "model_path": "models/mediaconnect/service/2018-11-14/mediaconnect-2018-11-14.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-14/mediaconnect-2018-11-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e4b0b3a5804a95885362764c66b7a61763cc8032"
+    },
+    {
+      "sdk_id": "mediaconvert",
+      "model_path": "models/mediaconvert/service/2017-08-29/mediaconvert-2017-08-29.json",
+      "model_version_directory": "service",
+      "model_file": "2017-08-29/mediaconvert-2017-08-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b864577fff5d390f35027eeb2866e53b2b3cd119"
+    },
+    {
+      "sdk_id": "medialive",
+      "model_path": "models/medialive/service/2017-10-14/medialive-2017-10-14.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-14/medialive-2017-10-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0d5bf2a341e4e52e3b04ec52d2b1b9cf0fb5dfaa"
+    },
+    {
+      "sdk_id": "mediapackage-vod",
+      "model_path": "models/mediapackage-vod/service/2018-11-07/mediapackage-vod-2018-11-07.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-07/mediapackage-vod-2018-11-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c6e70e869b25664e6792804f8f9feda1931f068b"
+    },
+    {
+      "sdk_id": "mediapackage",
+      "model_path": "models/mediapackage/service/2017-10-12/mediapackage-2017-10-12.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-12/mediapackage-2017-10-12.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "691b7f7b4287656e2735cae82ad2e9d532020b8d"
+    },
+    {
+      "sdk_id": "mediapackagev2",
+      "model_path": "models/mediapackagev2/service/2022-12-25/mediapackagev2-2022-12-25.json",
+      "model_version_directory": "service",
+      "model_file": "2022-12-25/mediapackagev2-2022-12-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a4d18148ae9868c7e06d366319eece4415c85bb9"
+    },
+    {
+      "sdk_id": "mediastore-data",
+      "model_path": "models/mediastore-data/service/2017-09-01/mediastore-data-2017-09-01.json",
+      "model_version_directory": "service",
+      "model_file": "2017-09-01/mediastore-data-2017-09-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1d6eea2f1c621eddb466fe5d4398a56fd60fced1"
+    },
+    {
+      "sdk_id": "mediastore",
+      "model_path": "models/mediastore/service/2017-09-01/mediastore-2017-09-01.json",
+      "model_version_directory": "service",
+      "model_file": "2017-09-01/mediastore-2017-09-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c41c3d4b30868f2ddeca65b9a7962db54e71491d"
+    },
+    {
+      "sdk_id": "mediatailor",
+      "model_path": "models/mediatailor/service/2018-04-23/mediatailor-2018-04-23.json",
+      "model_version_directory": "service",
+      "model_file": "2018-04-23/mediatailor-2018-04-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "62ed6624ca6c6c45ef68cc6673f5ccc6205d7173"
+    },
+    {
+      "sdk_id": "medical-imaging",
+      "model_path": "models/medical-imaging/service/2023-07-19/medical-imaging-2023-07-19.json",
+      "model_version_directory": "service",
+      "model_file": "2023-07-19/medical-imaging-2023-07-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a1945c7306148cca0a49f04529c3352c4f75e623"
+    },
+    {
+      "sdk_id": "memorydb",
+      "model_path": "models/memorydb/service/2021-01-01/memorydb-2021-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2021-01-01/memorydb-2021-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "dcfcb790098b797e8b51ce172ed19b74c1590b0a"
+    },
+    {
+      "sdk_id": "mgn",
+      "model_path": "models/mgn/service/2020-02-26/mgn-2020-02-26.json",
+      "model_version_directory": "service",
+      "model_file": "2020-02-26/mgn-2020-02-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2b4c0f3ad353c7101faaaf728b607dd5cd5b6dd3"
+    },
+    {
+      "sdk_id": "migration-hub-refactor-spaces",
+      "model_path": "models/migration-hub-refactor-spaces/service/2021-10-26/migration-hub-refactor-spaces-2021-10-26.json",
+      "model_version_directory": "service",
+      "model_file": "2021-10-26/migration-hub-refactor-spaces-2021-10-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a0e49083c875dcf92244840ae6ef6b05cc007a06"
+    },
+    {
+      "sdk_id": "migration-hub",
+      "model_path": "models/migration-hub/service/2017-05-31/migration-hub-2017-05-31.json",
+      "model_version_directory": "service",
+      "model_file": "2017-05-31/migration-hub-2017-05-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a49e929132a4de17793fcbc1c6fb6b7b8e510c9e"
+    },
+    {
+      "sdk_id": "migrationhub-config",
+      "model_path": "models/migrationhub-config/service/2019-06-30/migrationhub-config-2019-06-30.json",
+      "model_version_directory": "service",
+      "model_file": "2019-06-30/migrationhub-config-2019-06-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "67e68c9bd5b081652f85eb1802018db79c9854ab"
+    },
+    {
+      "sdk_id": "migrationhuborchestrator",
+      "model_path": "models/migrationhuborchestrator/service/2021-08-28/migrationhuborchestrator-2021-08-28.json",
+      "model_version_directory": "service",
+      "model_file": "2021-08-28/migrationhuborchestrator-2021-08-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "425678c3ccfb74d682ece0c24e9a916565cf56aa"
+    },
+    {
+      "sdk_id": "migrationhubstrategy",
+      "model_path": "models/migrationhubstrategy/service/2020-02-19/migrationhubstrategy-2020-02-19.json",
+      "model_version_directory": "service",
+      "model_file": "2020-02-19/migrationhubstrategy-2020-02-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "47cfb345eb31d7eb3e17328c62222cdf04b8a381"
+    },
+    {
+      "sdk_id": "mpa",
+      "model_path": "models/mpa/service/2022-07-26/mpa-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/mpa-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5f1b03866f8e9c7d2e207d740c4108817d8e5600"
+    },
+    {
+      "sdk_id": "mq",
+      "model_path": "models/mq/service/2017-11-27/mq-2017-11-27.json",
+      "model_version_directory": "service",
+      "model_file": "2017-11-27/mq-2017-11-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2fc794dce1d176d72b46cce5b8f0fdfb501b7470"
+    },
+    {
+      "sdk_id": "mturk",
+      "model_path": "models/mturk/service/2017-01-17/mturk-2017-01-17.json",
+      "model_version_directory": "service",
+      "model_file": "2017-01-17/mturk-2017-01-17.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "efdea8d9c12e7b98cf0655e098a9143f173bae2e"
+    },
+    {
+      "sdk_id": "mwaa-serverless",
+      "model_path": "models/mwaa-serverless/service/2024-07-26/mwaa-serverless-2024-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2024-07-26/mwaa-serverless-2024-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a4bfab0110a76001f9d185dd8035a926310493c3"
+    },
+    {
+      "sdk_id": "mwaa",
+      "model_path": "models/mwaa/service/2020-07-01/mwaa-2020-07-01.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-01/mwaa-2020-07-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f6210491f65c62b9b3ce557cdaa164c36cff4b3a"
+    },
+    {
+      "sdk_id": "neptune-graph",
+      "model_path": "models/neptune-graph/service/2023-11-29/neptune-graph-2023-11-29.json",
+      "model_version_directory": "service",
+      "model_file": "2023-11-29/neptune-graph-2023-11-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1d1795cbf8cb0e0f7dd034b080b9d367b05b106e"
+    },
+    {
+      "sdk_id": "neptune",
+      "model_path": "models/neptune/service/2014-10-31/neptune-2014-10-31.json",
+      "model_version_directory": "service",
+      "model_file": "2014-10-31/neptune-2014-10-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a56be32a3f234d0b8dba3f82b167d43dc4aa7c93"
+    },
+    {
+      "sdk_id": "neptunedata",
+      "model_path": "models/neptunedata/service/2023-08-01/neptunedata-2023-08-01.json",
+      "model_version_directory": "service",
+      "model_file": "2023-08-01/neptunedata-2023-08-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0e502d480fa77f010ba6bd11c3e2fe642afde823"
+    },
+    {
+      "sdk_id": "network-firewall",
+      "model_path": "models/network-firewall/service/2020-11-12/network-firewall-2020-11-12.json",
+      "model_version_directory": "service",
+      "model_file": "2020-11-12/network-firewall-2020-11-12.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "83ae877ecf173eb00d30c040a7ab6c0cdd204cb2"
+    },
+    {
+      "sdk_id": "network-security-manager",
+      "model_path": "models/network-security-manager/service/2025-10-30/network-security-manager-2025-10-30.json",
+      "model_version_directory": "service",
+      "model_file": "2025-10-30/network-security-manager-2025-10-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d2524f80c1377288d5ccf8cbfda91745f61d3a6a"
+    },
+    {
+      "sdk_id": "networkflowmonitor",
+      "model_path": "models/networkflowmonitor/service/2023-04-19/networkflowmonitor-2023-04-19.json",
+      "model_version_directory": "service",
+      "model_file": "2023-04-19/networkflowmonitor-2023-04-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ca31c482bd78a9dba2e6e384cb92e47ff350264b"
+    },
+    {
+      "sdk_id": "networkmanager",
+      "model_path": "models/networkmanager/service/2019-07-05/networkmanager-2019-07-05.json",
+      "model_version_directory": "service",
+      "model_file": "2019-07-05/networkmanager-2019-07-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a74a2cc3f506f56c52ef918cad7e1fb13376e62d"
+    },
+    {
+      "sdk_id": "networkmonitor",
+      "model_path": "models/networkmonitor/service/2023-08-01/networkmonitor-2023-08-01.json",
+      "model_version_directory": "service",
+      "model_file": "2023-08-01/networkmonitor-2023-08-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1cc4c9fb723489f4a9dcf355fa35775a7d2259ec"
+    },
+    {
+      "sdk_id": "notifications",
+      "model_path": "models/notifications/service/2018-05-10/notifications-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/notifications-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "dc1bce810fbb809c4fd012db3d5f16393d9eab12"
+    },
+    {
+      "sdk_id": "notificationscontacts",
+      "model_path": "models/notificationscontacts/service/2018-05-10/notificationscontacts-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/notificationscontacts-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "be67486a25dd5382673ca0624a837c389730ed6c"
+    },
+    {
+      "sdk_id": "nova-act",
+      "model_path": "models/nova-act/service/2025-08-22/nova-act-2025-08-22.json",
+      "model_version_directory": "service",
+      "model_file": "2025-08-22/nova-act-2025-08-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9d79243a05b708d03e12c624456634050fe1e681"
+    },
+    {
+      "sdk_id": "oam",
+      "model_path": "models/oam/service/2022-06-10/oam-2022-06-10.json",
+      "model_version_directory": "service",
+      "model_file": "2022-06-10/oam-2022-06-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a6475f07478457e15d24de6adc93a9d48c7c33c4"
+    },
+    {
+      "sdk_id": "observabilityadmin",
+      "model_path": "models/observabilityadmin/service/2018-05-10/observabilityadmin-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/observabilityadmin-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "31b4a6c90c314e77cbcc235f979b88fc6a55bcae"
+    },
+    {
+      "sdk_id": "odb",
+      "model_path": "models/odb/service/2024-08-20/odb-2024-08-20.json",
+      "model_version_directory": "service",
+      "model_file": "2024-08-20/odb-2024-08-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f0ebaaf279fb25af3ac38d08d670fcb1cfcc2c71"
+    },
+    {
+      "sdk_id": "omics",
+      "model_path": "models/omics/service/2022-11-28/omics-2022-11-28.json",
+      "model_version_directory": "service",
+      "model_file": "2022-11-28/omics-2022-11-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "bd39869ed375703b37d17a16dcb2397fb0fc77e2"
+    },
+    {
+      "sdk_id": "opensearch",
+      "model_path": "models/opensearch/service/2021-01-01/opensearch-2021-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2021-01-01/opensearch-2021-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8e2eaa0294a50613b47dab312c05670d9d3b076f"
+    },
+    {
+      "sdk_id": "opensearchmemory",
+      "model_path": "models/opensearchmemory/service/2026-08-24/opensearchmemory-2026-08-24.json",
+      "model_version_directory": "service",
+      "model_file": "2026-08-24/opensearchmemory-2026-08-24.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "bbf53e09b00e0e724c3df4bd66795d6c74adced2"
+    },
+    {
+      "sdk_id": "opensearchserverless",
+      "model_path": "models/opensearchserverless/service/2021-11-01/opensearchserverless-2021-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2021-11-01/opensearchserverless-2021-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f2000ebec7f9e2e78420de33d92ee0b12065c1f3"
+    },
+    {
+      "sdk_id": "organizations",
+      "model_path": "models/organizations/service/2016-11-28/organizations-2016-11-28.json",
+      "model_version_directory": "service",
+      "model_file": "2016-11-28/organizations-2016-11-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "95bbe1b169877fe384f6676883d2f967d67d5fb9"
+    },
+    {
+      "sdk_id": "osis",
+      "model_path": "models/osis/service/2022-01-01/osis-2022-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2022-01-01/osis-2022-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1aa25a490413124f9e53fdce8eb276b14064302f"
+    },
+    {
+      "sdk_id": "outposts",
+      "model_path": "models/outposts/service/2019-12-03/outposts-2019-12-03.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-03/outposts-2019-12-03.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ab0afa1eaef922c12cfeed3bbee29d5d53de0424"
+    },
+    {
+      "sdk_id": "partnercentral-account",
+      "model_path": "models/partnercentral-account/service/2025-04-04/partnercentral-account-2025-04-04.json",
+      "model_version_directory": "service",
+      "model_file": "2025-04-04/partnercentral-account-2025-04-04.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "52ec0639eb407a73522337cc727fe53af208b42b"
+    },
+    {
+      "sdk_id": "partnercentral-benefits",
+      "model_path": "models/partnercentral-benefits/service/2018-05-10/partnercentral-benefits-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/partnercentral-benefits-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ab7f039fe102b7947e04c5e83726d6b06dfb0e22"
+    },
+    {
+      "sdk_id": "partnercentral-channel",
+      "model_path": "models/partnercentral-channel/service/2024-03-18/partnercentral-channel-2024-03-18.json",
+      "model_version_directory": "service",
+      "model_file": "2024-03-18/partnercentral-channel-2024-03-18.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7beaf5e798552005cd3f09262d15e3d0d05b957d"
+    },
+    {
+      "sdk_id": "partnercentral-marketing",
+      "model_path": "models/partnercentral-marketing/service/2026-05-31/partnercentral-marketing-2026-05-31.json",
+      "model_version_directory": "service",
+      "model_file": "2026-05-31/partnercentral-marketing-2026-05-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "046306d7f13d6a1526921c4afb1474c5d3ea5591"
+    },
+    {
+      "sdk_id": "partnercentral-revenue-measurement",
+      "model_path": "models/partnercentral-revenue-measurement/service/2022-07-26/partnercentral-revenue-measurement-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/partnercentral-revenue-measurement-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e07db7bfe75b93835dd87400487c860dbe05d64a"
+    },
+    {
+      "sdk_id": "partnercentral-selling",
+      "model_path": "models/partnercentral-selling/service/2022-07-26/partnercentral-selling-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/partnercentral-selling-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "cb54abe65829c49065307bf42ed0482eca2ad3a4"
+    },
+    {
+      "sdk_id": "payment-cryptography-data",
+      "model_path": "models/payment-cryptography-data/service/2022-02-03/payment-cryptography-data-2022-02-03.json",
+      "model_version_directory": "service",
+      "model_file": "2022-02-03/payment-cryptography-data-2022-02-03.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "825d6426d216653f709209bf6e635fd7801ef3fe"
+    },
+    {
+      "sdk_id": "payment-cryptography",
+      "model_path": "models/payment-cryptography/service/2021-09-14/payment-cryptography-2021-09-14.json",
+      "model_version_directory": "service",
+      "model_file": "2021-09-14/payment-cryptography-2021-09-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f4c3f296000fd4ec12e52267ca476fb8e85f2c65"
+    },
+    {
+      "sdk_id": "payments",
+      "model_path": "models/payments/service/2026-09-23/payments-2026-09-23.json",
+      "model_version_directory": "service",
+      "model_file": "2026-09-23/payments-2026-09-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7e3ec5bc6d25621cda054e56916ca7682de1e529"
+    },
+    {
+      "sdk_id": "pca-connector-ad",
+      "model_path": "models/pca-connector-ad/service/2018-05-10/pca-connector-ad-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/pca-connector-ad-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f042f831ff51b87ce01d9b28fec8368b064fefc3"
+    },
+    {
+      "sdk_id": "pca-connector-scep",
+      "model_path": "models/pca-connector-scep/service/2018-05-10/pca-connector-scep-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/pca-connector-scep-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f665e6e120c34114fc06d9728252e2fe3ec21121"
+    },
+    {
+      "sdk_id": "pcs",
+      "model_path": "models/pcs/service/2023-02-10/pcs-2023-02-10.json",
+      "model_version_directory": "service",
+      "model_file": "2023-02-10/pcs-2023-02-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "78e550c0dc56070446b81e5742e70ee940d1eb83"
+    },
+    {
+      "sdk_id": "personalize-events",
+      "model_path": "models/personalize-events/service/2018-03-22/personalize-events-2018-03-22.json",
+      "model_version_directory": "service",
+      "model_file": "2018-03-22/personalize-events-2018-03-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e45015c323fa998bde8c29e919b1b13f06542fa1"
+    },
+    {
+      "sdk_id": "personalize-runtime",
+      "model_path": "models/personalize-runtime/service/2018-05-22/personalize-runtime-2018-05-22.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-22/personalize-runtime-2018-05-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5254dd196c46d93ce27bdb89b8675cdd9ba0f515"
+    },
+    {
+      "sdk_id": "personalize",
+      "model_path": "models/personalize/service/2018-05-22/personalize-2018-05-22.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-22/personalize-2018-05-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5303a49a8d6a785b1658f67f0f9ed1e26ebd9e3f"
+    },
+    {
+      "sdk_id": "pi",
+      "model_path": "models/pi/service/2018-02-27/pi-2018-02-27.json",
+      "model_version_directory": "service",
+      "model_file": "2018-02-27/pi-2018-02-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "989f6e3febd93ab7e9da788d22eb110c6c77accb"
+    },
+    {
+      "sdk_id": "pinpoint-email",
+      "model_path": "models/pinpoint-email/service/2018-07-26/pinpoint-email-2018-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2018-07-26/pinpoint-email-2018-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "554cb99b2950b8eb0eaea0793a92916dc3a10d73"
+    },
+    {
+      "sdk_id": "pinpoint-sms-voice-v2",
+      "model_path": "models/pinpoint-sms-voice-v2/service/2022-03-31/pinpoint-sms-voice-v2-2022-03-31.json",
+      "model_version_directory": "service",
+      "model_file": "2022-03-31/pinpoint-sms-voice-v2-2022-03-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ef99a5d9d7bdcc8a426cb663698aa5f0c6b95b7b"
+    },
+    {
+      "sdk_id": "pinpoint-sms-voice",
+      "model_path": "models/pinpoint-sms-voice/service/2018-09-05/pinpoint-sms-voice-2018-09-05.json",
+      "model_version_directory": "service",
+      "model_file": "2018-09-05/pinpoint-sms-voice-2018-09-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0bfc7edc48f4dd188cbb1a9ef8b5d3e918d9a8eb"
+    },
+    {
+      "sdk_id": "pinpoint",
+      "model_path": "models/pinpoint/service/2016-12-01/pinpoint-2016-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2016-12-01/pinpoint-2016-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "15754ccd97a0bfd300f27cd19dace59714173d30"
+    },
+    {
+      "sdk_id": "pipes",
+      "model_path": "models/pipes/service/2015-10-07/pipes-2015-10-07.json",
+      "model_version_directory": "service",
+      "model_file": "2015-10-07/pipes-2015-10-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "aeb40e46c45f19ac5d24109ab4ac0050aa8d2208"
+    },
+    {
+      "sdk_id": "polly",
+      "model_path": "models/polly/service/2016-06-10/polly-2016-06-10.json",
+      "model_version_directory": "service",
+      "model_file": "2016-06-10/polly-2016-06-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e138edb70fee3c865d4b44d528cf0d7bb4e0f35c"
+    },
+    {
+      "sdk_id": "pricing-plan-manager",
+      "model_path": "models/pricing-plan-manager/service/2025-08-05/pricing-plan-manager-2025-08-05.json",
+      "model_version_directory": "service",
+      "model_file": "2025-08-05/pricing-plan-manager-2025-08-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "99890256501aae17fe5c15ddd50a6a236c8a6bb3"
+    },
+    {
+      "sdk_id": "pricing",
+      "model_path": "models/pricing/service/2017-10-15/pricing-2017-10-15.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-15/pricing-2017-10-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "579fac5a76dcb96a34ef67ee23c8f0917632c182"
+    },
+    {
+      "sdk_id": "proton",
+      "model_path": "models/proton/service/2020-07-20/proton-2020-07-20.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-20/proton-2020-07-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6992d9bdc7ae69ac2ca3640a847ddb78494de0a1"
+    },
+    {
+      "sdk_id": "qapps",
+      "model_path": "models/qapps/service/2023-11-27/qapps-2023-11-27.json",
+      "model_version_directory": "service",
+      "model_file": "2023-11-27/qapps-2023-11-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "cde0a1773cbec2584c0a4caa839d20378dbc546b"
+    },
+    {
+      "sdk_id": "qbusiness",
+      "model_path": "models/qbusiness/service/2023-11-27/qbusiness-2023-11-27.json",
+      "model_version_directory": "service",
+      "model_file": "2023-11-27/qbusiness-2023-11-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8589d1d3ce7eb701407138981bdab78832f29fb7"
+    },
+    {
+      "sdk_id": "qconnect",
+      "model_path": "models/qconnect/service/2020-10-19/qconnect-2020-10-19.json",
+      "model_version_directory": "service",
+      "model_file": "2020-10-19/qconnect-2020-10-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "aaf480522b2b46f400dd8013a36f093d121ed1e7"
+    },
+    {
+      "sdk_id": "quicksight",
+      "model_path": "models/quicksight/service/2018-04-01/quicksight-2018-04-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-04-01/quicksight-2018-04-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9effb7b32a2528c26eb2d84606efe6307a357c15"
+    },
+    {
+      "sdk_id": "ram",
+      "model_path": "models/ram/service/2018-01-04/ram-2018-01-04.json",
+      "model_version_directory": "service",
+      "model_file": "2018-01-04/ram-2018-01-04.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "242b1ca02bbe57f49c70447cf61e169e45a6d445"
+    },
+    {
+      "sdk_id": "rbin",
+      "model_path": "models/rbin/service/2021-06-15/rbin-2021-06-15.json",
+      "model_version_directory": "service",
+      "model_file": "2021-06-15/rbin-2021-06-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ad9ca8b703aaa72d58228e2536a4ee0457bf36ed"
+    },
+    {
+      "sdk_id": "rds-data",
+      "model_path": "models/rds-data/service/2018-08-01/rds-data-2018-08-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-08-01/rds-data-2018-08-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6118f57b480c68d4c8179139b243fc086eecf9f5"
+    },
+    {
+      "sdk_id": "rds",
+      "model_path": "models/rds/service/2014-10-31/rds-2014-10-31.json",
+      "model_version_directory": "service",
+      "model_file": "2014-10-31/rds-2014-10-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c76ccdc942a3e978b7135d4a218eabc02529cbe4"
+    },
+    {
+      "sdk_id": "redshift-data",
+      "model_path": "models/redshift-data/service/2019-12-20/redshift-data-2019-12-20.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-20/redshift-data-2019-12-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "bb9f5658a244c95896e63a75d4cfadf576c0bcff"
+    },
+    {
+      "sdk_id": "redshift-serverless",
+      "model_path": "models/redshift-serverless/service/2021-04-21/redshift-serverless-2021-04-21.json",
+      "model_version_directory": "service",
+      "model_file": "2021-04-21/redshift-serverless-2021-04-21.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "62487652e7c49cbdeae23d6081c2b81fc8b50384"
+    },
+    {
+      "sdk_id": "redshift",
+      "model_path": "models/redshift/service/2012-12-01/redshift-2012-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2012-12-01/redshift-2012-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8756d47ef162d4d99668629bfae9a8fb4804f0d0"
+    },
+    {
+      "sdk_id": "rekognition",
+      "model_path": "models/rekognition/service/2016-06-27/rekognition-2016-06-27.json",
+      "model_version_directory": "service",
+      "model_file": "2016-06-27/rekognition-2016-06-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e17188986537e9be47250363f38a55b4a676ab0b"
+    },
+    {
+      "sdk_id": "repostspace",
+      "model_path": "models/repostspace/service/2022-05-13/repostspace-2022-05-13.json",
+      "model_version_directory": "service",
+      "model_file": "2022-05-13/repostspace-2022-05-13.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "973ac449b9e1f4772bfe0612ed190e656f5bd907"
+    },
+    {
+      "sdk_id": "resiliencehub",
+      "model_path": "models/resiliencehub/service/2020-04-30/resiliencehub-2020-04-30.json",
+      "model_version_directory": "service",
+      "model_file": "2020-04-30/resiliencehub-2020-04-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "356cd1e3a0dbfd371cb05ce1b8a31d9e0dd58043"
+    },
+    {
+      "sdk_id": "resiliencehubv2",
+      "model_path": "models/resiliencehubv2/service/2026-02-17/resiliencehubv2-2026-02-17.json",
+      "model_version_directory": "service",
+      "model_file": "2026-02-17/resiliencehubv2-2026-02-17.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7c180750b5b23521e9498b6593e302a88bac7c16"
+    },
+    {
+      "sdk_id": "resource-explorer-2",
+      "model_path": "models/resource-explorer-2/service/2022-07-28/resource-explorer-2-2022-07-28.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-28/resource-explorer-2-2022-07-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "aa781a92f960c1932e065534423dbb3af1c6c387"
+    },
+    {
+      "sdk_id": "resource-groups-tagging-api",
+      "model_path": "models/resource-groups-tagging-api/service/2017-01-26/resource-groups-tagging-api-2017-01-26.json",
+      "model_version_directory": "service",
+      "model_file": "2017-01-26/resource-groups-tagging-api-2017-01-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a60e429fea50f5c73952a784268b5875b89d2936"
+    },
+    {
+      "sdk_id": "resource-groups",
+      "model_path": "models/resource-groups/service/2017-11-27/resource-groups-2017-11-27.json",
+      "model_version_directory": "service",
+      "model_file": "2017-11-27/resource-groups-2017-11-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4285ffaeb986227183ba87a770ce21ec5dbb4f44"
+    },
+    {
+      "sdk_id": "rolesanywhere",
+      "model_path": "models/rolesanywhere/service/2018-05-10/rolesanywhere-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/rolesanywhere-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "44fabe985f16a4f18243ccc2fb6b4dfe35c7ccb9"
+    },
+    {
+      "sdk_id": "route-53-domains",
+      "model_path": "models/route-53-domains/service/2014-05-15/route-53-domains-2014-05-15.json",
+      "model_version_directory": "service",
+      "model_file": "2014-05-15/route-53-domains-2014-05-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "90bc43413b620ac90039d3d0d822d6f63457fe3f"
+    },
+    {
+      "sdk_id": "route-53",
+      "model_path": "models/route-53/service/2013-04-01/route-53-2013-04-01.json",
+      "model_version_directory": "service",
+      "model_file": "2013-04-01/route-53-2013-04-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "92613f41b9ff012713d6f77878e723137ab92629"
+    },
+    {
+      "sdk_id": "route53-recovery-cluster",
+      "model_path": "models/route53-recovery-cluster/service/2019-12-02/route53-recovery-cluster-2019-12-02.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-02/route53-recovery-cluster-2019-12-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9743e3656657f1714953ca6a71c20b5457990605"
+    },
+    {
+      "sdk_id": "route53-recovery-control-config",
+      "model_path": "models/route53-recovery-control-config/service/2020-11-02/route53-recovery-control-config-2020-11-02.json",
+      "model_version_directory": "service",
+      "model_file": "2020-11-02/route53-recovery-control-config-2020-11-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "185ffb06ddb4b11972c3a0fc66aecc8c88b2f187"
+    },
+    {
+      "sdk_id": "route53-recovery-readiness",
+      "model_path": "models/route53-recovery-readiness/service/2019-12-02/route53-recovery-readiness-2019-12-02.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-02/route53-recovery-readiness-2019-12-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "19f92301782d8330c32900ab980c6f0008016726"
+    },
+    {
+      "sdk_id": "route53globalresolver",
+      "model_path": "models/route53globalresolver/service/2022-09-27/route53globalresolver-2022-09-27.json",
+      "model_version_directory": "service",
+      "model_file": "2022-09-27/route53globalresolver-2022-09-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1d87357c286c33b500cdd578fad2b2df2e8ab418"
+    },
+    {
+      "sdk_id": "route53profiles",
+      "model_path": "models/route53profiles/service/2018-05-10/route53profiles-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/route53profiles-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "71971ecdb9a8f5b4ee8ac3f01c9b0c2ea2c5ad50"
+    },
+    {
+      "sdk_id": "route53resolver",
+      "model_path": "models/route53resolver/service/2018-04-01/route53resolver-2018-04-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-04-01/route53resolver-2018-04-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "15a1ed7497bee3ecf79e0200ef22b3808ddba075"
+    },
+    {
+      "sdk_id": "rtbfabric",
+      "model_path": "models/rtbfabric/service/2023-05-15/rtbfabric-2023-05-15.json",
+      "model_version_directory": "service",
+      "model_file": "2023-05-15/rtbfabric-2023-05-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1a6b8b6abe5e44c977039e488c7e08764db3514a"
+    },
+    {
+      "sdk_id": "rum",
+      "model_path": "models/rum/service/2018-05-10/rum-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/rum-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b407ecb5190e4747972e33c782d5d91f441dc6bc"
+    },
+    {
+      "sdk_id": "s3-control",
+      "model_path": "models/s3-control/service/2018-08-20/s3-control-2018-08-20.json",
+      "model_version_directory": "service",
+      "model_file": "2018-08-20/s3-control-2018-08-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ad241cdbda5f7ee16bf17abe462ec5c482a3ab0b"
+    },
+    {
+      "sdk_id": "s3",
+      "model_path": "models/s3/service/2006-03-01/s3-2006-03-01.json",
+      "model_version_directory": "service",
+      "model_file": "2006-03-01/s3-2006-03-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b12c1b4bee289c586a7d52af01bac0e5c8dd3653"
+    },
+    {
+      "sdk_id": "s3files",
+      "model_path": "models/s3files/service/2025-05-05/s3files-2025-05-05.json",
+      "model_version_directory": "service",
+      "model_file": "2025-05-05/s3files-2025-05-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "68ba9d21a1b0f52f00eee33a5fe6a2d4124d2f4c"
+    },
+    {
+      "sdk_id": "s3outposts",
+      "model_path": "models/s3outposts/service/2017-07-25/s3outposts-2017-07-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-25/s3outposts-2017-07-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c5ccddc94ee2ab19ec5c2a65c831b598ac8b61af"
+    },
+    {
+      "sdk_id": "s3tables",
+      "model_path": "models/s3tables/service/2018-05-10/s3tables-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/s3tables-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c0a9e474d9b70474782bcd1823d7d179e7485d91"
+    },
+    {
+      "sdk_id": "s3vectors",
+      "model_path": "models/s3vectors/service/2025-07-15/s3vectors-2025-07-15.json",
+      "model_version_directory": "service",
+      "model_file": "2025-07-15/s3vectors-2025-07-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d9bec72529992e9fc549f9e350f81532f7c80285"
+    },
+    {
+      "sdk_id": "sagemaker-a2i-runtime",
+      "model_path": "models/sagemaker-a2i-runtime/service/2019-11-07/sagemaker-a2i-runtime-2019-11-07.json",
+      "model_version_directory": "service",
+      "model_file": "2019-11-07/sagemaker-a2i-runtime-2019-11-07.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7d9f953344cb83681e3ffa5280b8c3b5d3cd93da"
+    },
+    {
+      "sdk_id": "sagemaker-edge",
+      "model_path": "models/sagemaker-edge/service/2020-09-23/sagemaker-edge-2020-09-23.json",
+      "model_version_directory": "service",
+      "model_file": "2020-09-23/sagemaker-edge-2020-09-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a167cb35521587d578815155339ab697643ea668"
+    },
+    {
+      "sdk_id": "sagemaker-featurestore-runtime",
+      "model_path": "models/sagemaker-featurestore-runtime/service/2020-07-01/sagemaker-featurestore-runtime-2020-07-01.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-01/sagemaker-featurestore-runtime-2020-07-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "cf98692480cf7a52acfe9400ed5f4cc5e7f126c7"
+    },
+    {
+      "sdk_id": "sagemaker-gateway-runtime",
+      "model_path": "models/sagemaker-gateway-runtime/service/2026-10-01/sagemaker-gateway-runtime-2026-10-01.json",
+      "model_version_directory": "service",
+      "model_file": "2026-10-01/sagemaker-gateway-runtime-2026-10-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0688822ba78c09eb92b8d9d0a7d3e8610a65ad7d"
+    },
+    {
+      "sdk_id": "sagemaker-geospatial",
+      "model_path": "models/sagemaker-geospatial/service/2020-05-27/sagemaker-geospatial-2020-05-27.json",
+      "model_version_directory": "service",
+      "model_file": "2020-05-27/sagemaker-geospatial-2020-05-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "020fa34c15c874bb957a96c688d1bba08748fffe"
+    },
+    {
+      "sdk_id": "sagemaker-inference-router-runtime",
+      "model_path": "models/sagemaker-inference-router-runtime/service/2026-01-01/sagemaker-inference-router-runtime-2026-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2026-01-01/sagemaker-inference-router-runtime-2026-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "84cf0e55e6816c9ed2abdb91a986390d22ce21cf"
+    },
+    {
+      "sdk_id": "sagemaker-metrics",
+      "model_path": "models/sagemaker-metrics/service/2022-09-30/sagemaker-metrics-2022-09-30.json",
+      "model_version_directory": "service",
+      "model_file": "2022-09-30/sagemaker-metrics-2022-09-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "edf11c6882686cedaf3ee01a14b6699c0bfe84cf"
+    },
+    {
+      "sdk_id": "sagemaker-runtime-http2",
+      "model_path": "models/sagemaker-runtime-http2/service/2025-10-01/sagemaker-runtime-http2-2025-10-01.json",
+      "model_version_directory": "service",
+      "model_file": "2025-10-01/sagemaker-runtime-http2-2025-10-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b78da222922c641399f500a72cb9a43beb785a5c"
+    },
+    {
+      "sdk_id": "sagemaker-runtime",
+      "model_path": "models/sagemaker-runtime/service/2017-05-13/sagemaker-runtime-2017-05-13.json",
+      "model_version_directory": "service",
+      "model_file": "2017-05-13/sagemaker-runtime-2017-05-13.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6ae18ea03a8c7d16be86dd710fabc6ea456f3222"
+    },
+    {
+      "sdk_id": "sagemaker",
+      "model_path": "models/sagemaker/service/2017-07-24/sagemaker-2017-07-24.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-24/sagemaker-2017-07-24.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "42afbdb16dc601cd6fe9823641c716d40c33c0f1"
+    },
+    {
+      "sdk_id": "sagemakerjobruntime",
+      "model_path": "models/sagemakerjobruntime/service/2026-02-01/sagemakerjobruntime-2026-02-01.json",
+      "model_version_directory": "service",
+      "model_file": "2026-02-01/sagemakerjobruntime-2026-02-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a7f6b7ec2f16726a76812e885262ff8da7268caf"
+    },
+    {
+      "sdk_id": "sagemakertrainingsessionruntime",
+      "model_path": "models/sagemakertrainingsessionruntime/service/2025-02-10/sagemakertrainingsessionruntime-2025-02-10.json",
+      "model_version_directory": "service",
+      "model_file": "2025-02-10/sagemakertrainingsessionruntime-2025-02-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "92a2fdde4293e468ee679cc1e46c1650c36ce28d"
+    },
+    {
+      "sdk_id": "savingsplans",
+      "model_path": "models/savingsplans/service/2019-06-28/savingsplans-2019-06-28.json",
+      "model_version_directory": "service",
+      "model_file": "2019-06-28/savingsplans-2019-06-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9f9206a3702aff921295b071ca2f558503737697"
+    },
+    {
+      "sdk_id": "scheduler",
+      "model_path": "models/scheduler/service/2021-06-30/scheduler-2021-06-30.json",
+      "model_version_directory": "service",
+      "model_file": "2021-06-30/scheduler-2021-06-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "640b7b1c22b7ca31380a96535c1c976a852846ca"
+    },
+    {
+      "sdk_id": "schemas",
+      "model_path": "models/schemas/service/2019-12-02/schemas-2019-12-02.json",
+      "model_version_directory": "service",
+      "model_file": "2019-12-02/schemas-2019-12-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b8d989f6c827e245051f6fc331c0ac6d642da22d"
+    },
+    {
+      "sdk_id": "secrets-manager",
+      "model_path": "models/secrets-manager/service/2017-10-17/secrets-manager-2017-10-17.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-17/secrets-manager-2017-10-17.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "24bbe6f0fd979c31d78cca83b239551a66eda52f"
+    },
+    {
+      "sdk_id": "security-ir",
+      "model_path": "models/security-ir/service/2018-05-10/security-ir-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/security-ir-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "64e182328b6511e8e0cbaeb93fd3ed64ca8f7da3"
+    },
+    {
+      "sdk_id": "securityagent",
+      "model_path": "models/securityagent/service/2025-09-06/securityagent-2025-09-06.json",
+      "model_version_directory": "service",
+      "model_file": "2025-09-06/securityagent-2025-09-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a9745860a041aa5e9d7d30e7b468bfa2fad5a25b"
+    },
+    {
+      "sdk_id": "securityhub",
+      "model_path": "models/securityhub/service/2018-10-26/securityhub-2018-10-26.json",
+      "model_version_directory": "service",
+      "model_file": "2018-10-26/securityhub-2018-10-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4590f69ac7bd35d3cfeed243d0329f38740420af"
+    },
+    {
+      "sdk_id": "securitylake",
+      "model_path": "models/securitylake/service/2018-05-10/securitylake-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/securitylake-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f8ea2bbdd89b60bde162cdcc0079626d780eb01e"
+    },
+    {
+      "sdk_id": "serverlessapplicationrepository",
+      "model_path": "models/serverlessapplicationrepository/service/2017-09-08/serverlessapplicationrepository-2017-09-08.json",
+      "model_version_directory": "service",
+      "model_file": "2017-09-08/serverlessapplicationrepository-2017-09-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "aaae1d104d77ee7268687b4e3fef627c327a7f3b"
+    },
+    {
+      "sdk_id": "service-catalog-appregistry",
+      "model_path": "models/service-catalog-appregistry/service/2020-06-24/service-catalog-appregistry-2020-06-24.json",
+      "model_version_directory": "service",
+      "model_file": "2020-06-24/service-catalog-appregistry-2020-06-24.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "32171a1ff7bbef3a1aa54b9b8c70cc2637b80e44"
+    },
+    {
+      "sdk_id": "service-catalog",
+      "model_path": "models/service-catalog/service/2015-12-10/service-catalog-2015-12-10.json",
+      "model_version_directory": "service",
+      "model_file": "2015-12-10/service-catalog-2015-12-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "87a6210aa4d4a96688d845d743eb953abe090c4f"
+    },
+    {
+      "sdk_id": "service-quotas",
+      "model_path": "models/service-quotas/service/2019-06-24/service-quotas-2019-06-24.json",
+      "model_version_directory": "service",
+      "model_file": "2019-06-24/service-quotas-2019-06-24.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "653b90482518430bba1bdcac9d27517d4d0a316e"
+    },
+    {
+      "sdk_id": "servicediscovery",
+      "model_path": "models/servicediscovery/service/2017-03-14/servicediscovery-2017-03-14.json",
+      "model_version_directory": "service",
+      "model_file": "2017-03-14/servicediscovery-2017-03-14.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4b9362e1fa5a78e9d3a9566753a83effc5d2dd62"
+    },
+    {
+      "sdk_id": "ses",
+      "model_path": "models/ses/service/2010-12-01/ses-2010-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2010-12-01/ses-2010-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "bf46c031cbdd8aac1f809c79b4d093de5d585ad6"
+    },
+    {
+      "sdk_id": "sesv2",
+      "model_path": "models/sesv2/service/2019-09-27/sesv2-2019-09-27.json",
+      "model_version_directory": "service",
+      "model_file": "2019-09-27/sesv2-2019-09-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0beccbe63c2c93195128868089d2de1a7298c4a2"
+    },
+    {
+      "sdk_id": "sfn",
+      "model_path": "models/sfn/service/2016-11-23/sfn-2016-11-23.json",
+      "model_version_directory": "service",
+      "model_file": "2016-11-23/sfn-2016-11-23.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7fba49cf4c38b68936a880828f110fe59549911a"
+    },
+    {
+      "sdk_id": "shield",
+      "model_path": "models/shield/service/2016-06-02/shield-2016-06-02.json",
+      "model_version_directory": "service",
+      "model_file": "2016-06-02/shield-2016-06-02.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0c0296d8b42e25eb653120fa32fcc5abcda38763"
+    },
+    {
+      "sdk_id": "signer-data",
+      "model_path": "models/signer-data/service/2017-08-25/signer-data-2017-08-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-08-25/signer-data-2017-08-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4e942cf124f5ffccb47afae4c04222f5be8644f4"
+    },
+    {
+      "sdk_id": "signer",
+      "model_path": "models/signer/service/2017-08-25/signer-2017-08-25.json",
+      "model_version_directory": "service",
+      "model_file": "2017-08-25/signer-2017-08-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ab3f0412ebaab03705832ee9737d98db2db7d0e1"
+    },
+    {
+      "sdk_id": "signin",
+      "model_path": "models/signin/service/2023-01-01/signin-2023-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2023-01-01/signin-2023-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "60989b625e3e3889e2d6db43ce2e49297955b68a"
+    },
+    {
+      "sdk_id": "simpledbv2",
+      "model_path": "models/simpledbv2/service/2025-09-26/simpledbv2-2025-09-26.json",
+      "model_version_directory": "service",
+      "model_file": "2025-09-26/simpledbv2-2025-09-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d375376558abb60ccb224327078ee35b4a77d918"
+    },
+    {
+      "sdk_id": "snow-device-management",
+      "model_path": "models/snow-device-management/service/2021-08-04/snow-device-management-2021-08-04.json",
+      "model_version_directory": "service",
+      "model_file": "2021-08-04/snow-device-management-2021-08-04.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8d09589fb5daa420dc94b4f8a35ee8074319b36e"
+    },
+    {
+      "sdk_id": "snowball",
+      "model_path": "models/snowball/service/2016-06-30/snowball-2016-06-30.json",
+      "model_version_directory": "service",
+      "model_file": "2016-06-30/snowball-2016-06-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "f01e95ca5b1dd7d10f6f3a26e6731b2610419a3c"
+    },
+    {
+      "sdk_id": "sns",
+      "model_path": "models/sns/service/2010-03-31/sns-2010-03-31.json",
+      "model_version_directory": "service",
+      "model_file": "2010-03-31/sns-2010-03-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "94f63f46df9c14a167b6896b3c6a2fc8300fb2f8"
+    },
+    {
+      "sdk_id": "socialmessaging",
+      "model_path": "models/socialmessaging/service/2024-01-01/socialmessaging-2024-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2024-01-01/socialmessaging-2024-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "1be3b21c6f624969689f41cfc8fa9a8844be2631"
+    },
+    {
+      "sdk_id": "sqs",
+      "model_path": "models/sqs/service/2012-11-05/sqs-2012-11-05.json",
+      "model_version_directory": "service",
+      "model_file": "2012-11-05/sqs-2012-11-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "613990f5a76786a4f7e1d90980e299be85779fef"
+    },
+    {
+      "sdk_id": "ssm-contacts",
+      "model_path": "models/ssm-contacts/service/2021-05-03/ssm-contacts-2021-05-03.json",
+      "model_version_directory": "service",
+      "model_file": "2021-05-03/ssm-contacts-2021-05-03.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2daeb2ae17e476aa2ac9d41a985512c49e070b40"
+    },
+    {
+      "sdk_id": "ssm-guiconnect",
+      "model_path": "models/ssm-guiconnect/service/2021-05-01/ssm-guiconnect-2021-05-01.json",
+      "model_version_directory": "service",
+      "model_file": "2021-05-01/ssm-guiconnect-2021-05-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "538d029c47c4ce70e05f839689ccd3e8abeaf2a5"
+    },
+    {
+      "sdk_id": "ssm-incidents",
+      "model_path": "models/ssm-incidents/service/2018-05-10/ssm-incidents-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/ssm-incidents-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a100beff645a12ca9d3b4bec0bbcb940d03ad048"
+    },
+    {
+      "sdk_id": "ssm-quicksetup",
+      "model_path": "models/ssm-quicksetup/service/2018-05-10/ssm-quicksetup-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/ssm-quicksetup-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "21bc6558af568f5c899143b6ba86cb45e40a8a88"
+    },
+    {
+      "sdk_id": "ssm-sap",
+      "model_path": "models/ssm-sap/service/2018-05-10/ssm-sap-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/ssm-sap-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5eac110626e1bd9aedf8cf9c1120e5ef42789db9"
+    },
+    {
+      "sdk_id": "ssm",
+      "model_path": "models/ssm/service/2014-11-06/ssm-2014-11-06.json",
+      "model_version_directory": "service",
+      "model_file": "2014-11-06/ssm-2014-11-06.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "c6086ee1c8aec2b47c1bb89b031337f1b98064cb"
+    },
+    {
+      "sdk_id": "sso-admin",
+      "model_path": "models/sso-admin/service/2020-07-20/sso-admin-2020-07-20.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-20/sso-admin-2020-07-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d29f030f488c62be6698771660c0c825f7289ba6"
+    },
+    {
+      "sdk_id": "sso-oidc",
+      "model_path": "models/sso-oidc/service/2019-06-10/sso-oidc-2019-06-10.json",
+      "model_version_directory": "service",
+      "model_file": "2019-06-10/sso-oidc-2019-06-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "a522316e06c0cd6f838ee5b5efc3cec409251a48"
+    },
+    {
+      "sdk_id": "sso",
+      "model_path": "models/sso/service/2019-06-10/sso-2019-06-10.json",
+      "model_version_directory": "service",
+      "model_file": "2019-06-10/sso-2019-06-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "474f986b9b25578c4e43a5537edcdcdde3dd560e"
+    },
+    {
+      "sdk_id": "storage-gateway",
+      "model_path": "models/storage-gateway/service/2013-06-30/storage-gateway-2013-06-30.json",
+      "model_version_directory": "service",
+      "model_file": "2013-06-30/storage-gateway-2013-06-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4b47961abc15af278f261e1517ff9369327044c8"
+    },
+    {
+      "sdk_id": "sts",
+      "model_path": "models/sts/service/2011-06-15/sts-2011-06-15.json",
+      "model_version_directory": "service",
+      "model_file": "2011-06-15/sts-2011-06-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "877fc9574bb1d3228cc65f9411d613bad7ff74e7"
+    },
+    {
+      "sdk_id": "supplychain",
+      "model_path": "models/supplychain/service/2024-01-01/supplychain-2024-01-01.json",
+      "model_version_directory": "service",
+      "model_file": "2024-01-01/supplychain-2024-01-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "fbce693b5d182776511140ec6b116393addcd634"
+    },
+    {
+      "sdk_id": "support-app",
+      "model_path": "models/support-app/service/2021-08-20/support-app-2021-08-20.json",
+      "model_version_directory": "service",
+      "model_file": "2021-08-20/support-app-2021-08-20.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "74567cfe7e71e08468d0df51e877d05af003df06"
+    },
+    {
+      "sdk_id": "support",
+      "model_path": "models/support/service/2013-04-15/support-2013-04-15.json",
+      "model_version_directory": "service",
+      "model_file": "2013-04-15/support-2013-04-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "7ecb066a8b341345006aa43389c3bf4563fc99b0"
+    },
+    {
+      "sdk_id": "supportauthz",
+      "model_path": "models/supportauthz/service/2026-06-30/supportauthz-2026-06-30.json",
+      "model_version_directory": "service",
+      "model_file": "2026-06-30/supportauthz-2026-06-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d67e1671d675ce2f7d496f032fd2afdf6b8abe19"
+    },
+    {
+      "sdk_id": "sustainability",
+      "model_path": "models/sustainability/service/2018-05-10/sustainability-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/sustainability-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "6e591cfa95727891e8794e93fdf4bd38cce3c5c6"
+    },
+    {
+      "sdk_id": "swf",
+      "model_path": "models/swf/service/2012-01-25/swf-2012-01-25.json",
+      "model_version_directory": "service",
+      "model_file": "2012-01-25/swf-2012-01-25.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "fcd92e56563cdbbe16a5706a62939b5acbc3b608"
+    },
+    {
+      "sdk_id": "synthetics",
+      "model_path": "models/synthetics/service/2017-10-11/synthetics-2017-10-11.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-11/synthetics-2017-10-11.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "84ae619587912220b5165c012b89a315e90882de"
+    },
+    {
+      "sdk_id": "taxsettings",
+      "model_path": "models/taxsettings/service/2018-05-10/taxsettings-2018-05-10.json",
+      "model_version_directory": "service",
+      "model_file": "2018-05-10/taxsettings-2018-05-10.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "5e070712601bd761fb6c6726b80302cc2b22101a"
+    },
+    {
+      "sdk_id": "textract",
+      "model_path": "models/textract/service/2018-06-27/textract-2018-06-27.json",
+      "model_version_directory": "service",
+      "model_file": "2018-06-27/textract-2018-06-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8708edc2e54912db80a8b2c5f4a478c0ac7b1e35"
+    },
+    {
+      "sdk_id": "timestream-influxdb",
+      "model_path": "models/timestream-influxdb/service/2023-01-27/timestream-influxdb-2023-01-27.json",
+      "model_version_directory": "service",
+      "model_file": "2023-01-27/timestream-influxdb-2023-01-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "01f16462fb6433d2c0a8cd5ac73555d74ad8a7fc"
+    },
+    {
+      "sdk_id": "timestream-query",
+      "model_path": "models/timestream-query/service/2018-11-01/timestream-query-2018-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-01/timestream-query-2018-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "bd2d4b5928088f9d596b50d76e10779ab76b5c74"
+    },
+    {
+      "sdk_id": "timestream-write",
+      "model_path": "models/timestream-write/service/2018-11-01/timestream-write-2018-11-01.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-01/timestream-write-2018-11-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "76ca77dfc17993ec4ce8f99051ba86ce6177cc57"
+    },
+    {
+      "sdk_id": "transcribe-streaming",
+      "model_path": "models/transcribe-streaming/service/2017-10-26/transcribe-streaming-2017-10-26.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-26/transcribe-streaming-2017-10-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "2bb598bbc6ca03fc48376a04953a77cb6fbc7bb2"
+    },
+    {
+      "sdk_id": "transcribe",
+      "model_path": "models/transcribe/service/2017-10-26/transcribe-2017-10-26.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-26/transcribe-2017-10-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "69a65f30b2340b318e59658d570571991c3bfe30"
+    },
+    {
+      "sdk_id": "transfer",
+      "model_path": "models/transfer/service/2018-11-05/transfer-2018-11-05.json",
+      "model_version_directory": "service",
+      "model_file": "2018-11-05/transfer-2018-11-05.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "620d3db64c8ec0150a2aa7979cc894d0802a8cc2"
+    },
+    {
+      "sdk_id": "translate",
+      "model_path": "models/translate/service/2017-07-01/translate-2017-07-01.json",
+      "model_version_directory": "service",
+      "model_file": "2017-07-01/translate-2017-07-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "96276d06864e8158e6800e0e926edf08f03e53b6"
+    },
+    {
+      "sdk_id": "trustedadvisor",
+      "model_path": "models/trustedadvisor/service/2022-09-15/trustedadvisor-2022-09-15.json",
+      "model_version_directory": "service",
+      "model_file": "2022-09-15/trustedadvisor-2022-09-15.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "96a61df5c9fabec5e22d37f6b3e57c788c182203"
+    },
+    {
+      "sdk_id": "uxc",
+      "model_path": "models/uxc/service/2024-07-01/uxc-2024-07-01.json",
+      "model_version_directory": "service",
+      "model_file": "2024-07-01/uxc-2024-07-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "61d6cf6e93c64feb3d046fb62ac09f4ab35a30a9"
+    },
+    {
+      "sdk_id": "verifiedpermissions",
+      "model_path": "models/verifiedpermissions/service/2021-12-01/verifiedpermissions-2021-12-01.json",
+      "model_version_directory": "service",
+      "model_file": "2021-12-01/verifiedpermissions-2021-12-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "bbacac44bbb691926064b226544e69aa50666c8b"
+    },
+    {
+      "sdk_id": "voice-id",
+      "model_path": "models/voice-id/service/2021-09-27/voice-id-2021-09-27.json",
+      "model_version_directory": "service",
+      "model_file": "2021-09-27/voice-id-2021-09-27.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "46468d3fdd4103a48683492bb5d6426b656c7628"
+    },
+    {
+      "sdk_id": "vpc-lattice",
+      "model_path": "models/vpc-lattice/service/2022-11-30/vpc-lattice-2022-11-30.json",
+      "model_version_directory": "service",
+      "model_file": "2022-11-30/vpc-lattice-2022-11-30.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "4c04f7992c90ce2d6ad4c45bc7003ad5e0239725"
+    },
+    {
+      "sdk_id": "waf-regional",
+      "model_path": "models/waf-regional/service/2016-11-28/waf-regional-2016-11-28.json",
+      "model_version_directory": "service",
+      "model_file": "2016-11-28/waf-regional-2016-11-28.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "ccbdadcf89e23d326f6529350327d458df20aa99"
+    },
+    {
+      "sdk_id": "waf",
+      "model_path": "models/waf/service/2015-08-24/waf-2015-08-24.json",
+      "model_version_directory": "service",
+      "model_file": "2015-08-24/waf-2015-08-24.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "8d6d2f3d1ea54ff3bbcf58e0cb4eb2f9b4da2214"
+    },
+    {
+      "sdk_id": "wafv2",
+      "model_path": "models/wafv2/service/2019-07-29/wafv2-2019-07-29.json",
+      "model_version_directory": "service",
+      "model_file": "2019-07-29/wafv2-2019-07-29.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "fa167eaad1b00669779e66beadcc4c05894b1d42"
+    },
+    {
+      "sdk_id": "wellarchitected",
+      "model_path": "models/wellarchitected/service/2020-03-31/wellarchitected-2020-03-31.json",
+      "model_version_directory": "service",
+      "model_file": "2020-03-31/wellarchitected-2020-03-31.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "3266cc53816868d7a4ed0b2a99b4d8c9c3ee1e13"
+    },
+    {
+      "sdk_id": "wickr",
+      "model_path": "models/wickr/service/2024-02-01/wickr-2024-02-01.json",
+      "model_version_directory": "service",
+      "model_file": "2024-02-01/wickr-2024-02-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "9cbe1f8d48ffdda4293a3b5357c6a4af0c614620"
+    },
+    {
+      "sdk_id": "wisdom",
+      "model_path": "models/wisdom/service/2020-10-19/wisdom-2020-10-19.json",
+      "model_version_directory": "service",
+      "model_file": "2020-10-19/wisdom-2020-10-19.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "09450d28f3c901116ec41fe1c255f05d25926b28"
+    },
+    {
+      "sdk_id": "workdocs",
+      "model_path": "models/workdocs/service/2016-05-01/workdocs-2016-05-01.json",
+      "model_version_directory": "service",
+      "model_file": "2016-05-01/workdocs-2016-05-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "0670e9d0951b60d7e06295623640758ad086c178"
+    },
+    {
+      "sdk_id": "workmail",
+      "model_path": "models/workmail/service/2017-10-01/workmail-2017-10-01.json",
+      "model_version_directory": "service",
+      "model_file": "2017-10-01/workmail-2017-10-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "75b843d4f1997f5aee92f0435445c778b8ae9155"
+    },
+    {
+      "sdk_id": "workmailmessageflow",
+      "model_path": "models/workmailmessageflow/service/2019-05-01/workmailmessageflow-2019-05-01.json",
+      "model_version_directory": "service",
+      "model_file": "2019-05-01/workmailmessageflow-2019-05-01.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b7a5d6a7d0673ccf03b368b1d757d6090ae9ebab"
+    },
+    {
+      "sdk_id": "workspaces-instances",
+      "model_path": "models/workspaces-instances/service/2022-07-26/workspaces-instances-2022-07-26.json",
+      "model_version_directory": "service",
+      "model_file": "2022-07-26/workspaces-instances-2022-07-26.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d0d62752527e4d5187fe333cb1f9ce98912218a7"
+    },
+    {
+      "sdk_id": "workspaces-thin-client",
+      "model_path": "models/workspaces-thin-client/service/2023-08-22/workspaces-thin-client-2023-08-22.json",
+      "model_version_directory": "service",
+      "model_file": "2023-08-22/workspaces-thin-client-2023-08-22.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "51f4bd2755a73b515a10a6d219bc3ea3abf4d291"
+    },
+    {
+      "sdk_id": "workspaces-web",
+      "model_path": "models/workspaces-web/service/2020-07-08/workspaces-web-2020-07-08.json",
+      "model_version_directory": "service",
+      "model_file": "2020-07-08/workspaces-web-2020-07-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "e2982a6f613c381655ed268684e5fa1de8fce354"
+    },
+    {
+      "sdk_id": "workspaces",
+      "model_path": "models/workspaces/service/2015-04-08/workspaces-2015-04-08.json",
+      "model_version_directory": "service",
+      "model_file": "2015-04-08/workspaces-2015-04-08.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "b797c3c8beaa5b7fd1b6f9617e173237eea52bbb"
+    },
+    {
+      "sdk_id": "xray",
+      "model_path": "models/xray/service/2016-04-12/xray-2016-04-12.json",
+      "model_version_directory": "service",
+      "model_file": "2016-04-12/xray-2016-04-12.json",
+      "source": "AWS_API_MODELS_SMITHY",
+      "model_file_sha": "d3497b6634d6f269d3cab3b4b44a0db2cc12ef7d"
+    }
+  ]
+}
