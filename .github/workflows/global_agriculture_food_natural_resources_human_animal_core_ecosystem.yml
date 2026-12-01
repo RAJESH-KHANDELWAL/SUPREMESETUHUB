@@ -9,12 +9,10 @@ on:
     paths:
       - "backend/core/global_ecosystem/global_core_ecosystem/global_agriculture_food_natural_resources_human_animal_core_ecosystem/**"
       - "backend/core/global_ecosystem/global_core_ecosystem/manager.py"
-      - ".github/workflows/global_agriculture_food_natural_resources_human_animal_core_ecosystem.yml"
   pull_request:
     paths:
       - "backend/core/global_ecosystem/global_core_ecosystem/global_agriculture_food_natural_resources_human_animal_core_ecosystem/**"
       - "backend/core/global_ecosystem/global_core_ecosystem/manager.py"
-      - ".github/workflows/global_agriculture_food_natural_resources_human_animal_core_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
