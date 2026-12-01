@@ -1,9 +1,9 @@
 # Inference — DIGITALOCEAN CORE
 
 - Product ID: `inference`
-- Official documentation directory: https://docs.digitalocean.com/products/
 - Category: `ai_native_cloud`
+- Official source: https://docs.digitalocean.com/products/
 - Parent inventory: `../product_catalog.py`
-- Manager: `manager.py` / `manager.php`
+- Managers: `manager.py`, `manager.php`
 
-This package registers product metadata only. It does not establish account entitlement, region availability, live connectivity, or executable operations.
+Metadata registration only; no live connection, entitlement, or operational capability is implied.
