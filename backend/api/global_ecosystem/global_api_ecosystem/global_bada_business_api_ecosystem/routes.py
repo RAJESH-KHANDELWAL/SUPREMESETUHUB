@@ -21,6 +21,51 @@ router = APIRouter(
 
 service = BusinessEcosystemService()
 
+# Provider link directory: the API reads the canonical CORE-owned registry.
+from .manager import (
+    get_link_catalog as get_provider_link_catalog,
+    get_link_by_id as get_provider_link_by_id,
+    list_group_links as list_provider_group_links,
+    validate_link_catalog as validate_provider_link_catalog,
+)
+
+
+@router.get("/provider-links")
+def list_provider_links():
+    """List official-site, program, referral, community-course and app URLs."""
+    return get_provider_link_catalog()
+
+
+@router.get("/provider-links/groups/{group_id}")
+def list_provider_link_group(group_id: str):
+    links = list_provider_group_links(group_id)
+    if not links:
+        raise HTTPException(
+            status_code=404,
+            detail={"error": "PROVIDER_LINK_GROUP_NOT_FOUND", "group_id": group_id},
+        )
+    return {"success": True, "group_id": group_id, "count": len(links), "links": links}
+
+
+@router.get("/provider-links/{link_id}")
+def get_provider_link(link_id: str):
+    link = get_provider_link_by_id(link_id)
+    if link is None:
+        raise HTTPException(
+            status_code=404,
+            detail={"error": "PROVIDER_LINK_NOT_FOUND", "link_id": link_id},
+        )
+    return {"success": True, "link": link}
+
+
+@router.get("/provider-links-integrity")
+def get_provider_link_integrity():
+    result = validate_provider_link_catalog()
+    if not result["success"]:
+        raise HTTPException(status_code=500, detail=result)
+    return result
+
+
 from .integrations.routes import router as integrations_router
 router.include_router(integrations_router)
 router.include_router(kamasutra_business_router, prefix="/kamasutra")
