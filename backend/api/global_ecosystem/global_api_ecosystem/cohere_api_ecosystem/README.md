@@ -2,50 +2,44 @@
 
 Canonical provider-owned API catalog for Cohere integrations in SUPREMESETUHUB.
 
-## Provider structure
+## Official v2 endpoint inventory
 
-- `cohere_api_ecosystem.py` — provider metadata and API-family listing.
-- `cohere_command_api_ecosystem/` — Command model inference.
-- `cohere_embed_api_ecosystem/` — text and supported multimodal/document embeddings.
-- `cohere_rerank_api_ecosystem/` — search/retrieval reranking.
-- `cohere_tokenize_api_ecosystem/` — tokenization and model metadata where supported.
-- `cohere_classify_api_ecosystem/` — classification capabilities where currently supported.
+The official Cohere v2 reference documents these top-level endpoints:
 
-Shared provider adapter: `backend/integrations/providers/cohere.py`.
+| API family | Method | Path | Official reference |
+|---|---|---|---|
+| Chat | POST | `/v2/chat` | https://docs.cohere.com/v2/reference/chat |
+| Embed | POST | `/v2/embed` | https://docs.cohere.com/reference/embed |
+| Rerank | POST | `/v2/rerank` | https://docs.cohere.com/reference/rerank |
+| Parse | POST | `/v2/parse` | https://docs.cohere.com/v2/reference/parse |
+| Audio Transcriptions | POST | `/v2/audio/transcriptions` | https://docs.cohere.com/reference/create-audio-transcription |
 
-Shared integration registration: `backend/integrations/registry.py` (provider key: `COHERE`).
+The older internal Classify and Tokenize packages are retained for compatibility, but are not counted as current top-level v2 endpoints in this official inventory.
 
-## API family overview
+## Provider model and product catalogue
 
-| Family | Purpose | Setup boundary |
-|---|---|---|
-| Command | Text generation and conversational inference | Check current model availability and supported API version |
-| Embed | Text/document and supported multimodal embeddings | Validate input type, embedding dimensions and model |
-| Rerank | Relevance scoring and document reranking | Validate query/document limits and model |
-| Tokenize & metadata | Token counts/tokenization and model metadata where exposed | Do not assume every utility endpoint is available to every account |
-| Classification | Classification where supported by current Cohere APIs | Confirm endpoint, model and account entitlement before enablement |
+The canonical official product/model snapshot is maintained in:
 
-## Configuration
+- CORE Python: `backend/core/global_ecosystem/global_core_ecosystem/cohere_core_ecosystem/cohere_official_catalog.py`
+- CORE PHP: `backend/core/global_ecosystem/global_core_ecosystem/cohere_core_ecosystem/cohere_official_catalog.php`
+- CORE JSON: `backend/core/global_ecosystem/global_core_ecosystem/cohere_core_ecosystem/cohere_official_catalog.json`
 
-The readiness adapter checks the server-side environment variable:
+Sources: https://cohere.com/products and https://docs.cohere.com/docs/models
 
-- `COHERE_API_KEY`
+## API packages already present
 
-Supply the key only through deployment environment configuration or a managed secret store. Do not place it in source code, browser storage, frontend variables or logs.
+- `cohere_command_api_ecosystem/`
+- `cohere_embed_api_ecosystem/`
+- `cohere_rerank_api_ecosystem/`
+- `cohere_classify_api_ecosystem/` (legacy/internal compatibility)
+- `cohere_tokenize_api_ecosystem/` (legacy/internal compatibility)
 
-## Security and operations
+The new Parse and Audio Transcriptions endpoints are recorded in the official catalogue. Dedicated executable API adapters are not claimed by this metadata update.
 
-- Enforce tenant-level authorization and usage limits.
-- Apply bounded timeouts and retries for transient failures.
-- Handle rate limits, quota responses and API errors.
-- Validate model identifiers, input sizes and output schemas.
-- Redact authorization headers and credentials from logs.
-- Keep model access and customer data scoped to the requesting tenant.
+## Configuration and security
+
+The readiness adapter checks the server-side environment variable `COHERE_API_KEY`. Supply credentials only through deployment environment configuration or a managed secret store. Do not place keys in source code, browser storage, frontend variables or logs.
 
 ## Status semantics
 
-- `NEEDS_CONFIGURATION`: `COHERE_API_KEY` is not present.
-- `CONFIGURED_NOT_VERIFIED`: the key is present; no live request has been validated.
-- `CONNECTED`: only report after a safe authenticated request to a currently supported Cohere endpoint succeeds.
-
-The adapter currently checks only configuration presence. It does not exchange tokens or call Cohere APIs. Each API family remains a documentation/catalog scaffold until implemented and tested independently.
+This is a documentation/catalog update only. It does not make live Cohere API calls, validate credentials, or claim production connectivity. Keep `live_connection_verified: false` until an approved authenticated integration test succeeds.
