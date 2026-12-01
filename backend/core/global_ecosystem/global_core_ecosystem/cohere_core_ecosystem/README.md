@@ -8,7 +8,31 @@ Engine: `backend/engine/global_ecosystem/global_engine_ecosystem/cohere_engine_e
 
 ## Mission
 
-Cohere Core is the provider-owned, metadata-first control plane for capability identity, canonical registration, domain classification, request/result contracts, tenant boundaries, policy, lifecycle, readiness and discovery. It follows the Google Core provider-root architecture while preserving Cohere's five actual capability families and four domain groups.
+Cohere Core is the provider-owned, metadata-first control plane for capability identity, canonical registration, domain classification, request/result contracts, tenant boundaries, policy, lifecycle, readiness and discovery. It follows the Google Core provider-root architecture while preserving the existing capability packages and four domain groups.
+
+## Official Cohere products
+
+The official top-level product inventory contains seven entries:
+
+| Product | Product package | Description |
+|---|---|---|
+| North | `cohere_north_core_ecosystem` | Enterprise AI workspace |
+| Compass | `cohere_compass_core_ecosystem` | Enterprise search bundle: Embed + Rerank + Parse |
+| Command | `cohere_command_core_ecosystem` | Generative model family |
+| Embed | `cohere_embed_core_ecosystem` | Embedding models |
+| Rerank | `cohere_rerank_core_ecosystem` | Relevance ranking |
+| Parse | `cohere_parse_core_ecosystem` | Document parsing and vision |
+| Cohere Transcribe | `cohere_transcribe_core_ecosystem` | Speech-to-text |
+
+Aya is also represented in `cohere_aya_core_ecosystem` as an additional Cohere model family, not as an eighth top-level product. Each newly added product/model-family package contains `manager.py`, `manager.php` and `__init__.py`.
+
+North and Compass are product surfaces, not independent HTTP endpoint families in this inventory. Compass maps to Embed, Rerank and Parse; no invented North- or Compass-specific endpoint is registered.
+
+## Official inventory files
+
+- `cohere_official_catalog.json`, `cohere_official_catalog.py` and `cohere_official_catalog.php`: synchronized, dated official inventory snapshots.
+- The catalogue records product-to-endpoint mappings, model-family IDs, supported access platforms, SDK languages and legacy endpoint status.
+- `manager.py` exposes `list_official_products()`; `manager.php` exposes `officialCatalog()`.
 
 ## Canonical provider architecture
 
@@ -26,9 +50,9 @@ Cohere Core is the provider-owned, metadata-first control plane for capability i
 - `ecosystem_manifest.json` and `product_ecosystem_index.json`: machine-readable provider and capability maps.
 - `tests/`: provider-wide Google Core alignment and regression tests.
 
-## Capability packages
+## Existing capability packages
 
-Exactly five capability packages are registered:
+The five existing registered capability packages remain intact:
 
 | Capability | Package | Domain |
 |---|---|---|
@@ -38,7 +62,7 @@ Exactly five capability packages are registered:
 | Rerank | `cohere_rerank_core_ecosystem` | Language Understanding |
 | Tokenize | `cohere_tokenize_core_ecosystem` | Text Processing |
 
-Each capability package owns its typed request contract, validation service, non-secret configuration, manifest, documentation and ten standard Google-style subfolders. Capability packages delegate to their own validators; provider-wide routing does not duplicate their implementation.
+These capability registrations are distinct from the seven official top-level products and must not be conflated. Classify and Tokenize remain for compatibility; Classify's API endpoint is deprecated.
 
 ## Domain packages
 
@@ -46,13 +70,13 @@ The four domain groups are Language Understanding, Text Generation, Vector Repre
 
 ## Shared support areas
 
-The existing Cohere shared support modules provide compatibility, configuration, contracts, documentation, events, exceptions, orchestration, security, testing, utilities and validation. Their current directory names are `cohere_shared_<area>`; the provider-specific shared-directory suffix normalization is a remaining structural naming task and is not represented as completed here.
+The existing Cohere shared support modules provide compatibility, configuration, contracts, documentation, events, exceptions, orchestration, security, testing, utilities and validation. Their existing directories are preserved.
 
 ## Layer boundaries
 
 | Layer | Responsibility |
 |---|---|
-| Cohere Core | Provider/capability identity, contracts, policy, lifecycle, readiness and discovery |
+| Cohere Core | Provider/product identity, contracts, policy, lifecycle, readiness and discovery |
 | Cohere API Ecosystem | HTTP transport, SDK clients, authentication adapters and response normalization |
 | Cohere Engine | SDK execution, retries, timeouts, queues and scheduling |
 | Database / Storage | Persistence, schemas, artifacts, retention and backups |
@@ -62,6 +86,6 @@ Core performs no Cohere network calls, token exchange, SDK execution, persistenc
 
 ## Security and readiness
 
-No provider secrets or tokens belong in Git or Core metadata. Credentials are opaque references resolved only by an approved runtime secret manager. Tenant and actor identity must originate from the authenticated application layer. Sensitive operations require explicit authorization and audit in the approved API/Engine workflow. Capability registration is not authorization, entitlement or proof of model availability.
+No provider secrets or tokens belong in Git or Core metadata. Credentials are opaque references resolved only by an approved runtime secret manager. Tenant and actor identity must originate from the authenticated application layer. Sensitive operations require explicit authorization and audit in the approved API/Engine workflow. Product/capability registration is not authorization, entitlement or proof of model availability.
 
-All five capabilities remain `CORE_CONTRACT_ONLY`; live provider calls are disabled, live connections verified: 0, API calls performed by Core: 0. These are control-plane facts only, not production connectivity claims.
+All existing capabilities remain `CORE_CONTRACT_ONLY`; live provider calls are disabled. Product managers added in this change are inventory facades only and do not call Cohere.
