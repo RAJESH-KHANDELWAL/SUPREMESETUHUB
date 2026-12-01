@@ -1,5 +1,6 @@
 """Canonical manager for the global Agriculture/Food/Natural Resources CORE."""
 from .catalog import get_catalog
+from .domain_package_catalog import list_domain_packages, get_domain_package
 from .module_service import AgricultureDomainService
 from .official_domain_catalog import get_official_inventory, list_fao_thematic_areas, list_faostat_domains
 from .institution_standards_catalog import list_institutions, list_standards, get_institution, get_register_summary
@@ -25,6 +26,8 @@ class AgricultureFoodNaturalResourcesHumanAnimalCoreManager:
     def official_inventory(self): return {**get_official_inventory(), **get_register_summary()}
     def dependency_map(self): return self._orchestrator.dependency_map()
     def catalog(self): return get_catalog()
+    def list_domain_packages(self): return list_domain_packages()
+    def get_domain_package(self, domain_id): return get_domain_package(domain_id)
 
 def get_manager(): return AgricultureFoodNaturalResourcesHumanAnimalCoreManager()
 __all__ = ["AgricultureFoodNaturalResourcesHumanAnimalCoreManager", "get_manager"]
