@@ -5,9 +5,34 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  pull-requests: read
 jobs:
+  changes:
+    name: Detect Mistral and Bada Business changes
+    runs-on: ubuntu-latest
+    outputs:
+      core: ${{ steps.filter.outputs.core }}
+    steps:
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          filters: |
+            core:
+              - '.github/workflows/targeted-mistral-bada-business-core-tests.yml'
+              - 'backend/core/global_ecosystem/global_core_ecosystem/mistral_core_ecosystem/**'
+              - 'backend/test/test_mistral_core.py'
+              - 'backend/core/global_ecosystem/global_core_ecosystem/global_ai_core_ecosystem/**'
+              - 'backend/core/global_ecosystem/global_core_ecosystem/bada_business_core_ecosystem/**'
+              - 'backend/core/global_ecosystem/global_core_ecosystem/global_bada_business_core_ecosystem/**'
+              - 'backend/test/test_global_bada_business_full_world_catalog.py'
+              - 'backend/test/test_global_bada_business_world_map.py'
+              - 'backend/test/test_bada_business_ecosystem_resources.py'
+              - 'backend/api/global_ecosystem/global_api_ecosystem/bada_business_api_ecosystem/**'
+              - 'backend/test/test_bada_business_product_ecosystem_managers.py'
   targeted-core-tests:
     name: Folder-wise Mistral and Bada Business CORE tests
+    needs: changes
+    if: github.event_name == 'workflow_dispatch' || needs.changes.outputs.core == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
