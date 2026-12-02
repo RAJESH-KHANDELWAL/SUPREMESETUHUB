@@ -19,7 +19,6 @@ def inspect_category_packages() -> dict:
         "__init__.py",
         "manager.py",
         "manager.php",
-        "service.py",
         "auth/__init__.py",
         "endpoints/__init__.py",
         "event/__init__.py",
