@@ -101,8 +101,8 @@ class GlobalAICoreManagerTests(unittest.TestCase):
             all_rows["source_numbered_entries"],
         )
 
-    def test_domain_definitions_remain_nineteen(self):
-        self.assertEqual(len(AI_DOMAIN_DEFINITIONS), 19)
+    def test_domain_definitions_cover_full_taxonomy(self):
+        self.assertEqual(len(AI_DOMAIN_DEFINITIONS), 40)
 
 
     def test_official_source_registry_has_unique_provider_ids_and_https_sources(self):
