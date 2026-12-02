@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repositoryRoot = dirname(__DIR__, 5);
+$repositoryRoot = dirname(__DIR__, 4);
 $ecosystems = [
     'API' => [
         'root' => $repositoryRoot . '/backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem',
