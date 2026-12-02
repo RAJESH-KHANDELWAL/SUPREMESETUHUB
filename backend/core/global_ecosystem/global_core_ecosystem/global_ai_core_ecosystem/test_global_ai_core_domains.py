@@ -104,6 +104,19 @@ class GlobalAICoreManagerTests(unittest.TestCase):
     def test_domain_definitions_cover_full_taxonomy(self):
         self.assertEqual(len(AI_DOMAIN_DEFINITIONS), 40)
 
+    def test_official_capability_taxonomy_has_distinct_registers_and_frameworks(self):
+        source = Path(__file__).with_name("official_ai_capability_taxonomy.json")
+        taxonomy = json.loads(source.read_text(encoding="utf-8"))
+        self.assertEqual(taxonomy["repository_operational_domain_count"], 40)
+        self.assertEqual(len(taxonomy["uk_capability_groups"]), 11)
+        self.assertEqual(len(taxonomy["internal_master_registers"]), 12)
+        self.assertEqual(len({x["id"] for x in taxonomy["internal_master_registers"]}), 12)
+        self.assertIn("OECD_AI_SYSTEM_CLASSIFICATION", {x["framework_id"] for x in taxonomy["external_frameworks"]})
+        self.assertIn("NIST_AI_RMF_1_0", {x["framework_id"] for x in taxonomy["external_frameworks"]})
+        self.assertEqual(taxonomy["official_source_record_count"], len(json.loads(
+            Path(__file__).with_name("official_ai_source_registry.json").read_text(encoding="utf-8")
+        )["source_records"]))
+
 
     def test_official_source_registry_has_unique_provider_ids_and_https_sources(self):
         source = Path(__file__).with_name("official_ai_source_registry.json")
