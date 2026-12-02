@@ -47,6 +47,7 @@ jobs:
           php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_global_affiliate_marketing_core_ecosystem.php
           php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_global_domain_core_ecosystem.php
           php backend/test/global_test_ecosystem/global_php_ecosystem/global_entity_relationships_isic_rev4_test.php
+          php backend/test/global_test_ecosystem/global_php_ecosystem/global_entity_relationships_official_inventory_test.php
 
   python-quality:
     name: Python syntax checks
