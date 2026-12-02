@@ -1,1 +1,4 @@
-"""Canonical models package for CORE category components."""
+"""Canonical models package."""
+from .manager import ModelsManager, get_manager
+
+__all__ = ["ModelsManager", "get_manager"]

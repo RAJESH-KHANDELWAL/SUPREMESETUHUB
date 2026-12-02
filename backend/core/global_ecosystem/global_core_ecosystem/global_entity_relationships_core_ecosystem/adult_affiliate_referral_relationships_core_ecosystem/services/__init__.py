@@ -1,1 +1,4 @@
-"""Canonical services package for CORE category components."""
+"""Canonical services package."""
+from .manager import ServicesManager, get_manager
+
+__all__ = ["ServicesManager", "get_manager"]

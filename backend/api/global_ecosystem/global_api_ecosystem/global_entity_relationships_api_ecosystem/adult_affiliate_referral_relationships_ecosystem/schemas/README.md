@@ -1,0 +1,5 @@
+# API adult_affiliate_referral_relationships_ecosystem — schemas
+
+Canonical plural package for the schemas component. The legacy singular package `schema/` is retained for compatibility.
+
+This package currently provides a structural compatibility facade only. It does not enable persistence, write operations, external integrations, or real-world relationship verification. Domain semantics and governance remain subject to the shared CORE contracts.

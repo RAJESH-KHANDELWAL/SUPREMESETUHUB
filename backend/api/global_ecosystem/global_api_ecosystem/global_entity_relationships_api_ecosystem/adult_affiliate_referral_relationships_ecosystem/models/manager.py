@@ -1,4 +1,4 @@
-"""Canonical models package compatibility facade for the API category."""
+"""Canonical models facade for API adult_affiliate_referral_relationships_ecosystem entity relationships."""
 from __future__ import annotations
 
 import importlib.util
@@ -8,33 +8,40 @@ from types import ModuleType
 from typing import Any
 
 COMPONENT = "models"
+ECOSYSTEM_TYPE = "API"
+CATEGORY_DIRECTORY = "adult_affiliate_referral_relationships_ecosystem"
 LEGACY_MODULE = "model"
 
 
 class ModelsManager:
+    """Read-only component facade; domain behavior remains in shared contracts."""
+
     def status(self) -> dict[str, Any]:
         return {
             "success": True,
+            "ecosystem_type": ECOSYSTEM_TYPE,
+            "category": CATEGORY_DIRECTORY,
             "component": COMPONENT,
-            "ecosystem_type": "API",
             "compatibility_module": LEGACY_MODULE,
+            "implementation_status": "STRUCTURAL_COMPATIBILITY_FACADE",
+            "persistence_enabled": False,
+            "live_integration_verified": False,
         }
 
     def load_compatibility_module(self) -> ModuleType:
-        legacy_dir = Path(__file__).resolve().parent.parent / LEGACY_MODULE
+        category_root = Path(__file__).resolve().parent.parent
+        legacy_dir = category_root / LEGACY_MODULE
         init_file = legacy_dir / "__init__.py"
         if not init_file.is_file():
             raise FileNotFoundError(f"Legacy package initializer not found: {init_file}")
 
-        module_name = f"_global_entity_relationships_api_{legacy_dir.parent.name}_model"
+        module_name = f"_ger_{ECOSYSTEM_TYPE.lower()}_{CATEGORY_DIRECTORY}_{LEGACY_MODULE}"
         existing = sys.modules.get(module_name)
         if existing is not None:
             return existing
 
         spec = importlib.util.spec_from_file_location(
-            module_name,
-            init_file,
-            submodule_search_locations=[str(legacy_dir)],
+            module_name, init_file, submodule_search_locations=[str(legacy_dir)]
         )
         if spec is None or spec.loader is None:
             raise ImportError(f"Unable to load legacy package: {legacy_dir}")
@@ -51,3 +58,6 @@ class ModelsManager:
 
 def get_manager() -> ModelsManager:
     return ModelsManager()
+
+
+__all__ = ["ModelsManager", "get_manager"]
