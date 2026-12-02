@@ -13,6 +13,7 @@ from backend.global_ecosystem.global_ai_ecosystem.scope import (
     get_scope_catalog, list_domain_ids,
 )
 from backend.global_ecosystem.global_ai_ecosystem.governance import evaluate_use_context
+from backend.core.global_ecosystem.global_core_ecosystem.global_ai_core_ecosystem.domain_catalog import list_ai_domain_inventory
 
 
 class AIRegistryAPIService:
@@ -87,7 +88,13 @@ class AIRegistryAPIService:
         }
 
     def list_domains(self):
-        return get_scope_catalog()
+        core_domains = list_ai_domain_inventory()
+        return {
+            "domain_count": len(core_domains),
+            "domains": core_domains,
+            "runtime_scope_domain_ids": list_domain_ids(),
+            "runtime_scope_catalog": get_scope_catalog(),
+        }
 
     def policy_precheck(self, payload):
         return evaluate_use_context(**payload)
