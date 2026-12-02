@@ -1,38 +1,22 @@
-# Global Entity Relationships CORE — Architecture Foundation
+# GLOBAL ENTITY RELATIONSHIPS CORE — Architecture Foundation
 
-This is the cross-domain architecture layer. It complements, and does not replace, the existing 36 category packages and 36 domain packages.
+The CORE master specification is `MASTER_ARCHITECTURE.md`; the machine-readable responsibility map is `architecture_manifest.json`.
+
+## Canonical taxonomy source of truth
+- Entity classes: `taxonomy/entity_classes/catalog.json` — 279 project-defined draft classes.
+- Relationship predicates: `taxonomy/relationship_predicates/catalog.json` — 177 project-defined draft predicates.
+- Domain families: `taxonomy/domain_families/catalog.json` — 32 project-defined domain families.
+- Classification crosswalks: `taxonomy/classification_mappings/catalog.json`.
+- Official authorities and data sources: `sources/official_authorities/catalog.json` — 23 curated records, not exhaustive.
+- Jurisdiction coverage: `jurisdiction/registry_coverage/catalog.json`.
+
+These counts describe the current repository snapshot, not the full universe of entities or relationships and not official universal classifications. Project terms remain draft until reviewed. All relationship assertions default to `UNVERIFIED`.
+
+## Compatibility managers
+`architecture/entity_model/` and `architecture/relationship_model/` are compatibility facades over the canonical taxonomy JSON files. They must not maintain independent hard-coded copies. Python and PHP managers read the same source-of-truth catalogs.
 
 ## Architecture layers
+The 20 declared CORE layers separate ontology, identity, graph semantics, provenance/evidence, governance, jurisdiction, lifecycle, validation/conformance, data quality, interoperability, versioning, authority registry, discovery, audit and operations.
 
-1. **Entity model** (`entity_model/`) — Canonical entity identity, types, identifiers, names, status, jurisdiction and source attribution.
-2. **Relationship model** (`relationship_model/`) — Directed/symmetric predicates, inverse, cardinality, temporal scope, qualifiers and evidence.
-3. **Governance and controls** (`governance/`) — Consent, lawful basis, access control, retention, audit, correction, dispute and redaction.
-4. **Standards interoperability** (`standards/`) — Standards registry, mapping status, versions, source URLs and conformance boundaries.
-5. **Jurisdiction and legal scope** (`jurisdiction/`) — Global, national, state/province and local scope; applicability and effective dates.
-6. **Validation and quality** (`validation/`) — Identity resolution, duplicate detection, graph integrity, evidence sufficiency and temporal checks.
-
-## Canonical entity model
-
-The initial reference inventory defines 89 entity classes. It covers people, organizations, legal entities, public bodies, family/social groupings, assets, contracts, finance, education, health, employment, property, commerce, technology, provenance, events and governance.
-
-## Canonical relationship vocabulary
-
-The initial reference inventory defines 120 predicates. Each predicate is described by directionality, symmetry, domain family and inverse predicate. The list is an extensible project vocabulary, not a claim of official global completeness.
-
-## Assertion contract
-
-Every real-world relationship assertion must carry: stable relationship ID; source and target entity IDs; predicate; valid-time interval; jurisdiction; assertion source; evidence references; verification state; confidence/quality metadata; created/updated timestamps; and correction/supersession history. A taxonomy definition is not itself proof that a relationship exists.
-
-## Safety and correctness
-
-- Do not infer sensitive personal relationships or expose private data.
-- Keep unverified assertions explicitly UNVERIFIED.
-- Do not label a relationship VERIFIED without traceable evidence and an accountable verification process.
-- Model direct and ultimate ownership separately; do not equate ownership, control, management and beneficial ownership.
-- Keep legal applicability jurisdiction-specific and time-bounded.
-- Distinguish official standards, community vocabularies, project-defined terms and local extensions.
-- API and CORE metadata managers are read-only until persistence, authentication, authorization, consent and audit controls are implemented and tested.
-
-## Ecosystem role
-
-CORE foundation metadata only. No production endpoint, live registry integration, persistent graph database, identity proofing or legal verification is claimed by these files.
+## Runtime boundary
+Architecture and taxonomy managers are read-only metadata interfaces. They do not enable persistence, write APIs, provider integrations, automatic identity merging, legal verification or production deployment.

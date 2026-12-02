@@ -1,0 +1,22 @@
+{
+  "catalog_id": "GER_API_EVENTS_WEBHOOKS",
+  "version": "1.0.0",
+  "status": "CONTRACT_DESIGN_ONLY",
+  "event_types": [
+    "entity.created",
+    "entity.updated",
+    "relationship.proposed",
+    "relationship.reviewed",
+    "relationship.disputed",
+    "relationship.expired",
+    "source.record_changed"
+  ],
+  "delivery_controls": [
+    "signed_payload",
+    "idempotency_key",
+    "retry_with_backoff",
+    "replay_protection",
+    "delivery_audit"
+  ],
+  "enabled": false
+}

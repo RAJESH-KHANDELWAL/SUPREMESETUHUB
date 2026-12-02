@@ -1,0 +1,24 @@
+{
+  "catalog_id": "GER_API_OBSERVABILITY_AUDIT",
+  "version": "1.0.0",
+  "status": "OPERATIONS_DESIGN_ONLY",
+  "telemetry": [
+    "structured_logs",
+    "metrics",
+    "distributed_traces",
+    "health_checks",
+    "provider_latency",
+    "error_rates"
+  ],
+  "audit_fields": [
+    "actor",
+    "action",
+    "resource",
+    "purpose",
+    "jurisdiction",
+    "timestamp",
+    "outcome",
+    "source_refs"
+  ],
+  "redaction_required": true
+}

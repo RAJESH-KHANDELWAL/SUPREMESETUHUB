@@ -1,0 +1,128 @@
+{
+  "catalog_id": "GER_OFFICIAL_CLASSIFICATION_CROSSWALKS",
+  "version": "1.0.0",
+  "status": "REFERENCE_MAPPINGS_NOT_FULLY_MAPPED",
+  "description": "Explicit mapping records between project taxonomy domains and external standards/authorities. Mapping references are not claims of conformance or factual verification.",
+  "records": [
+    {
+      "id": "legal_entity_identifier_lei",
+      "domain": "legal_entity_identity",
+      "classification_or_standard": "ISO 17442-1:2020 LEI",
+      "authority_id": "iso_17442",
+      "source_id": "gleif",
+      "mapping_purpose": "Map legal-entity identity records to LEI identifiers where eligible and issued.",
+      "mapping_status": "REFERENCE_MAPPING_REVIEW_REQUIRED",
+      "limitations": "LEI is not issued to every entity; do not invent LEIs or assume every legal entity has one."
+    },
+    {
+      "id": "legal_form_codes",
+      "domain": "legal_entity_type",
+      "classification_or_standard": "ISO 20275:2017 Entity Legal Forms",
+      "authority_id": "iso_20275",
+      "source_id": "india_mca_cdm",
+      "mapping_purpose": "Represent legal-form codes within their issuing jurisdiction.",
+      "mapping_status": "REFERENCE_MAPPING_REVIEW_REQUIRED",
+      "limitations": "The standard does not itself align every jurisdiction's legal forms; country-specific legal interpretation remains required."
+    },
+    {
+      "id": "economic_activity_isic_rev5",
+      "domain": "economic_activity",
+      "classification_or_standard": "UNSD ISIC Revision 5",
+      "authority_id": "unsd_isic_rev5",
+      "source_id": "unsd_isic_rev5",
+      "mapping_purpose": "Map organization/business activity to international activity classes.",
+      "mapping_status": "STRUCTURE_REFERENCE_AVAILABLE",
+      "limitations": "ISIC classifies productive activities, not entity identity or relationship predicates; final publication status must be tracked."
+    },
+    {
+      "id": "economic_activity_nic_2025",
+      "domain": "economic_activity",
+      "classification_or_standard": "India NIC 2025",
+      "authority_id": "india_mospi_nic2025",
+      "source_id": "india_mospi_nic2025",
+      "mapping_purpose": "Map India-specific business activity codes and maintain concordance with ISIC Rev.5.",
+      "mapping_status": "OFFICIAL_NATIONAL_CLASSIFICATION_REFERENCE",
+      "limitations": "India jurisdiction only; use NIC-2025 version and its published code structure."
+    },
+    {
+      "id": "beneficial_ownership_bods",
+      "domain": "beneficial_ownership",
+      "classification_or_standard": "Open Ownership BODS",
+      "authority_id": "openownership_bods",
+      "source_id": "openownership_bods",
+      "mapping_purpose": "Map beneficial ownership and control statements into structured assertion records.",
+      "mapping_status": "DATA_STANDARD_REFERENCE_ONLY",
+      "limitations": "Not a register or provider API; check specification lifecycle and version before adoption."
+    },
+    {
+      "id": "graph_representation_rdf",
+      "domain": "graph_representation",
+      "classification_or_standard": "W3C RDF 1.1",
+      "authority_id": "w3c_rdf",
+      "source_id": "w3c_rdf",
+      "mapping_purpose": "Represent graph assertions as subject-predicate-object statements.",
+      "mapping_status": "NORMATIVE_TECHNICAL_REFERENCE",
+      "limitations": "Graph syntax and data model do not validate real-world truth."
+    },
+    {
+      "id": "ontology_semantics_owl",
+      "domain": "ontology",
+      "classification_or_standard": "W3C OWL 2",
+      "authority_id": "w3c_owl2",
+      "source_id": "w3c_owl2",
+      "mapping_purpose": "Define formal classes, properties, axioms and ontology semantics.",
+      "mapping_status": "NORMATIVE_TECHNICAL_REFERENCE",
+      "limitations": "Ontology axioms must be reviewed; do not infer facts beyond the asserted model."
+    },
+    {
+      "id": "controlled_vocabulary_skos",
+      "domain": "taxonomy_vocabulary",
+      "classification_or_standard": "W3C SKOS",
+      "authority_id": "w3c_skos",
+      "source_id": "w3c_skos",
+      "mapping_purpose": "Publish controlled vocabularies, concept schemes, labels and mappings.",
+      "mapping_status": "NORMATIVE_TECHNICAL_REFERENCE",
+      "limitations": "SKOS organizes concepts; it is not a universal classification list."
+    },
+    {
+      "id": "graph_validation_shacl",
+      "domain": "graph_validation",
+      "classification_or_standard": "W3C SHACL",
+      "authority_id": "w3c_shacl",
+      "source_id": "w3c_shacl",
+      "mapping_purpose": "Validate RDF graph structures and constraints.",
+      "mapping_status": "NORMATIVE_TECHNICAL_REFERENCE",
+      "limitations": "Conformance to shapes does not establish factual correctness."
+    },
+    {
+      "id": "linked_data_jsonld",
+      "domain": "data_interchange",
+      "classification_or_standard": "W3C JSON-LD 1.1",
+      "authority_id": "w3c_jsonld",
+      "source_id": "w3c_jsonld",
+      "mapping_purpose": "Serialize and exchange linked data using JSON.",
+      "mapping_status": "NORMATIVE_TECHNICAL_REFERENCE",
+      "limitations": "Serialization format; it does not supply domain semantics by itself."
+    },
+    {
+      "id": "provenance_provo",
+      "domain": "provenance",
+      "classification_or_standard": "W3C PROV-O",
+      "authority_id": "w3c_provo",
+      "source_id": "w3c_provo",
+      "mapping_purpose": "Represent data provenance, activities, agents and derivation.",
+      "mapping_status": "NORMATIVE_TECHNICAL_REFERENCE",
+      "limitations": "Provenance representation is not independent evidence review."
+    },
+    {
+      "id": "india_company_master",
+      "domain": "india_legal_entity_identity",
+      "classification_or_standard": "MCA Company/LLP Master Data and OGD Company Master Data",
+      "authority_id": "india_mca_cdm",
+      "source_id": "india_ogd_company_master",
+      "mapping_purpose": "Map Indian company and LLP identity records to CIN/LLPIN and MCA fields.",
+      "mapping_status": "OFFICIAL_DATASET_REFERENCE",
+      "limitations": "OGD dataset API is a periodic dataset interface, not a live MCA21 relationship API."
+    }
+  ]
+}

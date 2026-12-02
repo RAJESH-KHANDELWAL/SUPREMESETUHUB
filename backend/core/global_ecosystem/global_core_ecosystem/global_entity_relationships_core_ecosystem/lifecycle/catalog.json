@@ -1,0 +1,24 @@
+{
+  "catalog_id": "GER_CORE_LIFECYCLE",
+  "version": "1.0.0",
+  "status": "CONTRACT_FOUNDATION",
+  "assertion_states": [
+    "PROPOSED",
+    "PENDING_REVIEW",
+    "ACCEPTED",
+    "DISPUTED",
+    "REJECTED",
+    "EXPIRED",
+    "SUPERSEDED"
+  ],
+  "time_dimensions": [
+    "valid_time",
+    "transaction_time"
+  ],
+  "rules": [
+    "preserve_history",
+    "explicit_supersession",
+    "no_silent_overwrite",
+    "expiry_requires_effective_time"
+  ]
+}

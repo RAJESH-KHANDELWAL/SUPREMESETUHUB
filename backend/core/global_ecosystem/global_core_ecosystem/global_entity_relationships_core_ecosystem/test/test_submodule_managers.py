@@ -1,25 +1,22 @@
-"""Tests ensuring all 36 category subfolders contain and expose usable contracts."""
+"""Tests ensuring inventory-defined CORE category packages expose usable contracts."""
 from pathlib import Path
 import importlib.util
+import json
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-# Select real category modules by their contract files; this excludes data/tests,
-# generated __pycache__, and any unrelated directory automatically.
-MODULE_DIRS = sorted(
-    folder for folder in ROOT.iterdir()
-    if folder.is_dir()
-    and folder.name not in {"data", "test"}
-    and (folder / "manager.py").is_file()
-    and (folder / "manager.php").is_file()
-    and (folder / "__init__.py").is_file()
-    and (folder / "README.md").is_file()
+INVENTORY = json.loads(
+    (ROOT / "category_inventory.json").read_text(encoding="utf-8")
 )
+MODULE_DIRS = [
+    ROOT / item["directory"]
+    for item in INVENTORY["categories"]
+]
 
 
 class SubmoduleContractTests(unittest.TestCase):
     def test_all_category_folders_have_manager_php_init_readme(self):
-        self.assertEqual(len(MODULE_DIRS), 36)
+        self.assertEqual(len(MODULE_DIRS), INVENTORY["category_count"])
         for folder in MODULE_DIRS:
             with self.subTest(folder=folder.name):
                 for name in ("manager.py", "manager.php", "__init__.py", "README.md"):

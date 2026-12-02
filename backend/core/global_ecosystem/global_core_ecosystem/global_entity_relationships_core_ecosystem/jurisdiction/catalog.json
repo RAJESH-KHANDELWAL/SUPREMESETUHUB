@@ -1,0 +1,22 @@
+{
+  "catalog_id": "GER_CORE_JURISDICTION",
+  "version": "1.0.0",
+  "status": "REFERENCE_FOUNDATION",
+  "references": [
+    "registry_coverage/catalog.json"
+  ],
+  "fields": [
+    "jurisdiction_id",
+    "country_code",
+    "subdivision_code",
+    "legal_system",
+    "effective_from",
+    "effective_to",
+    "source_authority"
+  ],
+  "rules": [
+    "legal_form_is_jurisdiction_dependent",
+    "register_coverage_is_not_global_completeness",
+    "absence_from_register_is_not_proof_of_nonexistence"
+  ]
+}

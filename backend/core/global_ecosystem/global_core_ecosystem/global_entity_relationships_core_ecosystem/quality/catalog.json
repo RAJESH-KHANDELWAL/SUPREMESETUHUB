@@ -1,0 +1,98 @@
+{
+  "catalog_id": "GER_CORE_TAXONOMY_QUALITY_AUDIT",
+  "version": "1.0.0",
+  "snapshot_date": "2026-12-02",
+  "status": "DRAFT_WITH_OPEN_REVIEW_ITEMS",
+  "scope": "Static quality audit of the current project taxonomy and source-reference catalogs. Counts are repository snapshot metrics, not a claim of universal coverage or official classification.",
+  "metrics": {
+    "domain_family_count": 32,
+    "entity_class_count": 279,
+    "entity_class_ids_unique": true,
+    "entity_definitions_using_generic_template": 279,
+    "entity_classes_with_official_mapping": 0,
+    "relationship_predicate_count": 177,
+    "relationship_predicate_ids_unique": true,
+    "directed_predicate_count": 168,
+    "symmetric_predicate_count": 9,
+    "predicates_with_reciprocal_inverse": 176,
+    "predicates_with_unresolved_inverse": 1,
+    "unresolved_inverse_predicate_ids": [
+      "has_parent"
+    ],
+    "predicates_with_domain_range_not_reviewed": 177,
+    "predicates_requiring_qualifiers_without_schema": 20,
+    "predicates_defaulting_to_unverified": 177,
+    "official_source_records": 28,
+    "technical_standards_references": 14,
+    "documented_api_or_dataset_interfaces": 10,
+    "classification_crosswalks": 12,
+    "identifier_namespaces": 9,
+    "jurisdiction_registry_coverage_records": 11
+  },
+  "integrity_checks": {
+    "entity_ids_unique": true,
+    "predicate_ids_unique": true,
+    "all_declared_inverse_targets_exist": true,
+    "all_declared_inverse_links_reciprocal": true,
+    "unresolved_inverse_is_explicitly_flagged": true,
+    "source_crosswalk_references_resolve": true,
+    "python_php_managers_share_canonical_json_catalogs": true
+  },
+  "findings": [
+    {
+      "id": "entity_definitions_need_semantic_authoring",
+      "severity": "HIGH",
+      "status": "OPEN_REVIEW",
+      "affected_count": 279,
+      "detail": "All current proposed entity definitions follow a generated template. They are useful draft placeholders, not sufficiently differentiated normative definitions.",
+      "required_action": "Author and review class-specific definitions, scope, identity criteria, exclusions, parent classes, disjointness and jurisdictional notes."
+    },
+    {
+      "id": "entity_official_mappings_not_reviewed",
+      "severity": "HIGH",
+      "status": "OPEN_REVIEW",
+      "affected_count": 279,
+      "detail": "Current project entity classes are not mapped to official classifications.",
+      "required_action": "Add source-backed mappings only where a genuine official class exists; preserve NOT_MAPPED where no equivalent exists."
+    },
+    {
+      "id": "predicate_domain_range_not_reviewed",
+      "severity": "HIGH",
+      "status": "OPEN_REVIEW",
+      "affected_count": 177,
+      "detail": "Domain and range constraints are not yet reviewed for the predicate catalog.",
+      "required_action": "Define allowed subject/object classes, cardinality, role constraints and jurisdiction-specific variants."
+    },
+    {
+      "id": "qualifier_schemas_missing",
+      "severity": "HIGH",
+      "status": "OPEN_REVIEW",
+      "affected_count": 20,
+      "detail": "Twenty predicates require qualifiers but do not yet reference a qualifier schema.",
+      "required_action": "Create versioned qualifier schemas and validation examples before enabling writes."
+    },
+    {
+      "id": "inverse_mapping_unresolved",
+      "severity": "MEDIUM",
+      "status": "OPEN_REVIEW",
+      "affected_count": 1,
+      "detail": "The has_parent predicate has no canonical inverse mapping and is explicitly flagged for semantic review.",
+      "required_action": "Resolve the semantic relationship or formally document why no inverse is declared; do not guess or silently infer an inverse."
+    }
+  ],
+  "implementation_boundaries": {
+    "production_ready": false,
+    "persistence_enabled": false,
+    "write_api_enabled": false,
+    "live_provider_integrations_enabled": false,
+    "automatic_identity_merging_enabled": false,
+    "real_world_relationship_verification_enabled": false
+  },
+  "next_acceptance_gates": [
+    "Complete expert review of entity class definitions and class hierarchy.",
+    "Review domain/range and inverse semantics for all relationship predicates.",
+    "Add qualifier schemas for all predicates that require qualifiers.",
+    "Validate official mappings against first-party source documentation and applicable jurisdiction/version.",
+    "Run Python and PHP contract suites and full repository CI after every catalog change."
+  ]
+}

@@ -5,6 +5,7 @@ on:
       - "backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem/**"
       - "backend/core/global_ecosystem/global_core_ecosystem/manager.py"
       - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
+      - "backend/test/test_global_entity_relationships_master_architecture.py"
       - ".github/workflows/global-entity-relationships-core-tests.yml"
   pull_request:
     paths:
@@ -32,7 +33,11 @@ jobs:
         run: python -m unittest backend.core.global_ecosystem.global_core_ecosystem.global_entity_relationships_core_ecosystem.test.test_submodule_managers -v
       - name: Run named CORE ecosystem Python tests
         run: python -m pytest -q backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem/test/test_global_entity_relationships_core_ecosystem.py
+      - name: Run master architecture catalog and reference integrity tests
+        run: python -m pytest -q backend/test/test_global_entity_relationships_master_architecture.py
       - name: Run named CORE ecosystem PHP test
         run: php backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem/test/test_global_entity_relationships_core_ecosystem.php
+      - name: Run canonical taxonomy PHP manager parity and inverse-integrity tests
+        run: php backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem/test/test_global_entity_relationships_taxonomy_managers.php
       - name: PHP syntax check for child manager facades
         run: find backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem -name manager.php -print0 | xargs -0 -n1 php -l

@@ -1,0 +1,328 @@
+{
+  "catalog_id": "GER_DOMAIN_FAMILIES",
+  "version": "1.0.0",
+  "status": "PROJECT_TAXONOMY_FOUNDATION",
+  "description": "Extensible project domain-family index. It is not represented as a universal official classification.",
+  "families": [
+    {
+      "id": "human_person",
+      "label": "human person",
+      "description": "Human and person entities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 20,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "household_family",
+      "label": "household family",
+      "description": "Households, families and kinship groups",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "community_society",
+      "label": "community society",
+      "description": "Communities, associations and social groups",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 7,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "business_enterprise",
+      "label": "business enterprise",
+      "description": "Businesses, sole proprietors and enterprises",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 10,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "legal_entity",
+      "label": "legal entity",
+      "description": "Companies, partnerships, trusts and other legal persons",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 12,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "corporate_group",
+      "label": "corporate group",
+      "description": "Parent groups, subsidiaries and controlled groups",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 7,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "government_public_body",
+      "label": "government public body",
+      "description": "Governments, ministries, regulators and public bodies",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 11,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "intergovernmental_organization",
+      "label": "intergovernmental organization",
+      "description": "Treaty-based and international organizations",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 4,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "nonprofit_civil_society",
+      "label": "nonprofit civil society",
+      "description": "Charities, foundations, NGOs and associations",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 7,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "education_research",
+      "label": "education research",
+      "description": "Schools, universities, laboratories and research bodies",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "healthcare_wellness",
+      "label": "healthcare wellness",
+      "description": "Healthcare providers and health organizations",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "finance_insurance",
+      "label": "finance insurance",
+      "description": "Banks, funds, insurers and financial institutions",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 11,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "employment_profession",
+      "label": "employment profession",
+      "description": "Employers, workers, professionals and occupations",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "product_goods",
+      "label": "product goods",
+      "description": "Physical goods, digital goods and product lines",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "service_offering",
+      "label": "service offering",
+      "description": "Services, service plans and professional offerings",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 7,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "asset_property",
+      "label": "asset property",
+      "description": "Assets, real estate, infrastructure and equipment",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 9,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "intellectual_property",
+      "label": "intellectual property",
+      "description": "Patents, trademarks, copyrights, designs and licences",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "digital_identity",
+      "label": "digital identity",
+      "description": "Accounts, identifiers, credentials and digital identities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "platform_marketplace",
+      "label": "platform marketplace",
+      "description": "Platforms, marketplaces, intermediaries and operators",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "software_api_technology",
+      "label": "software api technology",
+      "description": "Software, APIs, protocols, systems and technology providers",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 10,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "media_content",
+      "label": "media content",
+      "description": "Publications, audiovisual works, creators and content",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 10,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "supply_chain_trade",
+      "label": "supply chain trade",
+      "description": "Suppliers, distributors, logistics and trade participants",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 10,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "transport_mobility",
+      "label": "transport mobility",
+      "description": "Carriers, vehicles, routes and mobility services",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 10,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "energy_environment",
+      "label": "energy environment",
+      "description": "Energy assets, utilities, environmental resources and operators",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "agriculture_food",
+      "label": "agriculture food",
+      "description": "Farms, producers, food products and agricultural bodies",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 7,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "geography_location",
+      "label": "geography location",
+      "description": "Countries, territories, regions, addresses and sites",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 9,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "legal_case_proceeding",
+      "label": "legal case proceeding",
+      "description": "Courts, cases, proceedings, orders and legal instruments",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "event_activity",
+      "label": "event activity",
+      "description": "Events, projects, campaigns and activities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 7,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "culture_sport_tourism",
+      "label": "culture sport tourism",
+      "description": "Cultural bodies, sports organizations, teams and tourism entities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 9,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "animal_biodiversity",
+      "label": "animal biodiversity",
+      "description": "Animals, species, habitats and conservation entities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 7,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "standards_classification",
+      "label": "standards classification",
+      "description": "Standards, vocabularies, classifications and schemas",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 7,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    },
+    {
+      "id": "data_information",
+      "label": "data information",
+      "description": "Datasets, records, documents and information assets",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false,
+      "entity_class_count": 8,
+      "official_classification_mapping": "SEPARATE_VERSIONED_CROSSWALK_REQUIRED",
+      "review_status": "PROJECT_DOMAIN_PARTITION"
+    }
+  ]
+}

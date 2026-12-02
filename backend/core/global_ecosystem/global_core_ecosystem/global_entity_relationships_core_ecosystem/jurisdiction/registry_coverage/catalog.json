@@ -1,0 +1,129 @@
+{
+  "catalog_id": "GER_JURISDICTIONAL_REGISTRY_COVERAGE",
+  "version": "1.0.0",
+  "status": "CURATED_NON_EXHAUSTIVE",
+  "records": [
+    {
+      "id": "global_lei",
+      "jurisdiction": "Global",
+      "authority": "GLEIF / LEI system",
+      "source_id": "gleif",
+      "coverage_scope": "International identifier and reported parent/child data",
+      "coverage_status": "LIMITED_TO_LEI_POPULATION",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "united_kingdom",
+      "jurisdiction": "United Kingdom",
+      "authority": "Companies House",
+      "source_id": "uk_companies_house",
+      "coverage_scope": "Company profiles, officers, PSC and filings",
+      "coverage_status": "NATIONAL_REGISTER_SCOPE",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "united_states",
+      "jurisdiction": "United States",
+      "authority": "SEC EDGAR",
+      "source_id": "us_sec_edgar",
+      "coverage_scope": "Public filer submissions and XBRL; relationship evidence often in filings",
+      "coverage_status": "PUBLIC_FILER_SCOPE",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "india",
+      "jurisdiction": "India",
+      "authority": "MCA/CDM and OGD Company Master Data",
+      "source_id": "india_mca_cdm",
+      "coverage_scope": "Company/LLP master data; NIC activity classification",
+      "coverage_status": "NATIONAL_DATASET_AND_PORTAL_SCOPE",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "singapore",
+      "jurisdiction": "Singapore",
+      "authority": "ACRA",
+      "source_id": "acra_singapore",
+      "coverage_scope": "Entity information, business profiles and position holders",
+      "coverage_status": "NATIONAL_REGISTER_AND_SUBSCRIPTION_SCOPE",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "australia",
+      "jurisdiction": "Australia",
+      "authority": "ASIC",
+      "source_id": "asic_australia",
+      "coverage_scope": "Business name/company register services subject to approved access",
+      "coverage_status": "RESTRICTED_INTERMEDIARY_ACCESS",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "canada_federal",
+      "jurisdiction": "Canada - Federal",
+      "authority": "Corporations Canada",
+      "source_id": "canada_corporations",
+      "coverage_scope": "Federal corporation data and API",
+      "coverage_status": "FEDERAL_ONLY",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "european_union_eea",
+      "jurisdiction": "EU/EEA",
+      "authority": "BRIS / e-Justice",
+      "source_id": "eu_bris",
+      "coverage_scope": "Interconnected national business registers and cross-border register exchange",
+      "coverage_status": "PARTICIPATING_JURISDICTIONS_ONLY",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "multi_jurisdiction",
+      "jurisdiction": "Multiple jurisdictions",
+      "authority": "OpenCorporates",
+      "source_id": "opencorporates",
+      "coverage_scope": "Aggregated official register records with per-source provenance",
+      "coverage_status": "AGGREGATOR_VARIABLE_COVERAGE",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "global_identifiers",
+      "jurisdiction": "Global / provider coverage",
+      "authority": "LSEG PermID",
+      "source_id": "lseg_permid",
+      "coverage_scope": "Entity identifiers and resolution services",
+      "coverage_status": "PROVIDER_DEFINED_COVERAGE",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "id": "global_knowledge_graph",
+      "jurisdiction": "Global / community maintained",
+      "authority": "Wikidata",
+      "source_id": "wikidata",
+      "coverage_scope": "Community-sourced entity statements and identifiers",
+      "coverage_status": "COMMUNITY_COVERAGE_NOT_AUTHORITATIVE",
+      "completeness": "NOT_CLAIMED",
+      "last_source_review": "2026-12-02",
+      "integration_status": "NOT_IMPLEMENTED"
+    }
+  ],
+  "policy": "Coverage describes the source's declared scope only; absence from a register is not proof that an entity or relationship does not exist."
+}

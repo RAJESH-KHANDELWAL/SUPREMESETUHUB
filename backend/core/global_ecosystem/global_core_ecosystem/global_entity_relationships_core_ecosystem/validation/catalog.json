@@ -1,0 +1,20 @@
+{
+  "catalog_id": "GER_CORE_VALIDATION",
+  "version": "1.0.0",
+  "status": "CONFORMANCE_FOUNDATION",
+  "validation_layers": [
+    "structural_schema",
+    "identifier_namespace",
+    "entity_reference",
+    "predicate_semantics",
+    "temporal_consistency",
+    "jurisdiction_policy",
+    "evidence_provenance",
+    "privacy_access_policy"
+  ],
+  "standards": [
+    "JSON Schema",
+    "W3C SHACL"
+  ],
+  "rule": "Conformance is not proof of real-world truth."
+}

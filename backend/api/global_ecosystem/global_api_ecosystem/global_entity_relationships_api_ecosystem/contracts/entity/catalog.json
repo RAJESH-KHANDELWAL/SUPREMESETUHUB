@@ -1,0 +1,22 @@
+{
+  "catalog_id": "GER_API_ENTITY_CONTRACT",
+  "version": "1.0.0",
+  "status": "CONTRACT_DRAFT",
+  "required_fields": [
+    "entity_id",
+    "entity_class_id",
+    "display_name",
+    "identifiers",
+    "jurisdiction",
+    "source_refs",
+    "record_status"
+  ],
+  "optional_fields": [
+    "alternate_names",
+    "valid_time",
+    "attributes",
+    "access_policy"
+  ],
+  "canonical_owner": "CORE",
+  "write_enabled": false
+}

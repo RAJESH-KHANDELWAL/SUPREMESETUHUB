@@ -1,0 +1,24 @@
+{
+  "catalog_id": "GER_API_AUTHORIZATION",
+  "version": "1.0.0",
+  "status": "SECURITY_DESIGN_ONLY",
+  "models": [
+    "RBAC",
+    "ABAC"
+  ],
+  "scopes": [
+    "entity:read",
+    "relationship:read",
+    "evidence:read",
+    "classification:read",
+    "source:read"
+  ],
+  "controls": [
+    "tenant_isolation",
+    "purpose_bound_scope",
+    "least_privilege",
+    "jurisdiction_policy",
+    "sensitive_field_redaction"
+  ],
+  "write_scopes_enabled": false
+}
