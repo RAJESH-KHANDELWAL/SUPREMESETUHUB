@@ -18,7 +18,7 @@ The repository's 36 child category folders remain useful project subject areas; 
 - `jurisdiction/registry_coverage/catalog.json`: declared geographic coverage and limitations of known registry sources.
 
 ## Official standards and source registers
-- `standards/catalog.json`: nine curated technical standards and specification references, linked to the source registry.
+- `standards/catalog.json`: fourteen curated technical standards, policies and API design references, linked to the source registry.
 - `sources/official_authorities/catalog.json`: government registries, international identifier authorities, statistical classification authorities, open-data portals, standards bodies, aggregators and community knowledge graphs.
 - New `standards/catalog.json`: standards and technical specification references.
 - Existing `global_entity_relationships_official_source_inventory.json`: curated initial source snapshot.

@@ -304,6 +304,71 @@
       "integration_status": "NOT_IMPLEMENTED",
       "credentials_status": "NOT_CONFIGURED",
       "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "ietf_rfc3986",
+      "name": "IETF RFC 3986 — URI Generic Syntax",
+      "source_class": "internet_standard",
+      "scope": "Stable URI syntax for issuer-qualified identifiers, evidence URLs and API resource references.",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc3986",
+      "availability": "INTERNET_STANDARD_STD_66",
+      "limitations": "URI syntax standard; does not define entity identity semantics.",
+      "source_review_status": "FIRST_PARTY_DOCUMENTATION_LOCATED",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_APPLICABLE",
+      "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "ietf_rfc9110",
+      "name": "IETF RFC 9110 — HTTP Semantics",
+      "source_class": "internet_standard",
+      "scope": "HTTP methods, status codes, message semantics and protocol behavior for API contracts.",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "availability": "IETF_STANDARDS_TRACK_RFC",
+      "limitations": "Protocol semantics; not an entity or relationship ontology.",
+      "source_review_status": "FIRST_PARTY_DOCUMENTATION_LOCATED",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_APPLICABLE",
+      "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "google_aip_121",
+      "name": "Google AIP-121 — Resource-oriented design",
+      "source_class": "vendor_api_design_guidance",
+      "scope": "API resource modelling, resource hierarchy, relationships, schemas and methods.",
+      "official_url": "https://google.aip.dev/121",
+      "availability": "OFFICIAL_VENDOR_GUIDANCE",
+      "limitations": "Google API design guidance; not an international or universal filesystem standard.",
+      "source_review_status": "FIRST_PARTY_DOCUMENTATION_LOCATED",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_APPLICABLE",
+      "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "google_aip_191",
+      "name": "Google AIP-191 — File and directory structure",
+      "source_class": "vendor_api_design_guidance",
+      "scope": "Consistent API package, file naming and definition layout for Protocol Buffer APIs.",
+      "official_url": "https://google.aip.dev/191",
+      "availability": "OFFICIAL_VENDOR_GUIDANCE",
+      "limitations": "Google API design guidance for APIs using Protocol Buffers; not a universal repository standard.",
+      "source_review_status": "FIRST_PARTY_DOCUMENTATION_LOCATED",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_APPLICABLE",
+      "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "gleif_level_2_policy",
+      "name": "GLEIF / ROC — LEI Level 2 parent relationship reporting",
+      "source_class": "global_lei_system_policy",
+      "scope": "Direct and ultimate accounting consolidating parent relationships in the Global LEI System.",
+      "official_url": "https://www.gleif.org/en/lei-data/access-and-use-lei-data/level-2-data-who-owns-whom",
+      "availability": "GLOBAL_LEI_SYSTEM_POLICY_AND_DATA_STANDARD",
+      "limitations": "Covers defined parent relationships for LEI reference data; not every form of ownership, control, affiliation or family relationship.",
+      "source_review_status": "FIRST_PARTY_DOCUMENTATION_LOCATED",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_CONFIGURED",
+      "live_validation_status": "NOT_RUN"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "catalog_id": "GER_CORE_TECHNICAL_STANDARDS",
   "version": "1.0.0",
   "status": "CURATED_REFERENCE_ONLY_NOT_EXHAUSTIVE",
-  "description": "Normative specifications and data standards relevant to entity identity, ontology, graph representation, vocabularies, validation, linked data, provenance, legal entity identifiers and beneficial-ownership disclosures. Listing a standard does not imply conformance or legal applicability.",
+  "description": "Curated normative specifications, standards, policies and vendor API design guidance relevant to entity identity, ontology, graph representation, vocabularies, validation, linked data, provenance and API architecture. Record type distinguishes standards from vendor guidance and registry policies. Listing does not imply conformance or legal applicability.",
   "standards": [
     {
       "id": "w3c_rdf_11",
@@ -129,6 +129,77 @@
       "adoption_status": "REFERENCE_ONLY",
       "conformance_status": "NOT_IMPLEMENTED",
       "limitations": "Data standard, not a registry or live API; published v0.4 documentation states it is not in active development."
+    },
+    {
+      "id": "ietf_rfc_3986",
+      "name": "Uniform Resource Identifier (URI): Generic Syntax",
+      "source_id": "ietf_rfc3986",
+      "authority": "Internet Engineering Task Force",
+      "record_type": "INTERNET_STANDARD",
+      "version": "STD 66 / RFC 3986",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc3986",
+      "scope": "Generic syntax for URIs and stable resource references.",
+      "relevance": "Identifier namespace URIs, API resource names and evidence/source links.",
+      "adoption_status": "REFERENCE_ONLY",
+      "conformance_status": "NOT_IMPLEMENTED",
+      "limitations": "URI syntax does not define the semantics or truth of an entity identifier."
+    },
+    {
+      "id": "ietf_rfc_9110",
+      "name": "HTTP Semantics",
+      "source_id": "ietf_rfc9110",
+      "authority": "Internet Engineering Task Force",
+      "record_type": "IETF_STANDARDS_TRACK_RFC",
+      "version": "RFC 9110",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "scope": "HTTP method, status code, header and message semantics.",
+      "relevance": "API request/response behavior and transport contracts.",
+      "adoption_status": "REFERENCE_ONLY",
+      "conformance_status": "NOT_IMPLEMENTED",
+      "limitations": "Protocol semantics; not an entity or relationship ontology."
+    },
+    {
+      "id": "google_aip_121",
+      "name": "AIP-121 — Resource-oriented design",
+      "source_id": "google_aip_121",
+      "authority": "Google API Improvement Proposals",
+      "record_type": "VENDOR_API_DESIGN_GUIDANCE",
+      "version": "Current published AIP",
+      "official_url": "https://google.aip.dev/121",
+      "scope": "Resource-oriented API design, resource hierarchy, schemas and methods.",
+      "relevance": "Google-style resource modeling and API design discipline.",
+      "adoption_status": "DESIGN_REFERENCE_ONLY",
+      "conformance_status": "NOT_ASSESSED",
+      "limitations": "Google vendor guidance, not an international standard or universal API requirement."
+    },
+    {
+      "id": "google_aip_191",
+      "name": "AIP-191 — File and directory structure",
+      "source_id": "google_aip_191",
+      "authority": "Google API Improvement Proposals",
+      "record_type": "VENDOR_API_DESIGN_GUIDANCE",
+      "version": "Current published AIP",
+      "official_url": "https://google.aip.dev/191",
+      "scope": "Consistent package, file naming and API definition layout.",
+      "relevance": "Repository/API package structure and naming consistency.",
+      "adoption_status": "DESIGN_REFERENCE_ONLY",
+      "conformance_status": "NOT_ASSESSED",
+      "limitations": "Guidance for Protocol Buffer API repositories; not a universal filesystem standard."
+    },
+    {
+      "id": "gleif_level_2",
+      "name": "LEI Level 2 — Who owns whom",
+      "source_id": "gleif_level_2_policy",
+      "authority": "GLEIF / Regulatory Oversight Committee",
+      "record_type": "GLOBAL_LEI_SYSTEM_POLICY_AND_DATA_STANDARD",
+      "version": "Current published Level 2 reporting policy",
+      "official_url": "https://www.gleif.org/en/lei-data/access-and-use-lei-data/level-2-data-who-owns-whom",
+      "scope": "Direct and ultimate accounting consolidating parent relationship reporting.",
+      "relevance": "Reference model for defined parent-relationship disclosures and relationship evidence.",
+      "adoption_status": "REFERENCE_ONLY",
+      "conformance_status": "NOT_IMPLEMENTED",
+      "limitations": "Not a universal ownership graph; scope is limited to defined LEI Level 2 parent relationships."
     }
-  ]
+  ],
+  "count": 14
 }

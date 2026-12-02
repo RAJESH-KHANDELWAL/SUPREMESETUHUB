@@ -65,7 +65,7 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         self.assertTrue(all(x["live_validation_status"] == "NOT_RUN" for x in catalog["records"]))
         standards = load(CORE / "standards/catalog.json")
         self.assertEqual(standards["status"], "CURATED_REFERENCE_ONLY_NOT_EXHAUSTIVE")
-        self.assertEqual(len(standards["standards"]), 9)
+        self.assertEqual(len(standards["standards"]), 14)
         source_ids = {item["id"] for item in load(CORE / "sources/official_authorities/catalog.json")["records"]}
         self.assertTrue(all(item["source_id"] in source_ids for item in standards["standards"]))
         standards_spec = importlib.util.spec_from_file_location(
@@ -75,7 +75,7 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         standards_spec.loader.exec_module(standards_module)
         standards_manager = standards_module.get_manager()
         self.assertEqual(len(standards_manager.load_catalog()["standards"]), 9)
-        self.assertEqual(standards_manager.status()["standard_count"], 9)
+        self.assertEqual(standards_manager.status()["standard_count"], 14)
         quality = load(CORE / "quality/catalog.json")
         self.assertEqual(quality["status"], "DRAFT_WITH_OPEN_REVIEW_ITEMS")
         self.assertEqual(quality["metrics"]["entity_class_count"], len(load(CORE / "taxonomy/entity_classes/catalog.json")["records"]))

@@ -48,12 +48,12 @@ if ($entityStatus['production_ready'] || $relationshipStatus['production_ready']
 require_once __DIR__ . '/../standards/manager.php';
 $standardsDocument = \GlobalEntityRelationships\Core\Standards\Manager::catalog();
 $standardsStatus = \GlobalEntityRelationships\Core\Standards\Manager::status();
-if (count($standardsDocument['standards'] ?? []) !== 9 || $standardsStatus['standard_count'] !== 9) {
-    throw new RuntimeException('CORE standards catalog must expose all nine curated reference standards.');
+if (count($standardsDocument['standards'] ?? []) !== 14 || $standardsStatus['standard_count'] !== 14) {
+    throw new RuntimeException('CORE standards catalog must expose all fourteen curated standards and design references.');
 }
 require_once __DIR__ . '/../architecture/standards/manager.php';
 $legacyStandards = StandardsManager::catalog();
-if (count($legacyStandards) !== 9 || StandardsManager::status()['standard_reference_count'] !== 9) {
+if (count($legacyStandards) !== 14 || StandardsManager::status()['standard_reference_count'] !== 14) {
     throw new RuntimeException('Legacy CORE standards manager must delegate to the nine-record canonical catalog.');
 }
 require_once __DIR__ . '/../quality/manager.php';
