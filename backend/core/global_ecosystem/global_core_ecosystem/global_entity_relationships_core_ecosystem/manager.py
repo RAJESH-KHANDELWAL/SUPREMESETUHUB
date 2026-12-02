@@ -10,6 +10,7 @@ from typing import Any
 from .catalog import ROOT_ID, ROOT, get_catalog, list_categories, RELATIONSHIP_TYPES
 from .registry import EntityRelationshipRegistry
 from .policy import RelationshipPolicy, RelationshipPolicyError
+from .category_loader import inspect_category_packages
 
 NAME = "GLOBAL ENTITY RELATIONSHIPS CORE ECOSYSTEM"
 MASTER_CATALOG_PATH = "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
@@ -41,6 +42,7 @@ class GlobalEntityRelationshipsCoreManager:
             "category_count": len(list_categories()),
             "registry_record_count": self._registry.count(),
             "relationship_type_count": len(RELATIONSHIP_TYPES),
+            "category_package_inventory": inspect_category_packages(),
             "live_connection_verified": False,
             "api_calls_performed": 0,
             "persistence_enabled": False,
@@ -59,12 +61,15 @@ class GlobalEntityRelationshipsCoreManager:
     def health(self) -> dict[str, Any]:
         records = self._registry.list()
         unique_ids = len({item["ecosystem_id"] for item in records})
+        package_inventory = inspect_category_packages()
         return {
-            "success": unique_ids == len(records) and ROOT_ID in {item["ecosystem_id"] for item in records},
+            "success": unique_ids == len(records) and ROOT_ID in {item["ecosystem_id"] for item in records} and package_inventory["success"],
             "ecosystem_id": ROOT_ID,
             "status": "CORE_CATALOG_AVAILABLE",
             "registry_record_count": len(records),
             "category_count": len(list_categories()),
+            "category_package_count": package_inventory["count"],
+            "category_package_inventory_valid": package_inventory["success"],
             "relationship_type_count": len(RELATIONSHIP_TYPES),
             "duplicate_ids": len(records) - unique_ids,
             "live_connections_verified": 0,

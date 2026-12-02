@@ -74,3 +74,9 @@ def search_relationships(entity_id:str|None=None,relationship_type:str|None=None
     if relationship_type is not None and type_filter not in ALLOWED_RELATIONSHIPS:
         raise ValueError("Unsupported relationship_type filter")
     return [record for record in records if (not entity_filter or entity_filter in {record["source_entity_id"],record["target_entity_id"]}) and (not type_filter or record["relationship_type"]==type_filter)]
+
+
+def load_category_packages() -> dict[str, Any]:
+    """Return manifest-backed API category package inventory (no external calls)."""
+    from .category_loader import inspect_category_packages
+    return inspect_category_packages()
