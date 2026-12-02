@@ -18,3 +18,8 @@ See `GLOBAL_AI_API_OFFICIAL_INVENTORY.md` for provider IDs, provider types, sour
 ## Provider coverage expansion (2026-12-02)
 
 The confirmed documentation baseline now also includes Moonshot AI/Kimi, Runway, Cerebras Inference, Stability AI, ElevenLabs, Adobe Firefly Services, Black Forest Labs, Volcano Engine Ark/Doubao and Perplexity. Each has a dedicated metadata-only Python/PHP provider package. Their official docs establish published interfaces, not configured transport or live connectivity. Candidates requiring API-scope or lifecycle review remain outside the confirmed count.
+
+
+## Domain module architecture (2026-12-02)
+
+All 43 API domain packages now have a `modules/` directory with paired `manager.py` and `manager.php` files. Each exposes eight API module contracts: providers, authentication, clients, endpoints, adapters, schemas, rate limits and webhooks. All provider mappings, endpoint catalogues, clients, adapters and live connections remain unconfigured until verified against first-party provider documentation and tested. These are contract/discovery managers, not live API integrations. See `domain_registry.json` for the per-domain module inventory.
