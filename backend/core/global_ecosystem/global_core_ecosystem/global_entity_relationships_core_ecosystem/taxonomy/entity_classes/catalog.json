@@ -1,0 +1,2241 @@
+{
+  "catalog_id": "GER_ENTITY_CLASSES",
+  "version": "1.0.0",
+  "status": "PROJECT_TAXONOMY_DRAFT",
+  "count": 279,
+  "description": "Extensible entity class draft. Definitions and jurisdiction-specific legal meanings require review; mappings to official sources are stored separately.",
+  "records": [
+    {
+      "id": "natural_person",
+      "label": "Natural Person",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "person_in_role",
+      "label": "Person In Role",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "public_official",
+      "label": "Public Official",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "director",
+      "label": "Director",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "officer",
+      "label": "Officer",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "founder",
+      "label": "Founder",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "beneficial_owner",
+      "label": "Beneficial Owner",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "shareholder",
+      "label": "Shareholder",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "employee",
+      "label": "Employee",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "contractor",
+      "label": "Contractor",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "professional",
+      "label": "Professional",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "student",
+      "label": "Student",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "teacher",
+      "label": "Teacher",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "researcher",
+      "label": "Researcher",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "healthcare_professional",
+      "label": "Healthcare Professional",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "patient",
+      "label": "Patient",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "customer",
+      "label": "Customer",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "supplier_contact",
+      "label": "Supplier Contact",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "creator",
+      "label": "Creator",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "athlete",
+      "label": "Athlete",
+      "family": "human_person",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "household",
+      "label": "Household",
+      "family": "household_family",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "family_unit",
+      "label": "Family Unit",
+      "family": "household_family",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "parent",
+      "label": "Parent",
+      "family": "household_family",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "child",
+      "label": "Child",
+      "family": "household_family",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "spouse",
+      "label": "Spouse",
+      "family": "household_family",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "guardian",
+      "label": "Guardian",
+      "family": "household_family",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "dependent",
+      "label": "Dependent",
+      "family": "household_family",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "kinship_group",
+      "label": "Kinship Group",
+      "family": "household_family",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "community",
+      "label": "Community",
+      "family": "community_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "association",
+      "label": "Association",
+      "family": "community_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "club",
+      "label": "Club",
+      "family": "community_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "union",
+      "label": "Union",
+      "family": "community_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "cooperative",
+      "label": "Cooperative",
+      "family": "community_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "professional_association",
+      "label": "Professional Association",
+      "family": "community_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "social_group",
+      "label": "Social Group",
+      "family": "community_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "sole_proprietorship",
+      "label": "Sole Proprietorship",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "small_business",
+      "label": "Small Business",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "msme",
+      "label": "MSME",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "startup",
+      "label": "Startup",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "enterprise",
+      "label": "Enterprise",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "franchisee",
+      "label": "Franchisee",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "franchisor",
+      "label": "Franchisor",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "business_unit",
+      "label": "Business Unit",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "branch_office",
+      "label": "Branch Office",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "joint_venture",
+      "label": "Joint Venture",
+      "family": "business_enterprise",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "company",
+      "label": "Company",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "limited_liability_company",
+      "label": "Limited Liability Company",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "public_limited_company",
+      "label": "Public Limited Company",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "private_limited_company",
+      "label": "Private Limited Company",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "partnership",
+      "label": "Partnership",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "limited_liability_partnership",
+      "label": "Limited Liability Partnership",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "general_partnership",
+      "label": "General Partnership",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "limited_partnership",
+      "label": "Limited Partnership",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "trust",
+      "label": "Trust",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "foundation",
+      "label": "Foundation",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "legal_arrangement",
+      "label": "Legal Arrangement",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "foreign_company",
+      "label": "Foreign Company",
+      "family": "legal_entity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "corporate_group",
+      "label": "Corporate Group",
+      "family": "corporate_group",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "parent_company",
+      "label": "Parent Company",
+      "family": "corporate_group",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "subsidiary",
+      "label": "Subsidiary",
+      "family": "corporate_group",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "holding_company",
+      "label": "Holding Company",
+      "family": "corporate_group",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "intermediate_holding_company",
+      "label": "Intermediate Holding Company",
+      "family": "corporate_group",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "ultimate_parent",
+      "label": "Ultimate Parent",
+      "family": "corporate_group",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "controlled_entity",
+      "label": "Controlled Entity",
+      "family": "corporate_group",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "sovereign_state",
+      "label": "Sovereign State",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "government",
+      "label": "Government",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "ministry",
+      "label": "Ministry",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "department",
+      "label": "Department",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "regulator",
+      "label": "Regulator",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "municipality",
+      "label": "Municipality",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "local_authority",
+      "label": "Local Authority",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "public_agency",
+      "label": "Public Agency",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "public_enterprise",
+      "label": "Public Enterprise",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "court",
+      "label": "Court",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "police_authority",
+      "label": "Police Authority",
+      "family": "government_public_body",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "intergovernmental_organization",
+      "label": "Intergovernmental Organization",
+      "family": "intergovernmental_organization",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "united_nations_body",
+      "label": "United Nations Body",
+      "family": "intergovernmental_organization",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "regional_organization",
+      "label": "Regional Organization",
+      "family": "intergovernmental_organization",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "treaty_organization",
+      "label": "Treaty Organization",
+      "family": "intergovernmental_organization",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "nonprofit_organization",
+      "label": "Nonprofit Organization",
+      "family": "nonprofit_civil_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "charity",
+      "label": "Charity",
+      "family": "nonprofit_civil_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "ngo",
+      "label": "NGO",
+      "family": "nonprofit_civil_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "civil_society_organization",
+      "label": "Civil Society Organization",
+      "family": "nonprofit_civil_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "religious_organization",
+      "label": "Religious Organization",
+      "family": "nonprofit_civil_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "political_party",
+      "label": "Political Party",
+      "family": "nonprofit_civil_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "foundation",
+      "label": "Foundation",
+      "family": "nonprofit_civil_society",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "school",
+      "label": "School",
+      "family": "education_research",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "college",
+      "label": "College",
+      "family": "education_research",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "university",
+      "label": "University",
+      "family": "education_research",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "training_provider",
+      "label": "Training Provider",
+      "family": "education_research",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "accreditation_body",
+      "label": "Accreditation Body",
+      "family": "education_research",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "research_institute",
+      "label": "Research Institute",
+      "family": "education_research",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "laboratory",
+      "label": "Laboratory",
+      "family": "education_research",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "research_project",
+      "label": "Research Project",
+      "family": "education_research",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "hospital",
+      "label": "Hospital",
+      "family": "healthcare_wellness",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "clinic",
+      "label": "Clinic",
+      "family": "healthcare_wellness",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "medical_practice",
+      "label": "Medical Practice",
+      "family": "healthcare_wellness",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "pharmacy",
+      "label": "Pharmacy",
+      "family": "healthcare_wellness",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "diagnostic_laboratory",
+      "label": "Diagnostic Laboratory",
+      "family": "healthcare_wellness",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "health_insurer",
+      "label": "Health Insurer",
+      "family": "healthcare_wellness",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "care_home",
+      "label": "Care Home",
+      "family": "healthcare_wellness",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "wellness_provider",
+      "label": "Wellness Provider",
+      "family": "healthcare_wellness",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "bank",
+      "label": "Bank",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "credit_union",
+      "label": "Credit Union",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "payment_institution",
+      "label": "Payment Institution",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "payment_gateway",
+      "label": "Payment Gateway",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "insurance_company",
+      "label": "Insurance Company",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "reinsurer",
+      "label": "Reinsurer",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "investment_fund",
+      "label": "Investment Fund",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "asset_manager",
+      "label": "Asset Manager",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "broker",
+      "label": "Broker",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "exchange",
+      "label": "Exchange",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "pension_fund",
+      "label": "Pension Fund",
+      "family": "finance_insurance",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "employer",
+      "label": "Employer",
+      "family": "employment_profession",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "worker",
+      "label": "Worker",
+      "family": "employment_profession",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "employee_position",
+      "label": "Employee Position",
+      "family": "employment_profession",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "contractor_engagement",
+      "label": "Contractor Engagement",
+      "family": "employment_profession",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "professional_body",
+      "label": "Professional Body",
+      "family": "employment_profession",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "trade_union",
+      "label": "Trade Union",
+      "family": "employment_profession",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "recruitment_agency",
+      "label": "Recruitment Agency",
+      "family": "employment_profession",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "job_role",
+      "label": "Job Role",
+      "family": "employment_profession",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "family": "product_goods",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "product_model",
+      "label": "Product Model",
+      "family": "product_goods",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "product_variant",
+      "label": "Product Variant",
+      "family": "product_goods",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "product_line",
+      "label": "Product Line",
+      "family": "product_goods",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "raw_material",
+      "label": "Raw Material",
+      "family": "product_goods",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "component",
+      "label": "Component",
+      "family": "product_goods",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "digital_product",
+      "label": "Digital Product",
+      "family": "product_goods",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "commodity",
+      "label": "Commodity",
+      "family": "product_goods",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "service",
+      "label": "Service",
+      "family": "service_offering",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "service_offering",
+      "label": "Service Offering",
+      "family": "service_offering",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "service_contract",
+      "label": "Service Contract",
+      "family": "service_offering",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "subscription_plan",
+      "label": "Subscription Plan",
+      "family": "service_offering",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "professional_service",
+      "label": "Professional Service",
+      "family": "service_offering",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "public_service",
+      "label": "Public Service",
+      "family": "service_offering",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "cloud_service",
+      "label": "Cloud Service",
+      "family": "service_offering",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "asset",
+      "label": "Asset",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "real_estate_property",
+      "label": "Real Estate Property",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "land_parcel",
+      "label": "Land Parcel",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "building",
+      "label": "Building",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "lease",
+      "label": "Lease",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "vehicle",
+      "label": "Vehicle",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "infrastructure_asset",
+      "label": "Infrastructure Asset",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "equipment",
+      "label": "Equipment",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "security_interest",
+      "label": "Security Interest",
+      "family": "asset_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "patent",
+      "label": "Patent",
+      "family": "intellectual_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "trademark",
+      "label": "Trademark",
+      "family": "intellectual_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "copyright_work",
+      "label": "Copyright Work",
+      "family": "intellectual_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "industrial_design",
+      "label": "Industrial Design",
+      "family": "intellectual_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "domain_name",
+      "label": "Domain Name",
+      "family": "intellectual_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "software_license",
+      "label": "Software License",
+      "family": "intellectual_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "content_license",
+      "label": "Content License",
+      "family": "intellectual_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "ipportfolio",
+      "label": "IPPortfolio",
+      "family": "intellectual_property",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "digital_account",
+      "label": "Digital Account",
+      "family": "digital_identity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "user_account",
+      "label": "User Account",
+      "family": "digital_identity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "organization_account",
+      "label": "Organization Account",
+      "family": "digital_identity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "credential",
+      "label": "Credential",
+      "family": "digital_identity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "digital_certificate",
+      "label": "Digital Certificate",
+      "family": "digital_identity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "identifier",
+      "label": "Identifier",
+      "family": "digital_identity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "identity_provider",
+      "label": "Identity Provider",
+      "family": "digital_identity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "wallet",
+      "label": "Wallet",
+      "family": "digital_identity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "digital_platform",
+      "label": "Digital Platform",
+      "family": "platform_marketplace",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "marketplace",
+      "label": "Marketplace",
+      "family": "platform_marketplace",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "platform_operator",
+      "label": "Platform Operator",
+      "family": "platform_marketplace",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "marketplace_seller",
+      "label": "Marketplace Seller",
+      "family": "platform_marketplace",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "marketplace_buyer",
+      "label": "Marketplace Buyer",
+      "family": "platform_marketplace",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "app_store",
+      "label": "App Store",
+      "family": "platform_marketplace",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "social_network",
+      "label": "Social Network",
+      "family": "platform_marketplace",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "payment_platform",
+      "label": "Payment Platform",
+      "family": "platform_marketplace",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "software_product",
+      "label": "Software Product",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "software_service",
+      "label": "Software Service",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "api",
+      "label": "API",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "apiprovider",
+      "label": "APIProvider",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "protocol",
+      "label": "Protocol",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "database",
+      "label": "Database",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "cloud_infrastructure",
+      "label": "Cloud Infrastructure",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "hosting_provider",
+      "label": "Hosting Provider",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "cdnprovider",
+      "label": "CDNProvider",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "open_source_project",
+      "label": "Open Source Project",
+      "family": "software_api_technology",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "publication",
+      "label": "Publication",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "book",
+      "label": "Book",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "journal",
+      "label": "Journal",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "news_outlet",
+      "label": "News Outlet",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "media_organization",
+      "label": "Media Organization",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "video_work",
+      "label": "Video Work",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "audio_work",
+      "label": "Audio Work",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "image_work",
+      "label": "Image Work",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "creator_channel",
+      "label": "Creator Channel",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "content_catalog",
+      "label": "Content Catalog",
+      "family": "media_content",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "manufacturer",
+      "label": "Manufacturer",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "wholesaler",
+      "label": "Wholesaler",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "distributor",
+      "label": "Distributor",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "retailer",
+      "label": "Retailer",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "importer",
+      "label": "Importer",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "exporter",
+      "label": "Exporter",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "logistics_provider",
+      "label": "Logistics Provider",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "freight_forwarder",
+      "label": "Freight Forwarder",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "customs_broker",
+      "label": "Customs Broker",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "supplier",
+      "label": "Supplier",
+      "family": "supply_chain_trade",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "transport_operator",
+      "label": "Transport Operator",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "airline",
+      "label": "Airline",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "rail_operator",
+      "label": "Rail Operator",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "shipping_line",
+      "label": "Shipping Line",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "bus_operator",
+      "label": "Bus Operator",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "mobility_platform",
+      "label": "Mobility Platform",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "vehicle_fleet",
+      "label": "Vehicle Fleet",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "transport_route",
+      "label": "Transport Route",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "port",
+      "label": "Port",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "airport",
+      "label": "Airport",
+      "family": "transport_mobility",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "energy_producer",
+      "label": "Energy Producer",
+      "family": "energy_environment",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "electric_utility",
+      "label": "Electric Utility",
+      "family": "energy_environment",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "renewable_energy_facility",
+      "label": "Renewable Energy Facility",
+      "family": "energy_environment",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "grid_operator",
+      "label": "Grid Operator",
+      "family": "energy_environment",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "water_utility",
+      "label": "Water Utility",
+      "family": "energy_environment",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "waste_operator",
+      "label": "Waste Operator",
+      "family": "energy_environment",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "environmental_agency",
+      "label": "Environmental Agency",
+      "family": "energy_environment",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "protected_area",
+      "label": "Protected Area",
+      "family": "energy_environment",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "farm",
+      "label": "Farm",
+      "family": "agriculture_food",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "agricultural_producer",
+      "label": "Agricultural Producer",
+      "family": "agriculture_food",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "food_manufacturer",
+      "label": "Food Manufacturer",
+      "family": "agriculture_food",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "food_distributor",
+      "label": "Food Distributor",
+      "family": "agriculture_food",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "food_retailer",
+      "label": "Food Retailer",
+      "family": "agriculture_food",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "fisheries_operator",
+      "label": "Fisheries Operator",
+      "family": "agriculture_food",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "forest_manager",
+      "label": "Forest Manager",
+      "family": "agriculture_food",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "country",
+      "label": "Country",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "state_or_province",
+      "label": "State Or Province",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "district",
+      "label": "District",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "city",
+      "label": "City",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "municipality_area",
+      "label": "Municipality Area",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "postal_area",
+      "label": "Postal Area",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "address",
+      "label": "Address",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "facility",
+      "label": "Facility",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "geospatial_site",
+      "label": "Geospatial Site",
+      "family": "geography_location",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "legal_case",
+      "label": "Legal Case",
+      "family": "legal_case_proceeding",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "court_proceeding",
+      "label": "Court Proceeding",
+      "family": "legal_case_proceeding",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "regulatory_proceeding",
+      "label": "Regulatory Proceeding",
+      "family": "legal_case_proceeding",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "judgment",
+      "label": "Judgment",
+      "family": "legal_case_proceeding",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "administrative_order",
+      "label": "Administrative Order",
+      "family": "legal_case_proceeding",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "contract",
+      "label": "Contract",
+      "family": "legal_case_proceeding",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "statute",
+      "label": "Statute",
+      "family": "legal_case_proceeding",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "regulation",
+      "label": "Regulation",
+      "family": "legal_case_proceeding",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "event",
+      "label": "Event",
+      "family": "event_activity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "conference",
+      "label": "Conference",
+      "family": "event_activity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "campaign",
+      "label": "Campaign",
+      "family": "event_activity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "project",
+      "label": "Project",
+      "family": "event_activity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "program",
+      "label": "Program",
+      "family": "event_activity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "transaction",
+      "label": "Transaction",
+      "family": "event_activity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "corporate_action",
+      "label": "Corporate Action",
+      "family": "event_activity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "sports_organization",
+      "label": "Sports Organization",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "sports_team",
+      "label": "Sports Team",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "league",
+      "label": "League",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "tournament",
+      "label": "Tournament",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "museum",
+      "label": "Museum",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "cultural_institution",
+      "label": "Cultural Institution",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "tourism_operator",
+      "label": "Tourism Operator",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "hotel",
+      "label": "Hotel",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "travel_agency",
+      "label": "Travel Agency",
+      "family": "culture_sport_tourism",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "animal",
+      "label": "Animal",
+      "family": "animal_biodiversity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "species",
+      "label": "Species",
+      "family": "animal_biodiversity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "breed",
+      "label": "Breed",
+      "family": "animal_biodiversity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "wildlife_population",
+      "label": "Wildlife Population",
+      "family": "animal_biodiversity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "habitat",
+      "label": "Habitat",
+      "family": "animal_biodiversity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "conservation_area",
+      "label": "Conservation Area",
+      "family": "animal_biodiversity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "veterinary_practice",
+      "label": "Veterinary Practice",
+      "family": "animal_biodiversity",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "technical_standard",
+      "label": "Technical Standard",
+      "family": "standards_classification",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "data_standard",
+      "label": "Data Standard",
+      "family": "standards_classification",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "ontology",
+      "label": "Ontology",
+      "family": "standards_classification",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "classification_scheme",
+      "label": "Classification Scheme",
+      "family": "standards_classification",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "controlled_vocabulary",
+      "label": "Controlled Vocabulary",
+      "family": "standards_classification",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "schema",
+      "label": "Schema",
+      "family": "standards_classification",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "identifier_scheme",
+      "label": "Identifier Scheme",
+      "family": "standards_classification",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "dataset",
+      "label": "Dataset",
+      "family": "data_information",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "data_record",
+      "label": "Data Record",
+      "family": "data_information",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "document",
+      "label": "Document",
+      "family": "data_information",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "filing",
+      "label": "Filing",
+      "family": "data_information",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "evidence_artifact",
+      "label": "Evidence Artifact",
+      "family": "data_information",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "public_dataset",
+      "label": "Public Dataset",
+      "family": "data_information",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "research_dataset",
+      "label": "Research Dataset",
+      "family": "data_information",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    },
+    {
+      "id": "knowledge_graph",
+      "label": "Knowledge Graph",
+      "family": "data_information",
+      "definition_status": "PROJECT_DEFINED_DRAFT",
+      "official_classification_mapping": null,
+      "review_required": true
+    }
+  ]
+}

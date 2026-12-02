@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "research_snapshot": "2026-12-02",
   "status": "CURATED_RESEARCH_SNAPSHOT_NOT_EXHAUSTIVE",
-  "counting_rule": "Only sources with official first-party API/service documentation are listed. BODS is excluded because it is a data standard, not an API provider. API availability does not mean credentials are configured or live integration is implemented.",
+  "counting_rule": "Only first-party documented API/service interfaces or official government dataset catalog APIs are listed. Standards, portals without documented APIs, and aggregators are separately classified. Documentation does not imply integration or relationship verification.",
   "apis": [
     {
       "id": "gleif_lei_api",
@@ -120,6 +120,85 @@
       ],
       "coverage": "Community-maintained structured entity statements and identifiers, queryable through SPARQL and Wikibase interfaces.",
       "limitations": "Crowdsourced and unevenly complete; statements require source review and are not authoritative legal proof.",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_CONFIGURED",
+      "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "india_ogd_company_master",
+      "name": "India OGD Company Master Data Catalog API",
+      "source_class": "government_open_data_catalog_api",
+      "official_docs": "https://data.gov.in/catalog/company-master-data",
+      "api_base": "https://api.data.gov.in/",
+      "api_status": "OFFICIAL_DATASET_CATALOG_API",
+      "access": "Dataset API; API key and dataset resource identifiers may be required.",
+      "relationship_domains": [
+        "company_identity",
+        "company_status",
+        "industry_classification"
+      ],
+      "coverage": "MCA-published company master dataset, including CIN and company details.",
+      "limitations": "Dataset/snapshot API; not a live MCA21 transactional API or normalized ownership graph.",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_CONFIGURED",
+      "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "acra_singapore_eiq",
+      "name": "Singapore ACRA Entity Information Query / Business Profile API",
+      "source_class": "government_company_registry_api",
+      "official_docs": "https://www.acra.gov.sg/resources/eservice-tools-portals/api-marketplace/",
+      "api_base": "https://api.acra.gov.sg/",
+      "api_status": "DOCUMENTED_API_MARKETPLACE",
+      "access": "Subscription through ACRA API Marketplace; access conditions apply.",
+      "relationship_domains": [
+        "entity_identity",
+        "position_holders",
+        "business_owners",
+        "partners",
+        "business_activity"
+      ],
+      "coverage": "Singapore registered entity information and Business Profile API fields, subject to subscribed service.",
+      "limitations": "Singapore jurisdiction; access and field disclosure restrictions apply.",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_CONFIGURED",
+      "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "canada_federal_corporation_api",
+      "name": "Corporations Canada Federal Corporation API",
+      "source_class": "government_company_registry_api",
+      "official_docs": "https://ised-isde.canada.ca/site/corporations-canada/en/accessing-federal-corporation-json-datasets",
+      "api_base": "https://www.ic.gc.ca/app/scr/cc/CorporationsCanada/api/",
+      "api_status": "DOCUMENTED_PUBLIC_API",
+      "access": "Public GET JSON endpoints documented by Corporations Canada.",
+      "relationship_domains": [
+        "entity_identity",
+        "director_roles",
+        "corporate_status",
+        "registered_office"
+      ],
+      "coverage": "Canadian federal corporations and associated public data.",
+      "limitations": "Federal corporations only; provincial and territorial registers are separate.",
+      "integration_status": "NOT_IMPLEMENTED",
+      "credentials_status": "NOT_CONFIGURED",
+      "live_validation_status": "NOT_RUN"
+    },
+    {
+      "id": "asic_business_names_api",
+      "name": "Australia ASIC Business Name Register API",
+      "source_class": "government_register_api_restricted",
+      "official_docs": "https://www.asic.gov.au/online-services/information-for-intermediaries/application-programming-interfaces-apis",
+      "api_base": null,
+      "api_status": "DOCUMENTED_RESTRICTED_API",
+      "access": "ASIC digital service provider approval required; company register DSP onboarding currently subject to RegistryConnect restrictions.",
+      "relationship_domains": [
+        "business_name",
+        "registered_business",
+        "company_register"
+      ],
+      "coverage": "Business name register APIs and approved intermediary services.",
+      "limitations": "Do not assume open public access; onboarding and available services are restricted and changing.",
       "integration_status": "NOT_IMPLEMENTED",
       "credentials_status": "NOT_CONFIGURED",
       "live_validation_status": "NOT_RUN"

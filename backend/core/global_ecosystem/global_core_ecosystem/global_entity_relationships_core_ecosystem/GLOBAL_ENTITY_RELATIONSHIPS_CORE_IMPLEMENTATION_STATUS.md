@@ -1,13 +1,22 @@
-# GLOBAL ENTITY RELATIONSHIPS CORE — Implementation Status
+# CORE Implementation Status
 
-- Root ID: `GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM`
-- Catalog: 36 child categories; 21 relationship-type labels
-- Control plane: catalog, registry, metadata model, policy, manager, service, orchestrator
-- Master catalog reference: `backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json`
-- Master catalog target: 2,468 unique entries (reference only)
-- Persistence: not implemented
-- External API transport: not implemented
-- Live relationship verification: not implemented
-- API calls performed by CORE: 0
+## Architecture delivered in this change
+- Master architecture and responsibility boundaries.
+- Separate domain-family, entity-class and relationship-predicate catalogs.
+- Official authority/source registry and standards reference catalog.
+- Dedicated package boundaries for identity, graph, provenance, governance, jurisdiction, lifecycle, validation and data quality.
+- Python and PHP manager entry points for the new packages.
 
-This describes repository architecture, not deployment readiness or real-world verification.
+## Taxonomy status
+The catalogs are extensible project drafts. They are not an exhaustive universal ontology and are not claimed to be official government or international classifications. Official classifications are mapped by authority and version.
+
+## Runtime boundary
+No production graph persistence, write API, live source adapter, automatic identity merge or real-world relationship verification is enabled by this architecture change. Manager files expose contract/catalog status only.
+
+## Required next implementation work
+1. Formal definition and review of entity classes and predicates.
+2. Import official classification structures and versioned crosswalks under licensing terms.
+3. Implement JSON Schema and SHACL validation with conformance tests.
+4. Implement temporal/provenance assertion storage and audit trail.
+5. Build and test provider adapters one authority at a time.
+6. Security, privacy, jurisdiction and production operations review.

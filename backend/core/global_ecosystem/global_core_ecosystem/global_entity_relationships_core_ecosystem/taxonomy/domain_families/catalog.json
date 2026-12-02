@@ -1,0 +1,232 @@
+{
+  "catalog_id": "GER_DOMAIN_FAMILIES",
+  "version": "1.0.0",
+  "status": "PROJECT_TAXONOMY_FOUNDATION",
+  "description": "Extensible project domain-family index. It is not represented as a universal official classification.",
+  "families": [
+    {
+      "id": "human_person",
+      "label": "human person",
+      "description": "Human and person entities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "household_family",
+      "label": "household family",
+      "description": "Households, families and kinship groups",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "community_society",
+      "label": "community society",
+      "description": "Communities, associations and social groups",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "business_enterprise",
+      "label": "business enterprise",
+      "description": "Businesses, sole proprietors and enterprises",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "legal_entity",
+      "label": "legal entity",
+      "description": "Companies, partnerships, trusts and other legal persons",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "corporate_group",
+      "label": "corporate group",
+      "description": "Parent groups, subsidiaries and controlled groups",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "government_public_body",
+      "label": "government public body",
+      "description": "Governments, ministries, regulators and public bodies",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "intergovernmental_organization",
+      "label": "intergovernmental organization",
+      "description": "Treaty-based and international organizations",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "nonprofit_civil_society",
+      "label": "nonprofit civil society",
+      "description": "Charities, foundations, NGOs and associations",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "education_research",
+      "label": "education research",
+      "description": "Schools, universities, laboratories and research bodies",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "healthcare_wellness",
+      "label": "healthcare wellness",
+      "description": "Healthcare providers and health organizations",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "finance_insurance",
+      "label": "finance insurance",
+      "description": "Banks, funds, insurers and financial institutions",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "employment_profession",
+      "label": "employment profession",
+      "description": "Employers, workers, professionals and occupations",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "product_goods",
+      "label": "product goods",
+      "description": "Physical goods, digital goods and product lines",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "service_offering",
+      "label": "service offering",
+      "description": "Services, service plans and professional offerings",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "asset_property",
+      "label": "asset property",
+      "description": "Assets, real estate, infrastructure and equipment",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "intellectual_property",
+      "label": "intellectual property",
+      "description": "Patents, trademarks, copyrights, designs and licences",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "digital_identity",
+      "label": "digital identity",
+      "description": "Accounts, identifiers, credentials and digital identities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "platform_marketplace",
+      "label": "platform marketplace",
+      "description": "Platforms, marketplaces, intermediaries and operators",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "software_api_technology",
+      "label": "software api technology",
+      "description": "Software, APIs, protocols, systems and technology providers",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "media_content",
+      "label": "media content",
+      "description": "Publications, audiovisual works, creators and content",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "supply_chain_trade",
+      "label": "supply chain trade",
+      "description": "Suppliers, distributors, logistics and trade participants",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "transport_mobility",
+      "label": "transport mobility",
+      "description": "Carriers, vehicles, routes and mobility services",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "energy_environment",
+      "label": "energy environment",
+      "description": "Energy assets, utilities, environmental resources and operators",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "agriculture_food",
+      "label": "agriculture food",
+      "description": "Farms, producers, food products and agricultural bodies",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "geography_location",
+      "label": "geography location",
+      "description": "Countries, territories, regions, addresses and sites",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "legal_case_proceeding",
+      "label": "legal case proceeding",
+      "description": "Courts, cases, proceedings, orders and legal instruments",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "event_activity",
+      "label": "event activity",
+      "description": "Events, projects, campaigns and activities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "culture_sport_tourism",
+      "label": "culture sport tourism",
+      "description": "Cultural bodies, sports organizations, teams and tourism entities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "animal_biodiversity",
+      "label": "animal biodiversity",
+      "description": "Animals, species, habitats and conservation entities",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "standards_classification",
+      "label": "standards classification",
+      "description": "Standards, vocabularies, classifications and schemas",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    },
+    {
+      "id": "data_information",
+      "label": "data information",
+      "description": "Datasets, records, documents and information assets",
+      "classification_status": "PROJECT_DOMAIN_FAMILY",
+      "official_universal_classification": false
+    }
+  ]
+}

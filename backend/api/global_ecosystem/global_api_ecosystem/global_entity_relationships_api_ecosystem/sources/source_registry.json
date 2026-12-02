@@ -1,0 +1,17 @@
+{
+  "catalog_id": "GER_API_SOURCE_REGISTRY",
+  "version": "1.0.0",
+  "status": "REFERENCE_ONLY",
+  "core_registry_path": "backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem/sources/official_authorities/catalog.json",
+  "provider_classes": [
+    "government_company_registry",
+    "international_identifier_authority",
+    "government_open_data_portal",
+    "supranational_registry_interconnection",
+    "corporate_registry_aggregator",
+    "entity_identifier_service",
+    "community_knowledge_graph",
+    "standards_body"
+  ],
+  "policy": "API provider records must be sourced from first-party documentation, include access terms and limitations, and remain NOT_IMPLEMENTED until independently tested."
+}
