@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\digital_platform_social_media_relationships_core_ecosystem\\Services;
+namespace GlobalEntityRelationships\CORE\digital_platform_social_media_relationships_core_ecosystem\Services;
 
 final class ServicesManager
 {

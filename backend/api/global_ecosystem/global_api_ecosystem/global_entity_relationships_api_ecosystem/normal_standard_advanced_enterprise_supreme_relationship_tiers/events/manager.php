@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\normal_standard_advanced_enterprise_supreme_relationship_tiers\\Events;
+namespace GlobalEntityRelationships\API\normal_standard_advanced_enterprise_supreme_relationship_tiers\Events;
 
 final class EventsManager
 {

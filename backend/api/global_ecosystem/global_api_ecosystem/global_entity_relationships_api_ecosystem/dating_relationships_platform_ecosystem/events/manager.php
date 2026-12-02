@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\dating_relationships_platform_ecosystem\\Events;
+namespace GlobalEntityRelationships\API\dating_relationships_platform_ecosystem\Events;
 
 final class EventsManager
 {

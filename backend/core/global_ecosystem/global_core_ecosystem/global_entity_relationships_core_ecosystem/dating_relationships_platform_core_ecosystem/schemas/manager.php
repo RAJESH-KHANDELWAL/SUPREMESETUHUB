@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\dating_relationships_platform_core_ecosystem\\Schemas;
+namespace GlobalEntityRelationships\CORE\dating_relationships_platform_core_ecosystem\Schemas;
 
 final class SchemasManager
 {

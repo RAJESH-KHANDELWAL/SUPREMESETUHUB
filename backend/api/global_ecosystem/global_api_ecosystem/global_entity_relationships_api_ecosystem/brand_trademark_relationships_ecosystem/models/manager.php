@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\brand_trademark_relationships_ecosystem\\Models;
+namespace GlobalEntityRelationships\API\brand_trademark_relationships_ecosystem\Models;
 
 final class ModelsManager
 {

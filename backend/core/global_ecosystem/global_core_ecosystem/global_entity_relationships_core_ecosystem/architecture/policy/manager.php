@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\Architecture\\policy;
+namespace GlobalEntityRelationships\CORE\Architecture\policy;
 
 final class Manager
 {

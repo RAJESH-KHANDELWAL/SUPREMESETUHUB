@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\Architecture\\lifecycle;
+namespace GlobalEntityRelationships\API\Architecture\lifecycle;
 
 final class Manager
 {

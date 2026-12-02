@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\payments_finance_relationships_ecosystem\\Models;
+namespace GlobalEntityRelationships\API\payments_finance_relationships_ecosystem\Models;
 
 final class ModelsManager
 {

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\Architecture\\authentication;
+namespace GlobalEntityRelationships\CORE\Architecture\authentication;
 
 final class Manager
 {

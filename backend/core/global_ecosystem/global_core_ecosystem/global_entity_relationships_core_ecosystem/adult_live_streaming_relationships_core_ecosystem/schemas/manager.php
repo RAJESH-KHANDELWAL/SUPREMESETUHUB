@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\adult_live_streaming_relationships_core_ecosystem\\Schemas;
+namespace GlobalEntityRelationships\CORE\adult_live_streaming_relationships_core_ecosystem\Schemas;
 
 final class SchemasManager
 {

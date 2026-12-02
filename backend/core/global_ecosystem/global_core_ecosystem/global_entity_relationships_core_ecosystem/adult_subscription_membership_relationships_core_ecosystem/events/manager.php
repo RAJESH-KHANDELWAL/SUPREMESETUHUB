@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\adult_subscription_membership_relationships_core_ecosystem\\Events;
+namespace GlobalEntityRelationships\CORE\adult_subscription_membership_relationships_core_ecosystem\Events;
 
 final class EventsManager
 {

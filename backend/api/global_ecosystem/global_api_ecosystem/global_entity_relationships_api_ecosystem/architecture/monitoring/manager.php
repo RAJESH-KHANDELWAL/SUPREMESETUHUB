@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\Architecture\\monitoring;
+namespace GlobalEntityRelationships\API\Architecture\monitoring;
 
 final class Manager
 {

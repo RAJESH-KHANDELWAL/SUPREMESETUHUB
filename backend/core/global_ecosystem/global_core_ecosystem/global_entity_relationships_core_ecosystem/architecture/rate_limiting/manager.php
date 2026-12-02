@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\Architecture\\rate_limiting;
+namespace GlobalEntityRelationships\CORE\Architecture\rate_limiting;
 
 final class Manager
 {

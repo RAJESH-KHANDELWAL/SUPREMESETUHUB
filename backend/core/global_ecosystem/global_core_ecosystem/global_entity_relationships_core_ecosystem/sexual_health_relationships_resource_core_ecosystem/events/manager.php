@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\sexual_health_relationships_resource_core_ecosystem\\Events;
+namespace GlobalEntityRelationships\CORE\sexual_health_relationships_resource_core_ecosystem\Events;
 
 final class EventsManager
 {

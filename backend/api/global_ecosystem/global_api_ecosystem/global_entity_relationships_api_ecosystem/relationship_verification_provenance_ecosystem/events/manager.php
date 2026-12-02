@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\relationship_verification_provenance_ecosystem\\Events;
+namespace GlobalEntityRelationships\API\relationship_verification_provenance_ecosystem\Events;
 
 final class EventsManager
 {

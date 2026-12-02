@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\relationship_verification_provenance_core_ecosystem\\Models;
+namespace GlobalEntityRelationships\CORE\relationship_verification_provenance_core_ecosystem\Models;
 
 final class ModelsManager
 {

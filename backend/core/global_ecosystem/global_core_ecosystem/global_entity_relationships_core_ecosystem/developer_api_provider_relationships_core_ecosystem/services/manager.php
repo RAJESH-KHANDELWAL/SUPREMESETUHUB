@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\developer_api_provider_relationships_core_ecosystem\\Services;
+namespace GlobalEntityRelationships\CORE\developer_api_provider_relationships_core_ecosystem\Services;
 
 final class ServicesManager
 {

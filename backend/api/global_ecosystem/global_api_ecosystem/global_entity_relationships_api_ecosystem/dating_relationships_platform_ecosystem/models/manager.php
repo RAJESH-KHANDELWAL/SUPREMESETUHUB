@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\dating_relationships_platform_ecosystem\\Models;
+namespace GlobalEntityRelationships\API\dating_relationships_platform_ecosystem\Models;
 
 final class ModelsManager
 {

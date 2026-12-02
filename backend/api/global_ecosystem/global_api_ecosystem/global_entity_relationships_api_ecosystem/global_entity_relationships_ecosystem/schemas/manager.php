@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\global_entity_relationships_ecosystem\\Schemas;
+namespace GlobalEntityRelationships\API\global_entity_relationships_ecosystem\Schemas;
 
 final class SchemasManager
 {

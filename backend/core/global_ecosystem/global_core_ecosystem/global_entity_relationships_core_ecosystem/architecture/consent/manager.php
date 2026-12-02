@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\Architecture\\consent;
+namespace GlobalEntityRelationships\CORE\Architecture\consent;
 
 final class Manager
 {

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\Architecture\\authorization;
+namespace GlobalEntityRelationships\API\Architecture\authorization;
 
 final class Manager
 {

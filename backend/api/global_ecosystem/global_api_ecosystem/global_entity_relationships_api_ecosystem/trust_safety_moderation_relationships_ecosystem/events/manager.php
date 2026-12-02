@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\trust_safety_moderation_relationships_ecosystem\\Events;
+namespace GlobalEntityRelationships\API\trust_safety_moderation_relationships_ecosystem\Events;
 
 final class EventsManager
 {

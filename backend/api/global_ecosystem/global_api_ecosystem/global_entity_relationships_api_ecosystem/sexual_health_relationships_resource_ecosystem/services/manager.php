@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\sexual_health_relationships_resource_ecosystem\\Services;
+namespace GlobalEntityRelationships\API\sexual_health_relationships_resource_ecosystem\Services;
 
 final class ServicesManager
 {

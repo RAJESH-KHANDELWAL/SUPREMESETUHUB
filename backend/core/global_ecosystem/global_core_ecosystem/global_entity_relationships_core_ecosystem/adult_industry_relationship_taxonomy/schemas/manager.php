@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\adult_industry_relationship_taxonomy\\Schemas;
+namespace GlobalEntityRelationships\CORE\adult_industry_relationship_taxonomy\Schemas;
 
 final class SchemasManager
 {

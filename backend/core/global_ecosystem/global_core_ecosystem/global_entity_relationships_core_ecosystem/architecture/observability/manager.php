@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\Architecture\\observability;
+namespace GlobalEntityRelationships\CORE\Architecture\observability;
 
 final class Manager
 {

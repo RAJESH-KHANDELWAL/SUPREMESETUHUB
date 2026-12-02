@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\Architecture\\interoperability;
+namespace GlobalEntityRelationships\CORE\Architecture\interoperability;
 
 final class Manager
 {

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\adult_subscription_membership_relationships_ecosystem\\Models;
+namespace GlobalEntityRelationships\API\adult_subscription_membership_relationships_ecosystem\Models;
 
 final class ModelsManager
 {

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\Architecture\\identity_resolution;
+namespace GlobalEntityRelationships\API\Architecture\identity_resolution;
 
 final class Manager
 {

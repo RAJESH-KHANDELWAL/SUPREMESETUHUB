@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\commerce_marketplace_relationships_ecosystem\\Services;
+namespace GlobalEntityRelationships\API\commerce_marketplace_relationships_ecosystem\Services;
 
 final class ServicesManager
 {

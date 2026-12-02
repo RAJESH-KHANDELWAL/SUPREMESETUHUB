@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\founder_director_management_relationships_core_ecosystem\\Models;
+namespace GlobalEntityRelationships\CORE\founder_director_management_relationships_core_ecosystem\Models;
 
 final class ModelsManager
 {

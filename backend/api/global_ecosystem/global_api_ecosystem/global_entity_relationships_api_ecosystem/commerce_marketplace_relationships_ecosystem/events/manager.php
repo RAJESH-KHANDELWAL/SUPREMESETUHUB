@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\commerce_marketplace_relationships_ecosystem\\Events;
+namespace GlobalEntityRelationships\API\commerce_marketplace_relationships_ecosystem\Events;
 
 final class EventsManager
 {

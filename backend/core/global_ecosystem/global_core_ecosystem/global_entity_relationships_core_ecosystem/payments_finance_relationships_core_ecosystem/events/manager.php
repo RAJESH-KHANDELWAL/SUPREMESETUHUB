@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\payments_finance_relationships_core_ecosystem\\Events;
+namespace GlobalEntityRelationships\CORE\payments_finance_relationships_core_ecosystem\Events;
 
 final class EventsManager
 {

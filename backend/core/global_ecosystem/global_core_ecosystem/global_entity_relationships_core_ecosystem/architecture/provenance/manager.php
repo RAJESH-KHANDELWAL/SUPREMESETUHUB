@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\Architecture\\provenance;
+namespace GlobalEntityRelationships\CORE\Architecture\provenance;
 
 final class Manager
 {

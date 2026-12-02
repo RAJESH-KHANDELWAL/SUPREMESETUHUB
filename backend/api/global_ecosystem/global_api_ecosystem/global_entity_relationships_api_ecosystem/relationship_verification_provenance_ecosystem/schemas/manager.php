@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\API\\relationship_verification_provenance_ecosystem\\Schemas;
+namespace GlobalEntityRelationships\API\relationship_verification_provenance_ecosystem\Schemas;
 
 final class SchemasManager
 {

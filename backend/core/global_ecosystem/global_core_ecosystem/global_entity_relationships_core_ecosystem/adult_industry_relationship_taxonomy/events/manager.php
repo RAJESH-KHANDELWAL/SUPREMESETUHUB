@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace GlobalEntityRelationships\\CORE\\adult_industry_relationship_taxonomy\\Events;
+namespace GlobalEntityRelationships\CORE\adult_industry_relationship_taxonomy\Events;
 
 final class EventsManager
 {
