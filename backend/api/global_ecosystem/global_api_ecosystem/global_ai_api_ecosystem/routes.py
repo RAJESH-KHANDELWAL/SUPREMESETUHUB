@@ -4,15 +4,29 @@ from fastapi import APIRouter, HTTPException, Query
 from .schemas import EcosystemStatus, PolicyPrecheckRequest
 from .registry_service import AIRegistryAPIService
 from .service import EcosystemService
+from .manager import get_manager
 
 router = APIRouter(prefix="/ai", tags=["GLOBAL AI API ECOSYSTEM"])
 service = EcosystemService()
 registry_service = AIRegistryAPIService()
+api_manager = get_manager()
 
 
 @router.get("/status", response_model=EcosystemStatus)
 def get_status():
     return service.get_status()
+
+
+@router.get("/provider-types")
+def list_provider_types():
+    items = api_manager.list_provider_types()
+    return {"success": True, "count": len(items), "provider_types": items}
+
+
+@router.get("/providers/candidates")
+def list_provider_candidates():
+    items = api_manager.list_candidates()
+    return {"success": True, "count": len(items), "candidates": items}
 
 
 @router.get("/providers")

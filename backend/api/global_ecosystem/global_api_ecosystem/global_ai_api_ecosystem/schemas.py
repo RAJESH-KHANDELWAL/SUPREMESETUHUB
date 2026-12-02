@@ -23,9 +23,13 @@ class ProviderRecord(BaseModel):
     provider_id: str
     provider_name: str
     provider_type: str
-    catalog_path: str
+    package_name: str
+    package_path: str
+    official_docs_url: str
     integration_status: str
+    evidence_status: str
     live_connection_verified: bool = False
+    api_transport_implemented: bool = False
 
 
 class PolicyPrecheckRequest(BaseModel):

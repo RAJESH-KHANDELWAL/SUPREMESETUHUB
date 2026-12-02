@@ -33,8 +33,13 @@ jobs:
           python-version: "3.11"
       - name: Install minimal API test dependencies
         run: python -m pip install "fastapi>=0.115,<1.0" "pydantic>=2.7,<3.0"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
       - name: Compile AI ecosystem packages
         run: python -m compileall -q backend/global_ecosystem/global_ai_ecosystem backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem backend/engine/global_ecosystem/global_engine_ecosystem/global_ai_engine_ecosystem backend/core/global_ecosystem/global_core_ecosystem/global_ai_core_ecosystem backend/api/global_ai_ecosystem.py
+      - name: Lint Global AI API PHP managers
+        run: find backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem -name manager.php -print0 | xargs -0 -n1 php -l
       - name: Run AI ecosystem unit tests
         env:
           PYTHONPATH: .
@@ -47,4 +52,5 @@ jobs:
             backend.global_ecosystem.global_ai_ecosystem.adapters.tests.test_contracts \
             backend.global_ecosystem.global_ai_ecosystem.adapters.tests.test_chat_adapter \
             backend.api.global_ecosystem.global_api_ecosystem.global_ai_api_ecosystem.tests.test_registry_service \
+            backend.api.global_ecosystem.global_api_ecosystem.global_ai_api_ecosystem.tests.test_official_provider_inventory \
             backend.test.test_global_ai_ecosystem \
