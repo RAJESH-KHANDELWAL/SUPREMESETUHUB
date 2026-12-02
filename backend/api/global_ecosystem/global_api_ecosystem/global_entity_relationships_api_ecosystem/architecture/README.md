@@ -36,3 +36,10 @@ Every real-world relationship assertion must carry: stable relationship ID; sour
 ## Ecosystem role
 
 API foundation metadata only. No production endpoint, live registry integration, persistent graph database, identity proofing or legal verification is claimed by these files.
+
+
+## Expanded architecture map
+
+This foundation now has 24 declared responsibility layers: the six original entity, relationship, governance, jurisdiction, standards, and validation layers plus authentication, authorization, access control, consent, provenance, registry, discovery, integration, persistence, lifecycle, monitoring, observability, interoperability, documentation, rate limiting, audit, policy, and identity resolution.
+
+See [MASTER_ARCHITECTURE.md](MASTER_ARCHITECTURE.md) for API/CORE separation, ownership, data contracts, security boundaries, and acceptance gates. `architecture_manifest.json` is the machine-readable index. Architecture status is not equivalent to production implementation.

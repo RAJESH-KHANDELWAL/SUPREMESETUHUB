@@ -1,0 +1,1 @@
+"""API consent architecture package."""

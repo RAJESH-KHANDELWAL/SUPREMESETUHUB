@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "GLOBAL_ENTITY_RELATIONSHIPS_MASTER_ARCHITECTURE_MANIFEST",
+  "canonical_category_count": 36,
+  "canonical_category_components": [
+    "models",
+    "schemas",
+    "services",
+    "events"
+  ],
+  "component_files": [
+    "__init__.py",
+    "README.md",
+    "manager.py",
+    "manager.php"
+  ],
+  "legacy_compatibility": {
+    "api": [
+      "model",
+      "schema",
+      "service",
+      "event"
+    ],
+    "core": [
+      "model",
+      "schema",
+      "service",
+      "event"
+    ],
+    "destructive_renames": false
+  },
+  "architecture_layers": [
+    {
+      "id": "entity_model",
+      "responsibility": "Canonical entity identity and typed entity references."
+    },
+    {
+      "id": "relationship_model",
+      "responsibility": "Directed predicates, inverses, cardinality, temporal scope, and qualifiers."
+    },
+    {
+      "id": "governance",
+      "responsibility": "Stewardship, lawful purpose, consent, access, retention, correction, and disputes."
+    },
+    {
+      "id": "jurisdiction",
+      "responsibility": "Territorial scope, legal applicability, and effective dates."
+    },
+    {
+      "id": "standards",
+      "responsibility": "Versioned standards and vocabulary mappings with conformance status."
+    },
+    {
+      "id": "validation",
+      "responsibility": "Schema, graph, temporal, evidence, and policy quality checks."
+    },
+    {
+      "id": "authentication",
+      "responsibility": "Credential validation and authentication protocol adapters."
+    },
+    {
+      "id": "authorization",
+      "responsibility": "Role, scope, tenant, purpose, and attribute-based permissions."
+    },
+    {
+      "id": "access_control",
+      "responsibility": "Least-privilege and field-level access enforcement."
+    },
+    {
+      "id": "consent",
+      "responsibility": "Purpose-bound consent, scope, expiry, withdrawal, and evidence."
+    },
+    {
+      "id": "provenance",
+      "responsibility": "Source attribution, evidence references, and chain of custody."
+    },
+    {
+      "id": "registry",
+      "responsibility": "Canonical identifiers, controlled vocabularies, and duplicate constraints."
+    },
+    {
+      "id": "discovery",
+      "responsibility": "Read-only category and vocabulary lookup."
+    },
+    {
+      "id": "integration",
+      "responsibility": "Explicit adapters with timeouts, retries, and provider isolation."
+    },
+    {
+      "id": "persistence",
+      "responsibility": "Storage boundary, transactions, retention, backup, and deletion controls."
+    },
+    {
+      "id": "lifecycle",
+      "responsibility": "State transitions, expiry, revocation, and supersession."
+    },
+    {
+      "id": "monitoring",
+      "responsibility": "Health, metrics, alerts, and diagnostics."
+    },
+    {
+      "id": "observability",
+      "responsibility": "Structured logs, traces, and redaction."
+    },
+    {
+      "id": "interoperability",
+      "responsibility": "Versioned mappings to external vocabularies and formats."
+    },
+    {
+      "id": "documentation",
+      "responsibility": "Architecture decisions, contracts, runbooks, and change records."
+    },
+    {
+      "id": "rate_limiting",
+      "responsibility": "Quotas, abuse protection, and back-pressure."
+    },
+    {
+      "id": "audit",
+      "responsibility": "Append-only audit events, actor, reason, timestamp, and result."
+    },
+    {
+      "id": "policy",
+      "responsibility": "Policy evaluation, legal basis, risk classification, and deny-by-default."
+    },
+    {
+      "id": "identity_resolution",
+      "responsibility": "Entity matching and duplicate review without sensitive inference."
+    }
+  ],
+  "execution_boundary": {
+    "api": "transport_and_integration_boundary",
+    "core": "canonical_domain_semantics_and_governance"
+  },
+  "defaults": {
+    "persistence_enabled": false,
+    "write_operations_enabled": false,
+    "live_external_integration_verified": false,
+    "relationship_verification_default": "UNVERIFIED"
+  },
+  "acceptance_gates": [
+    "structural_inventory",
+    "contract_validation",
+    "python_runtime_tests",
+    "php_lint_and_tests",
+    "security_privacy_legal_review",
+    "operational_readiness"
+  ],
+  "ecosystem_type": "CORE",
+  "architecture_layer_count": 24
+}
