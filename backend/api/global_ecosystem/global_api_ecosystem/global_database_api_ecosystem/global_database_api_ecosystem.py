@@ -279,3 +279,16 @@ GLOBAL_DATABASE_API_ECOSYSTEM = {
         "verify_terms_privacy_and_data_rights_before_ingestion": True,
     },
 }
+
+
+# Canonical provider registry overlay. Legacy provider_modules above is retained for compatibility;
+# canonical_provider_modules is the authoritative 76-record CORE/API-aligned provider list.
+from pathlib import Path as _Path
+import json as _json
+_CANONICAL_REGISTRY = _json.loads((_Path(__file__).resolve().parent / "official_api_registry.json").read_text(encoding="utf-8"))
+GLOBAL_DATABASE_API_ECOSYSTEM["canonical_provider_registry_ref"] = "official_api_registry.json"
+GLOBAL_DATABASE_API_ECOSYSTEM["canonical_provider_count"] = len(_CANONICAL_REGISTRY["providers"])
+GLOBAL_DATABASE_API_ECOSYSTEM["canonical_provider_modules"] = {
+    provider["provider_id"]: f'{provider["provider_id"]}_database_api_ecosystem/provider.json'
+    for provider in _CANONICAL_REGISTRY["providers"]
+}

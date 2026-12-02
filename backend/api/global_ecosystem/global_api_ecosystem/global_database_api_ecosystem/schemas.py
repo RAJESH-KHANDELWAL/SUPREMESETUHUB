@@ -10,3 +10,5 @@ class EcosystemStatus(BaseModel):
     live_connection_verified: bool
     provider_count: int
     timestamp: str
+    official_documentation_references: int = 0
+    not_verified_count: int = 0

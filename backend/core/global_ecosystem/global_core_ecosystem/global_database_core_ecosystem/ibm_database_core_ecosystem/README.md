@@ -1,8 +1,11 @@
-# Provider Database Core Package
+# IBM — Database CORE package
 
-This directory is a provider-specific metadata and policy boundary for Global Database Core.
+- Provider ID: `ibm`
+- Provider type: `cloud_database_provider`
+- Technology family: `multi_model`
+- Products / technologies: Db2;Cloud Databases for PostgreSQL;Cloud Databases for MongoDB;Cloud Databases for Redis
+- Interface classification: `MANAGEMENT_API_AND_CLIENT_INTERFACES`
+- Official documentation evidence: `NOT_VERIFIED`
+- Runtime status: `METADATA_ONLY`
 
-- Provider identity and lifecycle metadata are declared in `ecosystem_manifest.json`.
-- Shared contract/configuration conventions are documented by the parent Global Database Core README.
-- The ten responsibility folders separate authentication, capabilities, documentation, events, lifecycle, models, schemas, security, services and tests.
-- This package is a scaffold only. It does not ship a database driver, credentials, connection pool, query executor or live adapter.
+This is a provider-neutral CORE taxonomy package. It does not open connections, run queries or alter data.
