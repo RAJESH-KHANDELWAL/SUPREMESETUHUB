@@ -1,0 +1,15 @@
+{
+  "module_id": "schemas",
+  "domain_id": "CONSTRUCTION_ARCHITECTURE_AND_REAL_ESTATE_AI",
+  "domain_name": "Construction Architecture and Real Estate AI",
+  "layer": "CORE",
+  "module_name": "Schemas",
+  "purpose": "Versioned domain entities, validation and data contracts.",
+  "status": "CATALOG_DEFINED",
+  "scope": "Domain-specific contract catalogue; extend only with reviewed, non-duplicate entries.",
+  "catalog_version": "1.0.0",
+  "schema_version": "1.0.0",
+  "entities": [],
+  "validation_mode": "STRICT",
+  "backward_compatibility": "VERSIONED"
+}

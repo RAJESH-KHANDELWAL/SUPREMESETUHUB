@@ -1,0 +1,15 @@
+{
+  "module_id": "taxonomy",
+  "domain_id": "SPEECH_AUDIO_AND_VOICE_AI",
+  "domain_name": "Speech Audio and Voice AI",
+  "layer": "CORE",
+  "module_name": "Taxonomy",
+  "purpose": "Canonical subdomains, classifications and boundaries.",
+  "status": "CATALOG_DEFINED",
+  "scope": "Domain-specific contract catalogue; extend only with reviewed, non-duplicate entries.",
+  "catalog_version": "1.0.0",
+  "taxonomy_model": "domain-subdomain-capability",
+  "classifications": [],
+  "subdomains": [],
+  "review_required": true
+}
