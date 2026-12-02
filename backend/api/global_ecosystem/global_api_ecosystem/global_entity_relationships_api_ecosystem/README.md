@@ -5,8 +5,8 @@ A shared, read-only API surface for source-aware directed relationships between 
 ## Architecture
 - `architecture/MASTER_ARCHITECTURE.md`: API responsibilities and boundaries.
 - `architecture/architecture_manifest.json`: machine-readable API layer map.
-- `contracts/entity/` and `contracts/relationship/`: versioned contract ownership.
-- `endpoints/entity/` and `endpoints/relationship/`: resource endpoint ownership.
+- `contracts/entity/`, `contracts/relationship/` and `contracts/classification/`: versioned contract ownership.
+- `endpoints/entity/`, `endpoints/relationship/` and `endpoints/classifications/`: resource endpoint ownership.
 - `integration/providers/`: provider adapter contracts.
 - `security/`: authentication and authorization.
 - `events/webhooks/`: event delivery contracts.
