@@ -143,7 +143,9 @@ def _entity_relationship_status(self):
     label = DATA["category_name"].upper()
     slug = re.sub(r"[^A-Z0-9]+", "-", label).strip("-")
     return {"success": True, "name": f"GLOBAL {label} CORE ECOSYSTEM", "ecosystem_id": f"GLOBAL-{slug}-CORE-ECOSYSTEM", "category_key": DATA["category_key"], "category_name": DATA["category_name"], "live_connection_verified": False, "persistence_enabled": False, "write_api_enabled": False, "catalog_record_counts": {"entity_types": len(DATA["entity_types"]), "relationship_types": len(DATA["relationship_types"]), "required_attributes": len(DATA["required_attributes"])}}
-def _entity_relationship_required_fields(self): return list(DATA["required_attributes"])
+def _entity_relationship_required_fields(self):
+    if DATA["category_key"] == "global_entity_relationships": return []
+    return list(DATA["required_attributes"])
 def _entity_relationship_validate(self, record):
     from copy import deepcopy
     if not isinstance(record, dict): raise ValidationError("Relationship record must be a mapping")
