@@ -51,3 +51,12 @@ Unknown relationship-type filters return a validation error rather than silently
 Do not infer ownership, affiliation, consent, licensing or API access from names or directory listings. Store jurisdiction and applicable legal-review status where relevant. Adult-related services must be lawful, age-restricted to adults and consent-based. Exclude minors, non-consensual intimate imagery, exploitation, trafficking and illegal sexual content.
 
 This API catalogs relationship metadata; it does not independently verify claims, host adult content, verify age, process payments or connect external APIs. Those functions require separate authorized integrations and verification.
+
+
+## Canonical plural component packages
+
+Every one of the 36 API category directories now has canonical `models/`, `schemas/`, `services/`, and `events/` packages. Each package contains `__init__.py`, `README.md`, `manager.py`, and `manager.php`. Existing singular compatibility directories (`model/`, `schema/`, `service/`, `event/`) are preserved; migration must be deliberate and test-backed.
+
+The expanded layer responsibilities and request pipeline are documented in [architecture/MASTER_ARCHITECTURE.md](architecture/MASTER_ARCHITECTURE.md), with the machine-readable layer inventory in `architecture/architecture_manifest.json`.
+
+These package managers are structural facades, not complete business implementations. Write operations, persistence, and live external integrations remain disabled until their security, governance, and runtime acceptance gates are met.
