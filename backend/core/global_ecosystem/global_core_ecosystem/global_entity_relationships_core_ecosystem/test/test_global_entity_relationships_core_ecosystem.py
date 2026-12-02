@@ -1,0 +1,37 @@
+"""Top-level test entrypoint for GLOBAL ENTITY RELATIONSHIPS CORE ECOSYSTEM."""
+from pathlib import Path
+import importlib.util
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_core_ecosystem_has_36_category_packages():
+    categories = [
+        p for p in ROOT.iterdir()
+        if p.is_dir() and p.name not in {"test", "data"}
+        and (p / "manager.py").is_file()
+        and (p / "manager.php").is_file()
+        and (p / "__init__.py").is_file()
+        and (p / "README.md").is_file()
+    ]
+    assert len(categories) == 36
+
+
+def test_core_ecosystem_category_managers_are_metadata_only():
+    categories = [
+        p for p in ROOT.iterdir()
+        if p.is_dir() and p.name not in {"test", "data"}
+        and (p / "manager.py").is_file()
+    ]
+    assert len(categories) == 36
+    for folder in categories:
+        spec = importlib.util.spec_from_file_location(
+            f"core_manager_{folder.name}", folder / "manager.py"
+        )
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        status = module.get_manager().status()
+        assert status["name"].startswith("GLOBAL ")
+        assert status["name"].endswith(" CORE ECOSYSTEM")
+        assert status["live_connection_verified"] is False
+        assert status["persistence_enabled"] is False
