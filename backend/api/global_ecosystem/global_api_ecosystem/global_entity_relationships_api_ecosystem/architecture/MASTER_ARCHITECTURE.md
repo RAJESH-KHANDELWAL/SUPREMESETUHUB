@@ -5,7 +5,7 @@ Expose a versioned, secure and source-aware interface to the canonical entity an
 
 ## Separation of responsibility
 - CORE owns canonical identifiers, entity classes, predicates, temporal semantics, provenance, source authority, jurisdiction, governance and validation rules.
-- API owns HTTP/JSON transport, versioned contracts, authentication, authorization, search/query endpoints, provider adapters, ingestion orchestration, events, rate limits, audit and SDKs.
+- API owns HTTP/JSON transport, versioned contracts, authentication, authorization, search/query endpoints, provider adapters, ingestion orchestration, events, rate limits, audit, SDKs and read-only standards/interoperability adapters.
 - Provider-specific payloads are mapped into canonical CORE contracts by versioned adapters. Original source payload references and transformation lineage must be retained where lawful.
 
 ## Resource model
@@ -33,3 +33,7 @@ Implement idempotent ingestion, checkpointed sync, retry with backoff, dead-lett
 
 ## Production gates
 No production readiness claim until contracts, authz, security, provider terms, integration tests, monitoring, incident response, backup, retention and jurisdictional review pass.
+
+
+## Standards and interoperability
+The CORE ecosystem owns the canonical standards catalog. API exposes it through a read-only adapter and may serialize approved data using RDF/JSON-LD or other versioned formats only after conformance tests are implemented. Google AIP-121 and AIP-191 are design guidance references, not international standards. API must not create an independent standards registry or claim conformance merely because a reference is cataloged.

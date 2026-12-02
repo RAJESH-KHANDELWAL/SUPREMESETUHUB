@@ -59,9 +59,13 @@
     {
       "id": "testing_release",
       "responsibility": "Contract tests, provider conformance, security tests, release gates and deprecation policy."
+    },
+    {
+      "id": "interoperability",
+      "responsibility": "Expose CORE-owned standards, vocabulary and linked-data reference catalogs through versioned, read-only API adapters."
     }
   ],
-  "layer_count": 14,
+  "layer_count": 15,
   "implementation_boundary": {
     "write_endpoints": false,
     "credentials_configured": false,

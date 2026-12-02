@@ -20,10 +20,9 @@ The repository's 36 child category folders remain useful project subject areas; 
 ## Official standards and source registers
 - `standards/catalog.json`: fourteen curated technical standards, policies and API design references, linked to the source registry.
 - `sources/official_authorities/catalog.json`: government registries, international identifier authorities, statistical classification authorities, open-data portals, standards bodies, aggregators and community knowledge graphs.
-- New `standards/catalog.json`: standards and technical specification references.
 - Existing `global_entity_relationships_official_source_inventory.json`: curated initial source snapshot.
 
-The new source register includes first-party references for GLEIF, UK Companies House, SEC EDGAR, India MCA/CDM and OGD, MoSPI NIC-2025, UNSD ISIC Rev.5, ACRA Singapore, ASIC Australia, Corporations Canada, EU BRIS, OpenCorporates, LSEG PermID, Wikidata, Open Ownership BODS, W3C specifications and ISO identifier/legal-form standards. The register is curated and non-exhaustive. Different source classes are not interchangeable.
+The source register includes first-party references for GLEIF and its Level 2 policy, IETF RFC 3986/9110, Google AIP-121/AIP-191 guidance, UK Companies House, SEC EDGAR, India MCA/CDM and OGD, MoSPI NIC-2025, UNSD ISIC Rev.5, ACRA Singapore, ASIC Australia, Corporations Canada, EU BRIS, OpenCorporates, LSEG PermID, Wikidata, Open Ownership BODS, W3C specifications and ISO identifier/legal-form standards. The register is curated and non-exhaustive. Different source classes are not interchangeable.
 
 ## Taxonomy policy
 Project-defined classes and predicates must not be represented as official UN, ISO, W3C or government classifications. The initial project catalogs are drafts and require definition, scope, semantic review and versioning. Official classifications are mapped by source and version.

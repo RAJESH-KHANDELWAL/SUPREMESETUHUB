@@ -1,41 +1,48 @@
 # GLOBAL ENTITY RELATIONSHIPS API ECOSYSTEM
 
-A shared, read-only API surface for source-aware directed relationships between canonical entities. API is the secure transport and provider-integration plane for canonical semantics owned by CORE. Existing subject folders classify project domains; they do not imply an exhaustive global taxonomy or separate provider integrations.
+A shared API surface for source-aware directed relationships between canonical entities. API is the secure transport and provider-integration plane; CORE owns canonical semantics, taxonomies, standards references, evidence rules and governance. Existing subject folders are useful project domains, not a complete global universe.
 
-## Architecture
-- `architecture/MASTER_ARCHITECTURE.md`: API responsibilities and boundaries.
-- `architecture/architecture_manifest.json`: machine-readable API layer map.
-- `contracts/entity/`, `contracts/relationship/` and `contracts/classification/`: versioned contract ownership.
-- `endpoints/entity/`, `endpoints/relationship/` and `endpoints/classifications/`: resource endpoint ownership.
+## Architecture packages
+- `architecture/MASTER_ARCHITECTURE.md`: API responsibilities and security boundaries.
+- `architecture/architecture_manifest.json`: machine-readable API layer map (15 responsibility layers).
+- `contracts/entity/`, `contracts/relationship/`, `contracts/classification/`: versioned request/response contracts.
+- `endpoints/entity/`, `endpoints/relationship/`, `endpoints/classifications/`: endpoint ownership.
 - `integration/providers/`: provider adapter contracts.
 - `security/`: authentication and authorization.
 - `events/webhooks/`: event delivery contracts.
 - `observability/audit/`: audit and operational visibility.
 - `developer_experience/sdk/`: SDK, CLI and documentation ownership.
+- `standards/`: read-only adapter to CORE's canonical standards catalog.
 
-## Existing machine-readable registries
-- `data/official_interoperability_standards_registry.json`: W3C/IETF graph exchange, query, validation, identifier and HTTP transport specifications.
-- `data/api_capability_registry.json`: local read-only routes and explicitly unimplemented capabilities.
-- `data/entity_relationships.json`: runtime relationship records; intentionally empty.
-- `schemas/relationship-record.schema.json`: JSON Schema record contract.
+## Canonical CORE references
+- CORE entity taxonomy: 279 project-defined draft entity classes.
+- CORE relationship taxonomy: 177 project-defined draft predicates; not all are promoted to runtime API vocabulary.
+- CORE domain families: 32 project-defined families.
+- CORE standards/design reference catalog: 14 curated entries.
+- CORE authority/source register: 28 curated source records.
+- API provider inventory: ten documented API or dataset interfaces with access, jurisdiction and coverage limitations.
 
-The standards registry does not imply every listed protocol is implemented. There is no SPARQL or GraphQL endpoint, external provider integration, write API or automated verification at this stage.
+These are curated project snapshots, not a universal official global taxonomy. Project terms remain drafts and must not be represented as official UN, ISO, W3C or government classifications. Every relationship assertion defaults to `UNVERIFIED`.
 
-## Official API/provider research
-Machine-readable catalog: `global_entity_relationships_official_api_inventory.json`. It includes first-party documented API/service or government dataset API interfaces such as GLEIF, UK Companies House, U.S. SEC EDGAR, India OGD Company Master Data, Singapore ACRA, Corporations Canada, ASIC restricted register API services, OpenCorporates, LSEG PermID and Wikidata. Government registers, identifier services, data portals, aggregators and community graphs retain distinct source classes, access terms, coverage and limitations.
+## Runtime vocabulary and record contract
+The existing root runtime registry currently validates 21 relationship labels. This runtime vocabulary is distinct from the broader 177-predicate draft taxonomy in CORE; promotion requires semantic review, inverse/domain-range rules, qualifier schemas, compatibility tests and an explicit version change.
 
-## Canonical relationship vocabulary
-The existing shared registry accepts 21 relationship types: owns, operates, publishes, distributes, parent_of, subsidiary_of, brand_of, founded_by, partner_of, resells, provides_api_to, hosts_content_for, licenses_content_to, age_verifies_for, verifies_consent_for, moderates_for, processes_payments_for, handles_payouts_for, provides_safety_support_to, supplies_technology_to and affiliated_with. CORE remains the canonical definition source.
-
-## Record contract
-- Required: stable relationship_id, source_entity_id, target_entity_id and canonical relationship_type.
-- Optional verification_status: UNVERIFIED (default), PENDING_REVIEW, VERIFIED, REJECTED or EXPIRED.
-- Optional source_urls: absolute HTTP(S) evidence URLs.
+- Required: stable `relationship_id`, `source_entity_id`, `target_entity_id` and canonical `relationship_type`.
+- Default verification: `UNVERIFIED`.
+- Optional evidence: absolute HTTP(S) source URLs and structured evidence references.
 - Optional metadata: JSON object.
-- Relationship IDs must be unique; source and target must be non-empty and different; VERIFIED records require at least one valid HTTP(S) evidence URL.
+- Relationship IDs must be unique; source and target must be non-empty and different; VERIFIED records require valid evidence.
 - JSON Schema: `schemas/relationship-record.schema.json`.
 
-The registry starts empty. No relationship, ownership, affiliation, consent, licensing, API access or legal status is asserted until evidence is supplied and reviewed.
+The runtime relationship registry starts empty. No ownership, affiliation, consent, licensing, API access or legal status is asserted until evidence is supplied and reviewed.
+
+## Standards and interoperability
+`standards/manager.py` and `standards/manager.php` read the CORE-owned `standards/catalog.json`; no duplicate API standards catalog is maintained. Google AIP-121/AIP-191 are vendor design guidance, IETF RFC 3986/9110 are protocol standards, and GLEIF Level 2 is a scoped parent-relationship policy/data standard. Their record types and limitations remain distinct.
+
+There is no SPARQL or GraphQL endpoint, external provider integration, write API or automated relationship verification enabled by this architecture foundation.
+
+## Official API/provider research
+Machine-readable catalog: `global_entity_relationships_official_api_inventory.json`. It includes first-party documented interfaces such as GLEIF, UK Companies House, U.S. SEC EDGAR, India OGD Company Master Data, Singapore ACRA, Corporations Canada, ASIC restricted register API services, OpenCorporates, LSEG PermID and Wikidata. Government registers, identifier services, data portals, aggregators and community graphs retain distinct source classes, access terms, coverage and limitations.
 
 ## Existing read-only endpoints
 - GET /api/v1/global-api-ecosystem/global/entity-relationships/status
@@ -48,4 +55,4 @@ Unknown relationship-type filters return a validation error rather than silently
 Normal, Standard, Advanced, Enterprise and Supreme are capability/governance labels only; they do not imply integration, entitlement, verification or service guarantees.
 
 ## Integration and security boundary
-All catalog entries remain `NOT_IMPLEMENTED`; credentials remain `NOT_CONFIGURED`; live validation remains `NOT_RUN`. Canonical entity and predicate IDs come from CORE. Provider-specific fields require namespaced extensions and explicit mappings. Preserve source record references, retrieval timestamps, jurisdiction and transformation lineage. Mutating endpoints remain disabled until authentication, authorization, idempotency, governance and audit controls are implemented and reviewed. No credentials or secrets are committed to source control.
+All catalog integrations remain `NOT_IMPLEMENTED`; credentials remain `NOT_CONFIGURED`; live validation remains `NOT_RUN`. Canonical entity and predicate IDs come from CORE. Provider-specific fields require namespaced extensions and explicit mappings. Preserve source record references, retrieval timestamps, jurisdiction and transformation lineage. Mutating endpoints remain disabled until authentication, authorization, idempotency, governance and audit controls are implemented and reviewed. No credentials or secrets are committed to source control.

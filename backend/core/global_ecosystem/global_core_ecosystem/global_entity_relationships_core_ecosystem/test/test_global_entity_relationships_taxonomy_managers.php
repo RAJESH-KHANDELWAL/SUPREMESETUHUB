@@ -56,6 +56,15 @@ $legacyStandards = StandardsManager::catalog();
 if (count($legacyStandards) !== 14 || StandardsManager::status()['standard_reference_count'] !== 14) {
     throw new RuntimeException('Legacy CORE standards manager must delegate to the nine-record canonical catalog.');
 }
+$apiRoot = dirname(__DIR__, 5) . '/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem';
+require_once $apiRoot . '/standards/manager.php';
+$apiStandardsDocument = \\GlobalEntityRelationships\\API\\Standards\\Manager::catalog();
+$apiStandardsStatus = \\GlobalEntityRelationships\\API\\Standards\\Manager::status();
+if (count($apiStandardsDocument['standards'] ?? []) !== 14
+    || $apiStandardsStatus['standard_count'] !== 14
+    || $apiStandardsStatus['source_of_truth'] !== 'CORE') {
+    throw new RuntimeException('API standards adapter must delegate to the fourteen-record CORE catalog.');
+}
 require_once __DIR__ . '/../quality/manager.php';
 $qualityDocument = \GlobalEntityRelationships\Core\Quality\Manager::catalog();
 $qualityStatus = \GlobalEntityRelationships\Core\Quality\Manager::status();
