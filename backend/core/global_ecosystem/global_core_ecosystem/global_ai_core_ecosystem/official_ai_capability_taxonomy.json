@@ -1,0 +1,220 @@
+{
+  "ecosystem_id": "GLOBAL-AI-CORE-ECOSYSTEM",
+  "taxonomy_version": "1.0.0",
+  "verified_on": "2026-12-02",
+  "scope_note": "A source-backed classification aid, not a claim that any standards body publishes one universally exhaustive AI taxonomy. External frameworks, operational domains and internal registers are separate layers.",
+  "external_frameworks": [
+    {
+      "framework_id": "UK_GOV_AI_SECTOR_STUDY_2025",
+      "publisher": "UK Government",
+      "title": "Artificial Intelligence Sector Study 2025",
+      "source_url": "https://www.gov.uk/government/publications/artificial-intelligence-sector-study-2025",
+      "framework_type": "capability_grouping",
+      "scope_note": "UK sector capability grouping; useful discovery taxonomy, not a global standard.",
+      "capability_group_count": 11
+    },
+    {
+      "framework_id": "OECD_AI_SYSTEM_CLASSIFICATION",
+      "publisher": "OECD",
+      "title": "OECD Framework for the Classification of AI Systems",
+      "source_url": "https://oecd.ai/en/classification",
+      "framework_type": "system_classification",
+      "dimensions": [
+        "People and Planet",
+        "Economic Context",
+        "Data and Input",
+        "AI Model",
+        "Task and Output"
+      ]
+    },
+    {
+      "framework_id": "NIST_AI_RMF_1_0",
+      "publisher": "NIST",
+      "title": "Artificial Intelligence Risk Management Framework 1.0",
+      "source_url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "framework_type": "risk_lifecycle",
+      "functions": [
+        "GOVERN",
+        "MAP",
+        "MEASURE",
+        "MANAGE"
+      ]
+    },
+    {
+      "framework_id": "ISO_IEC_22989_2022",
+      "publisher": "ISO/IEC",
+      "title": "Information technology — Artificial intelligence — Artificial intelligence concepts and terminology",
+      "source_url": "https://www.iso.org/standard/74296.html",
+      "framework_type": "terminology"
+    },
+    {
+      "framework_id": "ISO_IEC_5338_2023",
+      "publisher": "ISO/IEC",
+      "title": "Information technology — Artificial intelligence — AI system life cycle processes",
+      "source_url": "https://www.iso.org/standard/811 ಅಥವಾ.html",
+      "framework_type": "lifecycle"
+    }
+  ],
+  "uk_capability_groups": [
+    {
+      "id": "NATURAL_LANGUAGE_APPLICATIONS",
+      "name": "Natural language applications",
+      "scope": "Language understanding, dialogue, text generation, translation and text analytics."
+    },
+    {
+      "id": "AI_IMPLEMENTATION",
+      "name": "AI implementation",
+      "scope": "AI strategy, adoption, integration, deployment, enablement and training."
+    },
+    {
+      "id": "PERCEPTUAL_SYSTEMS",
+      "name": "Perceptual systems",
+      "scope": "Computer vision, image analysis, OCR, speech and audio perception."
+    },
+    {
+      "id": "AGENTIC_AI",
+      "name": "Agentic AI",
+      "scope": "AI agents, tool use, planning, multi-agent orchestration and workflow automation."
+    },
+    {
+      "id": "AI_DEVELOPMENT_AND_TRAINING",
+      "name": "AI development and training",
+      "scope": "Model development, training, fine-tuning, open-weight development and optimization."
+    },
+    {
+      "id": "KNOWLEDGE_GENERATION",
+      "name": "Knowledge generation",
+      "scope": "Generative AI, retrieval-augmented generation, knowledge synthesis and discovery."
+    },
+    {
+      "id": "AI_ASSURANCE_SAFETY_AND_GOVERNANCE",
+      "name": "AI assurance, safety and governance",
+      "scope": "Assurance, safety, ethics, fairness, trust, compliance, explainability and human oversight."
+    },
+    {
+      "id": "AUTONOMOUS_SYSTEMS",
+      "name": "Autonomous systems",
+      "scope": "Autonomous vehicles, drones, industrial autonomy and cyber-physical systems."
+    },
+    {
+      "id": "AI_FOR_SCIENCE",
+      "name": "AI for science",
+      "scope": "Scientific discovery, simulation, materials, drug design, bioinformatics and climate/earth systems."
+    },
+    {
+      "id": "EMBODIED_AI",
+      "name": "Embodied AI",
+      "scope": "Robotics, embodied agents and AI operating in physical environments."
+    },
+    {
+      "id": "AI_SECURITY",
+      "name": "AI security",
+      "scope": "AI security, threat intelligence, adversarial testing and protection of AI systems."
+    }
+  ],
+  "nist_ai_rmf_lifecycle": [
+    {
+      "id": "GOVERN",
+      "name": "Govern",
+      "purpose": "Policies, roles, accountability and risk culture."
+    },
+    {
+      "id": "MAP",
+      "name": "Map",
+      "purpose": "Context, intended use, stakeholders and risk identification."
+    },
+    {
+      "id": "MEASURE",
+      "name": "Measure",
+      "purpose": "Analysis, testing, evaluation and monitoring measures."
+    },
+    {
+      "id": "MANAGE",
+      "name": "Manage",
+      "purpose": "Prioritization, response, mitigation and ongoing risk management."
+    }
+  ],
+  "internal_master_registers": [
+    {
+      "id": "AI_FOUNDATIONS",
+      "name": "AI Foundations",
+      "scope": "AI paradigms, symbolic AI, machine learning, deep learning and foundation-model concepts.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_TECHNOLOGIES_AND_MODALITIES",
+      "name": "AI Technologies and Modalities",
+      "scope": "NLP, vision, speech, audio, video, multimodal and spatial capabilities.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_MODELS_AND_MODEL_FAMILIES",
+      "name": "AI Models and Model Families",
+      "scope": "Proprietary models, open-weight families, specialist and domain models.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_AGENTS_AND_ORCHESTRATION",
+      "name": "AI Agents and Orchestration",
+      "scope": "Agent frameworks, planning, tools, protocols, memory and orchestration.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_DATA_AND_KNOWLEDGE",
+      "name": "AI Data and Knowledge",
+      "scope": "Datasets, synthetic data, embeddings, vector stores, RAG and knowledge graphs.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_DEVELOPMENT_TRAINING_AND_EVALUATION",
+      "name": "AI Development, Training and Evaluation",
+      "scope": "Training, fine-tuning, distillation, testing, benchmarks and red teaming.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_INFRASTRUCTURE_AND_COMPUTE",
+      "name": "AI Infrastructure and Compute",
+      "scope": "Accelerators, cloud, inference, edge, deployment and serving infrastructure.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_FRAMEWORKS_SDKS_AND_OPERATIONS",
+      "name": "AI Frameworks, SDKs and Operations",
+      "scope": "Libraries, SDKs, runtimes, MLOps, LLMOps and developer tooling.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_API_AND_SERVICE_PROVIDERS",
+      "name": "AI API and Service Providers",
+      "scope": "Direct model APIs, cloud AI platforms, inference hosts, specialist media APIs and gateways.",
+      "owner_layer": "API"
+    },
+    {
+      "id": "AI_SAFETY_SECURITY_AND_GOVERNANCE",
+      "name": "AI Safety, Security and Governance",
+      "scope": "Privacy, assurance, security, policy, audit, compliance and monitoring.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "AI_APPLICATIONS_AND_INDUSTRIES",
+      "name": "AI Applications and Industries",
+      "scope": "Healthcare, agriculture, finance, education, industry, public sector and other applied domains.",
+      "owner_layer": "CORE"
+    },
+    {
+      "id": "EMERGING_AI_AND_FRONTIER_SYSTEMS",
+      "name": "Emerging AI and Frontier Systems",
+      "scope": "Robotics, scientific AI, spatial AI, digital twins and emerging technologies.",
+      "owner_layer": "CORE"
+    }
+  ],
+  "repository_operational_domain_count": 40,
+  "official_source_record_count": 31,
+  "counting_rules": [
+    "Do not add operational domains, capability groups, lifecycle functions, master registers, runtime provider entries and API provider records into one total.",
+    "A model family, framework, dataset, benchmark or research project is not automatically an API provider.",
+    "A cloud platform may expose third-party models; preserve both the platform identity and model publisher identity without double-counting them as one provider.",
+    "Provider registration and official documentation do not imply an implemented adapter, valid credentials, entitlement or live connection."
+  ],
+  "source_policy": "Prefer standards bodies, government publications and first-party vendor documentation. Record third-party directories only as discovery aids, never as final official evidence."
+}
