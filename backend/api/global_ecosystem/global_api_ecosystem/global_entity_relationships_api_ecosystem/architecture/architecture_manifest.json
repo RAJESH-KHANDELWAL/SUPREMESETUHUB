@@ -31,76 +31,100 @@
   },
   "architecture_layers": [
     {
+      "id": "entity_model",
+      "responsibility": "Canonical entity identity and typed entity references."
+    },
+    {
+      "id": "relationship_model",
+      "responsibility": "Directed predicates, inverses, cardinality, temporal scope, and qualifiers."
+    },
+    {
+      "id": "governance",
+      "responsibility": "Stewardship, lawful purpose, consent, access, retention, correction, and disputes."
+    },
+    {
+      "id": "jurisdiction",
+      "responsibility": "Territorial scope, legal applicability, and effective dates."
+    },
+    {
+      "id": "standards",
+      "responsibility": "Versioned standards and vocabulary mappings with conformance status."
+    },
+    {
+      "id": "validation",
+      "responsibility": "Schema, graph, temporal, evidence, and policy quality checks."
+    },
+    {
       "id": "authentication",
-      "responsibility": "Credential validation and authentication protocol adapters; never authorize by authentication alone."
+      "responsibility": "Credential validation and authentication protocol adapters."
     },
     {
       "id": "authorization",
-      "responsibility": "Role, scope, tenant, purpose, and attribute-based permission decisions."
+      "responsibility": "Role, scope, tenant, purpose, and attribute-based permissions."
     },
     {
       "id": "access_control",
-      "responsibility": "Least-privilege enforcement, field-level restrictions, and protected operations."
+      "responsibility": "Least-privilege and field-level access enforcement."
     },
     {
       "id": "consent",
-      "responsibility": "Purpose-bound consent records, scope, collection time, expiry, withdrawal, and evidence."
+      "responsibility": "Purpose-bound consent, scope, expiry, withdrawal, and evidence."
     },
     {
       "id": "provenance",
-      "responsibility": "Source attribution, evidence references, collection method, timestamps, and chain of custody."
+      "responsibility": "Source attribution, evidence references, and chain of custody."
     },
     {
       "id": "registry",
-      "responsibility": "Canonical identifiers, controlled vocabularies, registry lifecycle, and duplicate constraints."
+      "responsibility": "Canonical identifiers, controlled vocabularies, and duplicate constraints."
     },
     {
       "id": "discovery",
-      "responsibility": "Read-only lookup, filtering, pagination, and category discovery; no scraping by default."
+      "responsibility": "Read-only category and vocabulary lookup."
     },
     {
       "id": "integration",
-      "responsibility": "Explicit adapters, contracts, retries, timeouts, circuit breakers, and provider isolation."
+      "responsibility": "Explicit adapters with timeouts, retries, and provider isolation."
     },
     {
       "id": "persistence",
-      "responsibility": "Storage boundary, migrations, transactions, retention, backups, and deletion controls; disabled until approved."
+      "responsibility": "Storage boundary, transactions, retention, backup, and deletion controls."
     },
     {
       "id": "lifecycle",
-      "responsibility": "Proposed, active, suspended, expired, revoked, archived, and supersession transitions."
+      "responsibility": "State transitions, expiry, revocation, and supersession."
     },
     {
       "id": "monitoring",
-      "responsibility": "Operational metrics, health checks, alerts, and privacy-safe diagnostics."
+      "responsibility": "Health, metrics, alerts, and diagnostics."
     },
     {
       "id": "observability",
-      "responsibility": "Structured logs, trace correlation, redaction, and audit correlation identifiers."
+      "responsibility": "Structured logs, traces, and redaction."
     },
     {
       "id": "interoperability",
-      "responsibility": "Versioned mappings to external vocabularies and formats with provenance and conformance status."
+      "responsibility": "Versioned mappings to external vocabularies and formats."
     },
     {
       "id": "documentation",
-      "responsibility": "Architecture decisions, contracts, runbooks, threat models, and change records."
+      "responsibility": "Architecture decisions, contracts, runbooks, and change records."
     },
     {
       "id": "rate_limiting",
-      "responsibility": "Per-client quotas, abuse protection, back-pressure, and retry-after semantics."
+      "responsibility": "Quotas, abuse protection, and back-pressure."
     },
     {
       "id": "audit",
-      "responsibility": "Append-only audit events, actor attribution, reason codes, and tamper-evidence requirements."
+      "responsibility": "Append-only audit events, actor, reason, timestamp, and result."
     },
     {
       "id": "policy",
-      "responsibility": "Policy evaluation, legal basis, risk classification, and deny-by-default rules."
+      "responsibility": "Policy evaluation, legal basis, risk classification, and deny-by-default."
     },
     {
       "id": "identity_resolution",
-      "responsibility": "Entity matching and duplicate review; no biometric or sensitive-attribute inference."
+      "responsibility": "Entity matching and duplicate review without sensitive inference."
     }
   ],
   "execution_boundary": {
@@ -121,5 +145,6 @@
     "security_privacy_legal_review",
     "operational_readiness"
   ],
-  "ecosystem_type": "API"
+  "ecosystem_type": "API",
+  "architecture_layer_count": 24
 }

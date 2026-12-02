@@ -2,13 +2,16 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import importlib
 from pathlib import Path
+import sys
 import unittest
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 API_ROOT = REPOSITORY_ROOT / "backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem"
 CORE_ROOT = REPOSITORY_ROOT / "backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem"
+sys.path.insert(0, str(REPOSITORY_ROOT))
 COMPONENTS = {"models": "model", "schemas": "schema", "services": "service", "events": "event"}
 
 
@@ -80,6 +83,21 @@ class CanonicalEntityRelationshipPackageTests(unittest.TestCase):
                 ["models", "schemas", "services", "events"],
             )
             self.assertFalse(manifest["defaults"]["persistence_enabled"])
+
+
+    def test_all_architecture_layers_are_integrated(self):
+        api = importlib.import_module(
+            "backend.api.global_ecosystem.global_api_ecosystem.global_entity_relationships_api_ecosystem.architecture.manager"
+        ).get_manager().status()
+        core = importlib.import_module(
+            "backend.core.global_ecosystem.global_core_ecosystem.global_entity_relationships_core_ecosystem.architecture.manager"
+        ).get_manager().status()
+        self.assertEqual(api["component_count"], 24)
+        self.assertEqual(core["component_count"], 24)
+        self.assertTrue(api["success"])
+        self.assertTrue(core["success"])
+        self.assertFalse(api["persistence_enabled"])
+        self.assertFalse(core["persistence_enabled"])
 
 
 if __name__ == "__main__":
