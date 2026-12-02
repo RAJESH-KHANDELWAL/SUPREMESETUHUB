@@ -1,12 +1,10 @@
-"""API taxonomy data manager: Relationship Tiers."""
+"""API taxonomy data manager."""
 from __future__ import annotations
 from copy import deepcopy
 from typing import Any
-
 DATA: dict[str, Any] = {
     "category_key": "normal_standard_advanced_enterprise_supreme_relationship_tiers",
-    "category_name": "Relationship Tiers",
-    "ecosystem_type": "API",
+    "category_name": "Normal Standard Advanced Enterprise Supreme Relationship Tiers",
     "entity_types": [
         "individual_record",
         "verified_record",
@@ -30,24 +28,8 @@ DATA: dict[str, Any] = {
     ],
     "inverse_relationships": [
         {
-            "predicate": "qualifies_for_tier",
-            "inverse": "inverse_of_qualifies_for_tier"
-        },
-        {
             "predicate": "upgrades_to",
-            "inverse": "inverse_of_upgrades_to"
-        },
-        {
-            "predicate": "downgrades_to",
-            "inverse": "inverse_of_downgrades_to"
-        },
-        {
-            "predicate": "requires_evidence_for",
-            "inverse": "inverse_of_requires_evidence_for"
-        },
-        {
-            "predicate": "inherits_controls_from",
-            "inverse": "inverse_of_inherits_controls_from"
+            "inverse": "downgrades_to"
         }
     ],
     "lifecycle_states": [
@@ -95,40 +77,17 @@ DATA: dict[str, Any] = {
     ],
     "classification": "MIXED_OFFICIAL_STANDARDS_AND_PROJECT_TAXONOMY",
     "data_scope": "taxonomy_definitions_not_real_world_identity_claims",
-    "safety_boundary": "Adult-industry categories apply only to consenting adults; exclude minors, coercion, trafficking, non-consensual imagery and sexual violence.",
+    "ecosystem_type": "API",
     "api_operations": [
         "list_category",
         "get_category_catalog",
         "list_entity_types",
-        "list_relationship_types",
-        "validate_relationship_payload"
+        "list_relationship_types"
     ]
 }
-
 class EntityRelationshipCategoryAPIManager:
-    """Read-only category catalogue manager."""
-    def catalog(self) -> dict[str, Any]:
-        return deepcopy(DATA)
-    def entity_types(self) -> list[str]:
-        return list(DATA["entity_types"])
-    def relationship_types(self) -> list[str]:
-        return list(DATA["relationship_types"])
-    def status(self) -> dict[str, Any]:
-        return {
-            "success": True,
-            "category_key": DATA["category_key"],
-            "category_name": DATA["category_name"],
-            "catalog_record_counts": {
-                "entity_types": len(DATA["entity_types"]),
-                "relationship_types": len(DATA["relationship_types"]),
-                "required_attributes": len(DATA["required_attributes"]),
-            },
-            "write_api_enabled": False,
-            "live_external_integration_verified": False,
-            "classification": DATA["classification"],
-        }
-
-def get_manager() -> EntityRelationshipCategoryAPIManager:
-    return EntityRelationshipCategoryAPIManager()
-
-__all__ = ["DATA", "get_manager", "EntityRelationshipCategoryAPIManager"]
+    def catalog(self) -> dict[str, Any]: return deepcopy(DATA)
+    def entity_types(self) -> list[str]: return list(DATA["entity_types"])
+    def relationship_types(self) -> list[str]: return list(DATA["relationship_types"])
+    def status(self) -> dict[str, Any]: return {"success": True, "category_key": DATA["category_key"], "category_name": DATA["category_name"], "catalog_record_counts": {"entity_types": len(DATA["entity_types"]), "relationship_types": len(DATA["relationship_types"]), "required_attributes": len(DATA["required_attributes"])}, "write_api_enabled": False, "live_external_integration_verified": False}
+def get_manager() -> EntityRelationshipCategoryAPIManager: return EntityRelationshipCategoryAPIManager()
