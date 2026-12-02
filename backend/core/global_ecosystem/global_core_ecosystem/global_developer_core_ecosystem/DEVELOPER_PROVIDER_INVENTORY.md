@@ -1,0 +1,98 @@
+# Global Developer CORE Provider Inventory
+
+- Canonical provider references: 65
+- Capability categories: 20
+- CORE modules per provider: 10
+- Provider package roots: 65
+- Provider-specific live integrations: 0
+
+## Categories
+- ai_developer_platform
+- api_design_testing_and_management
+- artifact_and_package_management
+- backend_as_a_service
+- build_and_package_tooling
+- ci_cd_and_release_automation
+- cloud_developer_platforms
+- code_quality_and_security
+- collaboration_and_work_management
+- configuration_and_automation
+- containers_and_orchestration
+- developer_ide_and_coding_agents
+- infrastructure_as_code
+- internal_developer_platforms
+- mobile_platforms
+- observability_and_monitoring
+- observability_and_search
+- programming_languages_and_runtimes
+- source_control_and_code_hosting
+- web_servers_and_networking
+
+## Provider packages
+- **Anthropic** (`anthropic`) — ai_developer_platform
+- **Apple Developer** (`apple`) — mobile_platforms
+- **Atlassian Developer** (`atlassian`) — collaboration_and_work_management
+- **AWS Developer Tools** (`aws`) — cloud_developer_platforms
+- **Cohere** (`cohere`) — ai_developer_platform
+- **DeepSeek** (`deepseek`) — ai_developer_platform
+- **GitHub** (`github`) — source_control_and_code_hosting
+- **Google for Developers** (`google`) — cloud_developer_platforms
+- **Hugging Face** (`huggingface`) — ai_developer_platform
+- **Microsoft Developer** (`microsoft`) — cloud_developer_platforms
+- **Mistral AI** (`mistral`) — ai_developer_platform
+- **NVIDIA Developer** (`nvidia`) — ai_developer_platform
+- **OpenAI** (`openai`) — ai_developer_platform
+- **Ansible** (`ansible`) — configuration_and_automation
+- **Azure DevOps** (`azure_devops`) — source_control_and_code_hosting
+- **Bitbucket** (`bitbucket`) — source_control_and_code_hosting
+- **Buildkite** (`buildkite`) — ci_cd_and_release_automation
+- **CircleCI** (`circleci`) — ci_cd_and_release_automation
+- **Cloudflare Developers** (`cloudflare`) — cloud_developer_platforms
+- **Codeberg** (`codeberg`) — source_control_and_code_hosting
+- **Cursor** (`cursor`) — developer_ide_and_coding_agents
+- **Datadog** (`datadog`) — observability_and_monitoring
+- **DigitalOcean** (`digitalocean`) — cloud_developer_platforms
+- **Docker** (`docker`) — containers_and_orchestration
+- **Elastic** (`elastic`) — observability_and_search
+- **Firebase** (`firebase`) — backend_as_a_service
+- **Fly.io** (`flyio`) — cloud_developer_platforms
+- **Git** (`git`) — source_control_and_code_hosting
+- **GitLab** (`gitlab`) — source_control_and_code_hosting
+- **Grafana** (`grafana`) — observability_and_monitoring
+- **Gradle** (`gradle`) — build_and_package_tooling
+- **HashiCorp** (`hashicorp`) — infrastructure_as_code
+- **Heroku** (`heroku`) — cloud_developer_platforms
+- **IBM Cloud Developer** (`ibm`) — cloud_developer_platforms
+- **JetBrains** (`jetbrains`) — developer_ide_and_coding_agents
+- **Jenkins** (`jenkins`) — ci_cd_and_release_automation
+- **JFrog** (`jfrog`) — artifact_and_package_management
+- **Kubernetes** (`kubernetes`) — containers_and_orchestration
+- **Netlify** (`netlify`) — cloud_developer_platforms
+- **New Relic** (`newrelic`) — observability_and_monitoring
+- **NGINX** (`nginx`) — web_servers_and_networking
+- **npm** (`npm`) — artifact_and_package_management
+- **Oracle Cloud Infrastructure** (`oracle_cloud`) — cloud_developer_platforms
+- **Postman** (`postman`) — api_design_testing_and_management
+- **Pulumi** (`pulumi`) — infrastructure_as_code
+- **Python Package Index** (`pypi`) — artifact_and_package_management
+- **Railway** (`railway`) — cloud_developer_platforms
+- **Render** (`render`) — cloud_developer_platforms
+- **Sentry** (`sentry`) — observability_and_monitoring
+- **SonarQube** (`sonarqube`) — code_quality_and_security
+- **Sourcegraph** (`sourcegraph`) — developer_ide_and_coding_agents
+- **Supabase** (`supabase`) — backend_as_a_service
+- **Terraform** (`terraform`) — infrastructure_as_code
+- **Vercel** (`vercel`) — cloud_developer_platforms
+- **Visual Studio Code** (`vscode`) — developer_ide_and_coding_agents
+- **OpenTelemetry** (`opentelemetry`) — observability_and_monitoring
+- **Apache Maven** (`maven`) — build_and_package_tooling
+- **Python** (`python`) — programming_languages_and_runtimes
+- **Node.js** (`nodejs`) — programming_languages_and_runtimes
+- **PHP** (`php`) — programming_languages_and_runtimes
+- **Ruby** (`ruby`) — programming_languages_and_runtimes
+- **Go** (`go`) — programming_languages_and_runtimes
+- **Rust** (`rust`) — programming_languages_and_runtimes
+- **Backstage** (`backstage`) — internal_developer_platforms
+- **Prometheus** (`prometheus`) — observability_and_monitoring
+
+Catalog registration represents normalized inventory and metadata scaffolding only; it does not imply a working SDK, adapter or live integration.
