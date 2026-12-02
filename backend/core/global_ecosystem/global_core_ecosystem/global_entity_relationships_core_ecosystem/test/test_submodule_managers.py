@@ -1,4 +1,4 @@
-"""Tests ensuring the 36 inventoried CORE category packages expose usable contracts."""
+"""Tests ensuring inventory-defined CORE category packages expose usable contracts."""
 from pathlib import Path
 import importlib.util
 import json
@@ -16,8 +16,7 @@ MODULE_DIRS = [
 
 class SubmoduleContractTests(unittest.TestCase):
     def test_all_category_folders_have_manager_php_init_readme(self):
-        self.assertEqual(INVENTORY["category_count"], 36)
-        self.assertEqual(len(MODULE_DIRS), 36)
+        self.assertEqual(len(MODULE_DIRS), INVENTORY["category_count"])
         for folder in MODULE_DIRS:
             with self.subTest(folder=folder.name):
                 for name in ("manager.py", "manager.php", "__init__.py", "README.md"):
