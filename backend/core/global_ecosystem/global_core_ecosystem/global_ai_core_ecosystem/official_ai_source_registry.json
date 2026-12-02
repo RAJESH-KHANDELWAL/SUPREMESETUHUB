@@ -1,7 +1,7 @@
 {
   "ecosystem_id": "GLOBAL-AI-CORE-ECOSYSTEM",
-  "registry_version": "1.0.0",
-  "verification_policy": "Official vendor API/developer documentation is the primary evidence. A documentation link is not proof of live credentials, endpoint availability, or a deployed integration.",
+  "registry_version": "1.1.0",
+  "verification_policy": "Official vendor API/developer documentation is primary evidence. Record the exact product/API scope and lifecycle state. A documentation link is not proof of live credentials, endpoint availability, entitlement, or deployed integration.",
   "source_records": [
     {
       "provider_id": "openai",
@@ -156,8 +156,72 @@
       "official_docs_url": "https://docs.fireworks.ai/api-reference",
       "evidence_status": "verified_official_api_docs",
       "live_connection_verified": false
+    },
+    {
+      "provider_id": "moonshot_kimi",
+      "provider_name": "Moonshot AI / Kimi",
+      "official_docs_url": "https://www.kimi.ai/help/kimi-api/api-overview",
+      "evidence_status": "verified_official_api_docs",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "runway_ai",
+      "provider_name": "Runway",
+      "official_docs_url": "https://docs.dev.runwayml.com/",
+      "evidence_status": "verified_official_api_docs",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "cerebras",
+      "provider_name": "Cerebras Inference",
+      "official_docs_url": "https://docs.cerebras.ai/",
+      "evidence_status": "verified_official_developer_docs",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "stability_ai",
+      "provider_name": "Stability AI",
+      "official_docs_url": "https://platform.stability.ai/docs/api-reference/",
+      "evidence_status": "verified_official_api_reference",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "elevenlabs",
+      "provider_name": "ElevenLabs",
+      "official_docs_url": "https://elevenlabs.io/docs/api-reference/introduction/",
+      "evidence_status": "verified_official_api_reference",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "adobe_firefly",
+      "provider_name": "Adobe Firefly Services",
+      "official_docs_url": "https://developer.adobe.com/firefly-services/docs/guides/",
+      "evidence_status": "verified_official_api_docs",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "black_forest_labs",
+      "provider_name": "Black Forest Labs",
+      "official_docs_url": "https://docs.bfl.ai/",
+      "evidence_status": "verified_official_api_docs",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "bytedance_doubao",
+      "provider_name": "ByteDance / Volcano Engine Ark (Doubao)",
+      "official_docs_url": "https://docs.volcengine.com/docs/ark/text-generation?lang=en",
+      "evidence_status": "verified_official_api_docs",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "perplexity",
+      "provider_name": "Perplexity API Platform",
+      "official_docs_url": "https://docs.perplexity.ai/",
+      "evidence_status": "official_api_platform_and_docs_reference",
+      "live_connection_verified": false
     }
   ],
   "not_a_universal_exhaustive_claim": true,
-  "refresh_policy": "Review official provider documentation quarterly and on provider/model lifecycle changes."
+  "refresh_policy": "Review official provider documentation quarterly and on provider/model lifecycle changes.",
+  "verified_on": "2026-12-02"
 }

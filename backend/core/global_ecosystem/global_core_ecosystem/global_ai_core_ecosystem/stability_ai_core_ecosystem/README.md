@@ -1,8 +1,11 @@
-# STABILITY AI CORE ECOSYSTEM
+# STABILITY AI AI CORE ECOSYSTEM
 
 Provider ID: `stability_ai`  
-Parent: GLOBAL AI CORE ECOSYSTEM  
-Runtime source: `backend/global_ecosystem/global_ai_ecosystem/stability_ai_ecosystem/`
-No dedicated provider API catalogue reference is declared in the current Global AI API tree.
+Provider type: `creative_media_api`  
+Parent: GLOBAL AI CORE ECOSYSTEM
 
-Owns identity, capability metadata, lifecycle, readiness and policy-aware discovery. API owns provider authentication and transport; ENGINE owns inference and tools. Live connection verified: No.
+Canonical runtime source: `backend/global_ecosystem/global_ai_ecosystem/stability_ai_ecosystem/`  
+Canonical API package: `backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/stability_ai_api_ecosystem`  
+Official API documentation: https://platform.stability.ai/docs/api-reference/
+
+Owns provider identity, capability metadata, lifecycle, readiness and policy-aware discovery. The API layer owns provider authentication, secret resolution, SDK clients and network transport. Integration status remains `NOT_CONFIGURED`; live connection verified: `false`. Core performs no provider API calls and never stores API keys or tokens.

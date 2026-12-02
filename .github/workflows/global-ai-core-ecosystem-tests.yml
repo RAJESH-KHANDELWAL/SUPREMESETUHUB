@@ -46,12 +46,16 @@ jobs:
           assert len(providers)>=68, len(providers)
           assert validate_provider_registry()==(), validate_provider_registry()
           source_registry=json.loads((root/"official_ai_source_registry.json").read_text())
-          assert len(source_registry["source_records"])==22
-          assert len({x["provider_id"] for x in source_registry["source_records"]})==22
+          assert len(source_registry["source_records"])==31
+          assert len({x["provider_id"] for x in source_registry["source_records"]})==31
           assert (root/"manager.py").is_file()
           assert (root/"manager.php").is_file()
           assert (root/"domain_runtime.py").is_file()
           assert len(get_manager().list_domain_inventory())==40
+          taxonomy=json.loads((root/"official_ai_capability_taxonomy.json").read_text())
+          assert len(taxonomy["uk_capability_groups"])==11
+          assert len(taxonomy["internal_master_registers"])==12
+          assert taxonomy["official_source_record_count"]==31
           for provider in providers:
               package=root/(provider["id"]+"_core_ecosystem")
               assert package.is_dir(), provider["id"]
