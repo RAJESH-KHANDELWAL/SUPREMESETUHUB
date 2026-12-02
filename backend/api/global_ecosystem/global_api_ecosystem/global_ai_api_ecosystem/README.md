@@ -1,35 +1,15 @@
 # GLOBAL AI API ECOSYSTEM
 
-This is the AI category inside `backend/api/global_ecosystem/global_api_ecosystem/`.
-It is kept separate from CORE and ENGINE.
+Google/AWS-style API provider catalogue, separate from CORE and ENGINE.
 
-## Included
-- AI provider catalogue and canonical links to existing provider ecosystems.
-- Capability taxonomy for text, image, audio, video, embeddings, code, agents and safety.
-- Service, tool and integration contracts.
-- FastAPI read-only catalogue routes.
-- Explicit connection and runtime status.
+- `official_provider_inventory.json`: canonical 22-provider documentation baseline plus candidates.
+- `catalog.py`: validated catalogue loaded from the JSON source of truth.
+- `manager.py` / `manager.php`: metadata-only Python and PHP managers.
+- `registry_service.py`: bridge to the runtime AI provider registry and adapter metadata.
+- `service.py`: provider, capability, service, tool and integration catalogue.
+- `routes.py`: FastAPI read-only routes.
+- `schemas.py`: request/response contracts.
+- `tests/test_official_provider_inventory.py`: uniqueness and readiness tests.
+- `<provider>_ai_api_ecosystem/`: provider package boundaries.
 
-## Routes
-- `GET /ai/status`
-- `GET /ai/providers`
-- `GET /ai/providers/{provider_id}`
-- `GET /ai/search?q=...`
-- `GET /ai/capabilities`
-- `GET /ai/models`
-- `GET /ai/architecture`
-- `GET /ai/services`
-- `GET /ai/tools`
-- `GET /ai/integrations`
-
-## Honest implementation status
-This commit establishes catalogue data and contracts only. Provider credentials,
-SDK adapters, live model discovery, inference execution and external connections
-are not configured. Providers remain `NOT_CONFIGURED`; runtime execution is
-disabled. Do not place API keys in source files.
-
-## Boundaries
-Do not duplicate CORE or ENGINE logic here. Provider-specific clients belong in
-future adapter modules behind normalized contracts. Adjacent adult-industry,
-payment, advertising and creator-platform directories are not automatically AI
-providers merely because they have an AI-named folder.
+See `GLOBAL_AI_API_OFFICIAL_INVENTORY.md` for provider IDs, provider types, source policy and readiness semantics. The baseline is curated, not a universal exhaustive count. All providers remain NOT_CONFIGURED; live connections verified: 0; runtime execution disabled. Never commit API keys or tokens.

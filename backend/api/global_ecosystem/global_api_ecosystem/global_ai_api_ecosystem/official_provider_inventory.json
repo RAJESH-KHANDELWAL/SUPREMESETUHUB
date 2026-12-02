@@ -1,0 +1,378 @@
+{
+  "ecosystem_id": "GLOBAL-AI-API-ECOSYSTEM",
+  "registry_version": "1.0.0",
+  "generated_at": "2026-12-02",
+  "confirmed_provider_count": 22,
+  "provider_records": [
+    {
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "provider_type": "direct_model_api",
+      "package_name": "openai_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/openai_ai_api_ecosystem",
+      "official_docs_url": "https://platform.openai.com/docs/api-reference",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "anthropic",
+      "provider_name": "Anthropic",
+      "provider_type": "direct_model_api",
+      "package_name": "anthropic_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/anthropic_ai_api_ecosystem",
+      "official_docs_url": "https://docs.anthropic.com/en/api/getting-started",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "google",
+      "provider_name": "Google Gemini",
+      "provider_type": "direct_model_api",
+      "package_name": "google_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/google_ai_api_ecosystem",
+      "official_docs_url": "https://ai.google.dev/gemini-api/docs",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "aws",
+      "provider_name": "Amazon Bedrock",
+      "provider_type": "cloud_model_platform",
+      "package_name": "aws_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/aws_ai_api_ecosystem",
+      "official_docs_url": "https://docs.aws.amazon.com/bedrock/latest/APIReference/welcome.html",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "microsoft",
+      "provider_name": "Microsoft Foundry / Azure AI",
+      "provider_type": "cloud_model_platform",
+      "package_name": "microsoft_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/microsoft_ai_api_ecosystem",
+      "official_docs_url": "https://learn.microsoft.com/en-us/azure/ai-foundry/",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "ibm",
+      "provider_name": "IBM watsonx.ai",
+      "provider_type": "enterprise_model_platform",
+      "package_name": "ibm_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/ibm_ai_api_ecosystem",
+      "official_docs_url": "https://cloud.ibm.com/apidocs/watsonx-ai",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "cohere",
+      "provider_name": "Cohere",
+      "provider_type": "direct_model_api",
+      "package_name": "cohere_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/cohere_ai_api_ecosystem",
+      "official_docs_url": "https://docs.cohere.com/reference/about",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "mistral",
+      "provider_name": "Mistral AI",
+      "provider_type": "direct_model_api",
+      "package_name": "mistral_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/mistral_ai_api_ecosystem",
+      "official_docs_url": "https://docs.mistral.ai/api/",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_type": "direct_model_api",
+      "package_name": "deepseek_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/deepseek_ai_api_ecosystem",
+      "official_docs_url": "https://api-docs.deepseek.com/",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "xai",
+      "provider_name": "xAI",
+      "provider_type": "direct_model_api",
+      "package_name": "xai_grok_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/xai_grok_ai_api_ecosystem",
+      "official_docs_url": "https://docs.x.ai/api",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "alibaba_cloud",
+      "provider_name": "Alibaba Cloud Model Studio / Qwen",
+      "provider_type": "direct_model_api",
+      "package_name": "alibaba_qwen_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/alibaba_qwen_ai_api_ecosystem",
+      "official_docs_url": "https://www.alibabacloud.com/help/en/model-studio/",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "oracle",
+      "provider_name": "Oracle OCI Generative AI",
+      "provider_type": "cloud_model_platform",
+      "package_name": "oracle_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/oracle_ai_api_ecosystem",
+      "official_docs_url": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/home.htm",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "sarvam",
+      "provider_name": "Sarvam AI",
+      "provider_type": "direct_model_api",
+      "package_name": "sarvam_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/sarvam_ai_api_ecosystem",
+      "official_docs_url": "https://docs.sarvam.ai/api-reference",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "bhashini",
+      "provider_name": "BHASHINI",
+      "provider_type": "language_platform_api",
+      "package_name": "bhashini_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/bhashini_ai_api_ecosystem",
+      "official_docs_url": "https://bhashini.gov.in/",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "krutrim",
+      "provider_name": "Krutrim",
+      "provider_type": "direct_model_api",
+      "package_name": "krutrim_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/krutrim_ai_api_ecosystem",
+      "official_docs_url": "https://docs.krutrim.com/",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "huggingface",
+      "provider_name": "Hugging Face Inference Providers",
+      "provider_type": "model_hub_inference_platform",
+      "package_name": "huggingface_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/huggingface_ai_api_ecosystem",
+      "official_docs_url": "https://huggingface.co/docs/inference-providers/index",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "groq",
+      "provider_name": "Groq",
+      "provider_type": "inference_platform",
+      "package_name": "groq_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/groq_ai_api_ecosystem",
+      "official_docs_url": "https://console.groq.com/docs/api-reference",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "nvidia",
+      "provider_name": "NVIDIA NIM",
+      "provider_type": "inference_platform",
+      "package_name": "nvidia_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/nvidia_ai_api_ecosystem",
+      "official_docs_url": "https://docs.nvidia.com/nim/",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare Workers AI",
+      "provider_type": "edge_inference_platform",
+      "package_name": "cloudflare_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/cloudflare_ai_api_ecosystem",
+      "official_docs_url": "https://developers.cloudflare.com/workers-ai/",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "replicate",
+      "provider_name": "Replicate",
+      "provider_type": "model_hosting_platform",
+      "package_name": "replicate_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/replicate_ai_api_ecosystem",
+      "official_docs_url": "https://replicate.com/docs/reference/http",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "openrouter",
+      "provider_name": "OpenRouter",
+      "provider_type": "model_gateway",
+      "package_name": "openrouter_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/openrouter_ai_api_ecosystem",
+      "official_docs_url": "https://openrouter.ai/docs/api-reference/overview",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "fireworks",
+      "provider_name": "Fireworks AI",
+      "provider_type": "inference_platform",
+      "package_name": "fireworks_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/fireworks_ai_api_ecosystem",
+      "official_docs_url": "https://docs.fireworks.ai/api-reference",
+      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    }
+  ],
+  "additional_candidates": [
+    {
+      "provider_name": "AI21 Labs",
+      "official_docs_url": "https://docs.ai21.com/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Baidu Qianfan / ERNIE",
+      "official_docs_url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/index.html",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Tencent Hunyuan",
+      "official_docs_url": "https://cloud.tencent.com/document/product/1729",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Z.ai / GLM",
+      "official_docs_url": "https://docs.z.ai/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Moonshot AI / Kimi",
+      "official_docs_url": "https://platform.moonshot.cn/docs",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "MiniMax",
+      "official_docs_url": "https://platform.minimaxi.com/document/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "ByteDance / Doubao",
+      "official_docs_url": "https://www.volcengine.com/docs/82379",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Perplexity",
+      "official_docs_url": "https://docs.perplexity.ai/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Cerebras",
+      "official_docs_url": "https://inference-docs.cerebras.ai/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Together AI",
+      "official_docs_url": "https://docs.together.ai/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "AssemblyAI",
+      "official_docs_url": "https://www.assemblyai.com/docs",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "ElevenLabs",
+      "official_docs_url": "https://elevenlabs.io/docs",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Adobe Firefly",
+      "official_docs_url": "https://developer.adobe.com/firefly-services/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Black Forest Labs",
+      "official_docs_url": "https://docs.bfl.ai/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Stability AI",
+      "official_docs_url": "https://platform.stability.ai/docs",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Runway",
+      "official_docs_url": "https://docs.dev.runwayml.com/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    },
+    {
+      "provider_name": "Suno",
+      "official_docs_url": "https://suno.com/",
+      "verification_status": "NEEDS_API_SCOPE_REVIEW",
+      "included_in_confirmed_provider_count": false
+    }
+  ],
+  "classification_note": "Curated documentation baseline, not a universal exhaustive list. Frameworks and model families belong in CORE; direct vendors, cloud platforms, inference hosts, model hubs and gateways are distinct provider types.",
+  "security_policy": "Never commit secrets; resolve keys and tokens only inside the API security boundary."
+}
