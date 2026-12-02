@@ -21,38 +21,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -73,38 +115,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -125,38 +209,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -177,38 +303,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -229,38 +397,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -281,38 +491,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -333,38 +585,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -385,38 +679,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -437,38 +773,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -489,38 +867,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -541,38 +961,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -593,38 +1055,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -645,38 +1149,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -697,38 +1243,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -749,38 +1337,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -801,38 +1431,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -853,38 +1525,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -905,38 +1619,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -957,38 +1713,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1009,38 +1807,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1061,38 +1901,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1113,38 +1995,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1165,38 +2089,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1217,38 +2183,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1269,38 +2277,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1321,38 +2371,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1373,38 +2465,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1425,38 +2559,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1477,38 +2653,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1529,38 +2747,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1581,38 +2841,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1633,38 +2935,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1685,38 +3029,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1737,38 +3123,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1789,38 +3217,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1841,38 +3311,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1893,38 +3405,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1945,38 +3499,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -1997,38 +3593,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -2049,38 +3687,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -2101,38 +3781,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -2153,38 +3875,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     },
@@ -2205,38 +3969,80 @@
       "modules": [
         {
           "id": "taxonomy",
-          "scope": "Domain boundaries and classification",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/taxonomy",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain boundaries and classification"
         },
         {
           "id": "capabilities",
-          "scope": "Capability catalogue and maturity",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/capabilities",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Capability catalogue and maturity"
         },
         {
           "id": "knowledge",
-          "scope": "Knowledge provenance and evidence",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/knowledge",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Knowledge provenance and evidence"
         },
         {
           "id": "workflows",
-          "scope": "Domain workflows and approvals",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/workflows",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Domain workflows and approvals"
         },
         {
           "id": "governance",
-          "scope": "Policy, risk, consent and audit",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/governance",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Policy, risk, consent and audit"
         },
         {
           "id": "schemas",
-          "scope": "Versioned domain data contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/schemas",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Versioned domain data contracts"
         },
         {
           "id": "services",
-          "scope": "Provider-neutral service contracts",
-          "status": "CATALOG_DEFINED"
+          "path": "modules/services",
+          "manager_files": [
+            "manager.py",
+            "manager.php"
+          ],
+          "catalog_file": "module.json",
+          "status": "CATALOG_DEFINED",
+          "scope": "Provider-neutral service contracts"
         }
       ]
     }
