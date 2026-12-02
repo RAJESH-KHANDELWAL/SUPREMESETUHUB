@@ -6,9 +6,18 @@ A shared, read-only API surface for source-aware directed relationships between 
 
 The API taxonomy mirrors the 36 subject categories in GLOBAL ENTITY RELATIONSHIPS CORE. The data/ and tests/ directories are infrastructure, not categories. Category-specific descriptions live in their respective folders.
 
+## Machine-readable registries
+
+- `data/official_interoperability_standards_registry.json`: official W3C and IETF specifications relevant to graph exchange, querying, validation, identifiers and HTTP transport.
+- `data/api_capability_registry.json`: implemented local read-only routes and explicit not-implemented capabilities.
+- `data/entity_relationships.json`: runtime relationship records; currently intentionally empty.
+- `schemas/relationship-record.schema.json`: JSON Schema record contract.
+
+The standards registry identifies relevant specifications; it does not imply that every listed protocol is implemented here. In particular, there is no SPARQL or GraphQL endpoint, external provider integration, write API or automated verification at this stage.
+
 ## Canonical relationship vocabulary
 
-The registry accepts exactly 21 relationship types: owns, operates, publishes, distributes, parent_of, subsidiary_of, brand_of, founded_by, partner_of, resells, provides_api_to, hosts_content_for, licenses_content_to, age_verifies_for, verifies_consent_for, moderates_for, processes_payments_for, handles_payouts_for, provides_safety_support_to, supplies_technology_to and affiliated_with.
+The registry accepts exactly 21 relationship types: owns, operates, publishes, distributes, parent_of, subsidiary_of, brand_of, founded_by, partner_of, resells, provides_api_to, hosts_content_for, licenses_content_to, age_verifies_for, verifies_consent_for, moderates_for, processes_payments_for, handles_payouts_for, provides_safety_support_to, supplies_technology_to and affiliated_with. The CORE registry is the canonical definition source; API enum/schema alignment must be maintained when the vocabulary changes.
 
 ## Record contract
 
