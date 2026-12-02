@@ -25,6 +25,20 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         self.assertGreaterEqual(len(predicates["records"]), 80)
         self.assertTrue(all(x["official_universal_classification"] is False for x in families["families"]))
 
+    def test_entity_and_predicate_ids_are_unique_and_inverse_links_are_closed(self):
+        entities = load(CORE / "taxonomy/entity_classes/catalog.json")["records"]
+        predicates = load(CORE / "taxonomy/relationship_predicates/catalog.json")["records"]
+        entity_ids = [x["id"] for x in entities]
+        predicate_ids = [x["id"] for x in predicates]
+        self.assertEqual(len(entity_ids), len(set(entity_ids)))
+        self.assertEqual(len(predicate_ids), len(set(predicate_ids)))
+        by_id = {x["id"]: x for x in predicates}
+        for predicate in predicates:
+            inverse_id = predicate.get("inverse_predicate_id")
+            if inverse_id:
+                self.assertIn(inverse_id, by_id)
+                self.assertEqual(by_id[inverse_id].get("inverse_predicate_id"), predicate["id"])
+
     def test_source_registry_classifies_sources_and_keeps_integrations_disabled(self):
         catalog = load(CORE / "sources/official_authorities/catalog.json")
         self.assertEqual(catalog["status"], "CURATED_NOT_EXHAUSTIVE")
