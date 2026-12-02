@@ -105,7 +105,7 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
     def test_python_and_php_managers_exist_for_major_core_and_api_packages(self):
         packages = [
             (CORE, ["architecture", "taxonomy", "taxonomy/domain_families", "taxonomy/entity_classes", "taxonomy/relationship_predicates", "taxonomy/classification_mappings", "identity/identifier_namespaces", "jurisdiction/registry_coverage", "sources/official_authorities", "standards", "identity", "graph", "provenance", "governance", "jurisdiction", "lifecycle", "validation", "quality"]),
-            (API, ["architecture", "contracts/entity", "contracts/relationship", "contracts/classification", "endpoints/entity", "endpoints/relationship", "endpoints/classifications", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit", "developer_experience/sdk", "developer_experience/sdk"]),
+            (API, ["architecture", "contracts/entity", "contracts/relationship", "contracts/classification", "endpoints/entity", "endpoints/relationship", "endpoints/classifications", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit", "developer_experience/sdk"]),
         ]
         for root, folders in packages:
             for folder in folders:
@@ -114,7 +114,7 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
                     self.assertTrue((root / folder / "manager.php").is_file())
         catalog_packages = [
             (CORE, ["identity", "graph", "provenance", "governance", "jurisdiction", "lifecycle", "validation", "quality"]),
-            (API, ["contracts/entity", "contracts/relationship", "contracts/classification", "endpoints/entity", "endpoints/relationship", "endpoints/classifications", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit"]),
+            (API, ["contracts/entity", "contracts/relationship", "contracts/classification", "endpoints/entity", "endpoints/relationship", "endpoints/classifications", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit", "developer_experience/sdk"]),
         ]
         for root, folders in catalog_packages:
             for folder in folders:
