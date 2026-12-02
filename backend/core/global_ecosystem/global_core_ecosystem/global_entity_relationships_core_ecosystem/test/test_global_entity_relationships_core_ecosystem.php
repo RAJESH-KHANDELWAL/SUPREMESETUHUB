@@ -18,7 +18,7 @@ if (count($categories) !== 36) {
     fwrite(STDERR, 'Expected 36 CORE category packages; found ' . count($categories) . PHP_EOL);
     exit(1);
 }
-require_once $root . '/global_entity_relationships_core_ecosystem/manager.php';
+require_once $root . '/manager.php';
 $status = GlobalEntityRelationshipsCoreManager::status();
 if (($status['live_connection_verified'] ?? null) !== false
     || ($status['persistence_enabled'] ?? null) !== false) {
