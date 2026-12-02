@@ -41,7 +41,7 @@ AI_DOMAIN_DEFINITIONS = {
     "MEDIA_ENTERTAINMENT_AND_GAMING_AI": "Media workflows, entertainment, games and interactive experiences.",
     "HUMAN_RESOURCES_AND_WORKFORCE_AI": "Recruitment, workforce planning and human-capital workflows.",
     "DIGITAL_TWINS_AND_SIMULATION_AI": "Digital twins, synthetic environments and simulation.",
-    "SPECIALIZED_AND_EMERGING_AI": "Specialist, cross-domain and emerging AI technologies awaiting finer classification.",
+    "SPECIALTY_CROSS_PRODUCT_AI": "Specialist, cross-domain and emerging AI technologies awaiting finer classification.",
 }
 
 _CATEGORY = {
@@ -82,7 +82,7 @@ def domain_for_provider(provider):
     for needles, domain_id in _RULES:
         if any(token in haystack for token in needles):
             return domain_id
-    return "SPECIALIZED_AND_EMERGING_AI"
+    return "SPECIALTY_CROSS_PRODUCT_AI"
 
 def list_ai_domain_inventory():
     grouped = {key: [] for key in AI_DOMAIN_DEFINITIONS}
@@ -110,7 +110,7 @@ def ai_domain_summary():
         "provider_count": sum(item["provider_count"] for item in inventory),
         "unclassified_provider_count": next(
             item["provider_count"] for item in inventory
-            if item["id"] == "SPECIALIZED_AND_EMERGING_AI"
+            if item["id"] == "SPECIALTY_CROSS_PRODUCT_AI"
         ),
         "domains": inventory,
     }
