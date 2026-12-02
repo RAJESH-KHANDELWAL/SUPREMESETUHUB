@@ -1,0 +1,135 @@
+{
+  "registry_id": "GLOBAL-ENTITY-RELATIONSHIPS-CORE-RELATIONSHIP-TYPES",
+  "schema_version": "1.0.0",
+  "registry_purpose": "Canonical internal relationship vocabulary shared with the API ecosystem.",
+  "semantic_note": "These are project-defined relationship predicates, not individually standardized W3C predicates. Map to external vocabularies only through explicit, reviewed mappings.",
+  "directionality": "Directed unless the relationship definition explicitly declares symmetric semantics.",
+  "relationship_types": [
+    {
+      "relationship_type": "owns",
+      "definition": "Ownership interest or control; legal/economic meaning must be qualified.",
+      "relationship_id": "REL-001",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "operates",
+      "definition": "Operational responsibility for an entity, service or platform.",
+      "relationship_id": "REL-002",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "publishes",
+      "definition": "Publication responsibility or publisher relationship.",
+      "relationship_id": "REL-003",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "distributes",
+      "definition": "Distribution or delivery relationship.",
+      "relationship_id": "REL-004",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "parent_of",
+      "definition": "Organizational or corporate parent relationship.",
+      "relationship_id": "REL-005",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "subsidiary_of",
+      "definition": "Subsidiary relationship; do not infer from branding.",
+      "relationship_id": "REL-006",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "brand_of",
+      "definition": "Brand is associated with or owned by an organization; evidence required for ownership claims.",
+      "relationship_id": "REL-007",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "founded_by",
+      "definition": "Founding relationship.",
+      "relationship_id": "REL-008",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "partner_of",
+      "definition": "Declared business or organizational partnership.",
+      "relationship_id": "REL-009",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "resells",
+      "definition": "Authorized reseller relationship.",
+      "relationship_id": "REL-010",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "provides_api_to",
+      "definition": "API provider-to-consumer relationship.",
+      "relationship_id": "REL-011",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "hosts_content_for",
+      "definition": "Hosting or infrastructure relationship.",
+      "relationship_id": "REL-012",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "licenses_content_to",
+      "definition": "Content licensing relationship.",
+      "relationship_id": "REL-013",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "age_verifies_for",
+      "definition": "Age-assurance service relationship; does not assert successful verification.",
+      "relationship_id": "REL-014",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "verifies_consent_for",
+      "definition": "Consent-record or verification service relationship; does not itself prove consent.",
+      "relationship_id": "REL-015",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "moderates_for",
+      "definition": "Trust-and-safety moderation service relationship.",
+      "relationship_id": "REL-016",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "processes_payments_for",
+      "definition": "Payment processing service relationship.",
+      "relationship_id": "REL-017",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "handles_payouts_for",
+      "definition": "Payout service relationship.",
+      "relationship_id": "REL-018",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "provides_safety_support_to",
+      "definition": "Safety support relationship.",
+      "relationship_id": "REL-019",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "supplies_technology_to",
+      "definition": "Technology supplier relationship.",
+      "relationship_id": "REL-020",
+      "default_verification_status": "UNVERIFIED"
+    },
+    {
+      "relationship_type": "affiliated_with",
+      "definition": "General affiliation; must not be used as a substitute for a more precise predicate.",
+      "relationship_id": "REL-021",
+      "default_verification_status": "UNVERIFIED"
+    }
+  ]
+}
