@@ -13,6 +13,9 @@ The repository's 36 child category folders remain useful project subject areas; 
 - `taxonomy/domain_families/catalog.json`: project domain-family partitions.
 - `taxonomy/entity_classes/catalog.json`: project entity-class draft.
 - `taxonomy/relationship_predicates/catalog.json`: project relationship-predicate draft.
+- `taxonomy/classification_mappings/catalog.json`: version-aware crosswalk references to official standards and national classifications.
+- `identity/identifier_namespaces/catalog.json`: issuer- and jurisdiction-qualified identifier namespaces.
+- `jurisdiction/registry_coverage/catalog.json`: declared geographic coverage and limitations of known registry sources.
 
 ## Official standards and source registers
 - Existing `data/official_semantic_standards_registry.json`: semantic standards and vocabulary references already used by CORE.
