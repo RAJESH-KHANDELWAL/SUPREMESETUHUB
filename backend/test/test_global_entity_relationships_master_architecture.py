@@ -76,6 +76,19 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         standards_manager = standards_module.get_manager()
         self.assertEqual(len(standards_manager.load_catalog()["standards"]), 9)
         self.assertEqual(standards_manager.status()["standard_count"], 9)
+        quality = load(CORE / "quality/catalog.json")
+        self.assertEqual(quality["status"], "DRAFT_WITH_OPEN_REVIEW_ITEMS")
+        self.assertEqual(quality["metrics"]["entity_class_count"], len(load(CORE / "taxonomy/entity_classes/catalog.json")["records"]))
+        self.assertEqual(quality["metrics"]["relationship_predicate_count"], len(load(CORE / "taxonomy/relationship_predicates/catalog.json")["records"]))
+        self.assertEqual(quality["metrics"]["unresolved_inverse_predicate_ids"], ["has_parent"])
+        quality_spec = importlib.util.spec_from_file_location(
+            "core_taxonomy_quality_manager", CORE / "quality/manager.py"
+        )
+        quality_module = importlib.util.module_from_spec(quality_spec)
+        quality_spec.loader.exec_module(quality_module)
+        quality_manager = quality_module.get_manager()
+        self.assertEqual(quality_manager.status()["finding_count"], 5)
+        self.assertEqual(quality_manager.status()["open_finding_count"], 5)
 
     def test_api_provider_catalog_does_not_claim_live_integrations(self):
         catalog = load(API / "global_entity_relationships_official_api_inventory.json")

@@ -18,8 +18,8 @@ The repository's 36 child category folders remain useful project subject areas; 
 - `jurisdiction/registry_coverage/catalog.json`: declared geographic coverage and limitations of known registry sources.
 
 ## Official standards and source registers
-- Existing `data/official_semantic_standards_registry.json`: semantic standards and vocabulary references already used by CORE.
-- New `sources/official_authorities/catalog.json`: government registries, international identifier authorities, statistical classification authorities, open-data portals, standards bodies, aggregators and community knowledge graphs.
+- `standards/catalog.json`: nine curated technical standards and specification references, linked to the source registry.
+- `sources/official_authorities/catalog.json`: government registries, international identifier authorities, statistical classification authorities, open-data portals, standards bodies, aggregators and community knowledge graphs.
 - New `standards/catalog.json`: standards and technical specification references.
 - Existing `global_entity_relationships_official_source_inventory.json`: curated initial source snapshot.
 
@@ -49,3 +49,7 @@ Reference: `backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json` (GLOBAL_TO_SUPREME_MA
 
 ## Scope, privacy and safety
 No production graph persistence, unrestricted write API, live source adapter, automatic identity merge or real-world relationship verification is enabled by this architecture change. A source URL and a VERIFIED label are evidence metadata, not independent verification. Apply lawful purpose, data minimization, least privilege, jurisdictional review, retention limits, consent where required and safety controls. Do not infer sensitive personal attributes or private relationships from names, group membership or public profile proximity.
+
+
+## Taxonomy quality status
+The current machine-readable quality audit is `quality/catalog.json`. It records open review work rather than presenting the draft taxonomy as complete: 279 entity definitions need semantic authoring, 177 predicates need domain/range review, 20 qualifier schemas are missing, and the inverse for `has_parent` remains unresolved. These gaps must be closed before production writes or verified claims are enabled.

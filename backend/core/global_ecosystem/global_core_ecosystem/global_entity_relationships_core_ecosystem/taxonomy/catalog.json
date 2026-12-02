@@ -5,7 +5,8 @@
   "catalogs": [
     "domain_families/catalog.json",
     "entity_classes/catalog.json",
-    "relationship_predicates/catalog.json"
+    "relationship_predicates/catalog.json",
+    "classification_mappings/catalog.json"
   ],
   "policy": "Project-defined classifications remain distinct from external official classifications."
 }

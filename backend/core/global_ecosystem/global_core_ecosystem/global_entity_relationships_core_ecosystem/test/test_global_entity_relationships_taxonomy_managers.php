@@ -51,5 +51,13 @@ $standardsStatus = \GlobalEntityRelationships\Core\Standards\Manager::status();
 if (count($standardsDocument['standards'] ?? []) !== 9 || $standardsStatus['standard_count'] !== 9) {
     throw new RuntimeException('CORE standards catalog must expose all nine curated reference standards.');
 }
+require_once __DIR__ . '/../quality/manager.php';
+$qualityDocument = \\GlobalEntityRelationships\\Core\\Quality\\Manager::catalog();
+$qualityStatus = \\GlobalEntityRelationships\\Core\\Quality\\Manager::status();
+if (count($qualityDocument['findings'] ?? []) !== 5
+    || $qualityStatus['finding_count'] !== 5
+    || $qualityStatus['open_finding_count'] !== 5) {
+    throw new RuntimeException('CORE taxonomy quality manager must expose all five open review findings.');
+}
 
 echo "CORE taxonomy managers: 279 entity classes, 177 predicates, reciprocal inverse integrity passed.\n";
