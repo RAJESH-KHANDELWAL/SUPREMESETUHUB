@@ -1,33 +1,34 @@
-"""API Architecture Foundation manager. Defines the transport and integration plane around CORE contracts."""
+"""Architecture manifest and layer-manager inventory."""
 from __future__ import annotations
-
-from pathlib import Path
 import json
-
+from pathlib import Path
 
 class Manager:
-    ECOSYSTEM = "API"
-    COMPONENT = "API Architecture Foundation"
-    IMPLEMENTATION_STATUS = "CONTRACT_AND_CATALOG_FOUNDATION"
-
     def status(self):
+        root = Path(__file__).resolve().parent
+        manifest = json.loads((root / "architecture_manifest.json").read_text(encoding="utf-8"))
+        layers = manifest.get("layers", [])
+        checks = []
+        for item in layers:
+            layer_dir = root / "layers" / item["id"]
+            checks.append({
+                "id": item["id"],
+                "directory_present": layer_dir.is_dir(),
+                "manager_py_present": (layer_dir / "manager.py").is_file(),
+                "manager_php_present": (layer_dir / "manager.php").is_file(),
+            })
+        complete = all(x["directory_present"] and x["manager_py_present"] and x["manager_php_present"] for x in checks)
         return {
-            "success": True,
-            "ecosystem": self.ECOSYSTEM,
-            "component": self.COMPONENT,
-            "implementation_status": self.IMPLEMENTATION_STATUS,
+            "success": complete,
+            "ecosystem": "API",
+            "architecture_layer_count": len(layers),
+            "architecture_layer_managers_complete": complete,
+            "layers": checks,
+            "implementation_status": "ARCHITECTURE_CONTRACT_ONLY",
             "production_ready": False,
             "persistence_enabled": False,
-            "write_operations_enabled": False,
-            "live_provider_integrations_verified": False,
+            "live_integration_verified": False,
         }
-
-    def load_catalog(self, filename="catalog.json"):
-        path = Path(__file__).resolve().parent / filename
-        if not path.is_file():
-            raise FileNotFoundError(path)
-        return json.loads(path.read_text(encoding="utf-8"))
-
 
 def get_manager():
     return Manager()

@@ -76,6 +76,21 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         self.assertEqual(api_manifest["ecosystem"], "API")
         self.assertFalse(core_manifest["implementation_boundary"]["production_ready"])
         self.assertFalse(api_manifest["implementation_boundary"]["production_ready"])
+        for root, manifest in ((CORE, core_manifest), (API, api_manifest)):
+            layer_root = root / "architecture" / "layers"
+            for layer in manifest["layers"]:
+                with self.subTest(ecosystem=str(root), layer=layer["id"]):
+                    self.assertTrue((layer_root / layer["id"] / "README.md").is_file())
+                    self.assertTrue((layer_root / layer["id"] / "manager.py").is_file())
+                    self.assertTrue((layer_root / layer["id"] / "manager.php").is_file())
+            spec = __import__("importlib.util", fromlist=["spec_from_file_location"]).spec_from_file_location(
+                f"architecture_manager_{manifest['ecosystem']}", root / "architecture" / "manager.py"
+            )
+            module = __import__("importlib.util", fromlist=["module_from_spec"]).module_from_spec(spec)
+            spec.loader.exec_module(module)
+            status = module.get_manager().status()
+            self.assertTrue(status["success"])
+            self.assertEqual(status["architecture_layer_count"], len(manifest["layers"]))
 
     def test_python_and_php_managers_exist_for_major_core_and_api_packages(self):
         packages = [
