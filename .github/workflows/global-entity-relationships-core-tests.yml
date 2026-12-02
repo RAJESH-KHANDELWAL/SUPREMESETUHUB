@@ -27,6 +27,6 @@ jobs:
       - name: Parent CORE tests
         run: python -m unittest backend.core.global_ecosystem.global_core_ecosystem.global_entity_relationships_core_ecosystem.test_global_entity_relationships_core -v
       - name: All child submodule tests
-        run: python -m unittest backend.core.global_ecosystem.global_core_ecosystem.global_entity_relationships_core_ecosystem.tests.test_submodule_managers -v
+        run: python -m unittest backend.core.global_ecosystem.global_core_ecosystem.global_entity_relationships_core_ecosystem.test.test_submodule_managers -v
       - name: PHP syntax check for child manager facades
         run: find backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem -name manager.php -print0 | xargs -0 -n1 php -l
