@@ -73,24 +73,45 @@ The taxonomy contains 40 domains:
 1. Bharat Indic and Regional AI
 2. Global Foundation Models
 3. Open Model Families
-4. Agent Frameworks and Orchestration
-5. Enterprise and Business AI
-6. Inference and AI Infrastructure
-7. Generative Media and Creative AI
-8. Speech, Audio and Language AI
-9. Video and Media Generation
-10. Search, Knowledge and Retrieval
+4. Natural Language Processing
+5. Computer Vision and Document AI
+6. Speech, Audio and Voice AI
+7. Multimodal and Spatial AI
+8. Generative Image and Creative AI
+9. Video Intelligence and Generation
+10. Music and Sound Generation
 11. Developer and Code AI
-12. Safety, Governance and Evaluation
-13. AI Research and Evaluation
-14. On-device and Edge AI
-15. Multimodal and Spatial AI
-16. Healthcare and Life Sciences AI
-17. Finance and Risk AI
-18. Education and Learning AI
-19. Specialty and Cross-product AI
+12. AI Agents and Multi-Agent Systems
+13. Search, RAG and Knowledge Retrieval
+14. Embeddings, Vectors and Reranking
+15. AI Data Engineering and Synthetic Data
+16. Model Training and Fine-Tuning
+17. Inference, Serving and Model Runtime
+18. AI Compute, Accelerators and Infrastructure
+19. Edge, On-Device and Robotics AI
+20. MLOps, LLMOps and Observability
+21. Evaluation, Benchmarking and Testing
+22. AI Safety, Security, Governance and Privacy
+23. AI Research and Scientific Discovery
+24. Healthcare and Life Sciences AI
+25. Finance, Risk and Fraud AI
+26. Education and Learning AI
+27. Agriculture, Food and Natural Resources AI
+28. Climate, Environment and Energy AI
+29. Industrial, Manufacturing and Quality AI
+30. Enterprise and Business AI
+31. Legal, Compliance and Public-Sector AI
+32. Cybersecurity and Threat Intelligence AI
+33. Geospatial and Remote-Sensing AI
+34. Commerce, Retail and Marketing AI
+35. Transportation and Mobility AI
+36. Construction, Architecture and Real Estate AI
+37. Media, Entertainment and Gaming AI
+38. Human Resources and Workforce AI
+39. Digital Twins and Simulation AI
+40. Specialized and Emerging AI
 
-Provider-to-domain assignment is metadata classification, not a claim that every provider offers every capability in that domain. Unclassified entries remain visible in the specialty domain until reviewed.
+Provider-to-domain assignment is metadata classification, not a claim that every provider offers every capability. Entries without a reliable primary classification remain in the specialized and emerging domain until reviewed.
 
 ## Layer ownership
 
