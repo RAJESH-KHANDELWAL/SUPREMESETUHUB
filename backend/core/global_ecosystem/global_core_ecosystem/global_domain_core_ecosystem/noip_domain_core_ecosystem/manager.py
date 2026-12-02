@@ -1,0 +1,6 @@
+"""Offline CORE facade: No-IP."""
+PROVIDER_ID="noip"
+PROVIDER_NAME="No-IP"
+CATEGORY="dynamic_dns"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

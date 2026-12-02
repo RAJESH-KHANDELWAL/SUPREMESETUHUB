@@ -1,0 +1,6 @@
+"""Offline CORE facade: BIND."""
+PROVIDER_ID="bind"
+PROVIDER_NAME="BIND"
+CATEGORY="authoritative_dns_software"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

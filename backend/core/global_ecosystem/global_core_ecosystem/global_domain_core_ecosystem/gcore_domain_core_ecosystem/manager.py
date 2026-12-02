@@ -1,0 +1,6 @@
+"""Offline CORE facade: Gcore."""
+PROVIDER_ID="gcore"
+PROVIDER_NAME="Gcore"
+CATEGORY="managed_dns"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

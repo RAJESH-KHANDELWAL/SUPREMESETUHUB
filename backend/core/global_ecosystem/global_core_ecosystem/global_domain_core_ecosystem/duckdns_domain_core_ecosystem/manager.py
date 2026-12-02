@@ -1,0 +1,6 @@
+"""Offline CORE facade: DuckDNS."""
+PROVIDER_ID="duckdns"
+PROVIDER_NAME="DuckDNS"
+CATEGORY="dynamic_dns"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False
