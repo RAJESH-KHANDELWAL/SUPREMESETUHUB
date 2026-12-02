@@ -1,0 +1,71 @@
+{
+  "registry_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-INTEROPERABILITY-STANDARDS",
+  "schema_version": "1.0.0",
+  "registry_purpose": "Official specifications relevant to exchanging, querying and validating entity-relationship graph data through APIs.",
+  "standards": [
+    {
+      "standard_id": "W3C-SPARQL-11-QUERY",
+      "name": "SPARQL 1.1 Query Language",
+      "publisher": "W3C",
+      "status": "W3C Recommendation",
+      "api_role": "Graph query language",
+      "official_url": "https://www.w3.org/TR/sparql11-query/",
+      "verification_status": "OFFICIAL_SPECIFICATION_REFERENCE"
+    },
+    {
+      "standard_id": "W3C-SPARQL-11-PROTOCOL",
+      "name": "SPARQL 1.1 Protocol",
+      "publisher": "W3C",
+      "status": "W3C Recommendation",
+      "api_role": "HTTP protocol for SPARQL query and update services",
+      "official_url": "https://www.w3.org/TR/sparql11-protocol/",
+      "verification_status": "OFFICIAL_SPECIFICATION_REFERENCE"
+    },
+    {
+      "standard_id": "W3C-JSON-LD-11",
+      "name": "JSON-LD 1.1",
+      "publisher": "W3C",
+      "status": "W3C Recommendation",
+      "api_role": "JSON-based linked-data exchange",
+      "official_url": "https://www.w3.org/TR/json-ld11/",
+      "verification_status": "OFFICIAL_SPECIFICATION_REFERENCE"
+    },
+    {
+      "standard_id": "W3C-RDF-11-CONCEPTS",
+      "name": "RDF 1.1 Concepts and Abstract Syntax",
+      "publisher": "W3C",
+      "status": "W3C Recommendation",
+      "api_role": "Interoperable graph data model",
+      "official_url": "https://www.w3.org/TR/rdf11-concepts/",
+      "verification_status": "OFFICIAL_SPECIFICATION_REFERENCE"
+    },
+    {
+      "standard_id": "W3C-SHACL",
+      "name": "Shapes Constraint Language (SHACL)",
+      "publisher": "W3C",
+      "status": "W3C Recommendation",
+      "api_role": "Graph payload validation",
+      "official_url": "https://www.w3.org/TR/shacl/",
+      "verification_status": "OFFICIAL_SPECIFICATION_REFERENCE"
+    },
+    {
+      "standard_id": "IETF-RFC-9110",
+      "name": "HTTP Semantics",
+      "publisher": "IETF",
+      "status": "RFC 9110",
+      "api_role": "HTTP request and response semantics",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "verification_status": "OFFICIAL_SPECIFICATION_REFERENCE"
+    },
+    {
+      "standard_id": "IETF-RFC-3986",
+      "name": "Uniform Resource Identifier (URI): Generic Syntax",
+      "publisher": "IETF",
+      "status": "RFC 3986",
+      "api_role": "Identifier and URI syntax",
+      "official_url": "https://www.rfc-editor.org/rfc/rfc3986",
+      "verification_status": "OFFICIAL_SPECIFICATION_REFERENCE"
+    }
+  ],
+  "limitation": "These standards define data, query, validation or transport conventions. They do not establish that this repository currently implements a conformant SPARQL endpoint or external provider integration."
+}
