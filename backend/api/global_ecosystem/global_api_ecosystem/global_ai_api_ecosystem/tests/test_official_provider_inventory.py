@@ -25,6 +25,12 @@ class OfficialProviderInventoryTests(unittest.TestCase):
             self.assertTrue(package.is_dir(), provider["provider_id"])
             self.assertTrue((package / "manager.py").is_file(), provider["provider_id"])
             self.assertTrue((package / "manager.php").is_file(), provider["provider_id"])
+    def test_api_registry_exposes_the_core_40_domain_taxonomy(self):
+        from backend.api.global_ecosystem.global_api_ecosystem.global_ai_api_ecosystem.registry_service import AIRegistryAPIService
+        result = AIRegistryAPIService().list_domains()
+        self.assertEqual(result["domain_count"], 40)
+        self.assertEqual(len(result["domains"]), 40)
+        self.assertIn("runtime_scope_catalog", result)
     def test_candidates_are_not_counted(self):
         path=Path(__file__).parents[1]/"official_provider_inventory.json"
         data=json.loads(path.read_text(encoding="utf-8"))
