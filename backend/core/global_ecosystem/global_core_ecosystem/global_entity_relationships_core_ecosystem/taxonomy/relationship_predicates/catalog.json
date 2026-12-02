@@ -15,7 +15,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity ownership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "controls",
@@ -27,7 +35,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity control the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "parent_of",
@@ -39,7 +55,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity corporate hierarchy the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_beneficial_owner",
@@ -51,7 +75,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity beneficial ownership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "founded",
@@ -63,7 +95,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity founding the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "employs",
@@ -75,7 +115,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity employment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "appoints",
@@ -87,7 +135,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity appointment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "directs",
@@ -99,7 +155,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity management the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "officers_of",
@@ -111,7 +175,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity officer role the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "shareholder_of",
@@ -123,7 +195,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity shareholding the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "member_of",
@@ -135,7 +215,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity membership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "partner_of",
@@ -147,7 +235,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity partnership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "collaborates_with",
@@ -159,7 +255,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity collaboration the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "contracts_with",
@@ -171,7 +275,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity contractual relationship the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "supplies_to",
@@ -183,7 +295,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity supply the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "distributes_for",
@@ -195,7 +315,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity distribution the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "manufactures_for",
@@ -207,7 +335,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity manufacturing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "resells_for",
@@ -219,7 +355,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity reseller the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "licenses_to",
@@ -231,7 +375,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity licensing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "franchises_to",
@@ -243,7 +395,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity franchise the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "provides_service_to",
@@ -255,7 +415,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity service provision the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "provides_api_to",
@@ -267,7 +435,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity api provision the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "hosts_for",
@@ -279,7 +455,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity hosting the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "publishes_for",
@@ -291,7 +475,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity publishing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "creates_for",
@@ -303,7 +495,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity creation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "represents",
@@ -315,7 +515,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity representation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "advises",
@@ -327,7 +535,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity advisory the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "audits",
@@ -339,7 +555,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity audit the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "regulates",
@@ -351,7 +575,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity regulation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "accredits",
@@ -363,7 +595,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity accreditation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "certifies",
@@ -375,7 +615,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity certification the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "insures",
@@ -387,7 +635,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity insurance the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "finances",
@@ -399,7 +655,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity financing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "lends_to",
@@ -411,7 +675,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity lending the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "invests_in",
@@ -423,7 +695,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity investment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "processes_payments_for",
@@ -435,7 +715,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity payment processing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "pays",
@@ -447,7 +735,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity payment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "owes",
@@ -459,7 +755,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity debt the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "leases_to",
@@ -471,7 +775,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity lease the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "owns_ip",
@@ -483,7 +795,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity ip ownership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "assigns_ip_to",
@@ -495,7 +815,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity ip assignment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "licenses_content_to",
@@ -507,7 +835,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity content licensing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "verifies_identity_for",
@@ -519,7 +855,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity identity verification the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "verifies_consent_for",
@@ -531,7 +875,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity consent verification the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "age_verifies_for",
@@ -543,7 +895,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity age assurance the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "moderates_for",
@@ -555,7 +915,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity moderation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "enforces_policy_for",
@@ -567,7 +935,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity policy enforcement the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "refers_to",
@@ -579,7 +955,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity referral the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "attributes_conversion_to",
@@ -591,7 +975,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity attribution the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "sponsors",
@@ -603,7 +995,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity sponsorship the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "funds",
@@ -615,7 +1015,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity funding the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "donates_to",
@@ -627,7 +1035,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity donation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "supports",
@@ -639,7 +1055,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity support the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "located_in",
@@ -651,7 +1075,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity location the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "operates_at",
@@ -663,7 +1095,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity site operation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "registered_in",
@@ -675,7 +1115,15 @@
       "transitive": false,
       "requires_qualifiers": true,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity registration the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "incorporated_in",
@@ -687,7 +1135,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity incorporation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "member_of_group",
@@ -699,7 +1155,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity group membership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "affiliated_with",
@@ -711,7 +1175,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity affiliation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "competes_with",
@@ -723,7 +1195,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity competition the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "succeeds",
@@ -735,7 +1215,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity succession the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "merges_with",
@@ -747,7 +1235,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity merger the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "acquires",
@@ -759,7 +1255,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity acquisition the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "divests_to",
@@ -771,7 +1275,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity divestment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "spins_off",
@@ -783,7 +1295,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity spin-off the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_parent",
@@ -798,7 +1318,14 @@
       "official_predicate_standard": null,
       "inverse_candidate_ids": [
         "parent_of"
-      ]
+      ],
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity parentage the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW"
     },
     {
       "id": "has_child",
@@ -810,7 +1337,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity child relationship the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "married_to",
@@ -822,7 +1357,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity marriage the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "related_to",
@@ -834,7 +1377,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity general relation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "guardian_of",
@@ -846,7 +1397,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity guardianship the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "cares_for",
@@ -858,7 +1417,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity care the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "educates",
@@ -870,7 +1437,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity education the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "enrolled_at",
@@ -882,7 +1457,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity enrollment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "researches_with",
@@ -894,7 +1477,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity research collaboration the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "participates_in",
@@ -906,7 +1497,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity participation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "competes_in",
@@ -918,7 +1517,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity competition participation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "transports_for",
@@ -930,7 +1537,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity transport the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "inspects",
@@ -942,7 +1557,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inspection the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "files_with",
@@ -954,7 +1577,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity regulatory filing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "reports_to",
@@ -966,7 +1597,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity reporting the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "delegates_to",
@@ -978,7 +1617,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity delegation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "authorizes",
@@ -990,7 +1637,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity authorization the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "consents_to",
@@ -1002,7 +1657,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity consent the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "disputes",
@@ -1014,7 +1677,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity dispute the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "sues",
@@ -1026,7 +1697,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity litigation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "adjudicates",
@@ -1038,7 +1717,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity adjudication the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "resolves",
@@ -1050,7 +1737,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity resolution the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "supersedes",
@@ -1062,7 +1757,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity supersession the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "derived_from",
@@ -1074,7 +1777,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity derivation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "cites",
@@ -1086,7 +1797,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity citation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "references",
@@ -1098,7 +1817,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity reference the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "uses_identifier",
@@ -1110,7 +1837,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity identifier assignment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "same_as",
@@ -1122,7 +1857,15 @@
       "transitive": false,
       "requires_qualifiers": false,
       "evidence_required": true,
-      "official_predicate_standard": null
+      "official_predicate_standard": null,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity identity equivalence the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "owned_by",
@@ -1136,7 +1879,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of ownership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "controlled_by",
@@ -1150,7 +1901,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of control the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "subsidiary_of",
@@ -1164,7 +1923,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of corporate hierarchy the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "is_beneficial_owner_of",
@@ -1178,7 +1945,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of beneficial ownership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "founded_by",
@@ -1192,7 +1967,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of founding the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "employed_by",
@@ -1206,7 +1989,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of employment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "appointed_by",
@@ -1220,7 +2011,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of appointment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "directed_by",
@@ -1234,7 +2033,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of management the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_officer",
@@ -1248,7 +2055,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of officer role the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_shareholder",
@@ -1262,7 +2077,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of shareholding the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_member",
@@ -1276,7 +2099,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of membership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "supplied_by",
@@ -1290,7 +2121,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of supply the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "distributed_by",
@@ -1304,7 +2143,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of distribution the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "manufactured_by",
@@ -1318,7 +2165,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of manufacturing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "resold_by",
@@ -1332,7 +2187,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of reseller the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "licenses_from",
@@ -1346,7 +2209,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of licensing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "franchised_by",
@@ -1360,7 +2231,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of franchise the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "receives_service_from",
@@ -1374,7 +2253,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of service provision the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "uses_api_from",
@@ -1388,7 +2275,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of api provision the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "hosted_by",
@@ -1402,7 +2297,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of hosting the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "published_by",
@@ -1416,7 +2319,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of publishing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "created_by",
@@ -1430,7 +2341,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of creation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "represented_by",
@@ -1444,7 +2363,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of representation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "advised_by",
@@ -1458,7 +2385,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of advisory the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "audited_by",
@@ -1472,7 +2407,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of audit the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "regulated_by",
@@ -1486,7 +2429,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of regulation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "accredited_by",
@@ -1500,7 +2451,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of accreditation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "certified_by",
@@ -1514,7 +2473,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of certification the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "insured_by",
@@ -1528,7 +2495,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of insurance the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "financed_by",
@@ -1542,7 +2517,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of financing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "borrows_from",
@@ -1556,7 +2539,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of lending the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "receives_investment_from",
@@ -1570,7 +2561,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of investment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "payment_processed_by",
@@ -1584,7 +2583,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of payment processing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "paid_by",
@@ -1598,7 +2605,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of payment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "owed_by",
@@ -1612,7 +2627,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of debt the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "leases_from",
@@ -1626,7 +2649,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of lease the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "ip_owned_by",
@@ -1640,7 +2671,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of ip ownership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "ip_assigned_from",
@@ -1654,7 +2693,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of ip assignment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "content_licensed_from",
@@ -1668,7 +2715,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of content licensing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "identity_verified_by",
@@ -1682,7 +2737,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of identity verification the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "consent_verified_by",
@@ -1696,7 +2759,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of consent verification the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "age_verified_by",
@@ -1710,7 +2781,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of age assurance the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "moderated_by",
@@ -1724,7 +2803,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of moderation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "policy_enforced_by",
@@ -1738,7 +2825,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of policy enforcement the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "referred_by",
@@ -1752,7 +2847,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of referral the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "receives_attribution_from",
@@ -1766,7 +2869,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of attribution the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "sponsored_by",
@@ -1780,7 +2891,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of sponsorship the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "funded_by",
@@ -1794,7 +2913,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of funding the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "receives_donation_from",
@@ -1808,7 +2935,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of donation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "supported_by",
@@ -1822,7 +2957,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of support the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "contains_location_of",
@@ -1836,7 +2979,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of location the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "site_operated_by",
@@ -1850,7 +3001,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of site operation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_registered_entity",
@@ -1864,7 +3023,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of registration the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_entity_incorporated",
@@ -1878,7 +3045,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of incorporation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "group_contains_member",
@@ -1892,7 +3067,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of group membership the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "succeeded_by",
@@ -1906,7 +3089,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of succession the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "merged_with",
@@ -1920,7 +3111,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of merger the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "acquired_by",
@@ -1934,7 +3133,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of acquisition the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "divested_from",
@@ -1948,7 +3155,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of divestment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "spun_off_from",
@@ -1962,7 +3177,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of spin-off the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "child_of",
@@ -1976,7 +3199,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of child relationship the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_guardian",
@@ -1990,7 +3221,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of guardianship the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "cared_for_by",
@@ -2004,7 +3243,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of care the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "educated_by",
@@ -2018,7 +3265,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of education the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_enrollee",
@@ -2032,7 +3287,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of enrollment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "researched_with_by",
@@ -2046,7 +3309,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of research collaboration the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_participant",
@@ -2060,7 +3331,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of participation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "has_competitor",
@@ -2074,7 +3353,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of competition participation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "transported_by",
@@ -2088,7 +3375,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of transport the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "inspected_by",
@@ -2102,7 +3397,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of inspection the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "receives_filing_from",
@@ -2116,7 +3419,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of regulatory filing the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "receives_report_from",
@@ -2130,7 +3441,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of reporting the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "delegated_by",
@@ -2144,7 +3463,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of delegation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "authorized_by",
@@ -2158,7 +3485,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of authorization the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "receives_consent_from",
@@ -2172,7 +3507,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of consent the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "disputed_by",
@@ -2186,7 +3529,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of dispute the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "sued_by",
@@ -2200,7 +3551,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of litigation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "adjudicated_by",
@@ -2214,7 +3573,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of adjudication the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "resolved_by",
@@ -2228,7 +3595,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of resolution the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "superseded_by",
@@ -2242,7 +3617,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of supersession the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "source_for",
@@ -2256,7 +3639,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of derivation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "cited_by",
@@ -2270,7 +3661,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of citation the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "referenced_by",
@@ -2284,7 +3683,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of reference the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     },
     {
       "id": "identifier_of",
@@ -2298,7 +3705,15 @@
       "evidence_required": true,
       "official_predicate_standard": null,
       "generated_inverse_candidate": true,
-      "review_required": true
+      "review_required": true,
+      "proposed_definition": "A directed or symmetric project predicate for asserting that the subject entity inverse of identifier assignment the object entity. Exact legal and operational meaning must be reviewed before production use.",
+      "domain_range_status": "NOT_REVIEWED",
+      "qualifier_schema_id": null,
+      "valid_time_required": true,
+      "jurisdiction_required": true,
+      "default_verification_status": "UNVERIFIED",
+      "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
+      "inverse_candidate_ids": []
     }
   ],
   "inverse_integrity_policy": "A non-null inverse_predicate_id must resolve to a catalog record whose inverse_predicate_id points back. Unreviewed or conflicting inverse suggestions are stored as inverse_candidate_ids."
