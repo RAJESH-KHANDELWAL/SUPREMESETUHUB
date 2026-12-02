@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem_id": "GLOBAL-CLOUD-CORE-ECOSYSTEM",
+  "canonical_provider_source": "backend/global_ecosystem/global_cloud_ecosystem/catalog.py",
+  "provider_count": 41,
+  "generated_at": "2026-12-02",
+  "policy": "Canonical catalog remains the only provider inventory source; this registry maps package paths.",
+  "packages": [
+    {
+      "provider_id": "aws",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/aws_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "google_cloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/google_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "microsoft_azure",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/microsoft_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "oracle_cloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/oracle_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "ibm_cloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/ibm_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "alibaba_cloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/alibaba_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "tencent_cloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/tencent_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "huawei_cloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/huawei_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "digitalocean",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/digitalocean_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "cloudflare",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/cloudflare_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "vercel",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/vercel_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "netlify",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/netlify_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "render",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/render_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "hetzner",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/hetzner_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "linode",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/linode_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "vultr",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/vultr_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "ovhcloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/ovhcloud_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "scaleway",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/scaleway_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "proton_drive",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/proton_drive_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "dropbox",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/dropbox_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "box",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/box_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "onedrive",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/onedrive_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "google_drive",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/google_drive_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "mega",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/mega_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "icloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/icloud_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "backblaze",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/backblaze_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "wasabi",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/wasabi_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "idrive",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/idrive_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "pcloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/pcloud_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "jio_cloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/jio_cloud_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "digiboxx",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/digiboxx_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "tata_communications_cloud",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/tata_communications_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "nxtgen",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/nxtgen_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "esds",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/esds_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "ctrls",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/ctrls_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "yotta",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/yotta_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "e2e_networks",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/e2e_networks_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "oracle_cloud_india",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/oracle_cloud_india_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "aws_india",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/aws_india_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "azure_india",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/azure_india_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    },
+    {
+      "provider_id": "gcp_india",
+      "package_path": "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/gcp_india_cloud_core_ecosystem",
+      "status": "STRUCTURAL_METADATA_ONLY"
+    }
+  ]
+}
