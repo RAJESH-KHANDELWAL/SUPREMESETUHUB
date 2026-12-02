@@ -17,4 +17,26 @@ final class Manager
             'live_integration_verified' => false,
         ];
     }
+
+    public static function loadCatalog(): bool
+    {
+        $path = __DIR__ . '/catalog.json';
+        if (!is_file($path)) {
+            return false;
+        }
+        $catalog = json_decode((string) file_get_contents($path), true);
+        $routes = $catalog['routes'] ?? [];
+        if (!is_array($routes) || $routes === []) {
+            return false;
+        }
+        foreach ($routes as $route) {
+            if (($route['method'] ?? null) !== 'GET') {
+                return false;
+            }
+        }
+        return is_array($catalog)
+            && ($catalog['catalog_id'] ?? null) === 'GER_API_CLASSIFICATION_ENDPOINTS'
+            && ($catalog['status'] ?? null) === 'PLANNED_READ_ONLY'
+            && ($catalog['write_enabled'] ?? true) === false;
+    }
 }
