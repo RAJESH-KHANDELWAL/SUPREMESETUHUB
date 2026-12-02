@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Standards Catalog manager. Tracks standards and technical specifications used for data modelling and conformance. */
+namespace GlobalEntityRelationships\Core\Standards;
+
+/** Structural status facade for Core standards. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'Standards Catalog',
+            'component' => 'standards',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

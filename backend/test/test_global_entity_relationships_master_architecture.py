@@ -1,6 +1,7 @@
-"""Tests for the master entity-relationship catalogs and architecture boundaries."""
+"""Contract tests for the Global Entity Relationships master architecture."""
 import json
 from pathlib import Path
+import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 CORE = ROOT / "core" / "global_ecosystem" / "global_core_ecosystem" / "global_entity_relationships_core_ecosystem"
@@ -11,48 +12,51 @@ def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def test_project_taxonomy_is_separated_from_official_classifications():
-    families = load(CORE / "taxonomy/domain_families/catalog.json")
-    entities = load(CORE / "taxonomy/entity_classes/catalog.json")
-    predicates = load(CORE / "taxonomy/relationship_predicates/catalog.json")
-    assert families["status"] == "PROJECT_TAXONOMY_FOUNDATION"
-    assert entities["status"] == "PROJECT_TAXONOMY_DRAFT"
-    assert predicates["status"] == "PROJECT_TAXONOMY_DRAFT"
-    assert len(families["families"]) >= 30
-    assert len(entities["records"]) >= 100
-    assert len(predicates["records"]) >= 80
-    assert all(x["official_universal_classification"] is False for x in families["families"])
+class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
+    def test_project_taxonomy_is_separated_from_official_classifications(self):
+        families = load(CORE / "taxonomy/domain_families/catalog.json")
+        entities = load(CORE / "taxonomy/entity_classes/catalog.json")
+        predicates = load(CORE / "taxonomy/relationship_predicates/catalog.json")
+        self.assertEqual(families["status"], "PROJECT_TAXONOMY_FOUNDATION")
+        self.assertEqual(entities["status"], "PROJECT_TAXONOMY_DRAFT")
+        self.assertEqual(predicates["status"], "PROJECT_TAXONOMY_DRAFT")
+        self.assertGreaterEqual(len(families["families"]), 30)
+        self.assertGreaterEqual(len(entities["records"]), 100)
+        self.assertGreaterEqual(len(predicates["records"]), 80)
+        self.assertTrue(all(x["official_universal_classification"] is False for x in families["families"]))
+
+    def test_source_registry_classifies_sources_and_keeps_integrations_disabled(self):
+        catalog = load(CORE / "sources/official_authorities/catalog.json")
+        self.assertEqual(catalog["status"], "CURATED_NOT_EXHAUSTIVE")
+        self.assertGreaterEqual(len(catalog["records"]), 20)
+        self.assertTrue(all(x["integration_status"] == "NOT_IMPLEMENTED" for x in catalog["records"]))
+        self.assertTrue(all(x["live_validation_status"] == "NOT_RUN" for x in catalog["records"]))
+
+    def test_api_provider_catalog_does_not_claim_live_integrations(self):
+        catalog = load(API / "global_entity_relationships_official_api_inventory.json")
+        self.assertGreaterEqual(len(catalog["apis"]), 9)
+        self.assertTrue(all(x["integration_status"] == "NOT_IMPLEMENTED" for x in catalog["apis"]))
+        self.assertTrue(all(x["credentials_status"] == "NOT_CONFIGURED" for x in catalog["apis"]))
+
+    def test_master_architecture_declares_separate_core_and_api_boundaries(self):
+        core_manifest = load(CORE / "architecture/architecture_manifest.json")
+        api_manifest = load(API / "architecture/architecture_manifest.json")
+        self.assertEqual(core_manifest["ecosystem"], "CORE")
+        self.assertEqual(api_manifest["ecosystem"], "API")
+        self.assertFalse(core_manifest["implementation_boundary"]["production_ready"])
+        self.assertFalse(api_manifest["implementation_boundary"]["production_ready"])
+
+    def test_python_and_php_managers_exist_for_major_core_and_api_packages(self):
+        packages = [
+            (CORE, ["architecture", "taxonomy", "taxonomy/domain_families", "taxonomy/entity_classes", "taxonomy/relationship_predicates", "sources/official_authorities", "standards", "identity", "graph", "provenance", "governance", "jurisdiction", "lifecycle", "validation", "quality"]),
+            (API, ["architecture", "contracts/entity", "contracts/relationship", "endpoints/entity", "endpoints/relationship", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit", "developer_experience/sdk"]),
+        ]
+        for root, folders in packages:
+            for folder in folders:
+                with self.subTest(root=str(root), folder=folder):
+                    self.assertTrue((root / folder / "manager.py").is_file())
+                    self.assertTrue((root / folder / "manager.php").is_file())
 
 
-def test_source_registry_classifies_sources_and_keeps_integrations_disabled():
-    catalog = load(CORE / "sources/official_authorities/catalog.json")
-    assert catalog["status"] == "CURATED_NOT_EXHAUSTIVE"
-    assert len(catalog["records"]) >= 20
-    assert all(x["integration_status"] == "NOT_IMPLEMENTED" for x in catalog["records"])
-    assert all(x["live_validation_status"] == "NOT_RUN" for x in catalog["records"])
-
-
-def test_api_provider_catalog_does_not_claim_live_integrations():
-    catalog = load(API / "global_entity_relationships_official_api_inventory.json")
-    assert len(catalog["apis"]) >= 9
-    assert all(x["integration_status"] == "NOT_IMPLEMENTED" for x in catalog["apis"])
-    assert all(x["credentials_status"] == "NOT_CONFIGURED" for x in catalog["apis"])
-
-
-def test_master_architecture_declares_separate_core_and_api_boundaries():
-    core = load(CORE / "architecture/architecture_manifest.json")
-    api = load(API / "architecture/architecture_manifest.json")
-    assert core["ecosystem"] == "CORE"
-    assert api["ecosystem"] == "API"
-    assert core["implementation_boundary"]["production_ready"] is False
-    assert api["implementation_boundary"]["production_ready"] is False
-
-
-def test_python_and_php_managers_exist_for_major_core_and_api_packages():
-    for root, folders in [
-        (CORE, ["architecture", "taxonomy", "taxonomy/domain_families", "taxonomy/entity_classes", "taxonomy/relationship_predicates", "sources/official_authorities", "standards", "identity", "graph", "provenance", "governance", "jurisdiction", "lifecycle", "validation", "quality"]),
-        (API, ["architecture", "contracts/entity", "contracts/relationship", "endpoints/entity", "endpoints/relationship", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit", "developer_experience/sdk"]),
-    ]:
-        for folder in folders:
-            assert (root / folder / "manager.py").is_file(), f"{root}/{folder}/manager.py"
-            assert (root / folder / "manager.php").is_file(), f"{root}/{folder}/manager.php"
+if __name__ == "__main__":
+    unittest.main()

@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Evidence and Provenance manager. Owns source lineage, evidence references and review records. */
+namespace GlobalEntityRelationships\Core\Provenance;
+
+/** Structural status facade for Core provenance. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'Evidence and Provenance',
+            'component' => 'provenance',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

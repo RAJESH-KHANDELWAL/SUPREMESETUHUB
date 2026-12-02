@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Authorization manager. Defines RBAC/ABAC and purpose-scoped access. */
+namespace GlobalEntityRelationships\Api\Security\Authorization;
+
+/** Structural status facade for Api security/authorization. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'Authorization',
+            'component' => 'security/authorization',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

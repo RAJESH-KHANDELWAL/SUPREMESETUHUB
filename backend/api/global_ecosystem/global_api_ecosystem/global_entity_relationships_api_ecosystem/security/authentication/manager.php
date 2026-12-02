@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Authentication manager. Defines authentication mechanism boundaries. */
+namespace GlobalEntityRelationships\Api\Security\Authentication;
+
+/** Structural status facade for Api security/authentication. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'Authentication',
+            'component' => 'security/authentication',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

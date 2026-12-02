@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** API Architecture Foundation manager. Defines the transport and integration plane around CORE contracts. */
+namespace GlobalEntityRelationships\Api\Architecture;
+
+/** Structural status facade for Api architecture. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'API Architecture Foundation',
+            'component' => 'architecture',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

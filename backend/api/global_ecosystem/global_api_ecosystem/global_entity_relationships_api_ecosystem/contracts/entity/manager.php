@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Entity API Contracts manager. Defines versioned entity request/response schemas. */
+namespace GlobalEntityRelationships\Api\Contracts\Entity;
+
+/** Structural status facade for Api contracts/entity. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'Entity API Contracts',
+            'component' => 'contracts/entity',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

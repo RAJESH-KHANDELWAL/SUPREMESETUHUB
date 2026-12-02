@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Entity Identity and Resolution manager. Owns internal identity, external identifiers and match reconciliation. */
+namespace GlobalEntityRelationships\Core\Identity;
+
+/** Structural status facade for Core identity. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'Entity Identity and Resolution',
+            'component' => 'identity',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

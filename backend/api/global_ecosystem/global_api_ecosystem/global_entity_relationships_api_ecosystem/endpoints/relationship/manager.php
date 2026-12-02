@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Relationship Endpoints manager. Defines relationship lookup and graph traversal endpoint contracts. */
+namespace GlobalEntityRelationships\Api\Endpoints\Relationship;
+
+/** Structural status facade for Api endpoints/relationship. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'Relationship Endpoints',
+            'component' => 'endpoints/relationship',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

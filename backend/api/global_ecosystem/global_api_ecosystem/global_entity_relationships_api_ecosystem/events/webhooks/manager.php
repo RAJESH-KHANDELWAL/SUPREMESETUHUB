@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Events and Webhooks manager. Defines versioned event and delivery contracts. */
+namespace GlobalEntityRelationships\Api\Events\Webhooks;
+
+/** Structural status facade for Api events/webhooks. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'Events and Webhooks',
+            'component' => 'events/webhooks',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

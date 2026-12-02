@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Provider Adapters manager. Defines provider adapter contracts and mappings. */
+namespace GlobalEntityRelationships\Api\Integration\Providers;
+
+/** Structural status facade for Api integration/providers. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'Provider Adapters',
+            'component' => 'integration/providers',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

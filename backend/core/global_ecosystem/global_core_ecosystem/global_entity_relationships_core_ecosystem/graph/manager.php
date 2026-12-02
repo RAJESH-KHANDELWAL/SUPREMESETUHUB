@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Relationship Graph Model manager. Owns graph assertions, edge semantics and traversal constraints. */
+namespace GlobalEntityRelationships\Core\Graph;
+
+/** Structural status facade for Core graph. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'Relationship Graph Model',
+            'component' => 'graph',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

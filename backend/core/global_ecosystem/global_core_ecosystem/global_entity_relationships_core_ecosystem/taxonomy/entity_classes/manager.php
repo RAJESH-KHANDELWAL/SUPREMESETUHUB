@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Entity Class Catalog manager. Defines candidate entity classes across people, organizations, assets, places, information and abstract concepts. */
+namespace GlobalEntityRelationships\Core\Taxonomy\EntityClasses;
+
+/** Structural status facade for Core taxonomy/entity_classes. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'Entity Class Catalog',
+            'component' => 'taxonomy/entity_classes',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

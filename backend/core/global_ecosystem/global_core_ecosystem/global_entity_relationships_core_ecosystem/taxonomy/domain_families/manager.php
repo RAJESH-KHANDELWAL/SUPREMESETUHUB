@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Domain Family Catalog manager. Defines broad domain partitions for discoverability and governance. */
+namespace GlobalEntityRelationships\Core\Taxonomy\DomainFamilies;
+
+/** Structural status facade for Core taxonomy/domain_families. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'Domain Family Catalog',
+            'component' => 'taxonomy/domain_families',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

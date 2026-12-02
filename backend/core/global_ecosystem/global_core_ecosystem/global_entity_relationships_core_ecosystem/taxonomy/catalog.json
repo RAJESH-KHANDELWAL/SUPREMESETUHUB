@@ -1,0 +1,11 @@
+{
+  "catalog_id": "GER_TAXONOMY_ROOT",
+  "version": "1.0.0",
+  "status": "PROJECT_TAXONOMY_FOUNDATION",
+  "catalogs": [
+    "domain_families/catalog.json",
+    "entity_classes/catalog.json",
+    "relationship_predicates/catalog.json"
+  ],
+  "policy": "Project-defined classifications remain distinct from external official classifications."
+}

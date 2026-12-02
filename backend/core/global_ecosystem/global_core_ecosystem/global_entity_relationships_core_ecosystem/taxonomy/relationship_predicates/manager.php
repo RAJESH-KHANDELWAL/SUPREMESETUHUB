@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Relationship Predicate Catalog manager. Defines candidate directed relationship predicates and their semantic review metadata. */
+namespace GlobalEntityRelationships\Core\Taxonomy\RelationshipPredicates;
+
+/** Structural status facade for Core taxonomy/relationship_predicates. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'Relationship Predicate Catalog',
+            'component' => 'taxonomy/relationship_predicates',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

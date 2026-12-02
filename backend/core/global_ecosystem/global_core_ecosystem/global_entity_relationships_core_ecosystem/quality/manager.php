@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Data Quality and Reconciliation manager. Owns duplicate detection, source conflicts and match confidence. */
+namespace GlobalEntityRelationships\Core\Quality;
+
+/** Structural status facade for Core quality. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'Data Quality and Reconciliation',
+            'component' => 'quality',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

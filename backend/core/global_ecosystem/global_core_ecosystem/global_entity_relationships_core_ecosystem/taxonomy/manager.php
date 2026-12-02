@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** CORE Taxonomy Root manager. Coordinates project taxonomy catalogs and separates project terms from external classifications. */
+namespace GlobalEntityRelationships\Core\Taxonomy;
+
+/** Structural status facade for Core taxonomy. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'CORE',
-            'component' => 'CORE Taxonomy Root',
+            'component' => 'taxonomy',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

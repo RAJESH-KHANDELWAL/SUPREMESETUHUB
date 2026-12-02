@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** SDK and Developer Experience manager. Defines SDK, CLI, examples and API documentation ownership. */
+namespace GlobalEntityRelationships\Api\DeveloperExperience\Sdk;
+
+/** Structural status facade for Api developer_experience/sdk. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'SDK and Developer Experience',
+            'component' => 'developer_experience/sdk',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,

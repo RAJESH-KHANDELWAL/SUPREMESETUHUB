@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
 
-/** Audit and Observability manager. Defines audit, logs, metrics, traces and operational status. */
+namespace GlobalEntityRelationships\Api\Observability\Audit;
+
+/** Structural status facade for Api observability/audit. */
 final class Manager
 {
     public static function status(): array
@@ -9,7 +11,7 @@ final class Manager
         return [
             'success' => true,
             'ecosystem' => 'API',
-            'component' => 'Audit and Observability',
+            'component' => 'observability/audit',
             'implementation_status' => 'CONTRACT_AND_CATALOG_FOUNDATION',
             'production_ready' => false,
             'persistence_enabled' => false,
