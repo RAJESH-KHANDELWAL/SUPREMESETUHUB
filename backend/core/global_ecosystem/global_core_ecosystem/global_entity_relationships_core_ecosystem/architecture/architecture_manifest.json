@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "GLOBAL_ENTITY_RELATIONSHIPS_MASTER_ARCHITECTURE_MANIFEST",
+  "canonical_category_count": 36,
+  "canonical_category_components": [
+    "models",
+    "schemas",
+    "services",
+    "events"
+  ],
+  "component_files": [
+    "__init__.py",
+    "README.md",
+    "manager.py",
+    "manager.php"
+  ],
+  "legacy_compatibility": {
+    "api": [
+      "model",
+      "schema",
+      "service",
+      "event"
+    ],
+    "core": [
+      "model",
+      "schema",
+      "service",
+      "event"
+    ],
+    "destructive_renames": false
+  },
+  "architecture_layers": [
+    {
+      "id": "authentication",
+      "responsibility": "Credential validation and authentication protocol adapters; never authorize by authentication alone."
+    },
+    {
+      "id": "authorization",
+      "responsibility": "Role, scope, tenant, purpose, and attribute-based permission decisions."
+    },
+    {
+      "id": "access_control",
+      "responsibility": "Least-privilege enforcement, field-level restrictions, and protected operations."
+    },
+    {
+      "id": "consent",
+      "responsibility": "Purpose-bound consent records, scope, collection time, expiry, withdrawal, and evidence."
+    },
+    {
+      "id": "provenance",
+      "responsibility": "Source attribution, evidence references, collection method, timestamps, and chain of custody."
+    },
+    {
+      "id": "registry",
+      "responsibility": "Canonical identifiers, controlled vocabularies, registry lifecycle, and duplicate constraints."
+    },
+    {
+      "id": "discovery",
+      "responsibility": "Read-only lookup, filtering, pagination, and category discovery; no scraping by default."
+    },
+    {
+      "id": "integration",
+      "responsibility": "Explicit adapters, contracts, retries, timeouts, circuit breakers, and provider isolation."
+    },
+    {
+      "id": "persistence",
+      "responsibility": "Storage boundary, migrations, transactions, retention, backups, and deletion controls; disabled until approved."
+    },
+    {
+      "id": "lifecycle",
+      "responsibility": "Proposed, active, suspended, expired, revoked, archived, and supersession transitions."
+    },
+    {
+      "id": "monitoring",
+      "responsibility": "Operational metrics, health checks, alerts, and privacy-safe diagnostics."
+    },
+    {
+      "id": "observability",
+      "responsibility": "Structured logs, trace correlation, redaction, and audit correlation identifiers."
+    },
+    {
+      "id": "interoperability",
+      "responsibility": "Versioned mappings to external vocabularies and formats with provenance and conformance status."
+    },
+    {
+      "id": "documentation",
+      "responsibility": "Architecture decisions, contracts, runbooks, threat models, and change records."
+    },
+    {
+      "id": "rate_limiting",
+      "responsibility": "Per-client quotas, abuse protection, back-pressure, and retry-after semantics."
+    },
+    {
+      "id": "audit",
+      "responsibility": "Append-only audit events, actor attribution, reason codes, and tamper-evidence requirements."
+    },
+    {
+      "id": "policy",
+      "responsibility": "Policy evaluation, legal basis, risk classification, and deny-by-default rules."
+    },
+    {
+      "id": "identity_resolution",
+      "responsibility": "Entity matching and duplicate review; no biometric or sensitive-attribute inference."
+    }
+  ],
+  "execution_boundary": {
+    "api": "transport_and_integration_boundary",
+    "core": "canonical_domain_semantics_and_governance"
+  },
+  "defaults": {
+    "persistence_enabled": false,
+    "write_operations_enabled": false,
+    "live_external_integration_verified": false,
+    "relationship_verification_default": "UNVERIFIED"
+  },
+  "acceptance_gates": [
+    "structural_inventory",
+    "contract_validation",
+    "python_runtime_tests",
+    "php_lint_and_tests",
+    "security_privacy_legal_review",
+    "operational_readiness"
+  ],
+  "ecosystem_type": "CORE"
+}

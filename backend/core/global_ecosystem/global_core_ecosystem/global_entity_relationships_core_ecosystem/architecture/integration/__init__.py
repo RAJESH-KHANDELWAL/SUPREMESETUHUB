@@ -1,0 +1,1 @@
+"""CORE integration architecture package."""

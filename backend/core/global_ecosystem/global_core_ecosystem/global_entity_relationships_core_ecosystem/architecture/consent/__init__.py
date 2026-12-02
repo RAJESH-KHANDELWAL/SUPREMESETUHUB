@@ -1,0 +1,1 @@
+"""CORE consent architecture package."""

@@ -1,0 +1,1 @@
+"""CORE lifecycle architecture package."""

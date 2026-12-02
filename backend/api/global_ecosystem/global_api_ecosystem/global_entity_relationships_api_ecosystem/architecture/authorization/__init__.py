@@ -1,0 +1,1 @@
+"""API authorization architecture package."""

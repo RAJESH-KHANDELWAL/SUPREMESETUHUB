@@ -1,0 +1,1 @@
+"""CORE documentation architecture package."""
