@@ -1,5 +1,7 @@
 # Rerecovery System
 
+Status: **design documentation; fallback recovery execution is not established by this document.**
+
 Purpose: provide a second recovery path when the primary recovery attempt fails or the recovered state is itself damaged.
 
 ## Scope

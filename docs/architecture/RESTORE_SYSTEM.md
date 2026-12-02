@@ -1,5 +1,7 @@
 # Restore System
 
+Status: **design documentation; no production restore is enabled by this document.**
+
 Purpose: execute a controlled restoration of a selected, verified backup or snapshot to an isolated target and validate the result before cutover.
 
 ## Scope

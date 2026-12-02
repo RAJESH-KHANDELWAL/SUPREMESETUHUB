@@ -1,5 +1,7 @@
 # Rebackup System
 
+Status: **design documentation; independent replication is not established by this document.**
+
 Purpose: create a second-generation, independently verified copy of existing backups.
 
 ## Scope

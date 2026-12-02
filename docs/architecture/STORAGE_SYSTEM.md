@@ -1,5 +1,7 @@
 # Storage System
 
+Status: **design documentation; provider connectivity and durable production storage are not certified here.**
+
 Purpose: manage where durable data and backup artifacts live, how they are accessed, and how their lifecycle is controlled.
 
 ## Scope

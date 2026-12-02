@@ -1,5 +1,7 @@
 # Recovery System
 
+Status: **design documentation; end-to-end recovery is not established by this document.**
+
 Purpose: coordinate recovery after data loss, corruption, deployment failure, or service interruption.
 
 ## Scope

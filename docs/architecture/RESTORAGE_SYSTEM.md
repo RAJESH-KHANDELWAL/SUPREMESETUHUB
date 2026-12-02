@@ -1,5 +1,7 @@
 # Restorage System
 
+Status: **design documentation; storage reconstruction execution is not established by this document.**
+
 Purpose: re-establish, rebuild, or relocate storage after failure, migration, corruption, or infrastructure replacement.
 
 ## Scope

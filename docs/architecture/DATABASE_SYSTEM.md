@@ -1,5 +1,7 @@
 # Database System
 
+Status: **design documentation; production database backup/restore is not certified here.**
+
 Purpose: manage database schemas, migrations, access patterns, backups, consistency, and operational health.
 
 ## Scope

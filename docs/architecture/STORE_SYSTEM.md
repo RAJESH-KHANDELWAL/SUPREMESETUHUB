@@ -1,5 +1,7 @@
 # Store System
 
+Status: **design documentation; this does not implement a production persistence service.**
+
 Purpose: define the logical data-store layer used by applications and services to create, read, update, query, and manage records through consistent contracts.
 
 ## Scope
