@@ -1366,7 +1366,7 @@
       "review_status": "DRAFT_REQUIRES_DOMAIN_AND_JURISDICTION_REVIEW"
     },
     {
-      "id": "foundation",
+      "id": "nonprofit_foundation",
       "label": "Foundation",
       "family": "nonprofit_civil_society",
       "definition_status": "PROJECT_DEFINED_DRAFT",
