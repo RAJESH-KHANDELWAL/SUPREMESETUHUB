@@ -20,6 +20,6 @@ jobs:
       - name: Install API test dependency
         run: python -m pip install --disable-pip-version-check pytest fastapi
       - name: Run entity relationship API contract tests
-        run: python -m pytest -q backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem/tests/test_relationship_registry.py
+        run: python -m pytest -q backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem/test/test_relationship_registry.py
       - name: Compile API package
         run: python -m compileall -q backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem
