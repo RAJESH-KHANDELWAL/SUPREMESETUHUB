@@ -1,0 +1,20 @@
+{
+  "catalog_id": "GER_API_AUTHENTICATION",
+  "version": "1.0.0",
+  "status": "SECURITY_DESIGN_ONLY",
+  "mechanisms": [
+    "OAuth 2.0",
+    "OpenID Connect",
+    "scoped service credentials",
+    "API keys only where policy permits"
+  ],
+  "controls": [
+    "credential_rotation",
+    "secret_manager",
+    "token_audience",
+    "expiry",
+    "revocation",
+    "no_secrets_in_source_control"
+  ],
+  "default_access": "DENY"
+}

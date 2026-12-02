@@ -1,0 +1,24 @@
+{
+  "catalog_id": "GER_API_ENTITY_ENDPOINTS",
+  "version": "1.0.0",
+  "status": "PLANNED_READ_ONLY",
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/v1/entities/{entity_id}"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/entities:search"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/entities/{entity_id}/identifiers"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/entities/{entity_id}/history"
+    }
+  ],
+  "write_enabled": false
+}

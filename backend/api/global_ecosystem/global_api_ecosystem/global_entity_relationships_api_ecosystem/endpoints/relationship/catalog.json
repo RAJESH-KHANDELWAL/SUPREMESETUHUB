@@ -1,0 +1,24 @@
+{
+  "catalog_id": "GER_API_RELATIONSHIP_ENDPOINTS",
+  "version": "1.0.0",
+  "status": "PLANNED_READ_ONLY",
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/v1/relationships/{assertion_id}"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/relationships:search"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/entities/{entity_id}/relationships"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/relationships/{assertion_id}/evidence"
+    }
+  ],
+  "write_enabled": false
+}

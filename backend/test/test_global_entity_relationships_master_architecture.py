@@ -112,6 +112,20 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
                 with self.subTest(root=str(root), folder=folder):
                     self.assertTrue((root / folder / "manager.py").is_file())
                     self.assertTrue((root / folder / "manager.php").is_file())
+        catalog_packages = [
+            (CORE, ["identity", "graph", "provenance", "governance", "jurisdiction", "lifecycle", "validation", "quality"]),
+            (API, ["contracts/entity", "contracts/relationship", "contracts/classification", "endpoints/entity", "endpoints/relationship", "endpoints/classifications", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit"]),
+        ]
+        for root, folders in catalog_packages:
+            for folder in folders:
+                with self.subTest(catalog_root=str(root), catalog_folder=folder):
+                    manager_spec = importlib.util.spec_from_file_location(
+                        f"catalog_manager_{root.name}_{folder.replace('/', '_')}",
+                        root / folder / "manager.py",
+                    )
+                    manager_module = importlib.util.module_from_spec(manager_spec)
+                    manager_spec.loader.exec_module(manager_module)
+                    self.assertTrue(manager_module.get_manager().load_catalog())
 
 
 if __name__ == "__main__":

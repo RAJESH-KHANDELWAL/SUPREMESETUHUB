@@ -1,0 +1,21 @@
+{
+  "catalog_id": "GER_API_CLASSIFICATION_CONTRACT",
+  "version": "1.0.0",
+  "status": "CONTRACT_DRAFT",
+  "resource_types": [
+    "domain_family",
+    "entity_class",
+    "relationship_predicate",
+    "official_classification",
+    "identifier_namespace",
+    "jurisdiction_coverage"
+  ],
+  "required_metadata": [
+    "authority_id",
+    "version_or_edition",
+    "jurisdiction",
+    "mapping_status",
+    "limitations"
+  ],
+  "write_enabled": false
+}

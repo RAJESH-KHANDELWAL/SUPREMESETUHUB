@@ -1,0 +1,23 @@
+{
+  "catalog_id": "GER_API_RELATIONSHIP_CONTRACT",
+  "version": "1.0.0",
+  "status": "CONTRACT_DRAFT",
+  "required_fields": [
+    "assertion_id",
+    "subject_entity_id",
+    "predicate_id",
+    "object_entity_id",
+    "review_status"
+  ],
+  "optional_fields": [
+    "qualifiers",
+    "valid_time",
+    "transaction_time",
+    "jurisdiction",
+    "evidence_refs",
+    "provenance",
+    "confidence"
+  ],
+  "default_review_status": "UNVERIFIED",
+  "write_enabled": false
+}

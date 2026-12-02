@@ -1,0 +1,20 @@
+{
+  "catalog_id": "GER_API_PROVIDER_ADAPTERS",
+  "version": "1.0.0",
+  "status": "ADAPTER_CONTRACT_ONLY",
+  "provider_registry": "../sources/source_registry.json",
+  "adapter_fields": [
+    "provider_id",
+    "official_docs",
+    "access_terms",
+    "jurisdiction",
+    "supported_resources",
+    "field_mapping_version",
+    "rate_limits",
+    "freshness_model",
+    "retry_policy",
+    "provenance_policy",
+    "integration_status"
+  ],
+  "default_integration_status": "NOT_IMPLEMENTED"
+}

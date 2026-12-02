@@ -1,0 +1,17 @@
+{
+  "catalog_id": "GER_CORE_GOVERNANCE",
+  "version": "1.0.0",
+  "status": "POLICY_FOUNDATION",
+  "controls": [
+    "lawful_purpose",
+    "data_minimization",
+    "purpose_limitation",
+    "consent_when_required",
+    "least_privilege",
+    "retention_and_deletion",
+    "correction_and_dispute",
+    "human_review",
+    "sensitive_data_restriction"
+  ],
+  "default_policy": "DENY_BY_DEFAULT_FOR_SENSITIVE_PERSONAL_DATA"
+}

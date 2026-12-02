@@ -1,0 +1,22 @@
+{
+  "catalog_id": "GER_CORE_DATA_QUALITY",
+  "version": "1.0.0",
+  "status": "QUALITY_FOUNDATION",
+  "checks": [
+    "duplicate_identifier",
+    "ambiguous_name_match",
+    "source_conflict",
+    "stale_record",
+    "invalid_temporal_interval",
+    "unsupported_predicate",
+    "missing_evidence",
+    "jurisdiction_mismatch"
+  ],
+  "resolution_states": [
+    "MATCH_CANDIDATE",
+    "MATCH_CONFIRMED_BY_REVIEW",
+    "CONFLICT_REQUIRES_REVIEW",
+    "DO_NOT_MERGE"
+  ],
+  "automatic_merge": false
+}

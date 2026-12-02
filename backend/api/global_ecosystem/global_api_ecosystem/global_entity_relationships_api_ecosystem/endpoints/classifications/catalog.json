@@ -1,0 +1,32 @@
+{
+  "catalog_id": "GER_API_CLASSIFICATION_ENDPOINTS",
+  "version": "1.0.0",
+  "status": "PLANNED_READ_ONLY",
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/v1/taxonomy/domain-families"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/taxonomy/entity-classes"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/taxonomy/relationship-predicates"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/standards"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/identifiers/namespaces"
+    },
+    {
+      "method": "GET",
+      "path": "/v1/jurisdictions/coverage"
+    }
+  ],
+  "write_enabled": false
+}

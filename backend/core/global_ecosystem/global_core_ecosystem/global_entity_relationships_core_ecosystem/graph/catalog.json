@@ -1,0 +1,27 @@
+{
+  "catalog_id": "GER_CORE_GRAPH_MODEL",
+  "version": "1.0.0",
+  "status": "CONTRACT_FOUNDATION",
+  "assertion_fields": [
+    "assertion_id",
+    "subject_entity_id",
+    "predicate_id",
+    "object_entity_id",
+    "qualifiers",
+    "valid_time",
+    "transaction_time",
+    "jurisdiction",
+    "evidence_refs",
+    "provenance",
+    "review_status",
+    "access_policy"
+  ],
+  "integrity_rules": [
+    "subject_and_object_must_resolve_to_entity_candidates",
+    "predicate_must_be_registered",
+    "self_edge_policy_is_predicate_specific",
+    "preserve_assertion_history",
+    "no_truth_inference_from_graph_shape"
+  ],
+  "persistence_enabled": false
+}

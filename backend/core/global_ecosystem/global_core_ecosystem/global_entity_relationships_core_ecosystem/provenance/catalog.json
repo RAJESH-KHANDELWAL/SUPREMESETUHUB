@@ -1,0 +1,25 @@
+{
+  "catalog_id": "GER_CORE_PROVENANCE",
+  "version": "1.0.0",
+  "status": "CONTRACT_FOUNDATION",
+  "evidence_fields": [
+    "evidence_id",
+    "source_id",
+    "source_record_uri",
+    "retrieved_at",
+    "published_at",
+    "record_locator",
+    "document_hash_if_lawful",
+    "extraction_method",
+    "reviewer_id",
+    "reviewed_at"
+  ],
+  "provenance_fields": [
+    "agent",
+    "activity",
+    "used_source",
+    "generated_assertion",
+    "transformation_version"
+  ],
+  "evidence_policy": "A URL alone is not evidence review or independent verification."
+}
