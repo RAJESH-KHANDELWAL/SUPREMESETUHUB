@@ -167,7 +167,7 @@
       "package_name": "bhashini_ai_api_ecosystem",
       "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/bhashini_ai_api_ecosystem",
       "official_docs_url": "https://bhashini.gov.in/",
-      "evidence_status": "OFFICIAL_DOCUMENTATION_RECORDED",
+      "evidence_status": "OFFICIAL_PLATFORM_REFERENCE_RECORDED",
       "integration_status": "NOT_CONFIGURED",
       "live_connection_verified": false,
       "api_transport_implemented": false
