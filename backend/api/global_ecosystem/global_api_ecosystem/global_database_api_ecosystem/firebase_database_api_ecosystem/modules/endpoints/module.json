@@ -6,7 +6,7 @@
   "module_id": "endpoints",
   "module_purpose": "Provider-specific endpoints API interface metadata and contract.",
   "implementation_status": "NOT_CONFIGURED",
-  "documentation_status": "NOT_VERIFIED",
+  "documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
   "network_calls_enabled": false,
   "live_connection_enabled": false,
   "constraints": [

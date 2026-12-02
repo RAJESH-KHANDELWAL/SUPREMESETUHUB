@@ -17,6 +17,7 @@ Database interfaces are not interchangeable. A native wire protocol (e.g. Postgr
 | Redis | `redis` | [Official documentation](https://redis.io/docs/latest/develop/reference/protocol-spec/) | `NATIVE_RESP_WIRE_PROTOCOL` |
 | Neo4j | `neo4j` | [Official documentation](https://neo4j.com/docs/query-api/current/) | `QUERY_API_AND_BOLT_PROTOCOL` |
 | ClickHouse | `clickhouse` | [Official documentation](https://clickhouse.com/docs/interfaces/http) | `HTTP_AND_NATIVE_CLIENT_INTERFACES` |
+| Firebase / Cloud Firestore | `firebase` | [Official REST API reference](https://firebase.google.com/docs/firestore/reference/rest) | `DATA_PLANE_REST_API_AND_CLIENT_SDK` |
 | Snowflake | `snowflake` | [Official documentation](https://docs.snowflake.com/en/developer-guide/sql-api) | `SQL_REST_API_AND_CONTROL_PLANE_REST_APIS` |
 | Supabase | `supabase` | [Official documentation](https://supabase.com/docs/guides/api) | `DATA_PLANE_REST_API` |
 | Google Firebase | `firebase` | [Official documentation](https://firebase.google.com/docs/firestore/use-rest-api) | `DATA_PLANE_SDK_AND_REST_API` |

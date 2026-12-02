@@ -1033,5 +1033,11 @@
       "implementation_status": "UNCLASSIFIED_NOT_REGISTERED",
       "review_required": true
     }
-  ]
+  ],
+  "snapshot_scope": "Legacy directory snapshot captured before canonical 76-provider expansion; entries are preserved for historical audit and are not the authoritative provider list.",
+  "canonical_provider_registry_ref": "provider_directory_registry.json",
+  "canonical_api_registry_ref": "../global_database_api_ecosystem/official_api_registry.json",
+  "canonical_provider_count": 76,
+  "canonical_api_provider_count": 76,
+  "authoritative_provider_inventory": "provider_directory_registry.json"
 }
