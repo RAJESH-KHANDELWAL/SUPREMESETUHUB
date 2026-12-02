@@ -105,5 +105,22 @@ class GlobalAICoreManagerTests(unittest.TestCase):
         self.assertEqual(len(AI_DOMAIN_DEFINITIONS), 19)
 
 
+    def test_official_source_registry_has_unique_provider_ids_and_https_sources(self):
+        source = Path(__file__).with_name("official_ai_source_registry.json")
+        registry = json.loads(source.read_text(encoding="utf-8"))
+        records = registry["source_records"]
+        ids = [item["provider_id"] for item in records]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertGreaterEqual(len(records), 20)
+        self.assertTrue(all(item["official_docs_url"].startswith("https://") for item in records))
+        self.assertTrue(all(item["live_connection_verified"] is False for item in records))
+
+    def test_domain_inventory_reconciles_runtime_provider_count(self):
+        from backend.core.global_ecosystem.global_core_ecosystem.global_ai_core_ecosystem.domain_catalog import list_ai_domain_inventory
+        inventory = list_ai_domain_inventory()
+        self.assertEqual(sum(item["provider_count"] for item in inventory), len(list_ai_providers()))
+        self.assertEqual(len({item["id"] for item in inventory}), 40)
+
+
 if __name__ == "__main__":
     unittest.main()
