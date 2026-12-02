@@ -5,7 +5,7 @@
   "category_key": "adult_industry_relationship_taxonomy",
   "category_name": "Adult Industry Relationship Taxonomy",
   "parent_ecosystem_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM",
-  "core_package": "adult_industry_relationship_taxonomy_core_ecosystem",
+  "core_package": "adult_industry_relationship_taxonomy",
   "package_directory": "adult_industry_relationship_taxonomy",
   "modules": [
     "endpoints",
