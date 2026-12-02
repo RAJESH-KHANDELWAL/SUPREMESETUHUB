@@ -68,7 +68,7 @@ foreach ([
             static fn (string $part): string => str_replace(' ', '', ucwords(str_replace('_', ' ', $part))),
             explode('_', $id)
         );
-        $class = '\\GlobalEntityRelationships\\' . $ecosystem . '\\Architecture\\Layers\\' . implode('\\', $parts) . '\\Manager';
+        $class = '\\GlobalEntityRelationships\\' . $ecosystem . '\\Architecture\\Layers\\' . implode('', $parts) . '\\Manager';
         if (!class_exists($class)) {
             fwrite(STDERR, "Missing PHP architecture manager class: {$class}" . PHP_EOL);
             exit(1);
