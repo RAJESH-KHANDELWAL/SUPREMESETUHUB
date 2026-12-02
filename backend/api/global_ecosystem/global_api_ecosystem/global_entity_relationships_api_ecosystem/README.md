@@ -4,7 +4,7 @@ A shared, read-only API surface for source-aware directed relationships between 
 
 ## Official API research catalog
 
-Machine-readable API catalog: `data/official_api_catalog.json`.
+Machine-readable API catalog: `global_entity_relationships_official_api_inventory.json`.
 
 The current research snapshot lists **6 sources with first-party documented API/service interfaces**:
 1. GLEIF LEI Data/API — global LEI identity and reported Level 2 parent/child relationships.

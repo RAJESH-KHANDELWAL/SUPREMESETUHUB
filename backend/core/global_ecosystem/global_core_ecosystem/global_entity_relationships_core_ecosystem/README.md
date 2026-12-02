@@ -10,7 +10,7 @@ The taxonomy spans adult-industry business relationships, creator and agency rel
 
 ## Official-source research catalog
 
-Machine-readable catalog: `data/official_source_catalog.json`.
+Machine-readable catalog: `global_entity_relationships_official_source_inventory.json`.
 
 The current research snapshot contains **7 source organizations/products**:
 - 6 sources with documented API/service interfaces: GLEIF, UK Companies House, OpenCorporates, U.S. SEC EDGAR Data APIs, LSEG PermID and Wikidata.
