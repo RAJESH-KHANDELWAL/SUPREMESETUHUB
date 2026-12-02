@@ -26,7 +26,7 @@ class ModelsManager:
         if not init_file.is_file():
             raise FileNotFoundError(f"Legacy package initializer not found: {init_file}")
 
-        module_name = f"_global_entity_relationships_{'api' if kind=='API' else 'core'}_{LEGACY_MODULE}"
+        module_name = f"_global_entity_relationships_api_{legacy_dir.parent.name}_model"
         existing = sys.modules.get(module_name)
         if existing is not None:
             return existing
