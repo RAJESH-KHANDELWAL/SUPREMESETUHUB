@@ -1,8 +1,8 @@
 {
   "ecosystem_id": "GLOBAL-AI-API-ECOSYSTEM",
-  "registry_version": "1.0.0",
+  "registry_version": "1.1.0",
   "generated_at": "2026-12-02",
-  "confirmed_provider_count": 22,
+  "confirmed_provider_count": 31,
   "provider_records": [
     {
       "provider_id": "openai",
@@ -267,6 +267,114 @@
       "integration_status": "NOT_CONFIGURED",
       "live_connection_verified": false,
       "api_transport_implemented": false
+    },
+    {
+      "provider_id": "moonshot_kimi",
+      "provider_name": "Moonshot AI / Kimi",
+      "provider_type": "direct_model_api",
+      "package_name": "moonshot_kimi_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/moonshot_kimi_ai_api_ecosystem",
+      "official_docs_url": "https://www.kimi.ai/help/kimi-api/api-overview",
+      "evidence_status": "verified_official_api_docs",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "runway_ai",
+      "provider_name": "Runway",
+      "provider_type": "creative_media_api",
+      "package_name": "runway_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/runway_ai_api_ecosystem",
+      "official_docs_url": "https://docs.dev.runwayml.com/",
+      "evidence_status": "verified_official_api_docs",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "cerebras",
+      "provider_name": "Cerebras Inference",
+      "provider_type": "inference_platform",
+      "package_name": "cerebras_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/cerebras_ai_api_ecosystem",
+      "official_docs_url": "https://docs.cerebras.ai/",
+      "evidence_status": "verified_official_developer_docs",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "stability_ai",
+      "provider_name": "Stability AI",
+      "provider_type": "creative_media_api",
+      "package_name": "stability_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/stability_ai_api_ecosystem",
+      "official_docs_url": "https://platform.stability.ai/docs/api-reference/",
+      "evidence_status": "verified_official_api_reference",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "elevenlabs",
+      "provider_name": "ElevenLabs",
+      "provider_type": "speech_audio_api",
+      "package_name": "elevenlabs_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/elevenlabs_ai_api_ecosystem",
+      "official_docs_url": "https://elevenlabs.io/docs/api-reference/introduction/",
+      "evidence_status": "verified_official_api_reference",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "adobe_firefly",
+      "provider_name": "Adobe Firefly Services",
+      "provider_type": "creative_media_api",
+      "package_name": "adobe_firefly_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/adobe_firefly_ai_api_ecosystem",
+      "official_docs_url": "https://developer.adobe.com/firefly-services/docs/guides/",
+      "evidence_status": "verified_official_api_docs",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "black_forest_labs",
+      "provider_name": "Black Forest Labs",
+      "provider_type": "image_generation_api",
+      "package_name": "black_forest_labs_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/black_forest_labs_ai_api_ecosystem",
+      "official_docs_url": "https://docs.bfl.ai/",
+      "evidence_status": "verified_official_api_docs",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "bytedance_doubao",
+      "provider_name": "ByteDance / Volcano Engine Ark (Doubao)",
+      "provider_type": "cloud_model_platform",
+      "package_name": "bytedance_doubao_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/bytedance_doubao_ai_api_ecosystem",
+      "official_docs_url": "https://docs.volcengine.com/docs/ark/text-generation?lang=en",
+      "evidence_status": "verified_official_api_docs",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
+    },
+    {
+      "provider_id": "perplexity",
+      "provider_name": "Perplexity API Platform",
+      "provider_type": "ai_search_and_model_api",
+      "package_name": "perplexity_ai_api_ecosystem",
+      "package_path": "backend/api/global_ecosystem/global_api_ecosystem/global_ai_api_ecosystem/perplexity_ai_api_ecosystem",
+      "official_docs_url": "https://docs.perplexity.ai/",
+      "evidence_status": "official_api_platform_and_docs_reference",
+      "integration_status": "NOT_CONFIGURED",
+      "live_connection_verified": false,
+      "api_transport_implemented": false
     }
   ],
   "additional_candidates": [
@@ -291,12 +399,6 @@
     {
       "provider_name": "Z.ai / GLM",
       "official_docs_url": "https://docs.z.ai/",
-      "verification_status": "NEEDS_API_SCOPE_REVIEW",
-      "included_in_confirmed_provider_count": false
-    },
-    {
-      "provider_name": "Moonshot AI / Kimi",
-      "official_docs_url": "https://platform.moonshot.cn/docs",
       "verification_status": "NEEDS_API_SCOPE_REVIEW",
       "included_in_confirmed_provider_count": false
     },
@@ -337,32 +439,8 @@
       "included_in_confirmed_provider_count": false
     },
     {
-      "provider_name": "ElevenLabs",
-      "official_docs_url": "https://elevenlabs.io/docs",
-      "verification_status": "NEEDS_API_SCOPE_REVIEW",
-      "included_in_confirmed_provider_count": false
-    },
-    {
       "provider_name": "Adobe Firefly",
       "official_docs_url": "https://developer.adobe.com/firefly-services/",
-      "verification_status": "NEEDS_API_SCOPE_REVIEW",
-      "included_in_confirmed_provider_count": false
-    },
-    {
-      "provider_name": "Black Forest Labs",
-      "official_docs_url": "https://docs.bfl.ai/",
-      "verification_status": "NEEDS_API_SCOPE_REVIEW",
-      "included_in_confirmed_provider_count": false
-    },
-    {
-      "provider_name": "Stability AI",
-      "official_docs_url": "https://platform.stability.ai/docs",
-      "verification_status": "NEEDS_API_SCOPE_REVIEW",
-      "included_in_confirmed_provider_count": false
-    },
-    {
-      "provider_name": "Runway",
-      "official_docs_url": "https://docs.dev.runwayml.com/",
       "verification_status": "NEEDS_API_SCOPE_REVIEW",
       "included_in_confirmed_provider_count": false
     },
@@ -373,6 +451,6 @@
       "included_in_confirmed_provider_count": false
     }
   ],
-  "classification_note": "Curated documentation baseline, not a universal exhaustive list. Frameworks and model families belong in CORE; direct vendors, cloud platforms, inference hosts, model hubs and gateways are distinct provider types.",
+  "classification_note": "Curated official-documentation baseline, not a universal exhaustive list. Direct model APIs, cloud model platforms, inference platforms, media/speech APIs and gateways are distinct provider types. Frameworks and model families remain CORE entities, not API vendors.",
   "security_policy": "Never commit secrets; resolve keys and tokens only inside the API security boundary."
 }

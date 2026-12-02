@@ -5,8 +5,8 @@ from pathlib import Path
 from backend.api.global_ecosystem.global_api_ecosystem.global_ai_api_ecosystem.catalog import PROVIDERS
 from backend.api.global_ecosystem.global_api_ecosystem.global_ai_api_ecosystem.manager import get_manager
 class OfficialProviderInventoryTests(unittest.TestCase):
-    def test_inventory_has_22_unique_documented_providers(self):
-        self.assertEqual(len(PROVIDERS),22)
+    def test_inventory_count_matches_official_provider_baseline(self):
+        self.assertEqual(len(PROVIDERS),31)
         ids=[x["provider_id"] for x in PROVIDERS]
         self.assertEqual(len(ids),len(set(ids)))
         self.assertTrue(all(x["official_docs_url"].startswith("https://") for x in PROVIDERS))
@@ -28,6 +28,6 @@ class OfficialProviderInventoryTests(unittest.TestCase):
     def test_candidates_are_not_counted(self):
         path=Path(__file__).parents[1]/"official_provider_inventory.json"
         data=json.loads(path.read_text(encoding="utf-8"))
-        self.assertEqual(data["confirmed_provider_count"],22)
+        self.assertEqual(data["confirmed_provider_count"],len(PROVIDERS))
         self.assertTrue(all(not x["included_in_confirmed_provider_count"] for x in data["additional_candidates"]))
 if __name__=="__main__": unittest.main()
