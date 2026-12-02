@@ -1,3 +1,4 @@
 """models metadata manager for Buildkite Developer CORE."""
-MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-BUILDKITE-MODELS-CORE","provider_id":"buildkite","module_id":"models","layer":"CORE","responsibility":"models metadata, contracts and policy boundaries for Buildkite.","implementation_status":"METADATA_AND_CONTRACT_SCAFFOLD","live_operations_enabled":false}
+import json
+MODULE=json.loads("{\"schema_version\":\"1.0.0\",\"ecosystem_id\":\"GLOBAL-DEVELOPER-BUILDKITE-MODELS-CORE\",\"provider_id\":\"buildkite\",\"module_id\":\"models\",\"layer\":\"CORE\",\"responsibility\":\"models metadata, contracts and policy boundaries for Buildkite.\",\"implementation_status\":\"METADATA_AND_CONTRACT_SCAFFOLD\",\"live_operations_enabled\":false}")
 def get_module_metadata(): return dict(MODULE)

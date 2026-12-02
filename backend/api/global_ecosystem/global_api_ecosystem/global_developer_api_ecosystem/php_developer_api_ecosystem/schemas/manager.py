@@ -1,3 +1,4 @@
 """schemas metadata manager for PHP Developer API."""
-MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-PHP-SCHEMAS-API","provider_id":"php","module_id":"schemas","layer":"API","responsibility":"schemas integration contract metadata for PHP; provider-specific endpoints and schemas require verification.","implementation_status":"METADATA_ONLY","integration_status":"NOT_CONFIGURED","network_calls_enabled":false}
+import json
+MODULE=json.loads("{\"schema_version\":\"1.0.0\",\"ecosystem_id\":\"GLOBAL-DEVELOPER-PHP-SCHEMAS-API\",\"provider_id\":\"php\",\"module_id\":\"schemas\",\"layer\":\"API\",\"responsibility\":\"schemas integration contract metadata for PHP; provider-specific endpoints and schemas require verification.\",\"implementation_status\":\"METADATA_ONLY\",\"integration_status\":\"NOT_CONFIGURED\",\"network_calls_enabled\":false}")
 def get_module_metadata(): return dict(MODULE)
