@@ -2,28 +2,38 @@
 from __future__ import annotations
 from importlib import import_module
 from typing import Any
-from .category_loader import list_categories
+from .category_loader import inspect_category_packages
 
 class GlobalEntityRelationshipsAPIManager:
     def categories(self) -> list[dict[str, Any]]:
-        result=[]
-        for item in list_categories():
-            key=item.get("category_key") or item.get("key")
-            if not key: continue
-            folder=key if key=="adult_industry_relationship_taxonomy" else key+"_ecosystem"
+        inventory = inspect_category_packages()
+        result = []
+        for item in inventory["categories"]:
+            directory = item["directory"]
             try:
-                module=import_module(f".{folder}.manager",__package__)
+                module = import_module(f".{directory}.manager", __package__)
                 result.append(module.get_manager().status())
-            except (ImportError,AttributeError,LookupError):
-                result.append({"category_key":key,"available":False})
+            except (ImportError, AttributeError, LookupError) as exc:
+                result.append({"directory": directory, "success": False, "error": str(exc)})
         return result
+
     def status(self) -> dict[str, Any]:
-        records=self.categories()
-        return {"success":True,"ecosystem_id":"GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM","category_count":len(records),"categories_with_data_managers":sum(bool(x.get("success")) for x in records),"write_api_enabled":False,"authentication_middleware_connected":False,"live_external_integration_verified":False}
-    def catalog(self, category_key: str) -> dict[str, Any]:
-        folder=category_key if category_key=="adult_industry_relationship_taxonomy" else category_key+"_ecosystem"
-        module=import_module(f".{folder}.manager",__package__)
+        records = self.categories()
+        return {
+            "success": all(item.get("success") for item in records),
+            "ecosystem_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM",
+            "category_count": len(records),
+            "categories_with_data_managers": sum(bool(item.get("success")) for item in records),
+            "write_api_enabled": False,
+            "authentication_middleware_connected": False,
+            "live_external_integration_verified": False,
+        }
+
+    def catalog(self, directory: str) -> dict[str, Any]:
+        module = import_module(f".{directory}.manager", __package__)
         return module.get_manager().catalog()
 
 def get_manager() -> GlobalEntityRelationshipsAPIManager:
     return GlobalEntityRelationshipsAPIManager()
+
+__all__ = ["GlobalEntityRelationshipsAPIManager", "get_manager"]
