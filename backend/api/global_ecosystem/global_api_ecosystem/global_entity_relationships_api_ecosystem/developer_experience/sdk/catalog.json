@@ -1,0 +1,21 @@
+{
+  "catalog_id": "GER_API_DEVELOPER_EXPERIENCE",
+  "version": "1.0.0",
+  "status": "DEVELOPER_TOOLING_DESIGN_ONLY",
+  "deliverables": [
+    "OpenAPI specification",
+    "typed SDKs",
+    "CLI",
+    "quickstart examples",
+    "authentication guide",
+    "provider integration guide",
+    "version and deprecation policy"
+  ],
+  "release_gates": [
+    "contract_tests_pass",
+    "security_review_pass",
+    "documentation_review_pass",
+    "versioned_release_tag"
+  ],
+  "published_sdk": false
+}
