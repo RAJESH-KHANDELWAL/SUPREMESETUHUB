@@ -24,7 +24,7 @@ Core performs provider discovery, canonical ID resolution, capability metadata c
 - `status()` returns ecosystem and global registry status.
 - `health()` reports provider/domain counts and explicit zero live connections/API calls.
 - `list_products()` / `get_product()` discover canonical providers.
-- `list_domains()` / `list_domain_inventory()` expose the 19-domain taxonomy.
+- `list_domains()` / `list_domain_inventory()` expose the 40-domain taxonomy.
 - `get_domain_manager(domain_id)` returns a read-only domain-scoped manager.
 - `list_offerings()` / `get_offering()` expose the unified offering inventory.
 - `dependency_map()` describes Core-to-runtime/API delegation.

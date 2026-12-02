@@ -3,7 +3,7 @@
 ## Inventory snapshot
 
 - Canonical runtime provider entries: 68 (from the inspected runtime registry).
-- AI domain taxonomy: 19 domains.
+- AI domain taxonomy: 40 domains.
 - Legacy API aliases: 17 (compatibility-only).
 - Adjacent integration aliases: 24 (compatibility-only).
 - Canonical package convention: `<provider_id>_core_ecosystem`.
@@ -15,7 +15,8 @@ The runtime registry remains authoritative. These counts are a snapshot and must
 
 - Canonical provider lookup backed by the runtime registry.
 - Legacy alias mapping in the Core catalog.
-- Provider offering inventory and domain taxonomy.
+- Provider offering inventory and expanded 40-domain taxonomy.
+- Official API/developer documentation source baseline and provider package reconciliation audit.
 - Read-only product Core service and ecosystem orchestration.
 - Tenant-context and capability metadata policy.
 - Provider-neutral task request validation.

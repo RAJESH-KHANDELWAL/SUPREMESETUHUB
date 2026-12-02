@@ -23,8 +23,8 @@ class GlobalAICoreManagerTests(unittest.TestCase):
         self.assertEqual(manager.status()["ecosystem_id"], "GLOBAL-AI-CORE-ECOSYSTEM")
         self.assertEqual(manager.health()["provider_count"], len(list_ai_providers()))
         self.assertEqual(manager.list_products()["count"], len(list_ai_providers()))
-        self.assertEqual(manager.list_domains()["domain_count"], 19)
-        self.assertEqual(len(manager.list_domain_inventory()), 19)
+        self.assertEqual(manager.list_domains()["domain_count"], 40)
+        self.assertEqual(len(manager.list_domain_inventory()), 40)
         self.assertEqual(manager.get_product("openai")["id"], "openai_chatgpt")
         self.assertEqual(manager.get_offering("openai_chatgpt")["id"], "openai_chatgpt")
         self.assertTrue(manager.dependency_map()["success"])
@@ -101,8 +101,25 @@ class GlobalAICoreManagerTests(unittest.TestCase):
             all_rows["source_numbered_entries"],
         )
 
-    def test_domain_definitions_remain_nineteen(self):
-        self.assertEqual(len(AI_DOMAIN_DEFINITIONS), 19)
+    def test_domain_definitions_cover_full_taxonomy(self):
+        self.assertEqual(len(AI_DOMAIN_DEFINITIONS), 40)
+
+
+    def test_official_source_registry_has_unique_provider_ids_and_https_sources(self):
+        source = Path(__file__).with_name("official_ai_source_registry.json")
+        registry = json.loads(source.read_text(encoding="utf-8"))
+        records = registry["source_records"]
+        ids = [item["provider_id"] for item in records]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertGreaterEqual(len(records), 20)
+        self.assertTrue(all(item["official_docs_url"].startswith("https://") for item in records))
+        self.assertTrue(all(item["live_connection_verified"] is False for item in records))
+
+    def test_domain_inventory_reconciles_runtime_provider_count(self):
+        from backend.core.global_ecosystem.global_core_ecosystem.global_ai_core_ecosystem.domain_catalog import list_ai_domain_inventory
+        inventory = list_ai_domain_inventory()
+        self.assertEqual(sum(item["provider_count"] for item in inventory), len(list_ai_providers()))
+        self.assertEqual(len({item["id"] for item in inventory}), 40)
 
 
 if __name__ == "__main__":
