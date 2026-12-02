@@ -18,6 +18,13 @@ class OfficialProviderInventoryTests(unittest.TestCase):
         self.assertFalse(manager.health()["runtime_execution_enabled"])
         self.assertIsNotNone(manager.get_provider("openai"))
         self.assertIsNone(manager.get_provider("unknown"))
+    def test_each_provider_has_python_and_php_package_managers(self):
+        repository_root = Path(__file__).resolve().parents[6]
+        for provider in PROVIDERS:
+            package = repository_root / provider["package_path"]
+            self.assertTrue(package.is_dir(), provider["provider_id"])
+            self.assertTrue((package / "manager.py").is_file(), provider["provider_id"])
+            self.assertTrue((package / "manager.php").is_file(), provider["provider_id"])
     def test_candidates_are_not_counted(self):
         path=Path(__file__).parents[1]/"official_provider_inventory.json"
         data=json.loads(path.read_text(encoding="utf-8"))
