@@ -1,11 +1,8 @@
-# ACME protocol Domain Core
+# ACME Protocol — Domain CORE
 
-Provider identity and metadata contracts for ACME protocol within Global Domain Core.
+Provider-neutral taxonomy, capability, lifecycle and service contracts.
 
-- Provider ID: `acme`
-- Source scope: Automated certificate management protocol
-- Official reference: https://datatracker.ietf.org/doc/html/rfc8555
-- API package reference: `acme_domain_api_ecosystem/acme_domain_api_ecosystem.py`
-- Status: `CORE_CATALOG_ONLY`
-
-This package does not authenticate, connect to the provider, purchase or transfer domains, change DNS, issue certificates, or perform any other external action. API transport belongs to API; runtime belongs to ENGINE; persistence belongs to DATABASE; secrets and authorization belong to IDENTITY / SECURITY.
+Provider ID: `acme`  
+Category: `certificate_automation`  
+Documentation: NOT_VERIFIED  
+Live connections and credentials: disabled.
