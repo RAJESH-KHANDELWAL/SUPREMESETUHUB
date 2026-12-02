@@ -1,0 +1,9 @@
+"""Read-only API domain metadata facade: Healthcare and Life Sciences AI."""
+DOMAIN_ID="HEALTHCARE_AND_LIFE_SCIENCES_AI"
+DOMAIN_NAME="Healthcare and Life Sciences AI"
+DOMAIN_DESCRIPTION="Clinical, medical, biomedical and life-sciences AI."
+class DomainManager:
+    def status(self): return {"success":True,"layer":"API","domain_id":DOMAIN_ID,"metadata_only":True}
+    def get_metadata(self): return {"id":DOMAIN_ID,"name":DOMAIN_NAME,"description":DOMAIN_DESCRIPTION,"layer":"API"}
+def get_manager(): return DomainManager()
+__all__=["DomainManager","get_manager","DOMAIN_ID"]
