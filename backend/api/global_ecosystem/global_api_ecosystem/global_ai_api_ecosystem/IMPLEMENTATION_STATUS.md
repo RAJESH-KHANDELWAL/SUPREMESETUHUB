@@ -2,17 +2,17 @@
 
 ## Canonical architecture
 - Canonical source of truth: `official_provider_inventory.json`.
-- Provider baseline: 22 documented API/platform providers.
-- Additional candidates are tracked separately and excluded from the confirmed count.
+- Provider baseline: 31 curated official API/platform documentation records.
+- Additional candidates remain separate until API scope and lifecycle are verified.
 - Python catalogue: `catalog.py`.
 - Python manager: `manager.py` / `get_manager()`.
 - PHP interoperability facade: `manager.php`.
 - HTTP routes: `routes.py`.
 - Runtime registry bridge: `registry_service.py`.
-- Provider-specific package boundaries use canonical provider IDs and explicit package paths.
+- Each provider record resolves to a dedicated package with Python and PHP metadata managers and an official documentation reference.
 
 ## Readiness
-- Official documentation records: 22.
+- Official documentation records: 31.
 - Configured provider credentials: 0.
 - Live connections verified: 0.
 - API transports implemented by this catalogue: 0.
@@ -27,6 +27,6 @@ Legacy adjacent payment, advertising, creator/content and adult-content director
 1. JSON inventory parsing and canonical ID uniqueness.
 2. Python import and unit tests.
 3. PHP syntax and JSON contract tests.
-4. Package path and registry parity.
+4. Provider package path and Python/PHP manager parity.
 5. Secret scanning and dependency/security checks.
 6. Deployment-level authentication and provider smoke tests for any future live status.
