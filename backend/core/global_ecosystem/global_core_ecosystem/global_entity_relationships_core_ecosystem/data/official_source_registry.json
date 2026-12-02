@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "OFFICIAL_AND_AUTHORITATIVE_SOURCE_REGISTRY",
+  "rule": "A source is authoritative only for the scope stated; source presence does not mean a relationship has been verified.",
+  "sources": [
+    {
+      "id": "W3C-RDF-11",
+      "name": "RDF 1.1 Concepts and Abstract Syntax",
+      "authority": "W3C",
+      "status": "OFFICIAL_RECOMMENDATION",
+      "url": "https://www.w3.org/TR/rdf11-concepts/",
+      "supports": [
+        "graph data model",
+        "resources",
+        "IRIs",
+        "literals"
+      ]
+    },
+    {
+      "id": "W3C-OWL2",
+      "name": "OWL 2 Web Ontology Language",
+      "authority": "W3C",
+      "status": "OFFICIAL_RECOMMENDATION",
+      "url": "https://www.w3.org/TR/owl2-overview/",
+      "supports": [
+        "ontology",
+        "classes",
+        "properties",
+        "formal semantics"
+      ]
+    },
+    {
+      "id": "W3C-SKOS",
+      "name": "SKOS Simple Knowledge Organization System",
+      "authority": "W3C",
+      "status": "OFFICIAL_RECOMMENDATION",
+      "url": "https://www.w3.org/TR/skos-reference/",
+      "supports": [
+        "concept schemes",
+        "taxonomy",
+        "labels",
+        "broader narrower mappings"
+      ]
+    },
+    {
+      "id": "W3C-SHACL",
+      "name": "Shapes Constraint Language",
+      "authority": "W3C",
+      "status": "OFFICIAL_RECOMMENDATION",
+      "url": "https://www.w3.org/TR/shacl/",
+      "supports": [
+        "graph validation",
+        "constraints",
+        "shape contracts"
+      ]
+    },
+    {
+      "id": "W3C-PROV-O",
+      "name": "PROV-O: The PROV Ontology",
+      "authority": "W3C",
+      "status": "OFFICIAL_RECOMMENDATION",
+      "url": "https://www.w3.org/TR/prov-o/",
+      "supports": [
+        "entity activity agent",
+        "derivation",
+        "attribution",
+        "generation",
+        "influence"
+      ]
+    },
+    {
+      "id": "W3C-ORG",
+      "name": "The Organization Ontology",
+      "authority": "W3C",
+      "status": "OFFICIAL_RECOMMENDATION",
+      "url": "https://www.w3.org/TR/vocab-org/",
+      "supports": [
+        "organizations",
+        "membership",
+        "roles",
+        "posts",
+        "organizational relations"
+      ]
+    },
+    {
+      "id": "SCHEMAORG",
+      "name": "Schema.org Vocabulary",
+      "authority": "Schema.org community project",
+      "status": "COMMUNITY_VOCABULARY",
+      "url": "https://schema.org/docs/schemas.html",
+      "supports": [
+        "typed entities",
+        "properties",
+        "enumerations",
+        "cross-domain vocabulary"
+      ]
+    },
+    {
+      "id": "FIBO",
+      "name": "Financial Industry Business Ontology",
+      "authority": "EDM Council / OMG",
+      "status": "INDUSTRY_ONTOLOGY",
+      "url": "https://spec.edmcouncil.org/fibo/",
+      "supports": [
+        "financial entities",
+        "financial instruments",
+        "business relationships"
+      ]
+    },
+    {
+      "id": "UN-M49",
+      "name": "UN M49 Standard Country or Area Codes",
+      "authority": "United Nations Statistics Division",
+      "status": "OFFICIAL_STANDARD",
+      "url": "https://unstats.un.org/unsd/methodology/m49/",
+      "supports": [
+        "world regions",
+        "countries and areas",
+        "geographic coding"
+      ]
+    },
+    {
+      "id": "ISO-3166",
+      "name": "ISO 3166 Country Codes",
+      "authority": "ISO",
+      "status": "OFFICIAL_STANDARD",
+      "url": "https://www.iso.org/iso-3166-country-codes.html",
+      "supports": [
+        "country identifiers",
+        "country name/code mapping"
+      ]
+    },
+    {
+      "id": "INDIA-CODE",
+      "name": "India Code: Central Acts",
+      "authority": "Government of India, Legislative Department",
+      "status": "OFFICIAL_LEGAL_SOURCE",
+      "url": "https://www.indiacode.nic.in/",
+      "supports": [
+        "central legislation",
+        "legal basis",
+        "effective-date research"
+      ]
+    },
+    {
+      "id": "MCA",
+      "name": "Ministry of Corporate Affairs",
+      "authority": "Government of India",
+      "status": "OFFICIAL_REGISTRY_PORTAL",
+      "url": "https://www.mca.gov.in/",
+      "supports": [
+        "company and LLP statutory framework",
+        "corporate filings and registry discovery"
+      ]
+    },
+    {
+      "id": "CENSUS-INDIA",
+      "name": "Census of India",
+      "authority": "Office of the Registrar General & Census Commissioner, India",
+      "status": "OFFICIAL_STATISTICS_SOURCE",
+      "url": "https://censusindia.gov.in/",
+      "supports": [
+        "India administrative and settlement reference data"
+      ]
+    },
+    {
+      "id": "UIDAI",
+      "name": "UIDAI",
+      "authority": "Unique Identification Authority of India",
+      "status": "OFFICIAL_AUTHORITY",
+      "url": "https://uidai.gov.in/",
+      "supports": [
+        "identity ecosystem policy context; do not copy or expose Aadhaar data"
+      ]
+    },
+    {
+      "id": "RBI",
+      "name": "Reserve Bank of India",
+      "authority": "Reserve Bank of India",
+      "status": "OFFICIAL_REGULATOR",
+      "url": "https://www.rbi.org.in/",
+      "supports": [
+        "banking and payment regulation source discovery"
+      ]
+    },
+    {
+      "id": "SEBI",
+      "name": "SEBI",
+      "authority": "Securities and Exchange Board of India",
+      "status": "OFFICIAL_REGULATOR",
+      "url": "https://www.sebi.gov.in/",
+      "supports": [
+        "securities market entities and regulated intermediaries"
+      ]
+    },
+    {
+      "id": "MEITY",
+      "name": "Ministry of Electronics and Information Technology",
+      "authority": "Government of India",
+      "status": "OFFICIAL_GOVERNMENT_SOURCE",
+      "url": "https://www.meity.gov.in/",
+      "supports": [
+        "digital governance and information technology policy source discovery"
+      ]
+    }
+  ]
+}

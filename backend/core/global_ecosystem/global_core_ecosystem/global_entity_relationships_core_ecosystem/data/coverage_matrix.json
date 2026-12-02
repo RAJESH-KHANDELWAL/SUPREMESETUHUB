@@ -1,0 +1,3740 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "DOMAIN_COVERAGE_MATRIX",
+  "required_layers": [
+    "entity_types",
+    "relationship_predicates",
+    "subtypes_and_roles",
+    "inverse_relationships",
+    "hierarchies_and_part_of",
+    "attributes_and_identifiers",
+    "lifecycle_states",
+    "valid_time_and_record_time",
+    "geographic_scope",
+    "jurisdiction_and_legal_basis",
+    "evidence_and_provenance",
+    "verification_and_confidence",
+    "privacy_security_and_access",
+    "governance_and_audit",
+    "interoperability_mappings"
+  ],
+  "domain_families": [
+    {
+      "letter": "A",
+      "domain_family_id": "AGRICULTURE_ANIMALS_ADULT_AI_ASSETS_ASSOCIATIONS",
+      "domains": [
+        {
+          "domain_id": "AGRICULTURE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ANIMALS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ADULT_INDUSTRY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "AGE_ASSURANCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "AI_AGENTS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ASSETS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ASSOCIATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "domain_family_id": "BANKING_BUSINESS_BRANDS_BENEFICIAL_OWNERSHIP",
+      "domains": [
+        {
+          "domain_id": "BANKING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "BUSINESSES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "BRANDS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "BENEFICIAL_OWNERSHIP",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "BUYERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "BROKERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "BIODIVERSITY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "domain_family_id": "COMPANIES_COMMERCE_CONTRACTS_CUSTOMERS_COMMUNITIES",
+      "domains": [
+        {
+          "domain_id": "COMPANIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "CORPORATE_GROUPS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "COMMERCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "CONTRACTS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "CUSTOMERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "CREATORS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "CONSENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "COMMUNITIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "domain_family_id": "DATING_DIGITAL_IDENTITY_DATA_DEVELOPERS_DISTRIBUTION",
+      "domains": [
+        {
+          "domain_id": "DATING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "DIGITAL_IDENTITY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "DATA",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "DEVELOPERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "DOMAINS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "DISTRIBUTION",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "DIRECTORS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "DISPUTES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "domain_family_id": "EDUCATION_EMPLOYMENT_ENERGY_ENVIRONMENT_EVIDENCE",
+      "domains": [
+        {
+          "domain_id": "EDUCATION",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "EMPLOYMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "EMPLOYERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "EMPLOYEES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ENERGY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ENVIRONMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "EVIDENCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "EVENTS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "domain_family_id": "FAMILY_FINANCE_FOUNDERS_FRANCHISES_FOOD_FISHERIES",
+      "domains": [
+        {
+          "domain_id": "FAMILY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "FINANCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "FINTECH",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "FOUNDERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "FRANCHISES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "FOOD",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "FISHERIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "FOREIGN_RELATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "domain_family_id": "GOVERNMENT_GLOBAL_INSTITUTIONS_GEOGRAPHY_GOVERNANCE",
+      "domains": [
+        {
+          "domain_id": "GOVERNMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "GLOBAL_INSTITUTIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "GEOGRAPHY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "GUARDIANSHIP",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "GROUPS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "GOVERNANCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "GENETICS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "domain_family_id": "HEALTHCARE_HUMAN_RELATIONSHIPS_HOUSING_HOSPITALITY",
+      "domains": [
+        {
+          "domain_id": "HEALTHCARE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "HOSPITALS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "HUMAN_RELATIONSHIPS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "HOUSING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "HOSPITALITY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "HEIRS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "HOSTING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "domain_family_id": "IDENTITY_IP_INSURANCE_INVESTMENT_INFRASTRUCTURE",
+      "domains": [
+        {
+          "domain_id": "IDENTITY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "INTELLECTUAL_PROPERTY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "INSURANCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "INVESTMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "INFRASTRUCTURE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "INTERNATIONAL_RELATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "domain_family_id": "JOBS_JOINT_VENTURES_JUDICIAL_JURISDICTIONS",
+      "domains": [
+        {
+          "domain_id": "JOBS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "JOINT_VENTURES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "JUDICIAL_RELATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "JURISDICTIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "JOURNALISM",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "domain_family_id": "KINSHIP_KNOWLEDGE_KEYS_LICENSING",
+      "domains": [
+        {
+          "domain_id": "KINSHIP",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "KNOWLEDGE_GRAPHS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "KNOWLEDGE_OWNERSHIP",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "KEY_MANAGEMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "LICENSING_KEYS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "domain_family_id": "LEGAL_ENTITIES_LAW_LAND_LOGISTICS_LICENSING",
+      "domains": [
+        {
+          "domain_id": "LEGAL_ENTITIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "LAW",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "LAND",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "LOGISTICS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "LICENSING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "LOANS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "LABOUR",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "LOCAL_GOVERNMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "domain_family_id": "MARRIAGE_MEDIA_MEDICINE_MANUFACTURING_MEMBERSHIP",
+      "domains": [
+        {
+          "domain_id": "MARRIAGE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "MEDIA",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "MEDICINE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "MANUFACTURING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "MEMBERSHIP",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "MANAGEMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "MINERALS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "MODERATION",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "domain_family_id": "NATURAL_RESOURCES_NGOS_NETWORKS_NEWS_NATIONAL_GOVERNMENT",
+      "domains": [
+        {
+          "domain_id": "NATURAL_RESOURCES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "NGOS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "NETWORKS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "NEWS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "NATIONAL_GOVERNMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "NONPROFITS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "domain_family_id": "OWNERSHIP_ORGANIZATIONS_OPERATIONS_OUTSOURCING_OPEN_SOURCE",
+      "domains": [
+        {
+          "domain_id": "OWNERSHIP",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ORGANIZATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "OPERATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "OUTSOURCING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "OPEN_SOURCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ORDERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "OBLIGATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "P",
+      "domain_family_id": "PEOPLE_PARTNERSHIPS_PAYMENTS_PROPERTY_PLATFORMS_PRIVACY",
+      "domains": [
+        {
+          "domain_id": "PEOPLE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "PARTNERSHIPS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "PAYMENTS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "PROPERTY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "PLATFORMS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "PRIVACY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "PROVENANCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "PORNOGRAPHY_METADATA_INDUSTRY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "Q",
+      "domain_family_id": "QUALIFICATIONS_QUALITY_QUERIES_QUOTAS_CLAIMS",
+      "domains": [
+        {
+          "domain_id": "QUALIFICATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "QUALITY_ASSURANCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "QUERIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "QUOTAS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "CONTRACTS_AND_CLAIMS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "R",
+      "domain_family_id": "REAL_ESTATE_RESEARCH_RELATIONSHIPS_REGULATORS_RIGHTS",
+      "domains": [
+        {
+          "domain_id": "REAL_ESTATE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "RESEARCH",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "RELATIONSHIPS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "REGULATORS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "RIGHTS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "RELIGION",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "RETAIL",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ROBOTICS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "S",
+      "domain_family_id": "SOCIAL_SEXUAL_HEALTH_WELLNESS_SAFETY_SECURITY_SUPPLY_CHAINS",
+      "domains": [
+        {
+          "domain_id": "SOCIAL_RELATIONSHIPS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "SEXUAL_HEALTH",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "SEXUAL_WELLNESS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ADULT_ENTERTAINMENT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "SAFETY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "SECURITY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "SCIENCE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "SPORTS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "SUPPLY_CHAINS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "T",
+      "domain_family_id": "TECHNOLOGY_TRADE_TRANSPORT_TOURISM_TRUSTS_TAXATION",
+      "domains": [
+        {
+          "domain_id": "TECHNOLOGY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "TRADE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "TRANSPORT",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "TOURISM",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "TRUSTS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "TRADEMARKS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "TAXATION",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "TREATIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "U",
+      "domain_family_id": "UNIVERSITIES_USERS_UTILITIES_UNIONS_UBO_USAGE_RIGHTS",
+      "domains": [
+        {
+          "domain_id": "UNIVERSITIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "USERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "UTILITIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "UNIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ULTIMATE_BENEFICIAL_OWNERSHIP",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "USAGE_RIGHTS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "V",
+      "domain_family_id": "VENDORS_VEHICLES_VERIFICATION_VOTING_VICTIMS_VOLUNTEERS",
+      "domains": [
+        {
+          "domain_id": "VENDORS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "VEHICLES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "VERIFICATION",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "VOTING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "VICTIMS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "VOLUNTEERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "VIRTUAL_ASSETS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "W",
+      "domain_family_id": "WORKPLACES_WORKERS_WILDLIFE_WATER_WEALTH_WEB_SERVICES",
+      "domains": [
+        {
+          "domain_id": "WORKPLACES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "WORKERS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "WILDLIFE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "WATER",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "WEALTH",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "WEB_SERVICES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "WARRANTIES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "X",
+      "domain_family_id": "CROSS_BORDER_XML_RDF_JSONLD_EXCHANGE_NETWORKS",
+      "domains": [
+        {
+          "domain_id": "CROSS_BORDER_RELATIONS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "XML_INTEROPERABILITY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "RDF_INTEROPERABILITY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "JSON_LD_INTEROPERABILITY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "EXCHANGE_NETWORKS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "Y",
+      "domain_family_id": "YOUTH_PROTECTION_YEAR_LIFECYCLE_YIELD_WELLNESS",
+      "domains": [
+        {
+          "domain_id": "YOUTH_PROTECTION",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "YEAR_BASED_LIFECYCLE",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "YIELD",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "YOGA_WELLNESS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "YOUTH_SERVICES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    },
+    {
+      "letter": "Z",
+      "domain_family_id": "ZONING_ZERO_TRUST_ZOOLOGY_GEOSPATIAL_TEMPORAL",
+      "domains": [
+        {
+          "domain_id": "ZONING",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ZERO_TRUST_RELATIONSHIPS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "ZOOLOGY",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "GEOSPATIAL_ZONES",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        },
+        {
+          "domain_id": "TEMPORAL_RELATIONSHIPS",
+          "states": {
+            "entity_types": "DISCOVERED",
+            "relationship_predicates": "DISCOVERED",
+            "subtypes_and_roles": "DISCOVERED",
+            "inverse_relationships": "DISCOVERED",
+            "hierarchies_and_part_of": "DISCOVERED",
+            "attributes_and_identifiers": "DISCOVERED",
+            "lifecycle_states": "DISCOVERED",
+            "valid_time_and_record_time": "DISCOVERED",
+            "geographic_scope": "DISCOVERED",
+            "jurisdiction_and_legal_basis": "DISCOVERED",
+            "evidence_and_provenance": "DISCOVERED",
+            "verification_and_confidence": "DISCOVERED",
+            "privacy_security_and_access": "DISCOVERED",
+            "governance_and_audit": "DISCOVERED",
+            "interoperability_mappings": "DISCOVERED"
+          }
+        }
+      ]
+    }
+  ],
+  "note": "DISCOVERED is an inventory state, not evidence of implementation or legal validation."
+}
