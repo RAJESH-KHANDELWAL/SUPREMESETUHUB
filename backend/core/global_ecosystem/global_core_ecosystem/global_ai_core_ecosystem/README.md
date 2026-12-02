@@ -68,6 +68,8 @@ The master catalog is cross-ecosystem planning data, not an AI provider count. G
 
 ## Core domains
 
+The operational taxonomy contains 40 domains; supplementary official capability taxonomy, standards mappings and 12 master registers are documented in `official_ai_capability_taxonomy.json`. The official-source registry currently contains 31 provider/platform documentation records. These counts measure different things.
+
 The taxonomy contains 40 domains:
 
 1. Bharat Indic and Regional AI
@@ -138,3 +140,8 @@ Core must not duplicate API transport, token exchange, secret storage, inference
 - Core health reports zero live connections and zero provider API calls.
 
 A successful catalog check does not establish a live provider connection.
+
+
+## Official AI capability and standards register
+
+`official_ai_capability_taxonomy.json` preserves the distinction between the repository's 40 operational domains and external classification/lifecycle references. It records 11 UK Government capability groups as a discovery framework, OECD AI-system classification dimensions, NIST AI RMF lifecycle functions, ISO AI terminology/lifecycle references and 12 internal master registers. No single external list is represented as a universal exhaustive AI taxonomy.
