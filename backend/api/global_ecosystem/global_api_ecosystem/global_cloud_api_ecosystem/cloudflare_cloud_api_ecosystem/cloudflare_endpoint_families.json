@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "cloudflare",
+  "api_version": "v4",
+  "base_url": "https://api.cloudflare.com/client/v4/",
+  "verified_route_examples": [
+    {
+      "method": "GET",
+      "path": "/accounts",
+      "operation": "List accounts",
+      "reference": "https://developers.cloudflare.com/api/resources/accounts/methods/list/"
+    },
+    {
+      "method": "GET",
+      "path": "/zones",
+      "operation": "List zones",
+      "reference": "https://developers.cloudflare.com/api/resources/zones/methods/list/"
+    },
+    {
+      "method": "GET",
+      "path": "/user/tokens/verify",
+      "operation": "Verify user API token",
+      "reference": "https://developers.cloudflare.com/api/resources/user/subresources/tokens/methods/verify/"
+    },
+    {
+      "method": "GET",
+      "path": "/zones/{zone_id}/dns_records",
+      "operation": "List DNS records",
+      "reference": "https://developers.cloudflare.com/api/resources/dns/subresources/records/methods/list/"
+    },
+    {
+      "method": "GET",
+      "path": "/accounts/{account_id}/workers/scripts",
+      "operation": "List Workers scripts",
+      "reference": "https://developers.cloudflare.com/api/resources/workers/subresources/scripts/methods/list/"
+    },
+    {
+      "method": "GET",
+      "path": "/accounts/{account_id}/r2/buckets",
+      "operation": "List R2 buckets",
+      "reference": "https://developers.cloudflare.com/api/resources/r2/subresources/buckets/methods/list/"
+    },
+    {
+      "method": "GET",
+      "path": "/accounts/{account_id}/d1/database",
+      "operation": "List D1 databases",
+      "reference": "https://developers.cloudflare.com/api/resources/d1/subresources/database/methods/list/"
+    }
+  ],
+  "route_status": "REFERENCE_EXAMPLES_ONLY",
+  "warning": "Route availability, permission requirements, deprecation and request/response schemas must be checked against the live official API reference. This file does not implement requests."
+}
