@@ -1,0 +1,3 @@
+# Global AI API domain package standard
+
+Every domain has a matching API discovery package with `manager.py` and `manager.php`. These managers are metadata-only; they are not fake SDKs, endpoints or live adapters. Provider mappings require first-party API documentation and verified product scope. Credentials, transport, entitlements and live connectivity remain unconfigured until separately implemented and tested. Adult-only domains require age assurance, consent, rights and jurisdictional compliance; child sexual abuse material and non-consensual intimate imagery are prohibited and must be blocked and handled under applicable law.

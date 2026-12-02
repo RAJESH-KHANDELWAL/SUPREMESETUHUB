@@ -1,0 +1,438 @@
+{
+  "ecosystem_id": "GLOBAL-AI-CORE-ECOSYSTEM",
+  "version": "2.0.0",
+  "domain_count": 43,
+  "scope": "Bharat-to-global operational AI domain taxonomy. Curated and expandable; not a claim of universal exhaustiveness.",
+  "domains": [
+    {
+      "id": "BHARAT_INDIC_AND_REGIONAL_AI",
+      "name": "Bharat Indic and Regional AI",
+      "description": "Indic languages, dialects, translation, speech and Bharat-first AI.",
+      "package": "domains/bharat_indic_and_regional_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "GLOBAL_FOUNDATION_MODELS",
+      "name": "Global Foundation Models",
+      "description": "Hosted general-purpose and multimodal foundation models.",
+      "package": "domains/global_foundation_models_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "OPEN_MODEL_FAMILIES",
+      "name": "Open Model Families",
+      "description": "Open-weight model families, checkpoints and distributions.",
+      "package": "domains/open_model_families_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "NATURAL_LANGUAGE_PROCESSING",
+      "name": "Natural Language Processing",
+      "description": "Language understanding, translation, generation and extraction.",
+      "package": "domains/natural_language_processing_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "COMPUTER_VISION_AND_DOCUMENT_AI",
+      "name": "Computer Vision and Document AI",
+      "description": "Vision, OCR, document intelligence and extraction.",
+      "package": "domains/computer_vision_and_document_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "SPEECH_AUDIO_AND_VOICE_AI",
+      "name": "Speech Audio and Voice AI",
+      "description": "Speech recognition, synthesis, voice and audio intelligence.",
+      "package": "domains/speech_audio_and_voice_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "MULTIMODAL_AND_SPATIAL_AI",
+      "name": "Multimodal and Spatial AI",
+      "description": "Cross-modal reasoning and spatial intelligence.",
+      "package": "domains/multimodal_and_spatial_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "GENERATIVE_IMAGE_AND_CREATIVE_AI",
+      "name": "Generative Image and Creative AI",
+      "description": "Image generation, editing, design and creative workflows.",
+      "package": "domains/generative_image_and_creative_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "VIDEO_INTELLIGENCE_AND_GENERATION",
+      "name": "Video Intelligence and Generation",
+      "description": "Video understanding, generation and editing.",
+      "package": "domains/video_intelligence_and_generation_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "MUSIC_AND_SOUND_GENERATION",
+      "name": "Music and Sound Generation",
+      "description": "Music, sound effects and audio production.",
+      "package": "domains/music_and_sound_generation_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "DEVELOPER_AND_CODE_AI",
+      "name": "Developer and Code AI",
+      "description": "Software engineering, code generation, review and testing.",
+      "package": "domains/developer_and_code_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "AI_AGENTS_AND_MULTI_AGENT_SYSTEMS",
+      "name": "AI Agents and Multi-Agent Systems",
+      "description": "Planning, tool use, agents and orchestration.",
+      "package": "domains/ai_agents_and_multi_agent_systems_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "SEARCH_RAG_AND_KNOWLEDGE_RETRIEVAL",
+      "name": "Search RAG and Knowledge Retrieval",
+      "description": "Search, retrieval and knowledge discovery.",
+      "package": "domains/search_rag_and_knowledge_retrieval_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "EMBEDDINGS_VECTORS_AND_RERANKING",
+      "name": "Embeddings Vectors and Reranking",
+      "description": "Embeddings, vector search and semantic ranking.",
+      "package": "domains/embeddings_vectors_and_reranking_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "AI_DATA_ENGINEERING_AND_SYNTHETIC_DATA",
+      "name": "AI Data Engineering and Synthetic Data",
+      "description": "Data pipelines, curation, labeling and synthetic data.",
+      "package": "domains/ai_data_engineering_and_synthetic_data_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "MODEL_TRAINING_AND_FINE_TUNING",
+      "name": "Model Training and Fine-Tuning",
+      "description": "Pretraining, fine-tuning, distillation and alignment.",
+      "package": "domains/model_training_and_fine_tuning_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "INFERENCE_SERVING_AND_MODEL_RUNTIME",
+      "name": "Inference Serving and Model Runtime",
+      "description": "Inference, serving, routing and runtime optimization.",
+      "package": "domains/inference_serving_and_model_runtime_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "AI_COMPUTE_ACCELERATORS_AND_INFRASTRUCTURE",
+      "name": "AI Compute Accelerators and Infrastructure",
+      "description": "GPU, accelerators, cloud compute and AI infrastructure.",
+      "package": "domains/ai_compute_accelerators_and_infrastructure_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "EDGE_ON_DEVICE_AND_ROBOTICS_AI",
+      "name": "Edge On-Device and Robotics AI",
+      "description": "Edge inference, on-device models, robotics and autonomy.",
+      "package": "domains/edge_on_device_and_robotics_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "MLOPS_LLMOPS_AND_OBSERVABILITY",
+      "name": "MLOps LLMOps and Observability",
+      "description": "Model operations, tracing and observability.",
+      "package": "domains/mlops_llmops_and_observability_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "EVALUATION_BENCHMARKING_AND_TESTING",
+      "name": "Evaluation Benchmarking and Testing",
+      "description": "Evaluation, benchmarks, testing and red teaming.",
+      "package": "domains/evaluation_benchmarking_and_testing_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "AI_SAFETY_SECURITY_GOVERNANCE_AND_PRIVACY",
+      "name": "AI Safety Security Governance and Privacy",
+      "description": "Safety, security, governance, privacy and responsible AI.",
+      "package": "domains/ai_safety_security_governance_and_privacy_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "AI_RESEARCH_AND_SCIENTIFIC_DISCOVERY",
+      "name": "AI Research and Scientific Discovery",
+      "description": "Scientific computing and discovery systems.",
+      "package": "domains/ai_research_and_scientific_discovery_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "HEALTHCARE_AND_LIFE_SCIENCES_AI",
+      "name": "Healthcare and Life Sciences AI",
+      "description": "Clinical, medical, biomedical and life-sciences AI.",
+      "package": "domains/healthcare_and_life_sciences_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "FINANCE_RISK_AND_FRAUD_AI",
+      "name": "Finance Risk and Fraud AI",
+      "description": "Banking, payments, insurance, risk and fraud.",
+      "package": "domains/finance_risk_and_fraud_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "EDUCATION_AND_LEARNING_AI",
+      "name": "Education and Learning AI",
+      "description": "Tutoring, assessment and learning systems.",
+      "package": "domains/education_and_learning_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "AGRICULTURE_FOOD_AND_NATURAL_RESOURCES_AI",
+      "name": "Agriculture Food and Natural Resources AI",
+      "description": "Farming, fisheries, livestock, food, forestry and water.",
+      "package": "domains/agriculture_food_and_natural_resources_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "CLIMATE_ENVIRONMENT_AND_ENERGY_AI",
+      "name": "Climate Environment and Energy AI",
+      "description": "Climate, environmental monitoring and energy systems.",
+      "package": "domains/climate_environment_and_energy_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "INDUSTRIAL_MANUFACTURING_AND_QUALITY_AI",
+      "name": "Industrial Manufacturing and Quality AI",
+      "description": "Manufacturing, automation, inspection and quality.",
+      "package": "domains/industrial_manufacturing_and_quality_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "ENTERPRISE_AND_BUSINESS_AI",
+      "name": "Enterprise and Business AI",
+      "description": "Enterprise knowledge, business workflows and productivity.",
+      "package": "domains/enterprise_and_business_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "LEGAL_COMPLIANCE_AND_PUBLIC_SECTOR_AI",
+      "name": "Legal Compliance and Public Sector AI",
+      "description": "Legal research, compliance and public services.",
+      "package": "domains/legal_compliance_and_public_sector_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "CYBERSECURITY_AND_THREAT_INTELLIGENCE_AI",
+      "name": "Cybersecurity and Threat Intelligence AI",
+      "description": "Threat detection and cyber defense.",
+      "package": "domains/cybersecurity_and_threat_intelligence_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "GEOSPATIAL_AND_REMOTE_SENSING_AI",
+      "name": "Geospatial and Remote Sensing AI",
+      "description": "Satellite imagery, mapping and remote sensing.",
+      "package": "domains/geospatial_and_remote_sensing_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "COMMERCE_RETAIL_AND_MARKETING_AI",
+      "name": "Commerce Retail and Marketing AI",
+      "description": "Commerce, retail, personalization and marketing.",
+      "package": "domains/commerce_retail_and_marketing_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "TRANSPORTATION_AND_MOBILITY_AI",
+      "name": "Transportation and Mobility AI",
+      "description": "Logistics, traffic, aviation, rail, maritime and mobility.",
+      "package": "domains/transportation_and_mobility_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "CONSTRUCTION_ARCHITECTURE_AND_REAL_ESTATE_AI",
+      "name": "Construction Architecture and Real Estate AI",
+      "description": "Construction, buildings, property and real estate.",
+      "package": "domains/construction_architecture_and_real_estate_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "MEDIA_ENTERTAINMENT_AND_GAMING_AI",
+      "name": "Media Entertainment and Gaming AI",
+      "description": "Media, entertainment, gaming and interactive experiences.",
+      "package": "domains/media_entertainment_and_gaming_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "HUMAN_RESOURCES_AND_WORKFORCE_AI",
+      "name": "Human Resources and Workforce AI",
+      "description": "Recruitment, workforce planning and HR.",
+      "package": "domains/human_resources_and_workforce_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "DIGITAL_TWINS_AND_SIMULATION_AI",
+      "name": "Digital Twins and Simulation AI",
+      "description": "Digital twins, simulation and synthetic environments.",
+      "package": "domains/digital_twins_and_simulation_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "SPECIALTY_CROSS_PRODUCT_AI",
+      "name": "Specialty and Emerging AI",
+      "description": "Cross-domain and emerging AI capabilities.",
+      "package": "domains/specialty_cross_product_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "RELATIONSHIPS_INTIMACY_AND_ADULT_WELLNESS_AI",
+      "name": "Relationships Intimacy and Adult Wellness AI",
+      "description": "Adult-only relationship education, consent, intimacy, sexual wellbeing and reproductive-health information.",
+      "package": "domains/relationships_intimacy_and_adult_wellness_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "ADULT_ENTERTAINMENT_AND_PUBLISHING_AI",
+      "name": "Adult Entertainment and Publishing AI",
+      "description": "Lawful adult-only entertainment/publishing business workflows, creator operations, rights, age-gating and platform compliance.",
+      "package": "domains/adult_entertainment_and_publishing_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    },
+    {
+      "id": "SEXUAL_CONTENT_SAFETY_AND_MODERATION_AI",
+      "name": "Sexual Content Safety and Moderation AI",
+      "description": "Age assurance, consent and rights checks, moderation, non-consensual intimate imagery response and child-safety prevention.",
+      "package": "domains/sexual_content_safety_and_moderation_ai_core_ecosystem",
+      "manager_files": [
+        "manager.py",
+        "manager.php"
+      ]
+    }
+  ]
+}
