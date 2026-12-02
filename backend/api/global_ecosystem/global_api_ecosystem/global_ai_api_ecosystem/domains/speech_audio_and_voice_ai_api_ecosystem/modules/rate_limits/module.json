@@ -1,0 +1,15 @@
+{
+  "module_id": "rate_limits",
+  "domain_id": "SPEECH_AUDIO_AND_VOICE_AI",
+  "domain_name": "Speech Audio and Voice AI",
+  "layer": "API",
+  "module_name": "Rate Limits",
+  "purpose": "Provider quota, throttling, retry and backoff policy metadata.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "provider_quotas": [],
+  "retry_policy": "DEFINE_ONLY_FROM_VERIFIED_PROVIDER_DOCUMENTATION",
+  "automatic_retry_enabled": false
+}

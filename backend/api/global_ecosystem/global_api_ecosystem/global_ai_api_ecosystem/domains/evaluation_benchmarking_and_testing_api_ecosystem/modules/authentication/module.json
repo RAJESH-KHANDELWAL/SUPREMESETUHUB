@@ -1,0 +1,16 @@
+{
+  "module_id": "authentication",
+  "domain_id": "EVALUATION_BENCHMARKING_AND_TESTING",
+  "domain_name": "Evaluation Benchmarking and Testing",
+  "layer": "API",
+  "module_name": "Authentication",
+  "purpose": "Authentication schemes and opaque secret references; no secret material.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "auth_schemes": [],
+  "configured": false,
+  "secret_material_stored": false,
+  "opaque_secret_reference_only": true
+}

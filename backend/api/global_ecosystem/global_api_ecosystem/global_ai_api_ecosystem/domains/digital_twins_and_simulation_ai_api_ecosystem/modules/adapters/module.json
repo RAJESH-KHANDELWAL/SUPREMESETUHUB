@@ -1,0 +1,15 @@
+{
+  "module_id": "adapters",
+  "domain_id": "DIGITAL_TWINS_AND_SIMULATION_AI",
+  "domain_name": "Digital Twins and Simulation AI",
+  "layer": "API",
+  "module_name": "Adapters",
+  "purpose": "Provider-to-domain normalization contracts; no placeholder live adapters.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "adapters": [],
+  "adapter_implementations": [],
+  "normalization_contract_required": true
+}
