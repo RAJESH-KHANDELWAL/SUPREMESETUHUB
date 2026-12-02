@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "CORE_DOMAIN_FAMILY",
+  "letter": "S",
+  "domain_family_id": "SOCIAL_SEXUAL_HEALTH_WELLNESS_SAFETY_SECURITY_SUPPLY_CHAINS",
+  "domains": [
+    {
+      "domain_id": "SOCIAL_RELATIONSHIPS",
+      "slug": "social_relationships",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "SEXUAL_HEALTH",
+      "slug": "sexual_health",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "SEXUAL_WELLNESS",
+      "slug": "sexual_wellness",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "ADULT_ENTERTAINMENT",
+      "slug": "adult_entertainment",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "SAFETY",
+      "slug": "safety",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "SECURITY",
+      "slug": "security",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "SCIENCE",
+      "slug": "science",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "SPORTS",
+      "slug": "sports",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "SUPPLY_CHAINS",
+      "slug": "supply_chains",
+      "status": "PROJECT_TAXONOMY"
+    }
+  ],
+  "required_layers": [
+    "entity_types",
+    "relationship_predicates",
+    "subtypes_and_roles",
+    "inverse_relationships",
+    "hierarchies_and_part_of",
+    "attributes_and_identifiers",
+    "lifecycle_states",
+    "valid_time_and_record_time",
+    "geographic_scope",
+    "jurisdiction_and_legal_basis",
+    "evidence_and_provenance",
+    "verification_and_confidence",
+    "privacy_security_and_access",
+    "governance_and_audit",
+    "interoperability_mappings"
+  ],
+  "source_policy": "Map every domain to applicable official standards, laws or registries; otherwise label PROJECT_TAXONOMY or PROPOSED.",
+  "completion_states": [
+    "DISCOVERED",
+    "SOURCE_MAPPED",
+    "MODELED",
+    "IMPLEMENTED_CORE",
+    "EXPOSED_API",
+    "TESTED",
+    "VERIFIED"
+  ]
+}

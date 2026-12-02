@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "CORE_DOMAIN_FAMILY",
+  "letter": "K",
+  "domain_family_id": "KINSHIP_KNOWLEDGE_KEYS_LICENSING",
+  "domains": [
+    {
+      "domain_id": "KINSHIP",
+      "slug": "kinship",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "KNOWLEDGE_GRAPHS",
+      "slug": "knowledge_graphs",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "KNOWLEDGE_OWNERSHIP",
+      "slug": "knowledge_ownership",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "KEY_MANAGEMENT",
+      "slug": "key_management",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "LICENSING_KEYS",
+      "slug": "licensing_keys",
+      "status": "PROJECT_TAXONOMY"
+    }
+  ],
+  "required_layers": [
+    "entity_types",
+    "relationship_predicates",
+    "subtypes_and_roles",
+    "inverse_relationships",
+    "hierarchies_and_part_of",
+    "attributes_and_identifiers",
+    "lifecycle_states",
+    "valid_time_and_record_time",
+    "geographic_scope",
+    "jurisdiction_and_legal_basis",
+    "evidence_and_provenance",
+    "verification_and_confidence",
+    "privacy_security_and_access",
+    "governance_and_audit",
+    "interoperability_mappings"
+  ],
+  "source_policy": "Map every domain to applicable official standards, laws or registries; otherwise label PROJECT_TAXONOMY or PROPOSED.",
+  "completion_states": [
+    "DISCOVERED",
+    "SOURCE_MAPPED",
+    "MODELED",
+    "IMPLEMENTED_CORE",
+    "EXPOSED_API",
+    "TESTED",
+    "VERIFIED"
+  ]
+}

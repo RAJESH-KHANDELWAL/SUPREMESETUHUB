@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "CORE_DOMAIN_FAMILY",
+  "letter": "V",
+  "domain_family_id": "VENDORS_VEHICLES_VERIFICATION_VOTING_VICTIMS_VOLUNTEERS",
+  "domains": [
+    {
+      "domain_id": "VENDORS",
+      "slug": "vendors",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "VEHICLES",
+      "slug": "vehicles",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "VERIFICATION",
+      "slug": "verification",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "VOTING",
+      "slug": "voting",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "VICTIMS",
+      "slug": "victims",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "VOLUNTEERS",
+      "slug": "volunteers",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "VIRTUAL_ASSETS",
+      "slug": "virtual_assets",
+      "status": "PROJECT_TAXONOMY"
+    }
+  ],
+  "required_layers": [
+    "entity_types",
+    "relationship_predicates",
+    "subtypes_and_roles",
+    "inverse_relationships",
+    "hierarchies_and_part_of",
+    "attributes_and_identifiers",
+    "lifecycle_states",
+    "valid_time_and_record_time",
+    "geographic_scope",
+    "jurisdiction_and_legal_basis",
+    "evidence_and_provenance",
+    "verification_and_confidence",
+    "privacy_security_and_access",
+    "governance_and_audit",
+    "interoperability_mappings"
+  ],
+  "source_policy": "Map every domain to applicable official standards, laws or registries; otherwise label PROJECT_TAXONOMY or PROPOSED.",
+  "completion_states": [
+    "DISCOVERED",
+    "SOURCE_MAPPED",
+    "MODELED",
+    "IMPLEMENTED_CORE",
+    "EXPOSED_API",
+    "TESTED",
+    "VERIFIED"
+  ]
+}

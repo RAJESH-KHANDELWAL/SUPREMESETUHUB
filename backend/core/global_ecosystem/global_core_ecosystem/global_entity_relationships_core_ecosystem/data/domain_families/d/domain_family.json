@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "CORE_DOMAIN_FAMILY",
+  "letter": "D",
+  "domain_family_id": "DATING_DIGITAL_IDENTITY_DATA_DEVELOPERS_DISTRIBUTION",
+  "domains": [
+    {
+      "domain_id": "DATING",
+      "slug": "dating",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "DIGITAL_IDENTITY",
+      "slug": "digital_identity",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "DATA",
+      "slug": "data",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "DEVELOPERS",
+      "slug": "developers",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "DOMAINS",
+      "slug": "domains",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "DISTRIBUTION",
+      "slug": "distribution",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "DIRECTORS",
+      "slug": "directors",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "DISPUTES",
+      "slug": "disputes",
+      "status": "PROJECT_TAXONOMY"
+    }
+  ],
+  "required_layers": [
+    "entity_types",
+    "relationship_predicates",
+    "subtypes_and_roles",
+    "inverse_relationships",
+    "hierarchies_and_part_of",
+    "attributes_and_identifiers",
+    "lifecycle_states",
+    "valid_time_and_record_time",
+    "geographic_scope",
+    "jurisdiction_and_legal_basis",
+    "evidence_and_provenance",
+    "verification_and_confidence",
+    "privacy_security_and_access",
+    "governance_and_audit",
+    "interoperability_mappings"
+  ],
+  "source_policy": "Map every domain to applicable official standards, laws or registries; otherwise label PROJECT_TAXONOMY or PROPOSED.",
+  "completion_states": [
+    "DISCOVERED",
+    "SOURCE_MAPPED",
+    "MODELED",
+    "IMPLEMENTED_CORE",
+    "EXPOSED_API",
+    "TESTED",
+    "VERIFIED"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "CORE_DOMAIN_FAMILY",
+  "letter": "Z",
+  "domain_family_id": "ZONING_ZERO_TRUST_ZOOLOGY_GEOSPATIAL_TEMPORAL",
+  "domains": [
+    {
+      "domain_id": "ZONING",
+      "slug": "zoning",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "ZERO_TRUST_RELATIONSHIPS",
+      "slug": "zero_trust_relationships",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "ZOOLOGY",
+      "slug": "zoology",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "GEOSPATIAL_ZONES",
+      "slug": "geospatial_zones",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "TEMPORAL_RELATIONSHIPS",
+      "slug": "temporal_relationships",
+      "status": "PROJECT_TAXONOMY"
+    }
+  ],
+  "required_layers": [
+    "entity_types",
+    "relationship_predicates",
+    "subtypes_and_roles",
+    "inverse_relationships",
+    "hierarchies_and_part_of",
+    "attributes_and_identifiers",
+    "lifecycle_states",
+    "valid_time_and_record_time",
+    "geographic_scope",
+    "jurisdiction_and_legal_basis",
+    "evidence_and_provenance",
+    "verification_and_confidence",
+    "privacy_security_and_access",
+    "governance_and_audit",
+    "interoperability_mappings"
+  ],
+  "source_policy": "Map every domain to applicable official standards, laws or registries; otherwise label PROJECT_TAXONOMY or PROPOSED.",
+  "completion_states": [
+    "DISCOVERED",
+    "SOURCE_MAPPED",
+    "MODELED",
+    "IMPLEMENTED_CORE",
+    "EXPOSED_API",
+    "TESTED",
+    "VERIFIED"
+  ]
+}

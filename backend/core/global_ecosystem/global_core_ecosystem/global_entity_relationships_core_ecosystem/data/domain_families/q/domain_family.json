@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "CORE_DOMAIN_FAMILY",
+  "letter": "Q",
+  "domain_family_id": "QUALIFICATIONS_QUALITY_QUERIES_QUOTAS_CLAIMS",
+  "domains": [
+    {
+      "domain_id": "QUALIFICATIONS",
+      "slug": "qualifications",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "QUALITY_ASSURANCE",
+      "slug": "quality_assurance",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "QUERIES",
+      "slug": "queries",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "QUOTAS",
+      "slug": "quotas",
+      "status": "PROJECT_TAXONOMY"
+    },
+    {
+      "domain_id": "CONTRACTS_AND_CLAIMS",
+      "slug": "contracts_and_claims",
+      "status": "PROJECT_TAXONOMY"
+    }
+  ],
+  "required_layers": [
+    "entity_types",
+    "relationship_predicates",
+    "subtypes_and_roles",
+    "inverse_relationships",
+    "hierarchies_and_part_of",
+    "attributes_and_identifiers",
+    "lifecycle_states",
+    "valid_time_and_record_time",
+    "geographic_scope",
+    "jurisdiction_and_legal_basis",
+    "evidence_and_provenance",
+    "verification_and_confidence",
+    "privacy_security_and_access",
+    "governance_and_audit",
+    "interoperability_mappings"
+  ],
+  "source_policy": "Map every domain to applicable official standards, laws or registries; otherwise label PROJECT_TAXONOMY or PROPOSED.",
+  "completion_states": [
+    "DISCOVERED",
+    "SOURCE_MAPPED",
+    "MODELED",
+    "IMPLEMENTED_CORE",
+    "EXPOSED_API",
+    "TESTED",
+    "VERIFIED"
+  ]
+}
