@@ -1,9 +1,27 @@
 <?php
-/** Folder-aware PHP contract facade; no database/API writes. */
-final class RelationshipModuleManager {
- public static function moduleKey(): string { return basename(__DIR__); }
- public static function ecosystemName(): string { return 'GLOBAL '.strtoupper(str_replace('_',' ',preg_replace('/_core_ecosystem$/','',self::moduleKey()))).' CORE ECOSYSTEM'; }
- public static function ecosystemId(): string { return 'GLOBAL-'.strtoupper(str_replace('_','-',preg_replace('/_core_ecosystem$/','',self::moduleKey()))).'-CORE-ECOSYSTEM'; }
- public static function status(): array { return ['ecosystem_id'=>self::ecosystemId(),'name'=>self::ecosystemName(),'module_key'=>self::moduleKey(),'status'=>'METADATA_AND_VALIDATION_ONLY','live_connection_verified'=>false,'persistence_enabled'=>false]; }
- public static function validate(array $record): array { foreach(['relationship_id','source_entity_id','target_entity_id','relationship_type'] as $field){if(empty($record[$field])) throw new InvalidArgumentException('Missing required field: '.$field);} if($record['source_entity_id']===$record['target_entity_id']) throw new InvalidArgumentException('Self relationship disallowed'); $state=$record['verification_status']??'UNVERIFIED'; if($state==='VERIFIED' && empty($record['source_urls'])) throw new InvalidArgumentException('Evidence required for verified status'); return ['valid'=>true,'ecosystem_id'=>self::ecosystemId(),'record'=>$record]; }
+declare(strict_types=1);
+
+/** Canonical CORE taxonomy data manager: Adult Subscription Membership. */
+final class EntityRelationshipCategoryCoreManager
+{
+    private const DATA = ["category_key" => "adult_subscription_membership_relationships", "category_name" => "Adult Subscription Membership", "ecosystem_type" => "CORE", "entity_types" => ["subscriber", "publisher", "platform", "payment_processor", "membership_tier"], "relationship_types" => ["subscribes_to", "publishes_for_members", "processes_subscription_for"], "required_attributes" => ["subscription_id", "plan_id", "billing_period", "renewal_state", "refund_policy"], "inverse_relationships" => [["predicate" => "subscribes_to", "inverse" => "inverse_of_subscribes_to"], ["predicate" => "publishes_for_members", "inverse" => "inverse_of_publishes_for_members"], ["predicate" => "processes_subscription_for", "inverse" => "inverse_of_processes_subscription_for"]], "lifecycle_states" => ["PROPOSED", "ACTIVE", "SUSPENDED", "EXPIRED", "REVOKED", "ARCHIVED"], "verification_states" => ["UNVERIFIED", "PENDING_REVIEW", "VERIFIED", "REJECTED", "EXPIRED"], "governance_controls" => ["source_provenance_required", "jurisdiction_scoped", "effective_dates_supported", "privacy_minimization", "role_based_access", "audit_trail"], "source_basis" => [["id" => "SCHEMA_ORG", "name" => "Schema.org", "url" => "https://schema.org/docs/schemas.html", "status" => "OFFICIAL_VOCABULARY"], ["id" => "W3C_PROV_O", "name" => "W3C PROV-O", "url" => "https://www.w3.org/TR/prov-o/", "status" => "W3C_RECOMMENDATION"], ["id" => "W3C_ORG", "name" => "W3C Organization Ontology", "url" => "https://www.w3.org/TR/vocab-org/", "status" => "W3C_RECOMMENDATION"]], "classification" => "MIXED_OFFICIAL_STANDARDS_AND_PROJECT_TAXONOMY", "data_scope" => "taxonomy_definitions_not_real_world_identity_claims", "safety_boundary" => "Adult-industry categories apply only to consenting adults; exclude minors, coercion, trafficking, non-consensual imagery and sexual violence.", "api_operations" => []];
+    public function catalog(): array { return self::DATA; }
+    public function entityTypes(): array { return self::DATA['entity_types']; }
+    public function relationshipTypes(): array { return self::DATA['relationship_types']; }
+    public function status(): array
+    {
+        return [
+            'success' => true,
+            'category_key' => self::DATA['category_key'],
+            'category_name' => self::DATA['category_name'],
+            'catalog_record_counts' => [
+                'entity_types' => count(self::DATA['entity_types']),
+                'relationship_types' => count(self::DATA['relationship_types']),
+                'required_attributes' => count(self::DATA['required_attributes']),
+            ],
+            'write_api_enabled' => false,
+            'live_external_integration_verified' => false,
+            'classification' => self::DATA['classification'],
+        ];
+    }
 }
