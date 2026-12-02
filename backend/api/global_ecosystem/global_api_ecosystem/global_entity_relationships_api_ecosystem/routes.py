@@ -26,3 +26,9 @@ def relationship_search(
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
     return {"success": True, "count": len(records), "items": records}
+
+
+@router.get("/global/entity-relationships/categories")
+def relationship_category_packages():
+    from .service import load_category_packages
+    return load_category_packages()

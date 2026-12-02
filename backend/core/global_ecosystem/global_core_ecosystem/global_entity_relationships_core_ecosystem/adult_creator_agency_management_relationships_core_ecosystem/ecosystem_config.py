@@ -1,0 +1,8 @@
+"""Category configuration for Adult Creator Agency Management Relationships."""
+CATEGORY_KEY = "adult_creator_agency_management_relationships"
+CATEGORY_NAME = "Adult Creator Agency Management Relationships"
+ECOSYSTEM_ID = "ADULT-CREATOR-AGENCY-MANAGEMENT-RELATIONSHIPS-CORE-ECOSYSTEM"
+PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
+IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
+PERSISTENCE_ENABLED = False
+LIVE_INTEGRATION_VERIFIED = False

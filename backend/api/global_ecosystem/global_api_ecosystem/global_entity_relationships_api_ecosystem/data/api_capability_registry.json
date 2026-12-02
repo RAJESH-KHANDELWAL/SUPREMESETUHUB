@@ -20,6 +20,12 @@
       ],
       "purpose": "Filter local relationship metadata by entity or canonical predicate",
       "implementation_status": "IMPLEMENTED_LOCAL_READ_ONLY"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/global-api-ecosystem/global/entity-relationships/categories",
+      "capability": "CATEGORY_PACKAGE_INVENTORY",
+      "status": "IMPLEMENTED_LOCAL_READ_ONLY"
     }
   ],
   "not_implemented": [
