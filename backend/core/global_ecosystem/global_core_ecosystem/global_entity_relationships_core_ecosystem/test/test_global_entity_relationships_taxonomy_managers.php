@@ -1,0 +1,43 @@
+<?php
+declare(strict_types=1);
+
+require_once __DIR__ . '/../architecture/entity_model/manager.php';
+require_once __DIR__ . '/../architecture/relationship_model/manager.php';
+
+$entities = EntityModelManager::catalog();
+$predicates = RelationshipModelManager::catalog();
+$entityStatus = EntityModelManager::status();
+$relationshipStatus = RelationshipModelManager::status();
+
+if (count($entities) !== 279 || $entityStatus['entity_type_count'] !== 279) {
+    throw new RuntimeException('Entity taxonomy manager does not expose all 279 canonical draft classes.');
+}
+if (count($predicates) !== 177 || $relationshipStatus['relationship_predicate_count'] !== 177) {
+    throw new RuntimeException('Relationship taxonomy manager does not expose all 177 canonical draft predicates.');
+}
+
+$byId = [];
+foreach ($predicates as $predicate) {
+    if (isset($byId[$predicate['id']])) {
+        throw new RuntimeException('Duplicate relationship predicate ID: ' . $predicate['id']);
+    }
+    $byId[$predicate['id']] = $predicate;
+}
+foreach ($predicates as $predicate) {
+    $inverse = $predicate['inverse_predicate_id'] ?? null;
+    if (!$inverse || !isset($byId[$inverse])) {
+        throw new RuntimeException('Missing inverse predicate for: ' . $predicate['id']);
+    }
+    if (($byId[$inverse]['inverse_predicate_id'] ?? null) !== $predicate['id']) {
+        throw new RuntimeException('Non-reciprocal inverse predicate for: ' . $predicate['id']);
+    }
+}
+
+if (!$entityStatus['read_only'] || !$relationshipStatus['read_only']) {
+    throw new RuntimeException('Taxonomy managers must remain read-only.');
+}
+if ($entityStatus['production_ready'] || $relationshipStatus['production_ready']) {
+    throw new RuntimeException('Taxonomy managers must not claim production readiness.');
+}
+
+echo "CORE taxonomy managers: 279 entity classes, 177 predicates, reciprocal inverse integrity passed.\n";

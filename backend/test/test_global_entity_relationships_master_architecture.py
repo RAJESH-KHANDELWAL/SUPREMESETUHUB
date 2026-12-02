@@ -102,6 +102,40 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
             self.assertTrue(status["success"])
             self.assertEqual(status["architecture_layer_count"], len(manifest["layers"]))
 
+
+    def test_legacy_entity_and_relationship_managers_read_canonical_taxonomy(self):
+        entity_spec = importlib.util.spec_from_file_location(
+            "core_entity_model_manager",
+            CORE / "architecture/entity_model/manager.py",
+        )
+        entity_module = importlib.util.module_from_spec(entity_spec)
+        entity_spec.loader.exec_module(entity_module)
+        entity_records = entity_module.get_manager().catalog()
+        canonical_entities = load(CORE / "taxonomy/entity_classes/catalog.json")["records"]
+        self.assertEqual(len(entity_records), len(canonical_entities))
+        self.assertEqual(
+            {item["id"] for item in entity_records},
+            {item["id"] for item in canonical_entities},
+        )
+        self.assertTrue(entity_module.get_manager().status()["read_only"])
+
+        relationship_spec = importlib.util.spec_from_file_location(
+            "core_relationship_model_manager",
+            CORE / "architecture/relationship_model/manager.py",
+        )
+        relationship_module = importlib.util.module_from_spec(relationship_spec)
+        relationship_spec.loader.exec_module(relationship_module)
+        relationship_records = relationship_module.get_manager().catalog()
+        canonical_predicates = load(CORE / "taxonomy/relationship_predicates/catalog.json")["records"]
+        self.assertEqual(len(relationship_records), len(canonical_predicates))
+        by_id = {item["id"]: item for item in relationship_records}
+        self.assertEqual(len(by_id), len(relationship_records))
+        for predicate in relationship_records:
+            inverse_id = predicate["inverse_predicate_id"]
+            self.assertIn(inverse_id, by_id)
+            self.assertEqual(by_id[inverse_id]["inverse_predicate_id"], predicate["id"])
+        self.assertTrue(relationship_module.get_manager().status()["read_only"])
+
     def test_python_and_php_managers_exist_for_major_core_and_api_packages(self):
         packages = [
             (CORE, ["architecture", "taxonomy", "taxonomy/domain_families", "taxonomy/entity_classes", "taxonomy/relationship_predicates", "taxonomy/classification_mappings", "identity/identifier_namespaces", "jurisdiction/registry_coverage", "sources/official_authorities", "standards", "identity", "graph", "provenance", "governance", "jurisdiction", "lifecycle", "validation", "quality"]),
