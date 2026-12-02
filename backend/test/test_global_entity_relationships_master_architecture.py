@@ -167,6 +167,18 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
                     "UNRESOLVED_REQUIRES_SEMANTIC_REVIEW",
                 )
         self.assertTrue(relationship_module.get_manager().status()["read_only"])
+        standards_spec = importlib.util.spec_from_file_location(
+            "core_architecture_standards_manager", CORE / "architecture/standards/manager.py"
+        )
+        standards_module = importlib.util.module_from_spec(standards_spec)
+        standards_spec.loader.exec_module(standards_module)
+        standards_records = standards_module.get_manager().catalog()
+        canonical_standards = load(CORE / "standards/catalog.json")["standards"]
+        self.assertEqual(len(standards_records), len(canonical_standards))
+        self.assertEqual(
+            {item["id"] for item in standards_records},
+            {item["id"] for item in canonical_standards},
+        )
 
     def test_python_and_php_managers_exist_for_major_core_and_api_packages(self):
         packages = [

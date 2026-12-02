@@ -51,6 +51,11 @@ $standardsStatus = \GlobalEntityRelationships\Core\Standards\Manager::status();
 if (count($standardsDocument['standards'] ?? []) !== 9 || $standardsStatus['standard_count'] !== 9) {
     throw new RuntimeException('CORE standards catalog must expose all nine curated reference standards.');
 }
+require_once __DIR__ . '/../architecture/standards/manager.php';
+$legacyStandards = StandardsManager::catalog();
+if (count($legacyStandards) !== 9 || StandardsManager::status()['standard_reference_count'] !== 9) {
+    throw new RuntimeException('Legacy CORE standards manager must delegate to the nine-record canonical catalog.');
+}
 require_once __DIR__ . '/../quality/manager.php';
 $qualityDocument = \GlobalEntityRelationships\Core\Quality\Manager::catalog();
 $qualityStatus = \GlobalEntityRelationships\Core\Quality\Manager::status();
