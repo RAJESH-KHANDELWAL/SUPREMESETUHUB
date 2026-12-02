@@ -33,6 +33,13 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         self.assertGreaterEqual(len(mappings["records"]), 10)
         self.assertGreaterEqual(len(identifiers["records"]), 8)
         self.assertGreaterEqual(len(coverage["records"]), 8)
+        source_registry = load(CORE / "sources/official_authorities/catalog.json")
+        source_ids = {item["id"] for item in source_registry["records"]}
+        for collection in (mappings["records"], identifiers["records"], coverage["records"]):
+            for item in collection:
+                for field in ("authority_id", "source_id"):
+                    if item.get(field):
+                        self.assertIn(item[field], source_ids, f"unresolved {field}: {item[field]}")
         self.assertTrue(all(x["official_universal_classification"] is False for x in families["families"]))
 
     def test_entity_and_predicate_ids_are_unique_and_inverse_links_are_closed(self):
