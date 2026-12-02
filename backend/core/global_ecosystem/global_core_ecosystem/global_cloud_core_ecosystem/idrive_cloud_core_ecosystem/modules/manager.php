@@ -1,0 +1,4 @@
+<?php
+/** Module discovery for IDrive Cloud CORE. */
+declare(strict_types=1);
+function idrive_core_modules(): array { return ["authentication","capabilities","docs","events","lifecycle","models","schemas","security","services","tests"]; }

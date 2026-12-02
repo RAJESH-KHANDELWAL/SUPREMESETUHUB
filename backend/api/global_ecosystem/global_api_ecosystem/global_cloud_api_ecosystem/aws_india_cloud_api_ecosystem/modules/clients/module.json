@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "module_id": "clients",
+  "provider_id": "aws_india",
+  "layer": "API",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "SDK/client inventory and configuration contracts; no client is instantiated.",
+  "network_calls_enabled": false,
+  "live_connection_verified": false,
+  "source_of_truth": "provider.json"
+}
