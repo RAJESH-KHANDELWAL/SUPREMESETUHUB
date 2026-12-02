@@ -152,3 +152,6 @@ A successful catalog check does not establish a live provider connection.
 All 43 domain packages now have a `modules/` directory with paired `manager.py` and `manager.php` files. Each exposes seven CORE module contracts: taxonomy, capabilities, knowledge, workflows, governance, schemas and services. The module managers are read-only catalog/contract interfaces; execution remains with the owning runtime layer. See `domain_registry.json` for the per-domain module inventory.
 
 Adult-specific additions are: Relationships, Intimacy and Adult Wellness AI; Adult Entertainment and Publishing AI; Sexual Content Safety and Moderation AI. These remain subject to age assurance, consent, rights, jurisdictional compliance and strict child-safety safeguards.
+
+
+Each of the 43 domain packages contains a `modules/` layer with seven physical submodule directories. Every submodule has paired Python/PHP managers and a `module.json` contract catalog. This is a structural and metadata foundation, not an assertion that every domain capability is production-executable.
