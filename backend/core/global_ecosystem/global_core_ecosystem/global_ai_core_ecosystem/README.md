@@ -18,10 +18,10 @@ Each canonical runtime registry entry maps to exactly one `<provider_id>_core_ec
 
 - `manager.py`: canonical `GlobalAICoreManager`, `get_manager()`, and read-only master-catalog inventory access.
 - `manager.php`: PHP interoperability facade with matching read-only master-catalog access.
-- `domain_runtime.py`: shared read-only manager for the 40 AI domains.
+- `domain_runtime.py`: shared read-only manager for the 43 AI domains.
 - `catalog.py`: canonical provider lookup, alias resolution and registry validation.
 - `product_catalog.py`: unified provider offering inventory.
-- `domain_catalog.py`: 40-domain taxonomy and provider coverage.
+- `domain_catalog.py`: 43-domain taxonomy and provider coverage.
 - `official_ai_source_registry.json`: dated curated official API/developer documentation baseline.
 - `GLOBAL_AI_CORE_OFFICIAL_INVENTORY.md`: scope, classification and evidence rules.
 - `PROVIDER_PACKAGE_RECONCILIATION.md`: duplicate identity and adjacent-directory audit.
@@ -40,7 +40,7 @@ Provider packages keep the ten Google Core folders: `authentication/`, `capabili
 
 ## Coverage model
 
-The canonical runtime inventory is verified by CI and currently contains at least 68 provider entries. The ecosystem defines 40 AI domains. The product index separately records 17 legacy API aliases and 24 adjacent integration aliases; these compatibility entries are not additional canonical AI providers.
+The canonical runtime inventory is verified by CI and currently contains at least 68 provider entries. The ecosystem defines 43 AI domains. The product index separately records 17 legacy API aliases and 24 adjacent integration aliases; these compatibility entries are not additional canonical AI providers.
 
 The inventory includes hosted model providers, open model families, agent frameworks, inference infrastructure and enterprise AI platforms. Their original runtime classifications must be preserved. Registration does not imply a public API, entitlement, authenticated account, provider authorization or live integration.
 
@@ -68,9 +68,9 @@ The master catalog is cross-ecosystem planning data, not an AI provider count. G
 
 ## Core domains
 
-The operational taxonomy contains 40 domains; supplementary official capability taxonomy, standards mappings and 12 master registers are documented in `official_ai_capability_taxonomy.json`. The official-source registry currently contains 31 provider/platform documentation records. These counts measure different things.
+The operational taxonomy contains 43 domains (the original 40-domain baseline plus three adult-specific domains); supplementary official capability taxonomy, standards mappings and 12 master registers are documented in `official_ai_capability_taxonomy.json`. The official-source registry currently contains 31 provider/platform documentation records. These counts measure different things.
 
-The taxonomy contains 40 domains:
+The taxonomy contains 43 domains:
 
 1. Bharat Indic and Regional AI
 2. Global Foundation Models
@@ -145,3 +145,10 @@ A successful catalog check does not establish a live provider connection.
 ## Official AI capability and standards register
 
 `official_ai_capability_taxonomy.json` preserves the distinction between the repository's 40 operational domains and external classification/lifecycle references. It records 11 UK Government capability groups as a discovery framework, OECD AI-system classification dimensions, NIST AI RMF lifecycle functions, ISO AI terminology/lifecycle references and 12 internal master registers. No single external list is represented as a universal exhaustive AI taxonomy.
+
+
+## Domain module architecture (2026-12-02)
+
+All 43 domain packages now have a `modules/` directory with paired `manager.py` and `manager.php` files. Each exposes seven CORE module contracts: taxonomy, capabilities, knowledge, workflows, governance, schemas and services. The module managers are read-only catalog/contract interfaces; execution remains with the owning runtime layer. See `domain_registry.json` for the per-domain module inventory.
+
+Adult-specific additions are: Relationships, Intimacy and Adult Wellness AI; Adult Entertainment and Publishing AI; Sexual Content Safety and Moderation AI. These remain subject to age assurance, consent, rights, jurisdictional compliance and strict child-safety safeguards.
