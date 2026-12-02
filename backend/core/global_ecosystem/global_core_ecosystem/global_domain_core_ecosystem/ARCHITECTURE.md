@@ -2,19 +2,33 @@
 
 ```
 GLOBAL DOMAIN CORE ECOSYSTEM
-├── GLOBAL DOMAIN REGISTRY OPERATORS CORE ECOSYSTEM
-├── GLOBAL ICANN IANA GOVERNANCE CORE ECOSYSTEM
-├── GLOBAL GTLD REGISTRARS CORE ECOSYSTEM
-├── GLOBAL CCTLD REGISTRIES CORE ECOSYSTEM
-├── GLOBAL DNS AUTHORITATIVE HOSTING CORE ECOSYSTEM
-├── GLOBAL DNS RECURSIVE RESOLVERS CORE ECOSYSTEM
-├── GLOBAL DNSSEC CORE ECOSYSTEM
-├── GLOBAL DNS SECURITY CORE ECOSYSTEM
-├── GLOBAL TLS CERTIFICATE AUTHORITIES CORE ECOSYSTEM
-├── GLOBAL DOMAIN MARKETPLACES CORE ECOSYSTEM
-└── ... remaining catalog sectors
+├── Canonical JSON provider directory
+│   └── provider_directory_registry.json (70 providers / 18 categories)
+├── Provider CORE packages (70)
+│   ├── authentication
+│   ├── capabilities
+│   ├── docs
+│   ├── events
+│   ├── lifecycle
+│   ├── models
+│   ├── schemas
+│   ├── security
+│   ├── services
+│   └── tests
+├── Category/support packages (8; not provider records)
+├── Catalog, contracts, policy and read-only runtime
+└── GLOBAL DOMAIN API ECOSYSTEM (separate layer and separate JSON registry)
 ```
 
-All 39 sector entries are generated from `sector_catalog.py`, registered in `catalog.py`, and exposed via manager APIs. Ecosystem display names must start with GLOBAL and end with CORE ECOSYSTEM; IDs start with GLOBAL and end with CORE-ECOSYSTEM.
+## Inventory rules
 
-Provider and sector records are metadata only. Transport, credentials, persistence, execution, and live verification remain separate layers. Provider-per-folder growth is avoided: provider identities are registry records.
+- `provider_directory_registry.json` is the canonical machine-readable provider inventory.
+- `DOMAIN_PROVIDER_INVENTORY.md` is its human-readable companion.
+- Provider counts are taken from the JSON `providers` array, not from the total number of directories. Category/support directories must not be counted as providers.
+- The CORE package list and the API provider list are maintained independently, with matching provider identities where an API contract package exists.
+
+## Layer boundaries
+
+CORE describes provider identity, capabilities, lifecycle, models, schemas, security metadata and documentation references. API describes provider API contracts, authentication metadata, clients, endpoints, adapters, schemas, rate-limit metadata and webhook contracts.
+
+Provider registration does not imply a verified public API, live integration, configured credentials, or permission to perform external operations. Live transport and domain/DNS operations remain disabled.
