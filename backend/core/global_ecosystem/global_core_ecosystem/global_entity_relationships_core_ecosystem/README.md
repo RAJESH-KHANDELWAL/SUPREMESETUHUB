@@ -4,9 +4,17 @@ A read-only CORE control plane for canonical entity references, relationship tax
 
 ## Canonical taxonomy
 
-The catalog contains 36 subject categories plus one root record. The 36 category folders are the functional taxonomy. The data/ and tests/ directories are infrastructure and are not categories. Two category folder names without the _core_ecosystem suffix are retained for compatibility; their catalog IDs and public names still follow the GLOBAL CORE naming contract.
+The catalog contains 36 child categories plus one root record. The 36 category folders are the functional taxonomy. The data/ and tests/ directories are infrastructure and are not categories. Two category folder names without the _core_ecosystem suffix are retained for compatibility; their catalog IDs and public names still follow the GLOBAL CORE naming contract.
 
 The taxonomy spans adult-industry business relationships, creator and agency relationships, platform operations, licensing, distribution, payments, consent, privacy, legal and safety scopes; age verification and consent; dating platforms; sexual-health resources and sexual-wellness education; brands and trademarks; business partners and suppliers; commerce and marketplaces; company ownership and corporate groups; developer/API providers; digital/social platforms; founder/director management; India and global entity references; finance; provenance; trust and safety; and service-tier governance.
+
+## Machine-readable registries
+
+- `data/official_semantic_standards_registry.json`: official W3C specifications and clearly-labelled community vocabulary references for graph data, linked data, ontology, taxonomy, provenance and validation.
+- `data/relationship_type_registry.json`: 21 canonical project predicates with definitions, stable IDs and default UNVERIFIED state.
+- `catalog.py`: 36 subject categories plus root and the canonical relationship vocabulary.
+
+W3C Recommendations, Working Drafts and community vocabularies must never be conflated. The registry is curated and source-aware; it is not a claim that a single global authority publishes a complete universal entity-relationship list.
 
 ## Shared relationship vocabulary
 
@@ -26,7 +34,7 @@ The taxonomy spans adult-industry business relationships, creator and agency rel
 
 ## Master catalog alignment
 
-Reference: backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json (GLOBAL_TO_SUPREME_MASTER_ECOSYSTEM), target 2,468 unique entries. This master catalog is referenced only. CORE does not copy, fabricate or mutate its entries.
+Reference: `backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json` (GLOBAL_TO_SUPREME_MASTER_ECOSYSTEM), target 2,468 unique entries. This master catalog is referenced only. CORE does not copy, fabricate or mutate its entries.
 
 ## Scope and boundary
 
