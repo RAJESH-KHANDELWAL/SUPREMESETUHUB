@@ -1,0 +1,26 @@
+{
+  "id": "flipkart",
+  "name": "Flipkart",
+  "category": "indian_app_provider",
+  "origin": "india",
+  "ecosystem_kind": "commerce",
+  "application_examples": "Ecommerce marketplace",
+  "api_documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "official_documentation_url": "https://seller.flipkart.com/api-docs/",
+  "access_status": "MAY_REQUIRE_APPROVAL_OR_PARTNER_ACCESS",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "verification_note": "Official developer/documentation URL recorded; product-level API availability, entitlements, scopes and regional access still require validation.",
+  "layer": "API",
+  "package_status": "NOT_CONFIGURED",
+  "module_ids": [
+    "providers",
+    "authentication",
+    "clients",
+    "endpoints",
+    "adapters",
+    "schemas",
+    "rate_limits",
+    "webhooks"
+  ]
+}

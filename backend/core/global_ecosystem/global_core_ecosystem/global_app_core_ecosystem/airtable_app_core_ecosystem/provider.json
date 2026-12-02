@@ -1,0 +1,23 @@
+{
+  "provider_id": "airtable",
+  "provider_name": "Airtable",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "productivity_database",
+  "application_examples": "App building and work management",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}
