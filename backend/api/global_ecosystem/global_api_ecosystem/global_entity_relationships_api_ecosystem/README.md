@@ -1,46 +1,44 @@
 # GLOBAL ENTITY RELATIONSHIPS API ECOSYSTEM
 
-A shared, source-aware relationship registry connecting entities across India and global ecosystems without duplicating canonical identities.
+A shared, read-only API surface for source-aware directed relationships between canonical entities. The API exposes one common registry contract; the 36 category folders classify relationship domains and do not claim 36 independent provider integrations.
 
-## Existing relationship types
-`owns`, `operates`, `publishes`, `distributes`, `parent_of`, `subsidiary_of`, `brand_of`, `founded_by`, `partner_of`, `resells`.
+## Canonical taxonomy
 
-## Extended developer and adult-industry relationship types
-- `provides_api_to` — provider supplies an authorized API to a platform
-- `hosts_content_for` — hosting provider hosts a platform's lawful content
-- `licenses_content_to` — rights-holder licenses content to a platform
-- `age_verifies_for` — age-assurance provider verifies eligibility for a service
-- `verifies_consent_for` — consent/rights workflow provider supports a platform
-- `moderates_for` — trust-and-safety provider moderates a platform
-- `processes_payments_for` — authorized payment provider processes payments
-- `handles_payouts_for` — authorized payout provider handles creator/business payouts
-- `provides_safety_support_to` — safety/reporting provider supports a platform
-- `supplies_technology_to` — technology vendor supplies software/services
-- `affiliated_with` — documented affiliation, not an ownership claim
+The API taxonomy mirrors the 36 subject categories in GLOBAL ENTITY RELATIONSHIPS CORE. The data/ and tests/ directories are infrastructure, not categories. Category-specific descriptions live in their respective folders.
 
-## Entity domains covered
-- India and international companies, corporate groups, brands and digital platforms.
-- Developer/API providers, cloud/AI/data vendors, payment providers and identity vendors.
-- Dating and relationship services for adults.
-- Sexual-wellness education providers.
-- Lawful 18+ platform directories and adult-creator business service providers.
-- Age-assurance, consent, moderation, reporting and safety vendors.
+## Canonical relationship vocabulary
 
-## Capability tiers
-- **Normal:** basic entity records and relationship lookup.
-- **Standard:** source links, provider classifications and status metadata.
-- **Advanced:** cross-platform relationship mapping and verification workflows.
-- **Enterprise:** audit history, role-based review, regional policy and governance.
-- **Supreme:** provenance tracking, change history, multi-region policy controls and high-availability registry design.
+The registry accepts exactly 21 relationship types: owns, operates, publishes, distributes, parent_of, subsidiary_of, brand_of, founded_by, partner_of, resells, provides_api_to, hosts_content_for, licenses_content_to, age_verifies_for, verifies_consent_for, moderates_for, processes_payments_for, handles_payouts_for, provides_safety_support_to, supplies_technology_to and affiliated_with.
 
-## India and global compliance
-Store the jurisdiction(s) where an entity operates and the applicable legal review status. Do not assume a provider is available in India or globally without checking its official terms and local law. Adult-related services must be lawful, restricted to adults aged 18+, and based on consent. Exclude minors, non-consensual intimate imagery, exploitation, trafficking and illegal sexual content.
+## Record contract
 
-## Data integrity
-Each edge requires a stable relationship ID, source and target entity IDs, relationship type and verification status. Verified edges require source URLs. Never infer ownership, affiliation, consent, licensing or API access from a name or directory listing. The registry remains read-only and starts empty; no relationship is asserted until evidence is supplied and reviewed.
+- Required: stable relationship_id, source_entity_id, target_entity_id and canonical relationship_type.
+- Optional verification_status: UNVERIFIED (default), PENDING_REVIEW, VERIFIED, REJECTED or EXPIRED.
+- Optional source_urls: an array of absolute HTTP(S) evidence URLs.
+- Optional metadata: JSON object.
+- Relationship IDs must be unique; source and target must be non-empty and different; VERIFIED records require at least one valid HTTP(S) evidence URL.
+- JSON Schema: schemas/relationship-record.schema.json.
+
+The registry starts empty. No relationship, ownership, affiliation, consent, licensing, API access or legal status is asserted until evidence is supplied and reviewed.
 
 ## Endpoints
-- `GET /api/v1/global-api-ecosystem/global/entity-relationships/status`
-- `GET /api/v1/global-api-ecosystem/global/entity-relationships?entity_id=...&relationship_type=...`
 
-This registry catalogs relationships; it does not itself host adult content, verify age, process payments, or connect external APIs. Those functions require separate authorized integrations and tests.
+- GET /api/v1/global-api-ecosystem/global/entity-relationships/status
+- GET /api/v1/global-api-ecosystem/global/entity-relationships?entity_id=...
+- GET /api/v1/global-api-ecosystem/global/entity-relationships?relationship_type=owns
+
+Unknown relationship-type filters return a validation error rather than silently returning an empty result.
+
+## Capability tiers
+
+- Normal: entity relationship lookup.
+- Standard: source links, classifications and status metadata.
+- Advanced: cross-platform mapping and review workflows.
+- Enterprise: audit history, role-based review, regional policy and governance.
+- Supreme: provenance tracking, change history and multi-region policy controls.
+
+## Compliance and safety
+
+Do not infer ownership, affiliation, consent, licensing or API access from names or directory listings. Store jurisdiction and applicable legal-review status where relevant. Adult-related services must be lawful, age-restricted to adults and consent-based. Exclude minors, non-consensual intimate imagery, exploitation, trafficking and illegal sexual content.
+
+This API catalogs relationship metadata; it does not independently verify claims, host adult content, verify age, process payments or connect external APIs. Those functions require separate authorized integrations and verification.
