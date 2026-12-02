@@ -18,10 +18,13 @@ Each canonical runtime registry entry maps to exactly one `<provider_id>_core_ec
 
 - `manager.py`: canonical `GlobalAICoreManager`, `get_manager()`, and read-only master-catalog inventory access.
 - `manager.php`: PHP interoperability facade with matching read-only master-catalog access.
-- `domain_runtime.py`: shared read-only manager for the 19 AI domains.
+- `domain_runtime.py`: shared read-only manager for the 40 AI domains.
 - `catalog.py`: canonical provider lookup, alias resolution and registry validation.
 - `product_catalog.py`: unified provider offering inventory.
-- `domain_catalog.py`: 19-domain taxonomy and provider coverage.
+- `domain_catalog.py`: 40-domain taxonomy and provider coverage.
+- `official_ai_source_registry.json`: dated curated official API/developer documentation baseline.
+- `GLOBAL_AI_CORE_OFFICIAL_INVENTORY.md`: scope, classification and evidence rules.
+- `PROVIDER_PACKAGE_RECONCILIATION.md`: duplicate identity and adjacent-directory audit.
 - `contracts.py`: tenant context, opaque secret reference, readiness and result contracts.
 - `policy.py`: capability metadata guardrails and recursive secret-field filtering.
 - `request_contracts.py`: strict provider-neutral task payload validation and secret-material rejection.
@@ -37,7 +40,7 @@ Provider packages keep the ten Google Core folders: `authentication/`, `capabili
 
 ## Coverage model
 
-The canonical runtime inventory is verified by CI and currently contains at least 68 provider entries. The ecosystem defines 19 AI domains. The product index separately records 17 legacy API aliases and 24 adjacent integration aliases; these compatibility entries are not additional canonical AI providers.
+The canonical runtime inventory is verified by CI and currently contains at least 68 provider entries. The ecosystem defines 40 AI domains. The product index separately records 17 legacy API aliases and 24 adjacent integration aliases; these compatibility entries are not additional canonical AI providers.
 
 The inventory includes hosted model providers, open model families, agent frameworks, inference infrastructure and enterprise AI platforms. Their original runtime classifications must be preserved. Registration does not imply a public API, entitlement, authenticated account, provider authorization or live integration.
 
@@ -65,7 +68,7 @@ The master catalog is cross-ecosystem planning data, not an AI provider count. G
 
 ## Core domains
 
-The taxonomy contains 19 domains:
+The taxonomy contains 40 domains:
 
 1. Bharat Indic and Regional AI
 2. Global Foundation Models
