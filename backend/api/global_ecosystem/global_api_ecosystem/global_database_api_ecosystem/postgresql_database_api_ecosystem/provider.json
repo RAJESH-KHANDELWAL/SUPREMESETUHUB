@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "package_type": "database_provider_api_package",
+  "provider_id": "postgresql",
+  "provider_name": "PostgreSQL Global Development Group",
+  "provider_type": "database_project",
+  "technology_family": "relational_sql",
+  "products": "PostgreSQL;libpq;logical replication;extensions",
+  "api_surface_type": "NATIVE_WIRE_PROTOCOL_AND_CLIENT_LIBRARIES",
+  "official_developer_documentation_url": "https://www.postgresql.org/docs/current/protocol.html",
+  "documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "api_availability_status": "DOCUMENTATION_REFERENCE_RECORDED",
+  "authentication_status": "NOT_ASSESSED",
+  "endpoint_inventory_status": "NOT_ASSESSED",
+  "rate_limit_status": "NOT_ASSESSED",
+  "webhook_status": "NOT_ASSESSED",
+  "regional_entitlement_status": "NOT_ASSESSED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "network_calls_enabled": false,
+  "notes": "Documentation pointer or interface classification only. Native database protocols are not REST APIs. Validate product-specific endpoints, authentication, quotas, region support and lifecycle before implementing an adapter."
+}

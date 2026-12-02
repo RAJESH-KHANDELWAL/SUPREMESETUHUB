@@ -1,62 +1,15 @@
-"""Canonical, read-only database provider manager; mirrors the API catalog contract."""
+"""Canonical read-only manager for Global Database CORE."""
 from __future__ import annotations
-
-from copy import deepcopy
+import json
 from pathlib import Path
-
-ECOSYSTEM_ID = "GLOBAL-DATABASE-CORE-ECOSYSTEM"
-API_CATALOG_REF = "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/service.py"
-CATEGORY_IDS = (
-    "relational", "document", "key_value", "graph", "time_series", "vector",
-    "search_analytics", "embedded_edge", "warehouse_lakehouse", "cloud_database_platform",
-)
-PROVIDERS = (
-    {"provider_id": "aws", "provider_name": "AWS", "package": "aws_database_core_ecosystem", "implementation_status": "CATALOG_ONLY", "live_connection_verified": False},
-    {"provider_id": "apple", "provider_name": "Apple", "package": "apple_database_core_ecosystem", "implementation_status": "CATALOG_ONLY", "live_connection_verified": False},
-    {"provider_id": "google", "provider_name": "Google", "package": "google_database_core_ecosystem", "implementation_status": "CATALOG_ONLY", "live_connection_verified": False},
-    {"provider_id": "ibm", "provider_name": "IBM", "package": "ibm_database_core_ecosystem", "implementation_status": "CATALOG_ONLY", "live_connection_verified": False},
-    {"provider_id": "microsoft", "provider_name": "Microsoft", "package": "microsoft_database_core_ecosystem", "implementation_status": "CATALOG_ONLY", "live_connection_verified": False},
-    {"provider_id": "oracle", "provider_name": "Oracle", "package": "oracle_database_core_ecosystem", "implementation_status": "CATALOG_ONLY", "live_connection_verified": False},
-    {"provider_id": "salesforce", "provider_name": "Salesforce", "package": "salesforce_database_core_ecosystem", "implementation_status": "CATALOG_ONLY", "live_connection_verified": False},
-)
-
-
-def list_providers():
-    return deepcopy(list(PROVIDERS))
-
-
+ROOT=Path(__file__).resolve().parent
+ECOSYSTEM_ID="GLOBAL-DATABASE-CORE-ECOSYSTEM"
+def _registry(): return json.loads((ROOT/"provider_directory_registry.json").read_text(encoding="utf-8"))
+def list_providers(): return list(_registry()["provider_records"])
 def get_provider(provider_id: str):
-    if not isinstance(provider_id, str) or not provider_id.strip():
-        return None
-    needle = provider_id.strip().casefold()
-    return next(
-        (deepcopy(provider) for provider in PROVIDERS if provider["provider_id"] == needle),
-        None,
-    )
-
-
-def list_categories():
-    return list(CATEGORY_IDS)
-
-
+    key=provider_id.strip().casefold()
+    return next((p for p in list_providers() if p["provider_id"]==key),None)
+def list_categories(): return list(_registry()["categories"])
 def validate_catalog():
-    ids = [provider["provider_id"] for provider in PROVIDERS]
-    packages = [provider["package"] for provider in PROVIDERS]
-    base = Path(__file__).parent
-    missing_manifests = [
-        provider["package"]
-        for provider in PROVIDERS
-        if not (base / provider["package"] / "ecosystem_manifest.json").is_file()
-    ]
-    valid = (
-        len(ids) == 7
-        and len(set(ids)) == 7
-        and len(set(packages)) == 7
-        and not missing_manifests
-    )
-    return {
-        "valid": valid,
-        "provider_count": len(ids),
-        "category_count": len(CATEGORY_IDS),
-        "missing_manifests": missing_manifests,
-    }
+    r=_registry(); ps=r["provider_records"]; ids=[p["provider_id"] for p in ps]
+    return {"valid":len(ids)==len(set(ids)) and all((ROOT/f'{p["provider_id"]}_database_core_ecosystem'/"provider.json").is_file() for p in ps),"provider_count":len(ps),"category_count":len(r["categories"])}

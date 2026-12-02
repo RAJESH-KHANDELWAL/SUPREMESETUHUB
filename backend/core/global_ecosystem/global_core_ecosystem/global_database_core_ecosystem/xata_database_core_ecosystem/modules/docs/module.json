@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "GLOBAL-DATABASE-CORE-ECOSYSTEM",
+  "provider_id": "xata",
+  "provider_name": "Xata",
+  "module_id": "docs",
+  "module_purpose": "Provider-specific docs taxonomy and governance metadata.",
+  "implementation_status": "METADATA_ONLY",
+  "documentation_status": "NOT_VERIFIED",
+  "network_calls_enabled": false,
+  "live_connection_enabled": false,
+  "constraints": [
+    "Provider reference only",
+    "Validate engine, product edition, lifecycle and region",
+    "No live database connections or data mutations"
+  ]
+}
