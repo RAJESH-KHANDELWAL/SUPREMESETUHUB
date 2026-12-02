@@ -74,7 +74,7 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         standards_module = importlib.util.module_from_spec(standards_spec)
         standards_spec.loader.exec_module(standards_module)
         standards_manager = standards_module.get_manager()
-        self.assertEqual(len(standards_manager.load_catalog()["standards"]), 9)
+        self.assertEqual(len(standards_manager.load_catalog()["standards"]), 14)
         self.assertEqual(standards_manager.status()["standard_count"], 14)
         quality = load(CORE / "quality/catalog.json")
         self.assertEqual(quality["status"], "DRAFT_WITH_OPEN_REVIEW_ITEMS")
@@ -95,6 +95,15 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         self.assertGreaterEqual(len(catalog["apis"]), 9)
         self.assertTrue(all(x["integration_status"] == "NOT_IMPLEMENTED" for x in catalog["apis"]))
         self.assertTrue(all(x["credentials_status"] == "NOT_CONFIGURED" for x in catalog["apis"]))
+        api_standards_spec = importlib.util.spec_from_file_location(
+            "api_standards_adapter", API / "standards/manager.py"
+        )
+        api_standards_module = importlib.util.module_from_spec(api_standards_spec)
+        api_standards_spec.loader.exec_module(api_standards_module)
+        api_standards_manager = api_standards_module.get_manager()
+        self.assertEqual(api_standards_manager.status()["source_of_truth"], "CORE")
+        self.assertEqual(api_standards_manager.status()["standard_count"], 14)
+        self.assertEqual(len(api_standards_manager.load_catalog()["standards"]), 14)
 
     def test_master_architecture_declares_separate_core_and_api_boundaries(self):
         core_manifest = load(CORE / "architecture/architecture_manifest.json")
