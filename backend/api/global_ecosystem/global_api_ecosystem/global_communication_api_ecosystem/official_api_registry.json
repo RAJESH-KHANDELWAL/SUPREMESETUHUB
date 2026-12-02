@@ -12,7 +12,7 @@
       "display_name": "Amazon Web Services",
       "service_family": "cloud_communication_platform",
       "geographic_scope": "GLOBAL",
-      "official_developer_documentation_url": "https://docs.aws.amazon.com/ Pinpoint lifecycle requires independent verification; use AWS service docs as discovery only.",
+      "official_developer_documentation_url": "https://docs.aws.amazon.com/connect/latest/adminguide/what-is-amazon-connect.html",
       "documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
       "api_availability_status": "NOT_ASSESSED",
       "product_api_mapping_status": "NOT_VERIFIED",
@@ -23,7 +23,7 @@
       "regional_entitlement": "NOT_ASSESSED",
       "integration_status": "NOT_CONFIGURED",
       "live_connection_verified": false,
-      "notes": "Documentation pointer only; verify product-specific API, access, scopes, region and lifecycle before implementing."
+      "notes": "AWS communication products require product-specific API, service lifecycle, access, scopes and regional entitlement verification before implementation."
     },
     {
       "provider_id": "google",
