@@ -47,3 +47,12 @@ Apply data minimization, lawful purpose, access controls, consent where applicab
 ## Service tiers
 
 Normal, Standard, Advanced, Enterprise and Supreme are classification/governance labels only. They do not imply integrations, access entitlement, verification or service guarantees.
+
+
+## Canonical plural component packages
+
+Every one of the 36 CORE category directories now has canonical `models/`, `schemas/`, `services/`, and `events/` packages. Each package contains `__init__.py`, `README.md`, `manager.py`, and `manager.php`. Existing singular compatibility directories (`model/`, `schema/`, `service/`, `event/`) are preserved.
+
+The complete CORE responsibility map, entity/relationship assertion contracts, graph semantics, lifecycle, provenance, validation, and governance boundaries are documented in [architecture/MASTER_ARCHITECTURE.md](architecture/MASTER_ARCHITECTURE.md). The machine-readable layer inventory is in `architecture/architecture_manifest.json`.
+
+The 24 architecture layers describe responsibility boundaries; their status managers are metadata contracts, not proof that every layer has production behavior. Persistence, writes, and live relationship verification remain disabled.
