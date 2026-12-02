@@ -1,8 +1,8 @@
 <?php
 declare(strict_types=1);
 
-require_once __DIR__ . '/../../../../core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem/reference_classifications/isic_rev4/manager.php';
-require_once __DIR__ . '/../../../../api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem/reference_classifications/isic_rev4/manager.php';
+require_once dirname(__DIR__, 3) . '/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem/reference_classifications/isic_rev4/manager.php';
+require_once dirname(__DIR__, 3) . '/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem/reference_classifications/isic_rev4/manager.php';
 
 use GlobalEntityRelationships\CORE\ReferenceClassifications\ISICRev4\Manager as CoreManager;
 use GlobalEntityRelationships\API\ReferenceClassifications\ISICRev4\Manager as ApiManager;
