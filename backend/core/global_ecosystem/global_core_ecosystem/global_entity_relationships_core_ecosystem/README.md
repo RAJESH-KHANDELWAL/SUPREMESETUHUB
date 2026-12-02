@@ -1,49 +1,36 @@
 # GLOBAL ENTITY RELATIONSHIPS CORE ECOSYSTEM
 
-A read-only CORE control plane for canonical entity references, relationship taxonomy, provenance metadata, verification states and policy validation.
+Read-only CORE control plane for canonical entity references, relationship taxonomy, provenance metadata and policy validation.
 
-## Canonical taxonomy
+## Package layout
 
-The catalog contains 36 child categories plus one root record. The 36 category folders are the functional taxonomy. The data/ and tests/ directories are infrastructure and are not categories. Two category folder names without the _core_ecosystem suffix are retained for compatibility; their catalog IDs and public names still follow the GLOBAL CORE naming contract.
+- `catalog.py`: root and 36 project-curated domain categories.
+- `registry.py`: deterministic in-memory category registry.
+- `models.py`: typed metadata contract.
+- `policy.py`: relationship and evidence validation.
+- `manager.py`: status, category inventory and policy entry point.
+- `service.py`: application-facing read-only facade.
+- `orchestrator.py`: discovery and health coordination.
+- `data/`: standards source registry, predicate registry and master-catalog reference helpers.
+- `test/`: CORE tests (singular directory name).
+- Each category package has `manager.py` and `manager.php`, plus category-specific `model/`, `schema/`, `service/`, `event/`, `lifecycle/`, `authentication/`, `capabilities/`, `security/`, `docs/` and `test/` packages.
 
-The taxonomy spans adult-industry business relationships, creator and agency relationships, platform operations, licensing, distribution, payments, consent, privacy, legal and safety scopes; age verification and consent; dating platforms; sexual-health resources and sexual-wellness education; brands and trademarks; business partners and suppliers; commerce and marketplaces; company ownership and corporate groups; developer/API providers; digital/social platforms; founder/director management; India and global entity references; finance; provenance; trust and safety; and service-tier governance.
+The 36 categories are project-curated coverage domains. They are not an official universal taxonomy. A separate gap-analysis is required before calling the taxonomy complete.
 
-## Machine-readable registries
+## Standards and predicate authority
 
-- `data/official_semantic_standards_registry.json`: official W3C specifications and clearly-labelled community vocabulary references for graph data, linked data, ontology, taxonomy, provenance and validation.
-- `data/relationship_type_registry.json`: 21 canonical project predicates with definitions, stable IDs and default UNVERIFIED state.
-- `catalog.py`: 36 subject categories plus root and the canonical relationship vocabulary.
-
-W3C Recommendations, Working Drafts and community vocabularies must never be conflated. The registry is curated and source-aware; it is not a claim that a single global authority publishes a complete universal entity-relationship list.
-
-## Shared relationship vocabulary
-
-21 canonical directed relationship types: owns, operates, publishes, distributes, parent_of, subsidiary_of, brand_of, founded_by, partner_of, resells, provides_api_to, hosts_content_for, licenses_content_to, age_verifies_for, verifies_consent_for, moderates_for, processes_payments_for, handles_payouts_for, provides_safety_support_to, supplies_technology_to and affiliated_with.
-
-## Architecture
-
-- catalog.py: root, 36 canonical categories and relationship vocabulary.
-- registry.py: deterministic in-memory taxonomy registry.
-- models.py: typed relationship metadata contract.
-- policy.py: strict common-field, type, status, self-edge, URL and metadata validation.
-- manager.py: status, health, category inventory, tree, dependency map and policy entry point.
-- service.py: application-facing read-only facade.
-- orchestrator.py: discovery and health coordination.
-- Each category folder: category-specific required fields and strict validation contract.
-- tests/ and test_global_entity_relationships_core.py: contract and behavior coverage.
+- `data/official_semantic_standards_registry.json` records relevant W3C, IETF, Google API guidance, GLEIF/ISO and Indian government sources, with their authority types distinguished.
+- `data/relationship_type_registry.json` contains 21 project-canonical predicates. They are not a universal official predicate list.
+- RDF supplies a graph data model; OWL supplies ontology semantics; SKOS supports controlled taxonomies; SHACL supports graph validation; PROV-O supports provenance. GLEIF Level 2 provides a defined direct/ultimate-parent reporting model for legal entities, not every possible relationship.
 
 ## Master catalog alignment
 
-Reference: `backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json` (GLOBAL_TO_SUPREME_MASTER_ECOSYSTEM), target 2,468 unique entries. This master catalog is referenced only. CORE does not copy, fabricate or mutate its entries.
+Reference: `backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json`. The CORE references this master catalog and does not copy or mutate its entries.
 
-## Scope and boundary
+## Scope
 
-CORE manages taxonomy and validation only. It does not store relationship records, call provider APIs, authenticate, run background jobs or independently confirm real-world ownership, affiliation, consent, licensing, employment or relationship claims. A supplied source URL and a VERIFIED status are evidence metadata, not independent verification.
+CORE manages taxonomy and validation only. It does not store relationship records, call provider APIs, authenticate users, run background jobs or independently confirm real-world ownership, affiliation, consent, licensing, employment or relationship claims. Validation is not proof of a real-world relationship.
 
-## Sensitive relationship domains
+## Safety
 
-Apply data minimization, lawful purpose, access controls, consent where applicable, age-appropriate safeguards and safety review. Do not infer private or sensitive claims from catalog membership. Adult-only service categories must remain lawful, consent-based and restricted to adults.
-
-## Service tiers
-
-Normal, Standard, Advanced, Enterprise and Supreme are classification/governance labels only. They do not imply integrations, access entitlement, verification or service guarantees.
+Minimize personal data; use lawful purpose, applicable consent, access controls and human review. Do not infer sensitive personal claims from catalog membership. Adult-related domains must remain lawful, consent-based and restricted to adults.
