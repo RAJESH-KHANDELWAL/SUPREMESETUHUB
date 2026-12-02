@@ -9,6 +9,7 @@ from backend.core.global_ecosystem.global_core_ecosystem.global_ai_core_ecosyste
 
 from backend.api.ai import ai_engine
 from backend.api.global_api_ecosystem_catalog import list_ai_api_provider_ecosystems
+from backend.api.global_ecosystem.global_api_ecosystem.global_ai_api_ecosystem.manager import get_manager as get_global_ai_api_manager
 from backend.supreme.personal_ai.research import status as personal_ai_status
 from backend.supreme.supreme_ecosystem.supreme_ai_ecosystem import status as supreme_ai_status
 
@@ -20,6 +21,7 @@ router = APIRouter(
 # Application composition: API exposes CORE; CORE receives the ENGINE executor.
 _global_ai_engine = EcosystemEngineManager()
 _global_ai_core = GlobalAICoreService(executor=_global_ai_engine.generate)
+_global_ai_api_catalog = get_global_ai_api_manager()
 
 
 class GlobalAIGenerateRequest(BaseModel):
@@ -67,7 +69,8 @@ def global_ai_ecosystem_status():
         "personal_ai_research": personal_ai_status(),
         "supreme_ai_ecosystem": supreme_ai_status(),
         "source_package": "backend.api.global_ecosystem.global_api_ecosystem.global_ai_api_ecosystem",
-        "api_provider_ecosystem_count": len(list_ai_api_provider_ecosystems()),
+        "api_provider_ecosystem_count": len(_global_ai_api_catalog.list_providers()),
+        "global_vendor_ecosystem_count": len(list_ai_api_provider_ecosystems()),
         "privacy": "PRIVATE_BY_DEFAULT",
     }
 
@@ -88,7 +91,8 @@ def global_ai_providers():
         "system": "GLOBAL AI ECOSYSTEM",
         "registered_runtime_providers": _global_ai_engine.provider_status(),
         "central_ai_engine_providers": ai_engine.list_providers(),
-        "api_provider_ecosystems": list_ai_api_provider_ecosystems(),
+        "api_provider_ecosystems": _global_ai_api_catalog.list_providers(),
+        "global_vendor_ecosystems": list_ai_api_provider_ecosystems(),
         "note": (
             "registered_runtime_providers are the providers currently registered in "
             "the Global AI Engine; central_ai_engine_providers lists shared platform providers; "
@@ -100,12 +104,13 @@ def global_ai_providers():
 
 @router.get("/api-ecosystems")
 def global_ai_api_ecosystems():
-    providers = list_ai_api_provider_ecosystems()
+    providers = _global_ai_api_catalog.list_providers()
     return {
         "success": True,
         "system": "GLOBAL AI API ECOSYSTEM",
         "parent": "GLOBAL API ECOSYSTEM",
         "count": len(providers),
         "providers": providers,
+        "global_vendor_ecosystems": list_ai_api_provider_ecosystems(),
         "runtime_registry": _global_ai_engine.provider_status(),
     }
