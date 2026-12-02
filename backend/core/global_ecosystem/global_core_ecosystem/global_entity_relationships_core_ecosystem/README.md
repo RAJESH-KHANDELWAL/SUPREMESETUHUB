@@ -1,49 +1,48 @@
 # GLOBAL ENTITY RELATIONSHIPS CORE ECOSYSTEM
 
-A read-only CORE control plane for canonical entity references, relationship taxonomy, provenance metadata, verification states and policy validation.
+A read-only CORE control plane for canonical entity references, relationship taxonomy, provenance metadata, verification states and policy validation. CORE defines semantic meaning, identity, temporal interpretation, evidence, source authority, jurisdiction and governance. It is not a government register and does not claim one universal official list of every entity and relationship exists.
 
-## Canonical taxonomy
+## Existing subject taxonomy
+The repository's 36 child category folders remain useful project subject areas; they are not the complete entity universe or an official universal taxonomy. The data/ and tests/ directories are infrastructure. The new taxonomy is extensible and separates domain families, entity classes, relationship predicates and official classifications.
 
-The catalog contains 36 child categories plus one root record. The 36 category folders are the functional taxonomy. The data/ and tests/ directories are infrastructure and are not categories. Two category folder names without the _core_ecosystem suffix are retained for compatibility; their catalog IDs and public names still follow the GLOBAL CORE naming contract.
+## Master architecture
+- `ARCHITECTURE.md`: existing control-plane summary.
+- `architecture/MASTER_ARCHITECTURE.md`: expanded architecture and responsibility boundaries.
+- `architecture/architecture_manifest.json`: machine-readable architecture layer map.
+- `taxonomy/catalog.json`: taxonomy index.
+- `taxonomy/domain_families/catalog.json`: project domain-family partitions.
+- `taxonomy/entity_classes/catalog.json`: project entity-class draft.
+- `taxonomy/relationship_predicates/catalog.json`: project relationship-predicate draft.
 
-The taxonomy spans adult-industry business relationships, creator and agency relationships, platform operations, licensing, distribution, payments, consent, privacy, legal and safety scopes; age verification and consent; dating platforms; sexual-health resources and sexual-wellness education; brands and trademarks; business partners and suppliers; commerce and marketplaces; company ownership and corporate groups; developer/API providers; digital/social platforms; founder/director management; India and global entity references; finance; provenance; trust and safety; and service-tier governance.
+## Official standards and source registers
+- Existing `data/official_semantic_standards_registry.json`: semantic standards and vocabulary references already used by CORE.
+- New `sources/official_authorities/catalog.json`: government registries, international identifier authorities, statistical classification authorities, open-data portals, standards bodies, aggregators and community knowledge graphs.
+- New `standards/catalog.json`: standards and technical specification references.
+- Existing `global_entity_relationships_official_source_inventory.json`: curated initial source snapshot.
 
-## Machine-readable registries
+The new source register includes first-party references for GLEIF, UK Companies House, SEC EDGAR, India MCA/CDM and OGD, MoSPI NIC-2025, UNSD ISIC Rev.5, ACRA Singapore, ASIC Australia, Corporations Canada, EU BRIS, OpenCorporates, LSEG PermID, Wikidata, Open Ownership BODS, W3C specifications and ISO identifier/legal-form standards. The register is curated and non-exhaustive. Different source classes are not interchangeable.
 
-- `data/official_semantic_standards_registry.json`: official W3C specifications and clearly-labelled community vocabulary references for graph data, linked data, ontology, taxonomy, provenance and validation.
-- `data/relationship_type_registry.json`: 21 canonical project predicates with definitions, stable IDs and default UNVERIFIED state.
-- `catalog.py`: 36 subject categories plus root and the canonical relationship vocabulary.
+## Taxonomy policy
+Project-defined classes and predicates must not be represented as official UN, ISO, W3C or government classifications. The initial project catalogs are drafts and require definition, scope, semantic review and versioning. Official classifications are mapped by source and version.
 
-W3C Recommendations, Working Drafts and community vocabularies must never be conflated. The registry is curated and source-aware; it is not a claim that a single global authority publishes a complete universal entity-relationship list.
+## Canonical assertion model
+A relationship assertion must carry a stable assertion ID, subject entity, predicate, object entity, qualifiers, valid time, transaction time, jurisdiction, evidence references, provenance, review state and access policy. Names are labels, not stable identifiers. External identifiers are namespace- and issuer-qualified. Ambiguous identity matches remain separate candidates rather than being silently merged.
 
-## Shared relationship vocabulary
+## Architecture packages
+- `identity/`: identifiers and resolution.
+- `graph/`: assertion and graph semantics.
+- `provenance/`: evidence and lineage.
+- `governance/`: privacy, purpose, consent, retention and stewardship.
+- `jurisdiction/`: territorial scope and legal-form mapping.
+- `lifecycle/`: temporal and state transitions.
+- `validation/`: schema, graph and policy conformance.
+- `quality/`: duplicate and conflict reconciliation.
+- `sources/` and `standards/`: authority and specification registries.
 
-21 canonical directed relationship types: owns, operates, publishes, distributes, parent_of, subsidiary_of, brand_of, founded_by, partner_of, resells, provides_api_to, hosts_content_for, licenses_content_to, age_verifies_for, verifies_consent_for, moderates_for, processes_payments_for, handles_payouts_for, provides_safety_support_to, supplies_technology_to and affiliated_with.
-
-## Architecture
-
-- catalog.py: root, 36 canonical categories and relationship vocabulary.
-- registry.py: deterministic in-memory taxonomy registry.
-- models.py: typed relationship metadata contract.
-- policy.py: strict common-field, type, status, self-edge, URL and metadata validation.
-- manager.py: status, health, category inventory, tree, dependency map and policy entry point.
-- service.py: application-facing read-only facade.
-- orchestrator.py: discovery and health coordination.
-- Each category folder: category-specific required fields and strict validation contract.
-- tests/ and test_global_entity_relationships_core.py: contract and behavior coverage.
+Existing root modules `catalog.py`, `registry.py`, `models.py`, `policy.py`, `manager.py`, `service.py` and `orchestrator.py` remain in place.
 
 ## Master catalog alignment
+Reference: `backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json` (GLOBAL_TO_SUPREME_MASTER_ECOSYSTEM), target 2,468 unique entries. This master catalog is referenced only; CORE does not copy, fabricate or mutate its entries.
 
-Reference: `backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json` (GLOBAL_TO_SUPREME_MASTER_ECOSYSTEM), target 2,468 unique entries. This master catalog is referenced only. CORE does not copy, fabricate or mutate its entries.
-
-## Scope and boundary
-
-CORE manages taxonomy and validation only. It does not store relationship records, call provider APIs, authenticate, run background jobs or independently confirm real-world ownership, affiliation, consent, licensing, employment or relationship claims. A supplied source URL and a VERIFIED status are evidence metadata, not independent verification.
-
-## Sensitive relationship domains
-
-Apply data minimization, lawful purpose, access controls, consent where applicable, age-appropriate safeguards and safety review. Do not infer private or sensitive claims from catalog membership. Adult-only service categories must remain lawful, consent-based and restricted to adults.
-
-## Service tiers
-
-Normal, Standard, Advanced, Enterprise and Supreme are classification/governance labels only. They do not imply integrations, access entitlement, verification or service guarantees.
+## Scope, privacy and safety
+No production graph persistence, unrestricted write API, live source adapter, automatic identity merge or real-world relationship verification is enabled by this architecture change. A source URL and a VERIFIED label are evidence metadata, not independent verification. Apply lawful purpose, data minimization, least privilege, jurisdictional review, retention limits, consent where required and safety controls. Do not infer sensitive personal attributes or private relationships from names, group membership or public profile proximity.

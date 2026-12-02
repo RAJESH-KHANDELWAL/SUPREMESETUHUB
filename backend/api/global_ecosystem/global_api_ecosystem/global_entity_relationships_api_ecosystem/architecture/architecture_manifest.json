@@ -1,0 +1,71 @@
+{
+  "manifest_id": "GLOBAL_ENTITY_RELATIONSHIPS_API_ARCHITECTURE",
+  "version": "1.0.0",
+  "status": "MASTER_ARCHITECTURE_CONTRACT",
+  "ecosystem": "API",
+  "layers": [
+    {
+      "id": "api_contracts",
+      "responsibility": "Versioned request/response contracts, pagination, filtering, errors, and compatibility."
+    },
+    {
+      "id": "entity_endpoints",
+      "responsibility": "Entity lookup, creation proposal, read, resolution, merge review, and history endpoints."
+    },
+    {
+      "id": "relationship_endpoints",
+      "responsibility": "Relationship lookup, traversal, assertion submission, evidence and review endpoints."
+    },
+    {
+      "id": "search_query",
+      "responsibility": "Identifier search, text search, graph traversal, filters, sorting, and query limits."
+    },
+    {
+      "id": "authentication",
+      "responsibility": "API keys, OAuth 2.0/OIDC, service identities, and credential rotation."
+    },
+    {
+      "id": "authorization",
+      "responsibility": "RBAC/ABAC, tenant isolation, purpose-bound scopes, and least privilege."
+    },
+    {
+      "id": "provider_adapters",
+      "responsibility": "Isolated connectors for registries, identifier authorities, standards and approved data providers."
+    },
+    {
+      "id": "ingestion_sync",
+      "responsibility": "Bulk import, incremental sync, checkpoints, idempotency, reconciliation, and dead-letter handling."
+    },
+    {
+      "id": "events_webhooks",
+      "responsibility": "Versioned domain events, subscriptions, delivery retries, signatures and replay protection."
+    },
+    {
+      "id": "rate_limits",
+      "responsibility": "Quotas, throttling, abuse detection, back-pressure and fair-use controls."
+    },
+    {
+      "id": "audit_monitoring",
+      "responsibility": "Request audit, metrics, traces, health probes, alerts and incident evidence."
+    },
+    {
+      "id": "sdk_cli",
+      "responsibility": "Typed client SDKs, CLI, examples, API reference and integration guides."
+    },
+    {
+      "id": "compliance_controls",
+      "responsibility": "Data residency, retention, consent, deletion, lawful purpose and jurisdictional restrictions."
+    },
+    {
+      "id": "testing_release",
+      "responsibility": "Contract tests, provider conformance, security tests, release gates and deprecation policy."
+    }
+  ],
+  "layer_count": 14,
+  "implementation_boundary": {
+    "write_endpoints": false,
+    "credentials_configured": false,
+    "live_provider_integrations": false,
+    "production_ready": false
+  }
+}

@@ -1,16 +1,33 @@
-"""Read-only architecture foundation manager for Global Entity Relationships CORE."""
-from pathlib import Path
-from .entity_model.manager import get_manager as get_entity_manager
-from .relationship_model.manager import get_manager as get_relationship_manager
-from .governance.manager import get_manager as get_governance_manager
-from .standards.manager import get_manager as get_standards_manager
-from .jurisdiction.manager import get_manager as get_jurisdiction_manager
-from .validation.manager import get_manager as get_validation_manager
+"""CORE Architecture Foundation manager. Integrates the CORE responsibility map and exposes a read-only architecture status contract."""
+from __future__ import annotations
 
-class ArchitectureFoundationManager:
+from pathlib import Path
+import json
+
+
+class Manager:
+    ECOSYSTEM = "CORE"
+    COMPONENT = "CORE Architecture Foundation"
+    IMPLEMENTATION_STATUS = "CONTRACT_AND_CATALOG_FOUNDATION"
+
     def status(self):
-        components = {"entity_model": get_entity_manager().status(), "relationship_model": get_relationship_manager().status(), "governance": get_governance_manager().status(), "standards": get_standards_manager().status(), "jurisdiction": get_jurisdiction_manager().status(), "validation": get_validation_manager().status()}
-        return {"success": all(x.get("success", False) for x in components.values()), "ecosystem_type": "CORE", "component_count": len(components), "components": components, "read_only": True, "production_ready": False}
+        return {
+            "success": True,
+            "ecosystem": self.ECOSYSTEM,
+            "component": self.COMPONENT,
+            "implementation_status": self.IMPLEMENTATION_STATUS,
+            "production_ready": False,
+            "persistence_enabled": False,
+            "write_operations_enabled": False,
+            "live_provider_integrations_verified": False,
+        }
+
+    def load_catalog(self, filename="catalog.json"):
+        path = Path(__file__).resolve().parent / filename
+        if not path.is_file():
+            raise FileNotFoundError(path)
+        return json.loads(path.read_text(encoding="utf-8"))
+
 
 def get_manager():
-    return ArchitectureFoundationManager()
+    return Manager()

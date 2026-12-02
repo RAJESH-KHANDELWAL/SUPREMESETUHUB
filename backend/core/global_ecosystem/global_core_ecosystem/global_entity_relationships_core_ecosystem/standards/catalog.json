@@ -1,0 +1,88 @@
+{
+  "catalog_id": "GER_STANDARDS_CATALOG",
+  "version": "1.0.0",
+  "status": "REFERENCE_CATALOG",
+  "records": [
+    {
+      "id": "openownership_bods",
+      "name": "Open Ownership BODS",
+      "standard_or_specification": true,
+      "official_url": "https://standard.openownership.org/en/main/primer/whatisbods.html",
+      "scope": "Structured model for beneficial ownership and control statements.",
+      "limitations": "Not a registry or API provider; published v0.4 documentation says not in active development.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "w3c_rdf",
+      "name": "W3C RDF 1.1",
+      "standard_or_specification": true,
+      "official_url": "https://www.w3.org/TR/rdf-concepts/",
+      "scope": "Graph data model using subject-predicate-object triples.",
+      "limitations": "Representation model, not a source of real-world entity facts.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "w3c_owl2",
+      "name": "W3C OWL 2",
+      "standard_or_specification": true,
+      "official_url": "https://www.w3.org/TR/owl-overview/",
+      "scope": "Formal ontology language for classes, properties, individuals and axioms.",
+      "limitations": "Ontology semantics; not a government registry.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "w3c_skos",
+      "name": "W3C SKOS",
+      "standard_or_specification": true,
+      "official_url": "https://www.w3.org/TR/skos-reference/",
+      "scope": "Representation of thesauri, taxonomies and controlled vocabularies.",
+      "limitations": "Vocabulary model; not a universal domain taxonomy.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "w3c_shacl",
+      "name": "W3C SHACL",
+      "standard_or_specification": true,
+      "official_url": "https://www.w3.org/TR/shacl/",
+      "scope": "Validation of RDF graphs using shapes and constraints.",
+      "limitations": "Validation language; does not establish factual truth.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "w3c_jsonld",
+      "name": "W3C JSON-LD 1.1",
+      "standard_or_specification": true,
+      "official_url": "https://www.w3.org/TR/json-ld/",
+      "scope": "JSON serialization and linked-data interchange for RDF data.",
+      "limitations": "Interchange syntax; not a domain ontology by itself.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "w3c_provo",
+      "name": "W3C PROV-O",
+      "standard_or_specification": true,
+      "official_url": "https://www.w3.org/TR/prov-o/",
+      "scope": "Ontology for representing provenance of data and activities.",
+      "limitations": "Provenance representation; not evidence verification.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "iso_17442",
+      "name": "ISO 17442-1:2020 LEI",
+      "standard_or_specification": true,
+      "official_url": "https://www.iso.org/standard/78829.html",
+      "scope": "Minimum elements for an unambiguous legal entity identifier scheme.",
+      "limitations": "LEI applicability is financial/legal entity scope; not every entity receives an LEI.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    },
+    {
+      "id": "iso_20275",
+      "name": "ISO 20275:2017 Entity Legal Forms",
+      "standard_or_specification": true,
+      "official_url": "https://www.iso.org/standard/67462.html",
+      "scope": "Codification of distinct entity legal forms within a jurisdiction.",
+      "limitations": "Does not itself compare or align legal forms across jurisdictions.",
+      "adoption_status": "REFERENCE_ONLY_REVIEW_REQUIRED"
+    }
+  ]
+}

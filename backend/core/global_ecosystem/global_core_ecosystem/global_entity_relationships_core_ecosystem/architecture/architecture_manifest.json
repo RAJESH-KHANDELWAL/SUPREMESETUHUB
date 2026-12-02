@@ -1,0 +1,95 @@
+{
+  "manifest_id": "GLOBAL_ENTITY_RELATIONSHIPS_CORE_ARCHITECTURE",
+  "version": "1.0.0",
+  "status": "MASTER_ARCHITECTURE_CONTRACT",
+  "ecosystem": "CORE",
+  "layers": [
+    {
+      "id": "ontology",
+      "responsibility": "Canonical classes, subclassing, disjointness, and vocabulary governance."
+    },
+    {
+      "id": "entity_identity",
+      "responsibility": "Stable internal IDs, external identifiers, identifier namespaces, and entity resolution."
+    },
+    {
+      "id": "relationship_semantics",
+      "responsibility": "Directed predicates, inverses, symmetry, transitivity, qualifiers, and cardinality."
+    },
+    {
+      "id": "graph_model",
+      "responsibility": "Subject-predicate-object assertions, graph partitioning, traversal, and edge constraints."
+    },
+    {
+      "id": "temporal_model",
+      "responsibility": "Valid time, transaction time, effective periods, supersession, and historical snapshots."
+    },
+    {
+      "id": "provenance_evidence",
+      "responsibility": "Source records, evidence references, provenance chains, confidence, and review history."
+    },
+    {
+      "id": "authority_registry",
+      "responsibility": "First-party authorities, standards bodies, government registers, aggregators, and data providers."
+    },
+    {
+      "id": "jurisdiction",
+      "responsibility": "Country, subnational jurisdiction, legal form, applicable law, and territorial scope."
+    },
+    {
+      "id": "classification_alignment",
+      "responsibility": "Crosswalks to official industry, legal-form, product, occupation, and geographic classifications."
+    },
+    {
+      "id": "governance_policy",
+      "responsibility": "Purpose limitation, lawful basis, stewardship, retention, access, correction, and dispute handling."
+    },
+    {
+      "id": "privacy_security",
+      "responsibility": "Data minimization, sensitive-data restrictions, redaction, access policy, and security controls."
+    },
+    {
+      "id": "consent_rights",
+      "responsibility": "Consent scope, legal permissions, rights, expiry, withdrawal, and evidence."
+    },
+    {
+      "id": "lifecycle",
+      "responsibility": "Proposal, review, activation, suspension, expiry, revocation, archival, and reinstatement."
+    },
+    {
+      "id": "validation_conformance",
+      "responsibility": "JSON Schema, SHACL, referential integrity, vocabulary constraints, and conformance suites."
+    },
+    {
+      "id": "quality_deduplication",
+      "responsibility": "Duplicate detection, identity confidence, reconciliation, and source conflict resolution."
+    },
+    {
+      "id": "versioning_migration",
+      "responsibility": "Schema, ontology, vocabulary, source and policy versions with migration compatibility."
+    },
+    {
+      "id": "interoperability",
+      "responsibility": "RDF, OWL, SKOS, JSON-LD, PROV-O, SPARQL, and external vocabulary mappings."
+    },
+    {
+      "id": "audit_accountability",
+      "responsibility": "Append-only decision records, actor, timestamp, reason, source and change history."
+    },
+    {
+      "id": "catalog_discovery",
+      "responsibility": "Catalog browsing, filters, namespaces, domain discovery, and machine-readable manifests."
+    },
+    {
+      "id": "operations_observability",
+      "responsibility": "Health, metrics, structured logs, tracing, alerting, backup and disaster recovery."
+    }
+  ],
+  "layer_count": 20,
+  "implementation_boundary": {
+    "persistence": false,
+    "write_api": false,
+    "live_provider_integrations": false,
+    "production_ready": false
+  }
+}
