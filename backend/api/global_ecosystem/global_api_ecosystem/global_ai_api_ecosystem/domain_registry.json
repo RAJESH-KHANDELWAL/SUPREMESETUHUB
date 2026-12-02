@@ -15,7 +15,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "GLOBAL_FOUNDATION_MODELS",
@@ -28,7 +75,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "OPEN_MODEL_FAMILIES",
@@ -41,7 +135,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "NATURAL_LANGUAGE_PROCESSING",
@@ -54,7 +195,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "COMPUTER_VISION_AND_DOCUMENT_AI",
@@ -67,7 +255,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "SPEECH_AUDIO_AND_VOICE_AI",
@@ -80,7 +315,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "MULTIMODAL_AND_SPATIAL_AI",
@@ -93,7 +375,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "GENERATIVE_IMAGE_AND_CREATIVE_AI",
@@ -106,7 +435,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "VIDEO_INTELLIGENCE_AND_GENERATION",
@@ -119,7 +495,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "MUSIC_AND_SOUND_GENERATION",
@@ -132,7 +555,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "DEVELOPER_AND_CODE_AI",
@@ -145,7 +615,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "AI_AGENTS_AND_MULTI_AGENT_SYSTEMS",
@@ -158,7 +675,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "SEARCH_RAG_AND_KNOWLEDGE_RETRIEVAL",
@@ -171,7 +735,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "EMBEDDINGS_VECTORS_AND_RERANKING",
@@ -184,7 +795,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "AI_DATA_ENGINEERING_AND_SYNTHETIC_DATA",
@@ -197,7 +855,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "MODEL_TRAINING_AND_FINE_TUNING",
@@ -210,7 +915,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "INFERENCE_SERVING_AND_MODEL_RUNTIME",
@@ -223,7 +975,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "AI_COMPUTE_ACCELERATORS_AND_INFRASTRUCTURE",
@@ -236,7 +1035,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "EDGE_ON_DEVICE_AND_ROBOTICS_AI",
@@ -249,7 +1095,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "MLOPS_LLMOPS_AND_OBSERVABILITY",
@@ -262,7 +1155,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "EVALUATION_BENCHMARKING_AND_TESTING",
@@ -275,7 +1215,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "AI_SAFETY_SECURITY_GOVERNANCE_AND_PRIVACY",
@@ -288,7 +1275,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "AI_RESEARCH_AND_SCIENTIFIC_DISCOVERY",
@@ -301,7 +1335,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "HEALTHCARE_AND_LIFE_SCIENCES_AI",
@@ -314,7 +1395,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "FINANCE_RISK_AND_FRAUD_AI",
@@ -327,7 +1455,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "EDUCATION_AND_LEARNING_AI",
@@ -340,7 +1515,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "AGRICULTURE_FOOD_AND_NATURAL_RESOURCES_AI",
@@ -353,7 +1575,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "CLIMATE_ENVIRONMENT_AND_ENERGY_AI",
@@ -366,7 +1635,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "INDUSTRIAL_MANUFACTURING_AND_QUALITY_AI",
@@ -379,7 +1695,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "ENTERPRISE_AND_BUSINESS_AI",
@@ -392,7 +1755,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "LEGAL_COMPLIANCE_AND_PUBLIC_SECTOR_AI",
@@ -405,7 +1815,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "CYBERSECURITY_AND_THREAT_INTELLIGENCE_AI",
@@ -418,7 +1875,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "GEOSPATIAL_AND_REMOTE_SENSING_AI",
@@ -431,7 +1935,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "COMMERCE_RETAIL_AND_MARKETING_AI",
@@ -444,7 +1995,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "TRANSPORTATION_AND_MOBILITY_AI",
@@ -457,7 +2055,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "CONSTRUCTION_ARCHITECTURE_AND_REAL_ESTATE_AI",
@@ -470,7 +2115,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "MEDIA_ENTERTAINMENT_AND_GAMING_AI",
@@ -483,7 +2175,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "HUMAN_RESOURCES_AND_WORKFORCE_AI",
@@ -496,7 +2235,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "DIGITAL_TWINS_AND_SIMULATION_AI",
@@ -509,7 +2295,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "SPECIALTY_CROSS_PRODUCT_AI",
@@ -522,7 +2355,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "RELATIONSHIPS_INTIMACY_AND_ADULT_WELLNESS_AI",
@@ -535,7 +2415,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "ADULT_ENTERTAINMENT_AND_PUBLISHING_AI",
@@ -548,7 +2475,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     },
     {
       "id": "SEXUAL_CONTENT_SAFETY_AND_MODERATION_AI",
@@ -561,7 +2535,54 @@
       ],
       "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
       "integration_status": "NOT_CONFIGURED",
-      "live_connection_verified": false
+      "live_connection_verified": false,
+      "module_manager_files": [
+        "modules/manager.py",
+        "modules/manager.php"
+      ],
+      "module_count": 8,
+      "modules": [
+        {
+          "id": "providers",
+          "scope": "Verified provider mapping",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "authentication",
+          "scope": "Authentication and secret references",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "clients",
+          "scope": "Provider client contracts",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "endpoints",
+          "scope": "Verified endpoint catalogue",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "adapters",
+          "scope": "Provider normalization adapters",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "schemas",
+          "scope": "API request and response schemas",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "rate_limits",
+          "scope": "Quota and retry policies",
+          "status": "NOT_CONFIGURED"
+        },
+        {
+          "id": "webhooks",
+          "scope": "Webhook event and signature contracts",
+          "status": "NOT_CONFIGURED"
+        }
+      ]
     }
   ]
 }
