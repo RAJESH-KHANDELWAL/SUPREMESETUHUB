@@ -23,7 +23,7 @@ RELATIONSHIP_TYPES = [
         "label": "is part of",
         "family": "composition",
         "directed": True,
-        "symmetric": True,
+        "symmetric": False,
         "inverse": "has_part"
     },
     {
@@ -31,7 +31,7 @@ RELATIONSHIP_TYPES = [
         "label": "has part",
         "family": "composition",
         "directed": True,
-        "symmetric": True,
+        "symmetric": False,
         "inverse": "part_of"
     },
     {
@@ -55,7 +55,7 @@ RELATIONSHIP_TYPES = [
         "label": "is affiliated with",
         "family": "affiliation",
         "directed": False,
-        "symmetric": False,
+        "symmetric": True,
         "inverse": "affiliated_with"
     },
     {
@@ -63,7 +63,7 @@ RELATIONSHIP_TYPES = [
         "label": "is associated with",
         "family": "association",
         "directed": False,
-        "symmetric": False,
+        "symmetric": True,
         "inverse": "associated_with"
     },
     {
@@ -71,7 +71,7 @@ RELATIONSHIP_TYPES = [
         "label": "is related to",
         "family": "general",
         "directed": False,
-        "symmetric": False,
+        "symmetric": True,
         "inverse": "related_to"
     },
     {
