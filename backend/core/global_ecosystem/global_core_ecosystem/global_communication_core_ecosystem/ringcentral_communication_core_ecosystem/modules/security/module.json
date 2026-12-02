@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "GLOBAL-COMMUNICATION-CORE-ECOSYSTEM",
+  "provider_id": "ringcentral",
+  "provider_name": "RingCentral",
+  "module_id": "security",
+  "module_purpose": "Provider-specific security taxonomy and governance metadata.",
+  "implementation_status": "METADATA_ONLY",
+  "verification_status": "NOT_ASSESSED",
+  "network_calls_enabled": false,
+  "live_integration_enabled": false,
+  "constraints": [
+    "Provider reference only",
+    "Validate product scope and lifecycle",
+    "No live provider connection"
+  ]
+}
