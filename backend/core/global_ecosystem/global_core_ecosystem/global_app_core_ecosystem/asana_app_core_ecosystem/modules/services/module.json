@@ -1,0 +1,10 @@
+{
+  "provider_id": "asana",
+  "provider_name": "Asana",
+  "layer": "CORE",
+  "module_id": "services",
+  "status": "CATALOG_DEFINED",
+  "responsibility": "Service catalog metadata; no external calls.",
+  "network_calls": false,
+  "credential_storage": false
+}
