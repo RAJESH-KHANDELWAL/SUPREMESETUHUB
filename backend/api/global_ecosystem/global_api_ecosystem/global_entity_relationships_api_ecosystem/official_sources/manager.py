@@ -4,7 +4,7 @@ from typing import Any
 
 class OfficialSourcesAPIManager:
     def __init__(self):
-        from ....core.global_ecosystem.global_core_ecosystem.global_entity_relationships_core_ecosystem.official_sources.manager import get_manager as get_core_manager
+        from backend.core.global_ecosystem.global_core_ecosystem.global_entity_relationships_core_ecosystem.official_sources.manager import get_manager as get_core_manager
         self._core = get_core_manager()
 
     def status(self) -> dict[str, Any]:
