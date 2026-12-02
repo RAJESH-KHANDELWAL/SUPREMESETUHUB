@@ -22,10 +22,11 @@
       "implementation_status": "IMPLEMENTED_LOCAL_READ_ONLY"
     },
     {
+      "capability_id": "REL-API-CATEGORY-INVENTORY",
       "method": "GET",
       "path": "/api/v1/global-api-ecosystem/global/entity-relationships/categories",
-      "capability": "CATEGORY_PACKAGE_INVENTORY",
-      "status": "IMPLEMENTED_LOCAL_READ_ONLY"
+      "purpose": "Return manifest-backed API category package inventory readiness",
+      "implementation_status": "IMPLEMENTED_LOCAL_READ_ONLY"
     }
   ],
   "not_implemented": [
