@@ -112,6 +112,43 @@ class EntityRelationshipCategoryCoreManager:
             "classification": DATA["classification"],
         }
 
+
+class ValidationError(ValueError):
+    """Raised when a relationship record violates its category contract."""
+
+def _entity_relationship_status(self):
+    import re
+    label = DATA["category_name"].upper()
+    slug = re.sub(r"[^A-Z0-9]+", "-", label).strip("-")
+    return {"success": True, "name": f"GLOBAL {label} CORE ECOSYSTEM", "ecosystem_id": f"GLOBAL-{slug}-CORE-ECOSYSTEM", "category_key": DATA["category_key"], "category_name": DATA["category_name"], "live_connection_verified": False, "persistence_enabled": False, "write_api_enabled": False, "catalog_record_counts": {"entity_types": len(DATA["entity_types"]), "relationship_types": len(DATA["relationship_types"]), "required_attributes": len(DATA["required_attributes"])}}
+
+def _entity_relationship_required_fields(self):
+    return list(DATA["required_attributes"])
+
+def _entity_relationship_validate(self, record):
+    from copy import deepcopy
+    if not isinstance(record, dict):
+        raise ValidationError("Relationship record must be a mapping")
+    required = ["relationship_id", "source_entity_id", "target_entity_id", "relationship_type", "verification_status"] + self.get_required_fields()
+    missing = [field for field in required if field not in record or record[field] in (None, "")]
+    if missing:
+        raise ValidationError("Missing required relationship fields: " + ", ".join(missing))
+    if record["source_entity_id"] == record["target_entity_id"]:
+        raise ValidationError("A relationship cannot point an entity to itself")
+    state = str(record["verification_status"]).upper()
+    if state not in DATA["verification_states"]:
+        raise ValidationError("Unsupported verification status")
+    if state == "VERIFIED":
+        evidence = record.get("source_urls", [])
+        if not isinstance(evidence, list) or not evidence or any(not isinstance(url, str) or not url.startswith(("https://", "http://")) for url in evidence):
+            raise ValidationError("Verified relationships require absolute HTTP(S) source evidence")
+    return {"valid": True, "record": deepcopy(record), "live_relationship_verified": False}
+
+EntityRelationshipCategoryCoreManager.status = _entity_relationship_status
+EntityRelationshipCategoryCoreManager.get_required_fields = _entity_relationship_required_fields
+EntityRelationshipCategoryCoreManager.validate = _entity_relationship_validate
+
+
 def get_manager() -> EntityRelationshipCategoryCoreManager:
     return EntityRelationshipCategoryCoreManager()
 
