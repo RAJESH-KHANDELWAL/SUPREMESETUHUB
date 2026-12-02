@@ -1,5 +1,6 @@
 """Contract tests for the Global Entity Relationships master architecture."""
 import json
+import importlib.util
 from pathlib import Path
 import unittest
 
@@ -83,10 +84,19 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
                     self.assertTrue((layer_root / layer["id"] / "README.md").is_file())
                     self.assertTrue((layer_root / layer["id"] / "manager.py").is_file())
                     self.assertTrue((layer_root / layer["id"] / "manager.php").is_file())
-            spec = __import__("importlib.util", fromlist=["spec_from_file_location"]).spec_from_file_location(
+                    layer_spec = importlib.util.spec_from_file_location(
+                        f"layer_{manifest['ecosystem']}_{layer['id']}",
+                        layer_root / layer["id"] / "manager.py",
+                    )
+                    layer_module = importlib.util.module_from_spec(layer_spec)
+                    layer_spec.loader.exec_module(layer_module)
+                    layer_status = layer_module.get_manager().status()
+                    self.assertTrue(layer_status["success"])
+                    self.assertEqual(layer_status["layer_id"], layer["id"])
+            spec = importlib.util.spec_from_file_location(
                 f"architecture_manager_{manifest['ecosystem']}", root / "architecture" / "manager.py"
             )
-            module = __import__("importlib.util", fromlist=["module_from_spec"]).module_from_spec(spec)
+            module = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(module)
             status = module.get_manager().status()
             self.assertTrue(status["success"])
