@@ -1,10 +1,26 @@
 # GLOBAL ENTITY RELATIONSHIPS API ECOSYSTEM
 
-A shared, read-only API surface for source-aware directed relationships between canonical entities. The API exposes one common registry contract; the 36 category folders classify relationship domains and do not claim 36 independent provider integrations.
+A shared, read-only API surface for source-aware directed relationships between canonical entities. The 36 category folders classify relationship domains; they do not claim 36 independent provider integrations.
+
+## Official API research catalog
+
+Machine-readable API catalog: `data/official_api_catalog.json`.
+
+The current research snapshot lists **6 sources with first-party documented API/service interfaces**:
+1. GLEIF LEI Data/API — global LEI identity and reported Level 2 parent/child relationships.
+2. UK Companies House Public Data API — UK company, officer and persons-with-significant-control records.
+3. OpenCorporates REST API — multi-jurisdiction company/officer aggregation with source provenance.
+4. U.S. SEC EDGAR Data APIs — filer submissions and XBRL facts; relevant corporate relationship details may need to be extracted from filings.
+5. LSEG PermID — entity identifiers, search and matching services.
+6. Wikidata Query Service/Wikibase APIs — open, community-maintained knowledge graph.
+
+Open Ownership BODS is listed in the CORE source catalog as a **data standard, not an API provider**; it is therefore not counted among the six APIs.
+
+This is a curated, evidence-backed research snapshot, not a claim that every global jurisdiction or commercial provider has been exhaustively enumerated. The catalog records official documentation, source type, coverage, access and limitations. It does not claim any integration is active.
 
 ## Canonical taxonomy
 
-The API taxonomy mirrors the 36 subject categories in GLOBAL ENTITY RELATIONSHIPS CORE. The data/ and tests/ directories are infrastructure, not categories. Category-specific descriptions live in their respective folders.
+The API taxonomy mirrors the 36 subject categories in GLOBAL ENTITY RELATIONSHIPS CORE. The data/ and tests/ directories are infrastructure, not categories.
 
 ## Canonical relationship vocabulary
 
@@ -29,13 +45,9 @@ The registry starts empty. No relationship, ownership, affiliation, consent, lic
 
 Unknown relationship-type filters return a validation error rather than silently returning an empty result.
 
-## Capability tiers
+## Integration readiness
 
-- Normal: entity relationship lookup.
-- Standard: source links, classifications and status metadata.
-- Advanced: cross-platform mapping and review workflows.
-- Enterprise: audit history, role-based review, regional policy and governance.
-- Supreme: provenance tracking, change history and multi-region policy controls.
+All six catalog entries currently have `integration_status=NOT_IMPLEMENTED`, `credentials_status=NOT_CONFIGURED` and `live_validation_status=NOT_RUN`. Documentation research must not be confused with a working connector.
 
 ## Compliance and safety
 

@@ -4,9 +4,21 @@ A read-only CORE control plane for canonical entity references, relationship tax
 
 ## Canonical taxonomy
 
-The catalog contains 36 subject categories plus one root record. The 36 category folders are the functional taxonomy. The data/ and tests/ directories are infrastructure and are not categories. Two category folder names without the _core_ecosystem suffix are retained for compatibility; their catalog IDs and public names still follow the GLOBAL CORE naming contract.
+The catalog contains 36 subject categories plus one root record. The 36 category folders are the functional taxonomy. The data/ and tests/ directories are infrastructure and are not categories.
 
 The taxonomy spans adult-industry business relationships, creator and agency relationships, platform operations, licensing, distribution, payments, consent, privacy, legal and safety scopes; age verification and consent; dating platforms; sexual-health resources and sexual-wellness education; brands and trademarks; business partners and suppliers; commerce and marketplaces; company ownership and corporate groups; developer/API providers; digital/social platforms; founder/director management; India and global entity references; finance; provenance; trust and safety; and service-tier governance.
+
+## Official-source research catalog
+
+Machine-readable catalog: `data/official_source_catalog.json`.
+
+The current research snapshot contains **7 source organizations/products**:
+- 6 sources with documented API/service interfaces: GLEIF, UK Companies House, OpenCorporates, U.S. SEC EDGAR Data APIs, LSEG PermID and Wikidata.
+- 1 technical data standard (not an API provider): Open Ownership BODS.
+
+This is a curated, evidence-backed research snapshot, **not a claim that the global universe of entity-relationship sources is exhausted**. Each entry states its source class, declared coverage, access model, official documentation and limitations. Government registries, aggregators, identifier services, knowledge graphs and data standards are different source classes and must not be presented as interchangeable.
+
+Excluded from the API provider count: India MCA21 (no broadly available public relationship API verified in this pass), Google Knowledge Graph Search API (entity search, not a corporate ownership graph), and vendors whose first-party API docs and relationship fields have not yet been verified.
 
 ## Shared relationship vocabulary
 
