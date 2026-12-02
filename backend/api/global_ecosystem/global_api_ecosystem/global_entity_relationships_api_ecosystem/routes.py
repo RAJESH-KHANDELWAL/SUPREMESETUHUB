@@ -32,3 +32,23 @@ def relationship_search(
 def relationship_category_packages():
     from .service import load_category_packages
     return load_category_packages()
+
+
+@router.get("/global/entity-relationships/official-sources")
+def official_source_search(
+    jurisdiction: str | None = Query(default=None),
+    authority_type: str | None = Query(default=None),
+    domain: str | None = Query(default=None),
+):
+    """Discover curated issuing authorities; results do not imply live verification."""
+    from .official_sources.manager import get_manager
+    return get_manager().list_sources(jurisdiction, authority_type, domain)
+
+
+@router.get("/global/entity-relationships/official-sources/{source_id}")
+def official_source_detail(source_id: str):
+    from .official_sources.manager import get_manager
+    item = get_manager().get_source(source_id)
+    if item is None:
+        raise HTTPException(status_code=404, detail="Official source not found")
+    return {"success": True, "item": item}

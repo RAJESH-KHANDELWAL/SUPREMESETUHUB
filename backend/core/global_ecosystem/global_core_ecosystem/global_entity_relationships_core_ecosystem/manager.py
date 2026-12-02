@@ -12,6 +12,7 @@ from .registry import EntityRelationshipRegistry
 from .policy import RelationshipPolicy, RelationshipPolicyError
 from .category_loader import inspect_category_packages
 from .architecture.manager import get_manager as get_architecture_foundation_manager
+from .official_sources.manager import get_manager as get_official_source_manager
 
 NAME = "GLOBAL ENTITY RELATIONSHIPS CORE ECOSYSTEM"
 MASTER_CATALOG_PATH = "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
@@ -45,6 +46,7 @@ class GlobalEntityRelationshipsCoreManager:
             "relationship_type_count": len(RELATIONSHIP_TYPES),
             "category_package_inventory": inspect_category_packages(),
             "architecture_foundation": get_architecture_foundation_manager().status(),
+            "official_source_registry": get_official_source_manager().status(),
             "live_connection_verified": False,
             "api_calls_performed": 0,
             "persistence_enabled": False,
@@ -57,6 +59,7 @@ class GlobalEntityRelationshipsCoreManager:
                 "manager": "manager.py",
                 "service": "service.py",
                 "orchestrator": "orchestrator.py",
+                "official_sources": "official_sources/catalog.py + official_sources/manager.py",
             },
         }
 
@@ -74,6 +77,7 @@ class GlobalEntityRelationshipsCoreManager:
             "category_package_inventory_valid": package_inventory["success"],
             "relationship_type_count": len(RELATIONSHIP_TYPES),
             "architecture_foundation": get_architecture_foundation_manager().status(),
+            "official_source_registry": get_official_source_manager().status(),
             "duplicate_ids": len(records) - unique_ids,
             "live_connections_verified": 0,
             "api_calls_performed": 0,
