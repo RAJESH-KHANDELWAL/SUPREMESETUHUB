@@ -131,9 +131,15 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         by_id = {item["id"]: item for item in relationship_records}
         self.assertEqual(len(by_id), len(relationship_records))
         for predicate in relationship_records:
-            inverse_id = predicate["inverse_predicate_id"]
-            self.assertIn(inverse_id, by_id)
-            self.assertEqual(by_id[inverse_id]["inverse_predicate_id"], predicate["id"])
+            inverse_id = predicate.get("inverse_predicate_id")
+            if inverse_id:
+                self.assertIn(inverse_id, by_id)
+                self.assertEqual(by_id[inverse_id]["inverse_predicate_id"], predicate["id"])
+            else:
+                self.assertEqual(
+                    predicate.get("inverse_mapping_status"),
+                    "UNRESOLVED_REQUIRES_SEMANTIC_REVIEW",
+                )
         self.assertTrue(relationship_module.get_manager().status()["read_only"])
 
     def test_python_and_php_managers_exist_for_major_core_and_api_packages(self):

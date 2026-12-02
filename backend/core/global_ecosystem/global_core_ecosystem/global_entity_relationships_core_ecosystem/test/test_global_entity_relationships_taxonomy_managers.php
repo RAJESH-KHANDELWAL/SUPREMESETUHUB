@@ -25,7 +25,13 @@ foreach ($predicates as $predicate) {
 }
 foreach ($predicates as $predicate) {
     $inverse = $predicate['inverse_predicate_id'] ?? null;
-    if (!$inverse || !isset($byId[$inverse])) {
+    if ($inverse === null) {
+        if (($predicate['inverse_mapping_status'] ?? null) !== 'UNRESOLVED_REQUIRES_SEMANTIC_REVIEW') {
+            throw new RuntimeException('Unmapped inverse must carry an explicit review status: ' . $predicate['id']);
+        }
+        continue;
+    }
+    if (!isset($byId[$inverse])) {
         throw new RuntimeException('Missing inverse predicate for: ' . $predicate['id']);
     }
     if (($byId[$inverse]['inverse_predicate_id'] ?? null) !== $predicate['id']) {

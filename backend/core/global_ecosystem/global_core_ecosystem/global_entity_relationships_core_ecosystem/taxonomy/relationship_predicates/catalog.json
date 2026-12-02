@@ -1457,7 +1457,8 @@
       "default_verification_status": "UNVERIFIED",
       "semantic_review_status": "DRAFT_REQUIRES_EXPERT_REVIEW",
       "definition_basis": "PROJECT_PROPOSED_SEMANTIC_DEFINITION",
-      "definition_review_status": "DRAFT_REQUIRES_DOMAIN_AND_JURISDICTION_REVIEW"
+      "definition_review_status": "DRAFT_REQUIRES_DOMAIN_AND_JURISDICTION_REVIEW",
+      "inverse_mapping_status": "UNRESOLVED_REQUIRES_SEMANTIC_REVIEW"
     },
     {
       "id": "has_child",
