@@ -3,6 +3,7 @@ from __future__ import annotations
 from importlib import import_module
 from typing import Any
 from .category_loader import inspect_category_packages
+from .architecture.manager import get_manager as get_architecture_foundation_manager
 
 class GlobalEntityRelationshipsAPIManager:
     def categories(self) -> list[dict[str, Any]]:
@@ -27,6 +28,7 @@ class GlobalEntityRelationshipsAPIManager:
             "write_api_enabled": False,
             "authentication_middleware_connected": False,
             "live_external_integration_verified": False,
+            "architecture_foundation": get_architecture_foundation_manager().status(),
         }
 
     def catalog(self, directory: str) -> dict[str, Any]:

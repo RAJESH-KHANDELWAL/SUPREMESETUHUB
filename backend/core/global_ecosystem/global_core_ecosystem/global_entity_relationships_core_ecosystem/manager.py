@@ -11,6 +11,7 @@ from .catalog import ROOT_ID, ROOT, get_catalog, list_categories, RELATIONSHIP_T
 from .registry import EntityRelationshipRegistry
 from .policy import RelationshipPolicy, RelationshipPolicyError
 from .category_loader import inspect_category_packages
+from .architecture.manager import get_manager as get_architecture_foundation_manager
 
 NAME = "GLOBAL ENTITY RELATIONSHIPS CORE ECOSYSTEM"
 MASTER_CATALOG_PATH = "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
@@ -43,6 +44,7 @@ class GlobalEntityRelationshipsCoreManager:
             "registry_record_count": self._registry.count(),
             "relationship_type_count": len(RELATIONSHIP_TYPES),
             "category_package_inventory": inspect_category_packages(),
+            "architecture_foundation": get_architecture_foundation_manager().status(),
             "live_connection_verified": False,
             "api_calls_performed": 0,
             "persistence_enabled": False,
@@ -71,6 +73,7 @@ class GlobalEntityRelationshipsCoreManager:
             "category_package_count": package_inventory["count"],
             "category_package_inventory_valid": package_inventory["success"],
             "relationship_type_count": len(RELATIONSHIP_TYPES),
+            "architecture_foundation": get_architecture_foundation_manager().status(),
             "duplicate_ids": len(records) - unique_ids,
             "live_connections_verified": 0,
             "api_calls_performed": 0,

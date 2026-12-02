@@ -14,6 +14,7 @@ final class GlobalEntityRelationshipsAPIManager
             'write_api_enabled' => false,
             'authentication_middleware_connected' => false,
             'live_external_integration_verified' => false,
+            'architecture_foundation' => ['enabled' => true, 'path' => 'architecture/', 'component_count' => 6, 'entity_type_count' => 89, 'relationship_predicate_count' => 120, 'read_only' => true, 'production_ready' => false],
         ];
     }
 }
