@@ -5,7 +5,7 @@ declare(strict_types=1);
 $root = dirname(__DIR__);
 $categories = [];
 foreach (new DirectoryIterator($root) as $entry) {
-    if ($entry->isDot() || !$entry->isDir() || in_array($entry->getFilename(), ['test', 'data'], true)) {
+    if ($entry->isDot() || !$entry->isDir() || in_array($entry->getFilename(), ['test', 'data', 'architecture', 'domains'], true)) {
         continue;
     }
     $dir = $entry->getPathname();
