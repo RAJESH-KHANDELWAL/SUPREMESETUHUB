@@ -1,6 +1,8 @@
-"""Top-level test entrypoint for GLOBAL ENTITY RELATIONSHIPS CORE ECOSYSTEM."""
+"""Top-level tests for GLOBAL ENTITY RELATIONSHIPS CORE ECOSYSTEM."""
 from pathlib import Path
 import importlib.util
+
+from ..category_loader import inspect_category_packages
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -15,6 +17,13 @@ def test_core_ecosystem_has_36_category_packages():
         and (p / "README.md").is_file()
     ]
     assert len(categories) == 36
+
+
+def test_core_ecosystem_uses_google_style_singular_package_folders():
+    result = inspect_category_packages()
+    assert result["success"] is True
+    assert result["count"] == 36
+    assert result["missing_files"] == []
 
 
 def test_core_ecosystem_category_managers_are_metadata_only():
