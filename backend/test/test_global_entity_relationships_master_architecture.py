@@ -23,6 +23,12 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         self.assertGreaterEqual(len(families["families"]), 30)
         self.assertGreaterEqual(len(entities["records"]), 100)
         self.assertGreaterEqual(len(predicates["records"]), 80)
+        mappings = load(CORE / "taxonomy/classification_mappings/catalog.json")
+        identifiers = load(CORE / "identity/identifier_namespaces/catalog.json")
+        coverage = load(CORE / "jurisdiction/registry_coverage/catalog.json")
+        self.assertGreaterEqual(len(mappings["records"]), 10)
+        self.assertGreaterEqual(len(identifiers["records"]), 8)
+        self.assertGreaterEqual(len(coverage["records"]), 8)
         self.assertTrue(all(x["official_universal_classification"] is False for x in families["families"]))
 
     def test_entity_and_predicate_ids_are_unique_and_inverse_links_are_closed(self):
@@ -62,8 +68,8 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
 
     def test_python_and_php_managers_exist_for_major_core_and_api_packages(self):
         packages = [
-            (CORE, ["architecture", "taxonomy", "taxonomy/domain_families", "taxonomy/entity_classes", "taxonomy/relationship_predicates", "sources/official_authorities", "standards", "identity", "graph", "provenance", "governance", "jurisdiction", "lifecycle", "validation", "quality"]),
-            (API, ["architecture", "contracts/entity", "contracts/relationship", "endpoints/entity", "endpoints/relationship", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit", "developer_experience/sdk"]),
+            (CORE, ["architecture", "taxonomy", "taxonomy/domain_families", "taxonomy/entity_classes", "taxonomy/relationship_predicates", "taxonomy/classification_mappings", "identity/identifier_namespaces", "jurisdiction/registry_coverage", "sources/official_authorities", "standards", "identity", "graph", "provenance", "governance", "jurisdiction", "lifecycle", "validation", "quality"]),
+            (API, ["architecture", "contracts/entity", "contracts/relationship", "contracts/classification", "endpoints/entity", "endpoints/relationship", "endpoints/classifications", "integration/providers", "security/authentication", "security/authorization", "events/webhooks", "observability/audit", "developer_experience/sdk"]),
         ]
         for root, folders in packages:
             for folder in folders:
