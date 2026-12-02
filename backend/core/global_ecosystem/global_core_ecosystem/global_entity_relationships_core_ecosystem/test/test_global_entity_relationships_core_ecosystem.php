@@ -19,7 +19,7 @@ if (count($categories) !== 36) {
     exit(1);
 }
 require_once $root . '/global_entity_relationships_core_ecosystem/manager.php';
-$status = RelationshipModuleManager::status();
+$status = GlobalEntityRelationshipsCoreManager::status();
 if (($status['live_connection_verified'] ?? null) !== false
     || ($status['persistence_enabled'] ?? null) !== false) {
     fwrite(STDERR, 'CORE manager must remain metadata-only.' . PHP_EOL);
