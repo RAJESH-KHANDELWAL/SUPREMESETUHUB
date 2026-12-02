@@ -17,7 +17,8 @@ class GlobalEntityRelationshipsCoreTests(unittest.TestCase):
         self.assertEqual(len(children),36)
         self.assertEqual(len({item["ecosystem_id"] for item in children}),36)
         self.assertEqual(len({item["category"] for item in children}),36)
-        for item in children:
+        catalog_children=get_catalog()[1:]
+        for item in catalog_children:
             self.assertTrue(item["name"].startswith("GLOBAL "))
             self.assertTrue(item["name"].endswith(" CORE ECOSYSTEM"))
             self.assertTrue(item["ecosystem_id"].startswith("GLOBAL-"))
