@@ -5,7 +5,7 @@ from copy import deepcopy
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 ECOSYSTEM_ID="GLOBAL-DATABASE-CORE-ECOSYSTEM"
-API_CATALOG_REF="../global_database_api_ecosystem/official_api_registry.json"
+API_CATALOG_REF="backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/official_api_registry.json"
 def _registry(): return json.loads((ROOT/"provider_directory_registry.json").read_text(encoding="utf-8"))
 PROVIDERS=tuple(_registry()["provider_records"])
 CATEGORY_IDS=tuple(_registry()["categories"])
