@@ -1,33 +1,41 @@
-"""Standards Catalog manager. Tracks standards and technical specifications used for data modelling and conformance."""
+"""Read-only manager for the CORE technical standards reference catalog."""
 from __future__ import annotations
 
-from pathlib import Path
 import json
+from pathlib import Path
+from typing import Any
+
+CATALOG_PATH = Path(__file__).resolve().parent / "catalog.json"
 
 
 class Manager:
     ECOSYSTEM = "CORE"
-    COMPONENT = "Standards Catalog"
-    IMPLEMENTATION_STATUS = "CONTRACT_AND_CATALOG_FOUNDATION"
+    COMPONENT = "standards"
+    IMPLEMENTATION_STATUS = "REFERENCE_CATALOG_ONLY"
 
-    def status(self):
+    def load_catalog(self, filename: str = "catalog.json") -> dict[str, Any]:
+        path = Path(__file__).resolve().parent / filename
+        document = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(document.get("standards"), list):
+            raise ValueError("Standards catalog must contain a standards array")
+        return document
+
+    def status(self) -> dict[str, Any]:
+        catalog = self.load_catalog()
         return {
             "success": True,
             "ecosystem": self.ECOSYSTEM,
             "component": self.COMPONENT,
             "implementation_status": self.IMPLEMENTATION_STATUS,
+            "catalog_id": catalog.get("catalog_id"),
+            "catalog_status": catalog.get("status"),
+            "standard_count": len(catalog["standards"]),
             "production_ready": False,
             "persistence_enabled": False,
             "write_operations_enabled": False,
             "live_provider_integrations_verified": False,
         }
 
-    def load_catalog(self, filename="catalog.json"):
-        path = Path(__file__).resolve().parent / filename
-        if not path.is_file():
-            raise FileNotFoundError(path)
-        return json.loads(path.read_text(encoding="utf-8"))
 
-
-def get_manager():
+def get_manager() -> Manager:
     return Manager()

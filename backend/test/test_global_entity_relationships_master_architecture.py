@@ -63,6 +63,19 @@ class GlobalEntityRelationshipsMasterArchitectureTests(unittest.TestCase):
         self.assertGreaterEqual(len(catalog["records"]), 20)
         self.assertTrue(all(x["integration_status"] == "NOT_IMPLEMENTED" for x in catalog["records"]))
         self.assertTrue(all(x["live_validation_status"] == "NOT_RUN" for x in catalog["records"]))
+        standards = load(CORE / "standards/catalog.json")
+        self.assertEqual(standards["status"], "CURATED_REFERENCE_ONLY_NOT_EXHAUSTIVE")
+        self.assertEqual(len(standards["standards"]), 9)
+        source_ids = {item["id"] for item in load(CORE / "sources/official_authorities/catalog.json")["records"]}
+        self.assertTrue(all(item["source_id"] in source_ids for item in standards["standards"]))
+        standards_spec = importlib.util.spec_from_file_location(
+            "core_standards_manager", CORE / "standards/manager.py"
+        )
+        standards_module = importlib.util.module_from_spec(standards_spec)
+        standards_spec.loader.exec_module(standards_module)
+        standards_manager = standards_module.get_manager()
+        self.assertEqual(len(standards_manager.load_catalog()["standards"]), 9)
+        self.assertEqual(standards_manager.status()["standard_count"], 9)
 
     def test_api_provider_catalog_does_not_claim_live_integrations(self):
         catalog = load(API / "global_entity_relationships_official_api_inventory.json")

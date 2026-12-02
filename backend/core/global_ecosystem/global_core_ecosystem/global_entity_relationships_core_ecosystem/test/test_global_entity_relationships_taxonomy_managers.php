@@ -45,5 +45,11 @@ if (!$entityStatus['read_only'] || !$relationshipStatus['read_only']) {
 if ($entityStatus['production_ready'] || $relationshipStatus['production_ready']) {
     throw new RuntimeException('Taxonomy managers must not claim production readiness.');
 }
+require_once __DIR__ . '/../standards/manager.php';
+$standardsDocument = \\GlobalEntityRelationships\\Core\\Standards\\Manager::catalog();
+$standardsStatus = \\GlobalEntityRelationships\\Core\\Standards\\Manager::status();
+if (count($standardsDocument['standards'] ?? []) !== 9 || $standardsStatus['standard_count'] !== 9) {
+    throw new RuntimeException('CORE standards catalog must expose all nine curated reference standards.');
+}
 
 echo "CORE taxonomy managers: 279 entity classes, 177 predicates, reciprocal inverse integrity passed.\n";
