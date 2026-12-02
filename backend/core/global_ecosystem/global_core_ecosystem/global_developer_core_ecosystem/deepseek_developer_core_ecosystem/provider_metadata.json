@@ -1,0 +1,10 @@
+{
+  "provider_id": "deepseek",
+  "name": "DeepSeek",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "ai_developer_platform",
+  "documentation_url": "https://api-docs.deepseek.com/",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false
+}

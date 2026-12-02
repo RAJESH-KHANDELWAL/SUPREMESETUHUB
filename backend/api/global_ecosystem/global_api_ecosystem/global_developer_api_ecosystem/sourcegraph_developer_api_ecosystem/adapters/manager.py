@@ -1,0 +1,3 @@
+"""adapters metadata manager for Sourcegraph Developer API."""
+MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-SOURCEGRAPH-ADAPTERS-API","provider_id":"sourcegraph","module_id":"adapters","layer":"API","responsibility":"adapters integration contract metadata for Sourcegraph; provider-specific endpoints and schemas require verification.","implementation_status":"METADATA_ONLY","integration_status":"NOT_CONFIGURED","network_calls_enabled":false}
+def get_module_metadata(): return dict(MODULE)

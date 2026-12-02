@@ -1,0 +1,3 @@
+"""endpoints metadata manager for Kubernetes Developer API."""
+MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-KUBERNETES-ENDPOINTS-API","provider_id":"kubernetes","module_id":"endpoints","layer":"API","responsibility":"endpoints integration contract metadata for Kubernetes; provider-specific endpoints and schemas require verification.","implementation_status":"METADATA_ONLY","integration_status":"NOT_CONFIGURED","network_calls_enabled":false}
+def get_module_metadata(): return dict(MODULE)

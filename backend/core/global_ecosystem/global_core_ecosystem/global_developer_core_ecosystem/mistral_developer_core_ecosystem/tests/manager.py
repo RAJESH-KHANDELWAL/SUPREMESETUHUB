@@ -1,0 +1,3 @@
+"""tests metadata manager for Mistral AI Developer CORE."""
+MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-MISTRAL-TESTS-CORE","provider_id":"mistral","module_id":"tests","layer":"CORE","responsibility":"tests metadata, contracts and policy boundaries for Mistral AI.","implementation_status":"METADATA_AND_CONTRACT_SCAFFOLD","live_operations_enabled":false}
+def get_module_metadata(): return dict(MODULE)

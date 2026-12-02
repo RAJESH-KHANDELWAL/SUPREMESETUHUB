@@ -1,0 +1,3 @@
+"""capabilities metadata manager for Ansible Developer CORE."""
+MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-ANSIBLE-CAPABILITIES-CORE","provider_id":"ansible","module_id":"capabilities","layer":"CORE","responsibility":"capabilities metadata, contracts and policy boundaries for Ansible.","implementation_status":"METADATA_AND_CONTRACT_SCAFFOLD","live_operations_enabled":false}
+def get_module_metadata(): return dict(MODULE)

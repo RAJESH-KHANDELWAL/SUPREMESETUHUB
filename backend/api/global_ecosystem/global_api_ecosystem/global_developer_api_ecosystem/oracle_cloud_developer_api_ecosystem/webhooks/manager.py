@@ -1,0 +1,3 @@
+"""webhooks metadata manager for Oracle Cloud Infrastructure Developer API."""
+MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-ORACLE_CLOUD-WEBHOOKS-API","provider_id":"oracle_cloud","module_id":"webhooks","layer":"API","responsibility":"webhooks integration contract metadata for Oracle Cloud Infrastructure; provider-specific endpoints and schemas require verification.","implementation_status":"METADATA_ONLY","integration_status":"NOT_CONFIGURED","network_calls_enabled":false}
+def get_module_metadata(): return dict(MODULE)

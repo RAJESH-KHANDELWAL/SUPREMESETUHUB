@@ -1,0 +1,3 @@
+"""events metadata manager for New Relic Developer CORE."""
+MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-NEWRELIC-EVENTS-CORE","provider_id":"newrelic","module_id":"events","layer":"CORE","responsibility":"events metadata, contracts and policy boundaries for New Relic.","implementation_status":"METADATA_AND_CONTRACT_SCAFFOLD","live_operations_enabled":false}
+def get_module_metadata(): return dict(MODULE)

@@ -1,0 +1,3 @@
+"""schemas metadata manager for Apple Developer Developer CORE."""
+MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-APPLE-SCHEMAS-CORE","provider_id":"apple","module_id":"schemas","layer":"CORE","responsibility":"schemas metadata, contracts and policy boundaries for Apple Developer.","implementation_status":"METADATA_AND_CONTRACT_SCAFFOLD","live_operations_enabled":false}
+def get_module_metadata(): return dict(MODULE)

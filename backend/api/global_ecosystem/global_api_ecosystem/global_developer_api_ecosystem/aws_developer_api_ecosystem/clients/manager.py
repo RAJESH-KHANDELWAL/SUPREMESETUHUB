@@ -1,0 +1,3 @@
+"""clients metadata manager for AWS Developer Tools Developer API."""
+MODULE={"schema_version":"1.0.0","ecosystem_id":"GLOBAL-DEVELOPER-AWS-CLIENTS-API","provider_id":"aws","module_id":"clients","layer":"API","responsibility":"clients integration contract metadata for AWS Developer Tools; provider-specific endpoints and schemas require verification.","implementation_status":"METADATA_ONLY","integration_status":"NOT_CONFIGURED","network_calls_enabled":false}
+def get_module_metadata(): return dict(MODULE)
