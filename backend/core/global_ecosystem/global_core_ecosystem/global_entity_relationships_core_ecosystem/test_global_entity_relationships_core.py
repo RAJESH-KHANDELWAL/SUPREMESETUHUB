@@ -14,9 +14,9 @@ class GlobalEntityRelationshipsCoreTests(unittest.TestCase):
         self.assertTrue(root["name"].endswith(" CORE ECOSYSTEM"))
     def test_all_children_follow_global_subject_core_standard(self):
         children=list_categories()
-        self.assertEqual(len(children),36)
-        self.assertEqual(len({item["ecosystem_id"] for item in children}),36)
-        self.assertEqual(len({item["category"] for item in children}),36)
+        self.assertEqual(len(children),38)
+        self.assertEqual(len({item["ecosystem_id"] for item in children}),38)
+        self.assertEqual(len({item["category"] for item in children}),38)
         catalog_children=get_catalog()[1:]
         for item in catalog_children:
             self.assertTrue(item["name"].startswith("GLOBAL "))
@@ -26,7 +26,7 @@ class GlobalEntityRelationshipsCoreTests(unittest.TestCase):
             self.assertEqual(item["parent_id"],ROOT_ID)
     def test_manager_and_tree(self):
         manager=get_manager()
-        self.assertEqual(manager.status()["category_count"],36)
+        self.assertEqual(manager.status()["category_count"],38)
         self.assertTrue(manager.tree()["success"])
         self.assertEqual(manager.registry.count(),37)
         self.assertEqual(manager.health()["duplicate_ids"],0)
@@ -56,7 +56,7 @@ class GlobalEntityRelationshipsCoreTests(unittest.TestCase):
         module_id="GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
         entry=next((item for item in master["ecosystem_module_index"]["modules"] if item.get("ecosystem_id")==module_id),None)
         self.assertIsNotNone(entry)
-        self.assertEqual(entry["category_count"],36)
+        self.assertEqual(entry["category_count"],38)
         self.assertFalse(entry["live_connection_verified"])
         central=(backend_root/"core/global_ecosystem/global_core_ecosystem/manager.py").read_text(encoding="utf-8")
         self.assertIn(module_id,central)

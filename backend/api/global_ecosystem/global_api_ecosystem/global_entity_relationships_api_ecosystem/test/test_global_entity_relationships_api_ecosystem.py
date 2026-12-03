@@ -4,10 +4,10 @@ from ..category_loader import inspect_category_packages
 from .. import service
 
 
-def test_api_ecosystem_discovers_all_36_categories():
+def test_api_ecosystem_discovers_all_38_categories():
     result = inspect_category_packages()
     assert result["success"] is True
-    assert result["count"] == 36
+    assert result["count"] == 38
     assert not result["missing_files"]
 
 
