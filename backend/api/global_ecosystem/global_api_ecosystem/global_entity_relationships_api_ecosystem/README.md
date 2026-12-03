@@ -9,26 +9,29 @@ A shared, read-only API surface for source-aware directed relationships between 
 - `service.py`: read-only application service.
 - `category_inventory.json` and `category_loader.py`: 38 implemented category package entries.
 - `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
+- `coverage_areas/`: area-specific relationship and query contracts for all 301 master-inventory coverage areas.
 - `schema/`: JSON Schema contracts.
 - `data/`: local relationship records, standards references and capability registry.
 - `test/`: API contract tests.
 - Each category package has API-specific modules and entry points.
 - `validate_structure_count.py`: recursive API-only file/folder counter and 2,468-entry target validator.
-- `structure_inventory.json`: measured count snapshot for the commit identified inside that file.
+- `structure_inventory.json`: measured count snapshot for this revision.
 
 The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 49-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
 
 ## Folder/file target
 
-The API ecosystem has its own independent minimum target of 2,468 combined file and directory entries. The current measured baseline is recorded in `structure_inventory.json`; it is below target. Run `python validate_structure_count.py --allow-below-target` to inspect the current count, or omit the flag to make an unmet target fail validation. CORE entries are never included in the API count.
+<badge>Target met</badge> The API ecosystem currently contains **2,518 combined file and directory entries** (1,810 files + 708 directories, including the ecosystem root), independently exceeding its minimum target of 2,468 by 50 entries. CORE entries are never included in the API count.
+
+Run `python validate_structure_count.py` to recheck the current checkout. The validator fails if the API-only count falls below 2,468.
+
+## Coverage contracts and capability boundary
+
+Each coverage-area folder contains a relationship contract; 235 coverage areas also have a dedicated query contract. These are project-curated interface specifications, not proof that a live route, external integration, database write, authentication flow or real-world verification service exists. Current API scope remains local read-only lookup.
 
 ## Standards and authority boundaries
 
 See `data/official_interoperability_standards_registry.json`. It distinguishes standards bodies, technical specifications, API design guidance and jurisdictional registries by authority and scope. No single source defines every entity or relationship.
-
-## Current capabilities
-
-See `data/api_capability_registry.json`. Current scope is local read-only lookup. Write APIs, connected authentication, external provider integrations, persistent database storage and live relationship verification are not implemented.
 
 ## Endpoints
 

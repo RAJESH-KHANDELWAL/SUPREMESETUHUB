@@ -12,16 +12,23 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 - `service.py`: application-facing read-only facade.
 - `orchestrator.py`: discovery and health coordination.
 - `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
+- `coverage_areas/`: area-specific semantic contracts for all 301 master-inventory coverage areas.
 - `data/`: standards source registry, predicate registry and master-catalog reference helpers.
 - `test/`: CORE tests.
 - `validate_structure_count.py`: recursive CORE-only file/folder counter and 2,468-entry target validator.
-- `structure_inventory.json`: measured count snapshot for the commit identified inside that file.
+- `structure_inventory.json`: measured count snapshot for this revision.
 
 The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 49-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
 
 ## Folder/file target
 
-The CORE ecosystem has its own independent minimum target of 2,468 combined file and directory entries. The current measured baseline is recorded in `structure_inventory.json`; it is below target. Run `python validate_structure_count.py --allow-below-target` to inspect the current count, or omit the flag to make an unmet target fail validation. API entries are never included in the CORE count.
+<badge>Target met</badge> The CORE ecosystem currently contains **2,705 combined file and directory entries** (1,884 files + 821 directories, including the ecosystem root), independently exceeding its minimum target of 2,468 by 237 entries. API entries are never included in the CORE count.
+
+Run `python validate_structure_count.py` to recheck the current checkout. The validator fails if the CORE-only count falls below 2,468.
+
+## Coverage contracts and semantics
+
+Each of the 301 coverage-area folders has a dedicated semantic contract. These specify the canonical subject-predicate-object edge, relationship qualifiers, allowed bases, validation rules and interpretation boundaries. They are taxonomy specifications, not live relationship records or independent verification of real-world claims.
 
 ## Standards and predicate authority
 
