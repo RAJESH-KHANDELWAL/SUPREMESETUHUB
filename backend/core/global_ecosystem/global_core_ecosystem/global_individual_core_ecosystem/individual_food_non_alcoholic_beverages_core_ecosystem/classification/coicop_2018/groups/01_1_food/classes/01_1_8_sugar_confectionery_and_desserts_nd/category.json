@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "01.1.8",
+  "title": "Sugar, confectionery and desserts (ND)",
+  "level": "class",
+  "parent_code": "01.1",
+  "children": [
+    {
+      "code": "01.1.8.1",
+      "title": "Cane and beet sugar (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.8.2",
+      "title": "Other sugar and sugar substitutes (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.8.3",
+      "title": "Jams, fruit jellies, marmalades, fruit purée and pastes, honey (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.8.4",
+      "title": "Nut purée, nut butter and nut pastes (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.8.5",
+      "title": "Chocolate, cocoa, and cocoa-based food products (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.8.6",
+      "title": "Ice, ice cream and sorbet (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.8.9",
+      "title": "Other sugar confectionery and desserts n.e.c. (ND)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "CORE",
+  "status": "taxonomy_scaffold_only",
+  "contract": "Canonical classification and provider-neutral domain metadata; no live execution is implied."
+}
