@@ -1,12 +1,14 @@
 {
-  "ecosystem_id": "GLOBAL-EDUCATION-LEARNING-TRAINING-CORE-ECOSYSTEM",
-  "name": "Global Education Learning Training CORE Ecosystem",
-  "version": "1.0.0",
-  "layer": "GLOBAL_CORE",
-  "parent_id": "GLOBAL-CORE-ECOSYSTEM",
-  "business_consumer": "GLOBAL-BADA-BUSINESS-EDUCATION-LEARNING-TRAINING-CORE-ECOSYSTEM",
-  "master_catalog": "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json",
-  "master_catalog_access": "READ_ONLY",
-  "domain_count": 15,
-  "execution_enabled": false
+    "ecosystem_id": "GLOBAL-EDUCATION-LEARNING-TRAINING-CORE-ECOSYSTEM",
+    "name": "Global Education Learning Training CORE Ecosystem",
+    "version": "2.0.0",
+    "layer": "GLOBAL_CORE",
+    "parent_id": "GLOBAL-CORE-ECOSYSTEM",
+    "business_consumer": "GLOBAL-BADA-BUSINESS-EDUCATION-LEARNING-TRAINING-CORE-ECOSYSTEM",
+    "master_catalog": "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json",
+    "master_catalog_access": "READ_ONLY",
+    "domain_count": 50,
+    "subdomain_count": 300,
+    "execution_enabled": false,
+    "live_data_verified": false
 }
