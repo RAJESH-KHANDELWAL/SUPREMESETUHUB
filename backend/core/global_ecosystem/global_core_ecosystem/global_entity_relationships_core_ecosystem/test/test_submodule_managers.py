@@ -1,4 +1,4 @@
-"""Tests ensuring all 36 category subfolders contain and expose usable contracts."""
+"""Tests ensuring all 38 category subfolders contain and expose usable contracts."""
 from pathlib import Path
 import importlib.util
 import unittest
@@ -19,7 +19,7 @@ MODULE_DIRS = sorted(
 
 class SubmoduleContractTests(unittest.TestCase):
     def test_all_category_folders_have_manager_php_init_readme(self):
-        self.assertEqual(len(MODULE_DIRS), 36)
+        self.assertEqual(len(MODULE_DIRS), 38)
         for folder in MODULE_DIRS:
             with self.subTest(folder=folder.name):
                 for name in ("manager.py", "manager.php", "__init__.py", "README.md"):

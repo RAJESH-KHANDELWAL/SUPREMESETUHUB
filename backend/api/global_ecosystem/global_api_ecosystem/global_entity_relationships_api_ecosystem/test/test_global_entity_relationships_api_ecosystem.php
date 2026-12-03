@@ -10,8 +10,8 @@ foreach (['category_loader.py', 'service.py', 'category_inventory.json'] as $fil
     }
 }
 $inventory = json_decode((string) file_get_contents($root . '/category_inventory.json'), true);
-if (!is_array($inventory) || !isset($inventory['categories']) || count($inventory['categories']) !== 36) {
-    fwrite(STDERR, 'API category inventory must contain exactly 36 categories.' . PHP_EOL);
+if (!is_array($inventory) || !isset($inventory['categories']) || count($inventory['categories']) !== 38) {
+    fwrite(STDERR, 'API category inventory must contain exactly 38 categories.' . PHP_EOL);
     exit(1);
 }
 $required = ['manager.py', 'manager.php', '__init__.py', 'README.md', 'model', 'schema', 'service', 'event', 'test'];
@@ -30,4 +30,4 @@ foreach ($inventory['categories'] as $item) {
         }
     }
 }
-echo "API ecosystem PHP smoke test passed (36 categories and singular module folders)." . PHP_EOL;
+echo "API ecosystem PHP smoke test passed (38 categories and singular module folders)." . PHP_EOL;
