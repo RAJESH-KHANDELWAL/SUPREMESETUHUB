@@ -7,13 +7,13 @@ A shared, read-only API surface for source-aware directed relationships between 
 - `manager.py` / `manager.php`: root package entry points.
 - `routes.py`: HTTP route declarations.
 - `service.py`: read-only application service.
-- `category_inventory.json` and `category_loader.py`: 36 category package inventory and discovery.
+- `category_inventory.json` and `category_loader.py`: 38 category package inventory and discovery.
 - `schema/`: JSON Schema contracts (singular directory name).
 - `data/`: local relationship records, standards references and capability registry.
 - `test/`: API contract tests (singular directory name).
 - Each category package has `manager.py` and `manager.php`, plus its API-specific `auth/`, `endpoints/`, `event/`, `model/`, `schema/`, `service/` and `test/` packages.
 
-The 36 categories are a project-curated domain taxonomy, not an official global taxonomy and not 36 external provider integrations.
+The 38 categories are a project-curated domain taxonomy, not an official global taxonomy and not 36 external provider integrations.
 
 ## Standards and authority boundaries
 

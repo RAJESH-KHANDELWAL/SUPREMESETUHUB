@@ -4,7 +4,7 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 
 ## Package layout
 
-- `catalog.py`: root and 36 project-curated domain categories.
+- `catalog.py`: root and 38 project-curated domain categories.
 - `registry.py`: deterministic in-memory category registry.
 - `models.py`: typed metadata contract.
 - `policy.py`: relationship and evidence validation.
@@ -15,7 +15,7 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 - `test/`: CORE tests (singular directory name).
 - Each category package has `manager.py` and `manager.php`, plus category-specific `model/`, `schema/`, `service/`, `event/`, `lifecycle/`, `authentication/`, `capabilities/`, `security/`, `docs/` and `test/` packages.
 
-The 36 categories are project-curated coverage domains. They are not an official universal taxonomy. A separate gap-analysis is required before calling the taxonomy complete.
+The 38 categories are project-curated coverage domains. They are not an official universal taxonomy. A separate gap-analysis is required before calling the taxonomy complete.
 
 ## Standards and predicate authority
 
