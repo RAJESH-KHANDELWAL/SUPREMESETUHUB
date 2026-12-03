@@ -1,0 +1,11 @@
+{
+  "module": "webhooks",
+  "provider_id": "bluehost",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

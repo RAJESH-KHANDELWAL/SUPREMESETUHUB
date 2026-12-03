@@ -1,0 +1,11 @@
+{
+  "module": "capabilities",
+  "provider_id": "hostwinds",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "module": "docs",
+  "provider_id": "global_cloudflare_r2",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}
