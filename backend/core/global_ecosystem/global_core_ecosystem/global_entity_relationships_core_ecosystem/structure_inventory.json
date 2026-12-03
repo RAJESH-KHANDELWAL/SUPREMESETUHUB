@@ -1,19 +1,19 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "artifact_type": "ECOSYSTEM_STRUCTURE_COUNT_SNAPSHOT",
   "ecosystem": "CORE",
   "root": "backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem",
-  "count_method": "Recursive Git tree count; descendant regular files + descendant directories + ecosystem root. Every tracked directory is represented by at least one file.",
+  "count_method": "Run validate_structure_count.py against this ecosystem root. Count tracked regular files and directories recursively; include the ecosystem root in the directory count. Do not infer counts from this inventory.",
   "minimum_files": 2468,
   "minimum_directories_including_root": 2468,
   "target_entries": 4936,
-  "observed_at_commit": "39995b1be9c78e12214ccf074303c6a288d3d270",
-  "observed_files": 3531,
-  "observed_directories_including_root": 2468,
-  "observed_total_entries": 5999,
-  "remaining_files_to_minimum": 0,
-  "remaining_directories_to_minimum": 0,
-  "status": "TARGET_MET",
+  "observed_at_commit": null,
+  "observed_files": null,
+  "observed_directories_including_root": null,
+  "observed_total_entries": null,
+  "remaining_files_to_minimum": null,
+  "remaining_directories_to_minimum": null,
+  "status": "NOT_CURRENTLY_VERIFIED",
   "coverage_area_count": 301,
   "generated_api_relationship_contracts": 301,
   "generated_api_query_contracts": 235,
@@ -21,9 +21,10 @@
   "coverage_matrix": {
     "domain_count": 49,
     "facet_count": 35,
-    "scope_directory_count": 1597,
-    "scope_readme_file_count": 1597
+    "scope_directory_count": null,
+    "scope_readme_file_count": null
   },
   "validator": "validate_structure_count.py",
-  "note": "CORE is counted independently. The 2,468 minimum applies separately to files and directories. Coverage-matrix README files are documented scaffolds, not completed CORE implementations."
+  "verification_command": "python validate_structure_count.py",
+  "note": "The previous TARGET_MET snapshot was recorded against an older commit and is not accepted as evidence for current main. Current recursive counts have not yet been verified. CORE target is independently 2,468 files AND 2,468 directories, including the ecosystem root."
 }
