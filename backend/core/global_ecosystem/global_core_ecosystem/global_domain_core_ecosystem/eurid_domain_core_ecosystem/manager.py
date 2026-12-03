@@ -1,6 +1,0 @@
-"""Offline CORE facade: EURid."""
-PROVIDER_ID="eurid"
-PROVIDER_NAME="EURid"
-CATEGORY="registry_operator"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

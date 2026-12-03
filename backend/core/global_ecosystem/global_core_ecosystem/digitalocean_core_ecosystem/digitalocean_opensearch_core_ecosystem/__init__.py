@@ -1,1 +1,0 @@
-"""OpenSearch DigitalOcean CORE package."""

@@ -1,6 +1,0 @@
-"""Offline CORE facade: IANA."""
-PROVIDER_ID="iana"
-PROVIDER_NAME="IANA"
-CATEGORY="namespace_governance"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

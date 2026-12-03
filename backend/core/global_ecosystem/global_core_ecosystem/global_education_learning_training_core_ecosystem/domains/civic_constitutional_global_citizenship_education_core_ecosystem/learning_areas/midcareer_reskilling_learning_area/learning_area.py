@@ -1,7 +1,0 @@
-"""Provider-neutral CORE learning-area model ELT-0371."""
-LEARNING_AREA = {
- "id": "ELT-0371", "domain_key": "civic_constitutional_global_citizenship_education", "slug": "midcareer_reskilling_learning_area",
- "title": "Mid-career reskilling and upskilling", "lifecycle_context": "midcareer_reskilling",
- "principles": ["learner-centered progression","age- and context-appropriate design","accessibility and inclusion","evidence-informed practice","safeguarding and ethical responsibility","lifelong transfer and renewal"],
- "entities": ["learner_context","learning_outcome","competency","prerequisite","learning_activity","resource","assessment_evidence","feedback","progression","recognition_reference"],
-}

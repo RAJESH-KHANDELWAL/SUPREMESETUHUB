@@ -1,3 +1,0 @@
-<?php
-/** schemas metadata for JFrog Developer CORE. */
-function get_jfrog_developer_core_schemas_metadata(): array { return ['schema_version' => '1.0.0', 'ecosystem_id' => 'GLOBAL-DEVELOPER-JFROG-SCHEMAS-CORE', 'provider_id' => 'jfrog', 'module_id' => 'schemas', 'layer' => 'CORE', 'responsibility' => 'schemas metadata, contracts and policy boundaries for JFrog.', 'implementation_status' => 'METADATA_AND_CONTRACT_SCAFFOLD', 'live_operations_enabled' => false]; }
