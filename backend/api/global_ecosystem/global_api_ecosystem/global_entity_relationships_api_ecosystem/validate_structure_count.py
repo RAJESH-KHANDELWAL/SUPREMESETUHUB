@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Count files and directories in this ecosystem independently."""
+"""Validate API ecosystem file and directory minimums independently."""
 from __future__ import annotations
-import argparse, json
+import argparse
+import json
 from pathlib import Path
 
-TARGET_ENTRIES = 2468
+TARGET_FILES = 2468
+TARGET_DIRECTORIES = 2468
 
 def count_entries(root: Path) -> dict[str, int]:
     if not root.is_dir():
@@ -18,9 +20,13 @@ def count_entries(root: Path) -> dict[str, int]:
             directories += 1
         elif path.is_file():
             files += 1
-    return {"files": files, "directories": directories,
-            "total_entries": files + directories,
-            "remaining_to_target": max(0, TARGET_ENTRIES - files - directories)}
+    return {
+        "files": files,
+        "directories": directories,
+        "total_entries": files + directories,
+        "remaining_files_to_minimum": max(0, TARGET_FILES - files),
+        "remaining_directories_to_minimum": max(0, TARGET_DIRECTORIES - directories),
+    }
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate API ecosystem structure.")
@@ -28,9 +34,18 @@ def main() -> int:
     parser.add_argument("--allow-below-target", action="store_true")
     args = parser.parse_args()
     result = count_entries(args.root.resolve())
-    result.update({"ecosystem": "API", "target_entries": TARGET_ENTRIES})
+    result.update({
+        "ecosystem": "API",
+        "minimum_files": TARGET_FILES,
+        "minimum_directories_including_root": TARGET_DIRECTORIES,
+        "minimum_total_entries": TARGET_FILES + TARGET_DIRECTORIES,
+    })
     print(json.dumps(result, indent=2))
-    return 0 if result["total_entries"] >= TARGET_ENTRIES or args.allow_below_target else 1
+    passed = (
+        result["files"] >= TARGET_FILES
+        and result["directories"] >= TARGET_DIRECTORIES
+    )
+    return 0 if passed or args.allow_below_target else 1
 
 if __name__ == "__main__":
     raise SystemExit(main())
