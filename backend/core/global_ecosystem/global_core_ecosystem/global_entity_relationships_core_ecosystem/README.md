@@ -23,7 +23,7 @@ The 38 package entries are an implementation inventory, not the limit of the rel
 
 ## Folder/file target
 
-<badge>Target met</badge>
+**Target met.**
 
 At commit `5177cc9e91e35d458bcf1729e3489a49dedcf1f1`, the untruncated recursive GitHub tree audit counted:
 
