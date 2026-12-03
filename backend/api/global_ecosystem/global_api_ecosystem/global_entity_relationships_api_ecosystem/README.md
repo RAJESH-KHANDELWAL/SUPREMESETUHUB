@@ -8,7 +8,7 @@ A shared, read-only API surface for source-aware directed relationships between 
 - `routes.py`: HTTP route declarations.
 - `service.py`: read-only application service.
 - `category_inventory.json` and `category_loader.py`: 38 implemented category package entries.
-- `official_global_inventory/global_relationships_master_inventory.json`: expanded project-curated master inventory covering 48 relationship domains and cross-cutting classification requirements.
+- `official_global_inventory/global_relationships_master_inventory.json`: expanded project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
 - `schema/`: JSON Schema contracts.
 - `data/`: local relationship records, standards references and capability registry.
 - `test/`: API contract tests.
