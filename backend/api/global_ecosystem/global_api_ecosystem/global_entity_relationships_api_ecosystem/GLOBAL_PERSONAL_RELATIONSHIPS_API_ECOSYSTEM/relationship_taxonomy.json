@@ -681,5 +681,9 @@
   ],
   "expansion_policy": "Add new concepts by stable identifiers and reviewed taxonomy change; do not inflate counts with duplicate folders, synonyms or placeholder files.",
   "ecosystem_id": "GLOBAL-PERSONAL-RELATIONSHIPS",
-  "perspective": "Relationships as experienced, maintained and changed in a person's private, family, friendship, romantic, social and support life."
+  "perspective": "Relationships as experienced, maintained and changed in a person's private, family, friendship, romantic, social and support life.",
+  "master_inventory_ref": "../../official_global_inventory/global_relationships_master_inventory.json",
+  "master_inventory_version": "1.0.0",
+  "master_inventory_domain_count": 48,
+  "taxonomy_scope": "LIFECYCLE_AND_CROSS_DOMAIN_RELATIONSHIPS"
 }
