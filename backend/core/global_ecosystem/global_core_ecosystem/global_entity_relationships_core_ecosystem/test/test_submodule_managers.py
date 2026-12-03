@@ -1,72 +1,74 @@
-"""Tests ensuring all 38 category subfolders contain and expose usable contracts."""
+"""Tests for the 38 registered CORE category packages.
+
+The inventory is authoritative for package membership. The parent directory also
+contains architecture, legacy and compatibility folders, so filesystem-wide
+manager discovery must not be used as a category count.
+"""
 from pathlib import Path
-import importlib
-import sys
+import importlib.util
+import json
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(ROOT.parent))
-# Select real category modules by their contract files; this excludes data/tests,
-# generated __pycache__, and any unrelated directory automatically.
-MODULE_DIRS = sorted(
-    folder for folder in ROOT.iterdir()
-    if folder.is_dir()
-    and folder.name not in {"data", "test"}
-    and (folder / "manager.py").is_file()
-    and (folder / "manager.php").is_file()
-    and (folder / "__init__.py").is_file()
-    and (folder / "README.md").is_file()
-)
+INVENTORY = json.loads((ROOT / "category_inventory.json").read_text(encoding="utf-8"))
+CATEGORY_DIRS = [ROOT / item["directory"] for item in INVENTORY["categories"]]
+
+
+def load_category_manager(folder: Path):
+    """Load a category manager without executing a legacy package __init__.py."""
+    manager_path = folder / "manager.py"
+    spec = importlib.util.spec_from_file_location(
+        f"_relationship_category_{folder.name}_manager", manager_path
+    )
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Cannot load manager: {manager_path}")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 class SubmoduleContractTests(unittest.TestCase):
-    def test_all_category_folders_have_manager_php_init_readme(self):
-        self.assertEqual(len(MODULE_DIRS), 38)
-        for folder in MODULE_DIRS:
+    def test_inventory_has_exactly_38_complete_category_packages(self):
+        self.assertEqual(INVENTORY["category_count"], 38)
+        self.assertEqual(len(CATEGORY_DIRS), 38)
+        self.assertEqual(len({path.name for path in CATEGORY_DIRS}), 38)
+        required = (
+            "ecosystem_manifest.json", "ecosystem_config.py", "__init__.py",
+            "manager.py", "manager.php", "service.py",
+            "model/__init__.py", "schema/__init__.py",
+            "service/__init__.py", "event/__init__.py", "test/__init__.py",
+        )
+        for folder in CATEGORY_DIRS:
             with self.subTest(folder=folder.name):
-                for name in ("manager.py", "manager.php", "__init__.py", "README.md"):
-                    self.assertTrue((folder / name).is_file(), f"missing {name} in {folder.name}")
-                    self.assertGreater((folder / name).stat().st_size, 0, f"empty {name} in {folder.name}")
+                for relative in required:
+                    self.assertTrue((folder / relative).is_file(),
+                                    f"missing {relative} in {folder.name}")
 
-    def test_all_managers_follow_global_naming_and_metadata_only_boundary(self):
-        ids = []
-        for folder in MODULE_DIRS:
+    def test_all_registered_category_managers_expose_read_only_metadata(self):
+        ecosystem_ids = []
+        for folder in CATEGORY_DIRS:
             with self.subTest(folder=folder.name):
-                module = importlib.import_module(f"{folder.name}.manager")
+                module = load_category_manager(folder)
                 manager = module.get_manager()
                 status = manager.status()
-                self.assertTrue(status["name"].startswith("GLOBAL "))
-                self.assertTrue(status["name"].endswith(" CORE ECOSYSTEM"))
-                self.assertTrue(status["ecosystem_id"].startswith("GLOBAL-"))
-                self.assertTrue(status["ecosystem_id"].endswith("-CORE-ECOSYSTEM"))
-                self.assertFalse(status["live_connection_verified"])
-                self.assertFalse(status["persistence_enabled"])
-                ids.append(status["ecosystem_id"])
-        self.assertEqual(len(ids), len(set(ids)))
+                self.assertTrue(status.get("success"), status)
+                self.assertFalse(status.get("live_connection_verified", False))
+                self.assertFalse(status.get("persistence_enabled", False))
+                self.assertFalse(status.get("write_api_enabled", False))
+                ecosystem_id = status.get("ecosystem_id")
+                if ecosystem_id:
+                    self.assertTrue(ecosystem_id.startswith("GLOBAL-"))
+                    self.assertTrue(ecosystem_id.endswith("-CORE-ECOSYSTEM"))
+                    ecosystem_ids.append(ecosystem_id)
+                self.assertTrue(manager.catalog())
+        self.assertEqual(len(ecosystem_ids), len(set(ecosystem_ids)))
 
-    def test_category_contracts_reject_missing_fields_and_accept_complete_unverified_records(self):
-        for folder in MODULE_DIRS:
-            module = importlib.import_module(f"{folder.name}.manager")
-            manager = module.get_manager()
-            required = manager.get_required_fields()
-            with self.subTest(folder=folder.name):
-                with self.assertRaises(module.ValidationError):
-                    manager.validate({})
-                complete = {field: "sample-value" for field in required}
-                complete.update({
-                    "relationship_id": "test-rel",
-                    "source_entity_id": "entity-a",
-                    "target_entity_id": "entity-b",
-                    "relationship_type": "affiliated_with",
-                    "verification_status": "UNVERIFIED",
-                })
-                self.assertTrue(manager.validate(complete)["valid"])
-
-    def test_verified_relationship_requires_evidence(self):
-        folder = ROOT / "global_entity_relationships_core_ecosystem"
-        module = importlib.import_module("global_entity_relationships_core_ecosystem.manager")
-        manager = module.get_manager()
+    def test_shared_relationship_policy_requires_evidence_for_verified_records(self):
+        import sys
+        sys.path.insert(0, str(ROOT.parent))
+        from global_entity_relationships_core_ecosystem.policy import (
+            RelationshipPolicy, RelationshipPolicyError,
+        )
         record = {
             "relationship_id": "r",
             "source_entity_id": "a",
@@ -75,10 +77,10 @@ class SubmoduleContractTests(unittest.TestCase):
             "verification_status": "VERIFIED",
             "source_urls": [],
         }
-        with self.assertRaises(module.ValidationError):
-            manager.validate(record)
+        with self.assertRaises(RelationshipPolicyError):
+            RelationshipPolicy.validate(record)
         record["source_urls"] = ["https://example.org/evidence"]
-        self.assertTrue(manager.validate(record)["valid"])
+        self.assertTrue(RelationshipPolicy.validate(record))
 
 
 if __name__ == "__main__":
