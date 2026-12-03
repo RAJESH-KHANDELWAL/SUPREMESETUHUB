@@ -1,9 +1,11 @@
 """Tests ensuring all 38 category subfolders contain and expose usable contracts."""
 from pathlib import Path
-import importlib.util
+import importlib
+import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT.parent))
 # Select real category modules by their contract files; this excludes data/tests,
 # generated __pycache__, and any unrelated directory automatically.
 MODULE_DIRS = sorted(
@@ -30,9 +32,7 @@ class SubmoduleContractTests(unittest.TestCase):
         ids = []
         for folder in MODULE_DIRS:
             with self.subTest(folder=folder.name):
-                spec = importlib.util.spec_from_file_location(f"manager_{folder.name}", folder / "manager.py")
-                module = importlib.util.module_from_spec(spec)
-                spec.loader.exec_module(module)
+                module = importlib.import_module(f"{folder.name}.manager")
                 manager = module.get_manager()
                 status = manager.status()
                 self.assertTrue(status["name"].startswith("GLOBAL "))
@@ -46,9 +46,7 @@ class SubmoduleContractTests(unittest.TestCase):
 
     def test_category_contracts_reject_missing_fields_and_accept_complete_unverified_records(self):
         for folder in MODULE_DIRS:
-            spec = importlib.util.spec_from_file_location(f"contract_{folder.name}", folder / "manager.py")
-            module = importlib.util.module_from_spec(spec)
-            spec.loader.exec_module(module)
+            module = importlib.import_module(f"{folder.name}.manager")
             manager = module.get_manager()
             required = manager.get_required_fields()
             with self.subTest(folder=folder.name):
@@ -66,9 +64,7 @@ class SubmoduleContractTests(unittest.TestCase):
 
     def test_verified_relationship_requires_evidence(self):
         folder = ROOT / "global_entity_relationships_core_ecosystem"
-        spec = importlib.util.spec_from_file_location("verification_manager", folder / "manager.py")
-        module = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(module)
+        module = importlib.import_module("global_entity_relationships_core_ecosystem.manager")
         manager = module.get_manager()
         record = {
             "relationship_id": "r",
