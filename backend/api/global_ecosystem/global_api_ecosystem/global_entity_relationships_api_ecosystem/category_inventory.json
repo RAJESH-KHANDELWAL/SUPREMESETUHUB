@@ -221,16 +221,19 @@
       "core_directory": "trust_safety_moderation_relationships_core_ecosystem"
     },
     {
-      "directory": "personal_relationships_ecosystem",
-      "manifest": "personal_relationships_ecosystem/ecosystem_manifest.json",
-      "manager": "personal_relationships_ecosystem/manager.py",
-      "core_directory": "personal_relationships_core_ecosystem"
+      "directory": "GLOBAL_PERSONAL_RELATIONSHIPS_API_ECOSYSTEM",
+      "manifest": "GLOBAL_PERSONAL_RELATIONSHIPS_API_ECOSYSTEM/ecosystem_manifest.json",
+      "manager": "GLOBAL_PERSONAL_RELATIONSHIPS_API_ECOSYSTEM/manager.py",
+      "core_directory": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM"
     },
     {
-      "directory": "individual_relationships_ecosystem",
-      "manifest": "individual_relationships_ecosystem/ecosystem_manifest.json",
-      "manager": "individual_relationships_ecosystem/manager.py",
-      "core_directory": "individual_relationships_core_ecosystem"
+      "directory": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_API_ECOSYSTEM",
+      "manifest": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_API_ECOSYSTEM/ecosystem_manifest.json",
+      "manager": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_API_ECOSYSTEM/manager.py",
+      "core_directory": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM"
     }
-  ]
+  ],
+  "master_inventory_file": "official_global_inventory/global_relationships_master_inventory.json",
+  "master_inventory_domain_count": 49,
+  "inventory_note": "category_count counts implemented package entries only; master_inventory_domain_count counts conceptual relationship domains and is not a folder/file count."
 }

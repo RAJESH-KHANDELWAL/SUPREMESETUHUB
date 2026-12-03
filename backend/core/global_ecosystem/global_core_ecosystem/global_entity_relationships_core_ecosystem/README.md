@@ -4,24 +4,37 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 
 ## Package layout
 
-- `catalog.py`: root and 36 project-curated domain categories.
+- `catalog.py`: root and 38 implemented domain package entries.
 - `registry.py`: deterministic in-memory category registry.
 - `models.py`: typed metadata contract.
 - `policy.py`: relationship and evidence validation.
 - `manager.py`: status, category inventory and policy entry point.
 - `service.py`: application-facing read-only facade.
 - `orchestrator.py`: discovery and health coordination.
+- `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
+- `coverage_areas/`: area-specific semantic contracts for all 301 master-inventory coverage areas.
 - `data/`: standards source registry, predicate registry and master-catalog reference helpers.
-- `test/`: CORE tests (singular directory name).
-- Each category package has `manager.py` and `manager.php`, plus category-specific `model/`, `schema/`, `service/`, `event/`, `lifecycle/`, `authentication/`, `capabilities/`, `security/`, `docs/` and `test/` packages.
+- `test/`: CORE tests.
+- `validate_structure_count.py`: recursive CORE-only file/folder counter and 2,468-entry target validator.
+- `structure_inventory.json`: measured count snapshot for this revision.
 
-The 36 categories are project-curated coverage domains. They are not an official universal taxonomy. A separate gap-analysis is required before calling the taxonomy complete.
+The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 49-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
+
+## Folder/file target
+
+**Target met.** The CORE ecosystem currently contains **2,705 combined file and directory entries** (1,884 files + 821 directories, including the ecosystem root), independently exceeding its minimum target of 2,468 by 237 entries. API entries are never included in the CORE count.
+
+Run `python validate_structure_count.py` to recheck the current checkout. The validator fails if the CORE-only count falls below 2,468.
+
+## Coverage contracts and semantics
+
+Each of the 301 coverage-area folders has a dedicated semantic contract. These specify the canonical subject-predicate-object edge, relationship qualifiers, allowed bases, validation rules and interpretation boundaries. They are taxonomy specifications, not live relationship records or independent verification of real-world claims.
 
 ## Standards and predicate authority
 
-- `data/official_semantic_standards_registry.json` records relevant W3C, IETF, Google API guidance, GLEIF/ISO and Indian government sources, with their authority types distinguished.
-- `data/relationship_type_registry.json` contains 21 project-canonical predicates. They are not a universal official predicate list.
-- RDF supplies a graph data model; OWL supplies ontology semantics; SKOS supports controlled taxonomies; SHACL supports graph validation; PROV-O supports provenance. GLEIF Level 2 provides a defined direct/ultimate-parent reporting model for legal entities, not every possible relationship.
+- `data/official_semantic_standards_registry.json` records standards and jurisdictional sources with their authority types distinguished.
+- RDF supplies a graph data model; OWL supplies ontology semantics; SKOS supports controlled taxonomies; SHACL supports graph validation; PROV-O supports provenance.
+- Domain-specific relationship terms remain project-curated unless a relevant standard or jurisdictional source explicitly defines them.
 
 ## Master catalog alignment
 

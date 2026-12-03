@@ -1,0 +1,689 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "LIFE_CYCLE_AND_RELATIONSHIP_TAXONOMY",
+  "taxonomy_status": "PROJECT_MASTER_TAXONOMY_DRAFT",
+  "authority_notice": "This is a project-curated taxonomy, not a claim that one official universal list exists. Labels and legal meanings vary by jurisdiction and culture.",
+  "coverage": "Birth to end-of-life; family, education, friendship, social, professional, business, romantic, marital, caregiving, civic, digital, legal and financial relationships.",
+  "lifecycle_stages": [
+    {
+      "sequence": 1,
+      "id": "prenatal_and_birth",
+      "label_hi": "गर्भावस्था और जन्म",
+      "relationship_roles": [
+        "prenatal_child",
+        "newborn",
+        "birth_parent",
+        "birth_mother",
+        "birth_father",
+        "biological_parent",
+        "donor_conception_link",
+        "surrogate_gestation_link",
+        "birth_attendant",
+        "guardian"
+      ]
+    },
+    {
+      "sequence": 2,
+      "id": "infancy",
+      "label_hi": "शिशु अवस्था",
+      "relationship_roles": [
+        "infant",
+        "baby",
+        "mother",
+        "father",
+        "parent",
+        "sibling",
+        "grandparent",
+        "caregiver",
+        "foster_parent",
+        "adoptive_parent"
+      ]
+    },
+    {
+      "sequence": 3,
+      "id": "early_childhood",
+      "label_hi": "प्रारंभिक बचपन",
+      "relationship_roles": [
+        "child",
+        "son",
+        "daughter",
+        "brother",
+        "sister",
+        "cousin",
+        "playmate",
+        "neighbour",
+        "caregiver",
+        "guardian"
+      ]
+    },
+    {
+      "sequence": 4,
+      "id": "primary_school",
+      "label_hi": "प्राथमिक स्कूल",
+      "relationship_roles": [
+        "student",
+        "classmate",
+        "friend",
+        "best_friend",
+        "teacher",
+        "class_teacher",
+        "principal",
+        "school_counsellor",
+        "coach",
+        "school_staff"
+      ]
+    },
+    {
+      "sequence": 5,
+      "id": "middle_school",
+      "label_hi": "मिडिल स्कूल",
+      "relationship_roles": [
+        "student",
+        "peer",
+        "classmate",
+        "senior_student",
+        "junior_student",
+        "subject_teacher",
+        "mentor",
+        "friend",
+        "teammate"
+      ]
+    },
+    {
+      "sequence": 6,
+      "id": "secondary_school",
+      "label_hi": "माध्यमिक शिक्षा",
+      "relationship_roles": [
+        "student",
+        "classmate",
+        "best_friend",
+        "teacher",
+        "tutor",
+        "principal",
+        "counsellor",
+        "coach",
+        "study_partner"
+      ]
+    },
+    {
+      "sequence": 7,
+      "id": "vocational_and_training",
+      "label_hi": "कौशल और प्रशिक्षण",
+      "relationship_roles": [
+        "trainee",
+        "apprentice",
+        "instructor",
+        "trainer",
+        "mentor",
+        "batchmate",
+        "assessor",
+        "placement_officer"
+      ]
+    },
+    {
+      "sequence": 8,
+      "id": "college_and_university",
+      "label_hi": "कॉलेज और विश्वविद्यालय",
+      "relationship_roles": [
+        "undergraduate",
+        "postgraduate",
+        "classmate",
+        "batchmate",
+        "professor",
+        "lecturer",
+        "dean",
+        "hod",
+        "research_supervisor",
+        "roommate",
+        "senior",
+        "junior",
+        "alumni"
+      ]
+    },
+    {
+      "sequence": 9,
+      "id": "youth_and_early_adulthood",
+      "label_hi": "युवा और शुरुआती वयस्क जीवन",
+      "relationship_roles": [
+        "friend",
+        "close_friend",
+        "best_friend",
+        "peer",
+        "roommate",
+        "flatmate",
+        "neighbour",
+        "partner",
+        "mentor",
+        "community_member"
+      ]
+    },
+    {
+      "sequence": 10,
+      "id": "employment_and_workplace",
+      "label_hi": "नौकरी और कार्यस्थल",
+      "relationship_roles": [
+        "job_seeker",
+        "applicant",
+        "recruiter",
+        "interviewer",
+        "employee",
+        "employer",
+        "manager",
+        "supervisor",
+        "team_lead",
+        "colleague",
+        "coworker",
+        "direct_report",
+        "mentor",
+        "client",
+        "customer"
+      ]
+    },
+    {
+      "sequence": 11,
+      "id": "entrepreneurship_and_business",
+      "label_hi": "उद्यमिता और व्यवसाय",
+      "relationship_roles": [
+        "founder",
+        "cofounder",
+        "owner",
+        "ceo",
+        "director",
+        "shareholder",
+        "investor",
+        "business_partner",
+        "advisor",
+        "consultant",
+        "supplier",
+        "vendor",
+        "distributor",
+        "franchisee",
+        "licensee",
+        "customer"
+      ]
+    },
+    {
+      "sequence": 12,
+      "id": "friendship_and_social_networks",
+      "label_hi": "दोस्ती और सामाजिक नेटवर्क",
+      "relationship_roles": [
+        "acquaintance",
+        "friend",
+        "close_friend",
+        "best_friend",
+        "childhood_friend",
+        "school_friend",
+        "college_friend",
+        "work_friend",
+        "online_friend",
+        "mutual_friend",
+        "confidant",
+        "companion",
+        "neighbour"
+      ]
+    },
+    {
+      "sequence": 13,
+      "id": "community_and_civic_life",
+      "label_hi": "समुदाय और नागरिक जीवन",
+      "relationship_roles": [
+        "community_member",
+        "neighbour",
+        "volunteer",
+        "organizer",
+        "association_member",
+        "elected_representative",
+        "civic_official",
+        "faith_community_member",
+        "club_member"
+      ]
+    },
+    {
+      "sequence": 14,
+      "id": "dating_and_romantic_life",
+      "label_hi": "डेटिंग और रोमांटिक जीवन",
+      "relationship_roles": [
+        "date",
+        "dating_partner",
+        "boyfriend",
+        "girlfriend",
+        "romantic_partner",
+        "life_partner",
+        "ex_partner",
+        "fiancé",
+        "fiancée"
+      ]
+    },
+    {
+      "sequence": 15,
+      "id": "marriage_and_in_laws",
+      "label_hi": "विवाह और ससुराल",
+      "relationship_roles": [
+        "spouse",
+        "husband",
+        "wife",
+        "civil_partner",
+        "parent_in_law",
+        "father_in_law",
+        "mother_in_law",
+        "sibling_in_law",
+        "brother_in_law",
+        "sister_in_law",
+        "son_in_law",
+        "daughter_in_law"
+      ]
+    },
+    {
+      "sequence": 16,
+      "id": "parenthood_and_family_growth",
+      "label_hi": "माता-पिता बनना और परिवार विस्तार",
+      "relationship_roles": [
+        "parent",
+        "mother",
+        "father",
+        "co_parent",
+        "son",
+        "daughter",
+        "child",
+        "step_parent",
+        "step_child",
+        "adoptive_parent",
+        "foster_parent",
+        "guardian",
+        "grandparent"
+      ]
+    },
+    {
+      "sequence": 17,
+      "id": "midlife_and_caregiving",
+      "label_hi": "मध्य आयु और देखभाल",
+      "relationship_roles": [
+        "caregiver",
+        "care_recipient",
+        "dependent",
+        "adult_child",
+        "ageing_parent",
+        "family_carer",
+        "healthcare_proxy",
+        "support_person"
+      ]
+    },
+    {
+      "sequence": 18,
+      "id": "later_life_and_retirement",
+      "label_hi": "बुढ़ापा और सेवानिवृत्ति",
+      "relationship_roles": [
+        "senior",
+        "retiree",
+        "grandparent",
+        "great_grandparent",
+        "companion",
+        "caregiver",
+        "care_worker",
+        "resident",
+        "volunteer",
+        "mentor"
+      ]
+    },
+    {
+      "sequence": 19,
+      "id": "end_of_life_and_estate",
+      "label_hi": "जीवन का अंतिम चरण और संपदा",
+      "relationship_roles": [
+        "patient",
+        "palliative_care_provider",
+        "healthcare_proxy",
+        "legal_representative",
+        "executor",
+        "nominee",
+        "beneficiary",
+        "heir",
+        "successor",
+        "next_of_kin"
+      ]
+    },
+    {
+      "sequence": 20,
+      "id": "bereavement_and_remembrance",
+      "label_hi": "शोक और स्मरण",
+      "relationship_roles": [
+        "bereaved_person",
+        "surviving_spouse",
+        "family_member",
+        "next_of_kin",
+        "memorial_organizer",
+        "executor",
+        "beneficiary"
+      ]
+    }
+  ],
+  "relationship_families": {
+    "parent_child": [
+      "parent",
+      "mother",
+      "father",
+      "birth_parent",
+      "biological_parent",
+      "adoptive_parent",
+      "foster_parent",
+      "step_parent",
+      "legal_guardian",
+      "son",
+      "daughter",
+      "child",
+      "step_child",
+      "adopted_child",
+      "foster_child"
+    ],
+    "siblings": [
+      "sibling",
+      "brother",
+      "sister",
+      "full_sibling",
+      "half_sibling",
+      "step_sibling",
+      "adoptive_sibling",
+      "older_sibling",
+      "younger_sibling"
+    ],
+    "grandparental": [
+      "grandparent",
+      "grandfather",
+      "grandmother",
+      "paternal_grandfather",
+      "paternal_grandmother",
+      "maternal_grandfather",
+      "maternal_grandmother",
+      "great_grandparent",
+      "grandchild",
+      "grandson",
+      "granddaughter",
+      "great_grandchild"
+    ],
+    "paternal_extended_kin": [
+      "paternal_uncle",
+      "tau",
+      "chacha",
+      "paternal_aunt",
+      "bua",
+      "paternal_uncle_spouse",
+      "tai",
+      "chachi",
+      "fufa",
+      "paternal_cousin"
+    ],
+    "maternal_extended_kin": [
+      "maternal_uncle",
+      "mama",
+      "maternal_aunt",
+      "mausi",
+      "mami",
+      "mausa",
+      "maternal_cousin"
+    ],
+    "other_kinship": [
+      "aunt",
+      "uncle",
+      "niece",
+      "nephew",
+      "cousin",
+      "first_cousin",
+      "second_cousin",
+      "in_law",
+      "relative",
+      "kin"
+    ],
+    "marital": [
+      "spouse",
+      "husband",
+      "wife",
+      "fiance",
+      "fiancee",
+      "domestic_partner",
+      "civil_partner",
+      "ex_spouse",
+      "co_parent"
+    ],
+    "friendship": [
+      "friend",
+      "best_friend",
+      "close_friend",
+      "childhood_friend",
+      "school_friend",
+      "college_friend",
+      "work_friend",
+      "online_friend",
+      "acquaintance",
+      "confidant",
+      "companion"
+    ],
+    "education": [
+      "student",
+      "teacher",
+      "sir",
+      "madam",
+      "professor",
+      "lecturer",
+      "tutor",
+      "mentor",
+      "classmate",
+      "batchmate",
+      "principal",
+      "headmaster",
+      "headmistress",
+      "dean",
+      "hod",
+      "coach",
+      "school_counsellor"
+    ],
+    "workplace": [
+      "job_applicant",
+      "recruiter",
+      "interviewer",
+      "employee",
+      "employer",
+      "boss",
+      "manager",
+      "supervisor",
+      "team_lead",
+      "colleague",
+      "coworker",
+      "subordinate",
+      "direct_report",
+      "mentor",
+      "client",
+      "customer"
+    ],
+    "business": [
+      "founder",
+      "cofounder",
+      "owner",
+      "ceo",
+      "director",
+      "partner",
+      "shareholder",
+      "investor",
+      "advisor",
+      "consultant",
+      "supplier",
+      "vendor",
+      "distributor",
+      "franchisee",
+      "licensee",
+      "service_provider",
+      "customer"
+    ],
+    "care_and_support": [
+      "caregiver",
+      "care_recipient",
+      "guardian",
+      "ward",
+      "dependent",
+      "healthcare_provider",
+      "patient",
+      "counsellor",
+      "therapist",
+      "social_worker",
+      "support_person"
+    ],
+    "community": [
+      "neighbour",
+      "community_member",
+      "club_member",
+      "association_member",
+      "teammate",
+      "volunteer",
+      "organizer",
+      "fellow_member"
+    ],
+    "digital": [
+      "online_friend",
+      "follower",
+      "followed_account",
+      "moderator",
+      "administrator",
+      "creator",
+      "subscriber",
+      "collaborator",
+      "digital_contact"
+    ],
+    "legal_and_financial": [
+      "legal_guardian",
+      "attorney_in_fact",
+      "trustee",
+      "executor",
+      "administrator",
+      "nominee",
+      "beneficiary",
+      "heir",
+      "successor",
+      "creditor",
+      "debtor",
+      "lender",
+      "borrower"
+    ],
+    "romantic_and_intimate": [
+      "dating_partner",
+      "boyfriend",
+      "girlfriend",
+      "romantic_partner",
+      "intimate_partner",
+      "former_partner",
+      "consenting_adult_partner"
+    ]
+  },
+  "relationship_dimensions": {
+    "relationship_basis": [
+      "biological",
+      "genetic",
+      "gestational",
+      "adoptive",
+      "foster",
+      "step",
+      "marital",
+      "legal",
+      "social",
+      "professional",
+      "educational",
+      "commercial",
+      "digital",
+      "community",
+      "caregiving",
+      "self_declared"
+    ],
+    "directionality": [
+      "directed",
+      "reciprocal",
+      "mutual",
+      "one_way",
+      "unknown"
+    ],
+    "status": [
+      "proposed",
+      "active",
+      "paused",
+      "ended",
+      "disputed",
+      "unverified",
+      "verified",
+      "historical"
+    ],
+    "temporality": [
+      "current",
+      "former",
+      "temporary",
+      "permanent",
+      "recurring",
+      "time_bounded"
+    ],
+    "lineage": [
+      "maternal",
+      "paternal",
+      "both",
+      "non_kin"
+    ],
+    "generation": [
+      "same_generation",
+      "one_generation_up",
+      "one_generation_down",
+      "multiple_generations_up",
+      "multiple_generations_down"
+    ],
+    "age_order": [
+      "older",
+      "younger",
+      "same_age",
+      "age_unknown"
+    ],
+    "jurisdiction": [
+      "country_specific",
+      "region_specific",
+      "community_specific",
+      "cross_border",
+      "not_applicable"
+    ]
+  },
+  "locale_requirements": {
+    "canonical_identifier": "Stable language-neutral snake_case identifier",
+    "labels": [
+      "English",
+      "Hindi",
+      "regional-language labels"
+    ],
+    "india_kinship_examples": [
+      "dada",
+      "dadi",
+      "nana",
+      "nani",
+      "tau",
+      "tai",
+      "chacha",
+      "chachi",
+      "mama",
+      "mami",
+      "mausa",
+      "mausi",
+      "bua",
+      "fufa"
+    ],
+    "localization_rule": "Do not assume that a kinship term has an exact one-to-one equivalent across cultures."
+  },
+  "modeling_rules": [
+    "Keep person identity, age/gender descriptors, lifecycle stage and relationship role as separate concepts.",
+    "Represent relationships as typed, directed edges between entities; do not create a separate person record for every role.",
+    "Allow one person to hold multiple simultaneous roles.",
+    "Do not assume every person follows the same life sequence or enters education, employment, marriage or parenthood.",
+    "Store source, jurisdiction, effective dates, evidence status and review history where applicable.",
+    "Distinguish biological, legal, adoptive, foster, step, social and self-declared relationships.",
+    "Do not infer sensitive attributes or relationship facts from names, appearance, social graph or category membership.",
+    "Require lawful purpose, data minimization, appropriate consent and access controls for personal data.",
+    "Keep adult intimacy taxonomy restricted to consenting adults; never model minors as sexual or romantic partners."
+  ],
+  "expansion_policy": "Add new concepts by stable identifiers and reviewed taxonomy change; do not inflate counts with duplicate folders, synonyms or placeholder files.",
+  "ecosystem_id": "GLOBAL-INDIVIDUAL-RELATIONSHIPS",
+  "perspective": "The individual as a person across identity, lifecycle, roles, capacities, affiliations, interactions and relationship participation.",
+  "master_inventory_ref": "../official_global_inventory/global_relationships_master_inventory.json",
+  "master_inventory_version": "1.0.0",
+  "master_inventory_domain_count": 49,
+  "taxonomy_scope": "LIFECYCLE_AND_CROSS_DOMAIN_RELATIONSHIPS"
+}
