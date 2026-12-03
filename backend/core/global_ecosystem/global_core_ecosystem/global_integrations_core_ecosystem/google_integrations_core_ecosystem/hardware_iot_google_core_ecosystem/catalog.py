@@ -7,7 +7,7 @@ CATALOG = {
     "domain_name": "Hardware & IoT",
     "layer": "CORE",
     "implementation_status": "CATALOG_ONLY",
-    "live_connection_verified": false,
+    "live_connection_verified": False,
     "api_calls_performed": 0,
     "services": [
         {
@@ -18,12 +18,6 @@ CATALOG = {
         },
         {
             "id": "GOOGLE_HARDWARE_IOT_2",
-            "name": "Android Things legacy references",
-            "availability": "VERIFY_OFFICIAL_DOCUMENTATION",
-            "adapter_status": "NOT_IMPLEMENTED"
-        },
-        {
-            "id": "GOOGLE_HARDWARE_IOT_3",
             "name": "Nest Device Access",
             "availability": "VERIFY_OFFICIAL_DOCUMENTATION",
             "adapter_status": "NOT_IMPLEMENTED"

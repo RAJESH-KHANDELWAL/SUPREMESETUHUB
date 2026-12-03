@@ -7,7 +7,7 @@ CATALOG = {
     "domain_name": "Google Maps Platform",
     "layer": "API",
     "implementation_status": "CATALOG_ONLY",
-    "live_connection_verified": false,
+    "live_connection_verified": False,
     "api_calls_performed": 0,
     "services": [
         {

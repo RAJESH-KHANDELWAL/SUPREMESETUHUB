@@ -7,7 +7,7 @@ CATALOG = {
     "domain_name": "Analytics & Measurement",
     "layer": "CORE",
     "implementation_status": "CATALOG_ONLY",
-    "live_connection_verified": false,
+    "live_connection_verified": False,
     "api_calls_performed": 0,
     "services": [
         {
