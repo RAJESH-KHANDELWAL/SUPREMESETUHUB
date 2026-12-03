@@ -28,7 +28,7 @@ class GlobalEntityRelationshipsCoreTests(unittest.TestCase):
         manager=get_manager()
         self.assertEqual(manager.status()["category_count"],38)
         self.assertTrue(manager.tree()["success"])
-        self.assertEqual(manager.registry.count(),37)
+        self.assertEqual(manager.registry.count(),39)
         self.assertEqual(manager.health()["duplicate_ids"],0)
     def test_relationship_types_are_unique_and_canonical(self):
         self.assertEqual(len(RELATIONSHIP_TYPES),len(set(RELATIONSHIP_TYPES)))
