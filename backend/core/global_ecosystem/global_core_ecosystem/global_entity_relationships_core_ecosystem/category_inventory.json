@@ -221,16 +221,16 @@
       "service": "trust_safety_moderation_relationships_core_ecosystem/service.py"
     },
     {
-      "directory": "personal_relationships_core_ecosystem",
-      "manifest": "personal_relationships_core_ecosystem/ecosystem_manifest.json",
-      "config": "personal_relationships_core_ecosystem/ecosystem_config.py",
-      "service": "personal_relationships_core_ecosystem/service.py"
+      "directory": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM",
+      "manifest": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM/ecosystem_manifest.json",
+      "config": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM/ecosystem_config.py",
+      "service": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM/service.py"
     },
     {
-      "directory": "individual_relationships_core_ecosystem",
-      "manifest": "individual_relationships_core_ecosystem/ecosystem_manifest.json",
-      "config": "individual_relationships_core_ecosystem/ecosystem_config.py",
-      "service": "individual_relationships_core_ecosystem/service.py"
+      "directory": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM",
+      "manifest": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM/ecosystem_manifest.json",
+      "config": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM/ecosystem_config.py",
+      "service": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM/service.py"
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "ENTITY_RELATIONSHIP_CORE_CATEGORY_MANIFEST",
+  "ecosystem_id": "GLOBAL-INDIVIDUAL-RELATIONSHIPS-CORE-ECOSYSTEM",
+  "category_key": "individual_relationships",
+  "category_name": "Individual Relationships",
+  "parent_ecosystem_id": "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM",
+  "package_directory": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM",
+  "implementation_level": "REFERENCE_MODULES",
+  "modules": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "event",
+    "lifecycle",
+    "model",
+    "schema",
+    "security",
+    "service",
+    "test"
+  ],
+  "domain_areas": [
+    "individual_identity",
+    "individual_profiles",
+    "individual_attributes",
+    "individual_identifiers",
+    "individual_roles",
+    "individual_status",
+    "individual_capacities",
+    "individual_relationships",
+    "individual_associations",
+    "individual_affiliations",
+    "individual_memberships",
+    "individual_connections",
+    "individual_authority",
+    "individual_responsibilities",
+    "individual_rights",
+    "individual_obligations",
+    "individual_interactions",
+    "individual_lifecycle",
+    "individual_relationship_types",
+    "individual_relationship_categories"
+  ],
+  "responsibilities": [
+    "canonical entity references",
+    "relationship semantics and classification",
+    "domain-specific role and attribute metadata",
+    "validation and lifecycle policy",
+    "source-linked taxonomy references"
+  ],
+  "persistence": {
+    "enabled": false,
+    "adapter": "NOT_CONFIGURED"
+  },
+  "external_integrations": {
+    "enabled": false,
+    "verified": false
+  },
+  "verification_default": "UNVERIFIED",
+  "privacy": {
+    "infer_sensitive_personal_attributes": false,
+    "consent_and_lawful_basis_required": true
+  }
+}
