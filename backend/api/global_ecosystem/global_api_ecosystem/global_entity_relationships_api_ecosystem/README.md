@@ -1,12 +1,14 @@
 # GLOBAL ENTITY RELATIONSHIPS API ECOSYSTEM
 
-A shared, read-only API surface for source-aware directed relationships between canonical entities.
+A shared, read-only API surface for source-aware directed relationships between canonical entities. API transport delegates relationship semantics to the canonical CORE policy.
 
 ## Package layout
 
 - `manager.py` / `manager.php`: root package entry points.
-- `routes.py`: HTTP route declarations.
-- `service.py`: read-only application service.
+- `routes.py`: HTTP route declarations, including CORE-backed validation.
+- `service.py`: read-only local relationship registry.
+- `integration/core_adapter.py`: in-process adapter to the canonical CORE manager and policy.
+- `integration/contract.json`: shared API-to-CORE contract.
 - `category_inventory.json` and `category_loader.py`: 38 implemented category package entries.
 - `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
 - `coverage_areas/`: area-specific relationship and query contracts for all 301 master-inventory coverage areas.
@@ -25,20 +27,24 @@ The 38 package entries are an implementation inventory, not the limit of the rel
 
 Run `python validate_structure_count.py` to recheck the current checkout. The validator fails if the API-only count falls below 2,468.
 
-## Coverage contracts and capability boundary
+## Runtime API-to-CORE integration
 
-Each coverage-area folder contains a relationship contract; 235 coverage areas also have a dedicated query contract. These are project-curated interface specifications, not proof that a live route, external integration, database write, authentication flow or real-world verification service exists. Current API scope remains local read-only lookup.
+The API adapter imports the canonical CORE manager and delegates relationship validation to CORE policy. The API does not maintain a second authoritative predicate policy.
 
-## Standards and authority boundaries
+- `GET /api/v1/global-api-ecosystem/global/entity-relationships/integration-status` reports in-process CORE availability.
+- `POST /api/v1/global-api-ecosystem/global/entity-relationships/validate` validates one submitted relationship record through CORE. It does not persist the record.
+- CORE import or health failures are surfaced as HTTP 503; policy rejection is surfaced as HTTP 422.
 
-See `data/official_interoperability_standards_registry.json`. It distinguishes standards bodies, technical specifications, API design guidance and jurisdictional registries by authority and scope. No single source defines every entity or relationship.
+This is in-process package integration only. It does not establish external provider connectivity, authentication, persistence, identity verification, consent verification or independent verification of real-world claims.
 
-## Endpoints
+## Existing endpoints
 
 - GET /api/v1/global-api-ecosystem/global/entity-relationships/status
 - GET /api/v1/global-api-ecosystem/global/entity-relationships?entity_id=...
 - GET /api/v1/global-api-ecosystem/global/entity-relationships?relationship_type=...
 - GET /api/v1/global-api-ecosystem/global/entity-relationships/categories
+- GET /api/v1/global-api-ecosystem/global/entity-relationships/official-sources
+- GET /api/v1/global-api-ecosystem/global/entity-relationships/official-sources/{source_id}
 
 ## Safety
 
