@@ -3606,7 +3606,7 @@ def list_subdomain_groups():
     return [{**group, "subdomains": [dict(item) for item in group["subdomains"]]} for group in SUBDOMAIN_GROUPS]
 
 def list_subdomains(domain_id=None):
-    groups = SUBDOMAIN_GROUPS if domain_id is None else [g for g in SUBDOMAIN_GROUPS if g["domain_id"] == domain_id.strip().casefold()]
+    groups = SUBDOMAIN_GROUPS if domain_id is None else [g for g in SUBDOMAIN_GROUPS if g["domain_id"].casefold() == domain_id.strip().casefold()]
     return [dict(item, domain_id=group["domain_id"], domain_name=group["domain_name"]) for group in groups for item in group["subdomains"]]
 
 def get_subdomain(subdomain_id):

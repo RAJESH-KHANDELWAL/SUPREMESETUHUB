@@ -2,7 +2,7 @@
 from backend.core.global_ecosystem.global_core_ecosystem.global_education_learning_training_core_ecosystem.manager import get_manager
 class EducationLearningTrainingAPIService:
     def __init__(self): self.core=get_manager()
-    def status(self): return {"ecosystem":"GLOBAL EDUCATION LEARNING TRAINING API ECOSYSTEM","status":"READY","layer":"GLOBAL_API","core_source":"GLOBAL EDUCATION LEARNING TRAINING CORE ECOSYSTEM","execution_enabled":False,**self.core.status()}
+    def status(self): return {**self.core.status(),"ecosystem":"GLOBAL EDUCATION LEARNING TRAINING API ECOSYSTEM","api_status":"READY","layer":"GLOBAL_API","core_source":"GLOBAL EDUCATION LEARNING TRAINING CORE ECOSYSTEM","execution_enabled":False}
     def domains(self): return self.core.list_domains()
     def domain(self,domain_id): return self.core.get_domain(domain_id)
     def subdomains(self,domain_id=None): return self.core.list_subdomains(domain_id)
