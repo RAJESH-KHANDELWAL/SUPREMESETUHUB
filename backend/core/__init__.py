@@ -1,8 +1,5 @@
-def __init__(self):
-    self.logger = LoggerService()
+"""Backend CORE package.
 
-    self.config = ConfigService()
-    self.database = DatabaseService()
-    self.identity = IdentityService()
-    self.authentication = AuthenticationService()
-    self.status = StatusService()
+Keep package initialization side-effect free so individual CORE ecosystems can
+be imported by API adapters without constructing unrelated application services.
+"""

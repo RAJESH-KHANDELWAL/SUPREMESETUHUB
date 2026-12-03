@@ -1,6 +1,13 @@
-"""Shared relationship directory routes."""
-from fastapi import APIRouter, HTTPException, Query
+"""Shared relationship directory and CORE policy routes."""
+
+from fastapi import APIRouter, Body, HTTPException, Query
+
 from .service import load_relationships, search_relationships
+from .integration.core_adapter import (
+    CoreIntegrationUnavailable,
+    integration_status,
+    validate_relationship,
+)
 
 router = APIRouter(tags=["GLOBAL ENTITY RELATIONSHIPS API"])
 
@@ -32,6 +39,26 @@ def relationship_search(
 def relationship_category_packages():
     from .service import load_category_packages
     return load_category_packages()
+
+
+@router.get("/global/entity-relationships/integration-status")
+def relationship_integration_status():
+    try:
+        return integration_status()
+    except CoreIntegrationUnavailable as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+
+
+@router.post("/global/entity-relationships/validate")
+def relationship_policy_validation(record: dict = Body(...)):
+    """Validate against CORE policy only; no relationship is stored or verified."""
+    try:
+        result = validate_relationship(record)
+    except CoreIntegrationUnavailable as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+    if not result.get("valid"):
+        raise HTTPException(status_code=422, detail=result.get("error", "Invalid relationship"))
+    return result
 
 
 @router.get("/global/entity-relationships/official-sources")
