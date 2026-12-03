@@ -221,16 +221,16 @@
       "service": "trust_safety_moderation_relationships_core_ecosystem/service.py"
     },
     {
-      "directory": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM",
-      "manifest": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM/ecosystem_manifest.json",
-      "config": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM/ecosystem_config.py",
-      "service": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM/service.py"
+      "directory": "global_personal_relationships_core_ecosystem",
+      "manifest": "global_personal_relationships_core_ecosystem/ecosystem_manifest.json",
+      "config": "global_personal_relationships_core_ecosystem/ecosystem_config.py",
+      "service": "global_personal_relationships_core_ecosystem/service.py"
     },
     {
-      "directory": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM",
-      "manifest": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM/ecosystem_manifest.json",
-      "config": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM/ecosystem_config.py",
-      "service": "GLOBAL_INDIVIDUAL_RELATIONSHIPS_CORE_ECOSYSTEM/service.py"
+      "directory": "global_individual_relationships_core_ecosystem",
+      "manifest": "global_individual_relationships_core_ecosystem/ecosystem_manifest.json",
+      "config": "global_individual_relationships_core_ecosystem/ecosystem_config.py",
+      "service": "global_individual_relationships_core_ecosystem/service.py"
     }
   ],
   "master_inventory_file": "official_global_inventory/global_relationships_master_inventory.json",
