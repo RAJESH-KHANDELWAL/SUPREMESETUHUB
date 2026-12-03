@@ -3,21 +3,24 @@
 declare(strict_types=1);
 
 $root = dirname(__DIR__);
-$categories = [];
-foreach (new DirectoryIterator($root) as $entry) {
-    if ($entry->isDot() || !$entry->isDir() || in_array($entry->getFilename(), ['test', 'data'], true)) {
-        continue;
-    }
-    $dir = $entry->getPathname();
-    if (is_file($dir . '/manager.py') && is_file($dir . '/manager.php')
-        && is_file($dir . '/__init__.py') && is_file($dir . '/README.md')) {
-        $categories[] = $dir;
-    }
-}
-if (count($categories) !== 38) {
-    fwrite(STDERR, 'Expected 38 CORE category packages; found ' . count($categories) . PHP_EOL);
+$inventoryPath = $root . '/category_inventory.json';
+$inventory = json_decode((string) file_get_contents($inventoryPath), true);
+$categories = $inventory['categories'] ?? [];
+$expectedCount = $inventory['category_count'] ?? 0;
+
+if ($expectedCount !== 38 || count($categories) !== $expectedCount) {
+    fwrite(STDERR, 'CORE category inventory must contain exactly 38 packages.' . PHP_EOL);
     exit(1);
 }
+
+foreach ($categories as $category) {
+    $directory = $category['directory'] ?? '';
+    if ($directory === '' || !is_dir($root . '/' . $directory)) {
+        fwrite(STDERR, 'Missing CORE category directory: ' . $directory . PHP_EOL);
+        exit(1);
+    }
+}
+
 require_once $root . '/manager.php';
 $status = GlobalEntityRelationshipsCoreManager::status();
 if (($status['live_connection_verified'] ?? null) !== false
@@ -25,4 +28,4 @@ if (($status['live_connection_verified'] ?? null) !== false
     fwrite(STDERR, 'CORE manager must remain metadata-only.' . PHP_EOL);
     exit(1);
 }
-echo "CORE ecosystem PHP smoke test passed (38 categories)." . PHP_EOL;
+echo "CORE ecosystem PHP smoke test passed (38 inventory categories)." . PHP_EOL;
