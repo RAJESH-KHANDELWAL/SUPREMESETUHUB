@@ -1,15 +1,18 @@
 {
   "contract_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-CORE-INTEGRATION",
-  "version": "1.0.0",
-  "status": "SPECIFIED_NOT_LIVE_VERIFIED",
-  "api_scope": "READ_ONLY_LOCAL_REGISTRY",
-  "core_scope": "TAXONOMY_AND_POLICY_VALIDATION",
+  "version": "1.1.0",
+  "status": "RUNTIME_ADAPTER_IMPLEMENTED_EXTERNAL_VERIFICATION_NOT_CLAIMED",
+  "api_scope": "READ_ONLY_LOCAL_REGISTRY_AND_POLICY_VALIDATION",
+  "core_scope": "CANONICAL_TAXONOMY_AND_POLICY_VALIDATION",
+  "runtime_adapter": "integration/core_adapter.py",
+  "runtime_import": "backend.core.global_ecosystem.global_core_ecosystem.global_entity_relationships_core_ecosystem",
+  "endpoints": {
+    "integration_status": "GET /global/entity-relationships/integration-status",
+    "policy_validation": "POST /global/entity-relationships/validate"
+  },
   "request": {
     "required_query_fields": [],
-    "optional_query_fields": [
-      "entity_id",
-      "relationship_type"
-    ],
+    "optional_query_fields": ["entity_id", "relationship_type"],
     "unknown_predicate_behavior": "REJECT"
   },
   "relationship_record": {
@@ -26,13 +29,8 @@
       "REJECTED",
       "EXPIRED"
     ],
-    "verified_requires": [
-      "source_urls"
-    ],
-    "source_url_schemes": [
-      "http",
-      "https"
-    ],
+    "verified_requires": ["source_urls"],
+    "source_url_schemes": ["http", "https"],
     "metadata_type": "object"
   },
   "provenance": {
