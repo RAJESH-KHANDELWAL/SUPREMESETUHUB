@@ -5,7 +5,7 @@
   "root": "backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem",
   "count_method": "Descendant regular files + descendant directories + ecosystem root; symlinks count as files and are not traversed; Git does not store empty directories.",
   "target_entries": 2468,
-  "observed_at_commit": "58a5417188963cc25a82c61877f91db7605c371f",
+  "observed_at_commit": "6af97019f9f49e0106f14d30282174c511c0d443",
   "observed_files": 1810,
   "observed_directories_including_root": 708,
   "observed_total_entries": 2518,
