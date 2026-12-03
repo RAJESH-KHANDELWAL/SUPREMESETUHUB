@@ -16,22 +16,18 @@ A shared, read-only API surface for source-aware directed relationships between 
 - `data/`: local relationship records, standards references and capability registry.
 - `test/`: API contract tests.
 - Each category package has API-specific modules and entry points.
-- `validate_structure_count.py`: recursive API-only file/folder counter and 2,468-file + 2,468-directory minimum validator.
-- `structure_inventory.json`: measured count snapshot for the recorded revision.
 
-The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 49-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
+## Folder-count status — corrected
 
-## Folder/file target
+The previous documentation counted recursive directories (including nested folders under `coverage_matrix/`) and incorrectly described that recursive count as satisfying the direct-child-folder requirement.
 
-**Target met.**
+At audited `main` revision `83cc7e79be8915f71092de0d0c4e9f443c80668c`:
+- **49 direct child directories** are visible immediately inside this API ecosystem root.
+- **36** are named `*_ecosystem` category packages.
+- This is **not** the requested minimum of 2,468 direct relationship-package folders.
+- The earlier recursive snapshot is historical and is not proof of the direct-folder target.
 
-At commit `5177cc9e91e35d458bcf1729e3489a49dedcf1f1`, the untruncated recursive GitHub tree audit counted:
-
-- **2,469 directories** (including the ecosystem root)
-- **3,575 files**
-- **6,044 combined entries**
-
-The API independently exceeds the minimum of 2,468 directories and 2,468 files. CORE entries are never included in the API count. The local Python validator command is `python validate_structure_count.py`; it was not executed as part of this GitHub tree audit.
+The 49-domain master inventory and 301 coverage areas are project-curated taxonomy inputs, not a universal official taxonomy. New direct packages must have distinct, documented relationship scopes; numbered or duplicate placeholder folders do not count as valid domain coverage.
 
 ## Runtime API-to-CORE integration
 
