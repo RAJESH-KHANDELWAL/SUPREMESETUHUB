@@ -1,1 +1,0 @@
-"""Droplets DigitalOcean CORE package."""

@@ -1,6 +1,0 @@
-"""Offline CORE facade: OctoDNS."""
-PROVIDER_ID="octodns"
-PROVIDER_NAME="OctoDNS"
-CATEGORY="dns_automation"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

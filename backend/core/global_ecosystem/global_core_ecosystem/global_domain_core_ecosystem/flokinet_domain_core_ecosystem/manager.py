@@ -1,6 +1,0 @@
-"""Offline CORE facade: FlokiNET."""
-PROVIDER_ID="flokinet"
-PROVIDER_NAME="FlokiNET"
-CATEGORY="domain_hosting"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

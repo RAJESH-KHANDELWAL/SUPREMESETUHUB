@@ -1,9 +1,0 @@
-"""API category configuration for Dating Relationships Platform."""
-CATEGORY_KEY = "dating_relationships_platform"
-CATEGORY_NAME = "Dating Relationships Platform"
-ECOSYSTEM_ID = "DATING-RELATIONSHIPS-PLATFORM-API-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM"
-CORE_PACKAGE = "dating_relationships_platform_core_ecosystem"
-IMPLEMENTED_OPERATIONS = ["CATEGORY_STATUS_METADATA"]
-WRITE_OPERATIONS_ENABLED = False
-LIVE_EXTERNAL_INTEGRATION_VERIFIED = False

@@ -1,6 +1,0 @@
-"""Offline CORE facade: ICANN."""
-PROVIDER_ID="icann"
-PROVIDER_NAME="ICANN"
-CATEGORY="namespace_governance"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

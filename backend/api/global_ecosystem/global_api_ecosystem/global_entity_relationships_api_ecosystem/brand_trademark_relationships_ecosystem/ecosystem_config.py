@@ -1,9 +1,0 @@
-"""API category configuration for Brand Trademark Relationships."""
-CATEGORY_KEY = "brand_trademark_relationships"
-CATEGORY_NAME = "Brand Trademark Relationships"
-ECOSYSTEM_ID = "BRAND-TRADEMARK-RELATIONSHIPS-API-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM"
-CORE_PACKAGE = "brand_trademark_relationships_core_ecosystem"
-IMPLEMENTED_OPERATIONS = ["CATEGORY_STATUS_METADATA"]
-WRITE_OPERATIONS_ENABLED = False
-LIVE_EXTERNAL_INTEGRATION_VERIFIED = False

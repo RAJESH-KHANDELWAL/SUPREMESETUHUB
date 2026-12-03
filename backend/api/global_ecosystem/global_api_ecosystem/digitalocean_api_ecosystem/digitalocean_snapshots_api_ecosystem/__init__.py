@@ -1,1 +1,0 @@
-"""Snapshots DigitalOcean API package."""

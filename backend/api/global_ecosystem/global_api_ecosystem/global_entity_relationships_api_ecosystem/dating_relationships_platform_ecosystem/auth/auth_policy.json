@@ -1,8 +1,0 @@
-{
-  "artifact_type": "API_AUTH_POLICY",
-  "authentication": "INHERIT_GLOBAL_API_SECURITY",
-  "authorization": "RESOURCE_AND_TENANT_SCOPED",
-  "secrets_in_repository": false,
-  "credential_storage": "EXTERNAL_SECRET_MANAGER_ONLY",
-  "implementation_status": "NOT_IMPLEMENTED_BY_THIS_CATEGORY_CONTRACT"
-}
