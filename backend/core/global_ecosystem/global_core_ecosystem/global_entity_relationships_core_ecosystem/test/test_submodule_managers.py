@@ -5,7 +5,7 @@ contains architecture, legacy and compatibility folders, so filesystem-wide
 manager discovery must not be used as a category count.
 """
 from pathlib import Path
-import importlib.util
+import importlib
 import json
 import unittest
 
@@ -15,16 +15,13 @@ CATEGORY_DIRS = [ROOT / item["directory"] for item in INVENTORY["categories"]]
 
 
 def load_category_manager(folder: Path):
-    """Load a category manager without executing a legacy package __init__.py."""
-    manager_path = folder / "manager.py"
-    spec = importlib.util.spec_from_file_location(
-        f"_relationship_category_{folder.name}_manager", manager_path
+    """Load a category manager through its real package so relative imports work."""
+    package = (
+        "backend.core.global_ecosystem.global_core_ecosystem."
+        "global_entity_relationships_core_ecosystem"
     )
-    if spec is None or spec.loader is None:
-        raise ImportError(f"Cannot load manager: {manager_path}")
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+    module_name = f"{package}.{folder.name}.manager"
+    return importlib.import_module(module_name)
 
 
 class SubmoduleContractTests(unittest.TestCase):
