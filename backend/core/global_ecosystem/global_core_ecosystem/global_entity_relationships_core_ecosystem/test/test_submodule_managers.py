@@ -5,6 +5,7 @@ import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT.parent))
 # Select real category modules by their contract files; this excludes data/tests,
 # generated __pycache__, and any unrelated directory automatically.
