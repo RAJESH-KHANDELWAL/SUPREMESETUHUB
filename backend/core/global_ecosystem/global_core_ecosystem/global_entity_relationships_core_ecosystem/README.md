@@ -22,7 +22,7 @@ The 38 package entries are an implementation inventory, not the limit of the rel
 
 ## Folder/file target
 
-<badge>Target met</badge> The CORE ecosystem currently contains **2,705 combined file and directory entries** (1,884 files + 821 directories, including the ecosystem root), independently exceeding its minimum target of 2,468 by 237 entries. API entries are never included in the CORE count.
+**Target met.** The CORE ecosystem currently contains **2,705 combined file and directory entries** (1,884 files + 821 directories, including the ecosystem root), independently exceeding its minimum target of 2,468 by 237 entries. API entries are never included in the CORE count.
 
 Run `python validate_structure_count.py` to recheck the current checkout. The validator fails if the CORE-only count falls below 2,468.
 
