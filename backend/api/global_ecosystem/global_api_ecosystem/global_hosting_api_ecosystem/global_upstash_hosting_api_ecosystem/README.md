@@ -1,14 +1,7 @@
 # UPSTASH HOSTING API ECOSYSTEM
 
-- Package: `global_upstash_hosting_api_ecosystem`
-- API parent: `backend/api/global_ecosystem/global_api_ecosystem/global_hosting_api_ecosystem/`
-- Matching Core package: `backend/core/global_ecosystem/global_core_ecosystem/global_hosting_core_ecosystem/global_upstash_hosting_core_ecosystem/`
-- Scope: provider-specific API integration boundary and metadata.
-- Current state: catalog scaffold only; no live API connection is claimed.
+Provider-specific API integration boundary.
 
-## Implementation requirements
-1. Verify the provider's official API documentation and supported operations.
-2. Define authentication scopes and store credentials only through an approved external secret manager.
-3. Add typed request/response schemas, validation, rate-limit handling and audit logging.
-4. Add mocked tests before enabling any live provider calls.
-5. Keep provisioning, billing, DNS changes and destructive actions disabled until separately authorized.
+Modules: adapters, authentication, clients, endpoints, providers, rate_limits, schemas, webhooks.
+
+Structural package only; no live provider connection is claimed. Implement operations only after verifying official documentation, authentication scopes, rate limits and terms.

@@ -1,4 +1,6 @@
-"""Entry point for MICROSOFT 365 hosting API package."""
-from .service import provider_metadata
-
-__all__ = ["provider_metadata"]
+"""Root manager for MICROSOFT 365 Hosting API ecosystem."""
+PROVIDER_ID = "global_microsoft_365"
+INTEGRATION_STATUS = "STRUCTURE_READY"
+LIVE_CONNECTION_VERIFIED = False
+def provider_metadata():
+    return {"provider_id": PROVIDER_ID, "integration_status": INTEGRATION_STATUS, "live_connection_verified": LIVE_CONNECTION_VERIFIED}

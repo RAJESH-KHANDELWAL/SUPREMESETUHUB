@@ -1,0 +1,6 @@
+"""Webhooks module manager for STABLEPOINT Hosting API."""
+MODULE_NAME = "webhooks"
+PROVIDER_ID = "global_stablepoint"
+MODULE_STATUS = "STRUCTURE_READY"
+def module_metadata():
+    return {"module": MODULE_NAME, "provider_id": PROVIDER_ID, "status": MODULE_STATUS}

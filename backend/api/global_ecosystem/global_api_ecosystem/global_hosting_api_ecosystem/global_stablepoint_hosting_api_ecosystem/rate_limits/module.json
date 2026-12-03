@@ -1,0 +1,11 @@
+{
+  "module": "rate_limits",
+  "provider_id": "global_stablepoint",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

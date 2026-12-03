@@ -1,0 +1,3 @@
+<?php
+/** Authentication module manager for HOSTNET Hosting API. */
+final class HostingApiAuthenticationModule { public const MODULE_NAME = 'authentication'; public const PROVIDER_ID = 'global_hostnet'; public const STATUS = 'STRUCTURE_READY'; }
