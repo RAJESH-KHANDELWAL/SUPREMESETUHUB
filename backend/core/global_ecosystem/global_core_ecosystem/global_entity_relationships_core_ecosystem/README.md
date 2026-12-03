@@ -4,24 +4,24 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 
 ## Package layout
 
-- `catalog.py`: root and 38 project-curated domain categories.
+- `catalog.py`: root and 38 implemented domain package entries.
 - `registry.py`: deterministic in-memory category registry.
 - `models.py`: typed metadata contract.
 - `policy.py`: relationship and evidence validation.
 - `manager.py`: status, category inventory and policy entry point.
 - `service.py`: application-facing read-only facade.
 - `orchestrator.py`: discovery and health coordination.
+- `official_global_inventory/global_relationships_master_inventory.json`: expanded project-curated master inventory covering 48 relationship domains and cross-cutting classification requirements.
 - `data/`: standards source registry, predicate registry and master-catalog reference helpers.
-- `test/`: CORE tests (singular directory name).
-- Each category package has `manager.py` and `manager.php`, plus category-specific `model/`, `schema/`, `service/`, `event/`, `lifecycle/`, `authentication/`, `capabilities/`, `security/`, `docs/` and `test/` packages.
+- `test/`: CORE tests.
 
-The 38 categories are project-curated coverage domains. They are not an official universal taxonomy. A separate gap-analysis is required before calling the taxonomy complete.
+The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 48-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
 
 ## Standards and predicate authority
 
-- `data/official_semantic_standards_registry.json` records relevant W3C, IETF, Google API guidance, GLEIF/ISO and Indian government sources, with their authority types distinguished.
-- `data/relationship_type_registry.json` contains 21 project-canonical predicates. They are not a universal official predicate list.
-- RDF supplies a graph data model; OWL supplies ontology semantics; SKOS supports controlled taxonomies; SHACL supports graph validation; PROV-O supports provenance. GLEIF Level 2 provides a defined direct/ultimate-parent reporting model for legal entities, not every possible relationship.
+- `data/official_semantic_standards_registry.json` records standards and jurisdictional sources with their authority types distinguished.
+- RDF supplies a graph data model; OWL supplies ontology semantics; SKOS supports controlled taxonomies; SHACL supports graph validation; PROV-O supports provenance.
+- Domain-specific relationship terms remain project-curated unless a relevant standard or jurisdictional source explicitly defines them.
 
 ## Master catalog alignment
 
