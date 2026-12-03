@@ -32,7 +32,7 @@ def test_core_ecosystem_category_managers_are_metadata_only():
         if p.is_dir() and p.name not in {"test", "data"}
         and (p / "manager.py").is_file()
     ]
-    assert len(categories) == 36
+    assert len(categories) == 38
     for folder in categories:
         spec = importlib.util.spec_from_file_location(
             f"core_manager_{folder.name}", folder / "manager.py"
