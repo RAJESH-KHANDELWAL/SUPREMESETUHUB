@@ -1,25 +1,28 @@
-# Global Education Learning Training CORE Ecosystem
+# GLOBAL EDUCATION LEARNING TRAINING CORE ECOSYSTEM
 
-Canonical, vendor-neutral knowledge taxonomy for the full education lifecycle: teaching, learning, training, research, skills, qualifications, institutions, lifelong learning and knowledge services.
+Canonical, vendor-neutral education and lifelong-learning taxonomy. CORE is the source of truth for classification metadata; API is the read-only discovery interface.
 
 ## Coverage
-The taxonomy spans early childhood through doctoral and lifelong learning; school and open schooling; higher, medical, legal, agricultural, technical and vocational education; research; educator development; apprenticeships; digital and AI learning; languages; inclusive learning; examinations; careers; citizenship; health; environment; finance; arts; sports; community education; and education governance.
-
-## Bharat and Global overlays
-- `region_catalog.py` defines India/Bharat and global jurisdiction overlays without duplicating canonical domain IDs.
-- Bharat coverage includes central, state, union-territory, district, rural, urban, tribal and community education contexts. Framework names are classification references, not claims of regulatory approval.
-- Global coverage supports country, territory, regional, cross-border and international education systems. Country-specific regulations must be verified independently.
+- 50 canonical domains and 300 curated subdomains
+- Early childhood, school, open schooling, higher education, research, vocational, professional and lifelong learning
+- All major academic, technical, professional, creative, civic, health, environmental and community learning areas
+- Learning lifecycle stages, delivery modes, assessment types, qualification descriptors, institution types and cross-domain competencies
+- Bharat and global jurisdiction overlays, plus an A-Z discovery index
 
 ## Architecture
-- `domain_catalog.py`: canonical domain IDs and descriptions.
-- `region_catalog.py`: Bharat and global education-system overlays.
-- `catalog.py`: ecosystem identity and capability metadata.
-- `contracts.py`: typed query/result contracts.
-- `policy.py`: allowed and prohibited operations.
-- `service.py`: read-only discovery and search.
-- `orchestrator.py`: dependencies and health metadata.
-- `manager.py`: public Python entry point (`get_manager()`).
-- `manager.php`: PHP metadata facade.
-- `tests/`: executable unit tests.
+- `domain_catalog.py`: canonical domain identifiers and descriptions
+- `subdomain_catalog.py`: domain-linked subdomain hierarchy
+- `taxonomy_service.py`: cross-catalog search, counts and integrity summary
+- `learning_stages.py`: lifecycle stages
+- `delivery_modes.py`: learning and participation modes
+- `assessment_catalog.py`: assessment methods
+- `qualification_catalog.py`: qualification and credential descriptors
+- `institution_catalog.py`: institution and provider types
+- `competency_catalog.py`: transferable and domain competencies
+- `standards_catalog.py`: Bharat and international reference frameworks
+- `alphabetical_index.py`: A-Z discovery terms
+- `region_catalog.py`: Bharat and global jurisdiction overlays
+- `service.py`, `manager.py`, `orchestrator.py`: read-only operations and dependency metadata
 
-Commercial providers and revenue models belong to the sibling Global Bada Business Service Work Business CORE. This package does not modify the backend 2468 master catalog and does not execute enrollment, credential issuance, accreditation or student-record processing.
+## Governance boundary
+Framework names are mapping references, not claims of recognition, accreditation, regulatory approval or equivalence. Credential issuance, enrollment, examination execution, fee collection and student-record processing remain outside this metadata-only ecosystem. The backend 2468 master catalog is not modified.
