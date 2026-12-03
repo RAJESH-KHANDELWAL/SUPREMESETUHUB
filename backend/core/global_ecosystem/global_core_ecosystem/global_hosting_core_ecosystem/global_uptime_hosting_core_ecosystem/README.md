@@ -1,3 +1,7 @@
-# Hosting Provider Core Package
+# UPTIME HOSTING CORE ECOSYSTEM
 
-Read-only provider identity metadata. The parent Hosting Core owns the canonical inventory and classification. No API calls, provisioning, DNS changes, deployments, billing or credential storage occur here.
+Provider-specific hosting domain model and orchestration boundary.
+
+Modules: authentication, capabilities, docs, events, lifecycle, models, schemas, security, services, tests.
+
+This package defines structure and contracts only. Do not claim live provider connectivity or execute provisioning, billing, DNS or destructive actions without verified provider contracts and explicit authorization.

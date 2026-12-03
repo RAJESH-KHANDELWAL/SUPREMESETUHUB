@@ -1,3 +1,3 @@
 <?php
-declare(strict_types=1);
-function hosting_provider_status():array{$folder=basename(__DIR__);$folder=preg_replace('/_hosting_core_ecosystem$/','',$folder);$folder=preg_replace('/^global_/','',$folder);return ['provider_id'=>strtoupper($folder),'status'=>'CORE_CATALOG_ONLY','live_connection_verified'=>false,'api_transport_in_core'=>false,'persistence_enabled'=>false];}
+/** Root manager for WPX Hosting Core ecosystem. */
+final class HostingCoreEcosystemManager { public const PROVIDER_ID = 'wpx'; public const STATUS = 'STRUCTURE_READY'; public static function status(): array { return ['provider_id' => self::PROVIDER_ID, 'status' => self::STATUS, 'live_connection_verified' => false]; } }

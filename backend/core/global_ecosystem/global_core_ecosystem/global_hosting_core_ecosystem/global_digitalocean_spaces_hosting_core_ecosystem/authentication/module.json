@@ -1,0 +1,11 @@
+{
+  "module": "authentication",
+  "provider_id": "global_digitalocean_spaces",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

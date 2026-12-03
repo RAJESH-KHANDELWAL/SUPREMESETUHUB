@@ -1,3 +1,7 @@
-# Hosting Domain Core Package
+# MANAGED WORDPRESS HOSTING CORE ECOSYSTEM
 
-Category-level metadata entry point. The parent Hosting Core owns canonical provider inventory, taxonomy, policy and orchestration. No duplicate provider records or external API calls.
+Provider-specific hosting domain model and orchestration boundary.
+
+Modules: authentication, capabilities, docs, events, lifecycle, models, schemas, security, services, tests.
+
+This package defines structure and contracts only. Do not claim live provider connectivity or execute provisioning, billing, DNS or destructive actions without verified provider contracts and explicit authorization.
