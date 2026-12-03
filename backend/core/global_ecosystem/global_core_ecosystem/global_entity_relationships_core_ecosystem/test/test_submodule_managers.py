@@ -6,7 +6,10 @@ manager discovery must not be used as a category count.
 """
 from pathlib import Path
 import importlib
+import importlib.util
 import json
+import sys
+import types
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,13 +18,23 @@ CATEGORY_DIRS = [ROOT / item["directory"] for item in INVENTORY["categories"]]
 
 
 def load_category_manager(folder: Path):
-    """Load a category manager through its real package so relative imports work."""
-    package = (
-        "backend.core.global_ecosystem.global_core_ecosystem."
-        "global_entity_relationships_core_ecosystem"
+    """Load manager with package-relative imports, bypassing legacy __init__.py."""
+    package_name = f"_relationship_category_{folder.name}"
+    package = types.ModuleType(package_name)
+    package.__path__ = [str(folder)]
+    package.__package__ = package_name
+    sys.modules[package_name] = package
+
+    module_name = f"{package_name}.manager"
+    spec = importlib.util.spec_from_file_location(
+        module_name, folder / "manager.py"
     )
-    module_name = f"{package}.{folder.name}.manager"
-    return importlib.import_module(module_name)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Cannot load manager: {folder / 'manager.py'}")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[module_name] = module
+    spec.loader.exec_module(module)
+    return module
 
 
 class SubmoduleContractTests(unittest.TestCase):
