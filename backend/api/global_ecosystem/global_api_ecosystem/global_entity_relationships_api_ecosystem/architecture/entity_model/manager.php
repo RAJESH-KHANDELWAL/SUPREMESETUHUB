@@ -107,6 +107,6 @@ final class EntityModelManager
     public static function status(): array
     {
         $data = self::catalog();
-        return ['success' => true, 'component' => 'entity_model', 'ecosystem_type' => 'API', 'read_only' => true, 'production_ready' => false, 'catalog_count' => count($data['entity_types] ?? [])];
+        return ['success' => true, 'component' => 'entity_model', 'ecosystem_type' => 'API', 'read_only' => true, 'production_ready' => false, 'catalog_count' => count($data['entity_types'] ?? [])];
     }
 }
