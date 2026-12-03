@@ -7,6 +7,15 @@
 - **State:** Root catalog foundation; external connection is not configured.
 - **Coverage:** 18 taxonomy groups and 184 category namespaces.
 
+## Four-layer architecture
+
+1. **GOOGLE CORE ECOSYSTEM** — canonical product identity, taxonomy, contracts and policy.
+2. **GOOGLE API ECOSYSTEM** — verified API contracts, authentication boundaries and transport adapters.
+3. **GOOGLE ENGINE ECOSYSTEM** — execution, processing and database-engine/runtime operations.
+4. **GOOGLE STORAGE ECOSYSTEM** — persistent records, objects, files, snapshots, backups and storage metadata.
+
+These layers share product identifiers but have separate responsibilities. Storage is not the database query engine. A storage server or storage service provides durable persistence; the server infrastructure hosting it is a separate deployment concern.
+
 ## Standard root package structure
 - `__init__.py` — public package export
 - `ecosystem_config.py` — runtime configuration; no embedded secrets

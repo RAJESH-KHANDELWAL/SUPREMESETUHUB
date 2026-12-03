@@ -8,6 +8,15 @@
 
 This layer owns product-specific Google API discovery metadata, verified API contracts, authentication boundaries, SDK/client adapters, transport, request/response normalization, quotas and API-specific errors. It must not duplicate Core product identity or claim a live connection from catalog presence.
 
+## Four-layer architecture
+
+1. **GOOGLE CORE ECOSYSTEM** — canonical product identity, taxonomy, capabilities, contracts and policy.
+2. **GOOGLE API ECOSYSTEM** — verified API contracts, authentication boundaries, SDK/client adapters and transport.
+3. **GOOGLE ENGINE ECOSYSTEM** — execution, processing and database-engine/runtime operations.
+4. **GOOGLE STORAGE ECOSYSTEM** — durable persistence, records, objects, files, snapshots, backups and storage metadata.
+
+The layers share stable product identifiers but retain separate responsibilities. API presence does not imply that an API is enabled, authorized or reachable; likewise, Engine and Storage catalog entries do not imply live execution or persistence.
+
 ## Product structure
 
 Each Google product has a corresponding direct child folder named `google_<product_slug>_api_ecosystem/`, matching the Core product slug. Its product-level entry points are `manager.py` and `manager.php`. Preserve existing adapters and supporting files where they are correct; do not create nested product-name or parallel API trees.
