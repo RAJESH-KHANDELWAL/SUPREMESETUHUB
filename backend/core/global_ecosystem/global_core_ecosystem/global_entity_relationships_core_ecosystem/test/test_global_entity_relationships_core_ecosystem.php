@@ -14,8 +14,8 @@ foreach (new DirectoryIterator($root) as $entry) {
         $categories[] = $dir;
     }
 }
-if (count($categories) !== 36) {
-    fwrite(STDERR, 'Expected 36 CORE category packages; found ' . count($categories) . PHP_EOL);
+if (count($categories) !== 38) {
+    fwrite(STDERR, 'Expected 38 CORE category packages; found ' . count($categories) . PHP_EOL);
     exit(1);
 }
 require_once $root . '/manager.php';
@@ -25,4 +25,4 @@ if (($status['live_connection_verified'] ?? null) !== false
     fwrite(STDERR, 'CORE manager must remain metadata-only.' . PHP_EOL);
     exit(1);
 }
-echo "CORE ecosystem PHP smoke test passed (36 categories)." . PHP_EOL;
+echo "CORE ecosystem PHP smoke test passed (38 categories)." . PHP_EOL;

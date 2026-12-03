@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "artifact_type": "CORE_CATEGORY_PACKAGE_INVENTORY",
   "parent_ecosystem_id": "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM",
-  "category_count": 36,
+  "category_count": 38,
   "categories": [
     {
       "directory": "adult_affiliate_referral_relationships_core_ecosystem",
@@ -219,6 +219,18 @@
       "manifest": "trust_safety_moderation_relationships_core_ecosystem/ecosystem_manifest.json",
       "config": "trust_safety_moderation_relationships_core_ecosystem/ecosystem_config.py",
       "service": "trust_safety_moderation_relationships_core_ecosystem/service.py"
+    },
+    {
+      "directory": "personal_relationships_core_ecosystem",
+      "manifest": "personal_relationships_core_ecosystem/ecosystem_manifest.json",
+      "config": "personal_relationships_core_ecosystem/ecosystem_config.py",
+      "service": "personal_relationships_core_ecosystem/service.py"
+    },
+    {
+      "directory": "individual_relationships_core_ecosystem",
+      "manifest": "individual_relationships_core_ecosystem/ecosystem_manifest.json",
+      "config": "individual_relationships_core_ecosystem/ecosystem_config.py",
+      "service": "individual_relationships_core_ecosystem/service.py"
     }
   ]
 }

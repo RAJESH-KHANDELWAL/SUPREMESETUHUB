@@ -9,7 +9,7 @@ final class GlobalEntityRelationshipsAPIManager
         return [
             'success' => true,
             'ecosystem_id' => 'GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM',
-            'category_count' => 36,
+            'category_count' => 38,
             'category_managers' => 'Each API category exposes manager.py and manager.php',
             'write_api_enabled' => false,
             'authentication_middleware_connected' => false,
