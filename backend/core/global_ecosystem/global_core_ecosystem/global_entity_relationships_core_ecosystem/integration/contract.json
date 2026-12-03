@@ -1,9 +1,10 @@
 {
   "contract_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-CORE-INTEGRATION",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "owner": "GLOBAL_ENTITY_RELATIONSHIPS_CORE_ECOSYSTEM",
   "authority": "CORE_OWNS_PREDICATE_AND_POLICY_SEMANTICS",
-  "api_role": "READ_ONLY_QUERY_AND_TRANSPORT",
+  "api_role": "READ_ONLY_QUERY_TRANSPORT_AND_VALIDATION_REQUESTS",
+  "runtime_adapter": "API integration/core_adapter.py delegates to CORE manager",
   "policy": {
     "required_fields": [
       "relationship_id",
@@ -20,15 +21,19 @@
       "EXPIRED"
     ],
     "verified_requires_evidence": true,
-    "evidence_url_schemes": [
-      "http",
-      "https"
-    ],
+    "evidence_url_schemes": ["http", "https"],
     "metadata_must_be_object": true
   },
   "provenance": {
     "source_urls_required_for_verified": true,
     "claims_are_not_independently_verified": true
   },
-  "runtime_status": "CONTRACT_ONLY_LIVE_WIRING_NOT_ASSERTED"
+  "runtime_status": "IN_PROCESS_API_ADAPTER_IMPLEMENTED_EXTERNAL_AND_DEPLOYMENT_VERIFICATION_PENDING",
+  "excluded_capabilities": [
+    "persistent_writes",
+    "external_provider_calls",
+    "identity_verification",
+    "consent_verification",
+    "live_relationship_verification"
+  ]
 }
