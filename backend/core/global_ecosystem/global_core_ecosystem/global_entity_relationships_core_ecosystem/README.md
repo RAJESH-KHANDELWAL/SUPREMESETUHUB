@@ -11,20 +11,27 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 - `manager.py`: status, category inventory and policy entry point.
 - `service.py`: application-facing read-only facade.
 - `orchestrator.py`: discovery and health coordination.
+- `integration/contract.json`: API-to-CORE policy ownership and integration contract.
 - `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
 - `coverage_areas/`: area-specific semantic contracts for all 301 master-inventory coverage areas.
 - `data/`: standards source registry, predicate registry and master-catalog reference helpers.
 - `test/`: CORE tests.
-- `validate_structure_count.py`: recursive CORE-only file/folder counter and 2,468-entry target validator.
-- `structure_inventory.json`: measured count snapshot for this revision.
+- `validate_structure_count.py`: recursive CORE-only file/folder counter and 2,468-file + 2,468-directory minimum validator.
+- `structure_inventory.json`: measured count snapshot for the recorded revision.
 
 The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 49-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
 
 ## Folder/file target
 
-**Target met.** The CORE ecosystem currently contains **2,705 combined file and directory entries** (1,884 files + 821 directories, including the ecosystem root), independently exceeding its minimum target of 2,468 by 237 entries. API entries are never included in the CORE count.
+**Target met.**
 
-Run `python validate_structure_count.py` to recheck the current checkout. The validator fails if the CORE-only count falls below 2,468.
+At commit `5177cc9e91e35d458bcf1729e3489a49dedcf1f1`, the untruncated recursive GitHub tree audit counted:
+
+- **2,469 directories** (including the ecosystem root)
+- **3,534 files**
+- **6,003 combined entries**
+
+The CORE independently exceeds the minimum of 2,468 directories and 2,468 files. API entries are never included in the CORE count. The local Python validator command is `python validate_structure_count.py`; it was not executed as part of this GitHub tree audit.
 
 ## Coverage contracts and semantics
 
