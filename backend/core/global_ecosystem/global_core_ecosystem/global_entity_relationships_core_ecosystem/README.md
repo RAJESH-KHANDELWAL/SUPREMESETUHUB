@@ -11,7 +11,7 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 - `manager.py`: status, category inventory and policy entry point.
 - `service.py`: application-facing read-only facade.
 - `orchestrator.py`: discovery and health coordination.
-- `official_global_inventory/global_relationships_master_inventory.json`: expanded project-curated master inventory covering 48 relationship domains and cross-cutting classification requirements.
+- `official_global_inventory/global_relationships_master_inventory.json`: expanded project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
 - `data/`: standards source registry, predicate registry and master-catalog reference helpers.
 - `test/`: CORE tests.
 
