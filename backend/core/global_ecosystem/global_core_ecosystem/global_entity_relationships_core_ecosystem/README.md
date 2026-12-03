@@ -4,7 +4,7 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 
 ## Package layout
 
-- `catalog.py`: root and 38 implemented domain package entries.
+- `catalog.py`: root and implemented domain package entries.
 - `registry.py`: deterministic in-memory category registry.
 - `models.py`: typed metadata contract.
 - `policy.py`: relationship and evidence validation.
@@ -12,40 +12,32 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 - `service.py`: application-facing read-only facade.
 - `orchestrator.py`: discovery and health coordination.
 - `integration/contract.json`: API-to-CORE policy ownership and integration contract.
-- `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
-- `coverage_areas/`: area-specific semantic contracts for all 301 master-inventory coverage areas.
-- `data/`: standards source registry, predicate registry and master-catalog reference helpers.
-- `test/`: CORE tests.
-- `validate_structure_count.py`: recursive CORE-only file/folder counter and 2,468-file + 2,468-directory minimum validator.
-- `structure_inventory.json`: measured count snapshot for the recorded revision.
+- `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains.
+- `coverage_areas/`: area-specific semantic contracts for the 301 master-inventory coverage areas.
+- `data/`, `test/`: standards references, registries and tests.
 
-The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 49-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
+## Folder-count status — corrected
 
-## Folder/file target
+The previous documentation counted recursive directories (including nested folders under `coverage_matrix/`) and incorrectly described that recursive count as satisfying the direct-child-folder requirement.
 
-**Target met.**
+At the audited `main` revision `83cc7e79be8915f71092de0d0c4e9f443c80668c`:
 
-At commit `5177cc9e91e35d458bcf1729e3489a49dedcf1f1`, the untruncated recursive GitHub tree audit counted:
+- **48 direct child directories** are visible immediately inside this CORE ecosystem root.
+- **36** of those are named `*_ecosystem` category packages.
+- This is **not** the requested minimum of 2,468 direct relationship-package folders.
+- The earlier recursive snapshot is historical and must not be used as proof of the direct-folder target.
 
-- **2,469 directories** (including the ecosystem root)
-- **3,534 files**
-- **6,003 combined entries**
-
-The CORE independently exceeds the minimum of 2,468 directories and 2,468 files. API entries are never included in the CORE count. The local Python validator command is `python validate_structure_count.py`; it was not executed as part of this GitHub tree audit.
+The 49-domain master inventory and 301 coverage areas are project-curated taxonomy inputs, not a universal official taxonomy. New direct packages must have distinct, documented relationship scopes; numbered or duplicate placeholder folders do not count as valid domain coverage.
 
 ## Coverage contracts and semantics
 
-Each of the 301 coverage-area folders has a dedicated semantic contract. These specify the canonical subject-predicate-object edge, relationship qualifiers, allowed bases, validation rules and interpretation boundaries. They are taxonomy specifications, not live relationship records or independent verification of real-world claims.
+Coverage-area contracts specify canonical subject-predicate-object edges, relationship qualifiers, allowed bases, validation rules and interpretation boundaries. They are taxonomy specifications, not live relationship records or independent verification of real-world claims.
 
 ## Standards and predicate authority
 
 - `data/official_semantic_standards_registry.json` records standards and jurisdictional sources with their authority types distinguished.
 - RDF supplies a graph data model; OWL supplies ontology semantics; SKOS supports controlled taxonomies; SHACL supports graph validation; PROV-O supports provenance.
 - Domain-specific relationship terms remain project-curated unless a relevant standard or jurisdictional source explicitly defines them.
-
-## Master catalog alignment
-
-Reference: `backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json`. The CORE references this master catalog and does not copy or mutate its entries.
 
 ## Scope
 
