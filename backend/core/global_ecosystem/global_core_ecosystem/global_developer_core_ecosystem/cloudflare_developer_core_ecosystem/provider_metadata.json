@@ -1,0 +1,10 @@
+{
+  "provider_id": "cloudflare",
+  "name": "Cloudflare Developers",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "cloud_developer_platforms",
+  "documentation_url": "https://developers.cloudflare.com/",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false
+}

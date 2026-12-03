@@ -1,0 +1,74 @@
+{
+  "ecosystem_id": "GLOBAL-AGRICULTURE-FOOD-NATURAL-RESOURCES-HUMAN-ANIMAL-CORE-ECOSYSTEM",
+  "domain_count": 12,
+  "domains": [
+    {
+      "domain_id": "agriculture_and_farming",
+      "name": "Agriculture and Farming",
+      "package": "agriculture_and_farming_core_ecosystem"
+    },
+    {
+      "domain_id": "food_systems",
+      "name": "Food Systems",
+      "package": "food_systems_core_ecosystem"
+    },
+    {
+      "domain_id": "natural_resources",
+      "name": "Natural Resources",
+      "package": "natural_resources_core_ecosystem"
+    },
+    {
+      "domain_id": "water_and_irrigation",
+      "name": "Water and Irrigation",
+      "package": "water_and_irrigation_core_ecosystem"
+    },
+    {
+      "domain_id": "human_and_communities",
+      "name": "Human and Communities",
+      "package": "human_and_communities_core_ecosystem"
+    },
+    {
+      "domain_id": "animal_and_livestock",
+      "name": "Animal and Livestock",
+      "package": "animal_and_livestock_core_ecosystem"
+    },
+    {
+      "domain_id": "fisheries_and_aquaculture",
+      "name": "Fisheries and Aquaculture",
+      "package": "fisheries_and_aquaculture_core_ecosystem"
+    },
+    {
+      "domain_id": "climate_and_environment",
+      "name": "Climate and Environment",
+      "package": "climate_and_environment_core_ecosystem"
+    },
+    {
+      "domain_id": "research_and_knowledge",
+      "name": "Research and Knowledge",
+      "package": "research_and_knowledge_core_ecosystem"
+    },
+    {
+      "domain_id": "technology_and_innovation",
+      "name": "Technology and Innovation",
+      "package": "technology_and_innovation_core_ecosystem"
+    },
+    {
+      "domain_id": "trade_and_market_access",
+      "name": "Trade and Market Access",
+      "package": "trade_and_market_access_core_ecosystem"
+    },
+    {
+      "domain_id": "governance_and_standards",
+      "name": "Governance and Standards",
+      "package": "governance_and_standards_core_ecosystem"
+    }
+  ],
+  "standard_files": [
+    "__init__.py",
+    "README.md",
+    "catalog.py",
+    "manager.py",
+    "manager.php"
+  ],
+  "api_layer_owns_network_access": true
+}

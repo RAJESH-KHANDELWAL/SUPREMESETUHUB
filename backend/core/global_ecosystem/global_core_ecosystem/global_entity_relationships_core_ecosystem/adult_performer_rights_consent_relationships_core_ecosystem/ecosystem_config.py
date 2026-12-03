@@ -1,0 +1,8 @@
+"""Category configuration for Adult Performer Rights Consent Relationships."""
+CATEGORY_KEY = "adult_performer_rights_consent_relationships"
+CATEGORY_NAME = "Adult Performer Rights Consent Relationships"
+ECOSYSTEM_ID = "ADULT-PERFORMER-RIGHTS-CONSENT-RELATIONSHIPS-CORE-ECOSYSTEM"
+PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
+IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
+PERSISTENCE_ENABLED = False
+LIVE_INTEGRATION_VERIFIED = False

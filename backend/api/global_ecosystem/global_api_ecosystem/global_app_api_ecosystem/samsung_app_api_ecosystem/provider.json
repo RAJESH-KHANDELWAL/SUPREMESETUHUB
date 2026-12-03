@@ -1,0 +1,26 @@
+{
+  "id": "samsung",
+  "name": "Samsung",
+  "category": "global_vendor",
+  "origin": "global",
+  "ecosystem_kind": "device_app_ecosystem",
+  "application_examples": "Galaxy Store, Samsung Health, SmartThings",
+  "api_documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "official_documentation_url": "https://developer.samsung.com/",
+  "access_status": "ACCESS_REQUIREMENTS_NOT_ASSESSED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "verification_note": "Official developer/documentation URL recorded; product-level API availability, entitlements, scopes and regional access still require validation.",
+  "layer": "API",
+  "package_status": "NOT_CONFIGURED",
+  "module_ids": [
+    "providers",
+    "authentication",
+    "clients",
+    "endpoints",
+    "adapters",
+    "schemas",
+    "rate_limits",
+    "webhooks"
+  ]
+}

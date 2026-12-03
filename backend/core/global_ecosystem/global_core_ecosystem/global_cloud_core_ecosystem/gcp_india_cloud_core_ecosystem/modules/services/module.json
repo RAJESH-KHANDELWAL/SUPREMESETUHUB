@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "module_id": "services",
+  "provider_id": "gcp_india",
+  "layer": "CORE",
+  "status": "CATALOG_ONLY",
+  "responsibility": "Provider service families and capability classification.",
+  "network_calls_enabled": false,
+  "live_connection_verified": false,
+  "source_of_truth": "provider.json"
+}

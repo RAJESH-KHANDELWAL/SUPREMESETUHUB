@@ -1,0 +1,1 @@
+"""Embeddings DigitalOcean API package."""

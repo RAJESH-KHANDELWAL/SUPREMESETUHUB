@@ -1,0 +1,6 @@
+"""Offline CORE facade: Azure DNS."""
+PROVIDER_ID="azure"
+PROVIDER_NAME="Azure DNS"
+CATEGORY="cloud_dns"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

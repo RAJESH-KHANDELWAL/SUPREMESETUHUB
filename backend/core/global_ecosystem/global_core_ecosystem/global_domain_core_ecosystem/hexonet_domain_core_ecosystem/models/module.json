@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "provider_id": "hexonet",
+  "name": "HEXONET",
+  "category": "registrar_reseller",
+  "layer": "CORE",
+  "documentation_url": null,
+  "documentation_reference_status": "NOT_VERIFIED",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false,
+  "network_calls_enabled": false,
+  "module": "models",
+  "description": "Domain, zone, record, nameserver and certificate models",
+  "status": "CONTRACT_SCAFFOLD"
+}

@@ -1,0 +1,13 @@
+{
+  "provider_id": "google_play",
+  "provider_name": "Google Play",
+  "layer": "API",
+  "module_id": "rate_limits",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "Official quota metadata only; unknown limits stay unspecified.",
+  "official_documentation_url": "https://developers.google.com/android-publisher",
+  "api_documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "live_connection_verified": false,
+  "network_calls_enabled": false,
+  "credentials_configured": false
+}

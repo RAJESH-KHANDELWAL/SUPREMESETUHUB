@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "module_id": "events",
+  "provider_id": "ctrls",
+  "layer": "CORE",
+  "status": "CATALOG_ONLY",
+  "responsibility": "Event and notification concepts; no event subscription is active.",
+  "network_calls_enabled": false,
+  "live_connection_verified": false,
+  "source_of_truth": "provider.json"
+}

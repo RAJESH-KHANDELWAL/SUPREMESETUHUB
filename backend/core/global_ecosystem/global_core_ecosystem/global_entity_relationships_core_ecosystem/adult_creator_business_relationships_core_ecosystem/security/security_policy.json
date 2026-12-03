@@ -1,0 +1,9 @@
+{
+  "artifact_type": "CORE_SECURITY_POLICY",
+  "least_privilege": true,
+  "secret_storage": "PROHIBITED_IN_CORE",
+  "sensitive_personal_attribute_inference": false,
+  "adult_industry_scope": "lawful_business_metadata_only",
+  "age_and_consent_safeguards_required": true,
+  "verification_requires_evidence": true
+}

@@ -1,0 +1,15 @@
+{
+  "module_id": "services",
+  "domain_id": "AI_RESEARCH_AND_SCIENTIFIC_DISCOVERY",
+  "domain_name": "AI Research and Scientific Discovery",
+  "layer": "CORE",
+  "module_name": "Services",
+  "purpose": "Provider-neutral service contracts; execution belongs to the runtime layer.",
+  "status": "CATALOG_DEFINED",
+  "scope": "Domain-specific contract catalogue; extend only with reviewed, non-duplicate entries.",
+  "catalog_version": "1.0.0",
+  "service_contracts": [],
+  "execution_owner": "GLOBAL_AI_ENGINE_OR_APPLICATION",
+  "execution_enabled": false,
+  "provider_neutral": true
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Global Entity Relationship Record",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "relationship_id",
+    "source_entity_id",
+    "target_entity_id",
+    "relationship_type"
+  ],
+  "properties": {
+    "relationship_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_entity_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_entity_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "relationship_type": {
+      "type": "string",
+      "enum": [
+        "owns",
+        "operates",
+        "publishes",
+        "distributes",
+        "parent_of",
+        "subsidiary_of",
+        "brand_of",
+        "founded_by",
+        "partner_of",
+        "resells",
+        "provides_api_to",
+        "hosts_content_for",
+        "licenses_content_to",
+        "age_verifies_for",
+        "verifies_consent_for",
+        "moderates_for",
+        "processes_payments_for",
+        "handles_payouts_for",
+        "provides_safety_support_to",
+        "supplies_technology_to",
+        "affiliated_with"
+      ]
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "UNVERIFIED",
+        "PENDING_REVIEW",
+        "VERIFIED",
+        "REJECTED",
+        "EXPIRED"
+      ],
+      "default": "UNVERIFIED"
+    },
+    "source_urls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://"
+      }
+    },
+    "metadata": {
+      "type": "object"
+    }
+  }
+}
