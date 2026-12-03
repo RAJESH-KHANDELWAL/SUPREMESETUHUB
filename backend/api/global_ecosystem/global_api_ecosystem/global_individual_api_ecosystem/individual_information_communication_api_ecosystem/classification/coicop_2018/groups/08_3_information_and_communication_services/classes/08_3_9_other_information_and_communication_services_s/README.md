@@ -1,0 +1,9 @@
+# 08.3.9 — Other information and communication services (S)
+
+- Level: class
+- Parent: 08.3
+- Direct child categories: 3
+- Layer: API
+- Status: taxonomy scaffold only; no live endpoint is implied.
+
+Official source: https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt

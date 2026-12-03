@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "05.3.3",
+  "title": "Repair, installation and hire of household appliances (S)",
+  "level": "class",
+  "parent_code": "05.3",
+  "children": [
+    {
+      "code": "05.3.3.0",
+      "title": "Repair, installation and hire of household appliances (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

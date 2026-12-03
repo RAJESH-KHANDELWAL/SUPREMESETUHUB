@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "08.2",
+  "title": "SOFTWARE EXCLUDING GAMES",
+  "level": "group",
+  "parent_code": "08",
+  "children": [
+    {
+      "code": "08.2.0",
+      "title": "Software (S)",
+      "level": "class"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}
