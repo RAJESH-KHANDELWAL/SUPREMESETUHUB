@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "ECOSYSTEM_STRUCTURE_COUNT_SNAPSHOT",
+  "ecosystem": "CORE",
+  "root": "backend/core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem",
+  "count_method": "Descendant regular files + descendant directories + ecosystem root; symlinks count as files and are not traversed; Git does not store empty directories.",
+  "target_entries": 2468,
+  "observed_at_commit": "18042622413ca32594528c21c1f0f4170d80f33d",
+  "observed_files": 1581,
+  "observed_directories_including_root": 470,
+  "observed_total_entries": 2051,
+  "remaining_to_target_at_observation": 417,
+  "status": "BELOW_TARGET",
+  "validator": "validate_structure_count.py",
+  "note": "Snapshot is for the parent commit. Run the validator for the live checkout. API and CORE are counted independently."
+}

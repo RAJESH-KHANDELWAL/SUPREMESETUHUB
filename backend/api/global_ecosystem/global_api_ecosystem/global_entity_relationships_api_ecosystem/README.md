@@ -8,13 +8,19 @@ A shared, read-only API surface for source-aware directed relationships between 
 - `routes.py`: HTTP route declarations.
 - `service.py`: read-only application service.
 - `category_inventory.json` and `category_loader.py`: 38 implemented category package entries.
-- `official_global_inventory/global_relationships_master_inventory.json`: expanded project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
+- `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
 - `schema/`: JSON Schema contracts.
 - `data/`: local relationship records, standards references and capability registry.
 - `test/`: API contract tests.
 - Each category package has API-specific modules and entry points.
+- `validate_structure_count.py`: recursive API-only file/folder counter and 2,468-entry target validator.
+- `structure_inventory.json`: measured count snapshot for the commit identified inside that file.
 
-The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 48-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
+The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 49-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
+
+## Folder/file target
+
+The API ecosystem has its own independent minimum target of 2,468 combined file and directory entries. The current measured baseline is recorded in `structure_inventory.json`; it is below target. Run `python validate_structure_count.py --allow-below-target` to inspect the current count, or omit the flag to make an unmet target fail validation. CORE entries are never included in the API count.
 
 ## Standards and authority boundaries
 

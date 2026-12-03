@@ -11,11 +11,17 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 - `manager.py`: status, category inventory and policy entry point.
 - `service.py`: application-facing read-only facade.
 - `orchestrator.py`: discovery and health coordination.
-- `official_global_inventory/global_relationships_master_inventory.json`: expanded project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
+- `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
 - `data/`: standards source registry, predicate registry and master-catalog reference helpers.
 - `test/`: CORE tests.
+- `validate_structure_count.py`: recursive CORE-only file/folder counter and 2,468-entry target validator.
+- `structure_inventory.json`: measured count snapshot for the commit identified inside that file.
 
-The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 48-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
+The 38 package entries are an implementation inventory, not the limit of the relationship taxonomy. The 49-domain master inventory is a separate conceptual coverage inventory. Neither is claimed to be a single official universal taxonomy.
+
+## Folder/file target
+
+The CORE ecosystem has its own independent minimum target of 2,468 combined file and directory entries. The current measured baseline is recorded in `structure_inventory.json`; it is below target. Run `python validate_structure_count.py --allow-below-target` to inspect the current count, or omit the flag to make an unmet target fail validation. API entries are never included in the CORE count.
 
 ## Standards and predicate authority
 
