@@ -2,20 +2,28 @@
 from __future__ import annotations
 from typing import Any, Callable
 from urllib.parse import quote
+from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.transport import GoogleRESTAPIService
+
+class GoogleCloudStorageRESTTransport(GoogleRESTAPIService):
+    """Google Cloud Storage JSON API endpoint using the shared API transport."""
+    API_ROOT = "https://storage.googleapis.com/storage/v1"
+    SERVICE_NAME = "Google Cloud Storage"
 
 class GoogleCloudStorageAdapter:
     """Thin storage adapter using the API layer's shared Google REST transport.
 
     A token provider is called for every request; access tokens are never retained.
     """
-    def __init__(self, *, transport: Any, access_token_provider: Callable[[], str], project_id: str) -> None:
-        if not callable(getattr(transport,"request",None)):
+    def __init__(self, *, access_token_provider: Callable[[], str], project_id: str,
+                 transport: Any | None = None) -> None:
+        selected_transport = transport if transport is not None else GoogleCloudStorageRESTTransport()
+        if not callable(getattr(selected_transport,"request",None)):
             raise TypeError("GOOGLE_REST_TRANSPORT_REQUIRED")
         if not callable(access_token_provider):
             raise TypeError("GOOGLE_ACCESS_TOKEN_PROVIDER_REQUIRED")
         if not isinstance(project_id,str) or not project_id.strip():
             raise ValueError("GOOGLE_CLOUD_PROJECT_ID_REQUIRED")
-        self.transport=transport
+        self.transport=selected_transport
         self.access_token_provider=access_token_provider
         self.project_id=project_id.strip()
 
@@ -53,4 +61,4 @@ class GoogleCloudStorageAdapter:
         path=f"b/{quote(bucket.strip(),safe='')}/o/{quote(object_name,safe='')}"
         return self._request("GET",path)
 
-__all__=["GoogleCloudStorageAdapter"]
+__all__=["GoogleCloudStorageAdapter","GoogleCloudStorageRESTTransport"]
