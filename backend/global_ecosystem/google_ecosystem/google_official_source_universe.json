@@ -518,6 +518,19 @@
         "service_integration"
       ],
       "Curated developer-facing platform/framework directory; overlaps other catalogues."
+    ],
+    [
+      "google_play_services_android_dependencies",
+      "Google Play services Android SDK dependencies and Gradle plugins",
+      "https://developers.google.com/android/guides/setup",
+      "official_android_sdk_dependency_directory",
+      [
+        "android_sdk",
+        "android_library",
+        "android_testing_library",
+        "gradle_plugin"
+      ],
+      "69 Android dependency entries and 2 Gradle plugin entries; source records are not a Google-wide product total."
     ]
   ],
   "entity_type_counts": "NOT_YET_COMPUTED",
@@ -577,6 +590,20 @@
       "category_count": 4,
       "retrieved_date": "2026-12-04",
       "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH"
+    },
+    {
+      "source_id": "google_play_services_android_dependencies",
+      "path": "google_official_data/google_play_services_android_dependencies_2026_12_04.json",
+      "entry_count": 71,
+      "unique_exact_names": 71,
+      "category_count": 2,
+      "retrieved_date": "2026-12-04",
+      "source_last_updated": "2026-11-19",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "entity_type_breakdown": {
+        "android_dependency_entries": 69,
+        "gradle_plugin_entries": 2
+      }
     }
   ]
 }
