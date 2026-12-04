@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-code-scanner:16.1.0",
+  "artifact_id": "play-services-code-scanner",
+  "listed_version": "16.1.0",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}

@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-mlkit-image-labeling:16.0.8",
+  "artifact_id": "play-services-mlkit-image-labeling",
+  "listed_version": "16.0.8",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}
