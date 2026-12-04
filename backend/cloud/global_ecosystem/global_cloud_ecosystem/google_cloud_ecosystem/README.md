@@ -28,3 +28,14 @@ Google's commercial product directory separately advertises 150+ products; that 
 ## Safety and implementation status
 
 All entries are catalogue metadata only. No Google Cloud project, billing account, credentials, service account, network, VM, cluster, database, bucket or deployment is configured or created by this package. Live connectivity is **not verified**. Provisioning remains disabled.
+
+## Category and product-record package contract
+
+Each of the 14 documentation categories contains `README.md`, `catalog.json`, `manager.py`, `manager.php` and `test.py`. Each of the 188 indexed product records contains `README.md`, `catalog_scope.json`, `manager.py`, `manager.php` and `test.py`.
+
+- `structure_audit.py` checks category and product-record file completeness.
+- `test_structure.py` provides an offline structural contract test.
+- `official_sources/registry.json` records upstream source references and mapping policy.
+- `official_data/README.md` documents how dated source snapshots and provenance should be preserved.
+
+The 188 entries are documentation-reference records in this repository snapshot, not a claim that Google has exactly 188 commercial products. Managers are read-only metadata interfaces. They do not authenticate to Google Cloud, provision resources, or verify live service connectivity.
