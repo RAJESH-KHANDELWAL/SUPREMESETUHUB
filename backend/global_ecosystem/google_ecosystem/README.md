@@ -36,6 +36,8 @@ Canonical technical implementations and inventory counts are maintained separate
 
 The Google Cloud commercial directory separately advertises 150+ products. Keep that marketing headline distinct from the 188 documentation-reference entries.
 
+A machine-readable cross-layer map is maintained in `technical_layer_registry.json`; it points to each canonical ENGINE, SERVER and CLOUD implementation, its root managers, tests, source registry, scope and non-live status.
+
 ## Official source policy
 
 Google-owned primary sources are registered in `official_source_registry.json`. Each source is refreshed and counted independently. Consumer product directories, Google Cloud documentation references, commercial catalog headlines and API/version discovery records are different datasets. Never add their counts into one global Google product total.
