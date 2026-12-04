@@ -1,9 +1,18 @@
-# GOOGLE ENGINE — OFFICIAL CATALOG PIPELINE
+# GOOGLE ENGINE — OFFICIAL SOURCE REGISTER AND CATALOG PIPELINE
 
-ENGINE validates and normalizes source-attributed product/service and API records received from CORE/API. It removes duplicate identities and prepares a deterministic ingestion batch. It does not own the canonical inventory, fetch remote sources or persist snapshots.
+The ENGINE layer consumes source-attributed product identity from CORE and technical evidence from official Google documentation. It does not claim Google's internal engine architecture.
 
-Flow: CORE product catalog → API Discovery parser → ENGINE validation/normalization → STORAGE snapshot repository.
+## Source hierarchy
 
-No product-to-API relationship is inferred from similar names. Relationships must be verified against official documentation.
+- Google product directory: https://about.google/products/
+- Google developer products: https://developers.google.com/products
+- Google Cloud product documentation: https://docs.cloud.google.com/docs/product-list
+- Google API discovery directory: https://www.googleapis.com/discovery/v1/apis
 
-Official source references: https://about.google/products/ ; https://cloud.google.com/products ; https://docs.cloud.google.com/docs/product-list ; https://www.googleapis.com/discovery/v1/apis
+## Evidence rules
+
+A product-directory listing establishes product identity/discovery only. It does not prove an ENGINE-specific implementation. Each package's mapping remains `NOT_YET_VERIFIED` until product-specific technical documentation supports it.
+
+Flow: CORE product identity → official technical evidence → ENGINE classification/validation → STORAGE snapshot repository.
+
+No product-to-engine relationship is inferred from similar names. No remote sources are fetched and no remote workloads are executed by this metadata catalogue.
