@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "google_developer_develop_directory",
+  "source_title": "Google for Developers — Develop",
+  "source_url": "https://developers.google.com/products/develop/",
+  "retrieved_date": "2026-12-04",
+  "extraction_method": "Structured manual capture of visible platform/framework/service directory sections.",
+  "source_counts": {
+    "directory_entries": 10,
+    "categories": 4
+  },
+  "count_semantics": "10 directory entries spanning platform, framework and service integration categories; these are developer-facing platforms/frameworks, not a complete Google-wide inventory.",
+  "records": [
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:android",
+      "official_name": "Android",
+      "source_category": "Platforms and Operating Systems",
+      "entity_type": "platform",
+      "official_detail_url": "https://developer.android.com/",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:chrome",
+      "official_name": "Chrome",
+      "source_category": "Platforms and Operating Systems",
+      "entity_type": "platform",
+      "official_detail_url": "https://developer.chrome.com/",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:google-cloud-platform",
+      "official_name": "Google Cloud Platform",
+      "source_category": "Platforms and Operating Systems",
+      "entity_type": "cloud_platform",
+      "official_detail_url": "https://cloud.google.com/",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:firebase",
+      "official_name": "Firebase",
+      "source_category": "Services and Integrations",
+      "entity_type": "platform",
+      "official_detail_url": "https://firebase.google.com/",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:flutter",
+      "official_name": "Flutter",
+      "source_category": "Frameworks, IDEs and SDKs",
+      "entity_type": "framework",
+      "official_detail_url": "https://flutter.dev/",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:google-assistant",
+      "official_name": "Google Assistant",
+      "source_category": "Services and Integrations",
+      "entity_type": "platform",
+      "official_detail_url": "https://developers.google.com/assistant",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:google-maps-platform",
+      "official_name": "Google Maps Platform",
+      "source_category": "Services and Integrations",
+      "entity_type": "platform",
+      "official_detail_url": "https://developers.google.com/maps",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:google-workspace",
+      "official_name": "Google Workspace",
+      "source_category": "Services and Integrations",
+      "entity_type": "productivity_platform",
+      "official_detail_url": "https://developers.google.com/workspace",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:tensorflow",
+      "official_name": "TensorFlow",
+      "source_category": "Frameworks, IDEs and SDKs",
+      "entity_type": "software_framework",
+      "official_detail_url": "https://www.tensorflow.org/",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    },
+    {
+      "canonical_candidate_id": "google_developer_develop_directory:youtube",
+      "official_name": "YouTube",
+      "source_category": "Services and Integrations",
+      "entity_type": "platform",
+      "official_detail_url": "https://developers.google.com/youtube",
+      "source_id": "google_developer_develop_directory",
+      "ownership_attribution": "Google-owned/operated developer platform or program as presented by Google for Developers",
+      "verification_status": "OFFICIAL_SOURCE_DIRECTORY_ENTRY",
+      "description": null,
+      "lifecycle_status": "NOT_INFERRED",
+      "layer_mapping_status": "NOT_INFERRED"
+    }
+  ],
+  "limitations": [
+    "This directory is a curated developer entry point, not an exhaustive catalogue of every Google API, SDK or product.",
+    "Some entries overlap with other source catalogues; deduplicate by canonical identity while preserving all source references.",
+    "Google Assistant availability and lifecycle are not inferred from directory presence."
+  ]
+}
