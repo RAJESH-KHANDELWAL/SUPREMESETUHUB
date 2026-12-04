@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "catalog_id": "GOOGLE_CORE_PRODUCT_PACKAGE_COVERAGE_AUDIT",
+  "snapshot_date": "2026-12-04",
+  "main_base_sha": "2603499040901df8eaff39fbb2fc7cd43b743718",
+  "core_root": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem",
+  "counts": {
+    "existing_google_core_product_package_directories_before_expansion": 187,
+    "newly_added_official_directory_package_directories": 42,
+    "current_google_core_product_package_directories": 229,
+    "official_google_products_directory_snapshot_entries": 109,
+    "exact_package_folder_matches_after_expansion": 109,
+    "official_directory_entries_without_dedicated_exact_package_folder": 0
+  },
+  "matching_rule": "For each of the 109 official directory snapshot entries, expected package folder is google_<normalized source slug>_core_ecosystem (retaining a leading google_ already present in the slug). Current directory listing confirms all 109 expected package folders exist. Folder existence is not proof of product-specific research completeness or working integrations.",
+  "audit_conclusion": "All 109 official Google Products Directory snapshot entries now have a dedicated exact-name Core package folder. The Core root contains 229 *_core_ecosystem directories in total; the remaining 120 are additional product, service, domain, family, shared, or technical packages and are not to be counted as entries in the 109-item directory snapshot. Detailed product-specific official source verification and file-parity audit remain separate work.",
+  "required_next_steps": [
+    "Audit each of the 109 directory-listed package folders for README.md, product_manifest.json, manager.py, manager.php, tests, and product-specific official source URLs.",
+    "Replace generic pending profiles only after official product documentation has been reviewed and captured.",
+    "Reconcile the 188 Google Cloud documentation references by entity type and map to existing or new packages without treating every reference as a distinct product.",
+    "Capture and archive the live Google API Discovery directory payload; count API-version entries separately from unique API names.",
+    "Expand and verify the commercial Google Cloud catalogue against the official 150+ headline."
+  ]
+}
