@@ -27,3 +27,15 @@ Provider-specific execution and processing boundaries: operation dispatch, runti
 - STORAGE / DATABASE: persistence and database services, mapped separately.
 
 These are repository-defined technical views, not Google's published architecture taxonomy. Managers report local metadata only; no live connection or remote workload execution is claimed.
+
+## Architecture and registries
+
+- `ENGINE_ARCHITECTURE.md`: responsibilities, data flow, package contract, evidence levels and safety boundaries.
+- `engine_capability_taxonomy.json`: repository-defined capability vocabulary, not a Google-published taxonomy.
+- `product_engine_mapping_matrix.json`: the 64 product namespaces and their current technical evidence status.
+- `official_sources/registry.json`: official Google source registry and mapping policy.
+- `structure_audit.py`: package-file and central-matrix parity audit.
+
+## Evidence and validation
+
+Technical mappings must cite product-specific official Google documentation and identify the exact capability supported. Keep unsupported mappings pending; do not infer implementation from a product name, API listing or folder existence. Offline tests validate repository contracts only; they do not prove OAuth authorization, API enablement, quota eligibility, live connectivity, remote execution or production readiness.
