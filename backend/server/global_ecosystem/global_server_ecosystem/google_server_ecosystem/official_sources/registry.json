@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "repository_layer": "SERVER",
+  "taxonomy_owner": "SUPREMESETUHUB",
+  "google_published_layer_taxonomy": false,
+  "sources": [
+    {"id":"google_cloud_products","title":"Google Cloud products and services","url":"https://cloud.google.com/products","source_type":"official_product_directory","supports":"Public product identity and categories"},
+    {"id":"google_cloud_product_reference","title":"Google Cloud products at a glance","url":"https://docs.cloud.google.com/docs/product-list","source_type":"official_documentation_reference","supports":"Documented service capabilities"},
+    {"id":"google_compute_overview","title":"Google compute overview","url":"https://docs.cloud.google.com/docs/compute-area/overview","source_type":"official_architecture_documentation","supports":"IaaS and managed compute responsibility boundaries"},
+    {"id":"compute_engine_docs","title":"Compute Engine documentation","url":"https://docs.cloud.google.com/compute/docs","source_type":"official_product_documentation","supports":"VM hosting, lifecycle, instance operations and references"}
+  ],
+  "mapping_policy": "Only map documented hosting, deployment, server/VM, network, edge, load-balancing, operations, or observability capabilities. Do not equate every Google product with a server product.",
+  "live_connectivity_verified": false,
+  "resources_provisioned": false
+}
