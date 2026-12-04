@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google AdSense",
+    "slug": "adsense",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "server"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "official_sources": [
+    {
+      "name": "Google products and services",
+      "url": "https://about.google/products/",
+      "source_owner": "Google",
+      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+}
