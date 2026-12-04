@@ -29,6 +29,7 @@ DEVELOPER_PRODUCTS_URL = "https://developers.google.com/products"
 DEVELOPER_DEVELOP_URL = "https://developers.google.com/products/develop/"
 FIREBASE_BUILD_URL = "https://firebase.google.com/products-build"
 FIREBASE_RUN_URL = "https://firebase.google.com/products-run"
+ANDROID_PACKAGE_INDEX_URL = "https://developers.google.com/android/reference/packages"
 
 
 def fetch_bytes(url: str, timeout: int = 45) -> bytes:
@@ -187,10 +188,40 @@ def normalize_html_catalogue(url: str, source_id: str, retrieved_at: str) -> dic
     }
 
 
+
+def normalize_android_package_index(html: str, retrieved_at: str) -> dict[str, Any]:
+    """Extract package namespace identifiers, never Java classes or product claims."""
+    pattern = r"\\b(?:com\\.google\\.(?:android\\.gms|android\\.vending|mlkit)|com\\.google\\.ads\\.interactivemedia)\\.[A-Za-z0-9_.]+"
+    package_names = sorted(set(re.findall(pattern, html)))
+    records = [{
+        "canonical_candidate_id": f"google-play-services-package:{stable_id(name)}",
+        "package_namespace": name,
+        "source_id": "google_play_services_package_index",
+        "entity_type": "java_package_namespace",
+        "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+        "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    } for name in package_names]
+    return {
+        "schema_version": "1.0.0",
+        "source_id": "google_play_services_package_index",
+        "source_url": ANDROID_PACKAGE_INDEX_URL,
+        "retrieved_at_utc": retrieved_at,
+        "source_kind": "official_android_reference_package_index",
+        "record_count": len(records),
+        "records": records,
+        "count_semantics": "Distinct package namespace strings extracted from the official reference page; not products, APIs, SDK dependencies, or class counts.",
+        "warnings": [
+            "Package namespaces can be nested and overlap; do not sum with dependency catalogue entries.",
+            "A namespace is not automatically a separately installable SDK or product.",
+            "Package index membership does not prove current lifecycle or independent ownership."
+        ]
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", default="google_official_data/source_refresh")
-    parser.add_argument("--source", choices=["api-discovery", "cloud-docs", "about-products", "maps-platform", "workspace-products", "developer-products", "developer-develop", "firebase-build", "firebase-run", "all"], default="all")
+    parser.add_argument("--source", choices=["api-discovery", "cloud-docs", "about-products", "maps-platform", "workspace-products", "developer-products", "developer-develop", "firebase-build", "firebase-run", "android-package-index", "all"], default="all")
     args = parser.parse_args()
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=True)
@@ -205,6 +236,7 @@ def main() -> int:
         "developer-develop": lambda: normalize_html_catalogue(DEVELOPER_DEVELOP_URL, "google_developer_develop_directory", retrieved),
         "firebase-build": lambda: normalize_html_catalogue(FIREBASE_BUILD_URL, "firebase_products_build", retrieved),
         "firebase-run": lambda: normalize_html_catalogue(FIREBASE_RUN_URL, "firebase_products_run", retrieved),
+        "android-package-index": lambda: normalize_android_package_index(fetch_bytes(ANDROID_PACKAGE_INDEX_URL).decode("utf-8", errors="replace"), retrieved),
     }
     selected = tasks if args.source == "all" else {args.source: tasks[args.source]}
     failures = []
