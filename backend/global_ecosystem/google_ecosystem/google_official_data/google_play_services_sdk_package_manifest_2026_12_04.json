@@ -1,0 +1,655 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "source_id": "google_play_services_android_dependencies",
+  "source_url": "https://developers.google.com/android/guides/setup",
+  "snapshot_date": "2026-12-04",
+  "count_semantics": "One folder per distinct official dependency-table row; SDK dependencies and Gradle plugins are separate entity types, not Google-wide product count.",
+  "counts": {
+    "android_sdk": 65,
+    "gradle_plugin": 2,
+    "total": 71
+  },
+  "folder_contract": "Each folder is a direct child of the Google API ecosystem root and contains 12 flat files; package managers are metadata-only.",
+  "records": [
+    {
+      "canonical_candidate_id": "google-play-services:play-services-ads",
+      "official_name": "Google Mobile Ads",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-ads",
+      "maven_coordinate": "com.google.android.gms:play-services-ads:25.5.0",
+      "listed_version": "25.5.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_ads_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-ads-identifier",
+      "official_name": "Android Advertising ID (AAID)",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-ads-identifier",
+      "maven_coordinate": "com.google.android.gms:play-services-ads-identifier:18.3.0",
+      "listed_version": "18.3.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_ads_identifier_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-ads-lite",
+      "official_name": "Lightweight version of Google Mobile Ads",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-ads-lite",
+      "maven_coordinate": "com.google.android.gms:play-services-ads-lite:25.0.0",
+      "listed_version": "25.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_ads_lite_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-afs-native",
+      "official_name": "AdSense for Search (AFS) Custom Search Ads (CSA)",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-afs-native",
+      "maven_coordinate": "com.google.android.gms:play-services-afs-native:19.1.0",
+      "listed_version": "19.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_afs_native_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-analytics",
+      "official_name": "Google Analytics Services SDK for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-analytics",
+      "maven_coordinate": "com.google.android.gms:play-services-analytics:18.1.1",
+      "listed_version": "18.1.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_analytics_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-appindex",
+      "official_name": "App Index",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-appindex",
+      "maven_coordinate": "com.google.android.gms:play-services-appindex:16.2.0",
+      "listed_version": "16.2.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_appindex_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-appsearch",
+      "official_name": "AppSearch",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-appsearch",
+      "maven_coordinate": "com.google.android.gms:play-services-appsearch:16.0.1",
+      "listed_version": "16.0.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_appsearch_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-appset",
+      "official_name": "Android App Set ID",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-appset",
+      "maven_coordinate": "com.google.android.gms:play-services-appset:16.1.0",
+      "listed_version": "16.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_appset_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-auth",
+      "official_name": "Google Sign-In for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-auth",
+      "maven_coordinate": "com.google.android.gms:play-services-auth:22.0.0",
+      "listed_version": "22.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_auth_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-auth-api-phone",
+      "official_name": "SMS Retriever API",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-auth-api-phone",
+      "maven_coordinate": "com.google.android.gms:play-services-auth-api-phone:18.3.1",
+      "listed_version": "18.3.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_auth_api_phone_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-auth-blockstore",
+      "official_name": "Block Store API",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-auth-blockstore",
+      "maven_coordinate": "com.google.android.gms:play-services-auth-blockstore:16.4.0",
+      "listed_version": "16.4.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_auth_blockstore_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-awareness",
+      "official_name": "Google Awareness API",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-awareness",
+      "maven_coordinate": "com.google.android.gms:play-services-awareness:20.0.0",
+      "listed_version": "20.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_awareness_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-base",
+      "official_name": "Utility classes",
+      "entity_type": "android_library",
+      "artifact_id": "play-services-base",
+      "maven_coordinate": "com.google.android.gms:play-services-base:18.11.1",
+      "listed_version": "18.11.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_base_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-base-testing",
+      "official_name": "Testing fakes for utility classes",
+      "entity_type": "android_testing_library",
+      "artifact_id": "play-services-base-testing",
+      "maven_coordinate": "com.google.android.gms:play-services-base-testing:16.2.0",
+      "listed_version": "16.2.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_base_testing_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-basement",
+      "official_name": "More utility classes",
+      "entity_type": "android_library",
+      "artifact_id": "play-services-basement",
+      "maven_coordinate": "com.google.android.gms:play-services-basement:18.12.1",
+      "listed_version": "18.12.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_basement_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-camera-low-light-boost",
+      "official_name": "Camera Low Light Boost",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-camera-low-light-boost",
+      "maven_coordinate": "com.google.android.gms:play-services-camera-low-light-boost:16.0.1-beta09",
+      "listed_version": "16.0.1-beta09",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_camera_low_light_boost_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-cast",
+      "official_name": "Google Cast",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-cast",
+      "maven_coordinate": "com.google.android.gms:play-services-cast:23.0.0",
+      "listed_version": "23.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_cast_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-cast-framework",
+      "official_name": "Google Cast Application Framework (CAF)",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-cast-framework",
+      "maven_coordinate": "com.google.android.gms:play-services-cast-framework:23.0.0",
+      "listed_version": "23.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_cast_framework_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-code-scanner",
+      "official_name": "Google Code Scanner",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-code-scanner",
+      "maven_coordinate": "com.google.android.gms:play-services-code-scanner:16.1.0",
+      "listed_version": "16.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_code_scanner_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-cronet",
+      "official_name": "Chromium network stack (Cronet)",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-cronet",
+      "maven_coordinate": "com.google.android.gms:play-services-cronet:18.1.1",
+      "listed_version": "18.1.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_cronet_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-dtdi",
+      "official_name": "Device-to-device interactions (DTDI)",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-dtdi",
+      "maven_coordinate": "com.google.android.gms:play-services-dtdi:16.0.0-beta03",
+      "listed_version": "16.0.0-beta03",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_dtdi_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:contactkeys",
+      "official_name": "Key Verifier SDK",
+      "entity_type": "android_sdk",
+      "artifact_id": "contactkeys",
+      "maven_coordinate": "com.google.android.gms:contactkeys:16.0.0",
+      "listed_version": "16.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_contactkeys_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-fido",
+      "official_name": "Fast IDentity Online (FIDO) Authentication",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-fido",
+      "maven_coordinate": "com.google.android.gms:play-services-fido:21.3.0",
+      "listed_version": "21.3.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_fido_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-fitness",
+      "official_name": "Google Fit API for Android and Recording API on mobile",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-fitness",
+      "maven_coordinate": "com.google.android.gms:play-services-fitness:21.3.0",
+      "listed_version": "21.3.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_fitness_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-fraudprotect",
+      "official_name": "Fraud Protect",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-fraudprotect",
+      "maven_coordinate": "com.google.android.gms:play-services-fraudprotect:16.0.1",
+      "listed_version": "16.0.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_fraudprotect_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-games-v2",
+      "official_name": "Google Play Games Services v2 for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-games-v2",
+      "maven_coordinate": "com.google.android.gms:play-services-games-v2:22.1.0",
+      "listed_version": "22.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_games_v2_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-games-v2-native-c",
+      "official_name": "Google Play Games Services v2 Native C SDK for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-games-v2-native-c",
+      "maven_coordinate": "com.google.android.gms:play-services-games-v2-native-c:17.0.0-beta1",
+      "listed_version": "17.0.0-beta1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_games_v2_native_c_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-games",
+      "official_name": "Google Play Games Services v1 for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-games",
+      "maven_coordinate": "com.google.android.gms:play-services-games:25.0.0",
+      "listed_version": "25.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_games_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-home",
+      "official_name": "Matter API",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-home",
+      "maven_coordinate": "com.google.android.gms:play-services-home:16.0.0",
+      "listed_version": "16.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_home_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-instantapps",
+      "official_name": "Google Play Instant",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-instantapps",
+      "maven_coordinate": "com.google.android.gms:play-services-instantapps:18.2.0",
+      "listed_version": "18.2.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_instantapps_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-location",
+      "official_name": "Location Services for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-location",
+      "maven_coordinate": "com.google.android.gms:play-services-location:21.4.0",
+      "listed_version": "21.4.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_location_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-maps",
+      "official_name": "Google Maps SDK for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-maps",
+      "maven_coordinate": "com.google.android.gms:play-services-maps:20.1.0",
+      "listed_version": "20.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_maps_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-maps3d",
+      "official_name": "Google Maps 3D SDK for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-maps3d",
+      "maven_coordinate": "com.google.android.gms:play-services-maps3d:16.0.1",
+      "listed_version": "16.0.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_maps3d_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-media-effect-enhancement",
+      "official_name": "Media Effect Enhancement",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-media-effect-enhancement",
+      "maven_coordinate": "com.google.android.gms:play-services-media-effect-enhancement:16.0.0-beta10",
+      "listed_version": "16.0.0-beta10",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_media_effect_enhancement_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-media-effect-studiosound",
+      "official_name": "Media Effect Studio Sound",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-media-effect-studiosound",
+      "maven_coordinate": "com.google.android.gms:play-services-media-effect-studiosound:16.0.0-beta03",
+      "listed_version": "16.0.0-beta03",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_media_effect_studiosound_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-barcode-scanning",
+      "official_name": "ML Kit barcode scanning",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-barcode-scanning",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1",
+      "listed_version": "18.3.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_barcode_scanning_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-document-scanner",
+      "official_name": "ML Kit document scanner",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-document-scanner",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-document-scanner:16.0.0",
+      "listed_version": "16.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_document_scanner_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-face-detection",
+      "official_name": "ML Kit face detection",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-face-detection",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-face-detection:17.1.0",
+      "listed_version": "17.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_face_detection_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-image-labeling",
+      "official_name": "ML Kit image labeling",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-image-labeling",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-image-labeling:16.0.8",
+      "listed_version": "16.0.8",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_image_labeling_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-image-labeling-custom",
+      "official_name": "ML Kit image labeling custom",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-image-labeling-custom",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-image-labeling-custom:16.0.0-beta5",
+      "listed_version": "16.0.0-beta5",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_image_labeling_custom_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-language-id",
+      "official_name": "ML Kit language identification",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-language-id",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-language-id:17.0.0",
+      "listed_version": "17.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_language_id_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-smart-reply",
+      "official_name": "ML Kit smart reply",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-smart-reply",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-smart-reply:16.0.0-beta1",
+      "listed_version": "16.0.0-beta1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_smart_reply_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-subject-segmentation",
+      "official_name": "ML Kit subject segmentation",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-subject-segmentation",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-subject-segmentation:16.0.0-beta1",
+      "listed_version": "16.0.0-beta1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_subject_segmentation_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-text-recognition",
+      "official_name": "ML Kit text recognition",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-text-recognition",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-text-recognition:19.0.2",
+      "listed_version": "19.0.2",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_text_recognition_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-text-recognition-chinese",
+      "official_name": "ML Kit text recognition for Chinese",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-text-recognition-chinese",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-text-recognition-chinese:16.0.2",
+      "listed_version": "16.0.2",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_text_recognition_chinese_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-text-recognition-devanagari",
+      "official_name": "ML Kit text recognition for Devanagari",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-text-recognition-devanagari",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-text-recognition-devanagari:16.0.2",
+      "listed_version": "16.0.2",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_text_recognition_devanagari_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-text-recognition-japanese",
+      "official_name": "ML Kit text recognition for Japanese",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-text-recognition-japanese",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-text-recognition-japanese:16.0.2",
+      "listed_version": "16.0.2",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_text_recognition_japanese_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-mlkit-text-recognition-korean",
+      "official_name": "ML Kit text recognition for Korean",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-mlkit-text-recognition-korean",
+      "maven_coordinate": "com.google.android.gms:play-services-mlkit-text-recognition-korean:16.0.2",
+      "listed_version": "16.0.2",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_mlkit_text_recognition_korean_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-nearby",
+      "official_name": "Nearby device discovery and connection",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-nearby",
+      "maven_coordinate": "com.google.android.gms:play-services-nearby:19.5.1",
+      "listed_version": "19.5.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_nearby_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-oss-licenses",
+      "official_name": "Show open-source licenses",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-oss-licenses",
+      "maven_coordinate": "com.google.android.gms:play-services-oss-licenses:17.5.3",
+      "listed_version": "17.5.3",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_oss_licenses_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-pal",
+      "official_name": "Programmatic Access Libraries (PAL)",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-pal",
+      "maven_coordinate": "com.google.android.gms:play-services-pal:23.0.0",
+      "listed_version": "23.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_pal_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-password-complexity",
+      "official_name": "Screen lock quality check",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-password-complexity",
+      "maven_coordinate": "com.google.android.gms:play-services-password-complexity:18.1.0",
+      "listed_version": "18.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_password_complexity_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-pay",
+      "official_name": "Google Wallet (formerly Google Pay for Passes)",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-pay",
+      "maven_coordinate": "com.google.android.gms:play-services-pay:16.5.0",
+      "listed_version": "16.5.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_pay_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-recaptcha",
+      "official_name": "reCAPTCHA Enterprise for app instrumentation",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-recaptcha",
+      "maven_coordinate": "com.google.android.gms:play-services-recaptcha:17.1.0",
+      "listed_version": "17.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_recaptcha_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-remotegestures",
+      "official_name": "Remote Gestures API",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-remotegestures",
+      "maven_coordinate": "com.google.android.gms:play-services-remotegestures:16.0.0",
+      "listed_version": "16.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_remotegestures_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-safebrowsing",
+      "official_name": "Safe Browsing v5",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-safebrowsing",
+      "maven_coordinate": "com.google.android.gms:play-services-safebrowsing:16.0.0",
+      "listed_version": "16.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_safebrowsing_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-safetynet",
+      "official_name": "SafetyNet APIs",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-safetynet",
+      "maven_coordinate": "com.google.android.gms:play-services-safetynet:18.1.0",
+      "listed_version": "18.1.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_safetynet_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-tagmanager",
+      "official_name": "Google Tag Manager",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-tagmanager",
+      "maven_coordinate": "com.google.android.gms:play-services-tagmanager:18.3.0",
+      "listed_version": "18.3.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_tagmanager_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-tasks",
+      "official_name": "Tasks API on Android",
+      "entity_type": "android_library",
+      "artifact_id": "play-services-tasks",
+      "maven_coordinate": "com.google.android.gms:play-services-tasks:18.4.1",
+      "listed_version": "18.4.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_tasks_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-litert",
+      "official_name": "LiteRT for Google Play services",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-litert",
+      "maven_coordinate": "com.google.android.gms:play-services-litert:17.0.0",
+      "listed_version": "17.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_litert_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-tflite-acceleration-service",
+      "official_name": "Acceleration Service for Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-tflite-acceleration-service",
+      "maven_coordinate": "com.google.android.gms:play-services-tflite-acceleration-service:16.5.0-beta02",
+      "listed_version": "16.5.0-beta02",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_tflite_acceleration_service_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-tflite-gpu",
+      "official_name": "TensorFlow Lite GPU Delegate API for Google Play services",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-tflite-gpu",
+      "maven_coordinate": "com.google.android.gms:play-services-tflite-gpu:16.5.0",
+      "listed_version": "16.5.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_tflite_gpu_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-tflite-java",
+      "official_name": "TensorFlow Lite Java API for Google Play services",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-tflite-java",
+      "maven_coordinate": "com.google.android.gms:play-services-tflite-java:16.5.0",
+      "listed_version": "16.5.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_tflite_java_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-tflite-support",
+      "official_name": "TensorFlow Lite Support API for Google Play services",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-tflite-support",
+      "maven_coordinate": "com.google.android.gms:play-services-tflite-support:16.5.0",
+      "listed_version": "16.5.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_tflite_support_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-threadnetwork",
+      "official_name": "Thread Network API",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-threadnetwork",
+      "maven_coordinate": "com.google.android.gms:play-services-threadnetwork:16.3.0",
+      "listed_version": "16.3.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_threadnetwork_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-time",
+      "official_name": "Trusted Time API",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-time",
+      "maven_coordinate": "com.google.android.gms:play-services-time:16.0.1",
+      "listed_version": "16.0.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_time_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-vision",
+      "official_name": "Mobile Vision",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-vision",
+      "maven_coordinate": "com.google.android.gms:play-services-vision:20.1.3",
+      "listed_version": "20.1.3",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_vision_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-wallet",
+      "official_name": "Google Pay for Payments on Android",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-wallet",
+      "maven_coordinate": "com.google.android.gms:play-services-wallet:20.0.0",
+      "listed_version": "20.0.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_wallet_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services:play-services-wearable",
+      "official_name": "Wearable Data Layer API",
+      "entity_type": "android_sdk",
+      "artifact_id": "play-services-wearable",
+      "maven_coordinate": "com.google.android.gms:play-services-wearable:20.0.1",
+      "listed_version": "20.0.1",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_sdk_play_services_wearable_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services-plugin:oss-licenses-plugin",
+      "official_name": "Show open-source licenses",
+      "entity_type": "gradle_plugin",
+      "artifact_id": "oss-licenses-plugin",
+      "maven_coordinate": "com.google.android.gms:oss-licenses-plugin:0.13.0",
+      "listed_version": "0.13.0",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_gradle_plugin_oss_licenses_plugin_ecosystem"
+    },
+    {
+      "canonical_candidate_id": "google-play-services-plugin:strict-version-matcher-plugin",
+      "official_name": "Strict version checking",
+      "entity_type": "gradle_plugin",
+      "artifact_id": "strict-version-matcher-plugin",
+      "maven_coordinate": "com.google.android.gms:strict-version-matcher-plugin:1.2.4",
+      "listed_version": "1.2.4",
+      "folder": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_play_services_gradle_plugin_strict_version_matcher_plugin_ecosystem"
+    }
+  ]
+}

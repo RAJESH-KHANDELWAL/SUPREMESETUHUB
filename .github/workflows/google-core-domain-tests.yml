@@ -50,3 +50,7 @@ jobs:
           python -m unittest discover -s backend/global_ecosystem/google_ecosystem/official_crawlers -v
           python -m py_compile backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py
           python -m py_compile backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_inventory_audit.py
+
+      - name: Audit Google Play services SDK and Gradle-plugin packages
+        run: |
+          python backend/global_ecosystem/google_ecosystem/official_crawlers/google_play_services_sdk_package_audit.py --run-tests
