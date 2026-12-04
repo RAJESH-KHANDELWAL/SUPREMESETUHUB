@@ -1,18 +1,14 @@
-"""Tests for the Google Core official catalog facade."""
+"""Tests for source-attributed Google CORE catalog records."""
 import unittest
 from .manager import GoogleOfficialCatalogManager
-
-class GoogleOfficialCatalogManagerTest(unittest.TestCase):
-    def test_catalogs_are_source_attributed(self):
-        result = GoogleOfficialCatalogManager().list_catalogs()
-        self.assertEqual(result["provider"], "GOOGLE")
-        self.assertGreaterEqual(len(result["catalogs"]), 2)
-        self.assertTrue(all(item["source_url"].startswith("https://") for item in result["catalogs"]))
-
-    def test_product_records_do_not_claim_api_verification(self):
-        rows = GoogleOfficialCatalogManager().list_products()
-        self.assertTrue(rows)
-        self.assertTrue(all(row["api_status"] == "NOT_ASSESSED" for row in rows))
-
-if __name__ == "__main__":
-    unittest.main()
+class Tests(unittest.TestCase):
+ def test_catalogs_keep_official_sources(self):
+  x=GoogleOfficialCatalogManager().list_catalogs()
+  self.assertEqual(x["provider"],"GOOGLE"); self.assertGreaterEqual(len(x["catalogs"]),2)
+  self.assertTrue(all(c["source_url"].startswith("https://") for c in x["catalogs"]))
+ def test_legacy_and_canonical_product_fields_coexist(self):
+  rows=GoogleOfficialCatalogManager().list_products(); self.assertTrue(rows)
+  self.assertTrue(all(r["product_name"]==r["display_name"] and r["product_id"].startswith("google:") for r in rows))
+  self.assertTrue(all(r["api_status"]=="NOT_ASSESSED" for r in rows))
+ def test_lookup(self): self.assertIsNotNone(GoogleOfficialCatalogManager().get_product("Gmail"))
+if __name__=="__main__": unittest.main()
