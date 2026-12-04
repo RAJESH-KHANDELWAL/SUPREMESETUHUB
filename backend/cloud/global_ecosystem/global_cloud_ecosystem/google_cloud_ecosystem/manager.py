@@ -1,7 +1,9 @@
-"""Read-only manager for the Google Cloud catalogue; no cloud resources are provisioned."""
+"""Read-only manager for the Google Cloud catalogue; no resources are provisioned."""
 from __future__ import annotations
+from pathlib import Path
 from typing import Any
-from .catalog import load_catalog, list_categories, list_products
+from .catalog import load_catalog, list_categories
+from .product_catalog import load_index, list_products as list_index_products, get_product as get_index_product
 
 class GoogleCloudEcosystemManager:
     NAME = "GOOGLE CLOUD ECOSYSTEM"
@@ -10,43 +12,41 @@ class GoogleCloudEcosystemManager:
 
     def status(self) -> dict[str, Any]:
         catalog = load_catalog()
+        index = load_index()
         return {
-            "provider": self.PROVIDER,
-            "layer": self.LAYER,
-            "ecosystem": self.NAME,
+            "provider": self.PROVIDER, "layer": self.LAYER, "ecosystem": self.NAME,
             "status": "OFFICIAL_CATALOGUE_SNAPSHOT_READY",
-            "product_count": catalog["product_count"],
-            "category_count": catalog["category_count"],
-            "source_url": catalog["source"]["url"],
-            "source_page_last_updated": catalog["source"]["page_last_updated"],
-            "retrieval_date": catalog["source"]["retrieval_date"],
-            "live_connection_verified": False,
-            "credentials_configured": False,
-            "resources_provisioned": False,
-            "provisioning_enabled": False,
+            "product_count": index["product_count"], "category_count": index["category_count"],
+            "source_url": index["source_url"], "source_page_last_updated": index["source_page_last_updated"],
+            "retrieval_date": index["retrieval_date"], "live_connection_verified": False,
+            "credentials_configured": False, "resources_provisioned": False, "provisioning_enabled": False,
+            "normalized_index_count": len(index["product_ecosystems"]),
+            "legacy_catalog_count": catalog["product_count"],
         }
 
     def list_categories(self) -> list[dict[str, Any]]:
         return list_categories()
 
-    def list_products(self, category: str | None = None) -> list[dict[str, str]]:
-        return list_products(category)
+    def list_products(self, category: str | None = None) -> list[dict[str, Any]]:
+        return list_index_products(category)
 
-    def get_product(self, product_id: str) -> dict[str, str] | None:
-        return next((item for item in list_products() if item["id"] == product_id), None)
+    def get_product(self, product_id: str) -> dict[str, Any] | None:
+        return get_index_product(product_id)
 
     def diagnostics(self) -> dict[str, Any]:
         catalog = load_catalog()
-        root = __import__("pathlib").Path(__file__).resolve().parent
+        root = Path(__file__).resolve().parent
         missing_categories = [c["id"] for c in catalog["categories"] if not (root / "categories" / c["id"]).is_dir()]
-        missing_product_records = [p["id"] for p in catalog["products"] if not (root / "categories" / p["category"] / p["id"] / "catalog_scope.json").is_file()]
+        missing_product_records = [
+            p["slug"] for p in catalog["products"]
+            if not (root / "categories" / p["category"] / p["slug"] / "catalog_scope.json").is_file()
+        ]
         return {
             "status": "ok" if not missing_categories and not missing_product_records else "incomplete",
             "category_directories_missing": missing_categories,
             "product_records_missing": missing_product_records,
             "live_connectivity": "not_verified",
         }
-
 
 def get_manager() -> GoogleCloudEcosystemManager:
     return GoogleCloudEcosystemManager()
