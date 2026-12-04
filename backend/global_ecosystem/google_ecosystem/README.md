@@ -20,6 +20,22 @@ This is the top-level Google ecosystem package in SUPREMESETUHUB. It maintains t
 
 CORE, API, ENGINE, SERVER, STORAGE, DATABASE and CLOUD are repository-defined mapping layers, not a taxonomy published by Google. Each product receives only the layers supported by official evidence. Do not create folders merely to inflate counts.
 
+### Engine, Server and Cloud indexes
+
+- `google_engine_ecosystem/` — ENGINE scope, official source register, repository layer inventory and `test.py`.
+- `google_server_ecosystem/` — SERVER scope, official source register, repository layer inventory and `test.py`.
+- `google_cloud_ecosystem/` — CLOUD cross-layer index, official source register, dated inventory summary and `test.py`.
+
+Canonical technical implementations and inventory counts are maintained separately:
+
+| Layer | Canonical implementation | Repository inventory | Count meaning |
+|---|---|---:|---|
+| ENGINE | `backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/` | 64 | Google-prefixed ENGINE namespace folders; not a Google-published product count |
+| SERVER | `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/` | 66 | Google-prefixed SERVER namespace folders; not a Google-published server-product count |
+| CLOUD | `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/` | 188 entries / 14 categories | Dated Google Cloud documentation-reference snapshot; not an exact commercial product count |
+
+The Google Cloud commercial directory separately advertises 150+ products. Keep that marketing headline distinct from the 188 documentation-reference entries.
+
 ## Official source policy
 
 Google-owned primary sources are registered in `official_source_registry.json`. Each source is refreshed and counted independently. Consumer product directories, Google Cloud documentation references, commercial catalog headlines and API/version discovery records are different datasets. Never add their counts into one global Google product total.
