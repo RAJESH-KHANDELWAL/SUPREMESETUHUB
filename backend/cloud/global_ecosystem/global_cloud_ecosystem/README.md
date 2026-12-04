@@ -10,7 +10,7 @@ Provider-neutral cloud integration foundation: provider metadata, cloud operatio
 
 ## Provider catalog
 
-- Google Cloud — dedicated official documentation catalogue at `google_cloud/`.
+- Google Cloud — dedicated official documentation catalogue at `google_cloud_ecosystem/`.
 - Amazon Web Services (AWS).
 - Microsoft Azure.
 - Cloudflare.
@@ -19,7 +19,7 @@ Provider entries describe catalogue metadata and supported capability domains on
 
 ## Google Cloud coverage
 
-The Google Cloud provider package is maintained in `google_cloud/` and currently snapshots **188 distinct entries across 14 official documentation categories** from Google's product-reference page (https://docs.cloud.google.com/docs/product-list). Google Cloud's commercial product page advertises 150+ products; this is not an exact itemized count. Product quick-reference entries may include APIs, tools and industry solutions. The source snapshot is dated 2026-11-02; retrieval date 2026-12-04.
+The Google Cloud provider package is maintained in `google_cloud_ecosystem/` and currently snapshots **188 distinct entries across 14 official documentation categories** from Google's product-reference page (https://docs.cloud.google.com/docs/product-list). Google Cloud's commercial product page advertises 150+ products; this is not an exact itemized count. Product quick-reference entries may include APIs, tools and industry solutions. The source snapshot is dated 2026-11-02; retrieval date 2026-12-04.
 
 ## Layer boundaries
 

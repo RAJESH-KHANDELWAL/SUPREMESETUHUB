@@ -1,6 +1,6 @@
 # GOOGLE CLOUD ECOSYSTEM
 
-**Canonical CLOUD provider path:** `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud/`  
+**Canonical CLOUD provider path:** `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/`  
 **Provider:** Google Cloud  
 **Official documentation reference:** https://docs.cloud.google.com/docs/product-list  
 **Commercial product directory:** https://cloud.google.com/products
@@ -41,7 +41,7 @@ All entries are catalogue metadata only. No Google Cloud project, billing accoun
 ## Quick start
 
 ```python
-from backend.cloud.global_ecosystem.global_cloud_ecosystem.google_cloud.manager import GoogleCloudEcosystemManager
+from backend.cloud.global_ecosystem.global_cloud_ecosystem.google_cloud_ecosystem.manager import GoogleCloudEcosystemManager
 
 manager = GoogleCloudEcosystemManager()
 print(manager.status())

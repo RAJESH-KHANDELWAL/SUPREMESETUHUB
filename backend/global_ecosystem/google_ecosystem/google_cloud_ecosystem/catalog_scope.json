@@ -2,11 +2,11 @@
   "schema_version": 1,
   "provider": "Google",
   "ecosystem": "Google Cloud",
-  "slug": "google_cloud",
+  "slug": "google_cloud_ecosystem",
   "role": "CROSS_LAYER_INDEX",
-  "canonical_cloud_catalog_path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud",
+  "canonical_cloud_catalog_path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem",
   "layer_paths": {
-    "cloud": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud",
+    "cloud": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem",
     "engine": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_cloud_engine_ecosystem",
     "server": "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/google_cloud_server_ecosystem"
   },
