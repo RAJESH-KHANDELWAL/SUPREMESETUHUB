@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": {
+    "name": "Google Contacts",
+    "slug": "contacts"
+  },
+  "ecosystem": [
+    "ENGINE"
+  ],
+  "classification_note": "ENGINE is a repository-defined technical view, not Google's published architecture taxonomy.",
+  "official_sources": [
+    {
+      "name": "Google Contacts official documentation",
+      "url": "https://developers.google.com/people",
+      "source_owner": "Google",
+      "evidence_status": "SOURCE_REVIEW_REQUIRED"
+    }
+  ],
+  "mapping_status": "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
+  "note": "The People API is the documented Google contacts/people API surface; do not infer a separate current Contacts API product."
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": {
+    "name": "Google Gemini",
+    "slug": "gemini"
+  },
+  "ecosystem": [
+    "ENGINE"
+  ],
+  "classification_note": "ENGINE is a repository-defined technical view, not Google's published architecture taxonomy.",
+  "official_sources": [
+    {
+      "name": "Google Gemini official documentation",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "source_owner": "Google",
+      "evidence_status": "VERIFIED_OFFICIAL_DEVELOPER_DOCUMENTATION"
+    }
+  ],
+  "mapping_status": "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
+  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation."
+}
