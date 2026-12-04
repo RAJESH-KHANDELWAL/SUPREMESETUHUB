@@ -11,7 +11,7 @@ GOOGLE_OFFICIAL_SOURCES = {
     "consumer_products": {
         "title": "Google products and services",
         "url": "https://about.google/products/",
-        "catalog_module": "backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.official_directory_catalog",
+        "catalog_module": "backend.global_ecosystem.google_ecosystem.official_directory_snapshot_2026_12_04",
         "count_semantics": "unique displayed product names in the checked-in directory snapshot",
         "status": "SNAPSHOT_REQUIRES_REFRESH",
     },
