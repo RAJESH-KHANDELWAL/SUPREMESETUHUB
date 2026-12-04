@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/** Metadata-only Google Core manager for Android TV. */
+/** Metadata-only Core manager for Android TV. */
 final class GoogleAndroidTVCoreManager
 {
     public const PRODUCT_NAME = "Android TV";
@@ -18,7 +18,7 @@ final class GoogleAndroidTVCoreManager
     {
         $data = self::manifest();
         return ['provider'=>'Google','product'=>self::PRODUCT_NAME,'product_id'=>self::PRODUCT_ID,
-                'layer'=>'CORE','directory_membership'=>$data['official_source']['membership'],
-                'product_profile'=>$data['verification']['product_profile'],'live_connection_verified'=>false];
+                'layer'=>'CORE','profile_status'=>$data['verification']['product_profile'],
+                'directory_membership'=>$data['official_source']['membership'],'live_connection_verified'=>false];
     }
 }

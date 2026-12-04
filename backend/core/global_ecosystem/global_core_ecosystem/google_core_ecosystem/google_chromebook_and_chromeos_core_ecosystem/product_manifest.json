@@ -14,30 +14,30 @@
   },
   "product_specific_sources": {
     "status": "pending_individual_official_documentation_review",
-    "policy": "Do not infer an API, SDK, plan, feature, platform, geography, or availability from directory membership."
+    "note": "Directory listing verifies catalogue membership only; product capabilities, APIs, plans and availability require product-specific official sources."
   },
   "core_layer": {
     "responsibilities": [
-      "product_identity",
-      "canonical_registration",
+      "canonical_identity",
+      "registration",
       "classification",
-      "capability_metadata",
-      "policy_metadata",
+      "source_backed_capability_metadata",
       "lifecycle_metadata",
-      "readiness_metadata"
+      "policy_references",
+      "readiness_reporting"
     ],
     "excludes": [
       "oauth_execution",
       "api_transport",
-      "database_persistence",
-      "object_storage",
+      "database_writes",
+      "storage_operations",
       "compute_provisioning",
       "user_interface"
     ]
   },
   "verification": {
-    "live_connection": false,
-    "product_profile": "DIRECTORY_MEMBERSHIP_VERIFIED_DETAILS_PENDING",
+    "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
+    "live_connection_verified": false,
     "last_verified": "2026-12-04"
   }
 }
