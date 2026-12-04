@@ -22,9 +22,12 @@ python backend/global_ecosystem/google_ecosystem/official_crawlers/google_offici
 # Refresh Firebase Build and Run product directories
 python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source firebase-build
 python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source firebase-run
+
+# Refresh Google Play services package namespace reference
+python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source android-package-index
 ```
 
-The crawler writes dated-at-run snapshots to `google_official_data/source_refresh/` (API Discovery JSON, Cloud docs links, About Google product links, Google Maps Platform API/SDK directory links and Google Workspace developer directory links, Google for Developers product links and Develop directory links, and Firebase Build and Run directory links). It uses only Python standard library modules. It does not claim that all extracted links are products, does not infer ownership/lifecycle, and does not generate offering folders.
+The crawler writes dated-at-run snapshots to `google_official_data/source_refresh/` (API Discovery JSON, Cloud docs links, About Google product links, Google Maps Platform API/SDK directory links and Google Workspace developer directory links, Google for Developers product links and Develop directory links, Firebase Build and Run directory links, and Google Play services package namespace references). It uses only Python standard library modules. It does not claim that all extracted links are products, does not infer ownership/lifecycle, and does not generate offering folders.
 
 ## Audit snapshots and existing package layout
 
@@ -46,6 +49,7 @@ python -m unittest discover -s backend/global_ecosystem/google_ecosystem/officia
 
 - Inspect generated snapshots and diffs before committing them.
 - API Discovery entries are API-version records, not product counts.
+- Google Play services Package Index entries are Java package namespaces, not independent products or installable SDK dependencies.
 - HTML link lists can include navigation, community, policy and partner links.
 - The parser is a discovery aid; source-specific verification remains mandatory.
 - Never announce 100% completion until all source families have snapshots, entity classification, ownership and lifecycle review, layer mapping, package generation and passing audits.
