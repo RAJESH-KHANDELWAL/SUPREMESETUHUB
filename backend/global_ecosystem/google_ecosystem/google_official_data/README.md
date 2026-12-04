@@ -20,3 +20,13 @@ This package stores four separate Google-owned public catalogue sources. It does
 - Retain source URL, retrieval date, source scope, completeness and entity type with every snapshot.
 
 These are official-source catalogues. The seven CORE/API/ENGINE/DATABASE/STORAGE/SERVER/CLOUD layers are repository-defined technical views, not Google's published internal architecture.
+
+## Refreshing the API Discovery list
+
+Run from the repository root:
+
+```bash
+python -m backend.global_ecosystem.google_ecosystem.google_official_data.refresh_google_api_discovery
+```
+
+This explicit command retrieves the official API Discovery endpoint with `preferred=false`, validates each API ID/name/version, and archives the response and retrieval timestamp in `google_api_discovery_directory.json`. Importing the script does not make a network request.
