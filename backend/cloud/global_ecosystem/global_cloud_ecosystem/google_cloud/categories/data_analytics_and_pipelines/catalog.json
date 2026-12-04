@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "provider": "Google Cloud",
+  "category_id": "data_analytics_and_pipelines",
+  "category_name": "Data analytics and pipelines",
+  "source_url": "https://docs.cloud.google.com/docs/product-list",
+  "source_owner": "Google Cloud",
+  "source_page_last_updated": "2026-11-02",
+  "retrieval_date": "2026-12-04",
+  "product_count": 19,
+  "products": [
+    {
+      "id": "bigquery",
+      "name": "BigQuery",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "blockchain_analytics",
+      "name": "Blockchain Analytics",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_data_fusion",
+      "name": "Cloud Data Fusion",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cortex_framework",
+      "name": "Cortex Framework",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "data_agent_kit",
+      "name": "Data Agent Kit",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "data_studio",
+      "name": "Data Studio",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "dataflow",
+      "name": "Dataflow",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "dataform",
+      "name": "Dataform",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "dataproc_metastore",
+      "name": "Dataproc Metastore",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "datastream",
+      "name": "Datastream",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "knowledge_catalog",
+      "name": "Knowledge Catalog",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "lakehouse",
+      "name": "Lakehouse",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "looker",
+      "name": "Looker",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "managed_service_for_apache_airflow",
+      "name": "Managed Service for Apache Airflow",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "managed_service_for_apache_kafka",
+      "name": "Managed Service for Apache Kafka",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "managed_service_for_apache_spark",
+      "name": "Managed Service for Apache Spark",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "manufacturing_data_engine",
+      "name": "Manufacturing Data Engine",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "orchestration_pipelines",
+      "name": "Orchestration Pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "pub_sub",
+      "name": "Pub/Sub",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    }
+  ]
+}

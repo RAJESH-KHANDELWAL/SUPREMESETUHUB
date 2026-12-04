@@ -1,29 +1,19 @@
-# GOOGLE CLOUD SERVER ECOSYSTEM
+# GOOGLE SERVER ECOSYSTEM
 
-Canonical provider namespace for Google Cloud within SUPREMESETUHUB GLOBAL SERVER.
+**Canonical SERVER provider namespace:** `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/`
 
-- Provider identity: `google`
-- Existing adapter compatibility package: `../google_server/`
-- Service-family namespaces are catalog/contract boundaries, not proof of provider support or live connectivity.
-- Provider-specific handlers must be explicitly configured and validate provider capabilities, credentials, authorization, and operation payloads.
+## Scope and inventory
 
-## Service-family namespaces
+This provider root currently contains **66 direct Google-prefixed Server ecosystem folders**. The Python and PHP managers dynamically discover every direct folder matching `google_*_server_ecosystem`; they no longer rely on the outdated fixed list of nine families.
 
-- `google_vpn_server_ecosystem/` — VPN SERVER (vpn-server)
-- `google_vps_server_ecosystem/` — VPS SERVER (vps-server)
-- `google_cloud_server_ecosystem/` — CLOUD SERVER (cloud-server)
-- `google_web_server_ecosystem/` — WEB SERVER (web-server)
-- `google_cloud_web_server_ecosystem/` — CLOUD WEB SERVER (cloud-web-server)
-- `google_dedicated_server_ecosystem/` — DEDICATED SERVER (dedicated-server)
-- `google_edge_server_ecosystem/` — EDGE SERVER (edge-server)
-- `google_application_server_ecosystem/` — APPLICATION SERVER (application-server)
-- `google_database_server_ecosystem/` — DATABASE SERVER (database-server)
+These folders are repository-defined service/server views. Their presence does not establish that Google sells a dedicated server product for each Google app, nor does it prove any live server, deployment, endpoint, cloud resource or provider connection. Product names mapped into this layer are inventory namespaces until an official technical source supports a server-specific mapping.
 
+Each product namespace is expected to contain `README.md`, `catalog_scope.json`, `manager.py`, `manager.php` and `test_manager.py`. The root manager reports discovered folder count and non-live status. It does not provision resources or deploy workloads.
 
-## Provider manager
+## Server responsibilities
 
-- `manager.py` — read-only Python index of the nine existing server-family namespaces.
-- `manager.php` — PHP metadata facade with the same family inventory and status boundary.
-- `test_manager.py` — offline checks for family uniqueness, filesystem mapping and non-live status.
+Hosting/runtime infrastructure, deployment boundaries, network exposure, load balancing, edge delivery, server operations, observability, access control, backups and recovery. Map a Google Cloud service into this layer only where Google documents the relevant server/hosting/operations capability.
 
-The managers only inspect local namespace metadata. They do not provision Google Cloud resources, deploy servers, authenticate, or assert that a service is reachable.
+## Relationship to Google Cloud
+
+The dedicated provider catalogue is maintained under `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud/`. This SERVER layer references only the hosting/deployment/operations view; it does not replace the full Google Cloud product catalogue.

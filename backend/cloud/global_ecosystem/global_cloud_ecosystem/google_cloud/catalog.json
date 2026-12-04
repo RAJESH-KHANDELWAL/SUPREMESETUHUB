@@ -1,0 +1,2492 @@
+{
+  "schema_version": 1,
+  "provider": "Google Cloud",
+  "catalog_id": "GOOGLE_CLOUD_OFFICIAL_DOCUMENTATION_PRODUCT_REFERENCE",
+  "source": {
+    "title": "Google Cloud products at a glance",
+    "url": "https://docs.cloud.google.com/docs/product-list",
+    "source_owner": "Google Cloud",
+    "source_type": "official_documentation_product_reference",
+    "page_last_updated": "2026-11-02",
+    "retrieval_date": "2026-12-04",
+    "note": "This repository snapshot indexes distinct entries in Google's official documentation quick reference. It is not a claim that every entry is a separately billed product or that this quick reference is the complete commercial catalog."
+  },
+  "commercial_catalog": {
+    "title": "Google Cloud Products and Services",
+    "url": "https://cloud.google.com/products",
+    "official_headline": "150+ products",
+    "count_semantics": "Google's marketing headline is a rounded lower-bound style claim, not an exact itemized total."
+  },
+  "taxonomy_note": "Categories mirror Google's documentation page headings. The repository's ENGINE, SERVER, API, CORE, STORAGE and DATABASE classifications are separate technical views and are not Google's own architecture taxonomy.",
+  "inventory_status": "OFFICIAL_DOCUMENTATION_REFERENCE_SNAPSHOT",
+  "product_count": 182,
+  "category_count": 14,
+  "categories": [
+    {
+      "id": "cross_product_tools",
+      "name": "Cross-product tools",
+      "product_count": 14,
+      "products": [
+        {
+          "name": "Access Approval",
+          "slug": "access_approval",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Cloud Billing",
+          "slug": "cloud_billing",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Cloud Hub",
+          "slug": "cloud_hub",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Cloud Identity",
+          "slug": "cloud_identity",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Cloud Marketplace",
+          "slug": "cloud_marketplace",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Cloud Quotas",
+          "slug": "cloud_quotas",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Config Connector",
+          "slug": "config_connector",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "gcloud CLI",
+          "slug": "gcloud_cli",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Identity Platform",
+          "slug": "identity_platform",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Infrastructure Manager",
+          "slug": "infrastructure_manager",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Managed Microsoft AD",
+          "slug": "managed_microsoft_ad",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Recommender",
+          "slug": "recommender",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Service Catalog",
+          "slug": "service_catalog",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        },
+        {
+          "name": "Service Usage",
+          "slug": "service_usage",
+          "category": "cross_product_tools",
+          "category_name": "Cross-product tools"
+        }
+      ]
+    },
+    {
+      "id": "ai_and_ml",
+      "name": "AI and ML",
+      "product_count": 19,
+      "products": [
+        {
+          "name": "Agent Platform Vision",
+          "slug": "agent_platform_vision",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Cloud TPU",
+          "slug": "cloud_tpu",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Colab Enterprise",
+          "slug": "colab_enterprise",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Deep Learning Containers",
+          "slug": "deep_learning_containers",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Deep Learning VM",
+          "slug": "deep_learning_vm",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Dialogflow ES",
+          "slug": "dialogflow_es",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Document AI",
+          "slug": "document_ai",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Enterprise Knowledge Graph",
+          "slug": "enterprise_knowledge_graph",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Gemini Cloud Assist",
+          "slug": "gemini_cloud_assist",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Gemini Enterprise Agent Platform",
+          "slug": "gemini_enterprise_agent_platform",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Live Stream API",
+          "slug": "live_stream_api",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Speech-to-Text",
+          "slug": "speech_to_text",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "TensorFlow Enterprise",
+          "slug": "tensorflow_enterprise",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Text-to-Speech",
+          "slug": "text_to_speech",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Transcoder API",
+          "slug": "transcoder_api",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Translation",
+          "slug": "translation",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Video Intelligence API",
+          "slug": "video_intelligence_api",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Video Stitcher API",
+          "slug": "video_stitcher_api",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        },
+        {
+          "name": "Vision API",
+          "slug": "vision_api",
+          "category": "ai_and_ml",
+          "category_name": "AI and ML"
+        }
+      ]
+    },
+    {
+      "id": "application_development",
+      "name": "App development",
+      "product_count": 23,
+      "products": [
+        {
+          "name": "API Gateway",
+          "slug": "api_gateway",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Apigee",
+          "slug": "apigee",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "App Design Center",
+          "slug": "app_design_center",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "App Hub",
+          "slug": "app_hub",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Application Integration",
+          "slug": "application_integration",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Artifact Analysis",
+          "slug": "artifact_analysis",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Artifact Registry",
+          "slug": "artifact_registry",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Cloud Build",
+          "slug": "cloud_build",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Cloud Code",
+          "slug": "cloud_code",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Cloud Deploy",
+          "slug": "cloud_deploy",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Cloud Scheduler",
+          "slug": "cloud_scheduler",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Cloud Shell",
+          "slug": "cloud_shell",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Cloud Source Repositories",
+          "slug": "cloud_source_repositories",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Cloud Tasks",
+          "slug": "cloud_tasks",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Cloud Workstations",
+          "slug": "cloud_workstations",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Developer Connect",
+          "slug": "developer_connect",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Developer Device Platform",
+          "slug": "developer_device_platform",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Eventarc",
+          "slug": "eventarc",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Integration Connectors",
+          "slug": "integration_connectors",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Secure Source Manager",
+          "slug": "secure_source_manager",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Service Infrastructure",
+          "slug": "service_infrastructure",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Software supply chain security",
+          "slug": "software_supply_chain_security",
+          "category": "application_development",
+          "category_name": "App development"
+        },
+        {
+          "name": "Workflows",
+          "slug": "workflows",
+          "category": "application_development",
+          "category_name": "App development"
+        }
+      ]
+    },
+    {
+      "id": "app_hosting",
+      "name": "App hosting",
+      "product_count": 5,
+      "products": [
+        {
+          "name": "App Engine",
+          "slug": "app_engine",
+          "category": "app_hosting",
+          "category_name": "App hosting"
+        },
+        {
+          "name": "Blockchain Node Engine",
+          "slug": "blockchain_node_engine",
+          "category": "app_hosting",
+          "category_name": "App hosting"
+        },
+        {
+          "name": "Buildpacks",
+          "slug": "buildpacks",
+          "category": "app_hosting",
+          "category_name": "App hosting"
+        },
+        {
+          "name": "Cloud Run",
+          "slug": "cloud_run",
+          "category": "app_hosting",
+          "category_name": "App hosting"
+        },
+        {
+          "name": "Google Kubernetes Engine",
+          "slug": "google_kubernetes_engine",
+          "category": "app_hosting",
+          "category_name": "App hosting"
+        }
+      ]
+    },
+    {
+      "id": "compute",
+      "name": "Compute",
+      "product_count": 12,
+      "products": [
+        {
+          "name": "AI Hypercomputer",
+          "slug": "ai_hypercomputer",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Batch",
+          "slug": "batch",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Capacity Planner",
+          "slug": "capacity_planner",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Cluster Director",
+          "slug": "cluster_director",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Cluster Toolkit",
+          "slug": "cluster_toolkit",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Compute Engine",
+          "slug": "compute_engine",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Container-Optimized OS",
+          "slug": "container_optimized_os",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Oracle on Google Cloud Compute",
+          "slug": "oracle_on_google_cloud_compute",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Shielded VMs",
+          "slug": "shielded_vms",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "VM Manager",
+          "slug": "vm_manager",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "VMware Engine",
+          "slug": "vmware_engine",
+          "category": "compute",
+          "category_name": "Compute"
+        },
+        {
+          "name": "Workload Manager",
+          "slug": "workload_manager",
+          "category": "compute",
+          "category_name": "Compute"
+        }
+      ]
+    },
+    {
+      "id": "data_analytics_and_pipelines",
+      "name": "Data analytics and pipelines",
+      "product_count": 19,
+      "products": [
+        {
+          "name": "BigQuery",
+          "slug": "bigquery",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Blockchain Analytics",
+          "slug": "blockchain_analytics",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Cloud Data Fusion",
+          "slug": "cloud_data_fusion",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Cortex Framework",
+          "slug": "cortex_framework",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Data Agent Kit",
+          "slug": "data_agent_kit",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Data Studio",
+          "slug": "data_studio",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Dataflow",
+          "slug": "dataflow",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Dataform",
+          "slug": "dataform",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Dataproc Metastore",
+          "slug": "dataproc_metastore",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Datastream",
+          "slug": "datastream",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Knowledge Catalog",
+          "slug": "knowledge_catalog",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Lakehouse",
+          "slug": "lakehouse",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Looker",
+          "slug": "looker",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Managed Service for Apache Airflow",
+          "slug": "managed_service_for_apache_airflow",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Managed Service for Apache Kafka",
+          "slug": "managed_service_for_apache_kafka",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Managed Service for Apache Spark",
+          "slug": "managed_service_for_apache_spark",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Manufacturing Data Engine",
+          "slug": "manufacturing_data_engine",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Orchestration Pipelines",
+          "slug": "orchestration_pipelines",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        },
+        {
+          "name": "Pub/Sub",
+          "slug": "pub_sub",
+          "category": "data_analytics_and_pipelines",
+          "category_name": "Data analytics and pipelines"
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "name": "Databases",
+      "product_count": 11,
+      "products": [
+        {
+          "name": "AlloyDB",
+          "slug": "alloydb",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "AlloyDB Omni",
+          "slug": "alloydb_omni",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Bigtable",
+          "slug": "bigtable",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Cloud SQL",
+          "slug": "cloud_sql",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Database Migration Service",
+          "slug": "database_migration_service",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Firestore in Datastore mode",
+          "slug": "firestore_in_datastore_mode",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Firestore with MongoDB compatibility",
+          "slug": "firestore_with_mongodb_compatibility",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Memorystore for Redis Cluster",
+          "slug": "memorystore_for_redis_cluster",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Memorystore for Valkey",
+          "slug": "memorystore_for_valkey",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Spanner",
+          "slug": "spanner",
+          "category": "databases",
+          "category_name": "Databases"
+        },
+        {
+          "name": "Spanner Omni",
+          "slug": "spanner_omni",
+          "category": "databases",
+          "category_name": "Databases"
+        }
+      ]
+    },
+    {
+      "id": "distributed_hybrid_multicloud",
+      "name": "Distributed, hybrid, and multicloud",
+      "product_count": 6,
+      "products": [
+        {
+          "name": "Cloud Location Finder",
+          "slug": "cloud_location_finder",
+          "category": "distributed_hybrid_multicloud",
+          "category_name": "Distributed, hybrid, and multicloud"
+        },
+        {
+          "name": "Config Controller",
+          "slug": "config_controller",
+          "category": "distributed_hybrid_multicloud",
+          "category_name": "Distributed, hybrid, and multicloud"
+        },
+        {
+          "name": "Config Sync",
+          "slug": "config_sync",
+          "category": "distributed_hybrid_multicloud",
+          "category_name": "Distributed, hybrid, and multicloud"
+        },
+        {
+          "name": "GKE Multi-Cloud",
+          "slug": "gke_multi_cloud",
+          "category": "distributed_hybrid_multicloud",
+          "category_name": "Distributed, hybrid, and multicloud"
+        },
+        {
+          "name": "Policy Controller",
+          "slug": "policy_controller",
+          "category": "distributed_hybrid_multicloud",
+          "category_name": "Distributed, hybrid, and multicloud"
+        },
+        {
+          "name": "Service Directory",
+          "slug": "service_directory",
+          "category": "distributed_hybrid_multicloud",
+          "category_name": "Distributed, hybrid, and multicloud"
+        }
+      ]
+    },
+    {
+      "id": "industry_solutions",
+      "name": "Industry solutions",
+      "product_count": 6,
+      "products": [
+        {
+          "name": "Anti Money Laundering AI (AML AI)",
+          "slug": "anti_money_laundering_ai_aml_ai",
+          "category": "industry_solutions",
+          "category_name": "Industry solutions"
+        },
+        {
+          "name": "Healthcare Data Engine",
+          "slug": "healthcare_data_engine",
+          "category": "industry_solutions",
+          "category_name": "Industry solutions"
+        },
+        {
+          "name": "Talent Solutions",
+          "slug": "talent_solutions",
+          "category": "industry_solutions",
+          "category_name": "Industry solutions"
+        },
+        {
+          "name": "Telecom Network Automation",
+          "slug": "telecom_network_automation",
+          "category": "industry_solutions",
+          "category_name": "Industry solutions"
+        },
+        {
+          "name": "Telecom Subscriber Insights API",
+          "slug": "telecom_subscriber_insights_api",
+          "category": "industry_solutions",
+          "category_name": "Industry solutions"
+        },
+        {
+          "name": "Vision API Product Search",
+          "slug": "vision_api_product_search",
+          "category": "industry_solutions",
+          "category_name": "Industry solutions"
+        }
+      ]
+    },
+    {
+      "id": "migration",
+      "name": "Migration",
+      "product_count": 6,
+      "products": [
+        {
+          "name": "Dual Run",
+          "slug": "dual_run",
+          "category": "migration",
+          "category_name": "Migration"
+        },
+        {
+          "name": "Mainframe Assessment Tool",
+          "slug": "mainframe_assessment_tool",
+          "category": "migration",
+          "category_name": "Migration"
+        },
+        {
+          "name": "Mainframe Connector",
+          "slug": "mainframe_connector",
+          "category": "migration",
+          "category_name": "Migration"
+        },
+        {
+          "name": "Migrate to Containers",
+          "slug": "migrate_to_containers",
+          "category": "migration",
+          "category_name": "Migration"
+        },
+        {
+          "name": "Migrate to VMs",
+          "slug": "migrate_to_vms",
+          "category": "migration",
+          "category_name": "Migration"
+        },
+        {
+          "name": "Migration Center",
+          "slug": "migration_center",
+          "category": "migration",
+          "category_name": "Migration"
+        }
+      ]
+    },
+    {
+      "id": "networking",
+      "name": "Networking",
+      "product_count": 23,
+      "products": [
+        {
+          "name": "Cloud Armor",
+          "slug": "cloud_armor",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud CDN",
+          "slug": "cloud_cdn",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud DNS",
+          "slug": "cloud_dns",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud Domains",
+          "slug": "cloud_domains",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud IDS",
+          "slug": "cloud_ids",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud Interconnect",
+          "slug": "cloud_interconnect",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud Load Balancing",
+          "slug": "cloud_load_balancing",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud NAT",
+          "slug": "cloud_nat",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud NGFW",
+          "slug": "cloud_ngfw",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud Router",
+          "slug": "cloud_router",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud Service Mesh",
+          "slug": "cloud_service_mesh",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Cloud VPN",
+          "slug": "cloud_vpn",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Data Transfer Essentials",
+          "slug": "data_transfer_essentials",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Media CDN",
+          "slug": "media_cdn",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Network Connectivity Center (NCC)",
+          "slug": "network_connectivity_center_ncc",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Network Intelligence Center",
+          "slug": "network_intelligence_center",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Network Security Integration",
+          "slug": "network_security_integration",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Network Service Tiers",
+          "slug": "network_service_tiers",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Secure Access Connect",
+          "slug": "secure_access_connect",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Secure Web Proxy",
+          "slug": "secure_web_proxy",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Service Extensions",
+          "slug": "service_extensions",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "Virtual Private Cloud (VPC)",
+          "slug": "virtual_private_cloud_vpc",
+          "category": "networking",
+          "category_name": "Networking"
+        },
+        {
+          "name": "VPC Service Controls",
+          "slug": "vpc_service_controls",
+          "category": "networking",
+          "category_name": "Networking"
+        }
+      ]
+    },
+    {
+      "id": "observability_and_monitoring",
+      "name": "Observability and monitoring",
+      "product_count": 6,
+      "products": [
+        {
+          "name": "Error Reporting",
+          "slug": "error_reporting",
+          "category": "observability_and_monitoring",
+          "category_name": "Observability and monitoring"
+        },
+        {
+          "name": "Google Cloud Observability",
+          "slug": "google_cloud_observability",
+          "category": "observability_and_monitoring",
+          "category_name": "Observability and monitoring"
+        },
+        {
+          "name": "Logging",
+          "slug": "logging",
+          "category": "observability_and_monitoring",
+          "category_name": "Observability and monitoring"
+        },
+        {
+          "name": "Monitoring",
+          "slug": "monitoring",
+          "category": "observability_and_monitoring",
+          "category_name": "Observability and monitoring"
+        },
+        {
+          "name": "Profiler",
+          "slug": "profiler",
+          "category": "observability_and_monitoring",
+          "category_name": "Observability and monitoring"
+        },
+        {
+          "name": "Trace",
+          "slug": "trace",
+          "category": "observability_and_monitoring",
+          "category_name": "Observability and monitoring"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "product_count": 27,
+      "products": [
+        {
+          "name": "Access Context Manager",
+          "slug": "access_context_manager",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Access Transparency",
+          "slug": "access_transparency",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Advisory Notifications",
+          "slug": "advisory_notifications",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Assured OSS",
+          "slug": "assured_oss",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Assured Workloads",
+          "slug": "assured_workloads",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Audit Manager",
+          "slug": "audit_manager",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Binary Authorization",
+          "slug": "binary_authorization",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "CA Service",
+          "slug": "ca_service",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Certificate Manager",
+          "slug": "certificate_manager",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Chrome Enterprise Premium",
+          "slug": "chrome_enterprise_premium",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Cloud Asset Inventory",
+          "slug": "cloud_asset_inventory",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Cloud KMS",
+          "slug": "cloud_kms",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Fraud Defense",
+          "slug": "fraud_defense",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Google SecOps",
+          "slug": "google_secops",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Identity and Access Management (IAM)",
+          "slug": "identity_and_access_management_iam",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Identity-Aware Proxy",
+          "slug": "identity_aware_proxy",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Model Armor",
+          "slug": "model_armor",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Policy Intelligence",
+          "slug": "policy_intelligence",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Resource Manager",
+          "slug": "resource_manager",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Secret Manager",
+          "slug": "secret_manager",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Security Command Center",
+          "slug": "security_command_center",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Sensitive Data Protection",
+          "slug": "sensitive_data_protection",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Service Health",
+          "slug": "service_health",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Sovereign Controls by Partners",
+          "slug": "sovereign_controls_by_partners",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Spectrum Access System",
+          "slug": "spectrum_access_system",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Unified Maintenance",
+          "slug": "unified_maintenance",
+          "category": "security",
+          "category_name": "Security"
+        },
+        {
+          "name": "Web Risk",
+          "slug": "web_risk",
+          "category": "security",
+          "category_name": "Security"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "Storage",
+      "product_count": 5,
+      "products": [
+        {
+          "name": "Backup and DR Service",
+          "slug": "backup_and_dr_service",
+          "category": "storage",
+          "category_name": "Storage"
+        },
+        {
+          "name": "Cloud FTP",
+          "slug": "cloud_ftp",
+          "category": "storage",
+          "category_name": "Storage"
+        },
+        {
+          "name": "Cloud Storage",
+          "slug": "cloud_storage",
+          "category": "storage",
+          "category_name": "Storage"
+        },
+        {
+          "name": "Filestore",
+          "slug": "filestore",
+          "category": "storage",
+          "category_name": "Storage"
+        },
+        {
+          "name": "NetApp Volumes",
+          "slug": "netapp_volumes",
+          "category": "storage",
+          "category_name": "Storage"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "access_approval",
+      "name": "Access Approval",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_billing",
+      "name": "Cloud Billing",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_hub",
+      "name": "Cloud Hub",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_identity",
+      "name": "Cloud Identity",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_marketplace",
+      "name": "Cloud Marketplace",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_quotas",
+      "name": "Cloud Quotas",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "config_connector",
+      "name": "Config Connector",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "gcloud_cli",
+      "name": "gcloud CLI",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "identity_platform",
+      "name": "Identity Platform",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "infrastructure_manager",
+      "name": "Infrastructure Manager",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "managed_microsoft_ad",
+      "name": "Managed Microsoft AD",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "recommender",
+      "name": "Recommender",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "service_catalog",
+      "name": "Service Catalog",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "service_usage",
+      "name": "Service Usage",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "agent_platform_vision",
+      "name": "Agent Platform Vision",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_tpu",
+      "name": "Cloud TPU",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "colab_enterprise",
+      "name": "Colab Enterprise",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "deep_learning_containers",
+      "name": "Deep Learning Containers",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "deep_learning_vm",
+      "name": "Deep Learning VM",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "dialogflow_es",
+      "name": "Dialogflow ES",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "document_ai",
+      "name": "Document AI",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "enterprise_knowledge_graph",
+      "name": "Enterprise Knowledge Graph",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "gemini_cloud_assist",
+      "name": "Gemini Cloud Assist",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "gemini_enterprise_agent_platform",
+      "name": "Gemini Enterprise Agent Platform",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "live_stream_api",
+      "name": "Live Stream API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "speech_to_text",
+      "name": "Speech-to-Text",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "tensorflow_enterprise",
+      "name": "TensorFlow Enterprise",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "text_to_speech",
+      "name": "Text-to-Speech",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "transcoder_api",
+      "name": "Transcoder API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "translation",
+      "name": "Translation",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "video_intelligence_api",
+      "name": "Video Intelligence API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "video_stitcher_api",
+      "name": "Video Stitcher API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "vision_api",
+      "name": "Vision API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "api_gateway",
+      "name": "API Gateway",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "apigee",
+      "name": "Apigee",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "app_design_center",
+      "name": "App Design Center",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "app_hub",
+      "name": "App Hub",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "application_integration",
+      "name": "Application Integration",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "artifact_analysis",
+      "name": "Artifact Analysis",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "artifact_registry",
+      "name": "Artifact Registry",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_build",
+      "name": "Cloud Build",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_code",
+      "name": "Cloud Code",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_deploy",
+      "name": "Cloud Deploy",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_scheduler",
+      "name": "Cloud Scheduler",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_shell",
+      "name": "Cloud Shell",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_source_repositories",
+      "name": "Cloud Source Repositories",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_tasks",
+      "name": "Cloud Tasks",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_workstations",
+      "name": "Cloud Workstations",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "developer_connect",
+      "name": "Developer Connect",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "developer_device_platform",
+      "name": "Developer Device Platform",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "eventarc",
+      "name": "Eventarc",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "integration_connectors",
+      "name": "Integration Connectors",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "secure_source_manager",
+      "name": "Secure Source Manager",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "service_infrastructure",
+      "name": "Service Infrastructure",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "software_supply_chain_security",
+      "name": "Software supply chain security",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "workflows",
+      "name": "Workflows",
+      "category": "application_development",
+      "category_name": "App development",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "app_engine",
+      "name": "App Engine",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "blockchain_node_engine",
+      "name": "Blockchain Node Engine",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "buildpacks",
+      "name": "Buildpacks",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_run",
+      "name": "Cloud Run",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "google_kubernetes_engine",
+      "name": "Google Kubernetes Engine",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "ai_hypercomputer",
+      "name": "AI Hypercomputer",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "batch",
+      "name": "Batch",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "capacity_planner",
+      "name": "Capacity Planner",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cluster_director",
+      "name": "Cluster Director",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cluster_toolkit",
+      "name": "Cluster Toolkit",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "compute_engine",
+      "name": "Compute Engine",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "container_optimized_os",
+      "name": "Container-Optimized OS",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "oracle_on_google_cloud_compute",
+      "name": "Oracle on Google Cloud Compute",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "shielded_vms",
+      "name": "Shielded VMs",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "vm_manager",
+      "name": "VM Manager",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "vmware_engine",
+      "name": "VMware Engine",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "workload_manager",
+      "name": "Workload Manager",
+      "category": "compute",
+      "category_name": "Compute",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "bigquery",
+      "name": "BigQuery",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "blockchain_analytics",
+      "name": "Blockchain Analytics",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_data_fusion",
+      "name": "Cloud Data Fusion",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cortex_framework",
+      "name": "Cortex Framework",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "data_agent_kit",
+      "name": "Data Agent Kit",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "data_studio",
+      "name": "Data Studio",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "dataflow",
+      "name": "Dataflow",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "dataform",
+      "name": "Dataform",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "dataproc_metastore",
+      "name": "Dataproc Metastore",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "datastream",
+      "name": "Datastream",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "knowledge_catalog",
+      "name": "Knowledge Catalog",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "lakehouse",
+      "name": "Lakehouse",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "looker",
+      "name": "Looker",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "managed_service_for_apache_airflow",
+      "name": "Managed Service for Apache Airflow",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "managed_service_for_apache_kafka",
+      "name": "Managed Service for Apache Kafka",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "managed_service_for_apache_spark",
+      "name": "Managed Service for Apache Spark",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "manufacturing_data_engine",
+      "name": "Manufacturing Data Engine",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "orchestration_pipelines",
+      "name": "Orchestration Pipelines",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "pub_sub",
+      "name": "Pub/Sub",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "alloydb",
+      "name": "AlloyDB",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "alloydb_omni",
+      "name": "AlloyDB Omni",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "bigtable",
+      "name": "Bigtable",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_sql",
+      "name": "Cloud SQL",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "database_migration_service",
+      "name": "Database Migration Service",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "firestore_in_datastore_mode",
+      "name": "Firestore in Datastore mode",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "firestore_with_mongodb_compatibility",
+      "name": "Firestore with MongoDB compatibility",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "memorystore_for_redis_cluster",
+      "name": "Memorystore for Redis Cluster",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "memorystore_for_valkey",
+      "name": "Memorystore for Valkey",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "spanner",
+      "name": "Spanner",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "spanner_omni",
+      "name": "Spanner Omni",
+      "category": "databases",
+      "category_name": "Databases",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_location_finder",
+      "name": "Cloud Location Finder",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "config_controller",
+      "name": "Config Controller",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "config_sync",
+      "name": "Config Sync",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "gke_multi_cloud",
+      "name": "GKE Multi-Cloud",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "policy_controller",
+      "name": "Policy Controller",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "service_directory",
+      "name": "Service Directory",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "anti_money_laundering_ai_aml_ai",
+      "name": "Anti Money Laundering AI (AML AI)",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "healthcare_data_engine",
+      "name": "Healthcare Data Engine",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "talent_solutions",
+      "name": "Talent Solutions",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "telecom_network_automation",
+      "name": "Telecom Network Automation",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "telecom_subscriber_insights_api",
+      "name": "Telecom Subscriber Insights API",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "vision_api_product_search",
+      "name": "Vision API Product Search",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "dual_run",
+      "name": "Dual Run",
+      "category": "migration",
+      "category_name": "Migration",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "mainframe_assessment_tool",
+      "name": "Mainframe Assessment Tool",
+      "category": "migration",
+      "category_name": "Migration",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "mainframe_connector",
+      "name": "Mainframe Connector",
+      "category": "migration",
+      "category_name": "Migration",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "migrate_to_containers",
+      "name": "Migrate to Containers",
+      "category": "migration",
+      "category_name": "Migration",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "migrate_to_vms",
+      "name": "Migrate to VMs",
+      "category": "migration",
+      "category_name": "Migration",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "migration_center",
+      "name": "Migration Center",
+      "category": "migration",
+      "category_name": "Migration",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_armor",
+      "name": "Cloud Armor",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_cdn",
+      "name": "Cloud CDN",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_dns",
+      "name": "Cloud DNS",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_domains",
+      "name": "Cloud Domains",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_ids",
+      "name": "Cloud IDS",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_interconnect",
+      "name": "Cloud Interconnect",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_load_balancing",
+      "name": "Cloud Load Balancing",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_nat",
+      "name": "Cloud NAT",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_ngfw",
+      "name": "Cloud NGFW",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_router",
+      "name": "Cloud Router",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_service_mesh",
+      "name": "Cloud Service Mesh",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_vpn",
+      "name": "Cloud VPN",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "data_transfer_essentials",
+      "name": "Data Transfer Essentials",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "media_cdn",
+      "name": "Media CDN",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "network_connectivity_center_ncc",
+      "name": "Network Connectivity Center (NCC)",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "network_intelligence_center",
+      "name": "Network Intelligence Center",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "network_security_integration",
+      "name": "Network Security Integration",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "network_service_tiers",
+      "name": "Network Service Tiers",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "secure_access_connect",
+      "name": "Secure Access Connect",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "secure_web_proxy",
+      "name": "Secure Web Proxy",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "service_extensions",
+      "name": "Service Extensions",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "virtual_private_cloud_vpc",
+      "name": "Virtual Private Cloud (VPC)",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "vpc_service_controls",
+      "name": "VPC Service Controls",
+      "category": "networking",
+      "category_name": "Networking",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "error_reporting",
+      "name": "Error Reporting",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "google_cloud_observability",
+      "name": "Google Cloud Observability",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "logging",
+      "name": "Logging",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "monitoring",
+      "name": "Monitoring",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "profiler",
+      "name": "Profiler",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "trace",
+      "name": "Trace",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "access_context_manager",
+      "name": "Access Context Manager",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "access_transparency",
+      "name": "Access Transparency",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "advisory_notifications",
+      "name": "Advisory Notifications",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "assured_oss",
+      "name": "Assured OSS",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "assured_workloads",
+      "name": "Assured Workloads",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "audit_manager",
+      "name": "Audit Manager",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "binary_authorization",
+      "name": "Binary Authorization",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "ca_service",
+      "name": "CA Service",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "certificate_manager",
+      "name": "Certificate Manager",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "chrome_enterprise_premium",
+      "name": "Chrome Enterprise Premium",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_asset_inventory",
+      "name": "Cloud Asset Inventory",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_kms",
+      "name": "Cloud KMS",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "fraud_defense",
+      "name": "Fraud Defense",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "google_secops",
+      "name": "Google SecOps",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "identity_and_access_management_iam",
+      "name": "Identity and Access Management (IAM)",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "identity_aware_proxy",
+      "name": "Identity-Aware Proxy",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "model_armor",
+      "name": "Model Armor",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "policy_intelligence",
+      "name": "Policy Intelligence",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "resource_manager",
+      "name": "Resource Manager",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "secret_manager",
+      "name": "Secret Manager",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "security_command_center",
+      "name": "Security Command Center",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "sensitive_data_protection",
+      "name": "Sensitive Data Protection",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "service_health",
+      "name": "Service Health",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "sovereign_controls_by_partners",
+      "name": "Sovereign Controls by Partners",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "spectrum_access_system",
+      "name": "Spectrum Access System",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "unified_maintenance",
+      "name": "Unified Maintenance",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "web_risk",
+      "name": "Web Risk",
+      "category": "security",
+      "category_name": "Security",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "backup_and_dr_service",
+      "name": "Backup and DR Service",
+      "category": "storage",
+      "category_name": "Storage",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_ftp",
+      "name": "Cloud FTP",
+      "category": "storage",
+      "category_name": "Storage",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_storage",
+      "name": "Cloud Storage",
+      "category": "storage",
+      "category_name": "Storage",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "filestore",
+      "name": "Filestore",
+      "category": "storage",
+      "category_name": "Storage",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "netapp_volumes",
+      "name": "NetApp Volumes",
+      "category": "storage",
+      "category_name": "Storage",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    }
+  ]
+}

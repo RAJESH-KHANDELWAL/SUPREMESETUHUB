@@ -6,36 +6,20 @@
 
 ## Responsibility
 
-This layer owns provider-specific execution and processing boundaries: operation dispatch, runtime lifecycle, job execution, query execution, transaction coordination, indexing/compute orchestration and database-engine adapters where an official or independently implemented engine is actually present. A catalog entry does not prove that a Google service is enabled, connected or executable.
+Provider-specific execution and processing boundaries: operation dispatch, runtime lifecycle, job/query execution, transaction coordination, indexing, compute orchestration and verified engine/runtime adapters. A folder is a repository namespace, not proof of an internal Google implementation or live service.
 
-## Four-layer architecture
+## Product package inventory
 
-1. **GOOGLE CORE ECOSYSTEM** — canonical product identity, shared domain taxonomy, capabilities, contracts and policy.
-2. **GOOGLE API ECOSYSTEM** — verified external API contracts, authentication boundaries, SDK/client adapters and HTTP transport.
-3. **GOOGLE ENGINE ECOSYSTEM** — execution, processing and database-engine/runtime operations.
-4. **GOOGLE STORAGE ECOSYSTEM** — persistence boundaries for records, objects, files, snapshots, backups and storage metadata.
+This root contains **64 direct Google product Engine packages** discovered by the manager from the filesystem. Each package is expected to contain `README.md`, `catalog_scope.json`, `manager.py`, `manager.php` and `test_manager.py`. The product count is the number of repository folders, not Google's official product count.
 
-The four layers are complementary, not a strict one-way call chain. They must use stable product identifiers and explicit contracts. Do not duplicate Core identity in Engine, do not put API credentials in Core, and do not treat storage metadata as proof of a live storage connection.
+The official product source and per-product evidence status must be checked in each `catalog_scope.json`. Do not treat an old shared Google directory URL as proof for every product. Technical engine mapping remains unverified until product-specific Google technical documentation supports it.
 
-## Product structure
+## Layer boundaries
 
-Product-specific Engine packages remain direct children of this provider root and use the established `google_<product_slug>_engine_ecosystem/` naming pattern. Preserve existing product folders and import paths. Add execution adapters only when their operation, configuration, dependencies and tests are defined.
+- CORE: identity, shared taxonomy, capabilities, contracts and policy.
+- API: verified external API contracts, authentication boundaries, SDK/client adapters and HTTP transport.
+- ENGINE: execution, processing and runtime operations.
+- SERVER: hosting, deployment, networking and operations.
+- STORAGE / DATABASE: persistence and database services, mapped separately.
 
-## Database and storage boundary
-
-- **Engine/database engine:** query planning/execution, transactions, indexing, compute and runtime coordination.
-- **Storage:** durable persistence, object/file storage, database files, snapshots, backups, replication targets and retention metadata.
-- **Server:** the hosting/runtime infrastructure that operates these services; it is not interchangeable with the storage layer. Server deployment and operations must be explicitly represented rather than silently classified as storage.
-
-## Readiness and safety
-
-Keep credentials and secrets outside the catalog. Distinguish catalogued, configured, authenticated, reachable and operational states. Do not claim live connectivity or invent Google product capabilities, APIs, database engines or service entitlements. Add offline tests for metadata and contract behavior; integration tests require an explicitly configured environment.
-
-
-## Provider manager
-
-- `manager.py` — local engine catalog and dispatch-boundary manager; preserves the legacy `EcosystemEngineManager` import name.
-- `manager.php` — PHP metadata facade for the same provider-level Engine boundary.
-- `test_manager.py` — offline checks for catalog alignment and non-live execution status.
-
-The manager does not execute remote Google workloads or assert that a Google service is connected.
+These are repository-defined technical views, not Google's published architecture taxonomy. Managers report local metadata only; no live connection or remote workload execution is claimed.

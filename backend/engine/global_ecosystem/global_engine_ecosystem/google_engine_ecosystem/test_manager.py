@@ -1,17 +1,24 @@
 """Offline checks for the Google Engine provider manager."""
 from pathlib import Path
-
 from .catalog import CHILD_ECOSYSTEMS
 from .manager import GoogleEngineEcosystemManager
 
+REQUIRED = ("README.md", "catalog_scope.json", "manager.py", "manager.php", "test_manager.py")
 
-def test_engine_manager_reports_catalog_without_claiming_live_execution():
+def test_engine_manager_discovers_all_google_product_packages():
     status = GoogleEngineEcosystemManager().status()
     assert status["layer"] == "ENGINE"
-    assert status["child_ecosystem_count"] == len(CHILD_ECOSYSTEMS)
+    assert status["product_ecosystem_count"] == len(CHILD_ECOSYSTEMS)
     assert status["live_connection_verified"] is False
     assert status["remote_workloads_executed"] == 0
 
+def test_every_discovered_product_package_has_required_scaffold_files():
+    root = Path(__file__).resolve().parent
+    folders = [p for p in root.iterdir() if p.is_dir() and p.name.startswith("google_") and p.name.endswith("_engine_ecosystem")]
+    assert len(folders) == len(CHILD_ECOSYSTEMS)
+    for folder in folders:
+        for filename in REQUIRED:
+            assert (folder / filename).is_file(), f"{folder.name} missing {filename}"
 
 def test_python_and_php_provider_entry_points_exist():
     root = Path(__file__).resolve().parent
