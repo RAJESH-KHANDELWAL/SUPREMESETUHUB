@@ -2,7 +2,11 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from google_official_source_crawler import normalize_api_discovery, stable_id
+from unittest.mock import patch
+from google_official_source_crawler import (
+    CatalogueHTMLParser, fetch_api_discovery_all_pages,
+    normalize_api_discovery, stable_id,
+)
 from google_official_inventory_audit import inspect_snapshot, inspect_layer, REQUIRED
 
 
@@ -29,6 +33,28 @@ class CrawlerTests(unittest.TestCase):
             self.assertEqual(result["records"], 3)
             self.assertEqual(result["unique_names"], 2)
             self.assertEqual(result["duplicate_name_count"], 1)
+
+    def test_html_parser_uses_main_content_and_resolves_categories(self):
+        parser = CatalogueHTMLParser()
+        parser.feed("""
+            <nav><a href="/outside">Outside link</a></nav>
+            <main><h2>Cloud products</h2>
+            <a href="/compute">Compute Engine</a></main>
+        """)
+        self.assertEqual(parser.records, [{
+            "name": "Compute Engine", "url": "/compute", "category": "Cloud products"
+        }])
+
+    def test_api_discovery_fetches_every_page(self):
+        pages = [
+            {"items": [{"name": "drive", "version": "v3"}], "nextPageToken": "next"},
+            {"items": [{"name": "calendar", "version": "v3"}]},
+        ]
+        with patch("google_official_source_crawler.fetch_json", side_effect=pages) as mocked:
+            items, tokens = fetch_api_discovery_all_pages()
+        self.assertEqual([x["name"] for x in items], ["drive", "calendar"])
+        self.assertEqual(tokens, ["next"])
+        self.assertEqual(mocked.call_count, 2)
 
     def test_flat_package_contract_has_managers(self):
         self.assertIn("manager.py", REQUIRED)

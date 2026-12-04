@@ -37,7 +37,7 @@ def inspect_snapshot(path: Path) -> dict:
 
 
 def inspect_layer(name: str, root: Path) -> dict:
-    result = {"layer": name, "root_exists": root.is_dir(), "packages": 0, "nested_directories": [], "missing_files": []}
+    result = {"layer": name, "root_exists": root.is_dir(), "packages": 0, "nested_directories": [], "flat_layout_ok": True, "missing_files": []}
     if not root.is_dir():
         return result
     ignored = {"__pycache__", ".pytest_cache", ".git"}
@@ -47,6 +47,8 @@ def inspect_layer(name: str, root: Path) -> dict:
         result["packages"] += 1
         nested = [p.relative_to(root).as_posix() for p in child.rglob("*") if p.is_dir() and p.name not in ignored]
         result["nested_directories"].extend(nested)
+        if nested:
+            result["flat_layout_ok"] = False
         existing = {p.name for p in child.iterdir() if p.is_file()}
         missing = sorted(REQUIRED - existing)
         if missing:
