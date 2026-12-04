@@ -192,3 +192,21 @@ independently, so one failed endpoint does not discard successful snapshots.
 HTML extraction records Google-hosted links and retains source headings; it does
 not assert that every link is a separately sold product. The API Discovery source
 stores API/version records separately. Every snapshot includes its retrieval time.
+
+
+## Domain-specific Google official data views
+
+The following folders provide read-only, domain-scoped views of the same canonical
+official source registry. They do not maintain independent product totals:
+
+- API: `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_official_data/`
+- CORE: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_official_data/`
+- ENGINE: `backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_official_data/`
+- SERVER: `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/google_official_data/`
+- DATABASE: `backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem/google_official_data/`
+- STORAGE: `backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_official_data/`
+
+Each view has `README.md`, `catalog_scope.json`, `manager.py`, `manager.php` and
+`test_manager.py`. Domain names are repository classifications, not Google-official
+taxonomy labels. Official identity and evidence remain in the canonical registry
+and source snapshots.
