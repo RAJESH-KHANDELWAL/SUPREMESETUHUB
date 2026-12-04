@@ -1,42 +1,90 @@
 {
   "provider": "Google",
-  "policy": "Google-owned official sources only. Third-party repositories and inferred folder names are not official evidence.",
+  "policy": "Google-owned official sources only. Third-party repositories and inferred folder names are not official evidence. Source-specific inventories overlap and must not be summed.",
   "sources": [
     {
       "id": "about_google_products",
       "url": "https://about.google/products/",
       "type": "official_products_directory",
+      "sync_enabled": true,
       "count_semantics": "Displayed products and services; filters overlap; not a Google-wide total."
     },
     {
       "id": "google_cloud_products",
       "url": "https://cloud.google.com/products",
       "type": "official_cloud_commercial_catalog",
+      "sync_enabled": true,
       "count_semantics": "Google Cloud markets 150+ products; headline is not an exact itemized count."
     },
     {
       "id": "google_cloud_product_reference",
       "url": "https://docs.cloud.google.com/docs/product-list",
       "type": "official_cloud_documentation_reference",
+      "sync_enabled": true,
       "count_semantics": "Documented quick-reference entries; distinct from commercial catalog."
     },
     {
       "id": "google_developer_products",
       "url": "https://developers.google.com/products",
       "type": "official_developer_directory",
+      "sync_enabled": true,
       "count_semantics": "Developer products, tools and programs; not all entries are end-user products."
     },
     {
       "id": "google_workspace_developer_products",
       "url": "https://developers.google.com/workspace/products",
       "type": "official_workspace_developer_directory",
+      "sync_enabled": true,
       "count_semantics": "Apps, APIs, add-ons and extensions; not all are separate products."
     },
     {
       "id": "google_api_discovery",
       "url": "https://discovery.googleapis.com/discovery/v1/apis",
       "type": "official_api_discovery_directory",
+      "sync_enabled": true,
       "count_semantics": "API/version records; one API can have multiple versions."
+    },
+    {
+      "id": "android_developers",
+      "url": "https://developer.android.com/",
+      "type": "official_platform_documentation",
+      "sync_enabled": true,
+      "count_semantics": "Android platform, SDKs, libraries, tools and services; entity types must remain distinct."
+    },
+    {
+      "id": "firebase_docs",
+      "url": "https://firebase.google.com/docs",
+      "type": "official_product_documentation",
+      "sync_enabled": true,
+      "count_semantics": "Firebase products and capabilities; map underlying Google Cloud services separately."
+    },
+    {
+      "id": "maps_platform_docs",
+      "url": "https://developers.google.com/maps",
+      "type": "official_platform_documentation",
+      "sync_enabled": true,
+      "count_semantics": "Maps Platform products, APIs, SDKs and services."
+    },
+    {
+      "id": "google_ads_api",
+      "url": "https://developers.google.com/google-ads/api",
+      "type": "official_api_documentation",
+      "sync_enabled": true,
+      "count_semantics": "Google Ads API versions, resources and services; not products."
+    },
+    {
+      "id": "youtube_developer_docs",
+      "url": "https://developers.google.com/youtube",
+      "type": "official_api_documentation",
+      "sync_enabled": true,
+      "count_semantics": "YouTube APIs, resources, methods and developer tools."
+    },
+    {
+      "id": "google_cloud_api_docs",
+      "url": "https://cloud.google.com/apis",
+      "type": "official_api_directory",
+      "sync_enabled": true,
+      "count_semantics": "Google Cloud APIs and services; API inventory is distinct from the Cloud product catalog."
     }
   ],
   "counting_rules": [
@@ -44,6 +92,7 @@
     "Keep source counts separate and retain source URL and retrieval timestamp.",
     "Do not treat API/version records as product counts.",
     "Do not treat a repository ecosystem folder as evidence of an official Google product or API.",
-    "Do not classify third-party links as Google products solely because they appear on a developer page."
+    "Do not classify third-party links as Google products solely because they appear on a developer page.",
+    "Preserve source-specific records and deduplicate only after entity identity review."
   ]
 }
