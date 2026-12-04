@@ -18,9 +18,13 @@ python backend/global_ecosystem/google_ecosystem/official_crawlers/google_offici
 # Refresh Google for Developers products and Develop directories
 python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source developer-products
 python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source developer-develop
+
+# Refresh Firebase Build and Run product directories
+python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source firebase-build
+python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source firebase-run
 ```
 
-The crawler writes dated-at-run snapshots to `google_official_data/source_refresh/` (API Discovery JSON, Cloud docs links, About Google product links, Google Maps Platform API/SDK directory links and Google Workspace developer directory links, Google for Developers product links and Develop directory links). It uses only Python standard library modules. It does not claim that all extracted links are products, does not infer ownership/lifecycle, and does not generate offering folders.
+The crawler writes dated-at-run snapshots to `google_official_data/source_refresh/` (API Discovery JSON, Cloud docs links, About Google product links, Google Maps Platform API/SDK directory links and Google Workspace developer directory links, Google for Developers product links and Develop directory links, and Firebase Build and Run directory links). It uses only Python standard library modules. It does not claim that all extracted links are products, does not infer ownership/lifecycle, and does not generate offering folders.
 
 ## Audit snapshots and existing package layout
 
