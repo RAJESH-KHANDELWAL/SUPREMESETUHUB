@@ -26,7 +26,7 @@ SOURCES = {
 }
 ALLOWED_HOSTS = {"about.google", "www.about.google", "google", "google.com", "googleapis.com",
                  "cloud.google.com", "docs.cloud.google.com", "developers.google.com",
-                 "android.com", "youtube.com", "waze.com", "fitbit.com", "flutter.dev",
+                 "android.com", "youtube.com", "waze.com", "fitbit.com", "gmail.com", "flutter.dev",
                  "tensorflow.org", "chromium.org", "chrome.com", "built-in.google",
                  "googlebook.google", "google.ai"}
 
@@ -76,7 +76,7 @@ def _fetch(url: str):
 
 def _is_official_google_url(url: str) -> bool:
     parsed = urlparse(url)
-    return parsed.scheme == "https" and parsed.hostname in ALLOWED_HOSTS
+    return parsed.scheme == "https" and parsed.hostname is not None and any(\n        parsed.hostname == domain or parsed.hostname.endswith("." + domain)\n        for domain in ALLOWED_HOSTS\n    )
 
 def _normalize_html(source_id: str, body: str):
     parser = CatalogHTMLParser()
