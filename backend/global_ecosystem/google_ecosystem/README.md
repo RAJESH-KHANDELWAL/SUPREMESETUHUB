@@ -20,21 +20,33 @@ This is the top-level Google ecosystem package in SUPREMESETUHUB. It maintains t
 
 CORE, API, ENGINE, SERVER, STORAGE, DATABASE and CLOUD are repository-defined mapping layers, not a taxonomy published by Google. Each product receives only the layers supported by official evidence. Do not create folders merely to inflate counts.
 
-### Engine, Server and Cloud indexes
+### Provider-level layer index packages
 
-- `google_engine_ecosystem/` — ENGINE scope, official source register, repository layer inventory and `test.py`.
-- `google_server_ecosystem/` — SERVER scope, official source register, repository layer inventory and `test.py`.
-- `google_cloud_ecosystem/` — CLOUD cross-layer index, official source register, dated inventory summary and `test.py`.
+The following seven directories are inside this provider package. Each is a metadata/index package with its own scope, manager and tests; these are not substitutes for the canonical backend layer implementations.
 
-Canonical technical implementations and inventory counts are maintained separately:
+- `google_core_ecosystem/`
+- `google_api_ecosystem/`
+- `google_database_ecosystem/`
+- `google_storage_ecosystem/`
+- `google_engine_ecosystem/`
+- `google_server_ecosystem/`
+- `google_cloud_ecosystem/`
 
-| Layer | Canonical implementation | Repository inventory | Count meaning |
-|---|---|---:|---|
-| ENGINE | `backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/` | 64 | Google-prefixed ENGINE namespace folders; not a Google-published product count |
-| SERVER | `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/` | 66 | Google-prefixed SERVER namespace folders; not a Google-published server-product count |
-| CLOUD | `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/` | 188 entries / 14 categories | Dated Google Cloud documentation-reference snapshot; not an exact commercial product count |
+### Canonical backend implementation paths
 
-The Google Cloud commercial directory separately advertises 150+ products. Keep that marketing headline distinct from the 188 documentation-reference entries.
+| Layer | Canonical implementation path | Direct child directories | Direct files |
+|---|---|---:|---:|
+| API | `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/` | 158 | 14 |
+| CORE | `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/` | 191 | 26 |
+| DATABASE | `backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem/` | 65 | 3 |
+| STORAGE | `backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/` | 214 | 16 |
+| ENGINE | `backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/` | 81 | 24 |
+| SERVER | `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/` | 85 | 18 |
+| CLOUD | `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/` | 22 | 21 |
+
+These are live `main`-branch directory-entry counts captured during the 2026-12-04 repository audit. They describe repository structure only—not official Google product counts, implementation completeness or runtime capability.
+
+The Google Cloud commercial directory separately advertises 150+ products. The repository's 188 Cloud documentation-reference entries across 14 categories are a different dataset; neither number should be substituted for the other.
 
 ## Official source policy
 
