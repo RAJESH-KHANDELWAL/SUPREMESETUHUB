@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "retrieved_at_utc": "2026-12-04",
+  "global_total": null,
+  "policy": "Source-scoped inventories only. Do not sum overlapping catalogues or API/version records into a Google product total.",
+  "sources": [
+    {
+      "id": "about_google_products",
+      "url": "https://about.google/products/",
+      "type": "official_products_directory",
+      "status": "SNAPSHOT_AVAILABLE",
+      "snapshot_date": "2026-12-04",
+      "counts": {
+        "for_all": 76,
+        "for_business": 27,
+        "for_developers": 19,
+        "unique_exact_name_deduplicated": 109
+      },
+      "count_semantics": "Displayed product names across overlapping filters; not a Google-wide total."
+    },
+    {
+      "id": "google_cloud_products",
+      "url": "https://cloud.google.com/products",
+      "type": "official_commercial_catalog",
+      "status": "LIVE_DIRECTORY",
+      "headline": "150+",
+      "exact_count": null,
+      "count_semantics": "Google Cloud markets 150+ products; headline is not an exact itemized count."
+    },
+    {
+      "id": "google_cloud_product_reference",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "type": "official_documentation_quick_reference",
+      "status": "SNAPSHOT_AVAILABLE",
+      "snapshot_date": "2026-12-04",
+      "counts": {
+        "entries": 188,
+        "categories": 14,
+        "unique_product_reference_folders": 188
+      },
+      "count_semantics": "Documentation quick-reference entries; not necessarily standalone/billable products."
+    },
+    {
+      "id": "google_developer_products",
+      "url": "https://developers.google.com/products",
+      "type": "official_developer_directory",
+      "status": "LIVE_DIRECTORY",
+      "count_semantics": "Mix of platforms, tools, products and developer programs."
+    },
+    {
+      "id": "google_workspace_developer_products",
+      "url": "https://developers.google.com/workspace/products",
+      "type": "official_workspace_developer_directory",
+      "status": "LIVE_DIRECTORY",
+      "count_semantics": "Workspace apps, APIs, Apps Script, add-ons and extensions."
+    },
+    {
+      "id": "google_api_discovery",
+      "url": "https://discovery.googleapis.com/discovery/v1/apis",
+      "type": "official_api_version_directory",
+      "status": "DYNAMIC_ENDPOINT",
+      "count_semantics": "API/version records; one API may have multiple versions."
+    },
+    {
+      "id": "android_developers",
+      "url": "https://developer.android.com/",
+      "type": "official_developer_documentation",
+      "status": "SOURCE_REGISTERED_CANDIDATE",
+      "count_semantics": "Platform, SDK, libraries, tools and services; entity types must be separated."
+    },
+    {
+      "id": "firebase_docs",
+      "url": "https://firebase.google.com/docs",
+      "type": "official_product_documentation",
+      "status": "SOURCE_REGISTERED_CANDIDATE",
+      "count_semantics": "Firebase product family and capabilities; map underlying Cloud services separately."
+    },
+    {
+      "id": "maps_platform_docs",
+      "url": "https://developers.google.com/maps",
+      "type": "official_platform_documentation",
+      "status": "SOURCE_REGISTERED_CANDIDATE",
+      "count_semantics": "Maps Platform products, APIs, SDKs and service versions."
+    },
+    {
+      "id": "google_ads_api",
+      "url": "https://developers.google.com/google-ads/api",
+      "type": "official_api_documentation",
+      "status": "SOURCE_REGISTERED_CANDIDATE",
+      "count_semantics": "API versions, resources and services; not products."
+    },
+    {
+      "id": "youtube_developer_docs",
+      "url": "https://developers.google.com/youtube",
+      "type": "official_api_documentation",
+      "status": "SOURCE_REGISTERED_CANDIDATE",
+      "count_semantics": "YouTube APIs, resources, methods and developer tools."
+    },
+    {
+      "id": "google_cloud_api_docs",
+      "url": "https://cloud.google.com/apis",
+      "type": "official_api_directory",
+      "status": "SOURCE_REGISTERED_CANDIDATE",
+      "count_semantics": "Cloud APIs and services; API inventory is distinct from product catalog."
+    }
+  ],
+  "repository_snapshot": {
+    "product_namespace_folders": 129,
+    "namespace_semantics": "Repository folder count; not a verified count of current official Google products.",
+    "google_engine_direct_product_folders": 64,
+    "google_server_direct_namespace_folders": 66,
+    "google_cloud_product_reference_entries": 188,
+    "google_cloud_categories": 14
+  },
+  "next_refresh_requirements": [
+    "Refresh each Google-owned source independently and record retrieval timestamps.",
+    "Store raw/normalized snapshots separately per source.",
+    "Compare source-specific records with existing product namespace folders.",
+    "Classify each record by entity type and lifecycle.",
+    "Deduplicate by official identity, not by display name alone.",
+    "Produce missing, stale, duplicate, renamed, deprecated and unmapped reports."
+  ]
+}
