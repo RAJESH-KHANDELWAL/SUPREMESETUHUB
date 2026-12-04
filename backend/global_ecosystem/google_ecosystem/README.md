@@ -143,3 +143,70 @@ Each Google product is represented by an independent `google_*_ecosystem/` names
 - `google_store_ecosystem/`
 - `google_pixel_ecosystem/`
 - `google_nest_ecosystem/`
+
+
+## Official inventory and count policy
+
+The provider-level read-only inventory is exposed by `official_inventory.py` and
+`manager.py` (with a PHP status counterpart in `manager.php`). It references
+Google-owned public catalogs:
+
+- Google products: https://about.google/products/
+- Google Cloud products: https://cloud.google.com/products
+- Google Cloud quick reference: https://docs.cloud.google.com/docs/product-list
+- Google developer products: https://developers.google.com/products
+- Google Workspace developer products: https://developers.google.com/workspace/products
+- Google API Discovery directory: https://discovery.googleapis.com/discovery/v1/apis
+
+### Counting rules
+
+- Do not claim a single Google-wide total: the official directories overlap.
+- The existing 76-name consumer directory and 138-entry Cloud quick-reference
+  are checked-in snapshots, not live counts. Their source snapshots require refresh.
+- Google Cloud currently advertises 150+ products; that is a headline, not an exact
+  itemized total.
+- API Discovery entries are API/version records, not product counts.
+- A namespace folder is not proof of a current Google offering, a public API,
+  or a working integration.
+- Keep source URL, retrieval date, displayed name, category, status, and entity
+  identity with each future imported record. Deduplicate only after matching
+  entities across catalogs.
+
+The inventory manager is metadata-only. It does not make network calls, use
+credentials, or imply live connectivity.
+
+## Official Google source ingestion
+
+The opt-in synchronizer is official_source_sync.py. It fetches only the six Google-owned
+sources listed in official_source_registry.json and writes dated JSON snapshots to
+official_data/ (one file per source).
+
+Run from the repository root:
+
+```bash
+python -m backend.global_ecosystem.google_ecosystem.official_source_sync
+```
+
+Importing the module does not make network requests. Each source is refreshed
+independently, so one failed endpoint does not discard successful snapshots.
+HTML extraction records Google-hosted links and retains source headings; it does
+not assert that every link is a separately sold product. The API Discovery source
+stores API/version records separately. Every snapshot includes its retrieval time.
+
+
+## Domain-specific Google official data views
+
+The following folders provide read-only, domain-scoped views of the same canonical
+official source registry. They do not maintain independent product totals:
+
+- API: `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_official_data/`
+- CORE: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_official_data/`
+- ENGINE: `backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_official_data/`
+- SERVER: `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/google_official_data/`
+- DATABASE: `backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem/google_official_data/`
+- STORAGE: `backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_official_data/`
+
+Each view has `README.md`, `catalog_scope.json`, `manager.py`, `manager.php` and
+`test_manager.py`. Domain names are repository classifications, not Google-official
+taxonomy labels. Official identity and evidence remain in the canonical registry
+and source snapshots.
