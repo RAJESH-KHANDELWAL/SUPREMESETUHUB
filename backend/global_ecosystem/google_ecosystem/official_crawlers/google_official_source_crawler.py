@@ -27,6 +27,8 @@ MAPS_APIS_URL = "https://developers.google.com/maps/apis-by-platform"
 WORKSPACE_PRODUCTS_URL = "https://developers.google.com/workspace/products"
 DEVELOPER_PRODUCTS_URL = "https://developers.google.com/products"
 DEVELOPER_DEVELOP_URL = "https://developers.google.com/products/develop/"
+FIREBASE_BUILD_URL = "https://firebase.google.com/products-build"
+FIREBASE_RUN_URL = "https://firebase.google.com/products-run"
 
 
 def fetch_bytes(url: str, timeout: int = 45) -> bytes:
@@ -188,7 +190,7 @@ def normalize_html_catalogue(url: str, source_id: str, retrieved_at: str) -> dic
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", default="google_official_data/source_refresh")
-    parser.add_argument("--source", choices=["api-discovery", "cloud-docs", "about-products", "maps-platform", "workspace-products", "developer-products", "developer-develop", "all"], default="all")
+    parser.add_argument("--source", choices=["api-discovery", "cloud-docs", "about-products", "maps-platform", "workspace-products", "developer-products", "developer-develop", "firebase-build", "firebase-run", "all"], default="all")
     args = parser.parse_args()
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=True)
@@ -201,6 +203,8 @@ def main() -> int:
         "workspace-products": lambda: normalize_html_catalogue(WORKSPACE_PRODUCTS_URL, "google_workspace_developer_products", retrieved),
         "developer-products": lambda: normalize_html_catalogue(DEVELOPER_PRODUCTS_URL, "google_developer_products", retrieved),
         "developer-develop": lambda: normalize_html_catalogue(DEVELOPER_DEVELOP_URL, "google_developer_develop_directory", retrieved),
+        "firebase-build": lambda: normalize_html_catalogue(FIREBASE_BUILD_URL, "firebase_products_build", retrieved),
+        "firebase-run": lambda: normalize_html_catalogue(FIREBASE_RUN_URL, "firebase_products_run", retrieved),
     }
     selected = tasks if args.source == "all" else {args.source: tasks[args.source]}
     failures = []
