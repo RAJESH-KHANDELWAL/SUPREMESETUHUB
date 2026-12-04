@@ -12,6 +12,7 @@
   "commercial_catalog_headline": "150+ products",
   "product_ecosystems": [
     {
+      "product_id": "access_approval",
       "product_name": "Access Approval",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -21,6 +22,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_billing",
       "product_name": "Cloud Billing",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -30,6 +32,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_hub",
       "product_name": "Cloud Hub",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -39,6 +42,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_identity",
       "product_name": "Cloud Identity",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -48,6 +52,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_marketplace",
       "product_name": "Cloud Marketplace",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -57,6 +62,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_quotas",
       "product_name": "Cloud Quotas",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -66,6 +72,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "config_connector",
       "product_name": "Config Connector",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -75,6 +82,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "gcloud_cli",
       "product_name": "gcloud CLI",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -84,6 +92,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "identity_platform",
       "product_name": "Identity Platform",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -93,6 +102,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "infrastructure_manager",
       "product_name": "Infrastructure Manager",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -102,6 +112,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "managed_microsoft_ad",
       "product_name": "Managed Microsoft AD",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -111,6 +122,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "recommender",
       "product_name": "Recommender",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -120,6 +132,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "service_catalog",
       "product_name": "Service Catalog",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -129,6 +142,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "service_usage",
       "product_name": "Service Usage",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -138,6 +152,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "agent_platform_vision",
       "product_name": "Agent Platform Vision",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -147,6 +162,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_tpu",
       "product_name": "Cloud TPU",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -156,6 +172,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "colab_enterprise",
       "product_name": "Colab Enterprise",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -165,6 +182,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "deep_learning_containers",
       "product_name": "Deep Learning Containers",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -174,6 +192,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "deep_learning_vm",
       "product_name": "Deep Learning VM",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -183,6 +202,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "dialogflow_es",
       "product_name": "Dialogflow ES",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -192,6 +212,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "document_ai",
       "product_name": "Document AI",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -201,6 +222,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "enterprise_knowledge_graph",
       "product_name": "Enterprise Knowledge Graph",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -210,6 +232,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "gemini_cloud_assist",
       "product_name": "Gemini Cloud Assist",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -219,6 +242,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "gemini_enterprise_agent_platform",
       "product_name": "Gemini Enterprise Agent Platform",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -228,6 +252,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "live_stream_api",
       "product_name": "Live Stream API",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -237,6 +262,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "speech_to_text",
       "product_name": "Speech-to-Text",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -246,6 +272,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "tensorflow_enterprise",
       "product_name": "TensorFlow Enterprise",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -255,6 +282,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "text_to_speech",
       "product_name": "Text-to-Speech",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -264,6 +292,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "transcoder_api",
       "product_name": "Transcoder API",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -273,6 +302,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "translation",
       "product_name": "Translation",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -282,6 +312,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "video_intelligence_api",
       "product_name": "Video Intelligence API",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -291,6 +322,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "video_stitcher_api",
       "product_name": "Video Stitcher API",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -300,6 +332,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "vision_api",
       "product_name": "Vision API",
       "category": "ai_and_ml",
       "category_name": "AI and ML",
@@ -309,6 +342,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "api_gateway",
       "product_name": "API Gateway",
       "category": "application_development",
       "category_name": "App development",
@@ -318,6 +352,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "apigee",
       "product_name": "Apigee",
       "category": "application_development",
       "category_name": "App development",
@@ -327,6 +362,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "app_design_center",
       "product_name": "App Design Center",
       "category": "application_development",
       "category_name": "App development",
@@ -336,6 +372,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "app_hub",
       "product_name": "App Hub",
       "category": "application_development",
       "category_name": "App development",
@@ -345,6 +382,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "application_integration",
       "product_name": "Application Integration",
       "category": "application_development",
       "category_name": "App development",
@@ -354,6 +392,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "artifact_analysis",
       "product_name": "Artifact Analysis",
       "category": "application_development",
       "category_name": "App development",
@@ -363,6 +402,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "artifact_registry",
       "product_name": "Artifact Registry",
       "category": "application_development",
       "category_name": "App development",
@@ -372,6 +412,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_build",
       "product_name": "Cloud Build",
       "category": "application_development",
       "category_name": "App development",
@@ -381,6 +422,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_code",
       "product_name": "Cloud Code",
       "category": "application_development",
       "category_name": "App development",
@@ -390,6 +432,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_deploy",
       "product_name": "Cloud Deploy",
       "category": "application_development",
       "category_name": "App development",
@@ -399,6 +442,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_scheduler",
       "product_name": "Cloud Scheduler",
       "category": "application_development",
       "category_name": "App development",
@@ -408,6 +452,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_shell",
       "product_name": "Cloud Shell",
       "category": "application_development",
       "category_name": "App development",
@@ -417,6 +462,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_source_repositories",
       "product_name": "Cloud Source Repositories",
       "category": "application_development",
       "category_name": "App development",
@@ -426,6 +472,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_tasks",
       "product_name": "Cloud Tasks",
       "category": "application_development",
       "category_name": "App development",
@@ -435,6 +482,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_workstations",
       "product_name": "Cloud Workstations",
       "category": "application_development",
       "category_name": "App development",
@@ -444,6 +492,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "developer_connect",
       "product_name": "Developer Connect",
       "category": "application_development",
       "category_name": "App development",
@@ -453,6 +502,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "developer_device_platform",
       "product_name": "Developer Device Platform",
       "category": "application_development",
       "category_name": "App development",
@@ -462,6 +512,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "eventarc",
       "product_name": "Eventarc",
       "category": "application_development",
       "category_name": "App development",
@@ -471,6 +522,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "integration_connectors",
       "product_name": "Integration Connectors",
       "category": "application_development",
       "category_name": "App development",
@@ -480,6 +532,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "secure_source_manager",
       "product_name": "Secure Source Manager",
       "category": "application_development",
       "category_name": "App development",
@@ -489,6 +542,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "service_infrastructure",
       "product_name": "Service Infrastructure",
       "category": "application_development",
       "category_name": "App development",
@@ -498,6 +552,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "software_supply_chain_security",
       "product_name": "Software supply chain security",
       "category": "application_development",
       "category_name": "App development",
@@ -507,6 +562,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "workflows",
       "product_name": "Workflows",
       "category": "application_development",
       "category_name": "App development",
@@ -516,6 +572,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "app_engine",
       "product_name": "App Engine",
       "category": "app_hosting",
       "category_name": "App hosting",
@@ -525,6 +582,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "blockchain_node_engine",
       "product_name": "Blockchain Node Engine",
       "category": "app_hosting",
       "category_name": "App hosting",
@@ -534,6 +592,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "buildpacks",
       "product_name": "Buildpacks",
       "category": "app_hosting",
       "category_name": "App hosting",
@@ -543,6 +602,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_run",
       "product_name": "Cloud Run",
       "category": "app_hosting",
       "category_name": "App hosting",
@@ -552,6 +612,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "google_kubernetes_engine",
       "product_name": "Google Kubernetes Engine",
       "category": "app_hosting",
       "category_name": "App hosting",
@@ -561,6 +622,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "ai_hypercomputer",
       "product_name": "AI Hypercomputer",
       "category": "compute",
       "category_name": "Compute",
@@ -570,6 +632,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "batch",
       "product_name": "Batch",
       "category": "compute",
       "category_name": "Compute",
@@ -579,6 +642,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "capacity_planner",
       "product_name": "Capacity Planner",
       "category": "compute",
       "category_name": "Compute",
@@ -588,6 +652,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cluster_director",
       "product_name": "Cluster Director",
       "category": "compute",
       "category_name": "Compute",
@@ -597,6 +662,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cluster_toolkit",
       "product_name": "Cluster Toolkit",
       "category": "compute",
       "category_name": "Compute",
@@ -606,6 +672,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "compute_engine",
       "product_name": "Compute Engine",
       "category": "compute",
       "category_name": "Compute",
@@ -615,6 +682,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "container_optimized_os",
       "product_name": "Container-Optimized OS",
       "category": "compute",
       "category_name": "Compute",
@@ -624,6 +692,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "oracle_on_google_cloud_compute",
       "product_name": "Oracle on Google Cloud Compute",
       "category": "compute",
       "category_name": "Compute",
@@ -633,6 +702,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "shielded_vms",
       "product_name": "Shielded VMs",
       "category": "compute",
       "category_name": "Compute",
@@ -642,6 +712,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "vm_manager",
       "product_name": "VM Manager",
       "category": "compute",
       "category_name": "Compute",
@@ -651,6 +722,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "vmware_engine",
       "product_name": "VMware Engine",
       "category": "compute",
       "category_name": "Compute",
@@ -660,6 +732,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "workload_manager",
       "product_name": "Workload Manager",
       "category": "compute",
       "category_name": "Compute",
@@ -669,6 +742,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "bigquery",
       "product_name": "BigQuery",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -678,6 +752,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "blockchain_analytics",
       "product_name": "Blockchain Analytics",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -687,6 +762,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_data_fusion",
       "product_name": "Cloud Data Fusion",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -696,6 +772,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cortex_framework",
       "product_name": "Cortex Framework",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -705,6 +782,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "data_agent_kit",
       "product_name": "Data Agent Kit",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -714,6 +792,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "data_studio",
       "product_name": "Data Studio",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -723,6 +802,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "dataflow",
       "product_name": "Dataflow",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -732,6 +812,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "dataform",
       "product_name": "Dataform",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -741,6 +822,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "dataproc_metastore",
       "product_name": "Dataproc Metastore",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -750,6 +832,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "datastream",
       "product_name": "Datastream",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -759,6 +842,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "knowledge_catalog",
       "product_name": "Knowledge Catalog",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -768,6 +852,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "lakehouse",
       "product_name": "Lakehouse",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -777,6 +862,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "looker",
       "product_name": "Looker",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -786,6 +872,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "managed_service_for_apache_airflow",
       "product_name": "Managed Service for Apache Airflow",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -795,6 +882,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "managed_service_for_apache_kafka",
       "product_name": "Managed Service for Apache Kafka",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -804,6 +892,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "managed_service_for_apache_spark",
       "product_name": "Managed Service for Apache Spark",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -813,6 +902,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "manufacturing_data_engine",
       "product_name": "Manufacturing Data Engine",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -822,6 +912,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "orchestration_pipelines",
       "product_name": "Orchestration Pipelines",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -831,6 +922,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "pub_sub",
       "product_name": "Pub/Sub",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
@@ -840,6 +932,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "alloydb",
       "product_name": "AlloyDB",
       "category": "databases",
       "category_name": "Databases",
@@ -849,6 +942,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "alloydb_omni",
       "product_name": "AlloyDB Omni",
       "category": "databases",
       "category_name": "Databases",
@@ -858,6 +952,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "bigtable",
       "product_name": "Bigtable",
       "category": "databases",
       "category_name": "Databases",
@@ -867,6 +962,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_sql",
       "product_name": "Cloud SQL",
       "category": "databases",
       "category_name": "Databases",
@@ -876,6 +972,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "database_migration_service",
       "product_name": "Database Migration Service",
       "category": "databases",
       "category_name": "Databases",
@@ -885,6 +982,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "firestore_in_datastore_mode",
       "product_name": "Firestore in Datastore mode",
       "category": "databases",
       "category_name": "Databases",
@@ -894,6 +992,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "firestore_with_mongodb_compatibility",
       "product_name": "Firestore with MongoDB compatibility",
       "category": "databases",
       "category_name": "Databases",
@@ -903,6 +1002,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "memorystore_for_redis_cluster",
       "product_name": "Memorystore for Redis Cluster",
       "category": "databases",
       "category_name": "Databases",
@@ -912,6 +1012,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "memorystore_for_valkey",
       "product_name": "Memorystore for Valkey",
       "category": "databases",
       "category_name": "Databases",
@@ -921,6 +1022,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "spanner",
       "product_name": "Spanner",
       "category": "databases",
       "category_name": "Databases",
@@ -930,6 +1032,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "spanner_omni",
       "product_name": "Spanner Omni",
       "category": "databases",
       "category_name": "Databases",
@@ -939,6 +1042,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_location_finder",
       "product_name": "Cloud Location Finder",
       "category": "distributed_hybrid_multicloud",
       "category_name": "Distributed, hybrid, and multicloud",
@@ -948,6 +1052,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "config_controller",
       "product_name": "Config Controller",
       "category": "distributed_hybrid_multicloud",
       "category_name": "Distributed, hybrid, and multicloud",
@@ -957,6 +1062,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "config_sync",
       "product_name": "Config Sync",
       "category": "distributed_hybrid_multicloud",
       "category_name": "Distributed, hybrid, and multicloud",
@@ -966,6 +1072,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "gke_multi_cloud",
       "product_name": "GKE Multi-Cloud",
       "category": "distributed_hybrid_multicloud",
       "category_name": "Distributed, hybrid, and multicloud",
@@ -975,6 +1082,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "policy_controller",
       "product_name": "Policy Controller",
       "category": "distributed_hybrid_multicloud",
       "category_name": "Distributed, hybrid, and multicloud",
@@ -984,6 +1092,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "service_directory",
       "product_name": "Service Directory",
       "category": "distributed_hybrid_multicloud",
       "category_name": "Distributed, hybrid, and multicloud",
@@ -993,6 +1102,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "anti_money_laundering_ai_aml_ai",
       "product_name": "Anti Money Laundering AI (AML AI)",
       "category": "industry_solutions",
       "category_name": "Industry solutions",
@@ -1002,6 +1112,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "healthcare_data_engine",
       "product_name": "Healthcare Data Engine",
       "category": "industry_solutions",
       "category_name": "Industry solutions",
@@ -1011,6 +1122,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "talent_solutions",
       "product_name": "Talent Solutions",
       "category": "industry_solutions",
       "category_name": "Industry solutions",
@@ -1020,6 +1132,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "telecom_network_automation",
       "product_name": "Telecom Network Automation",
       "category": "industry_solutions",
       "category_name": "Industry solutions",
@@ -1029,6 +1142,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "telecom_subscriber_insights_api",
       "product_name": "Telecom Subscriber Insights API",
       "category": "industry_solutions",
       "category_name": "Industry solutions",
@@ -1038,6 +1152,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "vision_api_product_search",
       "product_name": "Vision API Product Search",
       "category": "industry_solutions",
       "category_name": "Industry solutions",
@@ -1047,6 +1162,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "dual_run",
       "product_name": "Dual Run",
       "category": "migration",
       "category_name": "Migration",
@@ -1056,6 +1172,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "mainframe_assessment_tool",
       "product_name": "Mainframe Assessment Tool",
       "category": "migration",
       "category_name": "Migration",
@@ -1065,6 +1182,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "mainframe_connector",
       "product_name": "Mainframe Connector",
       "category": "migration",
       "category_name": "Migration",
@@ -1074,6 +1192,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "migrate_to_containers",
       "product_name": "Migrate to Containers",
       "category": "migration",
       "category_name": "Migration",
@@ -1083,6 +1202,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "migrate_to_vms",
       "product_name": "Migrate to VMs",
       "category": "migration",
       "category_name": "Migration",
@@ -1092,6 +1212,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "migration_center",
       "product_name": "Migration Center",
       "category": "migration",
       "category_name": "Migration",
@@ -1101,6 +1222,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_armor",
       "product_name": "Cloud Armor",
       "category": "networking",
       "category_name": "Networking",
@@ -1110,6 +1232,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_cdn",
       "product_name": "Cloud CDN",
       "category": "networking",
       "category_name": "Networking",
@@ -1119,6 +1242,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_dns",
       "product_name": "Cloud DNS",
       "category": "networking",
       "category_name": "Networking",
@@ -1128,6 +1252,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_domains",
       "product_name": "Cloud Domains",
       "category": "networking",
       "category_name": "Networking",
@@ -1137,6 +1262,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_ids",
       "product_name": "Cloud IDS",
       "category": "networking",
       "category_name": "Networking",
@@ -1146,6 +1272,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_interconnect",
       "product_name": "Cloud Interconnect",
       "category": "networking",
       "category_name": "Networking",
@@ -1155,6 +1282,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_load_balancing",
       "product_name": "Cloud Load Balancing",
       "category": "networking",
       "category_name": "Networking",
@@ -1164,6 +1292,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_nat",
       "product_name": "Cloud NAT",
       "category": "networking",
       "category_name": "Networking",
@@ -1173,6 +1302,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_ngfw",
       "product_name": "Cloud NGFW",
       "category": "networking",
       "category_name": "Networking",
@@ -1182,6 +1312,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_router",
       "product_name": "Cloud Router",
       "category": "networking",
       "category_name": "Networking",
@@ -1191,6 +1322,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_service_mesh",
       "product_name": "Cloud Service Mesh",
       "category": "networking",
       "category_name": "Networking",
@@ -1200,6 +1332,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_vpn",
       "product_name": "Cloud VPN",
       "category": "networking",
       "category_name": "Networking",
@@ -1209,6 +1342,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "data_transfer_essentials",
       "product_name": "Data Transfer Essentials",
       "category": "networking",
       "category_name": "Networking",
@@ -1218,6 +1352,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "media_cdn",
       "product_name": "Media CDN",
       "category": "networking",
       "category_name": "Networking",
@@ -1227,6 +1362,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "network_connectivity_center_ncc",
       "product_name": "Network Connectivity Center (NCC)",
       "category": "networking",
       "category_name": "Networking",
@@ -1236,6 +1372,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "network_intelligence_center",
       "product_name": "Network Intelligence Center",
       "category": "networking",
       "category_name": "Networking",
@@ -1245,6 +1382,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "network_security_integration",
       "product_name": "Network Security Integration",
       "category": "networking",
       "category_name": "Networking",
@@ -1254,6 +1392,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "network_service_tiers",
       "product_name": "Network Service Tiers",
       "category": "networking",
       "category_name": "Networking",
@@ -1263,6 +1402,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "secure_access_connect",
       "product_name": "Secure Access Connect",
       "category": "networking",
       "category_name": "Networking",
@@ -1272,6 +1412,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "secure_web_proxy",
       "product_name": "Secure Web Proxy",
       "category": "networking",
       "category_name": "Networking",
@@ -1281,6 +1422,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "service_extensions",
       "product_name": "Service Extensions",
       "category": "networking",
       "category_name": "Networking",
@@ -1290,6 +1432,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "virtual_private_cloud_vpc",
       "product_name": "Virtual Private Cloud (VPC)",
       "category": "networking",
       "category_name": "Networking",
@@ -1299,6 +1442,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "vpc_service_controls",
       "product_name": "VPC Service Controls",
       "category": "networking",
       "category_name": "Networking",
@@ -1308,6 +1452,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "error_reporting",
       "product_name": "Error Reporting",
       "category": "observability_and_monitoring",
       "category_name": "Observability and monitoring",
@@ -1317,6 +1462,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "google_cloud_observability",
       "product_name": "Google Cloud Observability",
       "category": "observability_and_monitoring",
       "category_name": "Observability and monitoring",
@@ -1326,6 +1472,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "logging",
       "product_name": "Logging",
       "category": "observability_and_monitoring",
       "category_name": "Observability and monitoring",
@@ -1335,6 +1482,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "monitoring",
       "product_name": "Monitoring",
       "category": "observability_and_monitoring",
       "category_name": "Observability and monitoring",
@@ -1344,6 +1492,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "profiler",
       "product_name": "Profiler",
       "category": "observability_and_monitoring",
       "category_name": "Observability and monitoring",
@@ -1353,6 +1502,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "trace",
       "product_name": "Trace",
       "category": "observability_and_monitoring",
       "category_name": "Observability and monitoring",
@@ -1362,6 +1512,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "access_context_manager",
       "product_name": "Access Context Manager",
       "category": "security",
       "category_name": "Security",
@@ -1371,6 +1522,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "access_transparency",
       "product_name": "Access Transparency",
       "category": "security",
       "category_name": "Security",
@@ -1380,6 +1532,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "advisory_notifications",
       "product_name": "Advisory Notifications",
       "category": "security",
       "category_name": "Security",
@@ -1389,6 +1542,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "assured_oss",
       "product_name": "Assured OSS",
       "category": "security",
       "category_name": "Security",
@@ -1398,6 +1552,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "assured_workloads",
       "product_name": "Assured Workloads",
       "category": "security",
       "category_name": "Security",
@@ -1407,6 +1562,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "audit_manager",
       "product_name": "Audit Manager",
       "category": "security",
       "category_name": "Security",
@@ -1416,6 +1572,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "binary_authorization",
       "product_name": "Binary Authorization",
       "category": "security",
       "category_name": "Security",
@@ -1425,6 +1582,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "ca_service",
       "product_name": "CA Service",
       "category": "security",
       "category_name": "Security",
@@ -1434,6 +1592,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "certificate_manager",
       "product_name": "Certificate Manager",
       "category": "security",
       "category_name": "Security",
@@ -1443,6 +1602,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "chrome_enterprise_premium",
       "product_name": "Chrome Enterprise Premium",
       "category": "security",
       "category_name": "Security",
@@ -1452,6 +1612,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_asset_inventory",
       "product_name": "Cloud Asset Inventory",
       "category": "security",
       "category_name": "Security",
@@ -1461,6 +1622,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_kms",
       "product_name": "Cloud KMS",
       "category": "security",
       "category_name": "Security",
@@ -1470,6 +1632,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "fraud_defense",
       "product_name": "Fraud Defense",
       "category": "security",
       "category_name": "Security",
@@ -1479,6 +1642,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "google_secops",
       "product_name": "Google SecOps",
       "category": "security",
       "category_name": "Security",
@@ -1488,6 +1652,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "identity_and_access_management_iam",
       "product_name": "Identity and Access Management (IAM)",
       "category": "security",
       "category_name": "Security",
@@ -1497,6 +1662,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "identity_aware_proxy",
       "product_name": "Identity-Aware Proxy",
       "category": "security",
       "category_name": "Security",
@@ -1506,6 +1672,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "model_armor",
       "product_name": "Model Armor",
       "category": "security",
       "category_name": "Security",
@@ -1515,6 +1682,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "policy_intelligence",
       "product_name": "Policy Intelligence",
       "category": "security",
       "category_name": "Security",
@@ -1524,6 +1692,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "resource_manager",
       "product_name": "Resource Manager",
       "category": "security",
       "category_name": "Security",
@@ -1533,6 +1702,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "secret_manager",
       "product_name": "Secret Manager",
       "category": "security",
       "category_name": "Security",
@@ -1542,6 +1712,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "security_command_center",
       "product_name": "Security Command Center",
       "category": "security",
       "category_name": "Security",
@@ -1551,6 +1722,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "sensitive_data_protection",
       "product_name": "Sensitive Data Protection",
       "category": "security",
       "category_name": "Security",
@@ -1560,6 +1732,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "service_health",
       "product_name": "Service Health",
       "category": "security",
       "category_name": "Security",
@@ -1569,6 +1742,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "sovereign_controls_by_partners",
       "product_name": "Sovereign Controls by Partners",
       "category": "security",
       "category_name": "Security",
@@ -1578,6 +1752,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "spectrum_access_system",
       "product_name": "Spectrum Access System",
       "category": "security",
       "category_name": "Security",
@@ -1587,6 +1762,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "unified_maintenance",
       "product_name": "Unified Maintenance",
       "category": "security",
       "category_name": "Security",
@@ -1596,6 +1772,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "web_risk",
       "product_name": "Web Risk",
       "category": "security",
       "category_name": "Security",
@@ -1605,6 +1782,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "backup_and_dr_service",
       "product_name": "Backup and DR Service",
       "category": "storage",
       "category_name": "Storage",
@@ -1614,6 +1792,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_ftp",
       "product_name": "Cloud FTP",
       "category": "storage",
       "category_name": "Storage",
@@ -1623,6 +1802,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_storage",
       "product_name": "Cloud Storage",
       "category": "storage",
       "category_name": "Storage",
@@ -1632,6 +1812,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "filestore",
       "product_name": "Filestore",
       "category": "storage",
       "category_name": "Storage",
@@ -1641,6 +1822,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "netapp_volumes",
       "product_name": "NetApp Volumes",
       "category": "storage",
       "category_name": "Storage",
@@ -1650,6 +1832,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "app_optimize_api",
       "product_name": "App Optimize API",
       "category": "cross_product_tools",
       "category_name": "Cross-product tools",
@@ -1659,6 +1842,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "blockchain_rpc",
       "product_name": "Blockchain RPC",
       "category": "app_hosting",
       "category_name": "App hosting",
@@ -1668,6 +1852,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "memorystore_for_memcached",
       "product_name": "Memorystore for Memcached",
       "category": "databases",
       "category_name": "Databases",
@@ -1677,6 +1862,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "cloud_number_registry",
       "product_name": "Cloud Number Registry",
       "category": "networking",
       "category_name": "Networking",
@@ -1686,6 +1872,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "modernization_hub",
       "product_name": "Modernization Hub",
       "category": "migration",
       "category_name": "Migration",
@@ -1695,6 +1882,7 @@
       "live_connection_verified": false
     },
     {
+      "product_id": "pub_sub_lite",
       "product_name": "Pub/Sub Lite",
       "category": "data_analytics_and_pipelines",
       "category_name": "Data analytics and pipelines",
