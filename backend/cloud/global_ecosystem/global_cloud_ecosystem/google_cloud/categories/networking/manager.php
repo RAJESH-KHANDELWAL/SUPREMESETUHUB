@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 /** Read-only category catalogue facade. */
-final class GoogleCloudCategoryManager
+final class GoogleCloudNetworkingCategoryManager
 {
     public static function catalog(): array
     {
