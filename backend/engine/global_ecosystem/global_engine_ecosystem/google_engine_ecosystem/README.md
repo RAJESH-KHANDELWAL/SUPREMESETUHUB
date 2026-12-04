@@ -30,3 +30,12 @@ Product-specific Engine packages remain direct children of this provider root an
 ## Readiness and safety
 
 Keep credentials and secrets outside the catalog. Distinguish catalogued, configured, authenticated, reachable and operational states. Do not claim live connectivity or invent Google product capabilities, APIs, database engines or service entitlements. Add offline tests for metadata and contract behavior; integration tests require an explicitly configured environment.
+
+
+## Provider manager
+
+- `manager.py` — local engine catalog and dispatch-boundary manager; preserves the legacy `EcosystemEngineManager` import name.
+- `manager.php` — PHP metadata facade for the same provider-level Engine boundary.
+- `test_manager.py` — offline checks for catalog alignment and non-live execution status.
+
+The manager does not execute remote Google workloads or assert that a Google service is connected.
