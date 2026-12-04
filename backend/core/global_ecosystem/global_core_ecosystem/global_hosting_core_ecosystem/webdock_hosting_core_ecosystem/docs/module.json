@@ -1,0 +1,11 @@
+{
+  "module": "docs",
+  "provider_id": "webdock",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

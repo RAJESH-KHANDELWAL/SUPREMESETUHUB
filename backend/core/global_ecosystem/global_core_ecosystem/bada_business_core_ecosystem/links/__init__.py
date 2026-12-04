@@ -1,3 +1,9 @@
 """CORE link discovery package."""
 from .service import BadaBusinessLinksCoreService
-__all__ = ["BadaBusinessLinksCoreService"]
+from .manager import BadaBusinessLinksCoreManager, get_manager
+
+__all__ = [
+    "BadaBusinessLinksCoreService",
+    "BadaBusinessLinksCoreManager",
+    "get_manager",
+]

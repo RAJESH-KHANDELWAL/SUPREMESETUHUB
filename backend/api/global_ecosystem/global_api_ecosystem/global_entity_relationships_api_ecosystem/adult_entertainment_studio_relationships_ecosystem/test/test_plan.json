@@ -1,0 +1,12 @@
+{
+  "artifact_type": "API_CATEGORY_TEST_PLAN",
+  "required_checks": [
+    "request_schema_validation",
+    "response_schema_validation",
+    "authorization_boundary",
+    "pagination_and_filter_validation",
+    "error_contract_validation",
+    "no_unverified_relationship_promotion"
+  ],
+  "test_status": "PLANNED_NOT_EXECUTED"
+}

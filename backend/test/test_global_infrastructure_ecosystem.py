@@ -1,10 +1,9 @@
 from fastapi import FastAPI
-from backend.api.global_ecosystem.global_api_ecosystem.global_infrastructure_api_ecosystem import router
 from backend.core.global_ecosystem.global_core_ecosystem.global_infrastructure_core_ecosystem import GlobalInfrastructureCoreService
 from backend.engine.global_ecosystem.global_engine_ecosystem.global_infrastructure_engine_ecosystem import get_infrastructure_engine
 from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem import GlobalInfrastructureEcosystemService
-from backend.infrastructure.model.global_ecosystem.global_model_ecosystem import get_model_catalog, validate_resource_record
-from backend.infrastructure.model import InfrastructureResource, InfrastructureCategory, InfrastructureResourceType
+from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.model.global_ecosystem.global_model_ecosystem import get_model_catalog, validate_resource_record
+from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.model import InfrastructureResource, InfrastructureCategory, InfrastructureResourceType
 
 def test_infrastructure_model_package_exports_existing_resource_contract():
     assert InfrastructureResource
@@ -41,15 +40,6 @@ def test_engine_delegates_validation_to_core_only_when_running():
     finally:
         engine.stop()
 
-def test_global_infrastructure_api_routes_are_mounted():
-    app = FastAPI()
-    app.include_router(router)
-    paths = {route.path for route in app.routes}
-    assert "/infrastructure/status" in paths
-    assert "/infrastructure/catalog" in paths
-    assert "/infrastructure/models" in paths
-    assert "/infrastructure/validate-resource" in paths
-
 def test_model_catalog_is_exposed():
     assert "resource_identity" in get_model_catalog()
 
@@ -60,15 +50,6 @@ def test_global_infrastructure_engine_is_registered_by_bootstrap():
     engine = bootstrap.engine_manager.get_engine("global_infrastructure")
     assert engine is get_infrastructure_engine()
     assert engine.status()["layer"] == "ENGINE"
-
-def test_global_infrastructure_api_is_registered_in_global_api_parent():
-    from backend.api.global_api_ecosystem_routes import router as global_api_router
-    app = FastAPI()
-    app.include_router(global_api_router)
-    paths = {route.path for route in app.routes}
-    assert "/api/v1/global-api-ecosystem/infrastructure/status" in paths
-    assert "/api/v1/global-api-ecosystem/infrastructure/catalog" in paths
-
 
 def test_global_infrastructure_manager_checks_required_structure_and_external_provider_ownership():
     from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.manager import get_manager

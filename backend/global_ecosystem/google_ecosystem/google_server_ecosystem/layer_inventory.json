@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "SERVER",
+  "inventory_date": "2026-12-04",
+  "classification": "repository_defined_technical_view",
+  "official_google_server_catalog_exists_as_this_exact_taxonomy": false,
+  "repository_package_count": 66,
+  "count_semantics": "Count of direct google_*_server_ecosystem directories in the canonical SERVER provider package; not a Google-published server-product count.",
+  "canonical_implementation_path": "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/",
+  "documented_server_and_hosting_capabilities": [
+    {
+      "product": "Compute Engine",
+      "capability": "Virtual machines and bare-metal infrastructure",
+      "evidence_status": "official_documentation_supported",
+      "source": "https://docs.cloud.google.com/compute/docs/overview"
+    },
+    {
+      "product": "Google Kubernetes Engine",
+      "capability": "Managed Kubernetes for containerized workloads",
+      "evidence_status": "official_documentation_supported",
+      "source": "https://docs.cloud.google.com/kubernetes-engine/docs"
+    },
+    {
+      "product": "Cloud Run",
+      "capability": "Managed serverless container execution",
+      "evidence_status": "official_documentation_supported",
+      "source": "https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run"
+    },
+    {
+      "product": "App Engine",
+      "capability": "Managed application hosting; verify current product documentation before detailed implementation",
+      "evidence_status": "official_product_reference",
+      "source": "https://docs.cloud.google.com/docs/product-list"
+    },
+    {
+      "product": "VMware Engine",
+      "capability": "Managed VMware environment on Google Cloud infrastructure",
+      "evidence_status": "official_compute_options_reference",
+      "source": "https://docs.cloud.google.com/docs/compute-area/choose-compute-options"
+    }
+  ],
+  "mapping_policy": "The 66 repository namespaces are organizational coverage, not a claim that all 66 Google services are server products. Only map server-specific behavior where official documentation supports it.",
+  "live_google_connection_verified": false,
+  "server_deployments_performed": 0
+}

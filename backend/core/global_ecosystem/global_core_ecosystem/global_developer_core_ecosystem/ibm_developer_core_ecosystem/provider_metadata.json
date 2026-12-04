@@ -1,0 +1,10 @@
+{
+  "provider_id": "ibm",
+  "name": "IBM Cloud Developer",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "cloud_developer_platforms",
+  "documentation_url": "https://cloud.ibm.com/docs",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false
+}

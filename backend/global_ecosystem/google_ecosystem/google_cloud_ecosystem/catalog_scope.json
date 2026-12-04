@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "ecosystem": "Google Cloud",
+  "slug": "google_cloud_ecosystem",
+  "role": "CROSS_LAYER_INDEX",
+  "canonical_cloud_catalog_path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem",
+  "layer_paths": {
+    "cloud": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem",
+    "engine": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_cloud_engine_ecosystem",
+    "server": "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/google_cloud_server_ecosystem"
+  },
+  "official_sources": [
+    {
+      "name": "Google Cloud products at a glance",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "source_owner": "Google Cloud",
+      "source_page_last_updated": "2026-11-02"
+    },
+    {
+      "name": "Google Cloud Products and Services",
+      "url": "https://cloud.google.com/products",
+      "source_owner": "Google Cloud",
+      "evidence": "Commercial catalogue headline advertises 150+ products; not an exact itemized count."
+    }
+  ],
+  "mapping_status": "CROSS_LAYER_PATHS_REGISTERED_TECHNICAL_MAPPINGS_REQUIRE_PRODUCT_SPECIFIC_EVIDENCE",
+  "live_connection_verified": false
+}

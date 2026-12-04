@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "suite": "Google Workspace",
+  "source_urls": [
+    "https://developers.google.com/workspace/products",
+    "https://developers.google.com/workspace/guides/enable-apis",
+    "https://developers.google.com/workspace/support"
+  ],
+  "api_surfaces": [
+    {
+      "name": "Admin SDK API",
+      "service": "admin.googleapis.com",
+      "component": "admin_console",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Alert Center API",
+      "service": "alertcenter.googleapis.com",
+      "component": "admin_console",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Apps Script API",
+      "service": "script.googleapis.com",
+      "component": "automation",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Calendar API",
+      "service": "calendar-json.googleapis.com",
+      "component": "calendar",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Chat API",
+      "service": "chat.googleapis.com",
+      "component": "chat",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Classroom API",
+      "service": "classroom.googleapis.com",
+      "component": "classroom",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Cloud Identity API",
+      "service": "cloudidentity.googleapis.com",
+      "component": "identity",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Cloud Search API",
+      "service": "cloudsearch.googleapis.com",
+      "component": "search",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Docs API",
+      "service": "docs.googleapis.com",
+      "component": "docs",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Drive API",
+      "service": "drive.googleapis.com",
+      "component": "drive",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Drive Activity API",
+      "service": "driveactivity.googleapis.com",
+      "component": "drive",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Drive Labels API",
+      "service": "drivelabels.googleapis.com",
+      "component": "drive",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Forms API",
+      "service": "forms.googleapis.com",
+      "component": "forms",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Gmail API",
+      "service": "gmail.googleapis.com",
+      "component": "gmail",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Groups Migration API",
+      "service": "groupsmigration.googleapis.com",
+      "component": "groups",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Groups Settings API",
+      "service": "groupssettings.googleapis.com",
+      "component": "groups",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Google Workspace add-ons API",
+      "service": "gsuiteaddons.googleapis.com",
+      "component": "extensions",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Google Keep API",
+      "service": "keep.googleapis.com",
+      "component": "keep",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Enterprise License Manager API",
+      "service": "licensing.googleapis.com",
+      "component": "licensing",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Marketplace API",
+      "service": "appsmarket.googleapis.com",
+      "component": "marketplace",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Marketplace SDK",
+      "service": "appsmarket-component.googleapis.com",
+      "component": "marketplace",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Meet REST API",
+      "service": "meet.googleapis.com",
+      "component": "meet",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "People API",
+      "service": "people.googleapis.com",
+      "component": "contacts",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Postmaster Tools API",
+      "service": "gmailpostmastertools.googleapis.com",
+      "component": "gmail",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Reseller API",
+      "service": "reseller.googleapis.com",
+      "component": "reseller",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Sheets API",
+      "service": "sheets.googleapis.com",
+      "component": "sheets",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Slides API",
+      "service": "slides.googleapis.com",
+      "component": "slides",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Tasks API",
+      "service": "tasks.googleapis.com",
+      "component": "tasks",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Vault API",
+      "service": "vault.googleapis.com",
+      "component": "vault",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "CalDAV API",
+      "service": "caldav.googleapis.com",
+      "component": "calendar",
+      "enablement_status": "requires_project_level_verification"
+    },
+    {
+      "name": "Classic Google Sites API",
+      "service": "legacy API surface; confirm current availability from product docs",
+      "component": "sites",
+      "enablement_status": "requires_project_level_verification"
+    }
+  ],
+  "mcp_servers": [
+    {
+      "product": "Gmail",
+      "endpoint": "https://gmailmcp.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 30,
+        "mcp_v1self": 25
+      }
+    },
+    {
+      "product": "Drive",
+      "endpoint": "https://drivemcp.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 15,
+        "mcp_v1self": 12
+      }
+    },
+    {
+      "product": "Docs",
+      "endpoint": "https://docsmcp.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 2,
+        "mcp_v1self": 2
+      }
+    },
+    {
+      "product": "Sheets",
+      "endpoint": "https://sheetsmcp.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 9,
+        "mcp_v1self": 9
+      }
+    },
+    {
+      "product": "Slides",
+      "endpoint": "https://slidesmcp.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 4,
+        "mcp_v1self": 4
+      }
+    },
+    {
+      "product": "Calendar",
+      "endpoint": "https://calendarmcp.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 9,
+        "mcp_v1self": 8
+      }
+    },
+    {
+      "product": "Chat",
+      "endpoint": "https://chatmcp.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 9,
+        "mcp_v1self": 8
+      }
+    },
+    {
+      "product": "Tasks",
+      "endpoint": "https://tasksmcp.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 9,
+        "mcp_v1self": 8
+      }
+    },
+    {
+      "product": "People API",
+      "endpoint": "https://people.googleapis.com/mcp/v1",
+      "availability": "GA",
+      "tool_counts": {
+        "mcp_v1": 3,
+        "mcp_v1self": null
+      }
+    }
+  ],
+  "preview_or_limited": [
+    "Classroom MCP server (Developer Preview)",
+    "Universal Search MCP server (Developer Preview)"
+  ],
+  "note": "API and MCP listings are separate integration surfaces. Tool counts are source-snapshot values and may change. Listing does not establish enablement, authorization, tenant entitlement or runtime connectivity."
+}

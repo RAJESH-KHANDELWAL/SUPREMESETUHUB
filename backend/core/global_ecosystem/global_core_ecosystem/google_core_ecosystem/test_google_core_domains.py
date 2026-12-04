@@ -59,3 +59,24 @@ def test_domain_offerings_match_the_canonical_inventory():
     for domain in summary["domains"]:
         manager = GoogleCoreDomainManager(domain["domain_id"])
         assert manager.list_offerings()["count"] == domain["offering_count"]
+
+def test_google_provider_hierarchy_routes_to_existing_core_domain_packages():
+    from pathlib import Path
+
+    from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.manager import (
+        get_manager,
+    )
+
+    hierarchy = get_manager().provider_work_map()
+    assert hierarchy["provider"] == "Google"
+    assert hierarchy["provider_work"].startswith("Google products")
+    assert hierarchy["core_ecosystem"] == "GOOGLE CORE ECOSYSTEM"
+    assert hierarchy["work_area_count"] == 19
+
+    core_root = Path(__file__).resolve().parent
+    package_names = [item["core_package"] for item in hierarchy["work_areas"]]
+    assert len(package_names) == len(set(package_names))
+    for package_name in package_names:
+        assert (core_root / package_name).is_dir(), (
+            f"Missing registered Google Core domain package: {package_name}"
+        )

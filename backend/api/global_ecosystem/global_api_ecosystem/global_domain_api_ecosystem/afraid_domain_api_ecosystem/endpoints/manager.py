@@ -1,0 +1,5 @@
+"""endpoints API contract for FreeDNS Afraid.org; no network client."""
+PROVIDER_ID="afraid"
+MODULE="endpoints"
+INTEGRATION_STATUS="NOT_CONFIGURED"
+NETWORK_CALLS_ENABLED=False

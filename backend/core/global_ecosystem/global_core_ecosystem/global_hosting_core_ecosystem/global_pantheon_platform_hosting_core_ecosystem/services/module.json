@@ -1,0 +1,11 @@
+{
+  "module": "services",
+  "provider_id": "global_pantheon_platform",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

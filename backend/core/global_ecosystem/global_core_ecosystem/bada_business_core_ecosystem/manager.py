@@ -15,3 +15,31 @@ class BadaBusinessCoreManager:
     def links(self) -> dict[str, Any]: return self.service.list_links()
     def products(self) -> dict[str, Any]: return self.service.list_products()
     def validate_registration(self, payload: dict[str, Any]) -> dict[str, Any]: return self.service.validate_registration(payload)
+
+PRODUCT = {
+    "provider": "bada_business", "product_id": "bada_business",
+    "product_name": "Bada Business", "category": "BUSINESS_EDUCATION_AND_COACHING",
+    "core_folder": "bada_business_core_ecosystem",
+    "api_folder": "bada_business_api_ecosystem",
+    "registration_status": "CATALOG_REGISTERED", "live_connection_verified": False,
+}
+
+class BadaBusinessProductCoreManager:
+    """Product-level facade integrated into the existing Bada Business CORE package."""
+    def __init__(self, core: BadaBusinessCoreManager | None = None) -> None:
+        self.core = core or BadaBusinessCoreManager()
+    def get_product(self) -> dict[str, Any]:
+        return dict(PRODUCT)
+    def status(self) -> dict[str, Any]:
+        core_status = self.core.status()
+        links = self.core.links()
+        return {"success": True, **self.get_product(),
+                "link_count": links.get("count", 0),
+                "catalog_status": core_status.get("status")}
+    def capabilities(self) -> dict[str, Any]:
+        return {"success": True, "product_id": PRODUCT["product_id"],
+                "declared": ["read_link_catalog", "read_product_metadata"],
+                "note": "Catalogue capabilities only; no authenticated provider operations are implemented."}
+
+def get_product_manager() -> BadaBusinessProductCoreManager:
+    return BadaBusinessProductCoreManager()

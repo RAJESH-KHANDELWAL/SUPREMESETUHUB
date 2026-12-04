@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "05.5.2",
+  "title": "Non-motorized tools and miscellaneous accessories (SD)",
+  "level": "class",
+  "parent_code": "05.5",
+  "children": [
+    {
+      "code": "05.5.2.1",
+      "title": "Non-motorized tools (SD)",
+      "level": "subclass"
+    },
+    {
+      "code": "05.5.2.2",
+      "title": "Miscellaneous accessories (SD)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Google Server Ecosystem",
+  "layer": "SERVER",
+  "status": "REPOSITORY_DEFINED",
+  "official_google_taxonomy": false,
+  "required_evidence": [
+    "source_url",
+    "source_title",
+    "retrieved_at",
+    "deployment_model",
+    "region_evidence",
+    "lifecycle_status",
+    "verification_state",
+    "evidence_note"
+  ],
+  "safety": {
+    "offline_by_default": true,
+    "live_deployment_requires_explicit_opt_in": true,
+    "credentials_in_repository": false
+  }
+}

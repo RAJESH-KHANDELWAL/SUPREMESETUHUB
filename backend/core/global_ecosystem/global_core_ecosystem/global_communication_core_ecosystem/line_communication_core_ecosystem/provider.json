@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "package_type": "communication_provider_core_package",
+  "provider_id": "line",
+  "provider_name": "LY Corporation LINE",
+  "service_family": "ott_messaging",
+  "geographic_scope": "ASIA",
+  "products": "LINE messaging; calls; official accounts",
+  "record_type": "provider_platform_reference",
+  "catalog_status": "REFERENCE_ONLY",
+  "lifecycle_status": "NOT_ASSESSED",
+  "regional_availability_status": "NOT_ASSESSED",
+  "governance_status": "METADATA_ONLY",
+  "live_connection_verified": false,
+  "notes": "Canonical provider/platform reference. Package metadata does not assert API availability, service entitlement or live connectivity."
+}

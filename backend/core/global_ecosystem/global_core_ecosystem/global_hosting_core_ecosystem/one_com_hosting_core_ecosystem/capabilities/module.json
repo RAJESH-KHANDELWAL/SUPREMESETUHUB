@@ -1,0 +1,11 @@
+{
+  "module": "capabilities",
+  "provider_id": "one_com",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

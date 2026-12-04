@@ -1,0 +1,11 @@
+{
+  "module": "endpoints",
+  "provider_id": "liquidweb",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "provider_id": "microsoft_store",
+  "provider_name": "Microsoft Store",
+  "category": "app_store",
+  "origin": "global",
+  "ecosystem_kind": "app_distribution",
+  "application_examples": "Windows apps and games",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

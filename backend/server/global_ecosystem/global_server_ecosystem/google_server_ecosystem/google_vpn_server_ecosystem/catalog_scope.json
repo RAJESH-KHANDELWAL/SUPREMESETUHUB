@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "domain": {
+    "name": "VPN server domain",
+    "slug": "vpn"
+  },
+  "ecosystem": [
+    "SERVER"
+  ],
+  "classification_note": "This is a repository-defined server domain, not a claim that Google sells a separate product with this exact name.",
+  "official_sources": [
+    {
+      "name": "Google Cloud products at a glance",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "source_owner": "Google Cloud",
+      "evidence_status": "GENERAL_CLOUD_CATALOG_CONTEXT_ONLY"
+    }
+  ],
+  "mapping_status": "REPOSITORY_DEFINED_SERVER_DOMAIN_TECHNICAL_MAPPING_NOT_VERIFIED",
+  "live_connection_verified": false
+}

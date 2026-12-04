@@ -1,0 +1,3 @@
+<?php
+/** Tests module manager for FLY DEPLOY Hosting Core. */
+final class HostingCoreTestsModule { public const MODULE_NAME = 'tests'; public const PROVIDER_ID = 'global_fly_deploy'; public const STATUS = 'STRUCTURE_READY'; }

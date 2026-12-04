@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "provider": "Google Cloud",
+  "category_id": "industry_solutions",
+  "category_name": "Industry solutions",
+  "source_url": "https://docs.cloud.google.com/docs/product-list",
+  "source_owner": "Google Cloud",
+  "source_page_last_updated": "2026-11-02",
+  "retrieval_date": "2026-12-04",
+  "product_count": 6,
+  "products": [
+    {
+      "id": "anti_money_laundering_ai_aml_ai",
+      "name": "Anti Money Laundering AI (AML AI)",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "healthcare_data_engine",
+      "name": "Healthcare Data Engine",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "talent_solutions",
+      "name": "Talent Solutions",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "telecom_network_automation",
+      "name": "Telecom Network Automation",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "telecom_subscriber_insights_api",
+      "name": "Telecom Subscriber Insights API",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "vision_api_product_search",
+      "name": "Vision API Product Search",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    }
+  ]
+}

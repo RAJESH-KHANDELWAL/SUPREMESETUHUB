@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "module_id": "adapters",
+  "provider_id": "e2e_networks",
+  "layer": "API",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "Provider-neutral adapter contracts; no executable adapter is configured.",
+  "network_calls_enabled": false,
+  "live_connection_verified": false,
+  "source_of_truth": "provider.json"
+}

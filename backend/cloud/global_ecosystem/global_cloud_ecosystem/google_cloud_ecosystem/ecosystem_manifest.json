@@ -1,0 +1,30 @@
+{
+  "name": "Google Cloud Ecosystem",
+  "layer": "CLOUD",
+  "status": "REPOSITORY_DEFINED",
+  "official_google_taxonomy": false,
+  "record_types": [
+    "product",
+    "api",
+    "tool",
+    "feature",
+    "solution",
+    "capability"
+  ],
+  "required_evidence": [
+    "source_url",
+    "source_title",
+    "retrieved_at",
+    "lifecycle_status",
+    "region_evidence",
+    "pricing_url_when_applicable",
+    "sla_url_when_applicable",
+    "verification_state",
+    "evidence_note"
+  ],
+  "safety": {
+    "offline_by_default": true,
+    "live_provisioning_requires_explicit_opt_in": true,
+    "credentials_in_repository": false
+  }
+}

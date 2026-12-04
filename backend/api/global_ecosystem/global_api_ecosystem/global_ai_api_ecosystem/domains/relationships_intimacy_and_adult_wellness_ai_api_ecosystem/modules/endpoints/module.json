@@ -1,0 +1,15 @@
+{
+  "module_id": "endpoints",
+  "domain_id": "RELATIONSHIPS_INTIMACY_AND_ADULT_WELLNESS_AI",
+  "domain_name": "Relationships Intimacy and Adult Wellness AI",
+  "layer": "API",
+  "module_name": "Endpoints",
+  "purpose": "Versioned endpoint inventory; only verified official endpoints may be listed.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "endpoints": [],
+  "official_endpoint_evidence_required": true,
+  "endpoint_versions_must_be_recorded": true
+}

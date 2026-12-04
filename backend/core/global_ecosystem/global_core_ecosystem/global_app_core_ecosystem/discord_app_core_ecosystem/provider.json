@@ -1,0 +1,23 @@
+{
+  "provider_id": "discord",
+  "provider_name": "Discord",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "communication_community",
+  "application_examples": "Communities, voice and chat",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "GOOGLE ECOSYSTEM",
+  "provider": "Google",
+  "canonical_path": "backend/global_ecosystem/google_ecosystem/",
+  "scope": "Repository-level index of Google public products, services, developer platforms, APIs, official source evidence, product namespaces and cross-layer mappings.",
+  "not_in_scope": [
+    "Google private internal infrastructure or source code",
+    "Unreleased or confidential products",
+    "Unverified server hardware or internal network topology",
+    "Live Google account resources unless authenticated and directly verified"
+  ],
+  "technical_layers": {
+    "core": "Product identity, domain contract, lifecycle, configuration, feature boundaries and dependencies.",
+    "api": "Public API endpoints, methods, schemas, authentication, OAuth scopes, quotas, errors, SDKs and versions.",
+    "engine": "Documented execution, compute, runtimes, jobs, processing and orchestration.",
+    "server": "Documented hosting, deployment, networking, service delivery and operations.",
+    "storage": "Documented object, block, file, archive, backup, replication and data movement.",
+    "database": "Documented relational, document, key-value, warehouse and other database capabilities.",
+    "cloud": "Google Cloud provider catalog, projects, organizations, IAM, billing, regions, quotas and resource management."
+  },
+  "layer_taxonomy_notice": "The seven layers are repository-defined architecture classifications, not an official Google taxonomy.",
+  "source_policy": {
+    "primary_sources_only": true,
+    "source_registry": "official_source_registry.json",
+    "catalog_manifest": "official_catalog_manifest.json",
+    "refresh_entrypoint": "python -m backend.global_ecosystem.google_ecosystem.official_source_sync",
+    "source_counts_must_remain_separate": true,
+    "api_versions_are_not_products": true,
+    "third_party_links_are_not_google_products": true
+  },
+  "package_contract": {
+    "required_files": [
+      "README.md",
+      "catalog_scope.json",
+      "manager.py",
+      "manager.php",
+      "test_manager.py"
+    ],
+    "additional_files": [
+      "GOOGLE_ECOSYSTEM_MASTER_BLUEPRINT.md",
+      "GOOGLE_ECOSYSTEM_AUDIT_PLAN.md",
+      "official_catalog_manifest.json",
+      "official_source_registry.json",
+      "official_source_sync.py",
+      "official_inventory.py",
+      "test_official_inventory.py",
+      "test_official_source_sync.py"
+    ],
+    "manager_behavior": "Read-only metadata by default; remote synchronization only through an explicit method call.",
+    "secrets_policy": "Never store credentials, API keys, OAuth tokens or service-account private keys in source control."
+  },
+  "verification_status": "DOCUMENTED_METADATA; LIVE_SOURCE_REFRESH_AND_FULL_PRODUCT_LAYER_AUDIT_PENDING",
+  "counts": {
+    "existing_product_namespace_folders": 129,
+    "google_engine_direct_product_folders": 64,
+    "google_server_direct_namespace_folders": 66,
+    "google_cloud_documentation_reference_entries": 188,
+    "google_cloud_categories": 14,
+    "google_about_directory_unique_snapshot_names": 109
+  },
+  "count_note": "Counts describe different scopes and source types. They must not be added into a single Google product total."
+}

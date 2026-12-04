@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "09.2",
+  "title": "OTHER RECREATIONAL GOODS",
+  "level": "group",
+  "parent_code": "09",
+  "children": [
+    {
+      "code": "09.2.1",
+      "title": "Games, toys and hobbies (SD)",
+      "level": "class"
+    },
+    {
+      "code": "09.2.2",
+      "title": "Equipment for sport, camping and open-air recreation (SD)",
+      "level": "class"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}
