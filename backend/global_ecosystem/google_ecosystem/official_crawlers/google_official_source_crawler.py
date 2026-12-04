@@ -69,13 +69,20 @@ class CatalogueHTMLParser(HTMLParser):
             self.heading_level = int(tag[1])
             self.heading_text = []
         elif tag == "a" and attrs_dict.get("href"):
-            self.anchor = {"href": attrs_dict["href"], "text": []}
+            self.anchor = {"href": attrs_dict["href"], "text": [], "in_content": self.content_depth > 0}
 
     def handle_data(self, data: str) -> None:
         if self.heading_level is not None:
             self.heading_text.append(data)
         if self.anchor is not None:
             self.anchor["text"].append(data)
+
+    def close(self) -> None:
+        super().close()
+        if self.saw_content_container:
+            self.records = [row for row in self.records if row.get("_in_content")]
+        for row in self.records:
+            row.pop("_in_content", None)
 
     def handle_endtag(self, tag: str) -> None:
         if self.heading_level is not None and tag == f"h{self.heading_level}":
@@ -87,8 +94,8 @@ class CatalogueHTMLParser(HTMLParser):
         if tag == "a" and self.anchor is not None:
             label = " ".join(" ".join(self.anchor["text"]).split())
             href = self.anchor["href"].strip()
-            if label and href and (self.content_depth > 0 or not self.saw_content_container):
-                self.records.append({"name": label, "url": href, "category": self.current_category})
+            if label and href:
+                self.records.append({"name": label, "url": href, "category": self.current_category, "_in_content": self.anchor["in_content"]})
             self.anchor = None
         if tag in {"main", "article"} and self.content_depth > 0:
             self.content_depth -= 1
@@ -155,6 +162,7 @@ def normalize_html_catalogue(url: str, source_id: str, retrieved_at: str) -> dic
     raw = fetch_bytes(url).decode("utf-8", errors="replace")
     parser = CatalogueHTMLParser()
     parser.feed(raw)
+    parser.close()
     seen: set[tuple[str, str]] = set()
     records = []
     for row in parser.records:
