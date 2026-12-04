@@ -5,7 +5,7 @@ This package stores four separate Google-owned public catalogue sources. It does
 | File | Official source | Snapshot state |
 |---|---|---|
 | `google_products_directory.json` | https://about.google/products/ | 109 exact-name deduplicated displayed names across overlapping filters |
-| `google_cloud_commercial_catalog.json` | https://cloud.google.com/products | Google advertises 150+ products; 77 visible named entries captured here are partial, not exhaustive |
+| `google_cloud_commercial_catalog.json` | https://cloud.google.com/products | Google advertises 150+ products; 79 visible named entries captured here are partial, not exhaustive |
 | `google_cloud_documentation_product_list.json` | https://docs.cloud.google.com/docs/product-list | 188 documentation reference entries across 14 categories in the checked-in snapshot |
 | `google_api_discovery_directory.json` | https://discovery.googleapis.com/discovery/v1/apis | Official dynamic API/version directory registered; payload not captured |
 
