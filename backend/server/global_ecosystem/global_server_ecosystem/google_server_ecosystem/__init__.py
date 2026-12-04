@@ -13,5 +13,25 @@ class GoogleServerEcosystem(ServerProviderAdapter):
 PROVIDER_ID = "google"
 DISPLAY_NAME = "Google Cloud"
 OWNING_DOMAIN = "SERVER"
+ADAPTER_CLASS = GoogleServerEcosystem
+LAYER = "SERVER"
+PACKAGE_KIND = "PROVIDER_SERVER_ECOSYSTEM"
 
-__all__ = ["GoogleServerEcosystem", "PROVIDER_ID", "DISPLAY_NAME", "OWNING_DOMAIN"]
+
+def describe_server_provider():
+    """Return offline SERVER provider metadata without probing connectivity."""
+    return {
+        "layer": LAYER,
+        "provider_id": PROVIDER_ID,
+        "display_name": DISPLAY_NAME,
+        "owning_domain": OWNING_DOMAIN,
+        "package_kind": PACKAGE_KIND,
+        "adapter_class": ADAPTER_CLASS.__name__,
+        "connection_status": "NOT_PROBED",
+    }
+
+
+__all__ = [
+    "GoogleServerEcosystem", "PROVIDER_ID", "DISPLAY_NAME", "OWNING_DOMAIN",
+    "ADAPTER_CLASS", "LAYER", "PACKAGE_KIND", "describe_server_provider",
+]
