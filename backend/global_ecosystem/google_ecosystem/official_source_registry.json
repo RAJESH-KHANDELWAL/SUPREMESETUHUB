@@ -31,7 +31,7 @@
       "url": "https://developers.google.com/products",
       "type": "developer_directory",
       "sync_enabled": false,
-      "count_semantics": "Includes build products and developer programs; classify each entry.",
+      "count_semantics": "13 visible directory entries: 7 Build platforms/products, 5 Engage developer/community programs, 1 partner initiative. Not all are Google-owned products.",
       "title": "Google for Developers products",
       "entity_types": [
         "platform",
@@ -39,8 +39,12 @@
         "program",
         "product"
       ],
-      "retrieval_status": "REGISTERED_NOT_YET_SNAPSHOTTED",
-      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links."
+      "retrieval_status": "SNAPSHOT_CAPTURED_MANUAL_REQUIRES_AUTOMATED_REFRESH",
+      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links.",
+      "snapshot_path": "google_official_data/google_developer_products_2026_12_04.json",
+      "last_snapshot_date": "2026-12-04",
+      "snapshot_entry_count": 13,
+      "snapshot_category_count": 2
     },
     {
       "id": "google_workspace_developer_products",
@@ -688,6 +692,24 @@
       "sync_enabled": false,
       "retrieval_status": "REGISTERED_NOT_YET_SNAPSHOTTED",
       "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links."
+    },
+    {
+      "id": "google_developer_develop_directory",
+      "title": "Google for Developers Develop directory",
+      "url": "https://developers.google.com/products/develop/",
+      "type": "developer_platform_framework_directory",
+      "entity_types": [
+        "platform",
+        "framework",
+        "service_integration"
+      ],
+      "sync_enabled": false,
+      "retrieval_status": "SNAPSHOT_CAPTURED_MANUAL_REQUIRES_AUTOMATED_REFRESH",
+      "snapshot_path": "google_official_data/google_developer_develop_directory_2026_12_04.json",
+      "last_snapshot_date": "2026-12-04",
+      "snapshot_entry_count": 10,
+      "snapshot_category_count": 4,
+      "count_semantics": "10 curated platform/framework/service entries; source-specific count only."
     }
   ],
   "counting_rules": [
