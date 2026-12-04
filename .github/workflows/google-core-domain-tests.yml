@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   google-core-domains:
-    name: Google Core domain managers and inventory
+    name: Google Core domain managers and official inventory
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -30,10 +30,17 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
 
-      - name: Test all 19 Google Core domain packages
+      - name: Test Google Core domain packages
         env:
           PYTHONPATH: .
         run: |
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py -q
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py -q
           python -m pytest backend/test/test_google_core_ecosystem.py -q
+
+      - name: Test Google official catalog inventory and source synchronizer
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest backend/global_ecosystem/google_ecosystem/test_official_inventory.py -q
+          python -m pytest backend/global_ecosystem/google_ecosystem/test_official_source_sync.py -q
