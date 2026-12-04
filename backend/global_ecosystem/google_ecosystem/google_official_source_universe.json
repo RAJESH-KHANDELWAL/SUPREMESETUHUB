@@ -1,0 +1,507 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "snapshot_date": "2026-12-04",
+  "status": "SOURCE_REGISTRY_EXPANSION_IN_PROGRESS",
+  "scope_document": "GOOGLE_EVERYTHING_SCOPE_AND_COMPLETENESS_STANDARD.md",
+  "counting_policy": "Separate source counts and entity types; never sum overlapping sources into a fabricated Google-wide total.",
+  "source_families": [
+    [
+      "google_products_directory",
+      "Google products and services",
+      "https://about.google/products/",
+      "official_product_directory",
+      [
+        "product",
+        "service",
+        "application",
+        "platform",
+        "device_hardware"
+      ],
+      "Google-wide consumer/business/developer product directory; filter views overlap."
+    ],
+    [
+      "google_cloud_commercial_catalog",
+      "Google Cloud products and services",
+      "https://cloud.google.com/products",
+      "commercial_product_catalog",
+      [
+        "product",
+        "service",
+        "platform"
+      ],
+      "Google advertises 150+; not an exact itemized total."
+    ],
+    [
+      "google_cloud_documentation_catalog",
+      "Google Cloud products at a glance",
+      "https://docs.cloud.google.com/docs/product-list",
+      "documentation_product_reference",
+      [
+        "product",
+        "service",
+        "platform",
+        "developer_tool"
+      ],
+      "Distinct from commercial catalogue; count entries separately."
+    ],
+    [
+      "google_developer_products",
+      "Google for Developers products",
+      "https://developers.google.com/products",
+      "developer_directory",
+      [
+        "platform",
+        "developer_tool",
+        "program",
+        "product"
+      ],
+      "Includes build products and developer programs; classify each entry."
+    ],
+    [
+      "google_workspace_products",
+      "Google Workspace products",
+      "https://workspace.google.com/intl/en_in/features/",
+      "product_suite_directory",
+      [
+        "application",
+        "service",
+        "platform",
+        "subscription_plan"
+      ],
+      "Apps, security/admin, add-ons; separate plan/feature counts."
+    ],
+    [
+      "google_workspace_developer_products",
+      "Google Workspace developer products",
+      "https://developers.google.com/workspace/products",
+      "developer_product_directory",
+      [
+        "api",
+        "sdk",
+        "developer_tool",
+        "application"
+      ],
+      "Workspace APIs, apps, add-ons and integrations."
+    ],
+    [
+      "google_api_discovery",
+      "Google API Discovery Directory",
+      "https://discovery.googleapis.com/discovery/v1/apis",
+      "machine_readable_api_directory",
+      [
+        "api",
+        "api_version"
+      ],
+      "API/version records; one API can have many versions."
+    ],
+    [
+      "google_maps_apis",
+      "Google Maps Platform APIs by platform",
+      "https://developers.google.com/maps/apis-by-platform",
+      "api_sdk_directory",
+      [
+        "api",
+        "sdk",
+        "service"
+      ],
+      "Maps, Routes, Places, Navigation, geospatial and platform SDKs."
+    ],
+    [
+      "google_maps_faq",
+      "Google Maps Platform FAQ",
+      "https://developers.google.com/maps/faq",
+      "official_product_documentation",
+      [
+        "api",
+        "sdk",
+        "service"
+      ],
+      "Cross-checks product/API families and legacy/successor status."
+    ],
+    [
+      "firebase_products",
+      "Firebase documentation",
+      "https://firebase.google.com/docs",
+      "product_documentation",
+      [
+        "product",
+        "service",
+        "sdk",
+        "api"
+      ],
+      "Firebase products and capabilities; avoid duplicate Cloud identities."
+    ],
+    [
+      "google_ai_products",
+      "Google AI products and experiments",
+      "https://ai.google/products/",
+      "ai_product_directory",
+      [
+        "product",
+        "feature",
+        "experiment",
+        "research_project"
+      ],
+      "AI products, features, experimental projects; separate entity types."
+    ],
+    [
+      "google_ai_build",
+      "Google AI developer tools and models",
+      "https://ai.google/build/",
+      "ai_developer_directory",
+      [
+        "model",
+        "model_version",
+        "api",
+        "developer_tool",
+        "platform"
+      ],
+      "Models and developer surfaces; do not count model versions as products."
+    ],
+    [
+      "android_developer_platform",
+      "Android Developers",
+      "https://developer.android.com/",
+      "platform_documentation",
+      [
+        "platform",
+        "operating_system",
+        "sdk",
+        "api",
+        "developer_tool"
+      ],
+      "Android platform, SDKs, APIs, libraries and tools."
+    ],
+    [
+      "google_play",
+      "Google Play",
+      "https://play.google.com/about/",
+      "distribution_platform",
+      [
+        "platform",
+        "service",
+        "program",
+        "marketplace"
+      ],
+      "Google-operated distribution and developer services; third-party apps remain publisher-owned."
+    ],
+    [
+      "google_ads",
+      "Google Ads",
+      "https://ads.google.com/",
+      "advertising_product_family",
+      [
+        "product",
+        "service",
+        "advertising_solution",
+        "api"
+      ],
+      "Advertising products, campaign types, tools and services."
+    ],
+    [
+      "google_ads_developer",
+      "Google Ads API",
+      "https://developers.google.com/google-ads/api",
+      "api_documentation",
+      [
+        "api",
+        "api_version",
+        "developer_tool"
+      ],
+      "API versions/resources are not standalone product counts."
+    ],
+    [
+      "youtube_developer",
+      "YouTube developer documentation",
+      "https://developers.google.com/youtube",
+      "api_documentation",
+      [
+        "api",
+        "api_version",
+        "sdk",
+        "developer_tool"
+      ],
+      "YouTube APIs and developer tools."
+    ],
+    [
+      "youtube_services",
+      "YouTube services",
+      "https://www.youtube.com/howyoutubeworks/",
+      "service_information",
+      [
+        "service",
+        "program",
+        "policy"
+      ],
+      "YouTube products, creator/partner programs and service policies."
+    ],
+    [
+      "google_education",
+      "Google for Education products",
+      "https://edu.google.com/get-products/",
+      "industry_product_directory",
+      [
+        "product",
+        "service",
+        "program",
+        "device_hardware"
+      ],
+      "Education products, Workspace editions, Chromebooks and programs."
+    ],
+    [
+      "google_terms_service_list",
+      "Google service-specific terms",
+      "https://policies.google.com/terms/service-specific",
+      "service_policy_directory",
+      [
+        "service",
+        "policy"
+      ],
+      "Services governed by general Google terms; not all enterprise/API services."
+    ],
+    [
+      "google_support",
+      "Google Help Center",
+      "https://support.google.com/",
+      "support_directory",
+      [
+        "support_service",
+        "documentation_resource"
+      ],
+      "Support topics and help centers; articles are not products."
+    ],
+    [
+      "google_privacy_policy",
+      "Google Privacy Policy",
+      "https://policies.google.com/privacy",
+      "policy_directory",
+      [
+        "policy",
+        "service"
+      ],
+      "Privacy practices and service scope; not product inventory."
+    ],
+    [
+      "google_security",
+      "Google Safety Center",
+      "https://safety.google/",
+      "trust_safety_directory",
+      [
+        "service",
+        "policy",
+        "program"
+      ],
+      "Safety, privacy, security and trust services/programs."
+    ],
+    [
+      "google_status",
+      "Google Workspace Status Dashboard",
+      "https://www.google.com/appsstatus/dashboard/",
+      "service_status_directory",
+      [
+        "status_or_trust_service",
+        "service"
+      ],
+      "Service status surface; do not count each incident as a product."
+    ],
+    [
+      "google_store_hardware",
+      "Google Store hardware",
+      "https://store.google.com/",
+      "hardware_catalog",
+      [
+        "device_hardware",
+        "accessory"
+      ],
+      "Google-branded devices/accessories; partner devices must be attributed separately."
+    ],
+    [
+      "google_cloud_marketplace",
+      "Google Cloud Marketplace",
+      "https://cloud.google.com/marketplace",
+      "marketplace_directory",
+      [
+        "marketplace",
+        "marketplace_listing",
+        "partner_solution"
+      ],
+      "Include third-party listings as partner-owned marketplace records, not Google-owned products."
+    ],
+    [
+      "google_workspace_marketplace",
+      "Google Workspace Marketplace",
+      "https://workspace.google.com/marketplace/",
+      "marketplace_directory",
+      [
+        "marketplace",
+        "marketplace_listing",
+        "partner_solution"
+      ],
+      "Third-party apps/add-ons attributed to their publishers."
+    ],
+    [
+      "google_research",
+      "Google Research",
+      "https://research.google/",
+      "research_directory",
+      [
+        "research_project",
+        "dataset",
+        "model",
+        "research_publication"
+      ],
+      "Research projects/publications are not automatically products."
+    ],
+    [
+      "google_deepmind",
+      "Google DeepMind",
+      "https://deepmind.google/",
+      "research_and_product_directory",
+      [
+        "research_project",
+        "model",
+        "product",
+        "program"
+      ],
+      "Research, models and product announcements; record owner/publisher precisely."
+    ],
+    [
+      "google_cloud_api_catalog",
+      "Google Cloud APIs",
+      "https://cloud.google.com/apis",
+      "api_directory",
+      [
+        "api",
+        "api_version"
+      ],
+      "Cloud API discovery; reconcile with API Discovery Directory."
+    ],
+    [
+      "google_analytics",
+      "Google Analytics",
+      "https://marketingplatform.google.com/about/analytics/",
+      "business_product_directory",
+      [
+        "product",
+        "service",
+        "api"
+      ],
+      "Analytics and measurement products; distinguish product family from APIs."
+    ],
+    [
+      "google_marketing_platform",
+      "Google Marketing Platform",
+      "https://marketingplatform.google.com/",
+      "business_product_directory",
+      [
+        "product",
+        "service",
+        "advertising_solution"
+      ],
+      "Enterprise advertising/analytics product family."
+    ],
+    [
+      "google_ad_manager",
+      "Google Ad Manager",
+      "https://admanager.google.com/",
+      "business_product_directory",
+      [
+        "product",
+        "service",
+        "advertising_solution"
+      ],
+      "Ad serving/monetization products and services."
+    ],
+    [
+      "google_adsense",
+      "Google AdSense",
+      "https://adsense.google.com/",
+      "business_product_directory",
+      [
+        "product",
+        "service",
+        "advertising_solution"
+      ],
+      "Publisher monetization products and tools."
+    ],
+    [
+      "google_admob",
+      "Google AdMob",
+      "https://admob.google.com/",
+      "business_product_directory",
+      [
+        "product",
+        "service",
+        "advertising_solution"
+      ],
+      "App monetization products and tools."
+    ],
+    [
+      "google_identity",
+      "Google Identity",
+      "https://developers.google.com/identity",
+      "developer_documentation",
+      [
+        "api",
+        "sdk",
+        "service",
+        "developer_tool"
+      ],
+      "Authentication/identity APIs and SDKs."
+    ],
+    [
+      "google_fonts",
+      "Google Fonts",
+      "https://fonts.google.com/",
+      "product_directory",
+      [
+        "service",
+        "developer_tool",
+        "dataset"
+      ],
+      "Font catalogue/service; font families are assets, not products."
+    ],
+    [
+      "google_chrome_developer",
+      "Chrome for Developers",
+      "https://developer.chrome.com/",
+      "platform_documentation",
+      [
+        "platform",
+        "developer_tool",
+        "api"
+      ],
+      "Browser platform, web APIs and developer tools."
+    ],
+    [
+      "google_cloud_status",
+      "Google Cloud Service Health",
+      "https://status.cloud.google.com/",
+      "service_status_directory",
+      [
+        "status_or_trust_service"
+      ],
+      "Operational status surfaces; incidents are not products."
+    ],
+    [
+      "google_terms",
+      "Google Terms of Service",
+      "https://policies.google.com/terms",
+      "policy_directory",
+      [
+        "policy"
+      ],
+      "Terms and service relationship; not a product directory."
+    ]
+  ],
+  "entity_type_counts": "NOT_YET_COMPUTED",
+  "global_google_product_total": null,
+  "notes": [
+    "Source list is broad and still requires source-by-source crawl, validation and additions.",
+    "Official Google domain does not automatically mean Google owns the listed item; publisher/owner attribution is mandatory.",
+    "Third-party Marketplace records are in scope but remain separately attributed.",
+    "Features, models, API versions, SKUs, plans, help articles and research papers use separate entity types.",
+    "No layer folder generation until the canonical entity record has source evidence and a supported layer mapping."
+  ]
+}
