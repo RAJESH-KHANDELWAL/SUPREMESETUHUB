@@ -1,11 +1,5 @@
-# GOOGLE API — OFFICIAL DISCOVERY CATALOG
+# GOOGLE API — OFFICIAL DISCOVERY AND API METADATA
 
-This package parses Google's official API Discovery Directory and preserves the API ID, name, version, title, discovery REST URL, documentation URL and preferred-version flag.
+API parses caller-supplied payloads from Google's official API Discovery Directory and versioned Discovery documents. It models API IDs/versions, resources, REST methods, parameters, request/response schemas, JSON schemas, OAuth scopes, authentication metadata and documentation links.
 
-Official sources:
-- https://www.googleapis.com/discovery/v1/apis
-- https://developers.google.com/discovery/v1/getting_started
-- https://developers.google.com/workspace/products
-- https://developers.google.com/maps/apis
-
-The parser accepts a JSON payload supplied by a caller. It performs no network request, does not invent endpoints/scopes, and does not enable, authorize or live-test APIs. Directory presence is not proof of project enablement or entitlement.
+Official sources: https://www.googleapis.com/discovery/v1/apis ; https://developers.google.com/discovery/v1/getting_started ; https://developers.google.com/discovery/v1/using . The Discovery Directory is not a complete inventory of every Google product, private API, SDK or integration. Directory presence does not prove project enablement, credentials, consent, entitlement or successful calls. No endpoint, scope or product/API relationship is fabricated; network access is intentionally outside this parser.

@@ -1,9 +1,5 @@
-# GOOGLE ENGINE — OFFICIAL CATALOG PIPELINE
+# GOOGLE ENGINE — VALIDATION AND INGESTION PIPELINE
 
-ENGINE validates and normalizes source-attributed product/service and API records received from CORE/API. It removes duplicate identities and prepares a deterministic ingestion batch. It does not own the canonical inventory, fetch remote sources or persist snapshots.
+ENGINE validates CORE product records and API Discovery records, deduplicates identities, checks provider and HTTPS source provenance, validates explicit product/API relationships, and emits deterministic ingestion batches. Similar names are not proof of a relationship; every relationship requires an official evidence URL. CORE owns canonical identity, API owns API surface metadata, ENGINE owns transformation/validation. ENGINE does not fetch Google or persist snapshots.
 
-Flow: CORE product catalog → API Discovery parser → ENGINE validation/normalization → STORAGE snapshot repository.
-
-No product-to-API relationship is inferred from similar names. Relationships must be verified against official documentation.
-
-Official source references: https://about.google/products/ ; https://cloud.google.com/products ; https://docs.cloud.google.com/docs/product-list ; https://www.googleapis.com/discovery/v1/apis
+Flow: official source payloads → CORE/API normalization → ENGINE validation → STORAGE snapshot → DATABASE indexed metadata → SERVER read-only service.
