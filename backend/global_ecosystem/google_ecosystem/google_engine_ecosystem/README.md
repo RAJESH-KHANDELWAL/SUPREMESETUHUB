@@ -1,23 +1,27 @@
 # Google ENGINE Ecosystem
 
-Documented execution and processing capabilities; never infer Google's private internal engines.
+## Responsibility
+ENGINE describes publicly documented execution and processing capabilities offered by Google products: virtual machines, container orchestration, serverless execution, managed data processing, workflow execution, model inference/training and other documented compute runtimes.
 
-This is a repository-defined architecture layer, not a claim that Google publishes an identically named internal system. Record only verifiable public products, APIs, documentation and service capabilities. Map product-specific implementations rather than duplicating them.
+ENGINE is a **repository-defined technical view**. Google does not publish a universal product catalogue under this exact ENGINE taxonomy.
 
-Applicability values: `applicable`, `not_applicable`, `unknown`. Never force a layer onto every product. Separate public facts, repository design decisions and unresolved research.
+## Owns
+- Documented execution/runtime capability records
+- Workload types, supported runtimes and deployment modes
+- Processing/compute constraints and supported regions where documented
+- Runtime lifecycle, scaling, scheduling and orchestration metadata
+- Product-to-capability mappings with direct official evidence
+- Execution policy and capability contracts (not actual workload execution)
 
-## Evidence and inventory files
+## Does not own
+Product identity (CORE), public endpoint contracts (API), persistent data semantics (DATABASE/STORAGE), server infrastructure/hosting operations (SERVER), or the authoritative Cloud product list (CLOUD).
 
-- `official_sources.json` — Google-owned source register and evidence rules.
-- `layer_inventory.json` — repository package count, canonical implementation path and source-supported capability families.
-- `manager.py` / `manager.php` — read-only layer status.
-- `test.py` — requested root-level smoke test.
-- `test_manager.py` — existing manager contract test.
+## Folder and file contract
+Product namespaces use `google_<product_slug>_engine_ecosystem/` only where official documentation demonstrates an execution/processing capability. Root architecture includes `engine.py`, `models.py`, `registry.py`, `runtime.py`, `dispatch/`, `planning/`, `services/`, `official_catalog/`, `google_official_data/`, `manager.py`, `manager.php` and tests.
 
-## Canonical implementation
+The provider-level ENGINE manager is read-only and reports repository inventory/source coverage; it does not launch jobs or connect to Google.
 
-`backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/`
+## Evidence examples
+Compute Engine (VM execution), Google Kubernetes Engine (managed Kubernetes), Cloud Run (serverless containers), and Dataflow (managed data processing) are examples of documented capability families. These mappings must remain product-specific and sourced.
 
-That canonical ENGINE package currently contains 64 direct Google-prefixed product-engine namespaces. This is a repository folder count, not an official Google Engine product count. Google documents capabilities such as VM execution, managed Kubernetes and serverless containers; the repository's ENGINE label remains its own technical classification.
-
-No private Google engine internals, live connection or remote workload execution are claimed.
+Never infer Google's private internal engines, proprietary scheduler topology or undisclosed runtime components. A folder count is not a Google-published engine count.
