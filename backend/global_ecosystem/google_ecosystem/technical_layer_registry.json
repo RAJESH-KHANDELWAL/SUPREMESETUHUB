@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "updated_at": "2026-12-04",
+  "policy": "These are SUPREMESETUHUB technical classification layers, not Google-published ecosystem categories. Each layer has its own canonical implementation and evidence rules.",
+  "layers": [
+    {"id":"ENGINE","ecosystem":"google_engine_ecosystem","canonical_path":"backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/","central_index_path":"backend/global_ecosystem/google_ecosystem/google_engine_ecosystem/","root_manager":"manager.py","root_php_manager":"manager.php","root_test":"test.py","source_registry":"official_sources/registry.json","scope":"Execution, processing, compute, job and runtime capabilities supported by official technical documentation.","live_connectivity_verified":false},
+    {"id":"SERVER","ecosystem":"google_server_ecosystem","canonical_path":"backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/","central_index_path":"backend/global_ecosystem/google_ecosystem/google_server_ecosystem/","root_manager":"manager.py","root_php_manager":"manager.php","root_test":"test.py","source_registry":"official_sources/registry.json","scope":"Hosting, server/VM, deployment, network, edge and operations capabilities supported by official technical documentation.","live_connectivity_verified":false},
+    {"id":"CLOUD","ecosystem":"google_cloud_ecosystem","canonical_path":"backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/","central_index_path":"backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/","root_manager":"manager.py","root_php_manager":"manager.php","root_test":"test.py","source_registry":"official_sources/registry.json","scope":"Google Cloud provider catalogue, categories, products, and source-scoped official documentation snapshots.","live_connectivity_verified":false}
+  ]
+}
