@@ -191,7 +191,7 @@ def normalize_html_catalogue(url: str, source_id: str, retrieved_at: str) -> dic
 
 def normalize_android_package_index(html: str, retrieved_at: str) -> dict[str, Any]:
     """Extract package namespace identifiers, never Java classes or product claims."""
-    pattern = r"\\b(?:com\\.google\\.(?:android\\.gms|android\\.vending|mlkit)|com\\.google\\.ads\\.interactivemedia)\\.[A-Za-z0-9_.]+"
+    pattern = r"\b(?:com\.google\.(?:android\.gms|android\.vending|mlkit)|com\.google\.ads\.interactivemedia)(?:\.[A-Za-z0-9_]+)+"
     package_names = sorted(set(re.findall(pattern, html)))
     records = [{
         "canonical_candidate_id": f"google-play-services-package:{stable_id(name)}",
