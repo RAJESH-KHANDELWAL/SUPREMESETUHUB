@@ -11,7 +11,7 @@ This is the provider-specific ecosystem under the repository's CLOUD layer. It i
 
 ## Inventory snapshot
 
-- 182 distinct entries indexed from the official Google Cloud documentation quick reference.
+- 188 distinct entries indexed from the official Google Cloud documentation quick reference.
 - 14 documentation categories.
 - The Google Cloud commercial product page advertises **150+ products**; that headline is not an exact itemized count.
 - The quick-reference entries can include APIs, tools, industry solutions and supporting capabilities. Do not interpret every entry as a separately billed product.
