@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "catalogue": "Google Maps Platform APIs by Platform",
+  "source_id": "google_maps_apis",
+  "snapshot_date": "2026-12-04",
+  "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+  "corroborating_source_url": "https://developers.google.com/maps/faq",
+  "source_kind": "official_api_sdk_directory",
+  "source_categories": {
+    "Android": 3,
+    "iOS": 3,
+    "Web APIs": 5,
+    "Web Service APIs": 17,
+    "Cross Platform": 1
+  },
+  "source_entry_count": 29,
+  "count_semantics": "29 distinct listed API, SDK and platform-interface entries in this snapshot. This is not a count of Google Maps products, Google services, API versions, or Google-wide offerings.",
+  "records": [
+    {
+      "canonical_candidate_id": "google-maps:maps-sdk-for-android",
+      "official_name": "Maps SDK for Android",
+      "entity_type": "sdk",
+      "source_category": "Android",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:places-sdk-for-android",
+      "official_name": "Places SDK for Android",
+      "entity_type": "sdk",
+      "source_category": "Android",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:navigation-sdk-for-android",
+      "official_name": "Navigation SDK for Android",
+      "entity_type": "sdk",
+      "source_category": "Android",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:maps-sdk-for-ios",
+      "official_name": "Maps SDK for iOS",
+      "entity_type": "sdk",
+      "source_category": "iOS",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:places-sdk-for-ios",
+      "official_name": "Places SDK for iOS",
+      "entity_type": "sdk",
+      "source_category": "iOS",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:navigation-sdk-for-ios",
+      "official_name": "Navigation SDK for iOS",
+      "entity_type": "sdk",
+      "source_category": "iOS",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:maps-embed-api",
+      "official_name": "Maps Embed API",
+      "entity_type": "api",
+      "source_category": "Web APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:maps-javascript-api",
+      "official_name": "Maps JavaScript API",
+      "entity_type": "api",
+      "source_category": "Web APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:places-library-maps-javascript-api",
+      "official_name": "Places Library, Maps JavaScript API",
+      "entity_type": "api_library",
+      "source_category": "Web APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:maps-static-api",
+      "official_name": "Maps Static API",
+      "entity_type": "api",
+      "source_category": "Web APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:street-view-static-api",
+      "official_name": "Street View Static API",
+      "entity_type": "api",
+      "source_category": "Web APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:address-validation-api",
+      "official_name": "Address Validation API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:aerial-view-api",
+      "official_name": "Aerial View API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:air-quality-api",
+      "official_name": "Air Quality API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:elevation-api",
+      "official_name": "Elevation API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:geocoding-api",
+      "official_name": "Geocoding API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:geolocation-api",
+      "official_name": "Geolocation API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:maps-datasets-api",
+      "official_name": "Maps Datasets API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:map-tiles-api",
+      "official_name": "Map Tiles API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:places-api",
+      "official_name": "Places API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:places-aggregate-api",
+      "official_name": "Places Aggregate API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:pollen-api",
+      "official_name": "Pollen API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:roads-api",
+      "official_name": "Roads API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:routes-api",
+      "official_name": "Routes API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:route-optimization-api",
+      "official_name": "Route Optimization API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:solar-api",
+      "official_name": "Solar API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:time-zone-api",
+      "official_name": "Time Zone API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:weather-api",
+      "official_name": "Weather API",
+      "entity_type": "api",
+      "source_category": "Web Service APIs",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    },
+    {
+      "canonical_candidate_id": "google-maps:maps-urls",
+      "official_name": "Maps URLs",
+      "entity_type": "platform_interface",
+      "source_category": "Cross Platform",
+      "owner": "Google",
+      "ownership_status": "GOOGLE_PLATFORM_OFFERING",
+      "source_ids": [
+        "google_maps_apis",
+        "google_maps_faq"
+      ],
+      "primary_source_url": "https://developers.google.com/maps/apis-by-platform",
+      "corroborating_source_url": "https://developers.google.com/maps/faq",
+      "verification_status": "OFFICIAL_CATALOGUE_LISTED",
+      "lifecycle_status": "NOT_INFERRED_REQUIRES_PRODUCT_PAGE_REVIEW",
+      "layer_mapping_status": "NOT_MAPPED_REQUIRES_TECHNICAL_EVIDENCE"
+    }
+  ],
+  "limitations": [
+    "An API or SDK is not automatically a standalone commercial product.",
+    "This catalogue is separate from the Google Cloud product directory and API Discovery Directory.",
+    "Lifecycle and technical mapping are intentionally unassigned pending detail-page review.",
+    "No product folders are generated from directory links alone."
+  ]
+}
