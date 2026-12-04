@@ -1,0 +1,106 @@
+{
+  "audit_date": "2026-12-04",
+  "repository": "RAJESH-KHANDELWAL/SUPREMESETUHUB",
+  "audited_branch": "main",
+  "audited_commit": "8cd550a452a3fe81c3ba66a7b920e0284d8dfc9b",
+  "status": "GAP_FOUND_NOT_COMPLETE_NOT_FINAL",
+  "required_package_shape": "one_direct_folder_per_applicable_official_offering; files_only_no_nested_directories; manager.py_and_manager.php_required",
+  "counts_are_repository_counts_not_google_official_totals": true,
+  "layers": [
+    {
+      "id": "core",
+      "path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem",
+      "matching_direct_product_folders": 229,
+      "other_directories": 5,
+      "direct_files": 29
+    },
+    {
+      "id": "api",
+      "path": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem",
+      "matching_direct_product_folders": 154,
+      "other_directories": 4,
+      "direct_files": 14
+    },
+    {
+      "id": "database",
+      "path": "backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem",
+      "matching_direct_product_folders": 64,
+      "other_directories": 1,
+      "direct_files": 6
+    },
+    {
+      "id": "storage",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem",
+      "matching_direct_product_folders": 204,
+      "other_directories": 10,
+      "direct_files": 16
+    },
+    {
+      "id": "engine",
+      "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem",
+      "matching_direct_product_folders": 64,
+      "other_directories": 19,
+      "direct_files": 28
+    },
+    {
+      "id": "server",
+      "path": "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem",
+      "matching_direct_product_folders": 66,
+      "other_directories": 19,
+      "direct_files": 20
+    },
+    {
+      "id": "cloud",
+      "path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem",
+      "matching_direct_product_folders": 0,
+      "other_directories": 24,
+      "direct_files": 23,
+      "catalog_documentation_reference_entries": 188,
+      "catalog_category_count": 14
+    }
+  ],
+  "known_violations": [
+    "CORE sample product folders contain nested directories",
+    "STORAGE sample product folders contain nested directories",
+    "ENGINE sample product folders contain nested directories",
+    "DATABASE sample google_admin_sdk_database_ecosystem contains only .gitkeep",
+    "CLOUD catalogue entries are category-oriented and not represented as direct product folders",
+    "Older audit directory counts do not match fresh main listing"
+  ],
+  "official_sources": [
+    {
+      "family": "google_wide_products",
+      "url": "https://www.google.com/options/index.html"
+    },
+    {
+      "family": "google_cloud_commercial_catalog",
+      "url": "https://cloud.google.com/products"
+    },
+    {
+      "family": "google_cloud_documentation_product_list",
+      "url": "https://docs.cloud.google.com/docs/product-list"
+    },
+    {
+      "family": "google_workspace_products",
+      "url": "https://workspace.google.com/intl/en_in/features/"
+    },
+    {
+      "family": "google_developer_products",
+      "url": "https://developers.google.com/products"
+    },
+    {
+      "family": "google_workspace_developer_products",
+      "url": "https://developers.google.com/workspace/products"
+    },
+    {
+      "family": "google_maps_platform_apis",
+      "url": "https://developers.google.com/maps/apis-by-platform"
+    },
+    {
+      "family": "google_maps_platform_faq",
+      "url": "https://developers.google.com/maps/faq"
+    }
+  ],
+  "tests_run": false,
+  "completeness_claim": false
+}
