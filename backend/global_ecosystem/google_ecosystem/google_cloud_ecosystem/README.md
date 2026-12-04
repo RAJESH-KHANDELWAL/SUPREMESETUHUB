@@ -1,29 +1,22 @@
-# GOOGLE CLOUD ECOSYSTEM — CROSS-LAYER INDEX
+# Google CLOUD Ecosystem
 
-This directory is the Google-wide ecosystem index for Google Cloud. The canonical provider catalogue and CLOUD implementation boundary live at:
+## Responsibility
+CLOUD owns the canonical Google Cloud product/service catalogue and its documented categories, product descriptions, lifecycle, service documentation links, pricing/billing references, region/availability notes, security/compliance references and cloud-resource capability metadata.
 
-`backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/`
+This is a **repository-defined integration and catalogue layer**, not Google's private cloud control plane.
 
-Related technical views:
+## Canonical catalogue
+- `catalog.json` — checked-in Google Cloud documentation quick-reference snapshot: 188 entries across 14 categories in the recorded snapshot.
+- `product_catalog.py` and `product_ecosystem_index.json` — normalized repository product index.
+- `official_catalog/` and `official_sources/` — source provenance and catalogue evidence.
+- `google_official_data/` — shared Google official source references.
+- `manager.py` / `manager.php` — read-only catalogue and cross-layer status.
+- `architecture/`, `categories/`, `billing/`, `compliance/`, `deployment/`, `identity/`, `lifecycle/`, `networking/`, `observability/`, `operations/`, `policies/`, `runtime/`, `schemas/`, `security/`, `services/` — domain boundaries.
 
-- ENGINE: `backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_cloud_engine_ecosystem/`
-- SERVER: `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/google_cloud_server_ecosystem/`
-- CLOUD: `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/`
+## Official count semantics
+Google's commercial product page advertises 150+ products; this is a rounded headline, not an exact itemized count. The documentation quick-reference snapshot's 188 entries are documentation references, not necessarily 188 separately billed products. Keep both source counts separate. Never sum the 150+ headline with 188.
 
-Official Google Cloud product reference: https://docs.cloud.google.com/docs/product-list  
-Commercial product directory: https://cloud.google.com/products
+## Cross-layer boundaries
+ENGINE and SERVER are separate repository-defined technical views. Product mappings must be supported by the product's own official documentation. CLOUD remains the source-backed product inventory; do not copy every Cloud entry into ENGINE or SERVER.
 
-## Evidence and inventory files
-
-- `official_sources.json` — official source register and counting policy.
-- `layer_inventory.json` — dated 188-entry / 14-category documentation snapshot reference and links to canonical technical views.
-- `catalog_scope.json` — cross-layer routing and source metadata.
-- `manager.py` / `manager.php` — read-only cross-layer status.
-- `test.py` — root-level smoke tests for cross-layer paths and inventory metadata.
-- `test_manager.py` — existing index contract tests.
-
-## Count semantics
-
-The 188 entries and 14 categories belong to the dated Google Cloud documentation quick-reference snapshot. Google's commercial directory separately advertises 150+ products; that rounded headline is not an exact itemized count. Do not add the two figures together or treat every documentation entry as a separately billed product.
-
-The ENGINE and SERVER folders are repository-defined technical views, not Google's own architecture taxonomy. Product-layer mappings require product-specific official evidence. No live project connection or cloud resource provisioning is claimed.
+No live Google Cloud project connection, resource provisioning, deployment, billing action or API call is claimed.
