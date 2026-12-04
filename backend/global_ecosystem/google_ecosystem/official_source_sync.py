@@ -24,8 +24,11 @@ SOURCES = {
     "google_workspace_developer_products": "https://developers.google.com/workspace/products",
     "google_api_discovery": "https://discovery.googleapis.com/discovery/v1/apis",
 }
-ALLOWED_HOSTS = {"about.google", "www.about.google", "cloud.google.com",
-                 "docs.cloud.google.com", "developers.google.com", "discovery.googleapis.com"}
+ALLOWED_HOSTS = {"about.google", "www.about.google", "google", "google.com", "googleapis.com",
+                 "cloud.google.com", "docs.cloud.google.com", "developers.google.com",
+                 "android.com", "youtube.com", "waze.com", "fitbit.com", "flutter.dev",
+                 "tensorflow.org", "chromium.org", "chrome.com", "built-in.google",
+                 "googlebook.google", "google.ai"}
 
 class CatalogHTMLParser(HTMLParser):
     """Extract headings and links without inventing a Google product taxonomy."""
