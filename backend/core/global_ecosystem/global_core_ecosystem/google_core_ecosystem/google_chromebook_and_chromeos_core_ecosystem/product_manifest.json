@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "display_name": "Chromebook and ChromeOS",
+  "canonical_slug": "chromebook_and_chromeos",
+  "core_package": "google_chromebook_and_chromeos_core_ecosystem",
+  "core_package_id": "GOOGLE-GOOGLE-CHROMEBOOK-AND-CHROMEOS-CORE-ECOSYSTEM",
+  "official_source": {
+    "name": "Google products and services directory",
+    "url": "https://about.google/products/",
+    "snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_directory.json",
+    "snapshot_date": "2026-12-04",
+    "membership": "verified_in_official_directory_snapshot"
+  },
+  "product_specific_sources": {
+    "status": "pending_individual_official_documentation_review",
+    "policy": "Do not infer an API, SDK, plan, feature, platform, geography, or availability from directory membership."
+  },
+  "core_layer": {
+    "responsibilities": [
+      "product_identity",
+      "canonical_registration",
+      "classification",
+      "capability_metadata",
+      "policy_metadata",
+      "lifecycle_metadata",
+      "readiness_metadata"
+    ],
+    "excludes": [
+      "oauth_execution",
+      "api_transport",
+      "database_persistence",
+      "object_storage",
+      "compute_provisioning",
+      "user_interface"
+    ]
+  },
+  "verification": {
+    "live_connection": false,
+    "product_profile": "DIRECTORY_MEMBERSHIP_VERIFIED_DETAILS_PENDING",
+    "last_verified": "2026-12-04"
+  }
+}
