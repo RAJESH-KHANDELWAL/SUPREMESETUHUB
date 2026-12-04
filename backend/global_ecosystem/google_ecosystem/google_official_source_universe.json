@@ -604,6 +604,19 @@
         "android_dependency_entries": 69,
         "gradle_plugin_entries": 2
       }
+    },
+    {
+      "source_id": "firebase_products",
+      "path": "google_official_data/firebase_products_directory_2026_12_04.json",
+      "entry_count": 21,
+      "unique_exact_names": 21,
+      "category_count": 2,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "entity_type_breakdown": {
+        "build": 12,
+        "run": 9
+      }
     }
   ]
 }
