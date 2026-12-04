@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product_id": "workspace",
+  "product_name": "Google Workspace",
+  "core_package": "google_workspace_core_ecosystem",
+  "technical_domain": "productivity_collaboration_and_administration_suite",
+  "related_ecosystems": [
+    "google_gmail_core_ecosystem",
+    "google_drive_core_ecosystem",
+    "google_docs_core_ecosystem",
+    "google_sheets_core_ecosystem",
+    "google_slides_core_ecosystem",
+    "google_calendar_core_ecosystem",
+    "google_meet_core_ecosystem",
+    "google_chat_core_ecosystem",
+    "google_forms_core_ecosystem",
+    "google_admin_sdk_core_ecosystem"
+  ],
+  "official_product_directory": "https://workspace.google.com/",
+  "mapping_status": "official_product_listing_recorded_suite_component_mapping_pending",
+  "live_connection_verified": false,
+  "architecture_note": "Workspace is a suite umbrella; its constituent applications retain their own product packages and are linked here rather than duplicated.",
+  "security_note": "No Workspace tenant, user directory, mail, files, or admin configuration is accessed by this metadata manager."
+}
