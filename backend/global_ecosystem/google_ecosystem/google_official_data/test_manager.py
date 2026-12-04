@@ -10,6 +10,7 @@ class OfficialCatalogueManagerTest(unittest.TestCase):
     def test_source_counts_remain_separate(self):
         result = status()["source_scoped_counts"]
         self.assertEqual(result["google_products_directory"], 109)
+        self.assertEqual(result["google_cloud_commercial_visible_partial_entries"], 79)
         self.assertEqual(result["google_cloud_documentation_entries"], 188)
         self.assertIsNone(result["google_api_discovery_entries"])
 
