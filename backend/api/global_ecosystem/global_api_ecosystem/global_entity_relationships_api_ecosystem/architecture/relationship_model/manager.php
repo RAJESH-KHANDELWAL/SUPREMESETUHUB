@@ -138,6 +138,6 @@ final class RelationshipModelManager
     public static function status(): array
     {
         $data = self::catalog();
-        return ['success' => true, 'component' => 'relationship_model', 'ecosystem_type' => 'API', 'read_only' => true, 'production_ready' => false, 'catalog_count' => count($data['relationship_types] ?? [])];
+        return ['success' => true, 'component' => 'relationship_model', 'ecosystem_type' => 'API', 'read_only' => true, 'production_ready' => false, 'catalog_count' => count($data['relationship_types'] ?? [])];
     }
 }
