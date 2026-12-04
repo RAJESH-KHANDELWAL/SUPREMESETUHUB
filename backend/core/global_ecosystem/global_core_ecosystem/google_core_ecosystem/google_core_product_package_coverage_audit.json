@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "catalog_id": "GOOGLE_CORE_PRODUCT_PACKAGE_COVERAGE_AUDIT",
+  "snapshot_date": "2026-12-04",
+  "main_base_sha": "2603499040901df8eaff39fbb2fc7cd43b743718",
+  "core_root": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem",
+  "counts": {
+    "existing_google_core_product_package_directories": 187,
+    "official_google_products_directory_snapshot_entries": 109,
+    "exact_folder_slug_matches": 42,
+    "remaining_entries_requiring_alias_or_missing_package_review": 67
+  },
+  "matching_rule": "Mechanical comparison of each Google Products Directory slug with an immediate *_core_ecosystem folder. A mismatch is not proof that the product is absent: existing folders may use alternate names or be represented by a family package.",
+  "audit_conclusion": "The repository already contains 187 Google Core package directories, so the earlier assumption that no packages existed was wrong. However, only 42 of the 109 directory entries match by exact slug; 67 require alias/family mapping or a new independent package after official-source verification.",
+  "required_next_steps": [
+    "Inspect manifests and official source URLs for all 187 existing package directories.",
+    "Resolve the 67 unmatched directory entries against existing aliases and product-family packages.",
+    "Create only genuinely missing independent packages, with product-specific official documentation and evidence.",
+    "Audit the Cloud documentation list's 188 references by entity type before deciding which require their own product package.",
+    "Capture and archive the live Google API Discovery payload before asserting an API count."
+  ]
+}
