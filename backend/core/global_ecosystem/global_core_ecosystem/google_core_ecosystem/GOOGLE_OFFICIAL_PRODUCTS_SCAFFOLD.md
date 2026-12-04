@@ -1,19 +1,25 @@
 # Google Core — Official Product Package Scaffold
 
-## Intended layout
+## Source and destination
 
-The Google official products directory snapshot contains 109 deduplicated display names. The Core package generator creates one independent folder per name under:
+The official Google Products Directory snapshot contains 109 deduplicated display names. Each has an independent direct-child Core package under:
 
-`backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_official_products/`
+`backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_<product_slug>_core_ecosystem/`
 
-Each generated product folder contains exactly these four files:
+The authoritative source mapping is:
 
-- `README.md`
-- `product_manifest.json`
-- `manager.py`
-- `manager.php`
+`backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json`
 
-## Generate all packages
+## Standard package files
+
+- `README.md` — product identity, evidence, layer boundary and research checklist.
+- `product_manifest.json` — canonical identity, source URL and verification status.
+- `manager.py` — Python metadata manager.
+- `manager.php` — PHP metadata manager.
+
+The 42 packages added in the current expansion contain all four files. Existing 67 exact-match packages were preserved with their richer structures; file parity across those packages remains an explicit audit task.
+
+## Generator
 
 Run from the repository root:
 
@@ -22,9 +28,7 @@ python backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem
 python backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/scaffold_google_official_products.py
 ```
 
-The source of truth is:
-
-`backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json`
+The generator preserves existing files and creates only missing baseline files. It must not overwrite richer product-specific implementations.
 
 ## Core design boundary
 
@@ -32,7 +36,9 @@ Each product manager reads its local manifest and returns metadata/readiness sta
 
 ## Current implementation state
 
-- The scaffold script is committed to the PR branch.
-- The 109 product-specific Core directories are generated when the script is run from a repository checkout; they are **not yet individually committed by this scaffold-script commit**.
+- 109/109 official directory entries have dedicated Core package folders.
+- 42 new folders were added to the current PR branch with README, manifest, Python manager and PHP manager.
+- 67 pre-existing exact-match package folders were preserved.
 - Product membership comes from the dated Google directory snapshot and is not a claim of exhaustive Google lifetime inventory.
-- Detailed product-specific official research remains pending verification.
+- Product-specific research remains pending wherever a manifest or README says so.
+- PR #723 remains open; these changes are not yet in `main`.
