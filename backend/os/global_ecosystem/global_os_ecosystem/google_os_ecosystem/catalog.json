@@ -1,0 +1,136 @@
+{
+  "catalog_name": "Google OS Ecosystem",
+  "catalog_version": "0.1.0",
+  "reviewed_on": "2026-12-04",
+  "catalog_authority": "Repository-maintained research inventory; not a Google-published master list",
+  "records": [
+    {
+      "id": "android",
+      "name": "Android",
+      "classification": "operating_system_platform",
+      "status": "active_documented",
+      "purpose": "Mobile operating system and platform used across phones, tablets, foldables, and additional device form factors.",
+      "device_scope": ["phones", "tablets", "foldables", "other_android_powered_devices"],
+      "architecture_notes": "AOSP is the publicly available, modifiable Android source project. Google Android compatibility adds requirements beyond bare AOSP compatibility; Google apps and backend-dependent services are not automatically included in AOSP.",
+      "availability": {"global": "device and feature availability varies by manufacturer, model, country, and language", "india": "not independently enumerated in this catalogue"},
+      "release_history": "Version-specific release history must be sourced from official Android release documentation; no guessed launch date is stored here.",
+      "official_sources": [
+        "https://www.android.com/",
+        "https://source.android.com/docs/core/architecture",
+        "https://source.android.com/docs/whatsnew/site-updates",
+        "https://www.android.com/new-features-on-android/"
+      ],
+      "evidence_note": "Official Android and AOSP documentation."
+    },
+    {
+      "id": "chromeos",
+      "name": "ChromeOS",
+      "classification": "operating_system",
+      "status": "active_documented",
+      "purpose": "Google-built operating system at the heart of Chromebooks, with enterprise device-management capabilities.",
+      "device_scope": ["chromebooks", "supported_chromeos_devices"],
+      "architecture_notes": "Detailed architecture, release channels, update policy, security model, and support windows require separate official-source records.",
+      "availability": {"global": "hardware, enterprise features, and services vary by market and device", "india": "not independently enumerated in this catalogue"},
+      "release_history": "Version and milestone history not exhaustively transcribed; consult official ChromeOS release information.",
+      "official_sources": [
+        "https://chromeos.google/",
+        "https://support.google.com/chrome/a/answer/6220366"
+      ],
+      "evidence_note": "Google ChromeOS product site; support lifecycle source should be checked per device."
+    },
+    {
+      "id": "wear_os",
+      "name": "Wear OS by Google",
+      "classification": "operating_system",
+      "status": "active_documented",
+      "purpose": "Smartwatch operating system connecting watch apps, communications, navigation, payments, and wellness experiences.",
+      "device_scope": ["smartwatches"],
+      "architecture_notes": "Capabilities and compatibility vary by Wear OS version, watch manufacturer, phone pairing, app, and region.",
+      "availability": {"global": "device and service availability varies by country, manufacturer, and language", "india": "regional product page exists; individual feature availability still varies"},
+      "release_history": "Version history not exhaustively transcribed; version-specific documentation is required.",
+      "official_sources": [
+        "https://wearos.google.com/",
+        "https://wearos.google.com/intl/en_in/"
+      ],
+      "evidence_note": "Official Wear OS product site, including India-localized product information."
+    },
+    {
+      "id": "android_automotive_os",
+      "name": "Android Automotive OS (AAOS)",
+      "classification": "embedded_operating_system_platform",
+      "status": "active_documented",
+      "purpose": "Android-based operating system built into vehicles and optimized for in-car use.",
+      "device_scope": ["vehicles", "in_vehicle_infotainment", "supported_vehicle_systems"],
+      "architecture_notes": "The vehicle runs Android Automotive OS as a standalone Android-powered device. Hardware requirements, OEM integrations, and vehicle-domain extensions are platform-specific.",
+      "availability": {"global": "depends on vehicle manufacturer, model, market, and installed services", "india": "no complete official India vehicle inventory asserted here"},
+      "release_history": "Google developer documentation states Google-built-in vehicles run Android 9 or higher; individual vehicle software versions vary.",
+      "official_sources": [
+        "https://developer.android.com/training/cars/platforms/automotive-os",
+        "https://source.android.com/docs/automotive"
+      ],
+      "evidence_note": "Official Android for Cars developer documentation."
+    },
+    {
+      "id": "android_tv_os",
+      "name": "Android TV OS",
+      "classification": "device_operating_system_platform",
+      "status": "active_documented",
+      "purpose": "Android platform for television and large-screen TV devices, streaming devices, and set-top boxes.",
+      "device_scope": ["smart_tvs", "streaming_devices", "pay_tv_set_top_boxes"],
+      "architecture_notes": "TV apps use Android platform foundations but require TV-specific user experience, input, compatibility, and distribution considerations.",
+      "availability": {"global": "device, app, and content availability varies by OEM and country", "india": "device and app availability must be verified by model and service"},
+      "release_history": "Official Android TV documentation lists release documentation including Android 12, 13, 14, and 16 for TV.",
+      "official_sources": [
+        "https://developer.android.com/training/tv",
+        "https://developer.android.com/training/tv/get-started/google-tv"
+      ],
+      "evidence_note": "Official Android TV developer documentation."
+    },
+    {
+      "id": "fuchsia",
+      "name": "Fuchsia",
+      "classification": "operating_system_project",
+      "status": "official_project_documented_consumer_scope_not_asserted",
+      "purpose": "Open-source operating system created at Google from the kernel up for connected-device ecosystems.",
+      "device_scope": ["connected_device_research_and_product_context"],
+      "architecture_notes": "Fuchsia has its own architecture, security and software-isolation model, and package-delivery model. This catalogue does not assume broad consumer-device availability.",
+      "availability": {"global": "not stated as a general consumer product availability list", "india": "not stated"},
+      "release_history": "Project history and product deployment must be researched separately; no consumer launch date is inferred.",
+      "official_sources": [
+        "https://fuchsia.dev/fuchsia-src/get-started/learn/intro"
+      ],
+      "evidence_note": "Official Fuchsia developer documentation describes it as a Google-created open-source OS."
+    },
+    {
+      "id": "android_auto",
+      "name": "Android Auto",
+      "classification": "adjacent_projection_experience_not_an_os",
+      "status": "active_documented",
+      "purpose": "Driver-optimized phone-powered app experience displayed on a compatible car screen or aftermarket head unit.",
+      "device_scope": ["android_phones", "compatible_vehicle_displays", "aftermarket_head_units"],
+      "architecture_notes": "The phone runs the app and supplies the experience to the compatible display. It is distinct from Android Automotive OS, which runs directly on vehicle hardware.",
+      "availability": {"global": "requires compatible phone and vehicle/display; availability varies", "india": "compatibility and feature availability require model- and market-specific verification"},
+      "release_history": "Not transcribed in this initial inventory.",
+      "official_sources": [
+        "https://developer.android.com/training/cars",
+        "https://developer.android.com/training/cars/distribute"
+      ],
+      "evidence_note": "Official Android for Cars documentation explicitly distinguishes Android Auto from Android Automotive OS."
+    },
+    {
+      "id": "google_tv",
+      "name": "Google TV",
+      "classification": "adjacent_tv_experience_not_a_separate_os",
+      "status": "active_documented",
+      "purpose": "TV product experience/brand available on supported Android TV OS devices.",
+      "device_scope": ["supported_android_tv_devices", "streaming_devices"],
+      "architecture_notes": "Google's developer documentation describes Google TV as an experience available on Android TV OS devices; do not count it as a separate operating system.",
+      "availability": {"global": "device, content, and service availability varies by market", "india": "verify current local device and service support"},
+      "release_history": "Not transcribed in this initial inventory.",
+      "official_sources": [
+        "https://developer.android.com/training/tv/get-started/google-tv"
+      ],
+      "evidence_note": "Official Android TV developer documentation distinguishes Android TV OS from the Google TV experience."
+    }
+  ]
+}
