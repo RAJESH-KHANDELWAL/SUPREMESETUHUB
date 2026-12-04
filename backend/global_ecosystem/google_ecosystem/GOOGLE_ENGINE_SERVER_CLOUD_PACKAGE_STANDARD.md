@@ -47,3 +47,12 @@ Managers and tests are offline/read-only by default. Do not commit credentials. 
 ## Completion boundary
 
 The structural scaffolding is in place. It does not mean every product-specific capability, API endpoint, region, quota, pricing item, SLA, deployment model or lifecycle claim has been independently verified. Product evidence and functional integration tests remain a separate verification phase.
+
+
+## Current normalized product indexes (2026-12-04)
+
+- ENGINE: `product_ecosystem_index.json` — 64 repository namespaces; 42 name matches against the CORE snapshot of Google's 76-name public products directory. All ENGINE technical mappings remain `NOT_YET_VERIFIED`.
+- SERVER: `product_ecosystem_index.json` — 66 repository namespaces; 40 name matches against the same public directory snapshot. All SERVER technical mappings remain `NOT_YET_VERIFIED`.
+- CLOUD: `product_ecosystem_index.json` — 188 official documentation-reference entries across 14 categories, normalized from the existing `catalog.json` snapshot. All technical mappings remain `NOT_YET_VERIFIED`.
+- Each root now has `product_catalog.py`, `test_product_catalog.py`, and an `official_catalog/README.md` source register. Existing `catalog.json` was not added to ENGINE or SERVER; the pre-existing CLOUD snapshot was preserved.
+- ENGINE, SERVER and CLOUD managers expose the normalized product index. Cloud diagnostics now use the documented `slug` field for product-folder checks.
