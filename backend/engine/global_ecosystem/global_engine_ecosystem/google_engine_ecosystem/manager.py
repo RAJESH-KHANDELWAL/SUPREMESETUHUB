@@ -1,11 +1,12 @@
 """Provider-level manager for Google's ENGINE ecosystem.
 
-Indexes every direct Google product Engine package dynamically. It does not
-claim live Google connectivity or execute remote workloads.
+Indexes repository product namespaces and exposes the source-attributed product
+index. It does not claim live Google connectivity or execute remote workloads.
 """
 from __future__ import annotations
 from typing import Any
 from .catalog import CHILD_ECOSYSTEMS, list_engines
+from .product_catalog import load_index, list_products as list_product_records
 from .registry import EngineRegistry
 
 class GoogleEngineEcosystemManager:
@@ -21,11 +22,20 @@ class GoogleEngineEcosystemManager:
         return self.registry.get(key)
     def list_child_ecosystems(self) -> dict[str, Any]:
         return {"provider":self.PROVIDER,"count":len(CHILD_ECOSYSTEMS),"children":list(CHILD_ECOSYSTEMS)}
+    def list_products(self) -> list[dict[str, Any]]:
+        return list_product_records()
     def prepare_official_catalog(self, products: list[dict[str, Any]], apis: list[dict[str, Any]]) -> Any:
         from .official_catalog.manager import GoogleOfficialCatalogEngine
         return GoogleOfficialCatalogEngine().prepare_batch(products, apis)
     def status(self) -> dict[str, Any]:
-        return {"provider":self.PROVIDER,"layer":"ENGINE","ecosystem":self.NAME,"root_path":self.ROOT_PATH,"status":"LOCAL_METADATA_AND_DISPATCH_BOUNDARY","engine_descriptor_count":len(self.catalog),"product_ecosystem_count":len(CHILD_ECOSYSTEMS),"child_ecosystem_count":len(CHILD_ECOSYSTEMS),"registered_runtime_item_count":self.registry.count(),"live_connection_verified":False,"remote_workloads_executed":0}
+        index = load_index()
+        return {"provider":self.PROVIDER,"layer":"ENGINE","ecosystem":self.NAME,"root_path":self.ROOT_PATH,
+            "status":"LOCAL_METADATA_AND_DISPATCH_BOUNDARY","engine_descriptor_count":len(self.catalog),
+            "product_ecosystem_count":len(CHILD_ECOSYSTEMS),"child_ecosystem_count":len(CHILD_ECOSYSTEMS),
+            "product_index_count":index["layer_package_count"],
+            "official_directory_match_count":index["official_directory_match_count"],
+            "technical_mapping_verified_count":0,"registered_runtime_item_count":self.registry.count(),
+            "live_connection_verified":False,"remote_workloads_executed":0}
 
 EcosystemEngineManager = GoogleEngineEcosystemManager
 def get_manager() -> GoogleEngineEcosystemManager:
