@@ -17,7 +17,8 @@
         "for_developers": 19,
         "unique_exact_name_deduplicated": 109
       },
-      "count_semantics": "Displayed product names across overlapping filters; not a Google-wide total."
+      "count_semantics": "Displayed product names across overlapping filters; not a Google-wide total.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_directory.json"
     },
     {
       "id": "google_cloud_products",
@@ -26,7 +27,8 @@
       "status": "LIVE_DIRECTORY",
       "headline": "150+",
       "exact_count": null,
-      "count_semantics": "Google Cloud markets 150+ products; headline is not an exact itemized count."
+      "count_semantics": "Google Cloud markets 150+ products; headline is not an exact itemized count.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_commercial_catalog.json"
     },
     {
       "id": "google_cloud_product_reference",
@@ -39,7 +41,8 @@
         "categories": 14,
         "unique_product_reference_folders": 188
       },
-      "count_semantics": "Documentation quick-reference entries; not necessarily standalone/billable products."
+      "count_semantics": "Documentation quick-reference entries; not necessarily standalone/billable products.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_documentation_product_list.json"
     },
     {
       "id": "google_developer_products",
@@ -60,7 +63,8 @@
       "url": "https://discovery.googleapis.com/discovery/v1/apis",
       "type": "official_api_version_directory",
       "status": "DYNAMIC_ENDPOINT",
-      "count_semantics": "API/version records; one API may have multiple versions."
+      "count_semantics": "API/version records; one API may have multiple versions.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json"
     },
     {
       "id": "android_developers",
@@ -120,5 +124,7 @@
     "Classify each record by entity type and lifecycle.",
     "Deduplicate by official identity, not by display name alone.",
     "Produce missing, stale, duplicate, renamed, deprecated and unmapped reports."
-  ]
+  ],
+  "catalogue_package": "backend/global_ecosystem/google_ecosystem/google_official_data/",
+  "catalogue_policy": "Four source-specific catalogues are stored independently; never add their counts into one total."
 }
