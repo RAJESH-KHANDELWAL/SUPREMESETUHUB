@@ -629,5 +629,15 @@
         "run": 9
       }
     }
+  ],
+  "reference_snapshots": [
+    {
+      "source_id": "google_play_services_package_index",
+      "path": "google_official_data/google_play_services_package_index_2026_12_04.json",
+      "record_count": 132,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_VISIBLE_REFERENCE_NAMESPACE_ROWS_CRAWLER_ADDED_REFRESH_PENDING",
+      "count_semantics": "132 package namespace rows transcribed from visible official reference index sections; not an exhaustive product, API, SDK dependency, or Java class total."
+    }
   ]
 }
