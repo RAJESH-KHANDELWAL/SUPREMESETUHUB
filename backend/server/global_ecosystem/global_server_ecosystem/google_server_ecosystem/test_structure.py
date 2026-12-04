@@ -1,6 +1,9 @@
 """Offline structural tests for the Google SERVER ecosystem."""
 import unittest
-from .structure_audit import audit_structure
+try:
+    from .structure_audit import audit_structure
+except ImportError:
+    from structure_audit import audit_structure
 
 
 class GoogleServerStructureTests(unittest.TestCase):
