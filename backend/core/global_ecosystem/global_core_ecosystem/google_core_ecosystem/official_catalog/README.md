@@ -1,11 +1,7 @@
-# GOOGLE CORE — OFFICIAL PRODUCT CATALOG
+# GOOGLE CORE — OFFICIAL PRODUCT AND SERVICE CATALOG
 
-Canonical product/service identity and source attribution live in CORE. This package exposes the existing official Google directory snapshot and Google Cloud documentation product-list snapshot.
+CORE owns canonical provider/product identity, source provenance, classification and lifecycle metadata. It does not execute API calls, hold credentials, persist runtime snapshots or expose HTTP endpoints.
 
-Official sources:
-- https://about.google/products/
-- https://cloud.google.com/products
-- https://docs.cloud.google.com/docs/product-list
-- https://developers.google.com/products
+Official sources: https://about.google/products/ ; https://cloud.google.com/products ; https://docs.cloud.google.com/docs/product-list ; https://developers.google.com/products . These sources overlap and are not one universal Google master catalogue. Records preserve source-catalog identity and URL. The Cloud marketing catalogue advertises 150+ products; the documentation quick-reference is a distinct coverage set.
 
-The Core snapshots are dated source snapshots, not live fetches. The Google Cloud quick-reference snapshot records its own source date (2026-04-22); do not relabel it as current without refreshing it from the official source. A listed product does not imply API availability, entitlement, regional availability or a live connection.
+A product listing does not prove public API availability, project enablement, entitlement, regional availability, pricing or lifecycle. Such facts remain NOT_ASSESSED until supported by dated evidence. The parent package's Cloud quick-reference snapshot is dated 2026-04-22 and must not be represented as refreshed/current without recapture.
