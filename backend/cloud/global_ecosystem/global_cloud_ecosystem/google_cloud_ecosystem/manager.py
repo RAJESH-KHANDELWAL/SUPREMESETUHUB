@@ -38,8 +38,8 @@ class GoogleCloudEcosystemManager:
         root = Path(__file__).resolve().parent
         missing_categories = [c["id"] for c in catalog["categories"] if not (root / "categories" / c["id"]).is_dir()]
         missing_product_records = [
-            p["slug"] for p in catalog["products"]
-            if not (root / "categories" / p["category"] / p["slug"] / "catalog_scope.json").is_file()
+            p["id"] for p in catalog["products"]
+            if not (root / "categories" / p["category"] / p["id"] / "catalog_scope.json").is_file()
         ]
         return {
             "status": "ok" if not missing_categories and not missing_product_records else "incomplete",
