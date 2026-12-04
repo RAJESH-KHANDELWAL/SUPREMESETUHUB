@@ -7,10 +7,12 @@
   "count_semantics": "One folder per distinct official dependency-table row; SDK dependencies and Gradle plugins are separate entity types, not Google-wide product count.",
   "counts": {
     "android_sdk": 65,
+    "android_library": 3,
+    "android_testing_library": 1,
     "gradle_plugin": 2,
     "total": 71
   },
-  "folder_contract": "Each folder is a direct child of the Google API ecosystem root and contains 12 flat files; package managers are metadata-only.",
+  "folder_contract": "Each source row has one direct-child folder under the Google API ecosystem root. The shared sdk_ directory prefix groups the Android dependency catalogue; official_metadata.json preserves the exact entity_type (android_sdk, android_library, android_testing_library, or gradle_plugin). Each folder contains 12 flat files; managers are metadata-only.",
   "records": [
     {
       "canonical_candidate_id": "google-play-services:play-services-ads",

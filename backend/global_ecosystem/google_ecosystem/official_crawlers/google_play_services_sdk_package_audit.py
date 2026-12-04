@@ -24,7 +24,7 @@ def main() -> int:
     root = Path(args.repo_root) / ROOT
     packages = sorted(p for p in root.iterdir() if p.is_dir() and p.name.startswith(("google_play_services_sdk_", "google_play_services_gradle_plugin_")) and p.name.endswith("_ecosystem"))
     errors = []
-    counts = {"android_sdk": 0, "gradle_plugin": 0}
+    counts = {"android_sdk": 0, "android_library": 0, "android_testing_library": 0, "gradle_plugin": 0}
     for package in packages:
         nested = [p for p in package.rglob("*") if p.is_dir()]
         missing = sorted(REQUIRED - {p.name for p in package.iterdir() if p.is_file()})
@@ -58,7 +58,7 @@ def main() -> int:
             except subprocess.CalledProcessError as exc:
                 errors.append(f"{package}: PHP lint failed: {exc.stderr}")
     report = {
-        "status": "PASS" if not errors and counts == {"android_sdk": 69, "gradle_plugin": 2} and len(packages) == 71 else "FAIL",
+        "status": "PASS" if not errors and counts == {"android_sdk": 65, "android_library": 3, "android_testing_library": 1, "gradle_plugin": 2} and len(packages) == 71 else "FAIL",
         "package_folders": len(packages), "entity_counts": counts,
         "required_files_per_package": len(REQUIRED), "flat_layout_required": True,
         "errors": errors,
