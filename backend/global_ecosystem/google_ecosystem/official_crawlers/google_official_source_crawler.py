@@ -17,6 +17,7 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
+from urllib.parse import urljoin
 
 USER_AGENT = "SUPREMESETUHUB-GoogleOfficialInventory/1.0 (+https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB)"
 API_DISCOVERY_URL = "https://discovery.googleapis.com/discovery/v1/apis"
@@ -49,9 +50,14 @@ class CatalogueHTMLParser(HTMLParser):
         self.current_category = "Uncategorized"
         self.anchor: dict[str, Any] | None = None
         self.records: list[dict[str, str]] = []
+        self.content_depth = 0
+        self.saw_content_container = False
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attrs_dict = dict(attrs)
+        if tag in {"main", "article"}:
+            self.content_depth += 1
+            self.saw_content_container = True
         if tag in {"h1", "h2", "h3"}:
             self.heading_level = int(tag[1])
             self.heading_text = []
@@ -74,9 +80,11 @@ class CatalogueHTMLParser(HTMLParser):
         if tag == "a" and self.anchor is not None:
             label = " ".join(" ".join(self.anchor["text"]).split())
             href = self.anchor["href"].strip()
-            if label and href:
+            if label and href and (self.content_depth > 0 or not self.saw_content_container):
                 self.records.append({"name": label, "url": href, "category": self.current_category})
             self.anchor = None
+        if tag in {"main", "article"} and self.content_depth > 0:
+            self.content_depth -= 1
 
 
 def fetch_api_discovery_all_pages() -> tuple[list[dict[str, Any]], list[str]]:
@@ -150,7 +158,7 @@ def normalize_html_catalogue(url: str, source_id: str, retrieved_at: str) -> dic
         records.append({
             "canonical_candidate_id": f"{source_id}:{stable_id(row['name'])}",
             "official_name": row["name"],
-            "official_detail_url": row["url"],
+            "official_detail_url": urljoin(url, row["url"]),
             "source_category": row["category"],
             "source_id": source_id,
             "entity_type": "unclassified_directory_entry",
