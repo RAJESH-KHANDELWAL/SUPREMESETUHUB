@@ -77,6 +77,16 @@ python -m backend.global_ecosystem.google_ecosystem.official_source_sync
 
 Importing the module does not fetch remote sources. The sync command runs only when explicitly invoked.
 
+## API Discovery snapshot refresh
+
+The official API/version directory can be archived separately with:
+
+```bash
+python -m backend.global_ecosystem.google_ecosystem.google_official_data.refresh_google_api_discovery
+```
+
+This command is opt-in and retrieves Google's public Discovery endpoint. Until it is run successfully, the API catalogue remains registered but its response list is marked not captured.
+
 ## Verification boundary
 
 The managers report repository metadata. They do not imply an authenticated Google account, live API access, deployed resources, billing configuration or infrastructure deployment. Use `OFFICIAL_VERIFIED`, `OFFICIAL_CANDIDATE`, `REPOSITORY_DEFINED` and `PENDING_VERIFICATION` precisely.
