@@ -10,7 +10,7 @@ class GoogleCatalogDatabaseRepository:
   self.adapter=adapter
  def save_snapshot(self,snapshot_id,batch):
   if not isinstance(batch,dict) or batch.get("provider")!="GOOGLE": raise ValueError("GOOGLE_BATCH_REQUIRED")
-  if batch.get("ready_for_storage") is False or batch.get("validation_errors"): raise ValueError("INVALID_BATCH_CANNOT_BE_PERSISTED")
+  if batch.get("ready_for_storage") is not True or batch.get("validation_errors"): raise ValueError("INVALID_BATCH_CANNOT_BE_PERSISTED")
   return self.adapter.upsert_catalog_snapshot("GOOGLE",snapshot_id,GOOGLE_CATALOG_SCHEMA,batch)
  def get_snapshot(self,snapshot_id): return self.adapter.get_catalog_snapshot("GOOGLE",snapshot_id)
  def list_snapshots(self): return self.adapter.list_catalog_snapshots("GOOGLE")

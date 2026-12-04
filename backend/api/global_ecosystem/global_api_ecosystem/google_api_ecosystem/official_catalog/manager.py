@@ -74,7 +74,7 @@ def normalize_discovery_document(doc: dict[str, Any]) -> dict[str, Any]:
                         for key, val in sorted(scopes.items())],
         "methods": methods, "schemas": schemas, "features": doc.get("features", []),
         "method_count": len(methods), "schema_count": len(schemas),
-        "source_url": doc.get("selfLink") or "CALLER_SUPPLIED_DISCOVERY_DOCUMENT",
+        "source_url": doc.get("selfLink") or doc.get("discoveryRestUrl") or DISCOVERY_DIRECTORY_URL,
         "live_connection_verified": False,
     }
 
