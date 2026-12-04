@@ -1,5 +1,7 @@
-# GOOGLE STORAGE — OFFICIAL CATALOG SNAPSHOTS
+# GOOGLE STORAGE — VERSIONED OFFICIAL CATALOG SNAPSHOTS
 
-STORAGE retains caller-supplied, source-attributed catalog batches using the existing application-owned LocalJSONStore. This is metadata persistence only; it does not connect Google Drive, Google Cloud Storage or any other Google-hosted storage product.
+STORAGE retains caller-supplied, source-attributed Google catalog batches using the existing application-owned LocalJSONStore through an injected store interface. It stores catalogue metadata and provenance, not Google user files or Google Cloud object data.
 
-Snapshot records retain provider identity, source references and record counts. Retention, encryption-at-rest, backups and deployment configuration remain operational controls outside this metadata adapter.
+Each snapshot envelope records its ID, schema version, capture timestamp, source references, counts, canonical payload SHA-256 and payload. Reads verify the checksum before returning a snapshot.
+
+The LocalJSONStore is application-owned local storage, not Google Drive or Google Cloud Storage. Production deployments must configure encryption, access controls, backups, retention, durability and disaster recovery separately. This package does not fetch Google or connect to Google-hosted storage products.
