@@ -28,6 +28,17 @@ class CrawlerTests(unittest.TestCase):
         result = normalize_android_package_index(html, "2026-12-04T00:00:00+00:00")
         self.assertEqual(result["record_count"], 3)
         self.assertEqual({r["entity_type"] for r in result["records"]}, {"java_package_namespace"})
+        self.assertEqual(
+            {r["package_namespace"] for r in result["records"]},
+            {
+                "com.google.android.gms.auth",
+                "com.google.android.gms.maps.model",
+                "com.google.mlkit.vision",
+            },
+        )
+        self.assertNotIn("com.google.android.gms", {
+            r["package_namespace"] for r in result["records"]
+        })
 
     def test_snapshot_duplicate_count(self):
         with tempfile.TemporaryDirectory() as temp:
