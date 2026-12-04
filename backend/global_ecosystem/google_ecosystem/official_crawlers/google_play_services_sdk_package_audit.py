@@ -26,7 +26,7 @@ def main() -> int:
     errors = []
     counts = {"android_sdk": 0, "android_library": 0, "android_testing_library": 0, "gradle_plugin": 0}
     for package in packages:
-        nested = [p for p in package.rglob("*") if p.is_dir()]
+        nested = [p for p in package.rglob("*") if p.is_dir() and p.name not in {"__pycache__", ".pytest_cache"}]
         missing = sorted(REQUIRED - {p.name for p in package.iterdir() if p.is_file()})
         if nested:
             errors.append(f"{package}: nested directories found: {nested}")
