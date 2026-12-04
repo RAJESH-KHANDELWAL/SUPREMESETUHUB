@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": "Google Drive",
+  "product_id": "drive",
+  "source_class": "official_google_developer_documentation",
+  "official_sources": [
+    {
+      "title": "Google Drive API v3 reference",
+      "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3"
+    },
+    {
+      "title": "Google Drive developer products",
+      "url": "https://developers.google.com/workspace/products"
+    }
+  ],
+  "api_service": {
+    "name": "Drive API",
+    "version": "v3",
+    "discovery_document": "https://www.googleapis.com/discovery/v1/apis/drive/v3/rest",
+    "endpoint": "https://www.googleapis.com"
+  },
+  "official_rest_resources": [
+    "about",
+    "accessproposals",
+    "approvals",
+    "apps",
+    "changes",
+    "channels",
+    "comments",
+    "drives",
+    "files",
+    "operations",
+    "permissions",
+    "replies",
+    "revisions"
+  ],
+  "capability_domains": [
+    "file_and_folder_metadata",
+    "file_upload_download_export",
+    "shared_drives",
+    "permissions_and_access_control",
+    "comments_and_replies",
+    "revisions",
+    "change_tracking_and_notifications",
+    "labels_and_metadata",
+    "app_integrations",
+    "access_proposals_and_approvals"
+  ],
+  "related_official_developer_products": [
+    "Google Drive API",
+    "Google Drive Activity API",
+    "Google Drive Labels API",
+    "Google Picker API",
+    "Google Workspace add-ons"
+  ],
+  "related_products": [
+    "Google Workspace",
+    "Google Docs",
+    "Google Sheets",
+    "Google Slides"
+  ],
+  "notes": [
+    "This is an inventory of documented API resources and developer products, not a count of every internal Drive subsystem.",
+    "Drive API resource names are taken from the official REST v3 reference."
+  ]
+}

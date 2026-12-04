@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Workspace",
+    "slug": "workspace",
+    "official_product_home": "https://workspace.google.com/"
+  },
+  "ecosystem": [
+    "core"
+  ],
+  "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "SUITE_LISTED_COMPONENT_MAPPING_PENDING",
+  "related_product_packages": [
+    "google_gmail_core_ecosystem",
+    "google_drive_core_ecosystem",
+    "google_docs_core_ecosystem",
+    "google_sheets_core_ecosystem",
+    "google_slides_core_ecosystem",
+    "google_calendar_core_ecosystem",
+    "google_meet_core_ecosystem",
+    "google_chat_core_ecosystem",
+    "google_forms_core_ecosystem",
+    "google_admin_sdk_core_ecosystem"
+  ],
+  "official_sources": [
+    {
+      "name": "Google Workspace",
+      "url": "https://workspace.google.com/",
+      "source_owner": "Google",
+      "evidence": "Official suite home; individual component capabilities and editions require their own official documentation."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No exhaustive Workspace component count is asserted."
+}

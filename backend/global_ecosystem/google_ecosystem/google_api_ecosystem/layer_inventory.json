@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "API",
+  "classification": "repository_defined_technical_view",
+  "official_google_taxonomy": false,
+  "canonical_implementation_path": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/",
+  "provider_layer_path": "backend/global_ecosystem/google_ecosystem/google_api_ecosystem/",
+  "direct_child_directory_count_in_canonical_package": 158,
+  "count_semantics": "Raw direct-child directory count observed in the repository; includes support namespaces and must not be interpreted as official Google product count.",
+  "purpose": "Public API surfaces, endpoints, methods, resources, schemas, OAuth scopes, IAM permissions, quotas, errors, client libraries and version lifecycle.",
+  "implementation_status": "METADATA_INDEX_ONLY; PRODUCT_BY_PRODUCT_EVIDENCE_AUDIT_PENDING",
+  "live_google_connection_verified": false,
+  "private_google_internal_details_claimed": false
+}
