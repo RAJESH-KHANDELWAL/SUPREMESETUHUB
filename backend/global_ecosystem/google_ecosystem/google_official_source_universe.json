@@ -503,5 +503,17 @@
     "Third-party Marketplace records are in scope but remain separately attributed.",
     "Features, models, API versions, SKUs, plans, help articles and research papers use separate entity types.",
     "No layer folder generation until the canonical entity record has source evidence and a supported layer mapping."
+  ],
+  "product_directory_snapshots": [
+    {
+      "source_id": "google_cloud_documentation_catalog",
+      "path": "google_official_data/google_cloud_documentation_product_list_2026_12_04.json",
+      "entry_count": 182,
+      "unique_exact_names": 182,
+      "category_count": 14,
+      "source_last_updated": "2026-11-02",
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH"
+    }
   ]
 }

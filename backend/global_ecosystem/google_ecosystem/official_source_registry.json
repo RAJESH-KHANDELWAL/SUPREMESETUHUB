@@ -158,10 +158,14 @@
         "platform",
         "developer_tool"
       ],
-      "count_semantics": "Distinct from commercial catalogue; count entries separately.",
+      "count_semantics": "182 documentation directory entries; source-specific count only, not total Google Cloud or Google products.",
       "sync_enabled": false,
-      "retrieval_status": "REGISTERED_NOT_YET_SNAPSHOTTED",
-      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links."
+      "retrieval_status": "SNAPSHOT_CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links.",
+      "snapshot_path": "google_official_data/google_cloud_documentation_product_list_2026_12_04.json",
+      "last_snapshot_date": "2026-12-04",
+      "snapshot_entry_count": 182,
+      "snapshot_category_count": 14
     },
     {
       "id": "google_workspace_products",
