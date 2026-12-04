@@ -7,14 +7,20 @@
 - **State:** Root catalog foundation; external connection is not configured.
 - **Coverage:** 18 taxonomy groups and 184 category namespaces.
 
-## Four-layer architecture
+## Six-layer architecture
 
-1. **GOOGLE CORE ECOSYSTEM** — canonical product identity, taxonomy, contracts and policy.
-2. **GOOGLE API ECOSYSTEM** — verified API contracts, authentication boundaries and transport adapters.
-3. **GOOGLE ENGINE ECOSYSTEM** — execution, processing and database-engine/runtime operations.
-4. **GOOGLE STORAGE ECOSYSTEM** — persistent records, objects, files, snapshots, backups and storage metadata.
+1. **GOOGLE CORE ECOSYSTEM** — canonical provider/product identity, stable identifiers, domain taxonomy, capability declarations, contracts, policy and lifecycle metadata.
+2. **GOOGLE API ECOSYSTEM** — official API discovery, verified API contracts, authentication boundaries, SDK/client adapters, transport, request/response normalization, quotas and API-specific errors.
+3. **GOOGLE ENGINE ECOSYSTEM** — execution, compute, job scheduling, processing, dispatch, query execution and runtime coordination.
+4. **GOOGLE STORAGE ECOSYSTEM** — durable objects, files, blocks, snapshots, backups, replication targets, retention and storage metadata.
+5. **GOOGLE DATABASE ECOSYSTEM** — data models, schemas, repositories, queries, indexes, transactions, migrations and consistency.
+6. **GOOGLE SERVER ECOSYSTEM** — hosting infrastructure, nodes, operating systems/runtimes, deployment, networking, process lifecycle, health, scaling and availability.
 
-These layers share product identifiers but have separate responsibilities. Storage is not the database query engine. A storage server or storage service provides durable persistence; the server infrastructure hosting it is a separate deployment concern.
+These are six independent ownership boundaries and a navigation order, not a mandatory linear request pipeline. They share stable Google product identifiers and interact only through explicit contracts. A product may use only the layers relevant to its documented capabilities. Catalog presence does not prove API enablement, authorization, execution, persistence, provisioning or live connectivity.
+
+**Canonical cross-layer architecture:** `backend/global_ecosystem/google_ecosystem/GOOGLE_PROVIDER_ARCHITECTURE.md`  
+**Provider manifest:** `backend/global_ecosystem/google_ecosystem/provider_manifest.json`
+
 
 ## Standard root package structure
 - `__init__.py` — public package export
