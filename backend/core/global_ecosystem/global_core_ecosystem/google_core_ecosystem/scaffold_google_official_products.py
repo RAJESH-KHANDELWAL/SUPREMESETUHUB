@@ -16,7 +16,7 @@ from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 SOURCE_INDEX = REPO_ROOT / "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json"
-OUTPUT_ROOT = Path(__file__).resolve().parent / "google_official_products"
+OUTPUT_ROOT = Path(__file__).resolve().parent
 
 
 def class_name(display_name: str) -> str:
@@ -27,13 +27,16 @@ def class_name(display_name: str) -> str:
 def render_files(product: dict[str, Any]) -> dict[str, str]:
     name = product["display_name"]
     slug = product["folder"]
-    pid = "GOOGLE-" + slug.upper().replace("_", "-") + "-CORE"
+    package_folder = slug if slug.startswith("google_") else "google_" + slug
+    package_folder += "_core_ecosystem"
+    pid = "GOOGLE-" + package_folder.upper().replace("_", "-")
     cls = class_name(name)
     manifest = {
         "schema_version": 1,
         "provider": "Google",
         "display_name": name,
         "product_slug": slug,
+        "core_package": package_folder,
         "core_package_id": pid,
         "official_directory": "https://about.google/products/",
         "snapshot_date": "2026-12-04",
@@ -152,12 +155,18 @@ def main() -> int:
     OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
     written = 0
     for product in products:
-        folder = OUTPUT_ROOT / product["folder"]
+        slug = product["folder"]
+        package_folder = slug if slug.startswith("google_") else "google_" + slug
+        package_folder += "_core_ecosystem"
+        folder = OUTPUT_ROOT / package_folder
         folder.mkdir(parents=True, exist_ok=True)
         for filename, content in render_files(product).items():
-            (folder / filename).write_text(content, encoding="utf-8")
+            target = folder / filename
+            if target.exists():
+                continue  # Preserve richer, already-maintained product files.
+            target.write_text(content, encoding="utf-8")
             written += 1
-    print(f"Created/updated {len(products)} Google Core product folders and {written} files at {OUTPUT_ROOT}")
+    print(f"Checked {len(products)} official directory entries; created missing package files only ({written} files) at {OUTPUT_ROOT}")
     return 0
 
 
