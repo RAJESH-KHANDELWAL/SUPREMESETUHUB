@@ -227,19 +227,23 @@
     },
     {
       "id": "firebase_products",
-      "title": "Firebase documentation",
-      "url": "https://firebase.google.com/docs",
-      "type": "product_documentation",
+      "title": "Firebase official All Firebase products directory",
+      "url": "https://firebase.google.com/products-build",
+      "type": "official_product_suite_directory",
       "entity_types": [
-        "product",
-        "service",
-        "sdk",
-        "api"
+        "firebase_product_directory_entry"
       ],
-      "count_semantics": "Firebase products and capabilities; avoid duplicate Cloud identities.",
+      "count_semantics": "21 directory entries: 12 Build and 9 Run; reconcile underlying Cloud services and overlapping identities before unique product totals.",
       "sync_enabled": false,
-      "retrieval_status": "REGISTERED_NOT_YET_SNAPSHOTTED",
-      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links."
+      "retrieval_status": "SNAPSHOT_CAPTURED_MANUAL_REQUIRES_AUTOMATED_REFRESH",
+      "note": "Captured explicit All Firebase products lists; lifecycle, technical mapping and cross-source identity reconciliation pending.",
+      "additional_urls": [
+        "https://firebase.google.com/products-run"
+      ],
+      "snapshot_path": "google_official_data/firebase_products_directory_2026_12_04.json",
+      "last_snapshot_date": "2026-12-04",
+      "snapshot_entry_count": 21,
+      "snapshot_category_count": 2
     },
     {
       "id": "google_ai_products",
