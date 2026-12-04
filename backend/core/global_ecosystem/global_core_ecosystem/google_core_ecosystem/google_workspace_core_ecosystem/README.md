@@ -1,19 +1,37 @@
 # Google Workspace Core Ecosystem
 
-Independent Core package for the Google Workspace productivity and collaboration suite.
+Independent suite-level Core package for Google's productivity, communication, collaboration and administration products.
 
-## Scope
-- Suite-level product identity, taxonomy, component relationships, lifecycle and evidence status.
-- Links to separately maintained Core packages for Gmail, Drive, Docs, Sheets, Slides, Calendar, Meet, Chat, Forms and Admin SDK.
-- Suite-level capability mapping must be grounded in official Google Workspace documentation.
+## Core responsibilities
+- Canonical suite identity, product taxonomy, component relationships and evidence status.
+- Capability metadata for administration, communication, scheduling, documents, file storage, learning, automation, marketplace and compliance.
+- Policy boundaries and explicit separation between suite metadata and executable integrations.
 
 ## Package files
-- `product_manifest.json`: suite identity, related product packages and verification boundaries.
-- `manager.py` / `manager.php`: read-only metadata managers.
-- `catalog_scope.json`: official-source and mapping status.
+- `product_manifest.json` — suite identity and related product packages.
+- `official_inventory.json` — Google-documented suite components, developer platforms and API product inventory.
+- `capability_matrix.json` — product domains and capability ownership boundaries.
+- `api_registry.json` — official API service identifiers and separately classified GA/Preview MCP endpoints.
+- `security_and_authorization.json` — project enablement, OAuth, least-privilege and approval controls.
+- `product_relationships.json` — references to independent component Core packages.
+- `manager.py` / `manager.php` — metadata-only managers.
+- `test_manager.py` — manager contract checks.
 
-## Boundary
-This package does not replace the independent product packages listed in the manifest. It does not authenticate to a Workspace tenant, read customer data, provision services, or execute Google APIs. Core is a repository architecture label, not a Google-published product taxonomy.
+## Architecture rules
+Workspace is a suite umbrella. Gmail, Drive, Docs, Sheets, Slides, Calendar, Meet, Chat, Forms and other constituent products retain their own Core packages. This package references those products; it must not duplicate their product-specific implementation.
 
-## Evidence status
-Official product home: https://workspace.google.com/ . Detailed component/API/edition mapping remains pending source-by-source verification.
+## API and MCP distinction
+REST APIs, Apps Script, add-ons, Chat apps, Marketplace interfaces and MCP servers are separate developer surfaces. MCP tool counts and endpoints are source-snapshot metadata, not guarantees of tenant access or permanent counts. Classroom and Universal Search MCP are marked Developer Preview in the cited source.
+
+## Security boundary
+Core managers read repository metadata only. They do not authenticate to a Workspace tenant, read email/files/calendar data, provision services or execute Google APIs. API enablement, OAuth scopes, user consent, administrator approval, quotas and edition eligibility must be checked by the relevant integration layer.
+
+## Official sources
+- https://developers.google.com/workspace/products
+- https://developers.google.com/workspace/guides/enable-apis
+- https://developers.google.com/workspace/guides/get-started
+- https://developers.google.com/workspace/guides/configure-mcp-servers/
+- https://developers.google.com/workspace/guides/mcp-server-tools?hl=en
+- https://developers.google.com/workspace/support
+
+Status: official suite and developer-product inventory recorded; capability and API/MCP reference matrices added. Per-method OAuth scope, quota, edition and live-tenant verification remain separate follow-up work.
