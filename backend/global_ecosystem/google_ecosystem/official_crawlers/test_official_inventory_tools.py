@@ -1,0 +1,40 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from google_official_source_crawler import normalize_api_discovery, stable_id
+from google_official_inventory_audit import inspect_snapshot, inspect_layer, REQUIRED
+
+
+class CrawlerTests(unittest.TestCase):
+    def test_stable_id(self):
+        self.assertEqual(stable_id("Google Cloud SQL"), "google-cloud-sql")
+
+    def test_api_versions_are_not_products(self):
+        source = {"items": [
+            {"name": "drive", "version": "v3", "title": "Drive API", "preferred": True},
+            {"name": "calendar", "version": "v3", "title": "Calendar API"}
+        ]}
+        result = normalize_api_discovery(source, "2026-12-04T00:00:00+00:00")
+        self.assertEqual(result["normalized_api_version_records"], 2)
+        self.assertEqual({x["entity_type"] for x in result["records"]}, {"api_version"})
+
+    def test_snapshot_duplicate_count(self):
+        with tempfile.TemporaryDirectory() as temp:
+            p = Path(temp) / "snapshot.json"
+            p.write_text(json.dumps({"records": [
+                {"official_name": "Drive"}, {"official_name": "drive"}, {"official_name": "Maps"}
+            ]}), encoding="utf-8")
+            result = inspect_snapshot(p)
+            self.assertEqual(result["records"], 3)
+            self.assertEqual(result["unique_names"], 2)
+            self.assertEqual(result["duplicate_name_count"], 1)
+
+    def test_flat_package_contract_has_managers(self):
+        self.assertIn("manager.py", REQUIRED)
+        self.assertIn("manager.php", REQUIRED)
+        self.assertIn("source_evidence.json", REQUIRED)
+
+
+if __name__ == "__main__":
+    unittest.main()
