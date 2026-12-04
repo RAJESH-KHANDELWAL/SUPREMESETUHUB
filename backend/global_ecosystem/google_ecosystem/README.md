@@ -174,3 +174,21 @@ Google-owned public catalogs:
 
 The inventory manager is metadata-only. It does not make network calls, use
 credentials, or imply live connectivity.
+
+## Official Google source ingestion
+
+The opt-in synchronizer is official_source_sync.py. It fetches only the six Google-owned
+sources listed in official_source_registry.json and writes dated JSON snapshots to
+official_data/ (one file per source).
+
+Run from the repository root:
+
+```bash
+python -m backend.global_ecosystem.google_ecosystem.official_source_sync
+```
+
+Importing the module does not make network requests. Each source is refreshed
+independently, so one failed endpoint does not discard successful snapshots.
+HTML extraction records Google-hosted links and retains source headings; it does
+not assert that every link is a separately sold product. The API Discovery source
+stores API/version records separately. Every snapshot includes its retrieval time.
