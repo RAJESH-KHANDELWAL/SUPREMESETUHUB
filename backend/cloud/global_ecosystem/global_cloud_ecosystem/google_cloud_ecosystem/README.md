@@ -23,8 +23,9 @@ This is the provider-specific ecosystem under the repository's CLOUD layer. It i
 - `catalog.py` — read-only catalogue accessors.
 - `manager.py` / `manager.php` — read-only inventory and status interfaces.
 - `service.py` — metadata-only provider descriptor; no SDK client or credentials are instantiated.
-- `categories/<category>/` — one directory per official documentation category, with its own catalog, manager and offline test.
-- `categories/<category>/<product>/` — one metadata directory per indexed service, containing README and catalog scope evidence.
+- `categories/<category>/` — each of 14 categories has `catalog.json`, `README.md`, `manager.py`, `manager.php` and `test.py`.
+- `categories/<category>/<product>/` — each of 188 indexed entries has `README.md`, `catalog_scope.json`, `manager.py`, `manager.php` and `test.py`.
+- `structure_audit.py` and root `test.py` verify the complete category/product file contract.
 
 ## Layer boundaries
 
@@ -37,14 +38,3 @@ This is the provider-specific ecosystem under the repository's CLOUD layer. It i
 ## Safety and implementation status
 
 All entries are catalogue metadata only. No Google Cloud project, billing account, credentials, service account, network, VM, cluster, database, bucket or deployment is configured or created by this package. Live connectivity is **not verified**. Provisioning remains disabled. Implement real adapters only with documented APIs, explicit authorization, scoped credentials, validation, idempotency and tests.
-
-## Quick start
-
-```python
-from backend.cloud.global_ecosystem.global_cloud_ecosystem.google_cloud_ecosystem.manager import GoogleCloudEcosystemManager
-
-manager = GoogleCloudEcosystemManager()
-print(manager.status())
-print(manager.list_categories())
-print(manager.list_products(category="compute"))
-```

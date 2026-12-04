@@ -10,9 +10,9 @@ Provider-specific execution and processing boundaries: operation dispatch, runti
 
 ## Product package inventory
 
-This root contains **64 direct Google product Engine packages** discovered by the manager from the filesystem. Each package is expected to contain `README.md`, `catalog_scope.json`, `manager.py`, `manager.php` and `test_manager.py`. The product count is the number of repository folders, not Google's official product count.
+This root contains **64 direct Google product Engine packages** discovered by the manager from the filesystem. Every package now has `README.md`, `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py` and a directly runnable `test.py`. `structure_audit.py` checks this contract across all 64 packages.
 
-The official product source and per-product evidence status must be checked in each `catalog_scope.json`. Do not treat an old shared Google directory URL as proof for every product. Technical engine mapping remains unverified until product-specific Google technical documentation supports it.
+The official product source and per-product evidence status are recorded in each `catalog_scope.json`. Product listing is not technical evidence for engine internals. Technical engine mapping remains unverified until product-specific Google technical documentation supports it. The count 64 is a repository folder count, not Google's official product count.
 
 ## Layer boundaries
 
