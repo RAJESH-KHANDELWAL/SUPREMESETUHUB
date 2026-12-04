@@ -7,7 +7,7 @@ $sources = json_decode(file_get_contents(__DIR__ . '/official_sources.json') ?: 
 if (!is_array($scope) || !is_array($inventory) || !is_array($sources)) {
     throw new RuntimeException('INVALID_GOOGLE_CLOUD_INDEX_METADATA');
 }
-$repoRoot = dirname(__DIR__, 3);
+$repoRoot = dirname(__DIR__, 4);
 $paths = [];
 foreach (($scope['layer_paths'] ?? []) as $name => $path) {
     $paths[$name] = ['path' => $path, 'exists' => is_dir($repoRoot . '/' . $path)];
