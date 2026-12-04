@@ -23,6 +23,7 @@ USER_AGENT = "SUPREMESETUHUB-GoogleOfficialInventory/1.0 (+https://github.com/RA
 API_DISCOVERY_URL = "https://discovery.googleapis.com/discovery/v1/apis"
 CLOUD_PRODUCTS_URL = "https://docs.cloud.google.com/docs/product-list"
 ABOUT_PRODUCTS_URL = "https://about.google/intl/i/products/"
+MAPS_APIS_URL = "https://developers.google.com/maps/apis-by-platform"
 
 
 def fetch_bytes(url: str, timeout: int = 45) -> bytes:
@@ -184,7 +185,7 @@ def normalize_html_catalogue(url: str, source_id: str, retrieved_at: str) -> dic
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", default="google_official_data/source_refresh")
-    parser.add_argument("--source", choices=["api-discovery", "cloud-docs", "about-products", "all"], default="all")
+    parser.add_argument("--source", choices=["api-discovery", "cloud-docs", "about-products", "maps-platform", "all"], default="all")
     args = parser.parse_args()
     output = Path(args.output_dir)
     output.mkdir(parents=True, exist_ok=True)
@@ -193,6 +194,7 @@ def main() -> int:
         "api-discovery": lambda: normalize_api_discovery({"items": fetch_api_discovery_all_pages()[0]}, retrieved),
         "cloud-docs": lambda: normalize_html_catalogue(CLOUD_PRODUCTS_URL, "google_cloud_documentation_catalog", retrieved),
         "about-products": lambda: normalize_html_catalogue(ABOUT_PRODUCTS_URL, "google_products_directory", retrieved),
+        "maps-platform": lambda: normalize_html_catalogue(MAPS_APIS_URL, "google_maps_apis", retrieved),
     }
     selected = tasks if args.source == "all" else {args.source: tasks[args.source]}
     failures = []
