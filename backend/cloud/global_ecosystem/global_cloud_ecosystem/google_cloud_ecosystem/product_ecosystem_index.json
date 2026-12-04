@@ -1,0 +1,1707 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google Cloud",
+  "layer": "CLOUD",
+  "source_of_record": "Existing official Google Cloud documentation product-list snapshot in catalog.json",
+  "source_url": "https://docs.cloud.google.com/docs/product-list",
+  "source_title": "Google Cloud products at a glance",
+  "source_page_last_updated": "2026-11-02",
+  "retrieval_date": "2026-12-04",
+  "category_count": 14,
+  "product_count": 188,
+  "commercial_catalog_headline": "150+ products",
+  "product_ecosystems": [
+    {
+      "product_name": "Access Approval",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Billing",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Hub",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Identity",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Marketplace",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Quotas",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Config Connector",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "gcloud CLI",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Identity Platform",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Infrastructure Manager",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Managed Microsoft AD",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Recommender",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Service Catalog",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Service Usage",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Agent Platform Vision",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud TPU",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Colab Enterprise",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Deep Learning Containers",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Deep Learning VM",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Dialogflow ES",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Document AI",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Enterprise Knowledge Graph",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Gemini Cloud Assist",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Gemini Enterprise Agent Platform",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Live Stream API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Speech-to-Text",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "TensorFlow Enterprise",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Text-to-Speech",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Transcoder API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Translation",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Video Intelligence API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Video Stitcher API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Vision API",
+      "category": "ai_and_ml",
+      "category_name": "AI and ML",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "API Gateway",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Apigee",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "App Design Center",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "App Hub",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Application Integration",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Artifact Analysis",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Artifact Registry",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Build",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Code",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Deploy",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Scheduler",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Shell",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Source Repositories",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Tasks",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Workstations",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Developer Connect",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Developer Device Platform",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Eventarc",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Integration Connectors",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Secure Source Manager",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Service Infrastructure",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Software supply chain security",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Workflows",
+      "category": "application_development",
+      "category_name": "App development",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "App Engine",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Blockchain Node Engine",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Buildpacks",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Run",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Google Kubernetes Engine",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "AI Hypercomputer",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Batch",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Capacity Planner",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cluster Director",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cluster Toolkit",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Compute Engine",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Container-Optimized OS",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Oracle on Google Cloud Compute",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Shielded VMs",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "VM Manager",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "VMware Engine",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Workload Manager",
+      "category": "compute",
+      "category_name": "Compute",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "BigQuery",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Blockchain Analytics",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Data Fusion",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cortex Framework",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Data Agent Kit",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Data Studio",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Dataflow",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Dataform",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Dataproc Metastore",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Datastream",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Knowledge Catalog",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Lakehouse",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Looker",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Managed Service for Apache Airflow",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Managed Service for Apache Kafka",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Managed Service for Apache Spark",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Manufacturing Data Engine",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Orchestration Pipelines",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Pub/Sub",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "AlloyDB",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "AlloyDB Omni",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Bigtable",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud SQL",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Database Migration Service",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Firestore in Datastore mode",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Firestore with MongoDB compatibility",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Memorystore for Redis Cluster",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Memorystore for Valkey",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Spanner",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Spanner Omni",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Location Finder",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Config Controller",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Config Sync",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "GKE Multi-Cloud",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Policy Controller",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Service Directory",
+      "category": "distributed_hybrid_multicloud",
+      "category_name": "Distributed, hybrid, and multicloud",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Anti Money Laundering AI (AML AI)",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Healthcare Data Engine",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Talent Solutions",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Telecom Network Automation",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Telecom Subscriber Insights API",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Vision API Product Search",
+      "category": "industry_solutions",
+      "category_name": "Industry solutions",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Dual Run",
+      "category": "migration",
+      "category_name": "Migration",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Mainframe Assessment Tool",
+      "category": "migration",
+      "category_name": "Migration",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Mainframe Connector",
+      "category": "migration",
+      "category_name": "Migration",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Migrate to Containers",
+      "category": "migration",
+      "category_name": "Migration",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Migrate to VMs",
+      "category": "migration",
+      "category_name": "Migration",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Migration Center",
+      "category": "migration",
+      "category_name": "Migration",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Armor",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud CDN",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud DNS",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Domains",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud IDS",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Interconnect",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Load Balancing",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud NAT",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud NGFW",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Router",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Service Mesh",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud VPN",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Data Transfer Essentials",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Media CDN",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Network Connectivity Center (NCC)",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Network Intelligence Center",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Network Security Integration",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Network Service Tiers",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Secure Access Connect",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Secure Web Proxy",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Service Extensions",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Virtual Private Cloud (VPC)",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "VPC Service Controls",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Error Reporting",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Google Cloud Observability",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Logging",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Monitoring",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Profiler",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Trace",
+      "category": "observability_and_monitoring",
+      "category_name": "Observability and monitoring",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Access Context Manager",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Access Transparency",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Advisory Notifications",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Assured OSS",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Assured Workloads",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Audit Manager",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Binary Authorization",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "CA Service",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Certificate Manager",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Chrome Enterprise Premium",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Asset Inventory",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud KMS",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Fraud Defense",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Google SecOps",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Identity and Access Management (IAM)",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Identity-Aware Proxy",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Model Armor",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Policy Intelligence",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Resource Manager",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Secret Manager",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Security Command Center",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Sensitive Data Protection",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Service Health",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Sovereign Controls by Partners",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Spectrum Access System",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Unified Maintenance",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Web Risk",
+      "category": "security",
+      "category_name": "Security",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Backup and DR Service",
+      "category": "storage",
+      "category_name": "Storage",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud FTP",
+      "category": "storage",
+      "category_name": "Storage",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Storage",
+      "category": "storage",
+      "category_name": "Storage",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Filestore",
+      "category": "storage",
+      "category_name": "Storage",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "NetApp Volumes",
+      "category": "storage",
+      "category_name": "Storage",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "App Optimize API",
+      "category": "cross_product_tools",
+      "category_name": "Cross-product tools",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Blockchain RPC",
+      "category": "app_hosting",
+      "category_name": "App hosting",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Memorystore for Memcached",
+      "category": "databases",
+      "category_name": "Databases",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Cloud Number Registry",
+      "category": "networking",
+      "category_name": "Networking",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Modernization Hub",
+      "category": "migration",
+      "category_name": "Migration",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    },
+    {
+      "product_name": "Pub/Sub Lite",
+      "category": "data_analytics_and_pipelines",
+      "category_name": "Data analytics and pipelines",
+      "official_listing_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+      "official_documentation_source": "https://docs.cloud.google.com/docs/product-list",
+      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "live_connection_verified": false
+    }
+  ]
+}
