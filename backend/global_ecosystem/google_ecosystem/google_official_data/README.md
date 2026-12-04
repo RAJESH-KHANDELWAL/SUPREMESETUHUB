@@ -21,6 +21,13 @@ Canonical research catalogue for publicly documented Google products, services, 
 - `history/`: dated launches, changes, renames and retirements.
 - `research_and_audit/`: source and evidence register.
 
+
+## Catalogue reconciliation
+
+- `google_official_catalogue_master_index.json` reconciles four distinct official source families without adding their counts together: the Google Products Directory snapshot (109), the partial Cloud commercial extract (79 visible names; official headline 150+), the Cloud documentation quick reference (188 references across 14 categories), and the Google API Discovery directory (payload count pending).
+- These numbers use different counting units. They are not a combined Google product total.
+- `google_cloud_documentation_product_list.json` is a documentation reference inventory; individual entries must be classified as products, services, tools, APIs, or features before package creation.
+
 ## Evidence rules
 
 Prefer official Google/Alphabet documentation, policy pages, filings and developer references. Every material claim must include source URL, title, retrieval date, geography and evidence status. Separate verified facts, official marketing claims, third-party reporting, inference and unknowns. Do not claim access to private internal systems. Do not assume every product has a public API or belongs in every backend layer. Sexual topics are researched as policy, education, health-information, safety and compliance subjects; do not store explicit sexual media.
