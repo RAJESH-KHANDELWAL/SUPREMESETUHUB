@@ -27,8 +27,11 @@
       "status": "LIVE_DIRECTORY",
       "headline": "150+",
       "exact_count": null,
-      "count_semantics": "Google Cloud markets 150+ products; headline is not an exact itemized count.",
-      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_commercial_catalog.json"
+      "count_semantics": "Google advertises 150+ products; 79 visible named entries in the repository extract are partial and not an exact total.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_commercial_catalog.json",
+      "snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_commercial_catalog.json",
+      "partial_visible_named_entries": 79,
+      "snapshot_status": "PARTIAL_SOURCE_PAGE_EXTRACT"
     },
     {
       "id": "google_cloud_product_reference",
@@ -62,9 +65,10 @@
       "id": "google_api_discovery",
       "url": "https://discovery.googleapis.com/discovery/v1/apis",
       "type": "official_api_version_directory",
-      "status": "DYNAMIC_ENDPOINT",
-      "count_semantics": "API/version records; one API may have multiple versions.",
-      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json"
+      "status": "DYNAMIC_ENDPOINT_PAYLOAD_NOT_ARCHIVED",
+      "count_semantics": "Official API/version directory; payload is not yet archived. One API can have multiple versions.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json",
+      "snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json"
     },
     {
       "id": "android_developers",
