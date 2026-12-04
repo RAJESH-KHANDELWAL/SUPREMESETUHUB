@@ -69,9 +69,9 @@
       "official_name": "AdSense for Search (AFS) Custom Search Ads (CSA)",
       "entity_type": "android_sdk",
       "source_category": "Google Play services SDK dependencies",
-      "maven_coordinate": "com.google.android.gms:play-services-afs-native:19.1.1",
+      "maven_coordinate": "com.google.android.gms:play-services-afs-native:19.1.0",
       "artifact_id": "play-services-afs-native",
-      "listed_version": "19.1.1",
+      "listed_version": "19.1.0",
       "official_detail_url": "https://developers.google.com/android/guides/setup",
       "source_id": "google_play_services_android_dependencies",
       "ownership_attribution": "Google Play services Android dependency listed in official Google for Developers documentation; individual SDK purpose and lifecycle require verification.",
@@ -91,8 +91,9 @@
       "source_id": "google_play_services_android_dependencies",
       "ownership_attribution": "Google Play services Android dependency listed in official Google for Developers documentation; individual SDK purpose and lifecycle require verification.",
       "verification_status": "OFFICIAL_DOCUMENTATION_DEPENDENCY_ENTRY",
-      "lifecycle_status": "NOT_INFERRED",
-      "layer_mapping_status": "NOT_INFERRED"
+      "lifecycle_status": "SOURCE_MARKED_DEPRECATED",
+      "layer_mapping_status": "NOT_INFERRED",
+      "source_lifecycle_note": "The official setup page labels this dependency deprecated."
     },
     {
       "canonical_candidate_id": "google-play-services:play-services-appindex",
@@ -369,9 +370,9 @@
       "official_name": "Google Fit API for Android and Recording API on mobile",
       "entity_type": "android_sdk",
       "source_category": "Google Play services SDK dependencies",
-      "maven_coordinate": "com.google.android.gms:play-services-fitness:21.4.0",
+      "maven_coordinate": "com.google.android.gms:play-services-fitness:21.3.0",
       "artifact_id": "play-services-fitness",
-      "listed_version": "21.4.0",
+      "listed_version": "21.3.0",
       "official_detail_url": "https://developers.google.com/android/guides/setup",
       "source_id": "google_play_services_android_dependencies",
       "ownership_attribution": "Google Play services Android dependency listed in official Google for Developers documentation; individual SDK purpose and lifecycle require verification.",
@@ -436,8 +437,9 @@
       "source_id": "google_play_services_android_dependencies",
       "ownership_attribution": "Google Play services Android dependency listed in official Google for Developers documentation; individual SDK purpose and lifecycle require verification.",
       "verification_status": "OFFICIAL_DOCUMENTATION_DEPENDENCY_ENTRY",
-      "lifecycle_status": "NOT_INFERRED",
-      "layer_mapping_status": "NOT_INFERRED"
+      "lifecycle_status": "SOURCE_MARKED_DEPRECATED",
+      "layer_mapping_status": "NOT_INFERRED",
+      "source_lifecycle_note": "The official setup page labels this dependency deprecated."
     },
     {
       "canonical_candidate_id": "google-play-services:play-services-home",
@@ -466,8 +468,9 @@
       "source_id": "google_play_services_android_dependencies",
       "ownership_attribution": "Google Play services Android dependency listed in official Google for Developers documentation; individual SDK purpose and lifecycle require verification.",
       "verification_status": "OFFICIAL_DOCUMENTATION_DEPENDENCY_ENTRY",
-      "lifecycle_status": "NOT_INFERRED",
-      "layer_mapping_status": "NOT_INFERRED"
+      "lifecycle_status": "SOURCE_MARKED_DEPRECATED",
+      "layer_mapping_status": "NOT_INFERRED",
+      "source_lifecycle_note": "The official setup page labels this dependency deprecated."
     },
     {
       "canonical_candidate_id": "google-play-services:play-services-location",
