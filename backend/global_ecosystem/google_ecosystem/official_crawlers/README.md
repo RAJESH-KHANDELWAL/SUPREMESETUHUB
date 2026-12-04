@@ -8,9 +8,12 @@ Run from repository root:
 
 ```bash
 python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source all
+
+# Refresh only the Google Maps Platform API/SDK directory
+python backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py --source maps-platform
 ```
 
-The crawler writes dated-at-run snapshots to `google_official_data/source_refresh/` (API Discovery JSON, Cloud docs links and About Google product links). It uses only Python standard library modules. It does not claim that all extracted links are products, does not infer ownership/lifecycle, and does not generate offering folders.
+The crawler writes dated-at-run snapshots to `google_official_data/source_refresh/` (API Discovery JSON, Cloud docs links, About Google product links and Google Maps Platform API/SDK directory links). It uses only Python standard library modules. It does not claim that all extracted links are products, does not infer ownership/lifecycle, and does not generate offering folders.
 
 ## Audit snapshots and existing package layout
 
