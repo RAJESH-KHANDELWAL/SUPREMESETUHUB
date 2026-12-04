@@ -1,10 +1,19 @@
 # GOOGLE ECOSYSTEM
 
+**Canonical provider-first hierarchy:** Google → Google Official Offerings → CORE → API → ENGINE → STORAGE → DATABASE → SERVER → GOOGLE ECOSYSTEM.
+
+- Six-layer architecture: [`GOOGLE_PROVIDER_ARCHITECTURE.md`](GOOGLE_PROVIDER_ARCHITECTURE.md)
+- Machine-readable provider/layer manifest: [`provider_manifest.json`](provider_manifest.json)
+- Provider manager: `manager.py` / `manager.php`
+- Offline contract test: `test.py`
+
 Canonical global hierarchy: `backend/global_ecosystem/google_ecosystem/`
 
-Each Google product is represented by an independent `google_*_ecosystem/` namespace. The directory names are derived from the existing 129-entry Google product catalog in `backend/global_ecosystem/google_ecosystem/runtime/service.py`.
+Each Google product is represented by an independent `google_*_ecosystem/` namespace. The directory names are derived from the existing 129-entry local application inventory snapshot in `backend/global_ecosystem/google_ecosystem/runtime/service.py`.
 
 ## Architecture boundaries
+
+The 129-entry local runtime inventory is not exhaustive and is not Google's total product count. Reconcile each offering against the official source catalogues listed in the architecture document.
 
 - This directory owns global product ecosystem namespaces and the product index.
 - Google CORE remains under `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`.
