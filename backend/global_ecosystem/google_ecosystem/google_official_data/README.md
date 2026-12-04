@@ -1,32 +1,28 @@
-# Google Official Data — Four Source Catalogues
+# Google Official Data — Global Master Research Catalogue
 
-This package stores four separate Google-owned public catalogue sources. It does **not** publish a combined Google-wide total because the sources overlap and describe different entity types.
+Canonical research catalogue for publicly documented Google products, services, platforms, policies, business operations and technical documentation.
 
-| File | Official source | Snapshot state |
-|---|---|---|
-| `google_products_directory.json` | https://about.google/products/ | 109 exact-name deduplicated displayed names across overlapping filters |
-| `google_cloud_commercial_catalog.json` | https://cloud.google.com/products | Google advertises 150+ products; 79 visible named entries captured here are partial, not exhaustive |
-| `google_cloud_documentation_product_list.json` | https://docs.cloud.google.com/docs/product-list | 188 documentation reference entries across 14 categories in the checked-in snapshot |
-| `google_api_discovery_directory.json` | https://discovery.googleapis.com/discovery/v1/apis | Official dynamic API/version directory registered; payload not captured |
+## Verified baseline (snapshot 2026-12-04)
 
-## Counting rules
+- Google Products Directory: **109 unique exact-display-name entries**, deduplicated across three overlapping filters (all, business, developers). There are now **109 matching product research folders** under `products/`. This is a snapshot count, not Google's complete lifetime inventory.
+- Google Cloud commercial catalogue: **79 visible names in the checked-in partial extract**; Google's official page headline states 150+. The extract is not exhaustive.
+- Google Cloud documentation product list: **188 documentation references across 14 categories**; these are not necessarily 188 distinct commercial products.
+- Google API Discovery: official endpoint and refresh workflow recorded; no archived payload count is claimed yet.
+- These catalogues overlap and have different scopes. **Never sum their counts into one Google total.**
 
-- Never add these four counts together.
-- The Google Products filters overlap; 109 is exact displayed-name deduplication within that snapshot only.
-- Google Cloud's 150+ is a rounded official headline, not an exact itemized count.
-- The 188 Cloud documentation entries are quick-reference entries, not necessarily unique billable products.
-- API Discovery entries represent API versions; one API may have multiple versions.
-- Empty API Discovery `items` means its endpoint payload has not yet been archived; it is not a zero-API claim.
-- Retain source URL, retrieval date, source scope, completeness and entity type with every snapshot.
+## Structure
 
-These are official-source catalogues. The seven CORE/API/ENGINE/DATABASE/STORAGE/SERVER/CLOUD layers are repository-defined technical views, not Google's published internal architecture.
+- `products/`: 109 separate folders, one per exact deduplicated display name. Each currently has a research checklist; detailed product-specific profiles remain pending verification.
+- `company/`: Alphabet and Google corporate structure and reporting.
+- `global_operations/`: countries, regions, languages, infrastructure and availability.
+- `india/`: India-specific services, payments, languages, availability and compliance.
+- `technical_architecture/`: public architecture evidence mapped cautiously to the repository's seven layers.
+- `policies/`: platform policies, including sexual content, nudity, pornography, intimacy, AI-generated content and child safety.
+- `history/`: dated launches, changes, renames and retirements.
+- `research_and_audit/`: source and evidence register.
 
-## Refreshing the API Discovery list
+## Evidence rules
 
-Run from the repository root:
+Prefer official Google/Alphabet documentation, policy pages, filings and developer references. Every material claim must include source URL, title, retrieval date, geography and evidence status. Separate verified facts, official marketing claims, third-party reporting, inference and unknowns. Do not claim access to private internal systems. Do not assume every product has a public API or belongs in every backend layer. Sexual topics are researched as policy, education, health-information, safety and compliance subjects; do not store explicit sexual media.
 
-```bash
-python -m backend.global_ecosystem.google_ecosystem.google_official_data.refresh_google_api_discovery
-```
-
-This explicit command retrieves the official API Discovery endpoint with `preferred=false`, validates each API ID/name/version, and archives the response and retrieval timestamp in `google_api_discovery_directory.json`. Importing the script does not make a network request.
+Directory source: https://about.google/products/ . Snapshot: `google_products_directory.json`.
