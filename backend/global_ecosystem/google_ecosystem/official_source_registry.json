@@ -193,10 +193,14 @@
         "sdk",
         "service"
       ],
-      "count_semantics": "Maps, Routes, Places, Navigation, geospatial and platform SDKs.",
-      "sync_enabled": false,
-      "retrieval_status": "REGISTERED_NOT_YET_SNAPSHOTTED",
-      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links."
+      "count_semantics": "29 source-listed API, SDK and platform-interface entries; not a product or Google-wide total.",
+      "sync_enabled": true,
+      "retrieval_status": "SNAPSHOT_CAPTURED_MANUAL_REQUIRES_AUTOMATED_REFRESH",
+      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links.",
+      "snapshot_path": "google_official_data/google_maps_platform_api_sdk_catalog_2026_12_04.json",
+      "last_snapshot_date": "2026-12-04",
+      "snapshot_entry_count": 29,
+      "snapshot_category_count": 5
     },
     {
       "id": "google_maps_faq",
