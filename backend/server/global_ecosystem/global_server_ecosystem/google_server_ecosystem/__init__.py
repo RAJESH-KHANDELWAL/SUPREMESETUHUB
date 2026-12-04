@@ -1,5 +1,14 @@
-"""Google Cloud provider package in GLOBAL SERVER ECOSYSTEM."""
-from ..google_server import GoogleServerEcosystem
+"""Google Cloud provider adapter and SERVER ecosystem inventory interface."""
+from ..provider_base import ServerProviderAdapter
+
+
+class GoogleServerEcosystem(ServerProviderAdapter):
+    """Offline Google provider adapter; remote execution requires injection."""
+
+    provider_id = "google"
+    display_name = "Google Cloud"
+    capabilities = ("cloud-server-management", "server-lifecycle")
+
 
 PROVIDER_ID = "google"
 DISPLAY_NAME = "Google Cloud"
