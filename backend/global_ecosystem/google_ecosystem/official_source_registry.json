@@ -7,21 +7,24 @@
       "url": "https://about.google/products/",
       "type": "official_products_directory",
       "sync_enabled": true,
-      "count_semantics": "Displayed products and services; filters overlap; not a Google-wide total."
+      "count_semantics": "Displayed products and services; filters overlap; not a Google-wide total.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_directory.json"
     },
     {
       "id": "google_cloud_products",
       "url": "https://cloud.google.com/products",
       "type": "official_cloud_commercial_catalog",
       "sync_enabled": true,
-      "count_semantics": "Google Cloud markets 150+ products; headline is not an exact itemized count."
+      "count_semantics": "Google Cloud markets 150+ products; headline is not an exact itemized count.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_commercial_catalog.json"
     },
     {
       "id": "google_cloud_product_reference",
       "url": "https://docs.cloud.google.com/docs/product-list",
       "type": "official_cloud_documentation_reference",
       "sync_enabled": true,
-      "count_semantics": "Documented quick-reference entries; distinct from commercial catalog."
+      "count_semantics": "Documented quick-reference entries; distinct from commercial catalog.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_documentation_product_list.json"
     },
     {
       "id": "google_developer_products",
@@ -42,7 +45,8 @@
       "url": "https://discovery.googleapis.com/discovery/v1/apis",
       "type": "official_api_discovery_directory",
       "sync_enabled": true,
-      "count_semantics": "API/version records; one API can have multiple versions."
+      "count_semantics": "API/version records; one API can have multiple versions.",
+      "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json"
     },
     {
       "id": "android_developers",
@@ -94,5 +98,7 @@
     "Do not treat a repository ecosystem folder as evidence of an official Google product or API.",
     "Do not classify third-party links as Google products solely because they appear on a developer page.",
     "Preserve source-specific records and deduplicate only after entity identity review."
-  ]
+  ],
+  "catalogue_package": "backend/global_ecosystem/google_ecosystem/google_official_data/",
+  "catalogue_policy": "Four source-specific catalogues are stored independently; never add their counts into one total."
 }
