@@ -54,6 +54,19 @@ Google-owned primary sources are registered in `official_source_registry.json`. 
 
 The current Google About snapshot and Google Cloud reference snapshot are historical repository snapshots and require refresh before being treated as current. See `GOOGLE_ECOSYSTEM_MASTER_BLUEPRINT.md` and `GOOGLE_ECOSYSTEM_AUDIT_PLAN.md`.
 
+## Four shared official catalogue files
+
+The shared source snapshots are stored once at `google_official_data/` so that all seven layers reference the same evidence rather than maintaining divergent copies.
+
+| File | Official source | Current evidence state |
+|---|---|---|
+| `google_products_directory.json` | https://about.google/products/ | 109 exact-name deduplicated displayed names across overlapping directory filters |
+| `google_cloud_commercial_catalog.json` | https://cloud.google.com/products | Official 150+ headline; 79 visible named entries captured as a partial extract, not an exhaustive list |
+| `google_cloud_documentation_product_list.json` | https://docs.cloud.google.com/docs/product-list | 188 documentation reference entries across 14 categories in the checked-in snapshot |
+| `google_api_discovery_directory.json` | https://discovery.googleapis.com/discovery/v1/apis | Dynamic official API/version endpoint and schema registered; response payload not yet archived |
+
+The four catalogues have different scopes and may overlap. They must not be summed. An empty API Discovery `items` array means the endpoint response has not been captured; it does not mean Google has zero APIs. Each canonical backend layer has a `google_official_data/catalogue_source_map.json` file pointing to these shared sources.
+
 ## Explicit source refresh
 
 From repository root:
