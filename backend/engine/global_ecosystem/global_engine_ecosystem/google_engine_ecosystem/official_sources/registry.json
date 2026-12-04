@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "repository_layer": "ENGINE",
+  "taxonomy_owner": "SUPREMESETUHUB",
+  "google_published_layer_taxonomy": false,
+  "sources": [
+    {"id":"google_cloud_products","title":"Google Cloud products and services","url":"https://cloud.google.com/products","source_type":"official_product_directory","supports":"Product existence and public categorization"},
+    {"id":"google_cloud_product_reference","title":"Google Cloud products at a glance","url":"https://docs.cloud.google.com/docs/product-list","source_type":"official_documentation_reference","supports":"Documented product and capability names"},
+    {"id":"google_compute_overview","title":"Google compute overview","url":"https://docs.cloud.google.com/docs/compute-area/overview","source_type":"official_architecture_documentation","supports":"Documented compute service categories and abstraction boundaries"},
+    {"id":"compute_engine_docs","title":"Compute Engine documentation","url":"https://docs.cloud.google.com/compute/docs","source_type":"official_product_documentation","supports":"Compute Engine VM, instance lifecycle, CLI and API documentation"}
+  ],
+  "mapping_policy": "Map only documented execution, processing, compute, job, or runtime capabilities. Product presence alone does not establish an ENGINE implementation.",
+  "live_connectivity_verified": false
+}
