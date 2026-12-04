@@ -143,3 +143,34 @@ Each Google product is represented by an independent `google_*_ecosystem/` names
 - `google_store_ecosystem/`
 - `google_pixel_ecosystem/`
 - `google_nest_ecosystem/`
+
+
+## Official inventory and count policy
+
+The provider-level read-only inventory is exposed by `official_inventory.py` and
+`manager.py` (with a PHP status counterpart in `manager.php`). It references
+Google-owned public catalogs:
+
+- Google products: https://about.google/products/
+- Google Cloud products: https://cloud.google.com/products
+- Google Cloud quick reference: https://docs.cloud.google.com/docs/product-list
+- Google developer products: https://developers.google.com/products
+- Google Workspace developer products: https://developers.google.com/workspace/products
+- Google API Discovery directory: https://discovery.googleapis.com/discovery/v1/apis
+
+### Counting rules
+
+- Do not claim a single Google-wide total: the official directories overlap.
+- The existing 76-name consumer directory and 138-entry Cloud quick-reference
+  are checked-in snapshots, not live counts. Their source snapshots require refresh.
+- Google Cloud currently advertises 150+ products; that is a headline, not an exact
+  itemized total.
+- API Discovery entries are API/version records, not product counts.
+- A namespace folder is not proof of a current Google offering, a public API,
+  or a working integration.
+- Keep source URL, retrieval date, displayed name, category, status, and entity
+  identity with each future imported record. Deduplicate only after matching
+  entities across catalogs.
+
+The inventory manager is metadata-only. It does not make network calls, use
+credentials, or imply live connectivity.
