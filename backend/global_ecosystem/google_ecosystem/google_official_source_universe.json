@@ -493,6 +493,31 @@
         "policy"
       ],
       "Terms and service relationship; not a product directory."
+    ],
+    [
+      "google_developer_products",
+      "Google for Developers products",
+      "https://developers.google.com/products",
+      "developer_directory",
+      [
+        "platform",
+        "developer_tool",
+        "program",
+        "partner_initiative"
+      ],
+      "Build platforms, developer programs, community programs and partner initiatives; classify ownership separately."
+    ],
+    [
+      "google_developer_develop_directory",
+      "Google for Developers Develop directory",
+      "https://developers.google.com/products/develop/",
+      "developer_platform_framework_directory",
+      [
+        "platform",
+        "framework",
+        "service_integration"
+      ],
+      "Curated developer-facing platform/framework directory; overlaps other catalogues."
     ]
   ],
   "entity_type_counts": "NOT_YET_COMPUTED",
@@ -529,6 +554,29 @@
         "extension_frameworks": 2,
         "api_or_sdk_entries": 49
       }
+    },
+    {
+      "source_id": "google_developer_products",
+      "path": "google_official_data/google_developer_products_2026_12_04.json",
+      "entry_count": 13,
+      "unique_exact_names": 13,
+      "category_count": 2,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "entity_type_breakdown": {
+        "build_platforms_and_products": 7,
+        "engage_programs_and_communities": 5,
+        "partner_initiatives": 1
+      }
+    },
+    {
+      "source_id": "google_developer_develop_directory",
+      "path": "google_official_data/google_developer_develop_directory_2026_12_04.json",
+      "entry_count": 10,
+      "unique_exact_names": 10,
+      "category_count": 4,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH"
     }
   ]
 }
