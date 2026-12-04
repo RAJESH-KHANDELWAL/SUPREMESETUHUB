@@ -734,6 +734,22 @@
       "last_snapshot_date": "2026-12-04",
       "snapshot_entry_count": 71,
       "snapshot_category_count": 2
+    },
+    {
+      "id": "google_play_services_package_index",
+      "url": "https://developers.google.com/android/reference/packages",
+      "type": "official_android_reference_package_index",
+      "sync_enabled": true,
+      "count_semantics": "Distinct Java package namespace strings; nested namespaces overlap and are not independent products or SDK dependency counts.",
+      "title": "Google Play services Package Index",
+      "entity_types": [
+        "java_package_namespace",
+        "api_namespace"
+      ],
+      "retrieval_status": "CRAWLER_ADDED_SNAPSHOT_PENDING",
+      "note": "Package/class reference only. Keep separate from Google Play services Android SDK dependency catalogue.",
+      "snapshot_path": "google_official_data/google_play_services_package_index_2026_12_04.json",
+      "last_snapshot_date": "2026-12-04"
     }
   ],
   "counting_rules": [
