@@ -117,21 +117,20 @@
     },
     {
       "id": "google_products_directory",
-      "title": "Google products directory snapshot",
-      "url": "https://about.google/intl/i/products/",
+      "title": "Google products and services",
+      "url": "https://about.google/products/",
       "type": "official_product_directory",
       "entity_types": [
         "product",
         "service",
-        "platform",
         "application",
+        "platform",
         "device_hardware"
       ],
-      "count_semantics": "Captured live directory list: 113 link occurrences, 109 unique exact display names; not total Google universe.",
+      "count_semantics": "Google-wide consumer/business/developer product directory; filter views overlap.",
       "sync_enabled": false,
-      "retrieval_status": "SNAPSHOT_CAPTURED_MANUAL_NEEDS_FULL_AUTOMATED_REFRESH",
-      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links.",
-      "repository_snapshot_path": "google_official_data/google_products_directory_snapshot_2026_12_04.json"
+      "retrieval_status": "REGISTERED_NOT_YET_SNAPSHOTTED",
+      "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links."
     },
     {
       "id": "google_cloud_commercial_catalog",
@@ -372,14 +371,14 @@
     },
     {
       "id": "google_terms_service_list",
-      "title": "Google service-specific terms list",
-      "url": "https://policies.google.com/terms/service-specific?hl=en-IN",
-      "type": "official_service_policy_directory",
+      "title": "Google service-specific terms",
+      "url": "https://policies.google.com/terms/service-specific",
+      "type": "service_policy_directory",
       "entity_types": [
         "service",
         "policy"
       ],
-      "count_semantics": "Services governed by general Google Terms; excludes some services with separate terms and most fee-based enterprise/API products.",
+      "count_semantics": "Services governed by general Google terms; not all enterprise/API services.",
       "sync_enabled": false,
       "retrieval_status": "REGISTERED_NOT_YET_SNAPSHOTTED",
       "note": "Requires source-specific parser and dated snapshot; do not infer a complete inventory from page links."
@@ -686,8 +685,7 @@
     "Do not treat API/version records, features, SKUs, plans, help articles, research papers or marketplace listings as products.",
     "Do not treat a repository folder as proof of official Google identity.",
     "Keep historical/deprecated offerings with explicit lifecycle states.",
-    "Third-party marketplace offerings remain third-party-owned.",
-    "The About Google products page captured on 2026-12-04 contains 113 link occurrences and 109 unique exact display names; this is a page snapshot only, not a complete Google-wide inventory."
+    "Third-party marketplace offerings remain third-party-owned."
   ],
   "catalogue_package": "backend/global_ecosystem/google_ecosystem/google_official_data/",
   "catalogue_policy": "Four source-specific catalogues are stored independently; never add their counts into one total.",

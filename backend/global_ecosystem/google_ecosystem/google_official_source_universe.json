@@ -18,7 +18,7 @@
         "platform",
         "device_hardware"
       ],
-      "Google-wide consumer/business/developer product directory; filter views overlap. Captured 113 link occurrences and 109 unique exact display names on 2026-12-04; snapshot file records these, not a global total."
+      "Google-wide consumer/business/developer product directory; filter views overlap."
     ],
     [
       "google_cloud_commercial_catalog",
@@ -493,17 +493,6 @@
         "policy"
       ],
       "Terms and service relationship; not a product directory."
-    ],
-    [
-      "google_terms_service_list",
-      "Google services and service-specific terms",
-      "https://policies.google.com/terms/service-specific?hl=en-IN",
-      "official_service_policy_directory",
-      [
-        "service",
-        "policy"
-      ],
-      "Only services governed by general Google Terms; not all enterprise/API products."
     ]
   ],
   "entity_type_counts": "NOT_YET_COMPUTED",
@@ -514,13 +503,5 @@
     "Third-party Marketplace records are in scope but remain separately attributed.",
     "Features, models, API versions, SKUs, plans, help articles and research papers use separate entity types.",
     "No layer folder generation until the canonical entity record has source evidence and a supported layer mapping."
-  ],
-  "product_directory_snapshot": {
-    "path": "google_official_data/google_products_directory_snapshot_2026_12_04.json",
-    "link_occurrences": 113,
-    "unique_exact_display_names": 109,
-    "duplicate_occurrences": 4,
-    "capture_date": "2026-12-04",
-    "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH"
-  }
+  ]
 }
