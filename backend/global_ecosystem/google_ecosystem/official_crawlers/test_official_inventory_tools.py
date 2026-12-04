@@ -5,7 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 from google_official_source_crawler import (
     CatalogueHTMLParser, fetch_api_discovery_all_pages,
-    normalize_api_discovery, stable_id,
+    normalize_api_discovery, normalize_android_package_index, stable_id,
 )
 from google_official_inventory_audit import inspect_snapshot, inspect_layer, REQUIRED
 
@@ -22,6 +22,12 @@ class CrawlerTests(unittest.TestCase):
         result = normalize_api_discovery(source, "2026-12-04T00:00:00+00:00")
         self.assertEqual(result["normalized_api_version_records"], 2)
         self.assertEqual({x["entity_type"] for x in result["records"]}, {"api_version"})
+
+    def test_android_package_index_namespaces_are_not_products(self):
+        html = "<code>com.google.android.gms.auth</code><code>com.google.android.gms.maps.model</code><code>com.google.mlkit.vision</code>"
+        result = normalize_android_package_index(html, "2026-12-04T00:00:00+00:00")
+        self.assertEqual(result["record_count"], 3)
+        self.assertEqual({r["entity_type"] for r in result["records"]}, {"java_package_namespace"})
 
     def test_snapshot_duplicate_count(self):
         with tempfile.TemporaryDirectory() as temp:
