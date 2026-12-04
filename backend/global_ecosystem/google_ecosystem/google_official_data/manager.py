@@ -31,7 +31,7 @@ def status():
             "google_cloud_commercial_visible_partial_entries": len(cloud.get("items", [])),
             "google_cloud_official_headline": cloud.get("official_headline"),
             "google_cloud_documentation_entries": docs.get("product_count"),
-            "google_api_discovery_entries": api.get("count"),
+            "google_api_discovery_entries": api.get("api_version_entry_count", api.get("count")),
         },
         "snapshot_status": {key: value.get("snapshot_status") for key, value in catalogs.items()},
         "single_google_wide_total": None,
