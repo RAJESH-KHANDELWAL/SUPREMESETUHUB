@@ -79,6 +79,27 @@ class CatalogueHTMLParser(HTMLParser):
             self.anchor = None
 
 
+def fetch_api_discovery_all_pages() -> tuple[list[dict[str, Any]], list[str]]:
+    """Fetch every page exposed by the Discovery Directory API."""
+    items: list[dict[str, Any]] = []
+    page_tokens: list[str] = []
+    token: str | None = None
+    while True:
+        url = API_DISCOVERY_URL
+        if token:
+            from urllib.parse import urlencode
+            url = f"{API_DISCOVERY_URL}?{urlencode({'pageToken': token})}"
+        page = fetch_json(url)
+        items.extend(page.get("items", []))
+        token = page.get("nextPageToken")
+        if not token:
+            break
+        if token in page_tokens:
+            raise RuntimeError("API Discovery pagination repeated a page token")
+        page_tokens.append(token)
+    return items, page_tokens
+
+
 def normalize_api_discovery(data: dict[str, Any], retrieved_at: str) -> dict[str, Any]:
     items = data.get("items", [])
     records = []
@@ -109,6 +130,7 @@ def normalize_api_discovery(data: dict[str, Any], retrieved_at: str) -> dict[str
         "source_total_items": len(items),
         "normalized_api_version_records": len(records),
         "next_page_token": data.get("nextPageToken"),
+        "pagination_note": "This normalization accepts one complete aggregated page set; fetch_api_discovery_all_pages() retrieves all pages.",
         "records": records,
         "count_semantics": "API version records, not product/service count. One API can expose multiple versions.",
     }
@@ -160,7 +182,7 @@ def main() -> int:
     output.mkdir(parents=True, exist_ok=True)
     retrieved = datetime.now(timezone.utc).isoformat()
     tasks = {
-        "api-discovery": lambda: normalize_api_discovery(fetch_json(API_DISCOVERY_URL), retrieved),
+        "api-discovery": lambda: normalize_api_discovery({"items": fetch_api_discovery_all_pages()[0]}, retrieved),
         "cloud-docs": lambda: normalize_html_catalogue(CLOUD_PRODUCTS_URL, "google_cloud_documentation_catalog", retrieved),
         "about-products": lambda: normalize_html_catalogue(ABOUT_PRODUCTS_URL, "google_products_directory", retrieved),
     }
