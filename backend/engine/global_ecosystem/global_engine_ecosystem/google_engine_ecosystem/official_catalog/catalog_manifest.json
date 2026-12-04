@@ -1,0 +1,14 @@
+{
+  "provider": "GOOGLE",
+  "layer": "ENGINE",
+  "package": "official_catalog",
+  "purpose": "Evidence-backed execution contracts, orchestration metadata, provider/product relationship validation and runtime boundaries.",
+  "official_sources": [
+    "https://cloud.google.com/architecture",
+    "https://docs.cloud.google.com/docs"
+  ],
+  "source_snapshot_only": true,
+  "live_fetch_performed": false,
+  "live_connection_verified": false,
+  "credential_storage": false
+}

@@ -1,0 +1,16 @@
+{
+  "provider": "GOOGLE",
+  "layer": "CORE",
+  "package": "official_catalog",
+  "purpose": "Canonical product/service identity, taxonomy, provenance, lifecycle and capability metadata.",
+  "official_sources": [
+    "https://about.google/products/",
+    "https://cloud.google.com/products",
+    "https://docs.cloud.google.com/docs/product-list",
+    "https://developers.google.com/products"
+  ],
+  "source_snapshot_only": true,
+  "live_fetch_performed": false,
+  "live_connection_verified": false,
+  "credential_storage": false
+}

@@ -1,0 +1,15 @@
+{
+  "provider": "GOOGLE",
+  "layer": "SERVER",
+  "package": "official_catalog",
+  "purpose": "Read-only server-facing catalogue facade, health metadata, deployment and service-operation boundaries.",
+  "official_sources": [
+    "https://cloud.google.com/compute",
+    "https://cloud.google.com/run/docs",
+    "https://cloud.google.com/kubernetes-engine/docs"
+  ],
+  "source_snapshot_only": true,
+  "live_fetch_performed": false,
+  "live_connection_verified": false,
+  "credential_storage": false
+}
