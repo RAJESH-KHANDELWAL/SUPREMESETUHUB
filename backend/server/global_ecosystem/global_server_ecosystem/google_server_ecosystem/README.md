@@ -23,3 +23,14 @@ Hosting/runtime infrastructure, deployment boundaries, network exposure, load ba
 ## Relationship to Google Cloud
 
 The dedicated provider catalogue is maintained under `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/`. This SERVER layer references only the hosting/deployment/operations view; it does not replace the full Google Cloud product catalogue.
+
+## Namespace validation contract
+
+Each direct `google_*_server_ecosystem` folder includes an offline `test.py` that checks its local `catalog_scope.json` evidence and explicit mapping status. These tests do not contact Google services or claim a live server deployment.
+
+Run the structural audit from this directory:
+
+```bash
+python structure_audit.py
+python -m unittest test_structure.py
+```
