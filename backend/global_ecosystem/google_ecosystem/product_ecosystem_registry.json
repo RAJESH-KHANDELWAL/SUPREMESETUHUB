@@ -26,6 +26,10 @@
     {
       "slug": "google_database_ecosystem",
       "name": "DATABASE"
+    },
+    {
+      "slug": "google_cloud_ecosystem",
+      "name": "CLOUD"
     }
   ],
   "implemented_product_scaffolds": [
@@ -50,7 +54,7 @@
       ]
     }
   ],
-  "rollout_status": "initial_product_scaffolds_and_shared_layers_created; remaining_existing_product_directories_require_source_audit",
+  "rollout_status": "seven_shared_technical_layer_indexes_present; product_by_product_official_evidence_audit_pending",
   "rules": [
     "Each product has its own ecosystem folder.",
     "Shared layers are separate Google architecture packages.",
