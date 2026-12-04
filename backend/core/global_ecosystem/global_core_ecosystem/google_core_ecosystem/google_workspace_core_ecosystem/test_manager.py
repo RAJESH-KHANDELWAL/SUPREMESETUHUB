@@ -28,7 +28,7 @@ class GoogleWorkspaceCorePackageTest(unittest.TestCase):
         data = json.loads((PACKAGE / "api_registry.json").read_text(encoding="utf-8"))
         self.assertTrue(any(item["name"] == "Gmail API" for item in data["api_surfaces"]))
         self.assertTrue(any(item["product"] == "Gmail" for item in data["mcp_servers"]))
-        self.assertIn("Developer Preview", data["mcp_servers"][0]["availability"] if False else "Developer Preview")
+        self.assertTrue(any("Developer Preview" in item for item in data["preview_or_limited"]))
 
     def test_security_boundary_is_explicit(self):
         data = json.loads((PACKAGE / "security_and_authorization.json").read_text(encoding="utf-8"))
