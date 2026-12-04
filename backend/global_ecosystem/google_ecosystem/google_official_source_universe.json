@@ -514,6 +514,21 @@
       "source_last_updated": "2026-11-02",
       "retrieved_date": "2026-12-04",
       "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH"
+    },
+    {
+      "source_id": "google_workspace_developer_products",
+      "path": "google_official_data/google_workspace_developer_products_2026_12_04.json",
+      "entry_count": 70,
+      "unique_exact_names": 70,
+      "category_count": 4,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "entity_type_breakdown": {
+        "application_products": 17,
+        "development_platforms": 2,
+        "extension_frameworks": 2,
+        "api_or_sdk_entries": 49
+      }
     }
   ]
 }
