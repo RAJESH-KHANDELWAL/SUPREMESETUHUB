@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "provider": {
+    "id": "google",
+    "name": "Google",
+    "canonical_root": "backend/global_ecosystem/google_ecosystem"
+  },
+  "offering_inventory": {
+    "local_runtime_source": "backend/global_ecosystem/google_ecosystem/runtime/service.py",
+    "local_runtime_snapshot_count": 129,
+    "snapshot_scope": "Application-owned compatibility inventory; not exhaustive and not a statement of Google's total current product count.",
+    "official_sources": [
+      {
+        "source_id": "google_products",
+        "name": "Google Products",
+        "url": "https://about.google/products/",
+        "purpose": "Google product and service discovery"
+      },
+      {
+        "source_id": "google_cloud_products",
+        "name": "Google Cloud Products",
+        "url": "https://cloud.google.com/products",
+        "purpose": "Google Cloud product catalogue and category taxonomy"
+      },
+      {
+        "source_id": "google_cloud_documentation_product_list",
+        "name": "Google Cloud Product Documentation List",
+        "url": "https://docs.cloud.google.com/docs/product-list",
+        "purpose": "Documented Google Cloud product/service index"
+      },
+      {
+        "source_id": "google_developer_products",
+        "name": "Google Developer Products",
+        "url": "https://developers.google.com/products",
+        "purpose": "Developer platforms, tools and products"
+      },
+      {
+        "source_id": "google_api_discovery_directory",
+        "name": "Google API Discovery Directory",
+        "url": "https://www.googleapis.com/discovery/v1/apis",
+        "purpose": "Published Google API discovery metadata"
+      },
+      {
+        "source_id": "google_workspace_developer_products",
+        "name": "Google Workspace Developer Products",
+        "url": "https://developers.google.com/workspace/products",
+        "purpose": "Workspace APIs and developer offerings"
+      }
+    ],
+    "verification_policy": "Retain source URL and retrieval date per record; do not infer API, entitlement, availability, lifecycle or region from a product name."
+  },
+  "layers": [
+    {
+      "order": 1,
+      "id": "core",
+      "name": "GOOGLE CORE ECOSYSTEM",
+      "path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem",
+      "owns": [
+        "provider_and_product_identity",
+        "canonical_product_ids",
+        "domain_taxonomy",
+        "capability_metadata",
+        "contracts",
+        "policy",
+        "lifecycle_metadata"
+      ]
+    },
+    {
+      "order": 2,
+      "id": "api",
+      "name": "GOOGLE API ECOSYSTEM",
+      "path": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem",
+      "owns": [
+        "official_api_discovery",
+        "api_contracts",
+        "authentication_boundaries",
+        "oauth_scopes_when_verified",
+        "sdk_and_client_adapters",
+        "transport",
+        "request_response_normalization",
+        "quotas_and_api_errors"
+      ]
+    },
+    {
+      "order": 3,
+      "id": "engine",
+      "name": "GOOGLE ENGINE ECOSYSTEM",
+      "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem",
+      "owns": [
+        "execution",
+        "compute",
+        "job_scheduling",
+        "processing",
+        "dispatch",
+        "query_execution",
+        "transaction_coordination",
+        "runtime_operations"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "storage",
+      "name": "GOOGLE STORAGE ECOSYSTEM",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem",
+      "owns": [
+        "objects",
+        "files",
+        "blocks",
+        "snapshots",
+        "backups",
+        "replication_targets",
+        "retention",
+        "storage_metadata"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "database",
+      "name": "GOOGLE DATABASE ECOSYSTEM",
+      "path": "backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem",
+      "owns": [
+        "data_models",
+        "schemas",
+        "repositories",
+        "queries",
+        "indexes",
+        "transactions",
+        "migrations",
+        "consistency",
+        "database_provider_metadata"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "server",
+      "name": "GOOGLE SERVER ECOSYSTEM",
+      "path": "backend/server/global_ecosystem/global_server_ecosystem/google_server_server_ecosystem",
+      "owns": [
+        "hosting_nodes",
+        "operating_system_and_runtime",
+        "deployment",
+        "networking",
+        "process_lifecycle",
+        "health",
+        "scaling",
+        "availability",
+        "server_operations"
+      ]
+    }
+  ],
+  "ecosystem": {
+    "name": "GOOGLE ECOSYSTEM",
+    "role": "Cross-layer product relationships, integrations, dependencies, lifecycle and operational governance.",
+    "composition_rule": "Use explicit contracts and stable provider/product identifiers; the six layers are independent ownership boundaries, not a mandatory linear request pipeline."
+  },
+  "global_availability": {
+    "rule": "Country, region, language, billing, account eligibility, edition, residency and feature restrictions must be source-backed; never infer India or global availability."
+  },
+  "security": {
+    "secrets_in_repository": false,
+    "live_connection_verified": false,
+    "least_privilege_required": true,
+    "consent_required_where_applicable": true
+  },
+  "status": "ARCHITECTURE_REGISTERED_NOT_LIVE_CONNECTED"
+}
