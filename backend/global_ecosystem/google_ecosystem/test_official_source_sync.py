@@ -20,3 +20,9 @@ def test_html_extraction_excludes_non_google_hosts():
     html = '<a href="https://cloud.google.com/products">Cloud</a><a href="https://example.org">External</a>'
     rows = _normalize_html("google_cloud_products", html)
     assert [row["name"] for row in rows] == ["Cloud"]
+
+def test_sync_is_opt_in_and_manager_exposes_explicit_entrypoint():
+    from backend.global_ecosystem.google_ecosystem.manager import get_manager
+    status = get_manager().status()
+    assert status["official_source_sync_available"] is True
+    assert status["live_google_api_discovery_fetched"] is False
