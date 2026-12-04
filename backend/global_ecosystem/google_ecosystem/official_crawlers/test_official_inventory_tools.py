@@ -58,6 +58,7 @@ class CrawlerTests(unittest.TestCase):
             <main><h2>Cloud products</h2>
             <a href="/compute">Compute Engine</a></main>
         """)
+        parser.close()
         self.assertEqual(parser.records, [{
             "name": "Compute Engine", "url": "/compute", "category": "Cloud products"
         }])
