@@ -531,6 +531,17 @@
         "gradle_plugin"
       ],
       "69 Android dependency entries and 2 Gradle plugin entries; source records are not a Google-wide product total."
+    ],
+    [
+      "google_play_services_package_index",
+      "Google Play services Package Index",
+      "https://developers.google.com/android/reference/packages",
+      "official_android_reference_package_index",
+      [
+        "java_package_namespace",
+        "api_namespace"
+      ],
+      "Package namespaces in Android reference; not products, SDK dependency count or independent API total."
     ]
   ],
   "entity_type_counts": "NOT_YET_COMPUTED",
