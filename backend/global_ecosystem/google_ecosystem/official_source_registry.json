@@ -710,6 +710,26 @@
       "snapshot_entry_count": 10,
       "snapshot_category_count": 4,
       "count_semantics": "10 curated platform/framework/service entries; source-specific count only."
+    },
+    {
+      "id": "google_play_services_android_dependencies",
+      "title": "Google Play services Android SDK dependencies and Gradle plugins",
+      "url": "https://developers.google.com/android/guides/setup",
+      "type": "official_android_sdk_dependency_directory",
+      "entity_types": [
+        "android_sdk",
+        "android_library",
+        "android_testing_library",
+        "gradle_plugin"
+      ],
+      "count_semantics": "69 Android dependency entries and 2 Gradle plugin entries from the official setup page. Coordinates are SDK/library/plugin records, not a Google-wide product total.",
+      "sync_enabled": false,
+      "retrieval_status": "SNAPSHOT_CAPTURED_MANUAL_REQUIRES_AUTOMATED_REFRESH",
+      "note": "Structured dated snapshot captured from the official Google for Developers dependency and Gradle plugin tables; automated source-specific refresh remains pending.",
+      "snapshot_path": "google_official_data/google_play_services_android_dependencies_2026_12_04.json",
+      "last_snapshot_date": "2026-12-04",
+      "snapshot_entry_count": 71,
+      "snapshot_category_count": 2
     }
   ],
   "counting_rules": [
