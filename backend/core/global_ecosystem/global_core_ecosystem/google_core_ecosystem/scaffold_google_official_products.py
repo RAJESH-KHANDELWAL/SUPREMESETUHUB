@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-REPO_ROOT = Path(__file__).resolve().parents[5]
+REPO_ROOT = Path(__file__).resolve().parents[4]
 SOURCE_INDEX = REPO_ROOT / "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json"
 OUTPUT_ROOT = Path(__file__).resolve().parent / "google_official_products"
 
