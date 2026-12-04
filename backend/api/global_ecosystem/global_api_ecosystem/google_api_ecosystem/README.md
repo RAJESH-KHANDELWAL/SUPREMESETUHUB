@@ -8,14 +8,20 @@
 
 This layer owns product-specific Google API discovery metadata, verified API contracts, authentication boundaries, SDK/client adapters, transport, request/response normalization, quotas and API-specific errors. It must not duplicate Core product identity or claim a live connection from catalog presence.
 
-## Four-layer architecture
+## Six-layer architecture
 
-1. **GOOGLE CORE ECOSYSTEM** — canonical product identity, taxonomy, capabilities, contracts and policy.
-2. **GOOGLE API ECOSYSTEM** — verified API contracts, authentication boundaries, SDK/client adapters and transport.
-3. **GOOGLE ENGINE ECOSYSTEM** — execution, processing and database-engine/runtime operations.
-4. **GOOGLE STORAGE ECOSYSTEM** — durable persistence, records, objects, files, snapshots, backups and storage metadata.
+1. **GOOGLE CORE ECOSYSTEM** — canonical provider/product identity, stable identifiers, domain taxonomy, capability declarations, contracts, policy and lifecycle metadata.
+2. **GOOGLE API ECOSYSTEM** — official API discovery, verified API contracts, authentication boundaries, SDK/client adapters, transport, request/response normalization, quotas and API-specific errors.
+3. **GOOGLE ENGINE ECOSYSTEM** — execution, compute, job scheduling, processing, dispatch, query execution and runtime coordination.
+4. **GOOGLE STORAGE ECOSYSTEM** — durable objects, files, blocks, snapshots, backups, replication targets, retention and storage metadata.
+5. **GOOGLE DATABASE ECOSYSTEM** — data models, schemas, repositories, queries, indexes, transactions, migrations and consistency.
+6. **GOOGLE SERVER ECOSYSTEM** — hosting infrastructure, nodes, operating systems/runtimes, deployment, networking, process lifecycle, health, scaling and availability.
 
-The layers share stable product identifiers but retain separate responsibilities. API presence does not imply that an API is enabled, authorized or reachable; likewise, Engine and Storage catalog entries do not imply live execution or persistence.
+These are six independent ownership boundaries and a navigation order, not a mandatory linear request pipeline. They share stable Google product identifiers and interact only through explicit contracts. A product may use only the layers relevant to its documented capabilities. Catalog presence does not prove API enablement, authorization, execution, persistence, provisioning or live connectivity.
+
+**Canonical cross-layer architecture:** `backend/global_ecosystem/google_ecosystem/GOOGLE_PROVIDER_ARCHITECTURE.md`  
+**Provider manifest:** `backend/global_ecosystem/google_ecosystem/provider_manifest.json`
+
 
 ## Product structure
 
