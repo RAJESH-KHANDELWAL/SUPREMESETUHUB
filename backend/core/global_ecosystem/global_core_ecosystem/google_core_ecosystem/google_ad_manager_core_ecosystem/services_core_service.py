@@ -1,4 +1,4 @@
-from .. import _manifest
+from . import _manifest
 class ProductCoreService:
  def describe(self): return dict(_manifest())
  def readiness(self):
