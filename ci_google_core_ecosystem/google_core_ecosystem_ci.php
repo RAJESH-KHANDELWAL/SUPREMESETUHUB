@@ -4,7 +4,7 @@ declare(strict_types=1);
 /**
  * Combined Google Core CI entry point.
  * Runs the Python regression suite, then PHP syntax validation.
- * Mirrored at CONTINUOUS_INTEGRATION/ and backend/CONTINUOUS_INTEGRATION/.
+ * Mirrored at ci_google_core_ecosystem/ and backend/ci_google_core_ecosystem/.
  */
 
 function fail(string $message, int $code = 2): void
