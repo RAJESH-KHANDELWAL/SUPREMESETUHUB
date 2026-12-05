@@ -1,4 +1,7 @@
 """Offline tests for Google's official source synchronizer."""
+import json
+from pathlib import Path
+
 from backend.global_ecosystem.google_ecosystem.official_source_sync import (
     SOURCES,
     _is_official_google_url,
@@ -7,10 +10,32 @@ from backend.global_ecosystem.google_ecosystem.official_source_sync import (
 )
 
 
-def test_source_registry_contains_twelve_google_official_sources():
-    assert len(SOURCES) == 12
+def test_sync_registry_contains_only_the_nine_explicitly_enabled_sources():
+    expected_enabled_ids = {
+        "about_google_products",
+        "google_cloud_products",
+        "google_cloud_product_reference",
+        "android_developers",
+        "firebase_docs",
+        "maps_platform_docs",
+        "google_ads_api",
+        "youtube_developer_docs",
+        "google_cloud_api_docs",
+    }
+    assert set(SOURCES) == expected_enabled_ids
     assert all(url.startswith("https://") for url in SOURCES.values())
-    assert "google_api_discovery" in SOURCES
+
+
+def test_api_discovery_is_registered_but_not_enabled_for_sync():
+    registry_path = Path(__file__).with_name("official_source_registry.json")
+    registry = json.loads(registry_path.read_text(encoding="utf-8"))
+    source = next(
+        item for item in registry["sources"]
+        if item["id"] == "google_api_discovery"
+    )
+    assert source["url"] == "https://discovery.googleapis.com/discovery/v1/apis"
+    assert source["sync_enabled"] is False
+    assert "google_api_discovery" not in SOURCES
 
 
 def test_api_discovery_keeps_versions_as_separate_records():
