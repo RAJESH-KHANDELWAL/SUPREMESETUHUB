@@ -28,6 +28,19 @@ These are separate source scopes. Do not add them together or call any one of th
 
 Before this root-foundation update, `official_directory_catalog.py` contained **76** names while the canonical source index contained **109** names. The missing **33** entries came from the overlapping business/developer filters, including advertising, cloud, developer and enterprise offerings. The catalog snapshot and its tests are being aligned to the 109-name source index, with an exact parity assertion.
 
+
+## Official-directory-only package structure audit
+
+The 60 official-directory package folders that are not part of the 129-record canonical offering inventory were checked individually through GitHub directory listings:
+
+- Python `manager.py`: **60/60 present**.
+- PHP `manager.php`: **60/60 present**.
+- Nested child directories: **0** across all 60; each is flat at package root.
+- `README.md`: **59/60 present**; missing from `google_assistant_core_ecosystem/`.
+- `product_manifest.json`: **44/60 present**; missing from the 16 folders listed in the audit JSON.
+
+This audit covers the 60 official-directory-only packages, not all 229 package-shaped folders. The 129 canonical offering packages are separately covered by the current Core/API manager parity tests; their flattening and deeper file parity remain product-wise work.
+
 ## Architecture boundary
 
 - CORE owns provider identity, taxonomy, catalog metadata, readiness and policy boundaries.

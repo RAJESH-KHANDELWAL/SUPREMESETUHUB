@@ -21,7 +21,15 @@
     "root_direct_child_directories": 234,
     "root_direct_child_files": 31,
     "root_shared_support_directories": 5,
-    "root_direct_child_files_before_root_audit_report": 30
+    "root_direct_child_files_before_root_audit_report": 30,
+    "official_directory_only_packages_audited": 60,
+    "official_directory_only_packages_with_manager_py": 60,
+    "official_directory_only_packages_with_manager_php": 60,
+    "official_directory_only_packages_with_nested_child_directories": 0,
+    "official_directory_only_packages_with_readme": 59,
+    "official_directory_only_packages_missing_readme": 1,
+    "official_directory_only_packages_with_product_manifest": 44,
+    "official_directory_only_packages_missing_product_manifest": 16
   },
   "matching_rule": "For each of the 109 official directory snapshot entries, expected package folder is google_<normalized source slug>_core_ecosystem (retaining a leading google_ already present in the slug). Current directory listing confirms all 109 expected package folders exist. Folder existence is not proof of product-specific research completeness or working integrations.",
   "audit_conclusion": "All 109 official Google Products Directory snapshot entries and all 129 canonical Google offering inventory entries map to direct-child Core package folders. The two source scopes overlap on 49 folders: 60 official-directory folders are outside the canonical 129 offering inventory, and 80 canonical offering folders are outside the 109-name directory snapshot. The root contains 229 *_core_ecosystem package folders; 40 are outside the union of those two inventories and require explicit classification. These counts are source-scoped and are not a Google-wide grand total. The five non-package support directories are distinct from the package-shaped folders; google_php_core_ecosystem is a PHP-contract support area among the package-shaped folders and is not a standalone product.",
@@ -32,5 +40,26 @@
     "Reconcile the Google Cloud documentation references by entity type; do not treat every documentation reference as a distinct product.",
     "Capture and archive the live Google API Discovery directory payload; count API-version entries separately from unique API names.",
     "Run the complete Google Core test suite and PHP syntax checks in CI; do not infer pass status from static inspection."
+  ],
+  "official_directory_only_packages_missing_readme": [
+    "google_assistant_core_ecosystem"
+  ],
+  "official_directory_only_packages_missing_product_manifest": [
+    "google_android_core_ecosystem",
+    "google_chrome_core_ecosystem",
+    "google_fitbit_core_ecosystem",
+    "google_assistant_core_ecosystem",
+    "google_fit_core_ecosystem",
+    "google_home_core_ecosystem",
+    "google_play_core_ecosystem",
+    "google_trends_core_ecosystem",
+    "google_tv_core_ecosystem",
+    "google_waze_core_ecosystem",
+    "google_youtube_kids_core_ecosystem",
+    "google_youtube_music_core_ecosystem",
+    "google_android_enterprise_core_ecosystem",
+    "google_chromeos_core_ecosystem",
+    "google_flutter_core_ecosystem",
+    "google_tensorflow_core_ecosystem"
   ]
 }

@@ -35,7 +35,19 @@ The 109 and 129 counts are different source scopes. The 229 count is a repositor
 
 The root-foundation correction aligns the Python snapshot with the canonical 109-name source index and changes the test to assert exact name/order parity and existence of all mapped Core folders.
 
-## 4. Existing root architecture observed
+## 4. Official-directory-only package structure audit
+
+All 60 official-directory-only package folders were checked individually:
+
+- Python `manager.py`: **60/60 present**.
+- PHP `manager.php`: **60/60 present**.
+- Nested child directories: **0**.
+- `README.md`: **59/60 present**; `google_assistant_core_ecosystem/` is missing it.
+- `product_manifest.json`: **44/60 present**; 16 folders are missing manifests (listed in the audit JSON).
+
+This result does not replace the deeper 129-offering package audit or product-wise flattening work.
+
+## 5. Existing root architecture observed
 
 - Python provider manager delegates to the orchestrator and read-only ecosystem service.
 - PHP manager is a metadata interoperability facade backed by PHP contract classes.
@@ -43,7 +55,7 @@ The root-foundation correction aligns the Python snapshot with the canonical 109
 - Core policy explicitly distinguishes metadata registration from authorization, API entitlement and live connectivity.
 - Four-layer runtime composition is separately covered by `tests/test_four_layer_runtime.py`; it is not the provider catalog itself.
 
-## 5. Important follow-up audits
+## 6. Important follow-up audits
 
 1. Classify all 40 package folders outside the two inventories; do not assume they are products.
 2. Audit all 229 package-shaped directories for nested folders, manager presence, README/manifest parity and test coverage. Product-specific flattening work remains separate from this root PR.
@@ -51,6 +63,6 @@ The root-foundation correction aligns the Python snapshot with the canonical 109
 4. Run Python and PHP checks in CI and inspect failures before merge.
 5. Keep MASTER integration open until root and product PRs are independently validated.
 
-## 6. Validation limitation
+## 7. Validation limitation
 
 This report records verified GitHub directory and JSON-index evidence plus static inspection of root files. It does **not** claim that the updated test suite has already passed, that all 229 package internals have been audited, or that any Google API is live-connected.
