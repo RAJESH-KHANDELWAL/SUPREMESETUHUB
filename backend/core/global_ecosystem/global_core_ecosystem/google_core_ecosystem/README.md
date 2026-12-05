@@ -12,7 +12,8 @@ The provider-level Core layer owns Google's product identity, canonical product 
 
 - Direct folders: **234**.
 - Direct files: **29**.
-- Direct folders matching the `*_core_ecosystem` naming convention: **229**. These are candidates, not a verified count of official Google products.
+- Direct folders matching the `*_core_ecosystem` naming convention: **229**.
+- Official Products Directory entries mapped to expected CORE folders: **109/109**; the other **120** suffix-matching folders are additional candidates requiring classification.
 - Candidate product folders with nested directories: **129**.
 - Candidate product folders missing at least one of `manager.py` or `manager.php`: **33**.
 - Full folder-by-folder evidence: `google_core_folder_audit_2026_12_05.json`.

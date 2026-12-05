@@ -6075,5 +6075,15 @@
     },
     "exact_display_name_union": 109,
     "resolution": "76 is the For all filter only; 109 is the exact-display-name union across all three overlapping filters. This is a dated directory snapshot, not Google's complete product universe."
+  },
+  "official_directory_folder_reconciliation": {
+    "source_snapshot": "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json",
+    "source_snapshot_date": "2026-12-04",
+    "official_directory_entries": 109,
+    "expected_core_package_folders": 109,
+    "matched_core_package_folders": 109,
+    "missing_core_package_folders": 0,
+    "additional_core_suffix_folders": 120,
+    "semantics": "The 109 directory-listed entries map to 109 exact expected Core package folder names. The remaining 120 *_core_ecosystem folders are additional candidates and must be classified; they are not automatically extra official products."
   }
 }
