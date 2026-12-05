@@ -4,10 +4,17 @@ from __future__ import annotations
 import json
 import unittest
 
-from scaffold_google_official_products import class_name, render_files
+from scaffold_google_official_products import REPO_ROOT, SOURCE_INDEX, class_name, render_files
 
 
 class GoogleProductScaffoldTests(unittest.TestCase):
+    def test_source_index_resolves_from_repository_root(self):
+        self.assertEqual(
+            SOURCE_INDEX.relative_to(REPO_ROOT).as_posix(),
+            "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json",
+        )
+        self.assertTrue(SOURCE_INDEX.is_file())
+
     def test_manifest_uses_canonical_product_identity_fields(self):
         files = render_files({"display_name": "Google Drive", "folder": "google_drive"})
         manifest = json.loads(files["product_manifest.json"])
