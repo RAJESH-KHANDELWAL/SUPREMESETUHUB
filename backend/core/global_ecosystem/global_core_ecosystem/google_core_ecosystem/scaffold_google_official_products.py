@@ -21,6 +21,8 @@ OUTPUT_ROOT = Path(__file__).resolve().parent
 
 def class_name(display_name: str) -> str:
     words = re.findall(r"[A-Za-z0-9]+", display_name)
+    if words and words[0].lower() == "google":
+        words = words[1:]
     return "Google" + "".join(word[:1].upper() + word[1:] for word in words) + "CoreManager"
 
 
