@@ -16,3 +16,12 @@ This package owns the provider-family Core identity, lifecycle boundary and capa
 
 `CORE_CATALOG_ONLY`. Registry metadata is not proof of a live Google connection. Enable a service only after the correct Google Cloud project, API, consent/scopes or IAM policy, quota and deployment-level smoke tests have been verified.
 
+## Product metadata
+
+- Product ID: `drive`
+- Category: `STORAGE`
+- API: Google Drive API
+- Mode: `USER_OAUTH`
+- Availability: `API_AVAILABLE`
+
+Core metadata only. OAuth and transport belong to Google API Ecosystem. No live connection is claimed.
