@@ -1,51 +1,45 @@
 # GOOGLE CORE ECOSYSTEM — IMPLEMENTATION STATUS
 
-## Repository state
+## Current scope
 
 - Root: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
-- Work branch: `google-official-catalogue-expansion-2026-12-04` (PR #723; not merged into main).
-- Existing Core architecture: 19 registered logical domains and 187 product/service/shared package directories before this official-directory expansion.
-- Current Core package directories: 229 `*_core_ecosystem` directories (GitHub directory listing, 2026-12-04).
-- Official Google Products Directory snapshot: 109 deduplicated display names.
-- Dedicated exact package folders: 109/109 official directory entries.
-- Expansion: 42 previously absent exact-name package folders added; 67 pre-existing exact-name package folders preserved.
-- The other 120 Core package directories are additional domain, service, family, shared or technical packages and are not additional entries in the 109-name directory snapshot.
-- Canonical product inventory: `product_ecosystem_index.json`; official directory mapping: `google_official_data/google_products_folder_index.json`.
-- Python tests exist, but execution is still required in the repository environment.
-- PHP interoperability is metadata-contract handling only; it is not a live Google API integration.
+- Structural audit date: 2026-12-05.
+- Full structural evidence: `google_core_folder_audit_2026_12_05.json`.
+- Audit findings: `GOOGLE_CORE_ROOT_AUDIT_2026_12_05.md`.
 
-## Package structure
+## Verified repository structure
 
-Every official-directory entry now has its own direct-child package folder named `google_<product_slug>_core_ecosystem/`. The 42 newly added packages contain:
-- `README.md`: official directory evidence, Core responsibility, source research checklist and layer boundaries.
-- `product_manifest.json`: canonical identity and verification status.
-- `manager.py`: metadata-only Python manager.
-- `manager.php`: metadata-only PHP manager.
+- 234 direct folders and 29 direct files.
+- 229 direct folders use the `*_core_ecosystem` suffix; this is a naming convention, not a verified official product count.
+- 129 candidate folders contain nested directories.
+- 33 candidate folders are missing at least one of `manager.py` or `manager.php`.
+- 162 candidate folders need layout or manager review (union; overlap is not additive).
 
-The 67 pre-existing packages were preserved, including their richer subfolders and tests. Their detailed file parity still requires a package-by-package audit; no blanket claim is made that all 109 have identical internals.
+## Official catalogue reconciliation required
 
-## Seven-layer responsibility map
+The CORE `official_directory_catalog.py` snapshot contains 76 exact display-name rows. The separate official-data research catalogue reports 109 unique exact-display-name entries. The two source snapshots and their filters/counting rules are not yet reconciled.
 
-1. **CORE** — canonical product identity, taxonomy, offering metadata, contracts and policy.
-2. **API** — official API surfaces, versioned contracts, authentication and transport adapters.
-3. **DATABASE** — database-provider and database-specific data access boundaries.
-4. **STORAGE** — durable records, objects, files, snapshots, backups and storage metadata.
-5. **ENGINE** — execution, processing, dispatch and runtime operations.
-6. **SERVER** — hosting, deployment, networking, observability and server operations.
-7. **CLOUD** — Google Cloud product catalogue and cloud integration boundary.
+Do not publish one canonical Google product count until the source snapshots, duplicate handling, retrieval dates and folder mappings have been reconciled. Cloud documentation references, API versions, SDK packages, product families and commercial listings are separate counting units.
 
-These are repository-defined responsibilities, not Google's published internal architecture.
+## Package structure standard
 
-## Scope and limitations
+Every verified product/service package must be a direct-child folder under the CORE root. Product folders must contain direct files only, with no nested subdirectories. Both `manager.py` and `manager.php` are required. README, product manifest, tests and contracts should be added according to the product's actual requirements.
 
-- Official directory membership proves catalogue listing only, not complete product research, API availability, entitlement, regional availability or live connection.
-- Product-specific capabilities must be supported by each product's official documentation.
-- The 188 Google Cloud documentation references are not automatically 188 separate products.
-- The API Discovery directory is a separate API-version inventory; its live payload is not yet archived in this branch.
-- OAuth, Google API calls, token storage, database writes, queues, billing and UI are not claimed as implemented by these metadata-only Core managers.
+Existing packages must be flattened product by product. Preserve imports, behavior and tests; do not mass-delete or replace richer implementations with generic scaffolds.
 
-## Validation
+## Layer boundaries
 
-- Verified the current Core root directory count and all 109 expected official product package folder names from GitHub.
-- Verified sample newly added packages contain README, manifest, Python manager and PHP manager.
-- Python and PHP runtime tests have not been executed in this environment. Do not treat the test suite as passed until CI or a local run reports success.
+CORE owns canonical identity, taxonomy, metadata, contracts, lifecycle and policy. API transport/OAuth, database access, durable storage, execution, deployment and Cloud operations remain in their respective layers.
+
+## CI blockers observed on MASTER branch (2026-12-05)
+
+- Google official source sync test failed: source registry exposed 9 entries while the test expected 12 in the run inspected.
+- CORE test suite failed because `backend.server.global_ecosystem.global_server_ecosystem.google_server` could not be imported.
+- Central database tests failed through the same missing Google Server module import.
+- PHP 8.3 and 8.5 lint failed on an unrelated Global Entity Relationships API file at `architecture/relationship_model/manager.php:141`.
+
+These are integration blockers. They are not fixed by this CORE structural audit.
+
+## Validation policy
+
+Do not mark the CORE root complete until official catalogues are reconciled, all candidate folders are classified, every verified product folder meets the flat package standard, required managers and product-specific tests pass, all changed Python/PHP files pass syntax checks, and MASTER CI passes before merging to `main`.
