@@ -146,9 +146,6 @@ def test_all_109_official_directory_packages_have_a_valid_core_file_contract():
         # proof that either manager performs API calls or has live access.
         python_manager = (package_path / "manager.py").read_text(encoding="utf-8")
         php_manager = (package_path / "manager.php").read_text(encoding="utf-8")
-        assert product["display_name"] in python_manager, product["display_name"]
-        assert product["display_name"] in php_manager, product["display_name"]
-
         metadata_files = (
             "product_manifest.json",
             "ecosystem_manifest.json",
@@ -160,7 +157,27 @@ def test_all_109_official_directory_packages_have_a_valid_core_file_contract():
             if (package_path / name).is_file()
         ]
         assert present_metadata, product["display_name"]
+        metadata_documents = []
         for metadata_path in present_metadata:
             metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
             assert isinstance(metadata, dict), str(metadata_path)
+            metadata_documents.append((metadata_path.name, metadata))
+
+        # Product identity belongs to package metadata, not necessarily to
+        # executable source text. Both language entry points must reference
+        # at least one metadata document that actually declares this product.
+        def contains_product_name(value):
+            if isinstance(value, dict):
+                return any(contains_product_name(item) for item in value.values())
+            if isinstance(value, list):
+                return any(contains_product_name(item) for item in value)
+            return isinstance(value, str) and value.casefold() == product["display_name"].casefold()
+
+        identity_metadata = [
+            name for name, metadata in metadata_documents
+            if contains_product_name(metadata)
+        ]
+        assert identity_metadata, product["display_name"]
+        assert any(name in python_manager for name in identity_metadata), product["display_name"]
+        assert any(name in php_manager for name in identity_metadata), product["display_name"]
 
