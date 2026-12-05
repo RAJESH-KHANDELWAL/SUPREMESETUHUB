@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
-"""Run the repository's offline Google Core regression suite.
+"""Run the repository offline Google Core regression suite.
 
-Mirrored in ci_google_core_ecosystem/ and backend/ci_google_core_ecosystem/.
-
-Run from any working directory with:
+Mirrored in both CI directories. Run from repository root with either:
     python ci_google_core_ecosystem/google_core_ecosystem_ci.py
-or:
     python backend/ci_google_core_ecosystem/google_core_ecosystem_ci.py
 """
 from __future__ import annotations
