@@ -44,6 +44,10 @@ def render_files(product: dict[str, Any]) -> dict[str, str]:
         "snapshot_date": "2026-12-04",
         "directory_membership": "verified_in_snapshot",
         "profile_status": "pending_product_specific_official_source_verification",
+        "core_responsibilities": [
+            "identity", "registration", "classification", "capability_metadata",
+            "policy_metadata", "lifecycle_metadata", "readiness_metadata"
+        ],
         "api_status": "not_assessed",
         "live_connection_verified": False,
         "security_note": (
