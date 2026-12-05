@@ -34,19 +34,20 @@ def render_files(product: dict[str, Any]) -> dict[str, str]:
     manifest = {
         "schema_version": 1,
         "provider": "Google",
-        "display_name": name,
-        "product_slug": slug,
+        "product_id": slug,
+        "product_name": name,
         "core_package": package_folder,
-        "core_package_id": pid,
-        "official_directory": "https://about.google/products/",
+        "technical_domain": "unclassified_pending_product_research",
+        "official_product_directory": "https://about.google/products/",
         "snapshot_date": "2026-12-04",
         "directory_membership": "verified_in_snapshot",
         "profile_status": "pending_product_specific_official_source_verification",
-        "core_responsibilities": [
-            "identity", "registration", "classification", "capability_metadata",
-            "policy_metadata", "lifecycle_metadata", "readiness_metadata"
-        ],
+        "api_status": "not_assessed",
         "live_connection_verified": False,
+        "security_note": (
+            "Metadata only. No Google account, user data, OAuth credential, API, "
+            "device control, or live service connection is accessed."
+        ),
     }
     readme = f"""# {name} — Google Core Package
 
