@@ -99,6 +99,15 @@ The following official package folders did not expose a root-level `product_mani
 - Added a canonical `product_manifest.json` for Google Assistant.
 - Preserved the existing Python and PHP managers.
 - The new manifest explicitly records product-specific research as pending and does not claim API availability or a live connection.
+- Updated `scaffold_google_official_products.py` so newly generated manifests use the established `product_id` / `product_name` identity fields, explicit pending API status, and a metadata-only security boundary.
+- Normalized generated product IDs by removing a leading `google_` from the inventory slug and fixed generated manager class names so names such as Google Drive do not become `GoogleGoogleDriveCoreManager`.
+- Added `test_scaffold_google_official_products.py` with four unit tests for manifest identity, metadata-only manager declarations, class naming, and generated file set.
+
+## Validation status
+
+- GitHub confirms the new and updated files were committed to the audit branch.
+- The new unit tests have **not yet been executed** in a Python environment.
+- No CI workflow run or successful test result is claimed.
 
 ## Next remediation sequence
 
