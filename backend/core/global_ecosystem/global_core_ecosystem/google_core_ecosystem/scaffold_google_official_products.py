@@ -34,7 +34,7 @@ def render_files(product: dict[str, Any]) -> dict[str, str]:
     manifest = {
         "schema_version": 1,
         "provider": "Google",
-        "product_id": slug,
+        "product_id": slug.removeprefix("google_"),
         "product_name": name,
         "core_package": package_folder,
         "technical_domain": "unclassified_pending_product_research",
