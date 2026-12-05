@@ -1,0 +1,44 @@
+"""Unit tests for the Google official-product Core scaffold generator."""
+from __future__ import annotations
+
+import json
+import unittest
+
+from scaffold_google_official_products import class_name, render_files
+
+
+class GoogleProductScaffoldTests(unittest.TestCase):
+    def test_manifest_uses_canonical_product_identity_fields(self):
+        files = render_files({"display_name": "Google Drive", "folder": "google_drive"})
+        manifest = json.loads(files["product_manifest.json"])
+
+        self.assertEqual(manifest["provider"], "Google")
+        self.assertEqual(manifest["product_id"], "drive")
+        self.assertEqual(manifest["product_name"], "Google Drive")
+        self.assertEqual(manifest["core_package"], "google_drive_core_ecosystem")
+        self.assertEqual(manifest["directory_membership"], "verified_in_snapshot")
+        self.assertEqual(manifest["profile_status"], "pending_product_specific_official_source_verification")
+        self.assertEqual(manifest["api_status"], "not_assessed")
+        self.assertIs(manifest["live_connection_verified"], False)
+
+    def test_generated_managers_are_metadata_only(self):
+        files = render_files({"display_name": "Google Assistant", "folder": "google_assistant"})
+        self.assertIn("GoogleAssistantCoreManager", files["manager.py"])
+        self.assertIn("GoogleAssistantCoreManager", files["manager.php"])
+        self.assertIn('"live_connection_verified": False', files["manager.py"])
+        self.assertIn("'live_connection_verified' => false", files["manager.php"])
+
+    def test_class_name_does_not_duplicate_google_prefix(self):
+        self.assertEqual(class_name("Google Calendar"), "GoogleCalendarCoreManager")
+        self.assertEqual(class_name("Android"), "GoogleAndroidCoreManager")
+
+    def test_scaffold_returns_expected_files(self):
+        files = render_files({"display_name": "Android", "folder": "android"})
+        self.assertEqual(
+            set(files),
+            {"README.md", "product_manifest.json", "manager.py", "manager.php"},
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()
