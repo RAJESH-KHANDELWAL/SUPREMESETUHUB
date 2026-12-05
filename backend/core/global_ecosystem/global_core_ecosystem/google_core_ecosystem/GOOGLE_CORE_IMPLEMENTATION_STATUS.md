@@ -1,28 +1,31 @@
 # GOOGLE CORE ECOSYSTEM — IMPLEMENTATION STATUS
 
+**Last audited:** 2026-12-05  
+**Active work branch:** `google-core-audit-20261205`  
+**Pull request:** #739 (Draft; changes remain isolated from `main`)
+
 ## Repository state
 
-- Root: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
-- Work branch: `google-official-catalogue-expansion-2026-12-04` (PR #723; not merged into main).
-- Existing Core architecture: 19 registered logical domains and 187 product/service/shared package directories before this official-directory expansion.
-- Current Core package directories: 229 `*_core_ecosystem` directories (GitHub directory listing, 2026-12-04).
+- Core root: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
+- Canonical provider-level Core catalog: 23 product families.
+- Logical responsibility domains: 19.
+- Runtime offerings in the Core domain inventory: 129.
+- Total Core product/package directories: 229 `*_core_ecosystem` directories.
 - Official Google Products Directory snapshot: 109 deduplicated display names.
-- Dedicated exact package folders: 109/109 official directory entries.
-- Expansion: 42 previously absent exact-name package folders added; 67 pre-existing exact-name package folders preserved.
-- The other 120 Core package directories are additional domain, service, family, shared or technical packages and are not additional entries in the 109-name directory snapshot.
-- Canonical product inventory: `product_ecosystem_index.json`; official directory mapping: `google_official_data/google_products_folder_index.json`.
-- Python tests exist, but execution is still required in the repository environment.
-- PHP interoperability is metadata-contract handling only; it is not a live Google API integration.
+- Dedicated exact-name Core package folders: 109/109.
+- The other 120 Core package directories are additional service, family, domain, shared or technical packages; they are not additional entries in the 109-name directory snapshot.
+- The 109-entry official directory index currently marks all 109 detailed product profiles as `pending_product_specific_official_source_verification`.
 
 ## Package structure
 
-Every official-directory entry now has its own direct-child package folder named `google_<product_slug>_core_ecosystem/`. The 42 newly added packages contain:
-- `README.md`: official directory evidence, Core responsibility, source research checklist and layer boundaries.
-- `product_manifest.json`: canonical identity and verification status.
-- `manager.py`: metadata-only Python manager.
-- `manager.php`: metadata-only PHP manager.
+Every one of the 109 official-directory entries has its own direct-child package folder named `google_<product_slug>_core_ecosystem/`.
 
-The 67 pre-existing packages were preserved, including their richer subfolders and tests. Their detailed file parity still requires a package-by-package audit; no blanket claim is made that all 109 have identical internals.
+Verified structural results:
+- 109/109 expected package directories exist.
+- 109/109 contain `README.md`, `manager.py` and `manager.php`.
+- 63 packages do not have a root-level `product_manifest.json`; of these, 48 have `ecosystem_manifest.json` and 15 have `catalog_scope.json`.
+- Do not add duplicate manifests or overwrite established package contracts without package-specific schema/import compatibility evidence.
+- 43 packages do not have a directly visible package-local test file or `tests/` directory. Shared structural tests exist, but product-specific behavioral coverage remains to be assessed.
 
 ## Seven-layer responsibility map
 
@@ -36,16 +39,35 @@ The 67 pre-existing packages were preserved, including their richer subfolders a
 
 These are repository-defined responsibilities, not Google's published internal architecture.
 
-## Scope and limitations
+## Core responsibilities and boundaries
 
-- Official directory membership proves catalogue listing only, not complete product research, API availability, entitlement, regional availability or live connection.
-- Product-specific capabilities must be supported by each product's official documentation.
-- The 188 Google Cloud documentation references are not automatically 188 separate products.
-- The API Discovery directory is a separate API-version inventory; its live payload is not yet archived in this branch.
-- OAuth, Google API calls, token storage, database writes, queues, billing and UI are not claimed as implemented by these metadata-only Core managers.
+- Provider-level registration, product identity, domain classification, capability metadata, policy boundaries, lifecycle and readiness are owned by Core.
+- Python orchestration is centralized in `manager.py`, `orchestrator.py` and the canonical catalog modules.
+- PHP consumers use the thin root `manager.php` interoperability facade and the `google_php_core_ecosystem/GoogleCoreContract.php` contract.
+- Core does not perform OAuth token exchange or Google API transport.
+- API clients, OAuth flows, durable storage, database operations, background execution and user interfaces remain in their respective layers.
+- Directory membership, API metadata or a registered capability does not prove entitlement, authorization, regional availability or a live connection.
 
-## Validation
+## CI validation — 2026-12-05
 
-- Verified the current Core root directory count and all 109 expected official product package folder names from GitHub.
-- Verified sample newly added packages contain README, manifest, Python manager and PHP manager.
-- Python and PHP runtime tests have not been executed in this environment. Do not treat the test suite as passed until CI or a local run reports success.
+- The official source registry contains 49 registered sources: 9 explicitly enabled for synchronization and 40 registered but disabled. Tests now validate the explicit enabled-source set; Google API Discovery remains registered but disabled pending its source-specific snapshot workflow.
+- GitHub Actions run [47527603130](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47527603130) passed: 33 Python tests and PHP syntax validation of 345 files.
+- GitHub Actions run [47527724192](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47527724192) passed with both root and backend CI entry points executed independently. Each completed the 33-test suite and 345-file PHP syntax scan.
+- The same run verified byte-identical root/backend Python runners, PHP runners and READMEs, and byte-identical YAML reference copies at `.github/workflow/` and `workflow/`.
+- The runnable temporary GitHub Actions workflow is `.github/workflows/ci-google-core-ecosystem-temporary.yml`. GitHub Actions auto-discovers `.github/workflows/`; the two reference copies outside that directory are not automatic triggers.
+
+## Remaining work before calling the full Core inventory complete
+
+1. Research and verify all 109 directory-listed products against product-specific official Google sources; replace pending profiles only with dated, traceable evidence.
+2. Inspect the 43 packages without directly visible local tests and add focused behavior tests only where shared coverage is insufficient.
+3. Review Python/PHP package contracts for equivalent identity, status and metadata where both interfaces are intended to expose the same contract.
+4. Capture the Google API Discovery payload and maintain API/version records separately from product counts.
+5. Reconcile the 188 Google Cloud documentation references by entity type and map them to existing/new packages without treating every reference as a distinct product.
+6. Expand and verify the commercial Google Cloud catalog separately; its 150+ headline is not an exact itemized count.
+
+## Validation limitations
+
+- The passing CI covers the six configured Python test groups and PHP syntax checks; it is not a full behavioral test of all 229 Core package directories.
+- PHP behavior/integration tests have not been established by the syntax scan.
+- No Google API calls, OAuth authorization, account access, deployment, live provider smoke tests or live integrations are claimed.
+- The 109 official directory entries are a dated source snapshot, not a complete Google-wide product universe.
