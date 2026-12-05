@@ -2,7 +2,13 @@
 from __future__ import annotations
 
 import json
+import sys
 import unittest
+from pathlib import Path
+
+# Ensure the sibling generator is importable when pytest collects this file
+# from the repository root.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from scaffold_google_official_products import REPO_ROOT, SOURCE_INDEX, class_name, render_files
 
