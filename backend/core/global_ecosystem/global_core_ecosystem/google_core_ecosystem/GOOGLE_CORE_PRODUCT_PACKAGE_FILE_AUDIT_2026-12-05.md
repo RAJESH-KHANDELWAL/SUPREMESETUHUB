@@ -159,3 +159,10 @@ The new workflow order has been committed. A successful run of that revised orde
 - The Google API Discovery endpoint remains registered but disabled and unsnapshotted. Its API/version records must be counted separately from product records.
 - The 188 Google Cloud documentation references require their own source/type reconciliation. They must not be added to the 109-product directory count or treated as 188 distinct products.
 - The passing CI validates the six configured Python test groups and PHP syntax. It does not prove all 229 Core package directories have behavioral coverage, does not run PHP behavior/integration tests, and does not establish live Google API/OAuth connectivity.
+
+## Follow-up identity-contract test and CI validation — 2026-12-05
+
+- The shared 109-package contract test now accepts both direct manager identity and identity backed by a metadata file referenced by both managers. It also recognizes a canonical package slug where the official directory display label is an alias (for example, the directory label "Google Translate" and the canonical manager name "Google Cloud Translation").
+- This is an identity-presence check, not proof that all manager behavior or every status field is equivalent across Python and PHP.
+- GitHub Actions run [47529523222](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47529523222) passed: both root and backend CI entry points ran independently; each completed 33 Python tests and PHP syntax validation of 345 files; mirrored runner and reference workflow checks passed.
+- A separate python-core-database.yml workflow triggered by the same branch push failed in central database service tests because backend.server.global_ecosystem.global_server_ecosystem.google_server is missing. This is a SERVER-layer import failure, outside this Google Core CI scope; it remains unresolved and must not be represented as a Google Core failure or as fixed.
