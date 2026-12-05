@@ -11,15 +11,55 @@
     "current_google_core_product_package_directories": 229,
     "official_google_products_directory_snapshot_entries": 109,
     "exact_package_folder_matches_after_expansion": 109,
-    "official_directory_entries_without_dedicated_exact_package_folder": 0
+    "official_directory_entries_without_dedicated_exact_package_folder": 0,
+    "canonical_google_offering_inventory_entries": 129,
+    "canonical_offering_entries_with_dedicated_core_folder": 129,
+    "official_directory_and_canonical_inventory_overlap": 49,
+    "official_directory_only_entries": 60,
+    "canonical_inventory_only_entries": 80,
+    "additional_core_package_directories_outside_both_inventories": 40,
+    "root_direct_child_directories": 234,
+    "root_direct_child_files": 31,
+    "root_shared_support_directories": 5,
+    "root_direct_child_files_before_root_audit_report": 30,
+    "official_directory_only_packages_audited": 60,
+    "official_directory_only_packages_with_manager_py": 60,
+    "official_directory_only_packages_with_manager_php": 60,
+    "official_directory_only_packages_with_nested_child_directories": 0,
+    "official_directory_only_packages_with_readme": 59,
+    "official_directory_only_packages_missing_readme": 1,
+    "official_directory_only_packages_with_product_manifest": 44,
+    "official_directory_only_packages_missing_product_manifest": 16
   },
   "matching_rule": "For each of the 109 official directory snapshot entries, expected package folder is google_<normalized source slug>_core_ecosystem (retaining a leading google_ already present in the slug). Current directory listing confirms all 109 expected package folders exist. Folder existence is not proof of product-specific research completeness or working integrations.",
-  "audit_conclusion": "All 109 official Google Products Directory snapshot entries now have a dedicated exact-name Core package folder. The Core root contains 229 *_core_ecosystem directories in total; the remaining 120 are additional product, service, domain, family, shared, or technical packages and are not to be counted as entries in the 109-item directory snapshot. Detailed product-specific official source verification and file-parity audit remain separate work.",
+  "audit_conclusion": "All 109 official Google Products Directory snapshot entries and all 129 canonical Google offering inventory entries map to direct-child Core package folders. The two source scopes overlap on 49 folders: 60 official-directory folders are outside the canonical 129 offering inventory, and 80 canonical offering folders are outside the 109-name directory snapshot. The root contains 229 *_core_ecosystem package folders; 40 are outside the union of those two inventories and require explicit classification. These counts are source-scoped and are not a Google-wide grand total. The five non-package support directories are distinct from the package-shaped folders; google_php_core_ecosystem is a PHP-contract support area among the package-shaped folders and is not a standalone product.",
   "required_next_steps": [
-    "Audit each of the 109 directory-listed package folders for README.md, product_manifest.json, manager.py, manager.php, tests, and product-specific official source URLs.",
-    "Replace generic pending profiles only after official product documentation has been reviewed and captured.",
-    "Reconcile the 188 Google Cloud documentation references by entity type and map to existing or new packages without treating every reference as a distinct product.",
+    "Audit the 229 package-shaped folders for product-vs-domain-vs-family-vs-shared classification; do not infer official product status from folder naming.",
+    "Audit each canonical 129-offering package and each of the 109 official-directory packages for required direct files, nested directories, README, manifests, Python/PHP managers and tests.",
+    "Replace generic pending product profiles only after the relevant official product documentation has been reviewed and captured.",
+    "Reconcile the Google Cloud documentation references by entity type; do not treat every documentation reference as a distinct product.",
     "Capture and archive the live Google API Discovery directory payload; count API-version entries separately from unique API names.",
-    "Expand and verify the commercial Google Cloud catalogue against the official 150+ headline."
+    "Run the complete Google Core test suite and PHP syntax checks in CI; do not infer pass status from static inspection."
+  ],
+  "official_directory_only_packages_missing_readme": [
+    "google_assistant_core_ecosystem"
+  ],
+  "official_directory_only_packages_missing_product_manifest": [
+    "google_android_core_ecosystem",
+    "google_chrome_core_ecosystem",
+    "google_fitbit_core_ecosystem",
+    "google_assistant_core_ecosystem",
+    "google_fit_core_ecosystem",
+    "google_home_core_ecosystem",
+    "google_play_core_ecosystem",
+    "google_trends_core_ecosystem",
+    "google_tv_core_ecosystem",
+    "google_waze_core_ecosystem",
+    "google_youtube_kids_core_ecosystem",
+    "google_youtube_music_core_ecosystem",
+    "google_android_enterprise_core_ecosystem",
+    "google_chromeos_core_ecosystem",
+    "google_flutter_core_ecosystem",
+    "google_tensorflow_core_ecosystem"
   ]
 }
