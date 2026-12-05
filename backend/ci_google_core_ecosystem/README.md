@@ -1,48 +1,40 @@
-# Google Core Continuous Integration
+# Google Core CI
 
-This directory contains the repository-level Google Core CI entry points.
+Both directories contain identical CI runners:
 
-## Combined run (recommended)
+- `ci_google_core_ecosystem/`
+- `backend/ci_google_core_ecosystem/`
 
-Run both Python regression tests and PHP syntax checks:
+Run the combined Python regression suite and PHP syntax validation from the repository root:
+
+```bash
+php ci_google_core_ecosystem/google_core_ecosystem_ci.php
+```
+
+The mirrored entry point is also available:
 
 ```bash
 php backend/ci_google_core_ecosystem/google_core_ecosystem_ci.php
 ```
 
-The combined PHP runner:
-1. Executes the six-group Python Google Core regression suite.
-2. Recursively checks PHP syntax with `php -l` in:
-   - `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
-   - `backend/global_ecosystem/google_ecosystem/`
-3. Returns a non-zero exit code if the Python suite or any PHP syntax check fails.
-
-Set `PYTHON` if the Python executable is not named `python3` (or `python` on Windows).
-
-## Python-only run
+Python-only commands:
 
 ```bash
+python ci_google_core_ecosystem/google_core_ecosystem_ci.py
 python backend/ci_google_core_ecosystem/google_core_ecosystem_ci.py
 ```
 
-Or use the mirrored backend entry point:
+The Python runner executes six Google Core test groups. The PHP runner then recursively checks PHP syntax using `php -l` under:
 
-```bash
-python backend/ci_google_core_ecosystem/google_core_ecosystem_ci.py
-```
+- `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
+- `backend/global_ecosystem/google_ecosystem/`
 
-If dependencies are not installed:
+A non-zero exit code indicates a failure. PHP syntax validation is not a substitute for PHP unit or integration tests.
+
+If dependencies are missing, install them with:
 
 ```bash
 python -m pip install -r backend/requirements.txt
 ```
 
-## PHP-only syntax check
-
-The combined runner performs PHP syntax checks after Python passes. PHP syntax validation is not the same as PHP unit or integration testing; it does not prove runtime behavior.
-
-## Scope and automation
-
-These runners are portable test entry points. They do not call Google APIs, perform OAuth, access user accounts, or deploy services.
-
-GitHub Actions automatically discovers workflow definitions only under `.github/workflows/`. Copies under `.github/workflow/` or `workflow/` are reference files and are not independently auto-triggered. Do not delete the discoverable directory until an alternative CI provider or runner has been configured and verified.
+These are portable runners; they do not themselves configure automatic CI triggers. GitHub Actions discovers workflow files only in `.github/workflows/`. Do not remove that directory until an alternative automatic runner has been configured and verified.
