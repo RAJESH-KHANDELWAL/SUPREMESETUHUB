@@ -71,3 +71,10 @@ These are repository-defined responsibilities, not Google's published internal a
 - PHP behavior/integration tests have not been established by the syntax scan.
 - No Google API calls, OAuth authorization, account access, deployment, live provider smoke tests or live integrations are claimed.
 - The 109 official directory entries are a dated source snapshot, not a complete Google-wide product universe.
+
+## Follow-up package identity contract and CI result — 2026-12-05
+
+- The shared 109-package test accepts direct identity in both managers or identity stored in a metadata document referenced by both managers. Canonical package slugs are accepted for official-directory display aliases such as "Google Translate" / "Google Cloud Translation".
+- This validates identity presence only. It does not yet prove complete Python/PHP runtime parity for all 109 managers.
+- GitHub Actions run [47529523222](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47529523222) passed: 33 Python tests and PHP syntax checks for 345 files, with both root and backend runners executed independently and parity checks successful.
+- Separate unrelated python-core-database.yml run [47529528546](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47529528546) failed in central database service tests due to a missing Google SERVER module import (backend.server.global_ecosystem.global_server_ecosystem.google_server). This issue is not part of the Google Core CI entry point and remains open.
