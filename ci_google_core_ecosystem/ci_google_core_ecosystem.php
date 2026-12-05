@@ -50,7 +50,7 @@ if ($repoRoot === null) {
     fail('Repository root not found (backend/test/test_google_core_ecosystem.py missing).');
 }
 
-$pythonRunner = $repoRoot . '/ci_google_core_ecosystem/ci_google_core_ecosystem.py';
+$pythonRunner = __DIR__ . DIRECTORY_SEPARATOR . 'ci_google_core_ecosystem.py';
 if (!is_file($pythonRunner)) {
     fail('Python CI runner is missing: ' . $pythonRunner);
 }
