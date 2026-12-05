@@ -1,119 +1,68 @@
 # Google Core Product Package File Audit
 
 **Audit date:** 2026-12-05  
-**Branch:** `google-core-audit-20261205`  
-**Scope:** 109 official Google Products Directory snapshot package folders  
+**Branch audited:** `google-core-audit-20261205`  
+**Scope:** All 109 entries in the checked-in Google Products Directory snapshot  
 **Source inventory:** `backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json`  
-**Audit method:** GitHub Contents API directory listings on `main`; this is a file-presence audit, not runtime validation.
+**Method:** Rechecked each of the 109 expected package directories with GitHub Contents API on the audit branch. This is a file-presence and structure audit, not runtime validation.
 
-## Results
+## Verified results on the audit branch
 
 | Check | Result |
 |---|---:|
-| Official directory snapshot entries | 109 |
-| Dedicated package directories checked | 109 |
-| Missing `README.md` | 1 |
-| Missing expected `product_manifest.json` | 63 |
+| Deduplicated official directory snapshot entries | 109 |
+| Dedicated package directories present | 109/109 |
+| Missing `README.md` | 0 |
+| Missing `manager.py` | 0 |
+| Missing `manager.php` | 0 |
+| Missing `product_manifest.json` | 63 |
+| Of those 63, with `ecosystem_manifest.json` | 48 |
+| Of those 63, with `catalog_scope.json` | 15 |
 | Packages without a directly visible test file or `tests/` directory | 44 |
-| Existing package files overwritten | 0 |
-| Runtime tests executed during this audit | 0 |
+| Packages with a directly visible test file or `tests/` directory | 65 |
+| Existing package files overwritten by this audit | 0 |
+| Runtime test suites executed during this audit | 0 |
 
-## Interpretation
+## Interpretation and important corrections
 
-- The 109 dedicated package folders exist; this audit does not challenge the existing folder-coverage result.
-- A missing `product_manifest.json` does **not** automatically mean the package has no manifest. Many established packages contain `ecosystem_manifest.json`; those files must be reviewed for schema and import compatibility before deciding whether a canonical product manifest should be added.
-- Packages without a directly visible test file may still be covered by shared/provider-level tests. Test discovery and execution are required before declaring them untested.
-- This audit does not establish product-specific research completeness, API availability, OAuth readiness, or live Google connectivity.
+- All 109 expected product folders exist on the audited branch.
+- All 109 folders contain `README.md`, `manager.py`, and `manager.php`.
+- The 63 packages without a root-level `product_manifest.json` are not automatically incomplete: 48 have the established `ecosystem_manifest.json` contract and 15 have `catalog_scope.json`. Do not add a second manifest or overwrite these contracts without checking manager imports and schema compatibility.
+- The 15 packages using `catalog_scope.json` are:
+  - `google_android_core_ecosystem`
+  - `google_chrome_core_ecosystem`
+  - `google_fitbit_core_ecosystem`
+  - `google_fit_core_ecosystem`
+  - `google_home_core_ecosystem`
+  - `google_play_core_ecosystem`
+  - `google_trends_core_ecosystem`
+  - `google_tv_core_ecosystem`
+  - `google_waze_core_ecosystem`
+  - `google_youtube_kids_core_ecosystem`
+  - `google_youtube_music_core_ecosystem`
+  - `google_android_enterprise_core_ecosystem`
+  - `google_chromeos_core_ecosystem`
+  - `google_flutter_core_ecosystem`
+  - `google_tensorflow_core_ecosystem`
+- The 44 packages without a directly visible test file may still receive shared/provider-level coverage. Their actual test discovery and execution must be checked before classifying them as untested.
+- The official directory snapshot has three overlapping filters: `For all` (76), `For business` (27), and `For developers` (19). The deduplicated union is 109. The existing unit test asserting 76 is for the `For all` catalogue function and is not inconsistent with the 109-entry deduplicated cross-filter inventory.
+- Directory membership is not proof of product-specific research completeness, public API availability, entitlement, regional availability, or a live Google connection.
 
-## Missing expected product manifest
+## Findings outside the 109-product baseline
 
-The following official package folders did not expose a root-level `product_manifest.json` in the directory listing:
-
-- `google_android_core_ecosystem`
-- `google_chrome_core_ecosystem`
-- `google_contacts_core_ecosystem`
-- `google_fitbit_core_ecosystem`
-- `google_flights_core_ecosystem`
-- `google_gemini_core_ecosystem`
-- `google_gmail_core_ecosystem`
-- `google_assistant_core_ecosystem`
-- `google_authenticator_core_ecosystem`
-- `google_calendar_core_ecosystem`
-- `google_chat_core_ecosystem`
-- `google_classroom_core_ecosystem`
-- `google_docs_core_ecosystem`
-- `google_earth_core_ecosystem`
-- `google_family_link_core_ecosystem`
-- `google_fit_core_ecosystem`
-- `google_fonts_core_ecosystem`
-- `google_forms_core_ecosystem`
-- `google_home_core_ecosystem`
-- `google_keep_core_ecosystem`
-- `google_meet_core_ecosystem`
-- `google_nest_core_ecosystem`
-- `google_news_core_ecosystem`
-- `google_one_core_ecosystem`
-- `google_pay_core_ecosystem`
-- `google_play_core_ecosystem`
-- `google_play_books_core_ecosystem`
-- `google_play_games_core_ecosystem`
-- `google_sheets_core_ecosystem`
-- `google_sites_core_ecosystem`
-- `google_slides_core_ecosystem`
-- `google_tasks_core_ecosystem`
-- `google_translate_core_ecosystem`
-- `google_trends_core_ecosystem`
-- `google_tv_core_ecosystem`
-- `google_voice_core_ecosystem`
-- `google_wallet_core_ecosystem`
-- `google_pixel_core_ecosystem`
-- `google_search_core_ecosystem`
-- `google_shopping_core_ecosystem`
-- `google_street_view_core_ecosystem`
-- `google_travel_core_ecosystem`
-- `google_waze_core_ecosystem`
-- `google_youtube_core_ecosystem`
-- `google_youtube_kids_core_ecosystem`
-- `google_youtube_music_core_ecosystem`
-- `google_android_enterprise_core_ecosystem`
-- `google_blogger_core_ecosystem`
-- `google_business_profile_core_ecosystem`
-- `google_chromeos_core_ecosystem`
-- `google_ads_core_ecosystem`
-- `google_admob_core_ecosystem`
-- `google_adsense_core_ecosystem`
-- `google_ad_manager_core_ecosystem`
-- `google_analytics_core_ecosystem`
-- `google_cloud_core_ecosystem`
-- `google_maps_platform_core_ecosystem`
-- `google_search_console_core_ecosystem`
-- `google_merchant_center_core_ecosystem`
-- `google_tag_manager_core_ecosystem`
-- `google_firebase_core_ecosystem`
-- `google_flutter_core_ecosystem`
-- `google_tensorflow_core_ecosystem`
-
-## Remediation completed in this branch
-
-- Added the missing `README.md` for Google Assistant.
-- Added a canonical `product_manifest.json` for Google Assistant.
-- Preserved the existing Python and PHP managers.
-- The new manifest explicitly records product-specific research as pending and does not claim API availability or a live connection.
-- Updated `scaffold_google_official_products.py` so newly generated manifests use the established `product_id` / `product_name` identity fields, explicit pending API status, and a metadata-only security boundary.
-- Normalized generated product IDs by removing a leading `google_` from the inventory slug and fixed generated manager class names so names such as Google Drive do not become `GoogleGoogleDriveCoreManager`.
-- Added `test_scaffold_google_official_products.py` with four unit tests for manifest identity, metadata-only manager declarations, class naming, and generated file set.
-- Connected that test file to the existing `.github/workflows/google-core-domain-tests.yml` workflow so it runs alongside the established Google Core test commands on pull requests to `main`.
+The Core root also contains additional Google Cloud and technical packages. For example, AlloyDB, Bigtable, and Cloud TPU are present as separate packages but are not among the 109 entries in this specific Google Products Directory snapshot. They belong in a separately reconciled Google Cloud documentation catalogue audit; do not mix them into the 109 count.
 
 ## Validation status
 
-- GitHub confirms the new and updated files were committed to the audit branch.
-- The new unit tests have **not yet been executed** in a Python environment.
-- No CI workflow run or successful test result is claimed.
+- Folder and root-file presence was checked against the current audit branch, not `main`.
+- No package files were changed during this file-presence audit.
+- Runtime Python/PHP tests have not been executed in this audit.
+- No CI success is claimed.
 
-## Next remediation sequence
+## Next work sequence
 
-1. Inspect each of the 63 packages and compare `ecosystem_manifest.json`, `catalog_scope.json`, manager imports and tests.
-2. Add compatibility manifests only where justified; never overwrite richer package metadata.
-3. Add or connect focused tests for packages lacking direct tests.
-4. Verify Python/PHP metadata parity and execute the relevant test suites.
-5. Update the audit with test run IDs, outcomes and verified package-level evidence.
+1. Inspect the 44 packages without directly visible tests and determine whether shared/provider-level tests cover their contracts.
+2. Add focused package tests only where coverage is genuinely absent; avoid duplicate tests where shared coverage is sufficient.
+3. Compare Python/PHP manager contracts and metadata schemas, including the `product_manifest.json`, `ecosystem_manifest.json`, and `catalog_scope.json` variants.
+4. Execute the relevant Python and PHP test suites and record exact results.
+5. Continue the separate official Google Cloud catalogue reconciliation, keeping product, API, service, documentation and feature counts distinct.
