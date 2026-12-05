@@ -35,6 +35,18 @@ class GoogleProductScaffoldTests(unittest.TestCase):
         self.assertIn('"live_connection_verified": False', files["manager.py"])
         self.assertIn("'live_connection_verified' => false", files["manager.php"])
 
+    def test_generated_managers_use_manifest_product_id_and_separate_package_id(self):
+        files = render_files({"display_name": "Google Assistant", "folder": "google_assistant"})
+        manifest = json.loads(files["product_manifest.json"])
+
+        self.assertIn("PRODUCT_ID = 'assistant'", files["manager.py"])
+        self.assertIn("PACKAGE_ID = 'GOOGLE-GOOGLE-ASSISTANT-CORE-ECOSYSTEM'", files["manager.py"])
+        self.assertIn('PRODUCT_ID = "assistant"', files["manager.php"])
+        self.assertIn('PACKAGE_ID = "GOOGLE-GOOGLE-ASSISTANT-CORE-ECOSYSTEM"', files["manager.php"])
+        self.assertIn('"product_id": self.PRODUCT_ID', files["manager.py"])
+        self.assertIn("'product_id' => self::PRODUCT_ID", files["manager.php"])
+        self.assertEqual(manifest["product_id"], "assistant")
+
     def test_class_name_does_not_duplicate_google_prefix(self):
         self.assertEqual(class_name("Google Calendar"), "GoogleCalendarCoreManager")
         self.assertEqual(class_name("Android"), "GoogleAndroidCoreManager")
