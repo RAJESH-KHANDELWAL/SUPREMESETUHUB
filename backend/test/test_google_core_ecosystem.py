@@ -182,14 +182,15 @@ def test_all_109_official_directory_packages_have_a_valid_core_file_contract():
         # uses its canonical product name/slug (for example, Google Translate
         # and Google Cloud Translation). Require matching identity in both
         # managers, either inline or through a shared declared metadata file.
-        direct_identity = any(
-            token in manager.casefold()
-            for token in (display_name.casefold(), product_slug)
-            for manager in (python_manager,)
-        ) and any(
-            token in php_manager.casefold()
-            for token in (display_name.casefold(), product_slug)
+        python_identity = (
+            display_name.casefold() in python_manager.casefold()
+            or product_slug in python_manager.casefold()
         )
+        php_identity = (
+            display_name.casefold() in php_manager.casefold()
+            or product_slug in php_manager.casefold()
+        )
+        direct_identity = python_identity and php_identity
         identity_metadata = [
             name for name, metadata in metadata_documents
             if contains_product_identity(metadata)
