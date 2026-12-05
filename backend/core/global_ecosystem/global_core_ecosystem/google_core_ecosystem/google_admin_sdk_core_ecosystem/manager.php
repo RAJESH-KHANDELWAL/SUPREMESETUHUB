@@ -1,6 +1,6 @@
 <?php
 /** Product-level Google Core manager; catalog metadata only. */
-final class GoogleProductCoreManager
+final class GoogleWorkspaceAdminCoreManager
 {
     public static function getProduct(): array { return ['provider' => 'google', 'product_id' => 'google_workspace_admin', 'product_name' => 'Google Workspace Admin', 'category' => 'ADMINISTRATION', 'core_folder' => 'google_admin_sdk_core_ecosystem', 'api_folder' => 'google_admin_sdk_api_ecosystem', 'registration_status' => 'CATALOG_REGISTERED', 'live_connection_verified' => false]; }
     public static function status(): array { return ['success' => true] + self::getProduct(); }
