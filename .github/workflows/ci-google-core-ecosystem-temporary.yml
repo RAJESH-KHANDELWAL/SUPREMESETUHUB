@@ -1,0 +1,57 @@
+name: TEMPORARY GOOGLE CORE ECOSYSTEM CI
+
+on:
+  push:
+    branches:
+      - google-core-audit-20261205
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  google-core-ci:
+    name: Google Core Python tests and PHP syntax validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+
+      - name: Install Python test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+
+      - name: Run root Google Core CI entry point
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_core_ecosystem/ci_google_core_ecosystem.php
+
+      - name: Run backend Google Core CI entry point independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+
+      - name: Verify mirrored runners and reference workflow copies
+        run: |
+          cmp ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
+          cmp ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+          cmp ci_google_core_ecosystem/README.md backend/ci_google_core_ecosystem/README.md
+          cmp .github/workflow/test_google_core_ecosystem.yml workflow/test_google_core_ecosystem.yml
