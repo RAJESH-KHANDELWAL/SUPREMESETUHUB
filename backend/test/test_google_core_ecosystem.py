@@ -107,3 +107,52 @@ def test_all_23_google_product_core_services_are_importable_and_catalog_backed()
 def test_legacy_gmail_core_import_points_to_shared_product_core_service():
     from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.gmail_core import GoogleGmailCoreService
     assert GoogleGmailCoreService().status()["ecosystem_id"] == "GOOGLE-GMAIL-CORE-ECOSYSTEM"
+
+def test_all_109_official_directory_packages_have_a_valid_core_file_contract():
+    import json
+    from pathlib import Path
+
+    repo_root = Path(__file__).resolve().parents[2]
+    core_root = (
+        repo_root
+        / "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem"
+    )
+    inventory_path = (
+        repo_root
+        / "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json"
+    )
+    inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
+    products = inventory["products"]
+
+    assert inventory["folder_count"] == 109
+    assert len(products) == 109
+    seen_folders = set()
+
+    for product in products:
+        slug = product["folder"]
+        package_folder = slug if slug.startswith("google_") else f"google_{slug}"
+        package_folder = f"{package_folder}_core_ecosystem"
+        assert package_folder not in seen_folders, package_folder
+        seen_folders.add(package_folder)
+
+        package_path = core_root / package_folder
+        assert package_path.is_dir(), product["display_name"]
+        assert (package_path / "README.md").is_file(), product["display_name"]
+        assert (package_path / "manager.py").is_file(), product["display_name"]
+        assert (package_path / "manager.php").is_file(), product["display_name"]
+
+        metadata_files = (
+            "product_manifest.json",
+            "ecosystem_manifest.json",
+            "catalog_scope.json",
+        )
+        present_metadata = [
+            package_path / name
+            for name in metadata_files
+            if (package_path / name).is_file()
+        ]
+        assert present_metadata, product["display_name"]
+        for metadata_path in present_metadata:
+            metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+            assert isinstance(metadata, dict), str(metadata_path)
+
