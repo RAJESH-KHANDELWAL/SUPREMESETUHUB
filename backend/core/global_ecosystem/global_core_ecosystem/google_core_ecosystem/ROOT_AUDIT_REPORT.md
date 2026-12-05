@@ -9,12 +9,12 @@
 | Item | Count |
 |---|---:|
 | Direct-child directories | 234 |
-| Direct-child files | 30 |
+| Direct-child files | 30 on base; 31 on this PR branch |
 | Direct-child `*_core_ecosystem` directories | 229 |
 | Shared/support directories | 5 |
 | Logical Core domains registered in code | 19 |
 
-The five shared/support directories are `google_official_data/`, `identity/`, `official_catalog/`, `registry/`, and `tests/`. These are support areas, not additional official-directory entries.
+The five non-package shared/support directories are `google_official_data/`, `identity/`, `official_catalog/`, `registry/`, and `tests/`. The PR adds `ROOT_AUDIT_REPORT.md`, increasing direct root files from 30 to 31. `google_php_core_ecosystem/` is another technical PHP-contract support area, although its name is package-shaped and it is included in the 40-folder classification queue.
 
 ## 2. Inventory crosswalk
 

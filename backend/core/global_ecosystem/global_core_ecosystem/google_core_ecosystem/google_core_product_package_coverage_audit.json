@@ -19,11 +19,12 @@
     "canonical_inventory_only_entries": 80,
     "additional_core_package_directories_outside_both_inventories": 40,
     "root_direct_child_directories": 234,
-    "root_direct_child_files": 30,
-    "root_shared_support_directories": 5
+    "root_direct_child_files": 31,
+    "root_shared_support_directories": 5,
+    "root_direct_child_files_before_root_audit_report": 30
   },
   "matching_rule": "For each of the 109 official directory snapshot entries, expected package folder is google_<normalized source slug>_core_ecosystem (retaining a leading google_ already present in the slug). Current directory listing confirms all 109 expected package folders exist. Folder existence is not proof of product-specific research completeness or working integrations.",
-  "audit_conclusion": "All 109 official Google Products Directory snapshot entries and all 129 canonical Google offering inventory entries map to direct-child Core package folders. The two source scopes overlap on 49 folders: 60 official-directory folders are outside the canonical 129 offering inventory, and 80 canonical offering folders are outside the 109-name directory snapshot. The root contains 229 *_core_ecosystem package folders; 40 are outside the union of those two inventories and require explicit classification. These counts are source-scoped and are not a Google-wide grand total.",
+  "audit_conclusion": "All 109 official Google Products Directory snapshot entries and all 129 canonical Google offering inventory entries map to direct-child Core package folders. The two source scopes overlap on 49 folders: 60 official-directory folders are outside the canonical 129 offering inventory, and 80 canonical offering folders are outside the 109-name directory snapshot. The root contains 229 *_core_ecosystem package folders; 40 are outside the union of those two inventories and require explicit classification. These counts are source-scoped and are not a Google-wide grand total. The five non-package support directories are distinct from the package-shaped folders; google_php_core_ecosystem is a PHP-contract support area among the package-shaped folders and is not a standalone product.",
   "required_next_steps": [
     "Audit the 229 package-shaped folders for product-vs-domain-vs-family-vs-shared classification; do not infer official product status from folder naming.",
     "Audit each canonical 129-offering package and each of the 109 official-directory packages for required direct files, nested directories, README, manifests, Python/PHP managers and tests.",

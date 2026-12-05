@@ -32,11 +32,11 @@ The official directory snapshot date is **2026-12-04**. Its count is a dated sou
 ## Root structure
 
 - Direct-child directories: **234**.
-- Direct-child files: **30**.
+- Direct-child files: **31** on this PR branch (**30** before this PR added `ROOT_AUDIT_REPORT.md`).
 - Product/family/domain package-shaped directories: **229** (`*_core_ecosystem`).
 - Shared/support directories: **5** — `google_official_data/`, `identity/`, `official_catalog/`, `registry/`, and `tests/`.
 
-The five support directories are not additional entries in either product inventory. Their contents are direct files within each support directory.
+The five non-package support directories are not additional entries in either product inventory. Their contents are direct files within each support directory. `google_php_core_ecosystem/` is also a technical PHP-contract support package, even though its name matches the `_core_ecosystem` suffix; it must not be counted as a standalone Google product.
 
 ## Seven-layer responsibility map
 

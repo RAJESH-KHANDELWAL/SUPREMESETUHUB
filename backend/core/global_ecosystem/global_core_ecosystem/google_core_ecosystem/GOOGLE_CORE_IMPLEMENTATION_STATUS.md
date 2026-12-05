@@ -5,6 +5,7 @@
 - Root: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
 - Working integration base: `google-core-master-integration-2026-12-05`.
 - Direct-child directories: **234**.
+- Direct-child files: **31** on this PR branch (30 before the audit report was added).
 - Direct-child files: **30**.
 - `*_core_ecosystem` direct-child package directories: **229**.
 - Shared/support direct-child directories: **5**.
