@@ -111,7 +111,7 @@ The Core root also contains additional Google Cloud and technical packages. For 
 
 ## Next work sequence
 
-1. Inspect the 44 packages without directly visible tests and determine whether shared/provider-level tests cover their contracts.
+1. Inspect the 43 packages without directly visible tests and determine whether shared/provider-level tests cover their contracts.
 2. Add focused package tests only where coverage is genuinely absent; avoid duplicate tests where shared coverage is sufficient.
 3. Compare Python/PHP manager contracts and metadata schemas, including the `product_manifest.json`, `ecosystem_manifest.json`, and `catalog_scope.json` variants.
 4. Execute the relevant Python and PHP test suites and record exact results.
