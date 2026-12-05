@@ -18,8 +18,8 @@
 | Missing `product_manifest.json` | 63 |
 | Of those 63, with `ecosystem_manifest.json` | 48 |
 | Of those 63, with `catalog_scope.json` | 15 |
-| Packages without a directly visible test file or `tests/` directory | 44 |
-| Packages with a directly visible test file or `tests/` directory | 65 |
+| Packages without a directly visible test file or `tests/` directory | 43 |
+| Packages with a directly visible test file or `tests/` directory | 66 |
 | Existing package files overwritten by this audit | 0 |
 | Runtime test suites executed during this audit | 0 |
 
@@ -44,9 +44,59 @@
   - `google_chromeos_core_ecosystem`
   - `google_flutter_core_ecosystem`
   - `google_tensorflow_core_ecosystem`
-- The 44 packages without a directly visible test file may still receive shared/provider-level coverage. Their actual test discovery and execution must be checked before classifying them as untested.
+- The 43 packages without a directly visible test file may still receive shared/provider-level coverage. Their actual test discovery and execution must be checked before classifying them as untested.
 - The official directory snapshot has three overlapping filters: `For all` (76), `For business` (27), and `For developers` (19). The deduplicated union is 109. The existing unit test asserting 76 is for the `For all` catalogue function and is not inconsistent with the 109-entry deduplicated cross-filter inventory.
 - Directory membership is not proof of product-specific research completeness, public API availability, entitlement, regional availability, or a live Google connection.
+
+## Packages without directly visible package-level tests
+
+The current branch listing identifies these 43 packages without a directly visible test file or `tests/` directory:
+
+- `google_android_auto_core_ecosystem`
+- `google_android_tv_core_ecosystem`
+- `google_cars_with_google_built_in_core_ecosystem`
+- `google_chromebook_and_chromeos_core_ecosystem`
+- `google_digital_wellbeing_core_ecosystem`
+- `google_files_core_ecosystem`
+- `google_finance_core_ecosystem`
+- `google_find_hub_core_ecosystem`
+- `google_gboard_core_ecosystem`
+- `google_arts_and_culture_core_ecosystem`
+- `google_assistant_core_ecosystem`
+- `google_beam_core_ecosystem`
+- `google_googlebook_core_ecosystem`
+- `google_cast_core_ecosystem`
+- `google_fi_wireless_core_ecosystem`
+- `google_messages_core_ecosystem`
+- `google_play_pass_core_ecosystem`
+- `google_play_protect_core_ecosystem`
+- `google_tv_streamer_core_ecosystem`
+- `google_lens_core_ecosystem`
+- `google_gemini_notebook_core_ecosystem`
+- `google_pixel_buds_core_ecosystem`
+- `google_pixel_tablet_core_ecosystem`
+- `google_pixel_watch_core_ecosystem`
+- `google_scholar_core_ecosystem`
+- `google_wear_os_by_google_core_ecosystem`
+- `google_youtube_tv_core_ecosystem`
+- `google_chrome_enterprise_core_ecosystem`
+- `google_demand_gen_core_ecosystem`
+- `google_marketing_platform_core_ecosystem`
+- `google_local_services_ads_core_ecosystem`
+- `google_manufacturer_center_core_ecosystem`
+- `google_performance_max_core_ecosystem`
+- `google_pixel_for_business_core_ecosystem`
+- `google_search_ads_core_ecosystem`
+- `google_shopping_ads_core_ecosystem`
+- `google_youtube_ads_core_ecosystem`
+- `google_ai_for_developers_core_ecosystem`
+- `google_cloud_computing_core_ecosystem`
+- `google_for_developers_core_ecosystem`
+- `google_identity_platform_core_ecosystem`
+- `google_interactive_media_ads_core_ecosystem`
+- `google_web_core_ecosystem`
+
+A missing package-local test is a coverage gap to investigate, not automatic proof that shared tests do not cover the package.
 
 ## Findings outside the 109-product baseline
 
