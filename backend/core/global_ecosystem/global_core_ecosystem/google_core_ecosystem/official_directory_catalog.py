@@ -1,8 +1,17 @@
 """Snapshot of names surfaced by Google's official products directory.
-This is a directory snapshot, not a claim that every item has a public API.
+
+The 2026-12-04 snapshot deduplicates exact display names across the overlapping
+"For all", "For business" and "For developers" filters. It is not a complete
+lifetime inventory of every Google product and does not imply API availability.
 """
 SOURCE_URL = "https://about.google/products/"
+SOURCE_SNAPSHOT_DATE = "2026-12-04"
 SOURCE_FILTERS = ("For all", "For business", "For developers")
+COUNT_SEMANTICS = (
+    "Exact display names deduplicated across overlapping official directory "
+    "filters; snapshot count, not a complete lifetime or all-products total."
+)
+
 PRODUCT_NAMES = [
     "Android",
     "Android Auto",
@@ -79,11 +88,53 @@ PRODUCT_NAMES = [
     "YouTube",
     "YouTube Kids",
     "YouTube Music",
-    "YouTube TV"
+    "YouTube TV",
+    "Android Enterprise",
+    "Blogger",
+    "Business Profile",
+    "Chrome Enterprise",
+    "ChromeOS",
+    "Demand Gen",
+    "Google Ads",
+    "Google AdMob",
+    "Google AdSense",
+    "Google Ad Manager",
+    "Google Analytics",
+    "Google Cloud",
+    "Google Maps Platform",
+    "Google Marketing Platform",
+    "Google Search Console",
+    "Local Services Ads",
+    "Manufacturer Center",
+    "Merchant Center",
+    "Performance Max",
+    "Pixel for Business",
+    "Search Ads",
+    "Shopping Ads",
+    "Tag Manager",
+    "YouTube Ads",
+    "AI for Developers",
+    "Cloud Computing",
+    "Firebase",
+    "Flutter",
+    "Google for Developers",
+    "Google Identity Platform",
+    "Interactive Media Ads",
+    "TensorFlow",
+    "Web",
 ]
 
-# Directory filters overlap. Deduplicate exact displayed names only.
+# Preserve source order; exact display-name deduplication is intentional.
 UNIQUE_PRODUCT_NAMES = tuple(dict.fromkeys(PRODUCT_NAMES))
 
+
 def get_catalog():
-    return {"source_url": SOURCE_URL, "filters": SOURCE_FILTERS, "products": list(UNIQUE_PRODUCT_NAMES), "count": len(UNIQUE_PRODUCT_NAMES), "api_status": "NOT_ASSESSED"}
+    return {
+        "source_url": SOURCE_URL,
+        "source_snapshot_date": SOURCE_SNAPSHOT_DATE,
+        "filters": SOURCE_FILTERS,
+        "count_semantics": COUNT_SEMANTICS,
+        "products": list(UNIQUE_PRODUCT_NAMES),
+        "count": len(UNIQUE_PRODUCT_NAMES),
+        "api_status": "NOT_ASSESSED",
+    }

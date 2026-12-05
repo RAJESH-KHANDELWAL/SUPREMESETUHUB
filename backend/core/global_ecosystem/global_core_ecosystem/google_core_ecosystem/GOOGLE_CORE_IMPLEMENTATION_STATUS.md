@@ -1,51 +1,41 @@
 # GOOGLE CORE ECOSYSTEM — IMPLEMENTATION STATUS
 
-## Repository state
+## Current repository baseline
 
 - Root: `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
-- Work branch: `google-official-catalogue-expansion-2026-12-04` (PR #723; not merged into main).
-- Existing Core architecture: 19 registered logical domains and 187 product/service/shared package directories before this official-directory expansion.
-- Current Core package directories: 229 `*_core_ecosystem` directories (GitHub directory listing, 2026-12-04).
-- Official Google Products Directory snapshot: 109 deduplicated display names.
-- Dedicated exact package folders: 109/109 official directory entries.
-- Expansion: 42 previously absent exact-name package folders added; 67 pre-existing exact-name package folders preserved.
-- The other 120 Core package directories are additional domain, service, family, shared or technical packages and are not additional entries in the 109-name directory snapshot.
-- Canonical product inventory: `product_ecosystem_index.json`; official directory mapping: `google_official_data/google_products_folder_index.json`.
-- Python tests exist, but execution is still required in the repository environment.
-- PHP interoperability is metadata-contract handling only; it is not a live Google API integration.
+- Working integration base: `google-core-master-integration-2026-12-05`.
+- Direct-child directories: **234**.
+- Direct-child files: **30**.
+- `*_core_ecosystem` direct-child package directories: **229**.
+- Shared/support direct-child directories: **5**.
+- Logical Core domains: **19**.
+- Canonical offering inventory: **129** records in `product_ecosystem_index.json`.
+- Official Google Products Directory snapshot: **109** exact display names in the canonical source index dated 2026-12-04.
 
-## Package structure
+## Verified inventory crosswalk
 
-Every official-directory entry now has its own direct-child package folder named `google_<product_slug>_core_ecosystem/`. The 42 newly added packages contain:
-- `README.md`: official directory evidence, Core responsibility, source research checklist and layer boundaries.
-- `product_manifest.json`: canonical identity and verification status.
-- `manager.py`: metadata-only Python manager.
-- `manager.php`: metadata-only PHP manager.
+- All **109/109** official directory entries map to an existing direct-child Core package folder.
+- All **129/129** canonical offering records map to an existing direct-child Core package folder.
+- The two inventories overlap on **49** package folders.
+- **60** official-directory folders are not represented in the 129-record canonical offering inventory.
+- **80** canonical offering folders are not in the 109-name official directory snapshot.
+- **40** additional `*_core_ecosystem` folders are outside both inventories and still need explicit classification.
 
-The 67 pre-existing packages were preserved, including their richer subfolders and tests. Their detailed file parity still requires a package-by-package audit; no blanket claim is made that all 109 have identical internals.
+These are separate source scopes. Do not add them together or call any one of them Google's universal product count.
 
-## Seven-layer responsibility map
+## Defect found and correction
 
-1. **CORE** — canonical product identity, taxonomy, offering metadata, contracts and policy.
-2. **API** — official API surfaces, versioned contracts, authentication and transport adapters.
-3. **DATABASE** — database-provider and database-specific data access boundaries.
-4. **STORAGE** — durable records, objects, files, snapshots, backups and storage metadata.
-5. **ENGINE** — execution, processing, dispatch and runtime operations.
-6. **SERVER** — hosting, deployment, networking, observability and server operations.
-7. **CLOUD** — Google Cloud product catalogue and cloud integration boundary.
+Before this root-foundation update, `official_directory_catalog.py` contained **76** names while the canonical source index contained **109** names. The missing **33** entries came from the overlapping business/developer filters, including advertising, cloud, developer and enterprise offerings. The catalog snapshot and its tests are being aligned to the 109-name source index, with an exact parity assertion.
 
-These are repository-defined responsibilities, not Google's published internal architecture.
+## Architecture boundary
 
-## Scope and limitations
+- CORE owns provider identity, taxonomy, catalog metadata, readiness and policy boundaries.
+- API owns OAuth and transport adapters.
+- DATABASE/STORAGE own durable data boundaries.
+- ENGINE owns execution and dispatch.
+- SERVER/CLOUD own hosting and cloud operations.
+- A catalog entry or manager status is not evidence of OAuth authorization, entitlement, a deployed adapter or live Google connectivity.
 
-- Official directory membership proves catalogue listing only, not complete product research, API availability, entitlement, regional availability or live connection.
-- Product-specific capabilities must be supported by each product's official documentation.
-- The 188 Google Cloud documentation references are not automatically 188 separate products.
-- The API Discovery directory is a separate API-version inventory; its live payload is not yet archived in this branch.
-- OAuth, Google API calls, token storage, database writes, queues, billing and UI are not claimed as implemented by these metadata-only Core managers.
+## Validation status
 
-## Validation
-
-- Verified the current Core root directory count and all 109 expected official product package folder names from GitHub.
-- Verified sample newly added packages contain README, manifest, Python manager and PHP manager.
-- Python and PHP runtime tests have not been executed in this environment. Do not treat the test suite as passed until CI or a local run reports success.
+The source-to-folder counts above were checked against the live GitHub contents listing and the canonical JSON source indexes on the integration branch. The updated Python tests must pass in CI before this work is considered validated. PHP interoperability remains a metadata contract; no live Google API operation is claimed.
