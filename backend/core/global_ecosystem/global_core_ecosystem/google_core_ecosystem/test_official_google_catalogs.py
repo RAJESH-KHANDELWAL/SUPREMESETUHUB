@@ -36,12 +36,25 @@ def test_google_official_directory_snapshot_matches_canonical_source_index():
     assert len(catalog["products"]) == len(set(catalog["products"]))
 
 
-def test_every_official_directory_entry_has_its_mapped_core_folder():
+def test_every_official_directory_entry_has_managers_and_its_mapped_core_folder():
     source = json.loads(GOOGLE_PRODUCTS_INDEX.read_text(encoding="utf-8"))
+    canonical = json.loads(
+        (GOOGLE_CORE_ROOT / "product_ecosystem_index.json").read_text(encoding="utf-8")
+    )
+    canonical_folders = {Path(item["core_path"]).name for item in canonical["product_ecosystems"]}
+
     for item in source["products"]:
         folder = item["folder"]
         package_name = (folder if folder.startswith("google_") else f"google_{folder}") + "_core_ecosystem"
-        assert (GOOGLE_CORE_ROOT / package_name).is_dir(), item["display_name"]
+        package_path = GOOGLE_CORE_ROOT / package_name
+        assert package_path.is_dir(), item["display_name"]
+        assert (package_path / "manager.py").is_file(), item["display_name"]
+        assert (package_path / "manager.php").is_file(), item["display_name"]
+
+        # The 60 official-directory-only packages are expected to be flat.
+        # Canonical offering packages are handled by their separate product PRs.
+        if package_name not in canonical_folders:
+            assert not any(child.is_dir() for child in package_path.iterdir()), item["display_name"]
 
 
 def test_google_cloud_official_quick_reference_snapshot():
