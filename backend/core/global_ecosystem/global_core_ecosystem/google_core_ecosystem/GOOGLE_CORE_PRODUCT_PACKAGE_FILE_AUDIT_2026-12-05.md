@@ -141,3 +141,21 @@ In commit `0939036d6f295f6b1d8108b94f5ac6524f98ae34`, the active `.github/workfl
 
 The new workflow order has been committed. A successful run of that revised order has not yet been confirmed at the time this report was updated.
 
+
+
+## CI validation update — 2026-12-05
+
+- The official source registry contains 49 registered sources: 9 explicitly enabled for synchronization and 40 registered but disabled. The sync regression test was corrected to validate the explicit nine-source allowlist and to assert that Google API Discovery remains registered but disabled pending its source-specific snapshot/refresh workflow. No sources were enabled merely to satisfy a test count.
+- GitHub Actions run [47527603130](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47527603130) passed: 33 Python tests and PHP syntax validation of 345 files.
+- GitHub Actions run [47527724192](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47527724192) passed with both CI entry points executed independently: root runner and backend runner each completed the 33-test suite and 345-file PHP syntax scan. The workflow also verified byte-identical root/backend Python runners, PHP runners and READMEs, plus byte-identical YAML reference copies at `.github/workflow/` and `workflow/`.
+- The runnable temporary GitHub Actions workflow remains at `.github/workflows/ci-google-core-ecosystem-temporary.yml`. The two reference YAML copies outside `.github/workflows/` are not automatically discovered by GitHub Actions.
+
+## Remaining completeness work — not covered by the passing CI
+
+- All 109 official directory-listed product packages have their expected folders and root README/Python manager/PHP manager files. This is structural coverage, not complete product research.
+- The 109-entry directory index currently marks **all 109 detailed product profiles** as `pending_product_specific_official_source_verification`. These need evidence-backed product profiles; directory membership alone must not be presented as a complete profile.
+- Of the 63 packages without root-level `product_manifest.json`, 48 already use `ecosystem_manifest.json` and 15 use `catalog_scope.json`. Preserve these established contracts unless a package-specific compatibility review proves a change is needed.
+- 43 packages have no directly visible package-local test file or `tests/` directory. The shared 109-package contract test verifies structure and parses available metadata; it does not replace package-specific behavior tests.
+- The Google API Discovery endpoint remains registered but disabled and unsnapshotted. Its API/version records must be counted separately from product records.
+- The 188 Google Cloud documentation references require their own source/type reconciliation. They must not be added to the 109-product directory count or treated as 188 distinct products.
+- The passing CI validates the six configured Python test groups and PHP syntax. It does not prove all 229 Core package directories have behavioral coverage, does not run PHP behavior/integration tests, and does not establish live Google API/OAuth connectivity.
