@@ -102,6 +102,7 @@ The following official package folders did not expose a root-level `product_mani
 - Updated `scaffold_google_official_products.py` so newly generated manifests use the established `product_id` / `product_name` identity fields, explicit pending API status, and a metadata-only security boundary.
 - Normalized generated product IDs by removing a leading `google_` from the inventory slug and fixed generated manager class names so names such as Google Drive do not become `GoogleGoogleDriveCoreManager`.
 - Added `test_scaffold_google_official_products.py` with four unit tests for manifest identity, metadata-only manager declarations, class naming, and generated file set.
+- Connected that test file to the existing `.github/workflows/google-core-domain-tests.yml` workflow so it runs alongside the established Google Core test commands on pull requests to `main`.
 
 ## Validation status
 
