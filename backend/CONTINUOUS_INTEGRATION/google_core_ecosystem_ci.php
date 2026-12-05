@@ -7,7 +7,7 @@ declare(strict_types=1);
  * Mirrored at CONTINUOUS_INTEGRATION/ and backend/CONTINUOUS_INTEGRATION/.
  */
 
-function fail(string $message, int $code = 2): never
+function fail(string $message, int $code = 2): void
 {
     fwrite(STDERR, "GOOGLE CORE CI ERROR: {$message}\n");
     exit($code);
