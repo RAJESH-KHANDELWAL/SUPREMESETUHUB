@@ -5,7 +5,7 @@ from pathlib import Path
 from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.official_directory_catalog import get_catalog as get_google_catalog
 from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.google_cloud_official_catalog import get_catalog as get_cloud_catalog
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
+REPO_ROOT = Path(__file__).resolve().parents[5]
 GOOGLE_PRODUCTS_INDEX = (
     REPO_ROOT
     / "backend"
