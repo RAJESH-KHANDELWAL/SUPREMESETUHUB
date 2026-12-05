@@ -166,21 +166,33 @@ def test_all_109_official_directory_packages_have_a_valid_core_file_contract():
         # or through one shared metadata document consumed by both managers.
         # Do not require a manifest where the package uses inline identity.
         display_name = product["display_name"]
+        product_slug = slug.casefold()
 
-        def contains_product_name(value):
+        def contains_product_identity(value):
             if isinstance(value, dict):
-                return any(contains_product_name(item) for item in value.values())
+                return any(contains_product_identity(item) for item in value.values())
             if isinstance(value, list):
-                return any(contains_product_name(item) for item in value)
-            return isinstance(value, str) and value.casefold() == display_name.casefold()
+                return any(contains_product_identity(item) for item in value)
+            if isinstance(value, str):
+                normalized = value.casefold()
+                return normalized == display_name.casefold() or normalized == product_slug
+            return False
 
-        direct_identity = (
-            display_name.casefold() in python_manager.casefold()
-            and display_name.casefold() in php_manager.casefold()
+        # Some directory labels are consumer-facing aliases while the package
+        # uses its canonical product name/slug (for example, Google Translate
+        # and Google Cloud Translation). Require matching identity in both
+        # managers, either inline or through a shared declared metadata file.
+        direct_identity = any(
+            token in manager.casefold()
+            for token in (display_name.casefold(), product_slug)
+            for manager in (python_manager,)
+        ) and any(
+            token in php_manager.casefold()
+            for token in (display_name.casefold(), product_slug)
         )
         identity_metadata = [
             name for name, metadata in metadata_documents
-            if contains_product_name(metadata)
+            if contains_product_identity(metadata)
         ]
         metadata_identity = any(
             name in python_manager and name in php_manager
