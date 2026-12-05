@@ -124,3 +124,20 @@ The Core root also contains additional Google Cloud and technical packages. For 
 - This shared test is intended to cover package structure for the 43 folders without package-local tests; it does not replace product-specific behavioral tests.
 - The new test has been committed to the audit branch, but it has **not yet been executed**. No CI pass is claimed.
 
+## CI investigation — 2026-12-05
+
+The active PR workflow run for commit `710e9204ea833db7635b10fbb6b2c0c5af328f93` exposed the following:
+
+- Python syntax validation passed for the tracked Python files.
+- The focused Google Core test step was skipped because the earlier full `backend/test` discovery step failed.
+- The broad Python test discovery ran 248 tests and ended with 5 import errors. The common exception was:
+  `ModuleNotFoundError: No module named 'backend.server.global_ecosystem.global_server_ecosystem.google_server'`.
+- The import originates from `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/__init__.py`, which imports a sibling module that is absent from that directory's parent. This is a SERVER-layer package/import defect, not evidence of a missing Google Core product package.
+- A separate Python Core Database workflow also failed during its central database service test step with the same missing Google Server module import in its test output. The unrelated database failure has not been modified as part of this Google Core package audit.
+
+## CI sequencing correction
+
+In commit `0939036d6f295f6b1d8108b94f5ac6524f98ae34`, the active `.github/workflows/test-global-ecosystem.yml` workflow was updated so the focused Google Core test step runs immediately after backend test dependencies are installed and **before** broad `backend/test` discovery. This prevents unrelated broad-suite import errors from skipping the dedicated Google Core tests.
+
+The new workflow order has been committed. A successful run of that revised order has not yet been confirmed at the time this report was updated.
+
