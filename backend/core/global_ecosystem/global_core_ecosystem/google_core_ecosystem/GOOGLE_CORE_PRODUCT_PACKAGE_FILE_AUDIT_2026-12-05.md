@@ -116,3 +116,11 @@ The Core root also contains additional Google Cloud and technical packages. For 
 3. Compare Python/PHP manager contracts and metadata schemas, including the `product_manifest.json`, `ecosystem_manifest.json`, and `catalog_scope.json` variants.
 4. Execute the relevant Python and PHP test suites and record exact results.
 5. Continue the separate official Google Cloud catalogue reconciliation, keeping product, API, service, documentation and feature counts distinct.
+
+## Coverage improvement committed after the audit
+
+- Added a shared contract test at `backend/test/test_google_core_ecosystem.py`.
+- The test checks all 109 inventory entries for their exact package directory, `README.md`, Python manager, PHP manager, and at least one supported metadata contract (`product_manifest.json`, `ecosystem_manifest.json`, or `catalog_scope.json`). It also parses each present metadata JSON file.
+- This shared test is intended to cover package structure for the 43 folders without package-local tests; it does not replace product-specific behavioral tests.
+- The new test has been committed to the audit branch, but it has **not yet been executed**. No CI pass is claimed.
+
