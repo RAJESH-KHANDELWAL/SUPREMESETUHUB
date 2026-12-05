@@ -17,9 +17,7 @@
 
 ## Official catalogue reconciliation required
 
-The CORE `official_directory_catalog.py` snapshot contains 76 exact display-name rows. The separate official-data research catalogue reports 109 unique exact-display-name entries. The two source snapshots and their filters/counting rules are not yet reconciled.
-
-Do not publish one canonical Google product count until the source snapshots, duplicate handling, retrieval dates and folder mappings have been reconciled. Cloud documentation references, API versions, SDK packages, product families and commercial listings are separate counting units.
+The 2026-12-04 official directory snapshot contains 76 entries in For all, 27 in For business, and 19 in For developers. The filters overlap; the exact display-name union is 109. The CORE `official_directory_catalog.py` now represents all three filters and the 109-entry union. This is a dated directory snapshot, not Google's complete product universe. Cloud documentation references, API versions, SDK packages, product families and commercial listings are separate counting units.
 
 ## Package structure standard
 

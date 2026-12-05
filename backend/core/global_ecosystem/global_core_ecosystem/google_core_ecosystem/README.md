@@ -20,7 +20,7 @@ The provider-level Core layer owns Google's product identity, canonical product 
 
 ## Official catalogue scope
 
-The checked-in `official_directory_catalog.py` currently contains 76 exact display-name rows. A separate official-data research catalogue reports 109. These snapshots must be reconciled before a canonical count is published. Cloud documentation references, API versions, SDK packages, product families and commercial offerings use different counting units and must not be added together.
+The official Google Products Directory snapshot retrieved 2026-12-04 has 76 entries in **For all**, 27 in **For business**, and 19 in **For developers**. These filters overlap; the exact-display-name union is **109**. CORE's `official_directory_catalog.py` models all three filters and their union. This is a dated directory snapshot, not Google's complete product universe. Cloud documentation references, API versions, SDK packages, product families and commercial offerings use different counting units and must not be added together.
 
 Official directory listing proves catalogue membership only. It does not prove public API availability, commercial availability, entitlement, regional availability, live connection or implementation completeness.
 

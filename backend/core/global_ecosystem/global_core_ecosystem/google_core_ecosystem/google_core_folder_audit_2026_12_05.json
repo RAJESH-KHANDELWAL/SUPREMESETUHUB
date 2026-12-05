@@ -6053,9 +6053,9 @@
   "caveats": [
     "A folder suffix is a naming convention, not proof that the folder represents a distinct official Google product.",
     "Shared/internal, family, category, legacy, API-adjacent, SDK, feature, and duplicate concepts require classification before treating a candidate as a product.",
-    "The checked-in CORE official_directory_catalog.py contains 76 exact display-name rows, while the separate official-data research catalogue reports 109; these source snapshots must be reconciled before declaring one canonical directory count.",
     "Official directory presence does not prove API availability, commercial availability, entitlement, live connection, or product-specific implementation completeness.",
-    "Nested directories are repository layout findings; flattening must preserve imports, tests, contracts, and product identity."
+    "Nested directories are repository layout findings; flattening must preserve imports, tests, contracts, and product identity.",
+    "The official Products Directory snapshot has 76 For all entries, 27 For business entries, and 19 For developers entries; filters overlap and their exact-display-name union is 109. This is a dated directory snapshot, not a complete Google-wide total."
   ],
   "next_steps": [
     "Reconcile the official Google product directory snapshot and the 76-versus-109 catalogue discrepancy.",
@@ -6064,5 +6064,16 @@
     "Flatten verified product packages to direct files only; do not create nested directories inside product folders.",
     "Ensure each verified product folder has manager.py and manager.php, plus manifest, README, tests, and contracts where applicable.",
     "Run product tests and full CORE validation before merging the MASTER PR."
-  ]
+  ],
+  "catalogue_reconciliation": {
+    "source_url": "https://about.google/products/",
+    "snapshot_date": "2026-12-04",
+    "filter_counts": {
+      "for_all": 76,
+      "for_business": 27,
+      "for_developers": 19
+    },
+    "exact_display_name_union": 109,
+    "resolution": "76 is the For all filter only; 109 is the exact-display-name union across all three overlapping filters. This is a dated directory snapshot, not Google's complete product universe."
+  }
 }

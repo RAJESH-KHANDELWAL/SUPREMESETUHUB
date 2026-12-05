@@ -23,9 +23,7 @@ The last count is a union, not a sum: a folder may have both nested directories 
 
 ## Important catalogue discrepancy
 
-The checked-in CORE file `official_directory_catalog.py` currently contains **76** exact display-name rows. The separate official-data research catalogue reports **109** unique exact-display-name entries. These snapshots are not yet reconciled to the same source snapshot and counting method.
-
-Neither 76 nor 109 should be silently presented as the canonical total until the underlying official page snapshots, filters, duplicate handling, retrieval dates, and folder mappings are reconciled.
+The official Google Products Directory snapshot retrieved 2026-12-04 has 76 entries in **For all**, 27 in **For business**, and 19 in **For developers**. These filters overlap; the exact-display-name union is **109**. The CORE catalogue now models all three filters and their union. This is a dated directory snapshot, not Google's complete product universe.
 
 ## Folder classification rule
 
@@ -66,7 +64,7 @@ These failures are recorded as integration blockers; they are not repaired in th
 
 ## Next work sequence
 
-1. Reconcile the 76-versus-109 official directory catalogue.
+1. Keep the 109-entry official directory union synchronized with its dated source snapshot.
 2. Classify the 229 candidate folders.
 3. Process verified product packages one at a time in separate PRs targeting the MASTER integration branch.
 4. Flatten each verified package and validate its managers, imports and tests.
