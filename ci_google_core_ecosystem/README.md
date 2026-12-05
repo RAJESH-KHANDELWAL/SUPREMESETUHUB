@@ -8,20 +8,20 @@ Both directories contain identical CI runners:
 Run the combined Python regression suite and PHP syntax validation from the repository root:
 
 ```bash
-php ci_google_core_ecosystem/google_core_ecosystem_ci.php
+php ci_google_core_ecosystem/ci_google_core_ecosystem.php
 ```
 
 The mirrored entry point is also available:
 
 ```bash
-php backend/ci_google_core_ecosystem/google_core_ecosystem_ci.php
+php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
 ```
 
 Python-only commands:
 
 ```bash
-python ci_google_core_ecosystem/google_core_ecosystem_ci.py
-python backend/ci_google_core_ecosystem/google_core_ecosystem_ci.py
+python ci_google_core_ecosystem/ci_google_core_ecosystem.py
+python backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
 ```
 
 The Python runner executes six Google Core test groups. The PHP runner then recursively checks PHP syntax using `php -l` under:
