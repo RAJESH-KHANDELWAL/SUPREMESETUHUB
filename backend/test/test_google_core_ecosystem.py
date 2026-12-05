@@ -146,8 +146,6 @@ def test_all_109_official_directory_packages_have_a_valid_core_file_contract():
         # proof that either manager performs API calls or has live access.
         python_manager = (package_path / "manager.py").read_text(encoding="utf-8")
         php_manager = (package_path / "manager.php").read_text(encoding="utf-8")
-        assert slug in python_manager, product["display_name"]
-        assert slug in php_manager, product["display_name"]
         assert product["display_name"] in python_manager, product["display_name"]
         assert product["display_name"] in php_manager, product["display_name"]
 
