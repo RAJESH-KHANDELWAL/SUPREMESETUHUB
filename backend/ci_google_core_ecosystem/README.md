@@ -7,7 +7,7 @@ This directory contains the repository-level Google Core CI entry points.
 Run both Python regression tests and PHP syntax checks:
 
 ```bash
-php ci_google_core_ecosystem/google_core_ecosystem_ci.php
+php backend/ci_google_core_ecosystem/google_core_ecosystem_ci.php
 ```
 
 The combined PHP runner:
@@ -22,7 +22,7 @@ Set `PYTHON` if the Python executable is not named `python3` (or `python` on Win
 ## Python-only run
 
 ```bash
-python ci_google_core_ecosystem/google_core_ecosystem_ci.py
+python backend/ci_google_core_ecosystem/google_core_ecosystem_ci.py
 ```
 
 Or use the mirrored backend entry point:
