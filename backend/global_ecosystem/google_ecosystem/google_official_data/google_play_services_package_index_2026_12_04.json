@@ -1,0 +1,1204 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "google_play_services_package_index",
+  "source_url": "https://developers.google.com/android/reference/packages",
+  "retrieved_at_utc": "2026-12-04",
+  "source_kind": "official_android_reference_package_index",
+  "record_count": 132,
+  "records": [
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-ads",
+      "package_namespace": "com.google.android.gms.ads",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-ads-identifier",
+      "package_namespace": "com.google.android.gms.ads.identifier",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-appindex",
+      "package_namespace": "com.google.android.gms.appindex",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-appindex-builders",
+      "package_namespace": "com.google.android.gms.appindex.builders",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-appsearch",
+      "package_namespace": "com.google.android.gms.appsearch",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-appsearch-exceptions",
+      "package_namespace": "com.google.android.gms.appsearch.exceptions",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-appsearch-observer",
+      "package_namespace": "com.google.android.gms.appsearch.observer",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-appsearch-util",
+      "package_namespace": "com.google.android.gms.appsearch.util",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-appset",
+      "package_namespace": "com.google.android.gms.appset",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth",
+      "package_namespace": "com.google.android.gms.auth",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-account",
+      "package_namespace": "com.google.android.gms.auth.account",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-api-accounttransfer",
+      "package_namespace": "com.google.android.gms.auth.api.accounttransfer",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-api",
+      "package_namespace": "com.google.android.gms.auth.api",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-api-identity",
+      "package_namespace": "com.google.android.gms.auth.api.identity",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-api-phone",
+      "package_namespace": "com.google.android.gms.auth.api.phone",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-blockstore",
+      "package_namespace": "com.google.android.gms.auth.blockstore",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-blockstore-restorecredential",
+      "package_namespace": "com.google.android.gms.auth.blockstore.restorecredential",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-managed-password",
+      "package_namespace": "com.google.android.gms.auth.managed.password",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-awareness",
+      "package_namespace": "com.google.android.gms.awareness",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-awareness-fence",
+      "package_namespace": "com.google.android.gms.awareness.fence",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-awareness-snapshot",
+      "package_namespace": "com.google.android.gms.awareness.snapshot",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-awareness-state",
+      "package_namespace": "com.google.android.gms.awareness.state",
+      "index_section": "A",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-api-signin",
+      "package_namespace": "com.google.android.gms.auth.api.signin",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-common",
+      "package_namespace": "com.google.android.gms.common",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-common-api",
+      "package_namespace": "com.google.android.gms.common.api",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-common-data",
+      "package_namespace": "com.google.android.gms.common.data",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-common-images",
+      "package_namespace": "com.google.android.gms.common.images",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-common-moduleinstall",
+      "package_namespace": "com.google.android.gms.common.moduleinstall",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-common-testing",
+      "package_namespace": "com.google.android.gms.common.testing",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-actions",
+      "package_namespace": "com.google.android.gms.actions",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-security",
+      "package_namespace": "com.google.android.gms.security",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-firebase",
+      "package_namespace": "com.google.firebase",
+      "index_section": "B",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-camera-feature-combination-query",
+      "package_namespace": "com.google.android.gms.camera.feature.combination.query",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cameralowlight",
+      "package_namespace": "com.google.android.gms.cameralowlight",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast",
+      "package_namespace": "com.google.android.gms.cast",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast-framework",
+      "package_namespace": "com.google.android.gms.cast.framework",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast-framework-devicesuggestions",
+      "package_namespace": "com.google.android.gms.cast.framework.devicesuggestions",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast-framework-media",
+      "package_namespace": "com.google.android.gms.cast.framework.media",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast-framework-media-uicontroller",
+      "package_namespace": "com.google.android.gms.cast.framework.media.uicontroller",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast-framework-media-widget",
+      "package_namespace": "com.google.android.gms.cast.framework.media.widget",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast-tv",
+      "package_namespace": "com.google.android.gms.cast.tv",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast-tv-cac",
+      "package_namespace": "com.google.android.gms.cast.tv.cac",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cast-tv-media",
+      "package_namespace": "com.google.android.gms.cast.tv.media",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-cloudmessaging",
+      "package_namespace": "com.google.android.gms.cloudmessaging",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-net",
+      "package_namespace": "com.google.android.gms.net",
+      "index_section": "C",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-deviceperformance",
+      "package_namespace": "com.google.android.gms.deviceperformance",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-auth-managed-deviceposture",
+      "package_namespace": "com.google.android.gms.auth.managed.deviceposture",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-drive",
+      "package_namespace": "com.google.android.gms.drive",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-drive-events",
+      "package_namespace": "com.google.android.gms.drive.events",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-drive-metadata",
+      "package_namespace": "com.google.android.gms.drive.metadata",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-drive-query",
+      "package_namespace": "com.google.android.gms.drive.query",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-drive-widget",
+      "package_namespace": "com.google.android.gms.drive.widget",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-dtdi",
+      "package_namespace": "com.google.android.gms.dtdi",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-dtdi-analytics",
+      "package_namespace": "com.google.android.gms.dtdi.analytics",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-dtdi-core",
+      "package_namespace": "com.google.android.gms.dtdi.core",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-dtdi-halfsheet",
+      "package_namespace": "com.google.android.gms.dtdi.halfsheet",
+      "index_section": "D",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fido",
+      "package_namespace": "com.google.android.gms.fido",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fido-common",
+      "package_namespace": "com.google.android.gms.fido.common",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fido-fido2",
+      "package_namespace": "com.google.android.gms.fido.fido2",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fido-fido2-api-common",
+      "package_namespace": "com.google.android.gms.fido.fido2.api.common",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fido-u2f",
+      "package_namespace": "com.google.android.gms.fido.u2f",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fido-u2f-api-common",
+      "package_namespace": "com.google.android.gms.fido.u2f.api.common",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fido-u2f-api-messagebased",
+      "package_namespace": "com.google.android.gms.fido.u2f.api.messagebased",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fitness",
+      "package_namespace": "com.google.android.gms.fitness",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fitness-data",
+      "package_namespace": "com.google.android.gms.fitness.data",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fitness-request",
+      "package_namespace": "com.google.android.gms.fitness.request",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fitness-result",
+      "package_namespace": "com.google.android.gms.fitness.result",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fitness-service",
+      "package_namespace": "com.google.android.gms.fitness.service",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-fraudprotect",
+      "package_namespace": "com.google.android.gms.fraudprotect",
+      "index_section": "F",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-games",
+      "package_namespace": "com.google.android.gms.games",
+      "index_section": "G",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-games-achievement",
+      "package_namespace": "com.google.android.gms.games.achievement",
+      "index_section": "G",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-games-event",
+      "package_namespace": "com.google.android.gms.games.event",
+      "index_section": "G",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-games-gamessignin",
+      "package_namespace": "com.google.android.gms.games.gamessignin",
+      "index_section": "G",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-games-leaderboard",
+      "package_namespace": "com.google.android.gms.games.leaderboard",
+      "index_section": "G",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-games-playergameevent",
+      "package_namespace": "com.google.android.gms.games.playergameevent",
+      "index_section": "G",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-games-snapshot",
+      "package_namespace": "com.google.android.gms.games.snapshot",
+      "index_section": "G",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-games-stats",
+      "package_namespace": "com.google.android.gms.games.stats",
+      "index_section": "G",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-home-matter",
+      "package_namespace": "com.google.android.gms.home.matter",
+      "index_section": "H",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-identity-intents",
+      "package_namespace": "com.google.android.gms.identity.intents",
+      "index_section": "I",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-identity-intents-model",
+      "package_namespace": "com.google.android.gms.identity.intents.model",
+      "index_section": "I",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-identitycredentials",
+      "package_namespace": "com.google.android.gms.identitycredentials",
+      "index_section": "I",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-identitycredentials-provider",
+      "package_namespace": "com.google.android.gms.identitycredentials.provider",
+      "index_section": "I",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-iid",
+      "package_namespace": "com.google.android.gms.iid",
+      "index_section": "I",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-instantapps",
+      "package_namespace": "com.google.android.gms.instantapps",
+      "index_section": "I",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-litert",
+      "package_namespace": "com.google.android.gms.litert",
+      "index_section": "L",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-tflite-java",
+      "package_namespace": "com.google.android.gms.tflite.java",
+      "index_section": "L",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-location",
+      "package_namespace": "com.google.android.gms.location",
+      "index_section": "L",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-maps",
+      "package_namespace": "com.google.android.gms.maps",
+      "index_section": "M",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-maps-model",
+      "package_namespace": "com.google.android.gms.maps.model",
+      "index_section": "M",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-media-effect-enhancement",
+      "package_namespace": "com.google.android.gms.media.effect.enhancement",
+      "index_section": "M",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-media-effect-studiosound",
+      "package_namespace": "com.google.android.gms.media.effect.studiosound",
+      "index_section": "M",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-mlkit",
+      "package_namespace": "com.google.mlkit",
+      "index_section": "M",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-nearby",
+      "package_namespace": "com.google.android.gms.nearby",
+      "index_section": "N",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-nearby-connection",
+      "package_namespace": "com.google.android.gms.nearby.connection",
+      "index_section": "N",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-nearby-fastpair",
+      "package_namespace": "com.google.android.gms.nearby.fastpair",
+      "index_section": "N",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-nearby-messages",
+      "package_namespace": "com.google.android.gms.nearby.messages",
+      "index_section": "N",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-nearby-messages-audio",
+      "package_namespace": "com.google.android.gms.nearby.messages.audio",
+      "index_section": "N",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-nearby-uwb",
+      "package_namespace": "com.google.android.gms.nearby.uwb",
+      "index_section": "N",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-oss-licenses",
+      "package_namespace": "com.google.android.gms.oss.licenses",
+      "index_section": "O",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-oss-licenses-v2",
+      "package_namespace": "com.google.android.gms.oss.licenses.v2",
+      "index_section": "O",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-ads-interactivemedia-pal",
+      "package_namespace": "com.google.ads.interactivemedia.pal",
+      "index_section": "P",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-panorama",
+      "package_namespace": "com.google.android.gms.panorama",
+      "index_section": "P",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-pay",
+      "package_namespace": "com.google.android.gms.pay",
+      "index_section": "P",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-location-places",
+      "package_namespace": "com.google.android.gms.location.places",
+      "index_section": "P",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-recaptcha",
+      "package_namespace": "com.google.android.gms.recaptcha",
+      "index_section": "R",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-recaptchabase",
+      "package_namespace": "com.google.android.gms.recaptchabase",
+      "index_section": "R",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-remotegestures",
+      "package_namespace": "com.google.android.gms.remotegestures",
+      "index_section": "R",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-safetynet",
+      "package_namespace": "com.google.android.gms.safetynet",
+      "index_section": "S",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-vending-verifier",
+      "package_namespace": "com.google.android.vending.verifier",
+      "index_section": "S",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-stats",
+      "package_namespace": "com.google.android.gms.stats",
+      "index_section": "S",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-streamprotect",
+      "package_namespace": "com.google.android.gms.streamprotect",
+      "index_section": "S",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-tagmanager",
+      "package_namespace": "com.google.android.gms.tagmanager",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-tagmanager-legacy",
+      "package_namespace": "com.google.android.gms.tagmanager.legacy",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-tasks",
+      "package_namespace": "com.google.android.gms.tasks",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-litert-client",
+      "package_namespace": "com.google.android.gms.litert.client",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-tflite-client",
+      "package_namespace": "com.google.android.gms.tflite.client",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-tflite-acceleration",
+      "package_namespace": "com.google.android.gms.tflite.acceleration",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-tflite-gpu-support",
+      "package_namespace": "com.google.android.gms.tflite.gpu.support",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-tflite-java",
+      "package_namespace": "com.google.android.gms.tflite.java",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-threadnetwork",
+      "package_namespace": "com.google.android.gms.threadnetwork",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-time",
+      "package_namespace": "com.google.android.gms.time",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-time-trustedtime",
+      "package_namespace": "com.google.android.gms.time.trustedtime",
+      "index_section": "T",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-vision-barcode",
+      "package_namespace": "com.google.android.gms.vision.barcode",
+      "index_section": "V",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-vision-face",
+      "package_namespace": "com.google.android.gms.vision.face",
+      "index_section": "V",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-vision-text",
+      "package_namespace": "com.google.android.gms.vision.text",
+      "index_section": "V",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-vision",
+      "package_namespace": "com.google.android.gms.vision",
+      "index_section": "V",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-wallet",
+      "package_namespace": "com.google.android.gms.wallet",
+      "index_section": "W",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-wallet-button",
+      "package_namespace": "com.google.android.gms.wallet.button",
+      "index_section": "W",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-wallet-callback",
+      "package_namespace": "com.google.android.gms.wallet.callback",
+      "index_section": "W",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-wallet-contract",
+      "package_namespace": "com.google.android.gms.wallet.contract",
+      "index_section": "W",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-wallet-wobs",
+      "package_namespace": "com.google.android.gms.wallet.wobs",
+      "index_section": "W",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    },
+    {
+      "canonical_candidate_id": "google-play-services-package:com-google-android-gms-wearable",
+      "package_namespace": "com.google.android.gms.wearable",
+      "index_section": "W",
+      "source_id": "google_play_services_package_index",
+      "entity_type": "java_package_namespace",
+      "verification_status": "OFFICIAL_REFERENCE_PACKAGE_NAMESPACE",
+      "ownership_note": "Namespace/package reference only; not an independent product or SDK dependency."
+    }
+  ],
+  "count_semantics": "Distinct package namespace rows transcribed from the visible official Package Index sections surfaced in the 2026-12-04 source review; not product/API/SDK dependency/class counts.",
+  "warnings": [
+    "Package namespaces can be nested and overlap; do not sum with dependency catalogue entries.",
+    "A namespace is not automatically a separately installable SDK or product.",
+    "This is a dated source snapshot; the crawler can refresh and diff the full page."
+  ]
+}

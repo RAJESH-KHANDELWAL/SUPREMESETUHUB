@@ -25,6 +25,7 @@ ALLOWED_HOST_SUFFIXES = (
     "google.com",
     "googleapis.com",
     "google.dev",
+    "google",
     "android.com",
     "youtube.com",
 )

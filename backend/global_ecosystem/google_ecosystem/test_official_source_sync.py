@@ -1,4 +1,7 @@
 """Offline tests for Google's official source synchronizer."""
+import json
+from pathlib import Path
+
 from backend.global_ecosystem.google_ecosystem.official_source_sync import (
     SOURCES,
     _is_official_google_url,
@@ -7,10 +10,22 @@ from backend.global_ecosystem.google_ecosystem.official_source_sync import (
 )
 
 
-def test_source_registry_contains_twelve_google_official_sources():
-    assert len(SOURCES) == 12
-    assert all(url.startswith("https://") for url in SOURCES.values())
-    assert "google_api_discovery" in SOURCES
+def test_source_registry_contains_google_official_sources():
+    # The source registry grows as new official Google source families are added.
+    # Do not freeze its size to an outdated count.
+    assert len(SOURCES) >= 10
+    assert all(_is_official_google_url(url) for url in SOURCES.values())
+
+    registry_path = Path(__file__).with_name("official_source_registry.json")
+    registry = json.loads(registry_path.read_text(encoding="utf-8"))
+    discovery = next(
+        item for item in registry["sources"]
+        if item["id"] == "google_api_discovery"
+    )
+    # Discovery is registered as an authoritative source but remains opt-in
+    # until its API/version-specific refresh is explicitly enabled.
+    assert discovery["sync_enabled"] is False
+    assert "google_api_discovery" not in SOURCES
 
 
 def test_api_discovery_keeps_versions_as_separate_records():

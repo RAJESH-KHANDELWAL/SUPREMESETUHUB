@@ -9,6 +9,13 @@ PROVIDER_IDS = (
     "abelohost", "aws", "azure", "cloudflare", "digitalocean",
     "google", "hostinger", "microsoft", "vicetemple",
 )
+SERVER_LAYER_PACKAGES = {"google": "google_server_ecosystem"}
+
+
+def server_layer_package(provider_id):
+    return SERVER_LAYER_PACKAGES.get(provider_id, f"{provider_id}_server_server_ecosystem")
+
+
 SERVICE_SUFFIXES = (
     "vpn", "vps", "cloud", "web", "cloud_web", "dedicated",
     "edge", "application", "database",
@@ -22,7 +29,7 @@ class ProviderEcosystemStructureTests(unittest.TestCase):
         for provider_id in PROVIDER_IDS:
             self.assertEqual(
                 rows[provider_id].package,
-                f"{provider_id}_server_server_ecosystem",
+                server_layer_package(provider_id),
             )
 
     def test_every_provider_package_imports_and_declares_identity(self):
@@ -39,7 +46,7 @@ class ProviderEcosystemStructureTests(unittest.TestCase):
         for provider_id in PROVIDER_IDS:
             with self.subTest(provider=provider_id):
                 module = importlib.import_module(
-                    f"{BASE}.{provider_id}_server_server_ecosystem"
+                    f"{BASE}.{server_layer_package(provider_id)}"
                 )
                 self.assertEqual(module.PROVIDER_ID, provider_id)
                 self.assertEqual(module.OWNING_DOMAIN, "SERVER")
@@ -83,7 +90,7 @@ class ProviderEcosystemStructureTests(unittest.TestCase):
     def test_catalog_exposes_canonical_package_names(self):
         packages = {row["provider_id"]: row["package"] for row in list_providers()}
         for provider_id in PROVIDER_IDS:
-            self.assertEqual(packages[provider_id], f"{provider_id}_server_server_ecosystem")
+            self.assertEqual(packages[provider_id], server_layer_package(provider_id))
 
 
 if __name__ == "__main__":
