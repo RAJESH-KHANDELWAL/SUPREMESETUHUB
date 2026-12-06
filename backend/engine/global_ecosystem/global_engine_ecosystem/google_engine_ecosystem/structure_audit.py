@@ -96,7 +96,7 @@ def audit_structure() -> dict[str, Any]:
                     capabilities = []
                 if not isinstance(live_verified, bool):
                     matrix_evidence_issues.append(f"{package}: live_integration_verified must be boolean")
-                if status_value == "OFFICIAL_TECHNICAL_EVIDENCE_FOUND":
+                if status_value in {"OFFICIAL_TECHNICAL_EVIDENCE_FOUND", "LIVE_INTEGRATION_VERIFIED"}:
                     technical_mapping_verified_count += 1
                     if not capabilities:
                         matrix_evidence_issues.append(f"{package}: verified mapping has no engine_capabilities")
