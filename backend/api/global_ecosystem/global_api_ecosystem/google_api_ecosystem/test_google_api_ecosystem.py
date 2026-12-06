@@ -3,7 +3,9 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.product_catalog import GOOGLE_API_PRODUCTS\n\nfrom backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem import (
+from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.product_catalog import GOOGLE_API_PRODUCTS
+
+from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem import (
     GOOGLE_API_ECOSYSTEM,
     get_manager,
 )
