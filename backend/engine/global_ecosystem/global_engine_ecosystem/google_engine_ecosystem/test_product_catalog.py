@@ -65,6 +65,12 @@ class ProductCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ENGINE_SUPPLEMENTAL_PRODUCT_MISSING_CLASSIFICATION"):
             product_catalog._validate_index(data)
 
+    def test_rejects_unknown_inventory_classification(self):
+        data = product_catalog.load_index()
+        data["product_ecosystems"][0]["inventory_class"] = "UNRECOGNIZED"
+        with self.assertRaisesRegex(ValueError, "INVALID_ENGINE_INVENTORY_CLASS"):
+            product_catalog._validate_index(data)
+
 
 if __name__ == "__main__":
     unittest.main()
