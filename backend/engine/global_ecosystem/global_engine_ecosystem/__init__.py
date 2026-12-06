@@ -1,5 +1,20 @@
-"""Global Engine Ecosystem foundation."""
+"""Public exports for the GLOBAL ENGINE ECOSYSTEM."""
+from .manager import (
+    CATEGORIES,
+    PROVIDER_ECOSYSTEMS,
+    ROOT,
+    ROOT_ID,
+    EcosystemManager,
+    GlobalEcosystemManager,
+    get_catalog,
+    get_category_catalog,
+    get_provider_catalog,
+)
 
-from .manager import EngineManager
+LAYER = "ENGINE"
 
-__all__ = ["EngineManager"]
+__all__ = [
+    "LAYER", "ROOT", "ROOT_ID", "CATEGORIES", "PROVIDER_ECOSYSTEMS",
+    "get_catalog", "get_category_catalog", "get_provider_catalog",
+    "EcosystemManager", "GlobalEcosystemManager",
+]
