@@ -1,4 +1,4 @@
-name: GLOBAL ENGINE Ecosystem Test
+name: GLOBAL ENGINE ECOSYSTEM CI
 
 on:
   push:
@@ -8,6 +8,8 @@ on:
       - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
       - "backend/test/test_global_engine_provider_hierarchy.py"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "ci_global_engine_ecosystem/**"
+      - "backend/ci_global_engine_ecosystem/**"
       - ".github/workflows/test-global-engine-ecosystem.yml"
   pull_request:
     branches: [main]
@@ -16,6 +18,8 @@ on:
       - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
       - "backend/test/test_global_engine_provider_hierarchy.py"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "ci_global_engine_ecosystem/**"
+      - "backend/ci_global_engine_ecosystem/**"
       - ".github/workflows/test-global-engine-ecosystem.yml"
   workflow_dispatch:
 
@@ -23,20 +27,44 @@ permissions:
   contents: read
 
 jobs:
-  test-global-engine:
+  global-engine-ci:
+    name: ENGINE regression, mirrored runners and PHP syntax
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Check out repository
         uses: actions/checkout@v4
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install test dependencies
-        run: python -m pip install pytest
-      - name: Run ENGINE hierarchy and master catalog tests
-        run: >-
-          python -m pytest
-          backend/test/test_global_engine_provider_hierarchy.py
-          backend/test/test_global_supreme_ecosystem_catalog.py
-          -q
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+
+      - name: Install backend and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+
+      - name: Run root ENGINE CI entry point
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_global_engine_ecosystem/ci_global_engine_ecosystem.php
+
+      - name: Run backend ENGINE CI entry point independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_global_engine_ecosystem/ci_global_engine_ecosystem.php
+
+      - name: Verify root and backend CI mirrors
+        run: |
+          cmp ci_global_engine_ecosystem/ci_global_engine_ecosystem.py backend/ci_global_engine_ecosystem/ci_global_engine_ecosystem.py
+          cmp ci_global_engine_ecosystem/ci_global_engine_ecosystem.php backend/ci_global_engine_ecosystem/ci_global_engine_ecosystem.php
+          cmp ci_global_engine_ecosystem/README.md backend/ci_global_engine_ecosystem/README.md
