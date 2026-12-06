@@ -3,7 +3,7 @@
   "provider": "Google",
   "catalog_id": "GOOGLE_CORE_PRODUCT_PACKAGE_COVERAGE_AUDIT",
   "snapshot_date": "2026-12-04",
-  "main_base_sha": "2603499040901df8eaff39fbb2fc7cd43b743718",
+  "main_base_sha": "f824dfb0609ee5219ea22e50d2e7dcab74ce07f4",
   "core_root": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem",
   "counts": {
     "existing_google_core_product_package_directories_before_expansion": 187,
@@ -50,15 +50,19 @@
     "backend_entry_point_tests_passed": 36,
     "php_files_syntax_checked_per_entry_point": 345,
     "php_syntax_checks_per_workflow_run": 690,
-    "push_run_id": 47599525143,
-    "pull_request_run_id": 47599528355,
+    "push_run_id": 47602798242,
+    "pull_request_run_id": 47602802437,
     "live_google_connections_verified": 0,
     "api_calls_performed": 0,
-    "caveat": "The CI is offline regression and PHP syntax validation; it does not prove live provider connectivity or complete behavior across all 229 packages."
+    "caveat": "The CI is offline regression and PHP syntax validation; it does not prove live provider connectivity or complete behavior across all 229 packages.",
+    "main_push_google_core_run_id": 47603274367,
+    "main_push_full_core_test_run_id": 47603274355,
+    "full_backend_test_steps_passed": 29,
+    "full_repository_php_8_3_8_5_status": "in_progress_at_merge; main push rerun started"
   },
   "workflow_cleanup": {
     "permanent_google_core_domain_workflow_updated": true,
-    "permanent_workflow_run_status": "queued_or_in_progress",
+    "permanent_workflow_run_status": "feature-branch-push-and-pull-request-pass; main-push-validation-in_progress",
     "temporary_google_core_workflow_removed": true,
     "reference_copies_preserved": [
       ".github/workflow/test_google_core_ecosystem.yml",
@@ -69,5 +73,11 @@
       ".github/workflows/test-global-ecosystem.yml"
     ],
     "separate_python_core_database_workflow_deletion_remains_as_previously_directed": true
+  },
+  "main_update": {
+    "merged": true,
+    "pull_request_number": 739,
+    "merge_commit_sha": "f824dfb0609ee5219ea22e50d2e7dcab74ce07f4",
+    "merged_at": "2026-12-06T03:26:36Z"
   }
 }
