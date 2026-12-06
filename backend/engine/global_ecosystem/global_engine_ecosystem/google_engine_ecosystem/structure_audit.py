@@ -164,6 +164,8 @@ def audit_structure() -> dict[str, Any]:
                     index_supplemental_count += 1
                     if not product_id.startswith("engine_extension_"):
                         index_classification_issues.append(row["folder"])
+                elif inventory_class is not None:
+                    index_classification_issues.append(row["folder"])
                 elif product_id.startswith("engine_extension_"):
                     index_classification_issues.append(row["folder"])
                 else:
