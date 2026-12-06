@@ -17,6 +17,6 @@ final class GovernanceManager
     public static function status(): array
     {
         $data = self::catalog();
-        return ['success' => true, 'component' => 'governance', 'ecosystem_type' => 'CORE', 'read_only' => true, 'production_ready' => false, 'catalog_count' => count($data['control_areas] ?? [])];
+        return ['success' => true, 'component' => 'governance', 'ecosystem_type' => 'CORE', 'read_only' => true, 'production_ready' => false, 'catalog_count' => count($data['control_areas'] ?? [])];
     }
 }
