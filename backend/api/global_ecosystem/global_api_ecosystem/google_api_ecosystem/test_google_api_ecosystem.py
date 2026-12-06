@@ -175,3 +175,79 @@ def test_official_api_assessment_rejects_invalid_discovery_payload():
 
     with pytest.raises(TypeError, match="DISCOVERY_DOCUMENT_MUST_BE_AN_OBJECT"):
         get_api_assessment([])
+
+
+def test_shared_transport_injects_credentials_and_returns_structured_response():
+    from .transport import GoogleRESTAPIService
+
+    captured = {}
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body, timeout=timeout)
+        return {"status_code": 200, "headers": {"Content-Type": "application/json"}, "body": {"ok": True}}
+
+    service = GoogleRESTAPIService(transport=fake_transport, timeout_seconds=7)
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    result = service.request_response(
+        "GET", "files", access_token="test-token", query={"pageSize": 10}
+    )
+    assert result["status_code"] == 200
+    assert result["body"] == {"ok": True}
+    assert captured["url"] == "https://drive.googleapis.com/drive/v3/files?pageSize=10"
+    assert captured["headers"]["Authorization"] == "Bearer test-token"
+    assert captured["timeout"] == 7
+
+
+def test_shared_transport_rejects_header_injection_and_reserved_headers():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {})
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    with pytest.raises(ValueError, match="INVALID_OR_RESERVED_HTTP_HEADER"):
+        service.request("GET", "files", access_token="token", headers={"X-Test": "ok\\nInjected: yes"})
+    with pytest.raises(ValueError, match="INVALID_OR_RESERVED_HTTP_HEADER"):
+        service.request("GET", "files", access_token="token", headers={"Authorization": "Bearer attacker"})
+
+
+def test_shared_transport_maps_http_errors_to_sanitized_exception():
+    import pytest
+    from .transport import GoogleAPIRequestError, GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(
+        transport=lambda *args: {"status_code": 403, "headers": {}, "body": {"private": "provider detail"}}
+    )
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    with pytest.raises(GoogleAPIRequestError, match="GOOGLE_API_HTTP_ERROR:403") as caught:
+        service.request("GET", "files", access_token="token")
+    assert caught.value.status_code == 403
+    assert "provider detail" not in str(caught.value)
+
+
+def test_compatibility_client_delegates_to_shared_transport():
+    from .client import GoogleAPIClient
+
+    captured = {}
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body, timeout=timeout)
+        return {"status_code": 200, "headers": {}, "body": {"delegated": True}}
+
+    client = GoogleAPIClient(lambda: "client-token", transport=fake_transport)
+    result = client.request(
+        "GET",
+        "https://www.googleapis.com/drive/v3/files?corpora=user",
+        params={"pageSize": 5},
+    )
+    assert result["body"] == {"delegated": True}
+    assert captured["url"] == "https://www.googleapis.com/drive/v3/files?corpora=user&pageSize=5"
+    assert captured["headers"]["Authorization"] == "Bearer client-token"
+
+
+def test_compatibility_client_rejects_non_google_hosts_and_nonstandard_ports():
+    import pytest
+    from .client import GoogleAPIClient
+
+    client = GoogleAPIClient(lambda: "token", transport=lambda *args: {})
+    with pytest.raises(ValueError, match="GOOGLE_API_URL_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
+        client.request("GET", "https://googleapis.com.attacker.example/v1/test")
+    with pytest.raises(ValueError, match="GOOGLE_API_URL_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
+        client.request("GET", "https://www.googleapis.com:8443/v1/test")
