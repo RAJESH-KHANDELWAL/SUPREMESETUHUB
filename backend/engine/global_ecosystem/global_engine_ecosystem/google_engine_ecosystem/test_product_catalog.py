@@ -1,9 +1,5 @@
 """Offline contract tests for the Google ENGINE product index."""
-import json
-import tempfile
 import unittest
-from pathlib import Path
-from unittest.mock import patch
 
 from . import product_catalog
 
