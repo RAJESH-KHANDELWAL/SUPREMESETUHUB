@@ -21,6 +21,25 @@ These are repository-defined responsibility boundaries, not Google's published i
 ## Product structure
 Each Google product has a corresponding direct child folder named `google_<product_slug>_api_ecosystem/`, matching the Core product slug where a verified mapping exists. Its product-level entry points are `manager.py` and `manager.php`. Preserve existing adapters and supporting files where they are correct; do not create nested product-name or parallel API trees.
 
+## Canonical inventory reconciliation
+- The current API product catalog contains **129** unique product IDs and **129** unique API package folders.
+- Those 129 product IDs match the canonical Google Core `product_ecosystem_index.json` exactly.
+- All 129 canonical API package folders exist and contain both `manager.py` and `manager.php`.
+- The provider API family registry contains **23** adapter families across **5** service groups; all 23 registered family folders contain `service.py`.
+- The API root also contains **25 additional `google_*_api_ecosystem` directories** that are not currently represented in the 129-product canonical catalog. Preserve them; do not count them as canonical products, delete them, or add them to the catalog until their Core product mapping and purpose are verified.
+- Current catalog assessment: **109 `NOT_VERIFIED`** and **20 `NO_OFFICIAL_API_RECORDED`**. These are catalog states, not proof that APIs are absent or available. Do not promote a record to `VERIFIED_OFFICIAL_API` without current official documentation review.
+
+## Standalone CI
+Run from the repository root:
+```bash
+php ci_google_api_ecosystem/ci_google_api_ecosystem.php
+```
+The identical backend copy can also run independently:
+```bash
+php backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+```
+Both runners execute the Python regression suite, verify mirrored runner parity, lint PHP files under this API root, and validate provider-level Python/PHP status metadata parity. This is offline structural and regression validation; it does not prove live Google connectivity.
+
 ## API verification rules
 - `VERIFIED_OFFICIAL_API` may be used only after checking current official documentation.
 - `NOT_VERIFIED` means a legacy catalog names an API but its current product mapping and contract still require verification.
