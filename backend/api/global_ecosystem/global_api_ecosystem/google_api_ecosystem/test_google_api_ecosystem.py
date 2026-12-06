@@ -340,3 +340,11 @@ def test_registered_rest_api_families_share_the_canonical_transport():
         assert instance.build_url("health").startswith(adapter.API_ROOT.rstrip("/") + "/")
         assert instance.status()["live_connection_verified"] is False
 
+def test_gmail_oauth_rejects_mismatched_state_before_token_exchange():
+    import pytest
+    from .google_gmail_api_ecosystem.service import GmailAPIService, GmailConfigurationError
+
+    service = GmailAPIService()
+    with pytest.raises(GmailConfigurationError, match="OAuth state validation failed"):
+        service.complete_authorization("authorization-code", "attacker-state", "session-state")
+
