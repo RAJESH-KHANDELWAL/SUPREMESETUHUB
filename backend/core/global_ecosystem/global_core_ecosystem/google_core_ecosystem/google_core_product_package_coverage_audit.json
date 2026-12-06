@@ -21,5 +21,48 @@
     "Reconcile the 188 Google Cloud documentation references by entity type and map to existing or new packages without treating every reference as a distinct product.",
     "Capture and archive the live Google API Discovery directory payload; count API-version entries separately from unique API names.",
     "Expand and verify the commercial Google Cloud catalogue against the official 150+ headline."
-  ]
+  ],
+  "audit_updated_date": "2026-12-06",
+  "structural_verification": {
+    "official_directory_packages": 109,
+    "dedicated_package_folders_present": 109,
+    "packages_with_readme_python_manager_php_manager": 109,
+    "packages_with_at_least_one_supported_root_metadata_contract": 109,
+    "supported_metadata_contract_partition": {
+      "product_manifest_json_present": 47,
+      "no_product_manifest_but_ecosystem_manifest": 47,
+      "no_product_manifest_or_ecosystem_manifest_but_catalog_scope": 15
+    },
+    "direct_package_test_visibility": {
+      "with_test_file_or_tests_directory": 67,
+      "without_test_file_or_tests_directory": 42,
+      "caveat": "A visible test_manifest.py is structural metadata coverage, not proof of product-specific behavior."
+    }
+  },
+  "official_profile_verification": {
+    "pending_product_specific_official_source_verification": 109,
+    "verified_product_specific_profiles": 0,
+    "note": "Do not mark a profile verified based only on directory membership, package-folder existence, or a generic provider landing page."
+  },
+  "latest_ci_validation": {
+    "seven_group_runner": "PASS",
+    "root_entry_point_tests_passed": 36,
+    "backend_entry_point_tests_passed": 36,
+    "php_files_syntax_checked_per_entry_point": 345,
+    "php_syntax_checks_per_workflow_run": 690,
+    "push_run_id": 47599525143,
+    "pull_request_run_id": 47599528355,
+    "live_google_connections_verified": 0,
+    "api_calls_performed": 0,
+    "caveat": "The CI is offline regression and PHP syntax validation; it does not prove live provider connectivity or complete behavior across all 229 packages."
+  },
+  "workflow_cleanup": {
+    "permanent_google_core_domain_workflow_updated": true,
+    "permanent_workflow_run_pending": true,
+    "temporary_google_core_workflow_retained_until_permanent_workflow_passes": true,
+    "reference_copies_preserved": [
+      ".github/workflow/test_google_core_ecosystem.yml",
+      "workflow/test_google_core_ecosystem.yml"
+    ]
+  }
 }
