@@ -1,0 +1,52 @@
+# Google CORE / API / ENGINE Inventory Reconciliation
+
+**Audit date:** 2026-12-06  
+**Branch:** `google-engine-ci-parity-2026-12-06`  
+**Scope:** Direct-child ecosystem package directories and the three checked-in canonical inventory files.  
+**Method:** GitHub Contents API directory listings plus JSON/Python catalog parsing. This is a repository structure and catalog reconciliation, not a Google-wide official product census or runtime integration test.
+
+## Verified counts
+
+| Layer | Canonical catalog records | Direct product-ecosystem folders | Additional folders outside canonical catalog |
+|---|---:|---:|---:|
+| CORE | 129 | 229 `*_core_ecosystem` | 100 |
+| API | 129 | 154 `*_api_ecosystem` | 25 |
+| ENGINE | 147 | 147 `*_engine_ecosystem` | 0 |
+
+The root directory listings contain additional shared/support directories and files; those are not included in the product-ecosystem folder counts above.
+
+## Cross-layer checks
+
+- CORE `product_ecosystem_index.json`: 129 unique product records.
+- API `product_catalog.py`: 129 unique product IDs and 129 unique API folder references.
+- CORE and API product IDs match exactly: no missing IDs on either side.
+- All 129 CORE folders referenced by the CORE catalog exist.
+- All 129 API folders referenced by the API catalog exist.
+- API's additional 25 ecosystem folders exist on disk but are not in the canonical 129-record catalog. The API README already directs maintainers to preserve these folders and verify their Core mapping and purpose before catalog inclusion.
+- ENGINE index and mapping matrix each contain 147 records; all 147 direct ENGINE ecosystem folders match the inventory.
+- ENGINE composition: 129 canonical CORE-aligned packages plus 18 supplemental ENGINE namespaces.
+- ENGINE mapping matrix: 146 records are `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`; one record (Google Drive) has official technical evidence recorded. That evidence maps a documented API contract, not a completed live integration.
+
+## Why CORE and API remain at 129 in the canonical catalogs
+
+The 129 entries are the shared canonical product-level inventory, not exhaustive counts of every product family, service, cloud offering, API, API version, endpoint, operation, SDK, feature, or internal subsystem.
+
+CORE's 229 direct package folders include 100 additional domain, family, service, shared, or technical namespaces outside the canonical 129-record product index. The existing CORE implementation/audit documents separately describe the official Google Products Directory snapshot and its additional Google Cloud/technical packages. Those namespaces must be classified and reconciled before being promoted into the canonical product catalog.
+
+API's 25 additional package folders are not automatically 25 verified public APIs. API status is currently 109 `NOT_VERIFIED` and 20 `NO_OFFICIAL_API_RECORDED`; these are repository verification states, not proof that an API is absent or available.
+
+## Counting rules going forward
+
+1. Keep canonical product identity counts separate from package-directory counts.
+2. Count API surfaces, API versions, resources, methods/operations, endpoints, SDKs and service groups in their own inventories when supported by official documentation.
+3. Classify additional folders as product, service, sub-product, family/domain, shared infrastructure, legacy, or technical namespace before changing canonical product counts.
+4. Do not create synthetic API endpoints, versions, operations, or product records to inflate totals.
+5. Do not mark an API verified or an ENGINE capability implemented from folder presence alone.
+6. Record official source URLs and the exact evidence for each promoted mapping.
+7. Preserve existing directories and contracts until their role and dependencies are reviewed.
+
+## Conclusion
+
+The correct current comparison is **CORE 129 catalog / 229 package folders; API 129 catalog / 154 package folders; ENGINE 147 catalog / 147 package folders**. Therefore, CORE and API do contain additional ecosystem package namespaces beyond 129, but the evidence does not justify calling all of them additional canonical Google products or verified APIs.
+
+This audit does not claim live Google connectivity and does not report CI as passed.
