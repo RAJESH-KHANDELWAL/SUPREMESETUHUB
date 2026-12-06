@@ -71,7 +71,7 @@ def main() -> int:
             return result.returncode
 
     tests = [str(path) for path in ROOT_TESTS + tuple(package_tests)]
-    command = [sys.executable, "-m", "pytest", "-q", *tests]
+    command = [sys.executable, "-m", "pytest", "-q", "--import-mode=importlib", *tests]
     print("GOOGLE ENGINE CI")
     print(f"Repository: {root}")
     print(f"Product packages discovered: {len(packages)}")
