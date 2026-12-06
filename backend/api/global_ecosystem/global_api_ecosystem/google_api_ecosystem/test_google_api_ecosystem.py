@@ -251,3 +251,13 @@ def test_compatibility_client_rejects_non_google_hosts_and_nonstandard_ports():
         client.request("GET", "https://googleapis.com.attacker.example/v1/test")
     with pytest.raises(ValueError, match="GOOGLE_API_URL_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
         client.request("GET", "https://www.googleapis.com:8443/v1/test")
+
+
+def test_shared_transport_rejects_malformed_bearer_tokens():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {})
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    with pytest.raises(ValueError, match="GOOGLE_OAUTH_ACCESS_TOKEN_REQUIRED"):
+        service.request("GET", "files", access_token="token\\nInjected: yes")
