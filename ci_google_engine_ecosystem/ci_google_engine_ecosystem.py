@@ -37,6 +37,34 @@ def main() -> int:
         print(f"GOOGLE ENGINE CI ERROR: {exc}", file=sys.stderr)
         return 2
 
+    mirror_pairs = (
+        (
+            root / "ci_google_engine_ecosystem/ci_google_engine_ecosystem.py",
+            root / "backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py",
+        ),
+        (
+            root / "ci_google_engine_ecosystem/ci_google_engine_ecosystem.php",
+            root / "backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php",
+        ),
+        (
+            root / "ci_google_engine_ecosystem/README.md",
+            root / "backend/ci_google_engine_ecosystem/README.md",
+        ),
+    )
+    for primary, mirror in mirror_pairs:
+        if not primary.is_file() or not mirror.is_file():
+            print(
+                f"GOOGLE ENGINE CI ERROR: Mirrored CI file is missing: {primary} / {mirror}",
+                file=sys.stderr,
+            )
+            return 2
+        if primary.read_bytes() != mirror.read_bytes():
+            print(
+                f"GOOGLE ENGINE CI ERROR: Mirrored CI files differ: {primary} / {mirror}",
+                file=sys.stderr,
+            )
+            return 2
+
     engine_root = root / ENGINE_ROOT
     missing = [str(path) for path in ROOT_TESTS if not (root / path).is_file()]
     if missing:
@@ -77,8 +105,21 @@ def main() -> int:
     print(f"Product packages discovered: {len(packages)}")
     print(f"Product package contract and smoke tests: {len(package_tests)}")
     result = subprocess.run(command, cwd=root, check=False)
-    print("GOOGLE ENGINE CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
-    return result.returncode
+    if result.returncode:
+        print(f"GOOGLE ENGINE CI RESULT: FAIL ({result.returncode})")
+        return result.returncode
+
+    compile_result = subprocess.run(
+        [sys.executable, "-m", "compileall", "-q", str(ENGINE_ROOT)],
+        cwd=root,
+        check=False,
+    )
+    if compile_result.returncode:
+        print("GOOGLE ENGINE CI RESULT: FAIL (Python compilation)", file=sys.stderr)
+        return compile_result.returncode
+
+    print("GOOGLE ENGINE CI RESULT: PASS (tests + Python compilation)")
+    return 0
 
 
 if __name__ == "__main__":
