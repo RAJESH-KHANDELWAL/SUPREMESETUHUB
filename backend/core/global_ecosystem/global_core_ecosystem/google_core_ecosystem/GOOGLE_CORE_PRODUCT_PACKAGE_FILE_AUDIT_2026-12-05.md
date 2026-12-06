@@ -15,9 +15,9 @@
 | Missing `README.md` | 0 |
 | Missing `manager.py` | 0 |
 | Missing `manager.php` | 0 |
-| Missing `product_manifest.json` | 63 |
-| Of those 63, with `ecosystem_manifest.json` | 48 |
-| Of those 63, with `catalog_scope.json` | 15 |
+| Missing `product_manifest.json` | 62 |
+| Of those 62, with `ecosystem_manifest.json` as an alternative contract | 47 |
+| Of those 62, relying on `catalog_scope.json` without `ecosystem_manifest.json` | 15 |
 | Packages without a directly visible test file or `tests/` directory | 42 |
 | Packages with a directly visible test file or `tests/` directory | 67 |
 | Existing package files overwritten by this audit | 0 |
@@ -27,7 +27,7 @@
 
 - All 109 expected product folders exist on the audited branch.
 - All 109 folders contain `README.md`, `manager.py`, and `manager.php`.
-- The 63 packages without a root-level `product_manifest.json` are not automatically incomplete: 48 have the established `ecosystem_manifest.json` contract and 15 have `catalog_scope.json`. Do not add a second manifest or overwrite these contracts without checking manager imports and schema compatibility.
+- The 62 packages without a root-level `product_manifest.json` are not automatically incomplete: 47 have the established `ecosystem_manifest.json` contract and 15 rely on `catalog_scope.json` without an `ecosystem_manifest.json`. No duplicate manifests should be added without package-specific schema/import compatibility evidence. Do not add a second manifest or overwrite these contracts without checking manager imports and schema compatibility.
 - The 15 packages using `catalog_scope.json` are:
   - `google_android_core_ecosystem`
   - `google_chrome_core_ecosystem`
@@ -154,8 +154,8 @@ The new workflow order has been committed. A successful run of that revised orde
 
 - All 109 official directory-listed product packages have their expected folders and root README/Python manager/PHP manager files. This is structural coverage, not complete product research.
 - The 109-entry directory index currently marks **all 109 detailed product profiles** as `pending_product_specific_official_source_verification`. These need evidence-backed product profiles; directory membership alone must not be presented as a complete profile.
-- Of the 63 packages without root-level `product_manifest.json`, 48 already use `ecosystem_manifest.json` and 15 use `catalog_scope.json`. Preserve these established contracts unless a package-specific compatibility review proves a change is needed.
-- 43 packages have no directly visible package-local test file or `tests/` directory. The shared 109-package contract test verifies structure and parses available metadata; it does not replace package-specific behavior tests.
+- Of the 62 packages without root-level `product_manifest.json`, 47 use `ecosystem_manifest.json` as an alternative contract and 15 rely on `catalog_scope.json` without `ecosystem_manifest.json`. Preserve these established contracts unless a package-specific compatibility review proves a change is needed.
+- 42 packages have no directly visible package-local test file or `tests/` directory. The shared 109-package contract test verifies structure and parses available metadata; it does not replace package-specific behavior tests.
 - The Google API Discovery endpoint remains registered but disabled and unsnapshotted. Its API/version records must be counted separately from product records.
 - The 188 Google Cloud documentation references require their own source/type reconciliation. They must not be added to the 109-product directory count or treated as 188 distinct products.
 - The passing CI validates the six configured Python test groups and PHP syntax. It does not prove all 229 Core package directories have behavioral coverage, does not run PHP behavior/integration tests, and does not establish live Google API/OAuth connectivity.
@@ -176,3 +176,13 @@ The new workflow order has been committed. A successful run of that revised orde
 - Mirrored runner, README and YAML reference-copy parity checks passed.
 - The Android Auto package now has a package-local `test_manager.py`; therefore the historical 43-package no-local-test list is reduced to 42.
 - These results do not establish product-specific behavioral coverage for every package, full Python/PHP behavioral parity, official product-profile verification, or live Google API connectivity.
+
+
+## Inventory refresh and runtime CI expansion — 2026-12-06
+
+- Re-read the complete Google Core subtree through its Git tree: 229 Core package directories were present; the official directory subset remained 109/109.
+- All 109 official-directory packages have at least one supported root metadata contract: `product_manifest.json`, `ecosystem_manifest.json`, or `catalog_scope.json`.
+- Current metadata partition: 47 packages have a root `product_manifest.json`; of the remaining 62, 47 have `ecosystem_manifest.json` and 15 rely on `catalog_scope.json` without `ecosystem_manifest.json`. Some packages contain more than one metadata file; counts are based on the fallback contract partition.
+- Current direct package-local test coverage: 67/109 packages have a visible test file or `tests/` directory; 42/109 do not. A local `test_manifest.py` is structural metadata coverage, not product behavior coverage.
+- Added the four-layer runtime test module to both mirrored CI runners as the seventh test group. The updated run is pending; its result will be recorded only after GitHub Actions completes.
+- All 109 detailed product profiles remain `pending_product_specific_official_source_verification`. No product-specific profile has been marked verified merely because a folder or manifest exists.
