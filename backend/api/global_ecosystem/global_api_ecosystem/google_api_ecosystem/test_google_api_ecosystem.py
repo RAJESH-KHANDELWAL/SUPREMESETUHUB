@@ -289,3 +289,32 @@ def test_bearer_token_provider_rejects_control_characters_and_bad_providers():
     with pytest.raises(TypeError, match="GOOGLE_ACCESS_TOKEN_PROVIDER_MUST_BE_CALLABLE"):
         bearer_headers(None)
 
+def test_gmail_credentials_are_persisted_atomically_with_restricted_permissions(tmp_path):
+    import json
+    import os
+    import stat
+    from types import SimpleNamespace
+    from .google_gmail_api_ecosystem.service import GmailAPIService
+
+    service = GmailAPIService(token_path=str(tmp_path / "private" / "token.json"))
+    credentials = SimpleNamespace(to_json=lambda: json.dumps({"refresh_token": "test-secret"}))
+    service._persist_credentials(credentials)
+
+    assert json.loads(service.token_path.read_text(encoding="utf-8")) == {
+        "refresh_token": "test-secret"
+    }
+    assert stat.S_IMODE(os.stat(service.token_path).st_mode) == 0o600
+    assert list(service.token_path.parent.glob("*.tmp")) == []
+
+
+def test_gmail_status_does_not_misrepresent_token_file_as_verified_connection(tmp_path):
+    from .google_gmail_api_ecosystem.service import GmailAPIService
+
+    token_path = tmp_path / "token.json"
+    token_path.write_text("{}", encoding="utf-8")
+    service = GmailAPIService(token_path=str(token_path))
+    status = service.status()
+
+    assert status["authorization_record_present"] is True
+    assert status["connected"] is False
+    assert status["connection_verified"] is False
