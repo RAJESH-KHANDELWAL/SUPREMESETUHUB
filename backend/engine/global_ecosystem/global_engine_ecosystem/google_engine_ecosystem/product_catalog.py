@@ -11,6 +11,8 @@ _REQUIRED_TOP_LEVEL = {
     "provider",
     "layer",
     "layer_package_count",
+    "canonical_core_product_count",
+    "supplemental_engine_namespace_count",
     "product_ecosystems",
 }
 _REQUIRED_PRODUCT_FIELDS = {
@@ -38,9 +40,14 @@ def _validate_index(data: Any) -> dict[str, Any]:
     rows = data["product_ecosystems"]
     if len(rows) != data["layer_package_count"]:
         raise ValueError("ENGINE_PRODUCT_INDEX_COUNT_MISMATCH")
+    for count_field in ("canonical_core_product_count", "supplemental_engine_namespace_count"):
+        count_value = data[count_field]
+        if not isinstance(count_value, int) or isinstance(count_value, bool) or count_value < 0:
+            raise ValueError(f"ENGINE_{count_field.upper()}_MUST_BE_NON_NEGATIVE_INTEGER")
 
     product_ids: set[str] = set()
     folders: set[str] = set()
+    supplemental_count = 0
     for position, row in enumerate(rows):
         if not isinstance(row, dict):
             raise ValueError(f"ENGINE_PRODUCT_ROW_MUST_BE_AN_OBJECT:{position}")
@@ -65,8 +72,22 @@ def _validate_index(data: Any) -> dict[str, Any]:
             raise ValueError(f"ENGINE_TECHNICAL_MAPPING_STATUS_REQUIRED:{product_id}")
         if not isinstance(row["live_connection_verified"], bool):
             raise ValueError(f"ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:{product_id}")
+        if row.get("inventory_class") == "SUPPLEMENTAL_ENGINE_NAMESPACE":
+            supplemental_count += 1
+            if not product_id.startswith("engine_extension_"):
+                raise ValueError(f"INVALID_ENGINE_SUPPLEMENTAL_PRODUCT_ID:{product_id}")
+        elif product_id.startswith("engine_extension_"):
+            raise ValueError(f"ENGINE_SUPPLEMENTAL_PRODUCT_MISSING_CLASSIFICATION:{product_id}")
         product_ids.add(product_id)
         folders.add(folder)
+
+    if supplemental_count != data["supplemental_engine_namespace_count"]:
+        raise ValueError("ENGINE_SUPPLEMENTAL_NAMESPACE_COUNT_MISMATCH")
+    canonical_count = len(rows) - supplemental_count
+    if canonical_count != data["canonical_core_product_count"]:
+        raise ValueError("ENGINE_CANONICAL_CORE_PRODUCT_COUNT_MISMATCH")
+    if canonical_count + supplemental_count != data["layer_package_count"]:
+        raise ValueError("ENGINE_INVENTORY_CLASS_COUNTS_DO_NOT_RECONCILE")
     return data
 
 
