@@ -24,7 +24,7 @@ python ci_google_core_ecosystem/ci_google_core_ecosystem.py
 python backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
 ```
 
-The Python runner executes six Google Core test groups. The PHP runner then recursively checks PHP syntax using `php -l` under:
+The Python runner executes seven Google Core test groups, including the four-layer runtime composition tests for Core, API, Engine and Storage. The PHP runner then recursively checks PHP syntax using `php -l` under:
 
 - `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`
 - `backend/global_ecosystem/google_ecosystem/`
