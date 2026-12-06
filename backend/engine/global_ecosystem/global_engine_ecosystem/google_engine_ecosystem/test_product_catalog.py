@@ -46,6 +46,25 @@ class ProductCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN"):
             product_catalog._validate_index(data)
 
+    def test_rejects_supplemental_count_mismatch(self):
+        data = product_catalog.load_index()
+        data["supplemental_engine_namespace_count"] += 1
+        with self.assertRaisesRegex(ValueError, "ENGINE_SUPPLEMENTAL_NAMESPACE_COUNT_MISMATCH"):
+            product_catalog._validate_index(data)
+
+    def test_rejects_canonical_count_mismatch(self):
+        data = product_catalog.load_index()
+        data["canonical_core_product_count"] -= 1
+        with self.assertRaisesRegex(ValueError, "ENGINE_CANONICAL_CORE_PRODUCT_COUNT_MISMATCH"):
+            product_catalog._validate_index(data)
+
+    def test_rejects_unclassified_supplemental_product(self):
+        data = product_catalog.load_index()
+        supplemental = next(row for row in data["product_ecosystems"] if row.get("inventory_class") == "SUPPLEMENTAL_ENGINE_NAMESPACE")
+        supplemental.pop("inventory_class")
+        with self.assertRaisesRegex(ValueError, "ENGINE_SUPPLEMENTAL_PRODUCT_MISSING_CLASSIFICATION"):
+            product_catalog._validate_index(data)
+
 
 if __name__ == "__main__":
     unittest.main()
