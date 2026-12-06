@@ -72,10 +72,13 @@ def _validate_index(data: Any) -> dict[str, Any]:
             raise ValueError(f"ENGINE_TECHNICAL_MAPPING_STATUS_REQUIRED:{product_id}")
         if not isinstance(row["live_connection_verified"], bool):
             raise ValueError(f"ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:{product_id}")
-        if row.get("inventory_class") == "SUPPLEMENTAL_ENGINE_NAMESPACE":
+        inventory_class = row.get("inventory_class")
+        if inventory_class == "SUPPLEMENTAL_ENGINE_NAMESPACE":
             supplemental_count += 1
             if not product_id.startswith("engine_extension_"):
                 raise ValueError(f"INVALID_ENGINE_SUPPLEMENTAL_PRODUCT_ID:{product_id}")
+        elif inventory_class is not None:
+            raise ValueError(f"INVALID_ENGINE_INVENTORY_CLASS:{product_id}")
         elif product_id.startswith("engine_extension_"):
             raise ValueError(f"ENGINE_SUPPLEMENTAL_PRODUCT_MISSING_CLASSIFICATION:{product_id}")
         product_ids.add(product_id)
