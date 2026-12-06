@@ -37,9 +37,9 @@ def test_engine_catalog_includes_full_provider_hierarchy():
     )
 
     assert len(CATEGORIES) == 22
-    assert len(PROVIDER_ECOSYSTEMS) == 3382
+    assert len(PROVIDER_ECOSYSTEMS) == 3383
     provider_records = get_provider_catalog()
-    assert len(provider_records) == 3382
+    assert len(provider_records) == 3383
     assert all(item["ecosystem_type"] == "ENGINE_MODULE" for item in provider_records)
     assert len(get_catalog()) == 1 + len(CATEGORIES) + len(provider_records)
     category_ids = {item["ecosystem_id"] for item in CATEGORIES}
