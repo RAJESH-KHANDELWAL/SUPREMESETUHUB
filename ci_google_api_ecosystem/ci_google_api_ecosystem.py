@@ -81,7 +81,7 @@ def main() -> int:
     if args.install_deps:
         requirements = repo_root / "backend" / "requirements.txt"
         install = subprocess.run(
-            [sys.executable, "-m", "pip", "install", "-r", str(requirements)],
+            [sys.executable, "-m", "pip", "install", "-r", str(requirements), "pytest>=8.0,<9.0"],
             cwd=repo_root,
             check=False,
         )
