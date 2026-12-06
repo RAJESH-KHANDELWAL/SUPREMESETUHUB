@@ -125,7 +125,7 @@ class GoogleRESTAPIService:
         if (
             not isinstance(access_token, str)
             or not access_token.strip()
-            or any(ch in access_token for ch in ("\\r", "\\n"))
+            or any(ch in access_token for ch in ("\r", "\n"))
         ):
             raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN_REQUIRED")
 
@@ -138,7 +138,7 @@ class GoogleRESTAPIService:
                 not isinstance(name, str)
                 or not isinstance(value, str)
                 or not name.strip()
-                or any(ch in name + value for ch in ("\\r", "\\n"))
+                or any(ch in name + value for ch in ("\r", "\n"))
                 or name.casefold() in {"authorization", "host", "content-length"}
             ):
                 raise ValueError("INVALID_OR_RESERVED_HTTP_HEADER")
