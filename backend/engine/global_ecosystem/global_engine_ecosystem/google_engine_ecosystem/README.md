@@ -6,6 +6,11 @@
 
 ## Inventory
 
+- **CORE comparison:** 129 canonical catalog records; 229 direct `*_core_ecosystem` package directories (100 additional folders outside that canonical catalog).
+- **API comparison:** 129 canonical product records; 154 direct `*_api_ecosystem` package directories (25 additional folders outside that canonical catalog).
+- **ENGINE inventory:** 147 direct `*_engine_ecosystem` package directories, comprising 129 canonical CORE-aligned packages and 18 supplemental namespaces.
+- CORE and API product IDs match exactly (129/129); all 129 canonical API folders and all 129 canonical CORE folders referenced by their catalogs exist.
+- The additional CORE/API folders are retained and documented separately; they are not automatically counted as distinct canonical products or verified API surfaces.
 - **129 canonical product packages** aligned to the Google CORE product index and cross-referenced to the Google API product catalog.
 - **18 supplemental ENGINE namespaces** retained from the previous inventory where no one-to-one CORE folder identity exists.
 - **147 total direct ENGINE package namespaces** in this repository snapshot.
