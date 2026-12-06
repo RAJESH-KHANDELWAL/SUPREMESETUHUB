@@ -46,6 +46,8 @@ jobs:
           php backend/test/global_test_ecosystem/global_php_ecosystem/infrastructure_manager_test.php
           php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_global_affiliate_marketing_core_ecosystem.php
           php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_global_domain_core_ecosystem.php
+          php backend/test/global_test_ecosystem/global_php_ecosystem/global_entity_relationships_isic_rev4_test.php
+          php backend/test/global_test_ecosystem/global_php_ecosystem/global_entity_relationships_official_inventory_test.php
 
   python-quality:
     name: Python syntax checks
@@ -180,14 +182,12 @@ jobs:
             -v
 
       - name: Run Google Core Ecosystem Tests
-        env:
-          PYTHONPATH: .
         run: |
           python -m pip install "pytest>=8.0,<9.0"
           python -m pytest backend/test/test_google_core_ecosystem.py -q
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py -q
+          python -m pytest backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/test_google_api_ecosystem.py -q
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py -q
-          python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_scaffold_google_official_products.py -q
 
       - name: Run Culture Service Work Business Layer Tests
         run: python -m pytest backend/core/global_ecosystem/global_core_ecosystem/global_vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_core_ecosystem/test_cultural_core_domains.py -q
@@ -206,12 +206,10 @@ jobs:
             -v
 
       - name: Run Company and Platforms Runtime Tests
-        run: |
-          python -m unittest backend.test.test_company_platforms_runtime -v
+        run: python -m unittest backend.test.test_company_platforms_runtime -v
 
       - name: Run Kamasutra Dual Location Tests
-        run: |
-          python -m unittest backend.test.test_kamasutra_dual_location -v
+        run: python -m unittest backend.test.test_kamasutra_dual_location -v
 
       - name: Run DATABASE Ecosystem Tests
         run: |
