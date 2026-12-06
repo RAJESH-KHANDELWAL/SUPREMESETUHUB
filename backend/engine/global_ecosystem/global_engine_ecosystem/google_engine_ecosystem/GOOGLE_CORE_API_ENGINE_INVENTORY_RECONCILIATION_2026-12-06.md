@@ -7,13 +7,18 @@
 
 ## Verified counts
 
-| Layer | Canonical catalog records | Direct product-ecosystem folders | Additional folders outside canonical catalog |
+| Layer | Canonical catalog records | Google provider product folders | Additional product folders beyond canonical catalog |
 |---|---:|---:|---:|
 | CORE | 129 | 229 `*_core_ecosystem` | 100 |
 | API | 129 | 154 `*_api_ecosystem` | 25 |
 | ENGINE | 147 | 147 `*_engine_ecosystem` | 0 |
 
-The root directory listings contain additional shared/support directories and files; those are not included in the product-ecosystem folder counts above.
+**Exact counting locations (important):**
+- CORE product folders are counted inside `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/`.
+- API product folders are counted inside `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/`.
+- ENGINE product folders are counted inside `backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/`.
+- The parent layer roots contain 82 CORE, 62 API, and a provider-level ENGINE root respectively; those parent-root counts are not the Google product-folder counts.
+- Support directories such as `identity`, `registry`, `authentication`, `endpoints`, `runtime`, and `tests` are excluded from product-folder totals.
 
 ## Cross-layer checks
 
@@ -47,6 +52,6 @@ API's 25 additional package folders are not automatically 25 verified public API
 
 ## Conclusion
 
-The correct current comparison is **CORE 129 catalog / 229 package folders; API 129 catalog / 154 package folders; ENGINE 147 catalog / 147 package folders**. Therefore, CORE and API do contain additional ecosystem package namespaces beyond 129, but the evidence does not justify calling all of them additional canonical Google products or verified APIs.
+The correct provider-root comparison is **CORE 129 catalog / 229 product folders; API 129 catalog / 154 product folders; ENGINE 147 inventory / 147 product folders**. Do not confuse these nested provider-root counts with the 82 CORE and 62 API directories at their parent layer roots. Therefore, CORE and API do contain additional ecosystem package namespaces beyond 129, but the evidence does not justify calling all of them additional canonical Google products or verified APIs.
 
 This audit does not claim live Google connectivity and does not report CI as passed.
