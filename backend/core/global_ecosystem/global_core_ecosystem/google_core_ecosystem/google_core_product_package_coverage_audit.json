@@ -58,11 +58,16 @@
   },
   "workflow_cleanup": {
     "permanent_google_core_domain_workflow_updated": true,
-    "permanent_workflow_run_pending": true,
-    "temporary_google_core_workflow_retained_until_permanent_workflow_passes": true,
+    "permanent_workflow_run_status": "queued_or_in_progress",
+    "temporary_google_core_workflow_removed": true,
     "reference_copies_preserved": [
       ".github/workflow/test_google_core_ecosystem.yml",
       "workflow/test_google_core_ecosystem.yml"
-    ]
+    ],
+    "other_existing_workflows_preserved": [
+      ".github/workflows/google-core-domain-tests.yml",
+      ".github/workflows/test-global-ecosystem.yml"
+    ],
+    "separate_python_core_database_workflow_deletion_remains_as_previously_directed": true
   }
 }
