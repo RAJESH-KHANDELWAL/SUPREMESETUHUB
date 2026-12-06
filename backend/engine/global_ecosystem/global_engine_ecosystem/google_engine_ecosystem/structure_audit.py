@@ -133,6 +133,8 @@ def audit_structure() -> dict[str, Any]:
     index_missing_folders: list[str] = []
     index_untracked_folders: list[str] = []
     index_identity_mismatches: list[str] = []
+    index_mapping_status_mismatches: list[str] = []
+    index_live_status_mismatches: list[str] = []
     index_path = ROOT / "product_ecosystem_index.json"
     index, index_error = _read_json(index_path, "product ecosystem index") if index_path.is_file() else (None, "product ecosystem index missing")
 
@@ -156,6 +158,18 @@ def audit_structure() -> dict[str, Any]:
                 matrix_row = matrix_by_package.get(row["folder"])
                 if matrix_row is None or matrix_row.get("product_slug") != row["product_id"]:
                     index_identity_mismatches.append(row["folder"])
+                    continue
+                status_crosswalk = {
+                    "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED": "NOT_YET_VERIFIED",
+                    "OFFICIAL_TECHNICAL_EVIDENCE_FOUND": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+                    "REPOSITORY_CONTRACT_ONLY": "REPOSITORY_CONTRACT_ONLY",
+                    "LIVE_INTEGRATION_VERIFIED": "LIVE_INTEGRATION_VERIFIED",
+                }
+                expected_status = status_crosswalk.get(matrix_row.get("mapping_status"))
+                if row.get("technical_mapping_status") != expected_status:
+                    index_mapping_status_mismatches.append(row["folder"])
+                if row.get("live_connection_verified") is not matrix_row.get("live_integration_verified"):
+                    index_live_status_mismatches.append(row["folder"])
         except (ValueError, AttributeError) as exc:
             index_error = str(exc)
 
@@ -175,6 +189,8 @@ def audit_structure() -> dict[str, Any]:
         and not index_untracked_folders
         and not index_duplicate_folders
         and not index_identity_mismatches
+        and not index_mapping_status_mismatches
+        and not index_live_status_mismatches
         and index_error is None
     )
     status = (
@@ -212,6 +228,8 @@ def audit_structure() -> dict[str, Any]:
         "index_untracked_folders": index_untracked_folders,
         "index_duplicate_folders": index_duplicate_folders,
         "index_identity_mismatches": sorted(index_identity_mismatches),
+        "index_mapping_status_mismatches": sorted(index_mapping_status_mismatches),
+        "index_live_status_mismatches": sorted(index_live_status_mismatches),
         "index_error": index_error,
         "required_package_files": list(REQUIRED),
         "missing_package_files": missing,
