@@ -71,6 +71,8 @@ class GoogleEngineEcosystemManager:
             "product_ecosystem_count": len(CHILD_ECOSYSTEMS),
             "child_ecosystem_count": len(CHILD_ECOSYSTEMS),
             "product_index_count": index["layer_package_count"],
+            "canonical_core_product_count": index.get("canonical_core_product_count", 0),
+            "supplemental_engine_namespace_count": index.get("supplemental_engine_namespace_count", 0),
             "official_directory_match_count": index["official_directory_match_count"],
             "technical_mapping_verified_count": verified_count,
             "technical_mapping_pending_count": pending_count,
