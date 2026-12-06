@@ -23,6 +23,9 @@ def test_google_engine_inventory_covers_core_and_supplemental_namespaces():
 def test_google_engine_structure_audit_is_complete():
     audit = audit_structure()
     assert audit["folder_count"] == 147
+    assert audit["index_canonical_core_product_count"] == 129
+    assert audit["index_supplemental_namespace_count"] == 18
+    assert audit["index_classification_issues"] == []
     assert audit["matrix_inventory_matches"] is True
     assert audit["index_inventory_matches"] is True
     assert audit["missing_package_files"] == {}
