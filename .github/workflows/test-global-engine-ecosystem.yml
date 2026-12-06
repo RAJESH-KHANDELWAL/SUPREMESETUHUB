@@ -8,6 +8,8 @@ on:
       - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
       - "backend/test/test_global_engine_provider_hierarchy.py"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "ci_google_engine_ecosystem/**"
       - ".github/workflows/test-global-engine-ecosystem.yml"
   pull_request:
     branches: [main]
@@ -16,6 +18,8 @@ on:
       - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
       - "backend/test/test_global_engine_provider_hierarchy.py"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "ci_google_engine_ecosystem/**"
       - ".github/workflows/test-global-engine-ecosystem.yml"
   workflow_dispatch:
 
@@ -32,6 +36,12 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
       - name: Install test dependencies
         run: python -m pip install pytest
       - name: Run ENGINE hierarchy and master catalog tests
@@ -40,3 +50,15 @@ jobs:
           backend/test/test_global_engine_provider_hierarchy.py
           backend/test/test_global_supreme_ecosystem_catalog.py
           -q
+      - name: Run root Google Engine CI entry point
+        env:
+          PYTHON: python
+        run: php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Run backend Google Engine CI entry point independently
+        env:
+          PYTHON: python
+        run: php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Verify mirrored Google Engine CI runners
+        run: |
+          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
+          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
