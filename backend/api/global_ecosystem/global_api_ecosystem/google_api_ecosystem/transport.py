@@ -122,7 +122,11 @@ class GoogleRESTAPIService:
         verb = str(method).upper().strip()
         if verb not in self.ALLOWED_METHODS:
             raise ValueError("UNSUPPORTED_HTTP_METHOD")
-        if not isinstance(access_token, str) or not access_token.strip():
+        if (
+            not isinstance(access_token, str)
+            or not access_token.strip()
+            or any(ch in access_token for ch in ("\\r", "\\n"))
+        ):
             raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN_REQUIRED")
 
         request_headers = {
