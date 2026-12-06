@@ -3,24 +3,8 @@ name: GLOBAL ENGINE Ecosystem Test
 on:
   push:
     branches: [main]
-    paths:
-      - "backend/engine/global_ecosystem/**"
-      - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
-      - "backend/test/test_global_engine_provider_hierarchy.py"
-      - "backend/test/test_global_supreme_ecosystem_catalog.py"
-      - "backend/ci_google_engine_ecosystem/**"
-      - "ci_google_engine_ecosystem/**"
-      - ".github/workflows/test-global-engine-ecosystem.yml"
   pull_request:
     branches: [main]
-    paths:
-      - "backend/engine/global_ecosystem/**"
-      - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
-      - "backend/test/test_global_engine_provider_hierarchy.py"
-      - "backend/test/test_global_supreme_ecosystem_catalog.py"
-      - "backend/ci_google_engine_ecosystem/**"
-      - "ci_google_engine_ecosystem/**"
-      - ".github/workflows/test-global-engine-ecosystem.yml"
   workflow_dispatch:
 
 permissions:
@@ -28,6 +12,7 @@ permissions:
 
 jobs:
   test-global-engine:
+    name: Google Engine product tests, PHP syntax, and hierarchy checks
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
