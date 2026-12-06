@@ -67,6 +67,7 @@ jobs:
           cmp ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
           cmp ci_google_api_ecosystem/ci_google_api_ecosystem.py backend/ci_google_api_ecosystem/ci_google_api_ecosystem.py
           cmp ci_google_api_ecosystem/ci_google_api_ecosystem.php backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+          cmp ci_google_api_ecosystem/README.md backend/ci_google_api_ecosystem/README.md
           cmp ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
           cmp ci_google_core_ecosystem/README.md backend/ci_google_core_ecosystem/README.md
           cmp .github/workflow/test_google_core_ecosystem.yml workflow/test_google_core_ecosystem.yml
