@@ -1,15 +1,49 @@
-"""Offline structural tests for the Google ENGINE product index."""
+"""Offline contract tests for the Google ENGINE product index."""
+import json
+import tempfile
 import unittest
-try:
-    from .product_catalog import load_index, list_products
-except ImportError:
-    from product_catalog import load_index, list_products
+from pathlib import Path
+from unittest.mock import patch
+
+from . import product_catalog
+
+
 class ProductCatalogTests(unittest.TestCase):
     def test_layer_and_products(self):
-        self.assertEqual(load_index()["layer"], "ENGINE")
-        self.assertGreater(len(list_products()), 0)
-    def test_unique_product_ids(self):
-        ids = [row["product_id"] for row in list_products()]
+        index = product_catalog.load_index()
+        self.assertEqual(index["layer"], "ENGINE")
+        self.assertEqual(len(product_catalog.list_products()), index["layer_package_count"])
+        self.assertGreater(len(product_catalog.list_products()), 0)
+
+    def test_unique_product_ids_and_folders(self):
+        rows = product_catalog.list_products()
+        ids = [row["product_id"] for row in rows]
+        folders = [row["folder"] for row in rows]
         self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(len(folders), len(set(folders)))
+
+    def test_lookup_requires_a_valid_id(self):
+        with self.assertRaisesRegex(ValueError, "VALID_ENGINE_PRODUCT_ID_REQUIRED"):
+            product_catalog.get_product("  ")
+
+    def test_rejects_index_count_mismatch(self):
+        data = product_catalog.load_index()
+        data["layer_package_count"] += 1
+        with self.assertRaisesRegex(ValueError, "ENGINE_PRODUCT_INDEX_COUNT_MISMATCH"):
+            product_catalog._validate_index(data)
+
+    def test_rejects_duplicate_product_ids(self):
+        data = product_catalog.load_index()
+        data["product_ecosystems"][1]["product_id"] = data["product_ecosystems"][0]["product_id"]
+        with self.assertRaisesRegex(ValueError, "DUPLICATE_ENGINE_PRODUCT_ID"):
+            product_catalog._validate_index(data)
+
+    def test_rejects_invalid_live_connection_flag(self):
+        data = product_catalog.load_index()
+        data["product_ecosystems"][0]["live_connection_verified"] = "false"
+        with self.assertRaisesRegex(ValueError, "ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN"):
+            product_catalog._validate_index(data)
+
+
 if __name__ == "__main__":
     unittest.main()
