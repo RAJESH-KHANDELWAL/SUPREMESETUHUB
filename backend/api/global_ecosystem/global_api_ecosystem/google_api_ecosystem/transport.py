@@ -101,10 +101,21 @@ class GoogleRESTAPIService:
         ):
             raise ValueError("API_PATH_MUST_BE_RELATIVE")
         root = self.API_ROOT.rstrip("/")
+        expected = urlsplit(root)
+        host = (expected.hostname or "").lower()
+        if (
+            expected.scheme != "https"
+            or not (host == "googleapis.com" or host.endswith(".googleapis.com"))
+            or expected.username
+            or expected.password
+            or expected.port not in (None, 443)
+            or expected.fragment
+        ):
+            raise ValueError("GOOGLE_API_ROOT_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST")
         url = f"{root}/{relative}"
         if query:
             url += "?" + urlencode(query, doseq=True)
-        parsed, expected = urlsplit(url), urlsplit(root)
+        parsed = urlsplit(url)
         if parsed.scheme != "https" or parsed.netloc != expected.netloc or parsed.fragment:
             raise ValueError("GOOGLE_API_HOST_MISMATCH")
         return url
