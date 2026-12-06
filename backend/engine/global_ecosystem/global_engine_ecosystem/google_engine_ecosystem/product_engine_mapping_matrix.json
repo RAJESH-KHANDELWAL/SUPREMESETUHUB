@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-06",
   "provider": "Google",
   "repository_layer": "ENGINE",
   "taxonomy_owner": "SUPREMESETUHUB",
   "official_google_layer_taxonomy": false,
-  "repository_package_count": 64,
-  "count_semantics": "Direct child directory count in this repository snapshot; not Google's official product or API count.",
+  "repository_package_count": 147,
+  "count_semantics": "Direct child ENGINE namespace count: 129 canonical CORE-aligned product packages plus retained supplemental ENGINE namespaces. Not an official Google product or API count.",
   "mapping_policy": "Product directory presence alone does not establish a Google engine implementation. Each product mapping requires product-specific official technical evidence.",
   "packages": [
     {
-      "package": "google_ad_manager_engine_ecosystem",
-      "product_slug": "ad_manager",
+      "package": "google_gmail_engine_ecosystem",
+      "product_slug": "gmail",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -19,8 +19,8 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_admin_sdk_engine_ecosystem",
-      "product_slug": "admin_sdk",
+      "package": "google_chat_engine_ecosystem",
+      "product_slug": "google_chat",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -28,80 +28,8 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_admob_engine_ecosystem",
-      "product_slug": "admob",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_ads_engine_ecosystem",
-      "product_slug": "ads",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_adsense_engine_ecosystem",
-      "product_slug": "adsense",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_analytics_engine_ecosystem",
-      "product_slug": "analytics",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_android_engine_ecosystem",
-      "product_slug": "android",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_android_enterprise_engine_ecosystem",
-      "product_slug": "android_enterprise",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_authenticator_engine_ecosystem",
-      "product_slug": "authenticator",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_blogger_engine_ecosystem",
-      "product_slug": "blogger",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_business_profile_engine_ecosystem",
-      "product_slug": "business_profile",
+      "package": "google_meet_engine_ecosystem",
+      "product_slug": "meet",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -118,51 +46,6 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_chat_engine_ecosystem",
-      "product_slug": "chat",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_chrome_engine_ecosystem",
-      "product_slug": "chrome",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_chromeos_engine_ecosystem",
-      "product_slug": "chromeos",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_classroom_engine_ecosystem",
-      "product_slug": "classroom",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_cloud_engine_ecosystem",
-      "product_slug": "cloud",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
       "package": "google_contacts_engine_ecosystem",
       "product_slug": "contacts",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
@@ -172,13 +55,22 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_docs_engine_ecosystem",
-      "product_slug": "docs",
+      "package": "google_voice_engine_ecosystem",
+      "product_slug": "google_voice",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
       "live_integration_verified": false,
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_groups_engine_ecosystem",
+      "product_slug": "google_groups",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
     },
     {
       "package": "google_drive_engine_ecosystem",
@@ -220,242 +112,8 @@
       "notes": "Official Drive API v3 operations are mapped to the repository's injectable ENGINE adapter contract. The current ProviderEngine has no configured handler; this is a documentation-backed contract mapping, not a completed API client or live integration."
     },
     {
-      "package": "google_earth_engine_ecosystem",
-      "product_slug": "earth",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_family_link_engine_ecosystem",
-      "product_slug": "family_link",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_firebase_engine_ecosystem",
-      "product_slug": "firebase",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_fit_engine_ecosystem",
-      "product_slug": "fit",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_fitbit_engine_ecosystem",
-      "product_slug": "fitbit",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_flights_engine_ecosystem",
-      "product_slug": "flights",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_flutter_engine_ecosystem",
-      "product_slug": "flutter",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_fonts_engine_ecosystem",
-      "product_slug": "fonts",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_forms_engine_ecosystem",
-      "product_slug": "forms",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_gemini_engine_ecosystem",
-      "product_slug": "gemini",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_gmail_engine_ecosystem",
-      "product_slug": "gmail",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_home_engine_ecosystem",
-      "product_slug": "home",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_identity_oauth_engine_ecosystem",
-      "product_slug": "identity_oauth",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_keep_engine_ecosystem",
-      "product_slug": "keep",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_maps_engine_ecosystem",
-      "product_slug": "maps",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_maps_platform_engine_ecosystem",
-      "product_slug": "maps_platform",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_meet_engine_ecosystem",
-      "product_slug": "meet",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_nest_engine_ecosystem",
-      "product_slug": "nest",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_news_engine_ecosystem",
-      "product_slug": "news",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_one_engine_ecosystem",
-      "product_slug": "one",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_pay_engine_ecosystem",
-      "product_slug": "pay",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_people_engine_ecosystem",
-      "product_slug": "people",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_photos_engine_ecosystem",
-      "product_slug": "photos",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_pixel_engine_ecosystem",
-      "product_slug": "pixel",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_play_engine_ecosystem",
-      "product_slug": "play",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_search_console_engine_ecosystem",
-      "product_slug": "search_console",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
-      "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
-    },
-    {
-      "package": "google_search_engine_ecosystem",
-      "product_slug": "search",
+      "package": "google_docs_engine_ecosystem",
+      "product_slug": "docs",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -472,8 +130,17 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_shopping_engine_ecosystem",
-      "product_slug": "shopping",
+      "package": "google_slides_engine_ecosystem",
+      "product_slug": "google_slides",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_forms_engine_ecosystem",
+      "product_slug": "google_forms",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -482,7 +149,7 @@
     },
     {
       "package": "google_sites_engine_ecosystem",
-      "product_slug": "sites",
+      "product_slug": "google_sites",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -490,8 +157,8 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_slides_engine_ecosystem",
-      "product_slug": "slides",
+      "package": "google_keep_engine_ecosystem",
+      "product_slug": "google_keep",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -508,8 +175,17 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_tensorflow_engine_ecosystem",
-      "product_slug": "tensorflow",
+      "package": "google_jamboard_engine_ecosystem",
+      "product_slug": "google_jamboard",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_admin_sdk_engine_ecosystem",
+      "product_slug": "google_workspace_admin",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -517,8 +193,8 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_translate_engine_ecosystem",
-      "product_slug": "translate",
+      "package": "google_one_engine_ecosystem",
+      "product_slug": "google_one",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -526,8 +202,8 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_trends_engine_ecosystem",
-      "product_slug": "trends",
+      "package": "google_cloud_engine_ecosystem",
+      "product_slug": "cloud",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -535,8 +211,134 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_tv_engine_ecosystem",
-      "product_slug": "tv",
+      "package": "google_firebase_engine_ecosystem",
+      "product_slug": "firebase",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_maps_platform_engine_ecosystem",
+      "product_slug": "maps",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_places_engine_ecosystem",
+      "product_slug": "google_places",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_routes_engine_ecosystem",
+      "product_slug": "google_routes",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_geocoding_engine_ecosystem",
+      "product_slug": "google_geocoding",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_earth_engine_ecosystem",
+      "product_slug": "google_earth",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_search_engine_ecosystem",
+      "product_slug": "google_search",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_search_console_engine_ecosystem",
+      "product_slug": "google_search_console",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_analytics_engine_ecosystem",
+      "product_slug": "analytics",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_tag_manager_engine_ecosystem",
+      "product_slug": "google_tag_manager",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_ads_engine_ecosystem",
+      "product_slug": "google_ads",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_ad_manager_engine_ecosystem",
+      "product_slug": "google_ad_manager",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_play_console_engine_ecosystem",
+      "product_slug": "google_play_console",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_play_services_engine_ecosystem",
+      "product_slug": "google_play_services",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_gemini_engine_ecosystem",
+      "product_slug": "google_gemini",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -553,40 +355,130 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
-      "package": "google_voice_engine_ecosystem",
-      "product_slug": "voice",
+      "package": "google_ai_studio_engine_ecosystem",
+      "product_slug": "google_ai_studio",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
     },
     {
-      "package": "google_wallet_engine_ecosystem",
-      "product_slug": "wallet",
+      "package": "google_colab_engine_ecosystem",
+      "product_slug": "google_colab",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
     },
     {
-      "package": "google_waze_engine_ecosystem",
-      "product_slug": "waze",
+      "package": "google_bigquery_engine_ecosystem",
+      "product_slug": "bigquery",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
     },
     {
-      "package": "google_wear_os_engine_ecosystem",
-      "product_slug": "wear_os",
+      "package": "google_look_studio_engine_ecosystem",
+      "product_slug": "look_studio",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_looker_engine_ecosystem",
+      "product_slug": "looker",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_storage_engine_ecosystem",
+      "product_slug": "google_cloud_storage",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_dns_engine_ecosystem",
+      "product_slug": "google_cloud_dns",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_compute_engine_engine_ecosystem",
+      "product_slug": "google_compute_engine",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_kubernetes_engine_engine_ecosystem",
+      "product_slug": "google_kubernetes_engine",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_run_engine_ecosystem",
+      "product_slug": "cloud_run",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_functions_engine_ecosystem",
+      "product_slug": "cloud_functions",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_sql_engine_ecosystem",
+      "product_slug": "cloud_sql",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_pub_sub_engine_ecosystem",
+      "product_slug": "pub_sub",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_workspace_marketplace_engine_ecosystem",
+      "product_slug": "google_workspace_marketplace",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
     },
     {
       "package": "google_youtube_engine_ecosystem",
@@ -598,8 +490,863 @@
       "notes": "Populate only after reviewing product-specific official Google technical documentation."
     },
     {
+      "package": "google_youtube_analytics_engine_ecosystem",
+      "product_slug": "youtube_analytics",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_photos_engine_ecosystem",
+      "product_slug": "photos",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_play_books_engine_ecosystem",
+      "product_slug": "google_play_books",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_news_engine_ecosystem",
+      "product_slug": "google_news",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_shopping_engine_ecosystem",
+      "product_slug": "google_shopping",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_business_profile_engine_ecosystem",
+      "product_slug": "google_business_profile",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_translate_engine_ecosystem",
+      "product_slug": "google_translate",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_speech_engine_ecosystem",
+      "product_slug": "google_speech",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_text_to_speech_engine_ecosystem",
+      "product_slug": "google_text_to_speech",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_vision_engine_ecosystem",
+      "product_slug": "google_vision",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_document_ai_engine_ecosystem",
+      "product_slug": "google_document_ai",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_recaptcha_engine_ecosystem",
+      "product_slug": "google_recaptcha",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_safe_browsing_engine_ecosystem",
+      "product_slug": "google_safe_browsing",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_identity_oauth_engine_ecosystem",
+      "product_slug": "google_identity",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_authenticator_engine_ecosystem",
+      "product_slug": "google_authenticator",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_wallet_engine_ecosystem",
+      "product_slug": "google_wallet",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_pay_engine_ecosystem",
+      "product_slug": "google_pay",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_flights_engine_ecosystem",
+      "product_slug": "google_flights",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_travel_engine_ecosystem",
+      "product_slug": "google_travel",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_classroom_engine_ecosystem",
+      "product_slug": "google_classroom",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_assignments_engine_ecosystem",
+      "product_slug": "google_assignments",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_appsheet_engine_ecosystem",
+      "product_slug": "google_appsheet",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_apps_script_engine_ecosystem",
+      "product_slug": "google_apps_script",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_blogger_engine_ecosystem",
+      "product_slug": "google_blogger",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_books_engine_ecosystem",
+      "product_slug": "google_books",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_fonts_engine_ecosystem",
+      "product_slug": "google_fonts",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_developers_engine_ecosystem",
+      "product_slug": "google_developers",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_play_console_reporting_engine_ecosystem",
+      "product_slug": "google_play_console_reporting",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_android_management_engine_ecosystem",
+      "product_slug": "google_android_management",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_play_integrity_engine_ecosystem",
+      "product_slug": "google_play_integrity",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_identity_engine_ecosystem",
+      "product_slug": "google_cloud_identity",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_vault_engine_ecosystem",
+      "product_slug": "google_vault",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_endpoint_management_engine_ecosystem",
+      "product_slug": "google_endpoint_management",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_workspace_migrate_engine_ecosystem",
+      "product_slug": "google_workspace_migrate",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_authentication_engine_ecosystem",
+      "product_slug": "firebase_authentication",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_firestore_engine_ecosystem",
+      "product_slug": "cloud_firestore",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_realtime_database_engine_ecosystem",
+      "product_slug": "firebase_realtime_database",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_hosting_engine_ecosystem",
+      "product_slug": "firebase_hosting",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_app_distribution_engine_ecosystem",
+      "product_slug": "firebase_app_distribution",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_crashlytics_engine_ecosystem",
+      "product_slug": "firebase_crashlytics",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_remote_config_engine_ecosystem",
+      "product_slug": "firebase_remote_config",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_performance_engine_ecosystem",
+      "product_slug": "firebase_performance",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_cloud_messaging_engine_ecosystem",
+      "product_slug": "firebase_cloud_messaging",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_firebase_app_check_engine_ecosystem",
+      "product_slug": "firebase_app_check",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_iam_engine_ecosystem",
+      "product_slug": "google_cloud_iam",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_secret_manager_engine_ecosystem",
+      "product_slug": "google_secret_manager",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_kms_engine_ecosystem",
+      "product_slug": "google_cloud_kms",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_logging_engine_ecosystem",
+      "product_slug": "google_cloud_logging",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_monitoring_engine_ecosystem",
+      "product_slug": "google_cloud_monitoring",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_build_engine_ecosystem",
+      "product_slug": "google_cloud_build",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_artifact_registry_engine_ecosystem",
+      "product_slug": "google_artifact_registry",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_armor_engine_ecosystem",
+      "product_slug": "google_cloud_armor",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_cdn_engine_ecosystem",
+      "product_slug": "google_cloud_cdn",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_load_balancing_engine_ecosystem",
+      "product_slug": "google_cloud_load_balancing",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_vpc_engine_ecosystem",
+      "product_slug": "google_cloud_vpc",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_dataflow_engine_ecosystem",
+      "product_slug": "google_dataflow",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_dataproc_engine_ecosystem",
+      "product_slug": "google_dataproc",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_cloud_composer_engine_ecosystem",
+      "product_slug": "google_cloud_composer",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_app_engine_engine_ecosystem",
+      "product_slug": "google_app_engine",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_vertex_ai_search_engine_ecosystem",
+      "product_slug": "google_vertex_ai_search",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_dialogflow_engine_ecosystem",
+      "product_slug": "google_dialogflow",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_natural_language_engine_ecosystem",
+      "product_slug": "google_natural_language",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_video_intelligence_engine_ecosystem",
+      "product_slug": "google_video_intelligence",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_recommendations_ai_engine_ecosystem",
+      "product_slug": "google_recommendations_ai",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_adsense_engine_ecosystem",
+      "product_slug": "google_adsense",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_admob_engine_ecosystem",
+      "product_slug": "google_admob",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_merchant_center_engine_ecosystem",
+      "product_slug": "google_merchant_center",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_street_view_engine_ecosystem",
+      "product_slug": "google_street_view",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_maps_elevation_engine_ecosystem",
+      "product_slug": "google_maps_elevation",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_maps_time_zone_engine_ecosystem",
+      "product_slug": "google_maps_time_zone",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_maps_directions_legacy_engine_ecosystem",
+      "product_slug": "google_maps_directions_legacy",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_art_and_culture_engine_ecosystem",
+      "product_slug": "google_art_and_culture",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_podcasts_engine_ecosystem",
+      "product_slug": "google_podcasts",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_duo_engine_ecosystem",
+      "product_slug": "google_duo",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_play_games_engine_ecosystem",
+      "product_slug": "google_play_games",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_family_link_engine_ecosystem",
+      "product_slug": "google_family_link",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_store_engine_ecosystem",
+      "product_slug": "google_store",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+    },
+    {
+      "package": "google_pixel_engine_ecosystem",
+      "product_slug": "google_pixel",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_nest_engine_ecosystem",
+      "product_slug": "google_nest",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_android_engine_ecosystem",
+      "product_slug": "engine_extension_android",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_android_enterprise_engine_ecosystem",
+      "product_slug": "engine_extension_android_enterprise",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_chrome_engine_ecosystem",
+      "product_slug": "engine_extension_chrome",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_chromeos_engine_ecosystem",
+      "product_slug": "engine_extension_chromeos",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_fit_engine_ecosystem",
+      "product_slug": "engine_extension_fit",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_fitbit_engine_ecosystem",
+      "product_slug": "engine_extension_fitbit",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_flutter_engine_ecosystem",
+      "product_slug": "engine_extension_flutter",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_home_engine_ecosystem",
+      "product_slug": "engine_extension_home",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_maps_engine_ecosystem",
+      "product_slug": "engine_extension_maps",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_people_engine_ecosystem",
+      "product_slug": "engine_extension_people",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_play_engine_ecosystem",
+      "product_slug": "engine_extension_play",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_tensorflow_engine_ecosystem",
+      "product_slug": "engine_extension_tensorflow",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_trends_engine_ecosystem",
+      "product_slug": "engine_extension_trends",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_tv_engine_ecosystem",
+      "product_slug": "engine_extension_tv",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_waze_engine_ecosystem",
+      "product_slug": "engine_extension_waze",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
+      "package": "google_wear_os_engine_ecosystem",
+      "product_slug": "engine_extension_wear_os",
+      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+      "engine_capabilities": [],
+      "official_technical_sources": [],
+      "live_integration_verified": false,
+      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+    },
+    {
       "package": "google_youtube_kids_engine_ecosystem",
-      "product_slug": "youtube_kids",
+      "product_slug": "engine_extension_youtube_kids",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],
@@ -608,7 +1355,7 @@
     },
     {
       "package": "google_youtube_music_engine_ecosystem",
-      "product_slug": "youtube_music",
+      "product_slug": "engine_extension_youtube_music",
       "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
       "engine_capabilities": [],
       "official_technical_sources": [],

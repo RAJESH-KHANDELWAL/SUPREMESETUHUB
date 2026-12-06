@@ -4,38 +4,40 @@
 **Provider:** Google  
 **Root:** `backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/`
 
-## Product index
+## Inventory
 
-- `product_ecosystem_index.json` — normalized index of the 64 actual ENGINE product namespace folders.
-- `product_catalog.py` — read-only product lookup and listing.
-- `official_catalog/README.md` — source attribution and evidence rules.
-- `manager.py` / `manager.php` — local inventory interfaces.
-- `test_product_catalog.py`, `test_manager.py`, `test.py` — offline checks.
+- **129 canonical product packages** aligned to the Google CORE product index and cross-referenced to the Google API product catalog.
+- **18 supplemental ENGINE namespaces** retained from the previous inventory where no one-to-one CORE folder identity exists.
+- **147 total direct ENGINE package namespaces** in this repository snapshot.
+- `product_ecosystem_index.json` — canonical product identity, CORE/API crosswalk and supplemental namespace inventory.
+- `product_engine_mapping_matrix.json` — package-level technical evidence and mapping status.
+- `structure_audit.py` — package/file, index, matrix and evidence parity audit.
 
-The index compares product names against Google's public product directory (76 names in the CORE snapshot). A directory match confirms product identity only; it does not prove an ENGINE-specific technical mapping. All ENGINE technical mappings remain `NOT_YET_VERIFIED`.
+The inventory count is a repository taxonomy count, not an official Google product or API count. CORE/API identity alignment does not imply a product-specific execution engine exists or is implemented.
 
 ## Responsibility
 
-Provider-specific execution and processing boundaries: operation dispatch, runtime lifecycle, job/query execution, transaction coordination, indexing, compute orchestration and verified engine/runtime adapters. A folder is a repository namespace, not proof of an internal Google implementation or live service.
+ENGINE defines local execution and processing contracts: operation dispatch, runtime lifecycle, job/task orchestration, dependency handling, execution planning, observability and adapter boundaries. Each product namespace is metadata-first until official technical evidence supports a specific capability.
 
 ## Layer boundaries
 
 - CORE: identity, shared taxonomy, capabilities, contracts and policy.
-- API: verified external API contracts, authentication boundaries, SDK/client adapters and HTTP transport.
-- ENGINE: execution, processing and runtime operations.
+- API: external API contracts, authentication boundaries, SDK/client adapters and HTTP transport.
+- ENGINE: execution, processing, runtime and orchestration contracts.
 - SERVER: hosting, deployment, networking and operations.
-- STORAGE / DATABASE: persistence and database services, mapped separately.
+- STORAGE / DATABASE: persistence and database services.
 
-These are repository-defined technical views, not Google's published architecture taxonomy. Managers report local metadata only; no live connection or remote workload execution is claimed.
+These are repository-defined technical views, not Google's published architecture taxonomy.
 
-## Architecture and registries
+## Package contract
 
-- `ENGINE_ARCHITECTURE.md`: responsibilities, data flow, package contract, evidence levels and safety boundaries.
-- `engine_capability_taxonomy.json`: repository-defined capability vocabulary, not a Google-published taxonomy.
-- `product_engine_mapping_matrix.json`: the 64 product namespaces and their current technical evidence status.
-- `official_sources/registry.json`: official Google source registry and mapping policy.
-- `structure_audit.py`: package-file and central-matrix parity audit.
+Every direct product namespace contains `README.md`, `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py` and `test.py`. Managers expose local metadata only. Product-specific technical mappings remain pending until official source evidence is recorded.
 
-## Evidence and validation
+## Evidence policy
 
-Technical mappings must cite product-specific official Google documentation and identify the exact capability supported. Keep unsupported mappings pending; do not infer implementation from a product name, API listing or folder existence. Offline tests validate repository contracts only; they do not prove OAuth authorization, API enablement, quota eligibility, live connectivity, remote execution or production readiness.
+- `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`: identity is in the repository inventory; ENGINE-specific technical capability is not yet evidenced.
+- `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`: product-specific official documentation supports the mapped capability.
+- `REPOSITORY_CONTRACT_ONLY`: a local contract exists without a claim about Google's implementation.
+- `LIVE_INTEGRATION_VERIFIED`: only after a permitted live test with credentials and recorded evidence.
+
+Never infer OAuth authorization, API enablement, quota eligibility, remote execution or production readiness from package presence or offline tests.
