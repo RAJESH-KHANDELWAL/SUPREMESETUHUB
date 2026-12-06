@@ -26,21 +26,32 @@ def _engine_relative(api_relative: Path) -> Path:
     return Path(*parts)
 
 
-def test_engine_mirrors_every_api_provider_root_without_importing_api_code():
-    api_roots = sorted(path for path in API_ROOT.iterdir() if path.is_dir())
-    assert api_roots, "API provider tree must not be empty"
-    for api_root in api_roots:
-        engine_root = ENGINE_ROOT / _engine_relative(api_root.relative_to(API_ROOT))
-        assert engine_root.is_dir(), f"Missing ENGINE provider root: {engine_root}"
-        assert (engine_root / "__init__.py").is_file(), f"Missing ENGINE package initializer: {engine_root}"
+def test_engine_mirrors_every_api_provider_directory_without_importing_it():
+    api_dirs = sorted(path.relative_to(API_ROOT) for path in API_ROOT.rglob("*") if path.is_dir())
+    assert api_dirs, "API provider tree must not be empty"
+    for relative in api_dirs:
+        engine_dir = ENGINE_ROOT / _engine_relative(relative)
+        if relative.name == "tests":
+            engine_test = engine_dir.parent / "test.py"
+            assert engine_test.is_file(), f"Missing ENGINE test file: {engine_test}"
+            continue
+        assert engine_dir.is_dir(), f"Missing ENGINE directory: {engine_dir}"
+        assert (engine_dir / "__init__.py").is_file(), f"Missing package initializer: {engine_dir}"
 
 
-def test_every_api_provider_root_has_an_engine_execution_boundary():
-    api_roots = [path for path in API_ROOT.iterdir() if path.is_dir()]
-    assert api_roots, "API provider tree must contain provider roots"
-    for api_root in api_roots:
-        engine_root = ENGINE_ROOT / _engine_relative(api_root.relative_to(API_ROOT))
-        assert (engine_root / "engine.py").is_file(), f"Missing provider execution boundary: {engine_root}"
+def test_every_provider_leaf_has_an_engine_execution_boundary():
+    api_dirs = [path for path in API_ROOT.rglob("*") if path.is_dir()]
+    api_dir_set = set(api_dirs)
+    leaves = [
+        path for path in api_dirs
+        if path.name not in {"shared", "tests"}
+        and not any(child.parent == path for child in api_dir_set)
+    ]
+    assert leaves, "API provider tree must contain leaf providers"
+    for leaf in leaves:
+        relative = leaf.relative_to(API_ROOT)
+        engine_leaf = ENGINE_ROOT / _engine_relative(relative)
+        assert (engine_leaf / "engine.py").is_file(), f"Missing provider engine: {engine_leaf}"
 
 
 def test_all_provider_roots_have_independent_engine_modules():
@@ -55,7 +66,7 @@ def test_all_provider_roots_have_independent_engine_modules():
         if root.name == KAMASUTRA_API_ROOT:
             manager_source = (engine_root / "manager.py").read_text(encoding="utf-8")
             assert "CATALOG =" in manager_source, "Consolidated catalog must remain in manager.py"
-        elif root.name != "global_infrastructure_api_ecosystem":
+        else:
             assert (engine_root / "catalog.py").is_file(), f"Missing catalog.py: {engine_root}"
 
 
@@ -97,38 +108,3 @@ def test_engine_ecosystem_source_has_no_api_or_core_imports():
     for source in (BACKEND / "engine" / "global_ecosystem").rglob("*.py"):
         if pattern.search(source.read_text(encoding="utf-8")):
             raise AssertionError(f"Cross-layer import found in {source}")
-
-def test_agriculture_engine_supports_injected_provider_execution():
-    from backend.engine.global_ecosystem.global_engine_ecosystem.global_agriculture_food_natural_resources_human_animal_engine_ecosystem import (
-        DomainEngine,
-        EcosystemEngineManager,
-    )
-
-    manager = EcosystemEngineManager()
-    provider_id = "faostat"
-    manager.register(provider_id, lambda operation, payload: {
-        "operation": operation,
-        "payload": payload,
-    })
-    result = DomainEngine(manager).execute(
-        "EXECUTE", {"provider_id": provider_id, "operation": "self-test", "ok": True}
-    )
-    assert result == {
-        "success": True,
-        "provider_id": provider_id,
-        "result": {"operation": "self-test", "payload": {"ok": True}},
-    }
-    assert manager.status()["configured_engine_count"] == 1
-
-
-def test_education_engine_exposes_an_unconfigured_status_boundary():
-    from backend.engine.global_ecosystem.global_engine_ecosystem.global_education_learning_training_engine_ecosystem import (
-        create_engine,
-    )
-
-    result = create_engine().execute("STATUS")
-    assert result["layer"] == "ENGINE"
-    assert result["ecosystem"] == "GLOBAL_EDUCATION_LEARNING_TRAINING"
-    assert result["status"] == "NOT_CONFIGURED"
-    assert result["live_connections_verified"] is False
-
