@@ -40,7 +40,7 @@ def test_every_discovered_product_package_has_required_scaffold_files():
             assert (folder / filename).is_file(), f"{folder.name} missing {filename}"
 
 
-def test_root_structure_audit_is_complete_and_matrix_matches_inventory():
+def test_root_structure_audit_checks_both_catalogues_and_identity_parity():
     report = audit_structure()
     assert report["status"] == "ok", report
     assert report["matrix_count_matches"] is True
@@ -49,6 +49,11 @@ def test_root_structure_audit_is_complete_and_matrix_matches_inventory():
     assert report["matrix_missing_folders"] == []
     assert report["matrix_untracked_folders"] == []
     assert report["matrix_duplicate_packages"] == []
+    assert report["index_inventory_matches"] is True
+    assert report["index_missing_folders"] == []
+    assert report["index_untracked_folders"] == []
+    assert report["index_duplicate_folders"] == []
+    assert report["index_identity_mismatches"] == []
     assert report["folder_count"] == len(CHILD_ECOSYSTEMS)
 
 
