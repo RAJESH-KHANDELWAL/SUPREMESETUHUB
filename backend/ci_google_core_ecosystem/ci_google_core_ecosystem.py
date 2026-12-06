@@ -17,6 +17,7 @@ TEST_PATHS = (
     "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py",
     "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py",
     "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_scaffold_google_official_products.py",
+    "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/tests/test_four_layer_runtime.py",
     "backend/test/test_google_core_ecosystem.py",
     "backend/global_ecosystem/google_ecosystem/test_official_inventory.py",
     "backend/global_ecosystem/google_ecosystem/test_official_source_sync.py",
@@ -73,7 +74,7 @@ def main() -> int:
     command = [python, "-m", "pytest", "-q", *TEST_PATHS]
     print("GOOGLE CORE CI")
     print(f"Repository: {repo_root}")
-    print("Test groups: 6")
+    print("Test groups: 7")
     print("Command:", " ".join(command))
     result = subprocess.run(command, cwd=repo_root, check=False)
     if result.returncode == 0:
