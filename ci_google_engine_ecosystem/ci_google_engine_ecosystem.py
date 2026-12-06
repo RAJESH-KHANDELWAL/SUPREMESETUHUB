@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the offline Google ENGINE regression suite from any repository location."""
+"""Run the full offline Google ENGINE regression suite from any repository location."""
 from __future__ import annotations
 
 import argparse
@@ -7,19 +7,22 @@ import subprocess
 import sys
 from pathlib import Path
 
-TEST_PATHS = (
-    "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_manager.py",
-    "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_ecosystem.py",
-    "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_product_catalog.py",
-    "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_runtime.py",
+ENGINE_ROOT = Path(
+    "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+)
+ROOT_TESTS = (
+    ENGINE_ROOT / "test_manager.py",
+    ENGINE_ROOT / "test_ecosystem.py",
+    ENGINE_ROOT / "test_product_catalog.py",
+    ENGINE_ROOT / "test_runtime.py",
 )
 
 
 def find_repository_root(start: Path) -> Path:
     for candidate in (start, *start.parents):
-        if (candidate / TEST_PATHS[0]).is_file():
+        if (candidate / ENGINE_ROOT / "manager.py").is_file():
             return candidate
-    raise FileNotFoundError("Repository root not found: Google ENGINE test suite is missing")
+    raise FileNotFoundError("Repository root not found: Google ENGINE package is missing")
 
 
 def main() -> int:
@@ -32,10 +35,24 @@ def main() -> int:
         print(f"GOOGLE ENGINE CI ERROR: {exc}", file=sys.stderr)
         return 2
 
-    missing = [path for path in TEST_PATHS if not (root / path).is_file()]
+    engine_root = root / ENGINE_ROOT
+    missing = [str(path) for path in ROOT_TESTS if not (root / path).is_file()]
     if missing:
-        print("GOOGLE ENGINE CI ERROR: Required tests are missing:", file=sys.stderr)
+        print("GOOGLE ENGINE CI ERROR: Required root tests are missing:", file=sys.stderr)
         print("\n".join(f"  - {path}" for path in missing), file=sys.stderr)
+        return 2
+
+    packages = sorted(
+        path for path in engine_root.iterdir()
+        if path.is_dir()
+        and path.name.startswith("google_")
+        and path.name.endswith("_engine_ecosystem")
+    )
+    package_tests = [path / "test.py" for path in packages]
+    missing_package_tests = [str(path.relative_to(root)) for path in package_tests if not path.is_file()]
+    if missing_package_tests:
+        print("GOOGLE ENGINE CI ERROR: Product package smoke tests are missing:", file=sys.stderr)
+        print("\n".join(f"  - {path}" for path in missing_package_tests), file=sys.stderr)
         return 2
 
     if args.install_deps:
@@ -47,10 +64,12 @@ def main() -> int:
         if result.returncode:
             return result.returncode
 
-    command = [sys.executable, "-m", "pytest", "-q", *TEST_PATHS]
+    tests = [str(path) for path in ROOT_TESTS + tuple(package_tests)]
+    command = [sys.executable, "-m", "pytest", "-q", *tests]
     print("GOOGLE ENGINE CI")
     print(f"Repository: {root}")
-    print(f"Test files: {len(TEST_PATHS)}")
+    print(f"Product packages discovered: {len(packages)}")
+    print(f"Product package smoke tests: {len(package_tests)}")
     result = subprocess.run(command, cwd=root, check=False)
     print("GOOGLE ENGINE CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
     return result.returncode
