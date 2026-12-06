@@ -44,6 +44,11 @@ def test_root_structure_audit_is_complete_and_matrix_matches_inventory():
     report = audit_structure()
     assert report["status"] == "ok", report
     assert report["matrix_count_matches"] is True
+    assert report["matrix_inventory_matches"] is True
+    assert report["matrix_declared_count_matches"] is True
+    assert report["matrix_missing_folders"] == []
+    assert report["matrix_untracked_folders"] == []
+    assert report["matrix_duplicate_packages"] == []
     assert report["folder_count"] == len(CHILD_ECOSYSTEMS)
 
 
