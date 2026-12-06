@@ -15,6 +15,7 @@ ROOT_TESTS = (
     ENGINE_ROOT / "test_ecosystem.py",
     ENGINE_ROOT / "test_product_catalog.py",
     ENGINE_ROOT / "test_runtime.py",
+    ENGINE_ROOT / "test_orchestrator.py",
 )
 
 
