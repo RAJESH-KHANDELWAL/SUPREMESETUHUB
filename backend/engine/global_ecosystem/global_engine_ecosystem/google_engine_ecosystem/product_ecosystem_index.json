@@ -20,7 +20,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_gmail_core_ecosystem",
       "api_folder": "google_gmail_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -35,7 +35,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_chat_core_ecosystem",
       "api_folder": "google_chat_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -50,7 +50,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_meet_core_ecosystem",
       "api_folder": "google_meet_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -65,7 +65,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_calendar_core_ecosystem",
       "api_folder": "google_calendar_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -80,7 +80,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_contacts_core_ecosystem",
       "api_folder": "google_contacts_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -95,7 +95,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_voice_core_ecosystem",
       "api_folder": "google_voice_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -110,7 +110,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_groups_core_ecosystem",
       "api_folder": "google_groups_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -125,7 +125,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_drive_core_ecosystem",
       "api_folder": "google_drive_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
       "live_connection_verified": false
@@ -140,7 +140,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_docs_core_ecosystem",
       "api_folder": "google_docs_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -155,7 +155,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_sheets_core_ecosystem",
       "api_folder": "google_sheets_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -170,7 +170,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_slides_core_ecosystem",
       "api_folder": "google_slides_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -185,7 +185,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_forms_core_ecosystem",
       "api_folder": "google_forms_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -200,7 +200,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_sites_core_ecosystem",
       "api_folder": "google_sites_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -215,7 +215,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_keep_core_ecosystem",
       "api_folder": "google_keep_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -230,7 +230,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_tasks_core_ecosystem",
       "api_folder": "google_tasks_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -245,7 +245,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_jamboard_core_ecosystem",
       "api_folder": "google_jamboard_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -260,7 +260,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_admin_sdk_core_ecosystem",
       "api_folder": "google_admin_sdk_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -275,7 +275,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_one_core_ecosystem",
       "api_folder": "google_one_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -290,7 +290,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_core_ecosystem",
       "api_folder": "google_cloud_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -305,7 +305,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_core_ecosystem",
       "api_folder": "google_firebase_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -320,7 +320,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_maps_platform_core_ecosystem",
       "api_folder": "google_maps_platform_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -335,7 +335,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_places_core_ecosystem",
       "api_folder": "google_places_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -350,7 +350,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_routes_core_ecosystem",
       "api_folder": "google_routes_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -365,7 +365,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_geocoding_core_ecosystem",
       "api_folder": "google_geocoding_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -380,7 +380,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_earth_core_ecosystem",
       "api_folder": "google_earth_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -395,7 +395,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_search_core_ecosystem",
       "api_folder": "google_search_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -410,7 +410,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_search_console_core_ecosystem",
       "api_folder": "google_search_console_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -425,7 +425,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_analytics_core_ecosystem",
       "api_folder": "google_analytics_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -440,7 +440,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_tag_manager_core_ecosystem",
       "api_folder": "google_tag_manager_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -455,7 +455,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_ads_core_ecosystem",
       "api_folder": "google_ads_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -470,7 +470,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_ad_manager_core_ecosystem",
       "api_folder": "google_ad_manager_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -485,7 +485,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_play_console_core_ecosystem",
       "api_folder": "google_play_console_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -500,7 +500,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_play_services_core_ecosystem",
       "api_folder": "google_play_services_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -515,7 +515,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_gemini_core_ecosystem",
       "api_folder": "google_gemini_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -530,7 +530,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_vertex_ai_core_ecosystem",
       "api_folder": "google_vertex_ai_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -545,7 +545,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_ai_studio_core_ecosystem",
       "api_folder": "google_ai_studio_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -560,7 +560,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_colab_core_ecosystem",
       "api_folder": "google_colab_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -575,7 +575,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_bigquery_core_ecosystem",
       "api_folder": "google_bigquery_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -590,7 +590,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_look_studio_core_ecosystem",
       "api_folder": "google_look_studio_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -605,7 +605,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_looker_core_ecosystem",
       "api_folder": "google_looker_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -620,7 +620,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_storage_core_ecosystem",
       "api_folder": "google_cloud_storage_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -635,7 +635,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_dns_core_ecosystem",
       "api_folder": "google_cloud_dns_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -650,7 +650,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_compute_engine_core_ecosystem",
       "api_folder": "google_compute_engine_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -665,7 +665,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_kubernetes_engine_core_ecosystem",
       "api_folder": "google_kubernetes_engine_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -680,7 +680,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_run_core_ecosystem",
       "api_folder": "google_cloud_run_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -695,7 +695,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_functions_core_ecosystem",
       "api_folder": "google_cloud_functions_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -710,7 +710,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_sql_core_ecosystem",
       "api_folder": "google_cloud_sql_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -725,7 +725,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_pub_sub_core_ecosystem",
       "api_folder": "google_pub_sub_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -740,7 +740,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_workspace_marketplace_core_ecosystem",
       "api_folder": "google_workspace_marketplace_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -755,7 +755,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_youtube_core_ecosystem",
       "api_folder": "google_youtube_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -770,7 +770,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_youtube_analytics_core_ecosystem",
       "api_folder": "google_youtube_analytics_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -785,7 +785,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_photos_core_ecosystem",
       "api_folder": "google_photos_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -800,7 +800,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_play_books_core_ecosystem",
       "api_folder": "google_play_books_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -815,7 +815,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_news_core_ecosystem",
       "api_folder": "google_news_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -830,7 +830,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_shopping_core_ecosystem",
       "api_folder": "google_shopping_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -845,7 +845,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_business_profile_core_ecosystem",
       "api_folder": "google_business_profile_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -860,7 +860,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_translate_core_ecosystem",
       "api_folder": "google_translate_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -875,7 +875,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_speech_core_ecosystem",
       "api_folder": "google_speech_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -890,7 +890,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_text_to_speech_core_ecosystem",
       "api_folder": "google_text_to_speech_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -905,7 +905,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_vision_core_ecosystem",
       "api_folder": "google_vision_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -920,7 +920,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_document_ai_core_ecosystem",
       "api_folder": "google_document_ai_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -935,7 +935,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_recaptcha_core_ecosystem",
       "api_folder": "google_recaptcha_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -950,7 +950,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_safe_browsing_core_ecosystem",
       "api_folder": "google_safe_browsing_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -965,7 +965,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_identity_oauth_core_ecosystem",
       "api_folder": "google_identity_oauth_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -980,7 +980,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_authenticator_core_ecosystem",
       "api_folder": "google_authenticator_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -995,7 +995,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_wallet_core_ecosystem",
       "api_folder": "google_wallet_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1010,7 +1010,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_pay_core_ecosystem",
       "api_folder": "google_pay_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1025,7 +1025,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_flights_core_ecosystem",
       "api_folder": "google_flights_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1040,7 +1040,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_travel_core_ecosystem",
       "api_folder": "google_travel_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1055,7 +1055,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_classroom_core_ecosystem",
       "api_folder": "google_classroom_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1070,7 +1070,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_assignments_core_ecosystem",
       "api_folder": "google_assignments_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1085,7 +1085,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_appsheet_core_ecosystem",
       "api_folder": "google_appsheet_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1100,7 +1100,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_apps_script_core_ecosystem",
       "api_folder": "google_apps_script_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1115,7 +1115,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_blogger_core_ecosystem",
       "api_folder": "google_blogger_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1130,7 +1130,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_books_core_ecosystem",
       "api_folder": "google_books_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1145,7 +1145,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_fonts_core_ecosystem",
       "api_folder": "google_fonts_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1160,7 +1160,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_developers_core_ecosystem",
       "api_folder": "google_developers_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1175,7 +1175,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_play_console_reporting_core_ecosystem",
       "api_folder": "google_play_console_reporting_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1190,7 +1190,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_android_management_core_ecosystem",
       "api_folder": "google_android_management_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1205,7 +1205,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_play_integrity_core_ecosystem",
       "api_folder": "google_play_integrity_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1220,7 +1220,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_identity_core_ecosystem",
       "api_folder": "google_cloud_identity_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1235,7 +1235,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_vault_core_ecosystem",
       "api_folder": "google_vault_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1250,7 +1250,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_endpoint_management_core_ecosystem",
       "api_folder": "google_endpoint_management_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1265,7 +1265,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_workspace_migrate_core_ecosystem",
       "api_folder": "google_workspace_migrate_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1280,7 +1280,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_authentication_core_ecosystem",
       "api_folder": "google_firebase_authentication_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1295,7 +1295,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_firestore_core_ecosystem",
       "api_folder": "google_cloud_firestore_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1310,7 +1310,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_realtime_database_core_ecosystem",
       "api_folder": "google_firebase_realtime_database_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1325,7 +1325,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_hosting_core_ecosystem",
       "api_folder": "google_firebase_hosting_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1340,7 +1340,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_app_distribution_core_ecosystem",
       "api_folder": "google_firebase_app_distribution_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1355,7 +1355,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_crashlytics_core_ecosystem",
       "api_folder": "google_firebase_crashlytics_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1370,7 +1370,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_remote_config_core_ecosystem",
       "api_folder": "google_firebase_remote_config_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1385,7 +1385,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_performance_core_ecosystem",
       "api_folder": "google_firebase_performance_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1400,7 +1400,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_cloud_messaging_core_ecosystem",
       "api_folder": "google_firebase_cloud_messaging_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1415,7 +1415,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_app_check_core_ecosystem",
       "api_folder": "google_firebase_app_check_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1430,7 +1430,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_iam_core_ecosystem",
       "api_folder": "google_cloud_iam_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1445,7 +1445,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_secret_manager_core_ecosystem",
       "api_folder": "google_secret_manager_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1460,7 +1460,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_kms_core_ecosystem",
       "api_folder": "google_cloud_kms_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1475,7 +1475,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_logging_core_ecosystem",
       "api_folder": "google_cloud_logging_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1490,7 +1490,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_monitoring_core_ecosystem",
       "api_folder": "google_cloud_monitoring_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1505,7 +1505,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_build_core_ecosystem",
       "api_folder": "google_cloud_build_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1520,7 +1520,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_artifact_registry_core_ecosystem",
       "api_folder": "google_artifact_registry_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1535,7 +1535,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_armor_core_ecosystem",
       "api_folder": "google_cloud_armor_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1550,7 +1550,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_cdn_core_ecosystem",
       "api_folder": "google_cloud_cdn_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1565,7 +1565,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_load_balancing_core_ecosystem",
       "api_folder": "google_cloud_load_balancing_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1580,7 +1580,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_vpc_core_ecosystem",
       "api_folder": "google_cloud_vpc_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1595,7 +1595,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_dataflow_core_ecosystem",
       "api_folder": "google_dataflow_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1610,7 +1610,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_dataproc_core_ecosystem",
       "api_folder": "google_dataproc_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1625,7 +1625,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_cloud_composer_core_ecosystem",
       "api_folder": "google_cloud_composer_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1640,7 +1640,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_app_engine_core_ecosystem",
       "api_folder": "google_app_engine_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1655,7 +1655,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_vertex_ai_search_core_ecosystem",
       "api_folder": "google_vertex_ai_search_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1670,7 +1670,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_dialogflow_core_ecosystem",
       "api_folder": "google_dialogflow_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1685,7 +1685,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_natural_language_core_ecosystem",
       "api_folder": "google_natural_language_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1700,7 +1700,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_video_intelligence_core_ecosystem",
       "api_folder": "google_video_intelligence_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1715,7 +1715,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_recommendations_ai_core_ecosystem",
       "api_folder": "google_recommendations_ai_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1730,7 +1730,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_adsense_core_ecosystem",
       "api_folder": "google_adsense_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1745,7 +1745,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_admob_core_ecosystem",
       "api_folder": "google_admob_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1760,7 +1760,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_merchant_center_core_ecosystem",
       "api_folder": "google_merchant_center_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1775,7 +1775,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_street_view_core_ecosystem",
       "api_folder": "google_street_view_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1790,7 +1790,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_maps_elevation_core_ecosystem",
       "api_folder": "google_maps_elevation_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1805,7 +1805,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_maps_time_zone_core_ecosystem",
       "api_folder": "google_maps_time_zone_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1820,7 +1820,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_maps_directions_legacy_core_ecosystem",
       "api_folder": "google_maps_directions_legacy_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1835,7 +1835,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_art_and_culture_core_ecosystem",
       "api_folder": "google_art_and_culture_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1850,7 +1850,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_podcasts_core_ecosystem",
       "api_folder": "google_podcasts_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1865,7 +1865,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_duo_core_ecosystem",
       "api_folder": "google_duo_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1880,7 +1880,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_play_games_core_ecosystem",
       "api_folder": "google_play_games_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1895,7 +1895,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_family_link_core_ecosystem",
       "api_folder": "google_family_link_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1910,7 +1910,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_store_core_ecosystem",
       "api_folder": "google_store_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1925,7 +1925,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_pixel_core_ecosystem",
       "api_folder": "google_pixel_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
@@ -1940,7 +1940,7 @@
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_nest_core_ecosystem",
       "api_folder": "google_nest_api_ecosystem",
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
-      "official_directory_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED",
+      "official_directory_status": "LISTED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
       "technical_mapping_status": "NOT_YET_VERIFIED",
       "live_connection_verified": false
