@@ -134,3 +134,44 @@ def test_api_catalog_never_claims_unverified_live_connectivity():
             "NOT_VERIFIED",
             "NO_OFFICIAL_API_RECORDED",
         }
+
+
+def test_official_api_assessment_imports_and_reports_pending_without_payload():
+    from .official_api_assessment_catalog import get_api_assessment
+
+    result = get_api_assessment()
+    assert result["provider"] == "Google"
+    assert result["api_status"] == "NOT_ASSESSED"
+    assert result["products"] == []
+    assert result["count"] == 0
+    assert result["network_fetch_performed"] is False
+    assert result["live_connection_verified"] is False
+
+
+def test_official_api_assessment_uses_supplied_discovery_payload():
+    from .official_api_assessment_catalog import get_api_assessment
+
+    result = get_api_assessment({
+        "items": [{
+            "id": "drive:v3",
+            "name": "drive",
+            "version": "v3",
+            "title": "Drive API",
+            "discoveryRestUrl": "https://www.googleapis.com/discovery/rest?version=v3",
+            "documentationLink": "https://developers.google.com/drive/api",
+            "preferred": True,
+        }]
+    })
+    assert result["api_status"] == "OFFICIAL_DIRECTORY_PAYLOAD_PROVIDED"
+    assert result["count"] == 1
+    assert result["products"][0]["api_id"] == "drive:v3"
+    assert result["products"][0]["verification_status"] == "OFFICIAL_DIRECTORY_ENTRY"
+    assert result["live_connection_verified"] is False
+
+
+def test_official_api_assessment_rejects_invalid_discovery_payload():
+    import pytest
+    from .official_api_assessment_catalog import get_api_assessment
+
+    with pytest.raises(TypeError, match="DISCOVERY_DOCUMENT_MUST_BE_AN_OBJECT"):
+        get_api_assessment([])
