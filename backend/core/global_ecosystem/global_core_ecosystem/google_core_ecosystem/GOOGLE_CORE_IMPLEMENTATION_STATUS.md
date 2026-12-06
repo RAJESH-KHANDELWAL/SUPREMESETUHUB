@@ -23,7 +23,7 @@ Every one of the 109 official-directory entries has its own direct-child package
 Verified structural results:
 - 109/109 expected package directories exist.
 - 109/109 contain `README.md`, `manager.py` and `manager.php`.
-- 63 packages do not have a root-level `product_manifest.json`; of these, 48 have `ecosystem_manifest.json` and 15 have `catalog_scope.json`.
+- 62 packages do not have a root-level `product_manifest.json`; of these, 47 have `ecosystem_manifest.json` as an alternative contract and 15 rely on `catalog_scope.json` without an `ecosystem_manifest.json`.
 - Do not add duplicate manifests or overwrite established package contracts without package-specific schema/import compatibility evidence.
 - 42 packages do not have a directly visible package-local test file or `tests/` directory. Shared structural tests exist, but product-specific behavioral coverage remains to be assessed.
 
@@ -67,7 +67,7 @@ These are repository-defined responsibilities, not Google's published internal a
 
 ## Validation limitations
 
-- The passing CI covers the six configured Python test groups and PHP syntax checks; it is not a full behavioral test of all 229 Core package directories.
+- The passing CI covers the six previously configured Python test groups and PHP syntax checks; it is not a full behavioral test of all 229 Core package directories.
 - PHP behavior/integration tests have not been established by the syntax scan.
 - No Google API calls, OAuth authorization, account access, deployment, live provider smoke tests or live integrations are claimed.
 - The 109 official directory entries are a dated source snapshot, not a complete Google-wide product universe.
@@ -89,3 +89,11 @@ These are repository-defined responsibilities, not Google's published internal a
 - Each entry point also completed PHP syntax validation of **345 files**; 690 PHP syntax checks were completed across the two independent entry points in each run.
 - Both runs passed mirrored Python/PHP runner, README and workflow-reference parity checks.
 - This CI validates the configured test groups and syntax checks only. It does not prove product-specific behavioral coverage for all 229 package directories, complete Python/PHP behavioral parity, or live Google connectivity.
+
+
+## Runtime test coverage expansion — 2026-12-06
+
+- Added `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/tests/test_four_layer_runtime.py` to both mirrored Google Core CI runners.
+- The runtime test group exercises the injected CORE → API → ENGINE → STORAGE request path, verifies Google API host restrictions, and checks storage path-traversal rejection.
+- Both mirrored Python runners and both README files were updated to include the seventh test group and were verified to remain byte-identical.
+- CI for the updated seven-group runner is pending; no pass is claimed for this additional test group until the latest workflow runs finish.
