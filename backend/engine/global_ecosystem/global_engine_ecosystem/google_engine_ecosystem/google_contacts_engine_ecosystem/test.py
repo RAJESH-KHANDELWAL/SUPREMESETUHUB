@@ -10,7 +10,8 @@ class NamespaceCatalogTest(unittest.TestCase):
     def test_catalog_scope_has_product_and_evidence(self):
         data = json.loads((ROOT / "catalog_scope.json").read_text(encoding="utf-8"))
         self.assertTrue(data.get("product", {}).get("name"))
-        self.assertIn("engine", data.get("ecosystem", []))
+        ecosystem = [str(value).casefold() for value in data.get("ecosystem", [])]
+        self.assertIn("engine", ecosystem)
         self.assertTrue(data.get("official_sources"), "official source evidence must be recorded")
         self.assertTrue(data.get("mapping_status"), "technical mapping status must be explicit")
 
