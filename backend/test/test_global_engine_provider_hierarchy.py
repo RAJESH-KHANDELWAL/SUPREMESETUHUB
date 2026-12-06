@@ -97,3 +97,38 @@ def test_engine_ecosystem_source_has_no_api_or_core_imports():
     for source in (BACKEND / "engine" / "global_ecosystem").rglob("*.py"):
         if pattern.search(source.read_text(encoding="utf-8")):
             raise AssertionError(f"Cross-layer import found in {source}")
+
+def test_agriculture_engine_supports_injected_provider_execution():
+    from backend.engine.global_ecosystem.global_engine_ecosystem.global_agriculture_food_natural_resources_human_animal_engine_ecosystem import (
+        DomainEngine,
+        EcosystemEngineManager,
+    )
+
+    manager = EcosystemEngineManager()
+    provider_id = "faostat"
+    manager.register(provider_id, lambda operation, payload: {
+        "operation": operation,
+        "payload": payload,
+    })
+    result = DomainEngine(manager).execute(
+        "EXECUTE", {"provider_id": provider_id, "operation": "self-test", "ok": True}
+    )
+    assert result == {
+        "success": True,
+        "provider_id": provider_id,
+        "result": {"operation": "self-test", "payload": {"ok": True}},
+    }
+    assert manager.status()["configured_engine_count"] == 1
+
+
+def test_education_engine_exposes_an_unconfigured_status_boundary():
+    from backend.engine.global_ecosystem.global_engine_ecosystem.global_education_learning_training_engine_ecosystem import (
+        create_engine,
+    )
+
+    result = create_engine().execute("STATUS")
+    assert result["layer"] == "ENGINE"
+    assert result["ecosystem"] == "GLOBAL_EDUCATION_LEARNING_TRAINING"
+    assert result["status"] == "NOT_CONFIGURED"
+    assert result["live_connections_verified"] is False
+
