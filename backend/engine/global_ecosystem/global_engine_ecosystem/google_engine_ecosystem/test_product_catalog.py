@@ -11,6 +11,12 @@ class ProductCatalogTests(unittest.TestCase):
         self.assertEqual(len(product_catalog.list_products()), index["layer_package_count"])
         self.assertGreater(len(product_catalog.list_products()), 0)
 
+    def test_core_alignment_and_supplemental_inventory(self):
+        index = product_catalog.load_index()
+        self.assertEqual(index["canonical_core_product_count"], 129)
+        self.assertEqual(index["supplemental_engine_namespace_count"], 18)
+        self.assertEqual(index["layer_package_count"], 147)
+
     def test_unique_product_ids_and_folders(self):
         rows = product_catalog.list_products()
         ids = [row["product_id"] for row in rows]
