@@ -197,7 +197,8 @@ def audit_structure() -> dict[str, Any]:
         and not matrix_evidence_issues
     )
     index_inventory_matches = (
-        index_count == len(folders)
+        index is not None
+        and index_count == len(folders)
         and not index_missing_folders
         and not index_untracked_folders
         and not index_duplicate_folders
