@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem import (
+from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.product_catalog import GOOGLE_API_PRODUCTS\n\nfrom backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem import (
     GOOGLE_API_ECOSYSTEM,
     get_manager,
 )
@@ -93,3 +93,42 @@ def test_shared_transport_rejects_absolute_and_traversal_paths():
         adapter.build_url("../other")
     with pytest.raises(ValueError, match="API_PATH_MUST_BE_RELATIVE"):
         adapter.build_url("https://attacker.example/path")
+
+
+
+def test_canonical_api_product_catalog_matches_core_and_existing_packages():
+    import json
+
+    api_root = Path(__file__).resolve().parent
+    repository_root = api_root.parents[4]
+    core_index_path = (
+        repository_root
+        / "backend/core/global_ecosystem/global_core_ecosystem/"
+        "google_core_ecosystem/product_ecosystem_index.json"
+    )
+    assert core_index_path.is_file(), "Canonical Google Core product index is missing"
+    core_index = json.loads(core_index_path.read_text(encoding="utf-8"))
+    core_ids = {item["product_id"] for item in core_index["product_ecosystems"]}
+
+    product_ids = [item["product_id"] for item in GOOGLE_API_PRODUCTS]
+    api_folders = [item["api_folder"] for item in GOOGLE_API_PRODUCTS]
+
+    assert len(GOOGLE_API_PRODUCTS) == 129
+    assert len(product_ids) == len(set(product_ids)) == 129
+    assert len(api_folders) == len(set(api_folders)) == 129
+    assert set(product_ids) == core_ids
+
+    for folder in api_folders:
+        package = api_root / folder
+        assert package.is_dir(), f"Missing canonical API package: {folder}"
+        assert (package / "manager.py").is_file(), f"Missing Python manager: {folder}"
+        assert (package / "manager.php").is_file(), f"Missing PHP manager: {folder}"
+
+
+def test_api_catalog_never_claims_unverified_live_connectivity():
+    for product in GOOGLE_API_PRODUCTS:
+        assert product["live_connection_verified"] is False
+        assert product["api_status"] in {
+            "NOT_VERIFIED",
+            "NO_OFFICIAL_API_RECORDED",
+        }
