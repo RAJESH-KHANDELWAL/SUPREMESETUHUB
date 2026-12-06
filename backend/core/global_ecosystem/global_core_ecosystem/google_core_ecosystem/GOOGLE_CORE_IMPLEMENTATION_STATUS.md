@@ -54,7 +54,7 @@ These are repository-defined responsibilities, not Google's published internal a
 - GitHub Actions run [47527603130](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47527603130) passed: 33 Python tests and PHP syntax validation of 345 files.
 - GitHub Actions run [47527724192](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47527724192) passed with both root and backend CI entry points executed independently. Each completed the 33-test suite and 345-file PHP syntax scan.
 - The same run verified byte-identical root/backend Python runners, PHP runners and READMEs, and byte-identical YAML reference copies at `.github/workflow/` and `workflow/`.
-- The runnable temporary GitHub Actions workflow is `.github/workflows/ci-google-core-ecosystem-temporary.yml`. GitHub Actions auto-discovers `.github/workflows/`; the two reference copies outside that directory are not automatic triggers.
+- The permanent executable workflow is `.github/workflows/google-core-domain-tests.yml`; it runs both mirrored CI entry points, the seven-group Python regression suite, PHP syntax validation and parity checks. The temporary workflow `.github/workflows/ci-google-core-ecosystem-temporary.yml` was removed after the seven-group runner passed. The two reference copies outside `.github/workflows/` are not automatic triggers.
 
 ## Remaining work before calling the full Core inventory complete
 
@@ -107,3 +107,13 @@ These are repository-defined responsibilities, not Google's published internal a
 - Across the two independent entry points, each workflow run performed 690 PHP syntax checks.
 - The new four-layer runtime composition tests are included in the 36-test suite.
 - These are offline tests and syntax checks; they do not verify live Google OAuth, account access, API connectivity, deployment, or product entitlements.
+
+
+## Workflow consolidation — 2026-12-06
+
+- Promoted the validated seven-group runner and PHP syntax checks into the permanent `.github/workflows/google-core-domain-tests.yml` workflow.
+- Removed only the temporary executable workflow `.github/workflows/ci-google-core-ecosystem-temporary.yml` after the equivalent root/backend runner commands passed in push and PR CI.
+- Preserved both YAML reference copies: `.github/workflow/test_google_core_ecosystem.yml` and `workflow/test_google_core_ecosystem.yml`; their SHA-1 blob IDs match.
+- Restored the existing `.github/workflows/google-core-domain-tests.yml` and `.github/workflows/test-global-ecosystem.yml` instead of leaving those CI workflows deleted.
+- The separate `.github/workflows/python-core-database.yml` deletion remains as previously directed; it is outside the Google Core temporary-workflow cleanup.
+- The permanent workflow's own run is queued/in progress; the equivalent seven-group runner and PHP syntax commands have already passed in runs 47599525143 and 47599528355.
