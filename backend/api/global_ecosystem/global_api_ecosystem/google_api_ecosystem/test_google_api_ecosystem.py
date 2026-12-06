@@ -274,3 +274,18 @@ def test_shared_transport_rejects_non_google_api_hosts_and_ports():
     service.API_ROOT = "https://drive.googleapis.com:8443/drive/v3"
     with pytest.raises(ValueError, match="GOOGLE_API_ROOT_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
         service.build_url("files")
+
+def test_bearer_token_provider_rejects_control_characters_and_bad_providers():
+    import pytest
+    from .authentication.token_provider import bearer_headers
+
+    assert bearer_headers(lambda: "valid-token") == {
+        "Authorization": "Bearer valid-token",
+        "Accept": "application/json",
+    }
+    for token in ("", " token", "token ", "token\\nInjected: yes", "token\\x7f"):
+        with pytest.raises(ValueError, match="GOOGLE_ACCESS_TOKEN_REQUIRED"):
+            bearer_headers(lambda value=token: value)
+    with pytest.raises(TypeError, match="GOOGLE_ACCESS_TOKEN_PROVIDER_MUST_BE_CALLABLE"):
+        bearer_headers(None)
+
