@@ -321,12 +321,17 @@ def test_gmail_status_does_not_misrepresent_token_file_as_verified_connection(tm
 
 def test_registered_rest_api_families_share_the_canonical_transport():
     import importlib
-    from .transport import GoogleRESTAPIService
 
     package_root = (
         "backend.api.global_ecosystem.global_api_ecosystem."
         "google_api_ecosystem"
     )
+    # Import the base class through the same canonical package namespace used
+    # to load adapters below. Mixing the legacy top-level namespace with the
+    # backend-qualified namespace creates two distinct Python class objects.
+    GoogleRESTAPIService = importlib.import_module(
+        f"{package_root}.transport"
+    ).GoogleRESTAPIService
     sdk_adapters = {"gmail", "gemini"}
     for item in GOOGLE_API_ECOSYSTEM["children"]:
         if item["id"] in sdk_adapters:
