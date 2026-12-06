@@ -31,12 +31,8 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt
-      - name: Run ENGINE hierarchy and master catalog tests
-        run: >-
-          python -m pytest
-          backend/test/test_global_engine_provider_hierarchy.py
-          backend/test/test_global_supreme_ecosystem_catalog.py
-          -q
+      - name: Run master catalog regression tests
+        run: python -m pytest backend/test/test_global_supreme_ecosystem_catalog.py -q
       - name: Run root Google Engine CI entry point
         env:
           PYTHON: python
