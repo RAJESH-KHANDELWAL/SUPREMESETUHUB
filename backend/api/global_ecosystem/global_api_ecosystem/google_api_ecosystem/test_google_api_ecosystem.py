@@ -204,7 +204,7 @@ def test_shared_transport_rejects_header_injection_and_reserved_headers():
     service = GoogleRESTAPIService(transport=lambda *args: {})
     service.API_ROOT = "https://drive.googleapis.com/drive/v3"
     with pytest.raises(ValueError, match="INVALID_OR_RESERVED_HTTP_HEADER"):
-        service.request("GET", "files", access_token="token", headers={"X-Test": "ok\\nInjected: yes"})
+        service.request("GET", "files", access_token="token", headers={"X-Test": "ok\nInjected: yes"})
     with pytest.raises(ValueError, match="INVALID_OR_RESERVED_HTTP_HEADER"):
         service.request("GET", "files", access_token="token", headers={"Authorization": "Bearer attacker"})
 
@@ -260,4 +260,4 @@ def test_shared_transport_rejects_malformed_bearer_tokens():
     service = GoogleRESTAPIService(transport=lambda *args: {})
     service.API_ROOT = "https://drive.googleapis.com/drive/v3"
     with pytest.raises(ValueError, match="GOOGLE_OAUTH_ACCESS_TOKEN_REQUIRED"):
-        service.request("GET", "files", access_token="token\\nInjected: yes")
+        service.request("GET", "files", access_token="token\nInjected: yes")
