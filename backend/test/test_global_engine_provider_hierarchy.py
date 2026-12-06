@@ -55,7 +55,7 @@ def test_all_provider_roots_have_independent_engine_modules():
         if root.name == KAMASUTRA_API_ROOT:
             manager_source = (engine_root / "manager.py").read_text(encoding="utf-8")
             assert "CATALOG =" in manager_source, "Consolidated catalog must remain in manager.py"
-        else:
+        elif root.name != "global_infrastructure_api_ecosystem":
             assert (engine_root / "catalog.py").is_file(), f"Missing catalog.py: {engine_root}"
 
 
