@@ -6,10 +6,8 @@ implementations.
 """
 from __future__ import annotations
 
-from copy import deepcopy
 import json
 from datetime import datetime, timezone
-from pathlib import Path
 from typing import Any
 
 from .models import EcosystemIdentity, utc_now
@@ -20,19 +18,6 @@ from .catalog import (
 
 
 
-ROOT_ID = "GLOBAL-ENGINE-ECOSYSTEM"
-ROOT: dict[str, Any] = {
-    "ecosystem_id": ROOT_ID,
-    "name": "GLOBAL ENGINE ECOSYSTEM",
-    "ecosystem_type": "ENGINE_LAYER",
-    "status": "REGISTERED",
-    "enabled": True,
-    "capabilities": ["EXECUTION", "PROCESSING", "ORCHESTRATION"],
-    "parent_id": None,
-    "metadata": {"owner_layer": "ENGINE"},
-}
-
-_PACKAGE_ROOT = Path(__file__).resolve().parent
 _MASTER_CATALOG_PATH = Path(__file__).resolve().parents[3] / "GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
 MASTER_CATALOG_TARGET_UNIQUE_ENTRIES = 2468
 
