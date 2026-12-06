@@ -135,6 +135,9 @@ def audit_structure() -> dict[str, Any]:
     index_identity_mismatches: list[str] = []
     index_mapping_status_mismatches: list[str] = []
     index_live_status_mismatches: list[str] = []
+    index_canonical_count = 0
+    index_supplemental_count = 0
+    index_classification_issues: list[str] = []
     index_path = ROOT / "product_ecosystem_index.json"
     index, index_error = _read_json(index_path, "product ecosystem index") if index_path.is_file() else (None, "product ecosystem index missing")
 
@@ -155,6 +158,16 @@ def audit_structure() -> dict[str, Any]:
             if index.get("layer_package_count") != index_count:
                 raise ValueError("product index declared count does not match its rows")
             for row in rows:
+                product_id = row["product_id"]
+                inventory_class = row.get("inventory_class")
+                if inventory_class == "SUPPLEMENTAL_ENGINE_NAMESPACE":
+                    index_supplemental_count += 1
+                    if not product_id.startswith("engine_extension_"):
+                        index_classification_issues.append(row["folder"])
+                elif product_id.startswith("engine_extension_"):
+                    index_classification_issues.append(row["folder"])
+                else:
+                    index_canonical_count += 1
                 matrix_row = matrix_by_package.get(row["folder"])
                 if matrix_row is None or matrix_row.get("product_slug") != row["product_id"]:
                     index_identity_mismatches.append(row["folder"])
@@ -191,6 +204,10 @@ def audit_structure() -> dict[str, Any]:
         and not index_identity_mismatches
         and not index_mapping_status_mismatches
         and not index_live_status_mismatches
+        and not index_classification_issues
+        and index_canonical_count == index.get("canonical_core_product_count", -1)
+        and index_supplemental_count == index.get("supplemental_engine_namespace_count", -1)
+        and index_canonical_count + index_supplemental_count == index_count
         and index_error is None
     )
     status = (
@@ -223,6 +240,9 @@ def audit_structure() -> dict[str, Any]:
             else "PENDING"
         ),
         "index_package_count": index_count,
+        "index_canonical_core_product_count": index_canonical_count,
+        "index_supplemental_namespace_count": index_supplemental_count,
+        "index_classification_issues": sorted(index_classification_issues),
         "index_inventory_matches": index_inventory_matches,
         "index_missing_folders": index_missing_folders,
         "index_untracked_folders": index_untracked_folders,
