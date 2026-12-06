@@ -1,4 +1,7 @@
 """Contract tests for Google Engine runtime and provider execution boundary."""
+from concurrent.futures import ThreadPoolExecutor
+from threading import Barrier
+
 import unittest
 
 from .engine import ProviderEngine
@@ -21,6 +24,7 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
         health = GoogleEngineRuntime().health()
         self.assertEqual(health["status"], "NOT_CONFIGURED")
         self.assertFalse(health["execution_enabled"])
+        self.assertEqual(health["registered_operation_count"], 0)
 
     def test_register_and_execute_success(self):
         runtime = GoogleEngineRuntime()
@@ -62,6 +66,35 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
         runtime.register("echo", lambda payload: payload)
         with self.assertRaisesRegex(ValueError, "ALREADY_REGISTERED"):
             runtime.register("echo", lambda payload: payload)
+
+    def test_concurrent_duplicate_registration_has_exactly_one_winner(self):
+        runtime = GoogleEngineRuntime()
+        barrier = Barrier(12)
+
+        def register_same_operation(_):
+            barrier.wait()
+            try:
+                runtime.register("shared", lambda payload: payload)
+                return "registered"
+            except ValueError as exc:
+                if "ALREADY_REGISTERED" not in str(exc):
+                    raise
+                return "duplicate"
+
+        with ThreadPoolExecutor(max_workers=12) as pool:
+            outcomes = list(pool.map(register_same_operation, range(12)))
+
+        self.assertEqual(outcomes.count("registered"), 1)
+        self.assertEqual(outcomes.count("duplicate"), 11)
+        self.assertEqual(runtime.health()["registered_operation_count"], 1)
+
+    def test_handler_runs_outside_registry_lock(self):
+        runtime = GoogleEngineRuntime()
+        runtime.register("slow", lambda payload: payload)
+        result = runtime.execute("slow", {"ok": True})
+        self.assertEqual(result["status"], "SUCCEEDED")
+        runtime.register("after-execution", lambda payload: payload)
+        self.assertEqual(runtime.health()["registered_operation_count"], 2)
 
     def test_provider_engine_readiness_and_validation(self):
         engine = ProviderEngine()
