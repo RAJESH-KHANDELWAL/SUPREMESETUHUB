@@ -7,12 +7,18 @@ belong to the API/integration layer, not this module.
 from __future__ import annotations
 
 from datetime import datetime, timezone
+from threading import RLock
 from typing import Any, Callable
 from uuid import uuid4
 
 
 class GoogleEngineRuntime:
-    """Dispatch registered operations and optionally persist execution records."""
+    """Dispatch registered operations and optionally persist execution records.
+
+    Registration and health snapshots are thread-safe. A handler is copied out
+    under the lock and invoked after releasing it, so slow provider work never
+    blocks unrelated registrations or health checks.
+    """
 
     COLLECTION = "google-engine-executions"
 
@@ -24,6 +30,7 @@ class GoogleEngineRuntime:
             raise TypeError("STORAGE_ADAPTER_MUST_EXPOSE_PUT_AND_GET")
         self._storage = storage
         self._handlers: dict[str, Callable[[dict[str, Any]], Any]] = {}
+        self._lock = RLock()
 
     def register(self, operation: str, handler: Callable[[dict[str, Any]], Any]) -> None:
         if not isinstance(operation, str):
@@ -31,17 +38,20 @@ class GoogleEngineRuntime:
         name = operation.strip()
         if not name or not callable(handler):
             raise ValueError("VALID_OPERATION_AND_HANDLER_REQUIRED")
-        if name in self._handlers:
-            raise ValueError(f"ENGINE_OPERATION_ALREADY_REGISTERED: {name}")
-        self._handlers[name] = handler
+        with self._lock:
+            if name in self._handlers:
+                raise ValueError(f"ENGINE_OPERATION_ALREADY_REGISTERED: {name}")
+            self._handlers[name] = handler
 
     def health(self) -> dict[str, Any]:
-        configured = bool(self._handlers)
+        with self._lock:
+            operation_count = len(self._handlers)
+        configured = operation_count > 0
         return {
             "provider": "GOOGLE",
             "layer": "ENGINE",
             "status": "READY" if configured else "NOT_CONFIGURED",
-            "registered_operation_count": len(self._handlers),
+            "registered_operation_count": operation_count,
             "persistent_storage_configured": self._storage is not None,
             "execution_enabled": configured,
         }
@@ -53,7 +63,8 @@ class GoogleEngineRuntime:
             raise TypeError("ENGINE_PAYLOAD_MUST_BE_A_DICTIONARY")
 
         name = operation.strip()
-        handler = self._handlers.get(name)
+        with self._lock:
+            handler = self._handlers.get(name)
         if handler is None:
             raise KeyError(f"ENGINE_OPERATION_NOT_REGISTERED: {name}")
 
