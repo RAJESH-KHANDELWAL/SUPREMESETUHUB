@@ -48,7 +48,11 @@ def main() -> int:
         and path.name.startswith("google_")
         and path.name.endswith("_engine_ecosystem")
     )
-    package_tests = [path / "test.py" for path in packages]
+    package_tests = [
+        test_file
+        for package in packages
+        for test_file in (package / "test_manager.py", package / "test.py")
+    ]
     missing_package_tests = [str(path.relative_to(root)) for path in package_tests if not path.is_file()]
     if missing_package_tests:
         print("GOOGLE ENGINE CI ERROR: Product package smoke tests are missing:", file=sys.stderr)
@@ -69,7 +73,7 @@ def main() -> int:
     print("GOOGLE ENGINE CI")
     print(f"Repository: {root}")
     print(f"Product packages discovered: {len(packages)}")
-    print(f"Product package smoke tests: {len(package_tests)}")
+    print(f"Product package contract and smoke tests: {len(package_tests)}")
     result = subprocess.run(command, cwd=root, check=False)
     print("GOOGLE ENGINE CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
     return result.returncode
