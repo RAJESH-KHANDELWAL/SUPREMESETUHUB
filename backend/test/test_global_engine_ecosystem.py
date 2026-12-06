@@ -77,3 +77,38 @@ def test_provider_engine_packages_are_scaffolded_without_sibling_layer_imports()
         assert "import backend.api." not in source
         assert "from backend.core." not in source
         assert "import backend.core." not in source
+
+
+def test_engine_root_exposes_independent_models_catalog_and_core_style_api():
+    from backend.engine.global_ecosystem.global_engine_ecosystem import (
+        ECOSYSTEM_ID, LAYER, EcosystemIdentity, get_catalog, get_category_catalog,
+        get_provider_catalog, list_modules, get_module, tree,
+    )
+    from backend.engine.global_ecosystem.global_engine_ecosystem.models import EcosystemIdentity as Model
+    from backend.engine.global_ecosystem.global_engine_ecosystem.catalog import ROOT_ID
+
+    assert LAYER == "ENGINE"
+    assert ECOSYSTEM_ID == ROOT_ID == "GLOBAL-ENGINE-ECOSYSTEM"
+    assert EcosystemIdentity is Model
+    assert len(get_catalog()) == 1 + len(get_category_catalog()) + len(get_provider_catalog())
+    assert list_modules()["success"] is True
+    assert get_module(ECOSYSTEM_ID)["success"] is True
+    hierarchy = tree()
+    assert hierarchy["success"] is True
+    assert hierarchy["id"] == ECOSYSTEM_ID
+
+
+def test_engine_identity_serialization_returns_detached_collections():
+    from backend.engine.global_ecosystem.global_engine_ecosystem.models import EcosystemIdentity
+
+    identity = EcosystemIdentity(
+        ecosystem_id="ENGINE-TEST",
+        name="ENGINE TEST",
+        capabilities=["EXECUTE"],
+        metadata={"owner": "ENGINE"},
+    )
+    serialized = identity.to_dict()
+    serialized["capabilities"].append("MUTATED")
+    serialized["metadata"]["owner"] = "MUTATED"
+    assert identity.capabilities == ["EXECUTE"]
+    assert identity.metadata == {"owner": "ENGINE"}
