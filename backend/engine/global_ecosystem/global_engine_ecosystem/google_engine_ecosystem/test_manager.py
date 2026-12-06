@@ -20,6 +20,9 @@ def test_engine_manager_discovers_all_google_product_packages():
     assert status["layer"] == "ENGINE"
     assert status["product_ecosystem_count"] == len(CHILD_ECOSYSTEMS)
     assert status["live_connection_verified"] is False
+    assert status["technical_mapping_verified_count"] == 0
+    assert status["technical_mapping_pending_count"] == status["product_index_count"]
+    assert status["live_connection_verified_count"] == 0
     assert status["remote_workloads_executed"] == 0
 
 
