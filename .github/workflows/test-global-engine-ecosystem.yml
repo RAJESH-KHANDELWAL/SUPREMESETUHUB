@@ -1,4 +1,4 @@
-name: GLOBAL ENGINE Ecosystem Test
+name: GOOGLE ENGINE ECOSYSTEM CI
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   test-global-engine:
-    name: Google Engine product tests, PHP syntax, and catalog checks
+    name: Google ENGINE product contracts, Python compilation, and PHP syntax
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -45,3 +45,4 @@ jobs:
         run: |
           cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
           cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+          cmp ci_google_engine_ecosystem/README.md backend/ci_google_engine_ecosystem/README.md
