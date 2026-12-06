@@ -14,6 +14,13 @@ on:
   pull_request:
     paths:
       - "backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem/**"
+      - "backend/engine/global_ecosystem/**"
+      - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
+      - "backend/test/test_global_engine_provider_hierarchy.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "ci_global_engine_ecosystem/**"
+      - "backend/ci_global_engine_ecosystem/**"
+      - ".github/workflows/test-global-engine-ecosystem.yml"
       - ".github/workflows/global-entity-relationships-api-tests.yml"
   workflow_dispatch:
 jobs:
