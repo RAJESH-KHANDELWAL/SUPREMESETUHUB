@@ -17,8 +17,6 @@ class GoogleOfficialAPICatalogTest(unittest.TestCase):
         with self.assertRaises(TypeError):
             GoogleOfficialAPICatalogManager().list_apis([])
 
-if __name__ == "__main__":
-    unittest.main()
 
     def test_fetches_public_discovery_directory_with_injected_opener(self):
         import io
@@ -59,3 +57,6 @@ if __name__ == "__main__":
                 manager.fetch_official_discovery_directory(
                     opener=lambda *a, **k: io.BytesIO(b"12345")
                 )
+
+if __name__ == "__main__":
+    unittest.main()
