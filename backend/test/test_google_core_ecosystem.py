@@ -107,3 +107,97 @@ def test_all_23_google_product_core_services_are_importable_and_catalog_backed()
 def test_legacy_gmail_core_import_points_to_shared_product_core_service():
     from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.gmail_core import GoogleGmailCoreService
     assert GoogleGmailCoreService().status()["ecosystem_id"] == "GOOGLE-GMAIL-CORE-ECOSYSTEM"
+
+def test_all_109_official_directory_packages_have_a_valid_core_file_contract():
+    import json
+    from pathlib import Path
+
+    repo_root = Path(__file__).resolve().parents[2]
+    core_root = (
+        repo_root
+        / "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem"
+    )
+    inventory_path = (
+        repo_root
+        / "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json"
+    )
+    inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
+    products = inventory["products"]
+
+    assert inventory["folder_count"] == 109
+    assert len(products) == 109
+    seen_folders = set()
+
+    for product in products:
+        slug = product["folder"]
+        package_folder = slug if slug.startswith("google_") else f"google_{slug}"
+        package_folder = f"{package_folder}_core_ecosystem"
+        assert package_folder not in seen_folders, package_folder
+        seen_folders.add(package_folder)
+
+        package_path = core_root / package_folder
+        assert package_path.is_dir(), product["display_name"]
+        assert (package_path / "README.md").is_file(), product["display_name"]
+        assert (package_path / "manager.py").is_file(), product["display_name"]
+        assert (package_path / "manager.php").is_file(), product["display_name"]
+
+        # The Python and PHP package entry points must identify the same
+        # directory-listed product. This is an identity parity check, not
+        # proof that either manager performs API calls or has live access.
+        python_manager = (package_path / "manager.py").read_text(encoding="utf-8")
+        php_manager = (package_path / "manager.php").read_text(encoding="utf-8")
+        metadata_files = (
+            "product_manifest.json",
+            "ecosystem_manifest.json",
+            "catalog_scope.json",
+        )
+        present_metadata = [
+            package_path / name
+            for name in metadata_files
+            if (package_path / name).is_file()
+        ]
+        metadata_documents = []
+        for metadata_path in present_metadata:
+            metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
+            assert isinstance(metadata, dict), str(metadata_path)
+            metadata_documents.append((metadata_path.name, metadata))
+
+        # Packages may declare identity directly in both language managers
+        # or through one shared metadata document consumed by both managers.
+        # Do not require a manifest where the package uses inline identity.
+        display_name = product["display_name"]
+        product_slug = slug.casefold()
+
+        def contains_product_identity(value):
+            if isinstance(value, dict):
+                return any(contains_product_identity(item) for item in value.values())
+            if isinstance(value, list):
+                return any(contains_product_identity(item) for item in value)
+            if isinstance(value, str):
+                normalized = value.casefold()
+                return normalized == display_name.casefold() or normalized == product_slug
+            return False
+
+        # Some directory labels are consumer-facing aliases while the package
+        # uses its canonical product name/slug (for example, Google Translate
+        # and Google Cloud Translation). Require matching identity in both
+        # managers, either inline or through a shared declared metadata file.
+        python_identity = (
+            display_name.casefold() in python_manager.casefold()
+            or product_slug in python_manager.casefold()
+        )
+        php_identity = (
+            display_name.casefold() in php_manager.casefold()
+            or product_slug in php_manager.casefold()
+        )
+        direct_identity = python_identity and php_identity
+        identity_metadata = [
+            name for name, metadata in metadata_documents
+            if contains_product_identity(metadata)
+        ]
+        metadata_identity = any(
+            name in python_manager and name in php_manager
+            for name in identity_metadata
+        )
+        assert direct_identity or metadata_identity, display_name
+

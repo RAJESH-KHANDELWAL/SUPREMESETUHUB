@@ -1,5 +1,6 @@
 """Offline tests for the Google Server provider manager."""
 from pathlib import Path
+from . import GoogleServerEcosystem
 from .manager import EXPECTED_FAMILIES, GoogleServerEcosystemManager
 
 REQUIRED = ("README.md", "catalog_scope.json", "manager.py", "manager.php", "test_manager.py")
@@ -24,3 +25,11 @@ def test_family_inventory_is_path_based():
     inventory = GoogleServerEcosystemManager().list_families()
     assert inventory["expected_count"] == len(EXPECTED_FAMILIES)
     assert all(Path(item["path"]).name == item["folder"] for item in inventory["families"])
+
+
+def test_google_server_provider_adapter_is_safe_until_injected():
+    provider = GoogleServerEcosystem()
+    assert provider.provider_id == "google"
+    assert provider.display_name == "Google Cloud"
+    assert provider.describe()["connection_status"] == "NOT_CONFIGURED"
+    assert provider.health()["external_connection"] == "NOT_ATTEMPTED"

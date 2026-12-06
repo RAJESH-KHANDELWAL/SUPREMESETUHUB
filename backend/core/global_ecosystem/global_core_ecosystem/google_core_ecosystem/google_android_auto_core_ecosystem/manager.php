@@ -5,7 +5,8 @@ declare(strict_types=1);
 final class GoogleAndroidAutoCoreManager
 {
     public const PRODUCT_NAME = "Android Auto";
-    public const PRODUCT_ID = "GOOGLE-GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM";
+    public const PRODUCT_ID = "android_auto";
+    public const PACKAGE_ID = "GOOGLE-GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM";
 
     public static function manifest(): array
     {
@@ -17,8 +18,15 @@ final class GoogleAndroidAutoCoreManager
     public static function status(): array
     {
         $data = self::manifest();
-        return ['provider'=>'Google','product'=>self::PRODUCT_NAME,'product_id'=>self::PRODUCT_ID,
-                'layer'=>'CORE','profile_status'=>$data['verification']['product_profile'],
-                'directory_membership'=>$data['official_source']['membership'],'live_connection_verified'=>false];
+        return [
+            'provider' => 'Google',
+            'product' => self::PRODUCT_NAME,
+            'product_id' => self::PRODUCT_ID,
+            'package_id' => self::PACKAGE_ID,
+            'layer' => 'CORE',
+            'profile_status' => $data['verification']['product_profile'],
+            'directory_membership' => $data['official_source']['membership'],
+            'live_connection_verified' => false,
+        ];
     }
 }

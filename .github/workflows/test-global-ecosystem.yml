@@ -191,12 +191,10 @@ jobs:
             -v
 
       - name: Run Company and Platforms Runtime Tests
-        run: |
-          python -m unittest backend.test.test_company_platforms_runtime -v
+        run: python -m unittest backend.test.test_company_platforms_runtime -v
 
       - name: Run Kamasutra Dual Location Tests
-        run: |
-          python -m unittest backend.test.test_kamasutra_dual_location -v
+        run: python -m unittest backend.test.test_kamasutra_dual_location -v
 
       - name: Run DATABASE Ecosystem Tests
         run: |

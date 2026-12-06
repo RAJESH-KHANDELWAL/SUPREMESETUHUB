@@ -14,13 +14,15 @@ import re
 from pathlib import Path
 from typing import Any
 
-REPO_ROOT = Path(__file__).resolve().parents[4]
+REPO_ROOT = Path(__file__).resolve().parents[5]
 SOURCE_INDEX = REPO_ROOT / "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_folder_index.json"
 OUTPUT_ROOT = Path(__file__).resolve().parent
 
 
 def class_name(display_name: str) -> str:
     words = re.findall(r"[A-Za-z0-9]+", display_name)
+    if words and words[0].lower() == "google":
+        words = words[1:]
     return "Google" + "".join(word[:1].upper() + word[1:] for word in words) + "CoreManager"
 
 
@@ -29,16 +31,17 @@ def render_files(product: dict[str, Any]) -> dict[str, str]:
     slug = product["folder"]
     package_folder = slug if slug.startswith("google_") else "google_" + slug
     package_folder += "_core_ecosystem"
-    pid = "GOOGLE-" + package_folder.upper().replace("_", "-")
+    product_id = slug.removeprefix("google_")
+    package_id = "GOOGLE-" + package_folder.upper().replace("_", "-")
     cls = class_name(name)
     manifest = {
         "schema_version": 1,
         "provider": "Google",
-        "display_name": name,
-        "product_slug": slug,
+        "product_id": slug.removeprefix("google_"),
+        "product_name": name,
         "core_package": package_folder,
-        "core_package_id": pid,
-        "official_directory": "https://about.google/products/",
+        "technical_domain": "unclassified_pending_product_research",
+        "official_product_directory": "https://about.google/products/",
         "snapshot_date": "2026-12-04",
         "directory_membership": "verified_in_snapshot",
         "profile_status": "pending_product_specific_official_source_verification",
@@ -46,11 +49,18 @@ def render_files(product: dict[str, Any]) -> dict[str, str]:
             "identity", "registration", "classification", "capability_metadata",
             "policy_metadata", "lifecycle_metadata", "readiness_metadata"
         ],
+        "api_status": "not_assessed",
         "live_connection_verified": False,
+        "security_note": (
+            "Metadata only. No Google account, user data, OAuth credential, API, "
+            "device control, or live service connection is accessed."
+        ),
     }
     readme = f"""# {name} — Google Core Package
 
-- Package ID: `{pid}`
+- Product ID: `{product_id}`
+- Core package: `{package_folder}`
+- Package ID: `{package_id}`
 - Official directory snapshot membership: verified (2026-12-04).
 - Detailed product profile: pending product-specific official-source verification.
 
@@ -78,7 +88,8 @@ from pathlib import Path
 
 class {cls}:
     PRODUCT_NAME = {name!r}
-    PRODUCT_ID = {pid!r}
+    PRODUCT_ID = {product_id!r}
+    PACKAGE_ID = {package_id!r}
 
     def manifest(self):
         path = Path(__file__).with_name("product_manifest.json")
@@ -90,6 +101,7 @@ class {cls}:
             "provider": "Google",
             "product": self.PRODUCT_NAME,
             "product_id": self.PRODUCT_ID,
+            "package_id": self.PACKAGE_ID,
             "layer": "CORE",
             "directory_membership": data["directory_membership"],
             "profile_status": data["profile_status"],
@@ -107,7 +119,8 @@ declare(strict_types=1);
 final class {cls}
 {{
     public const PRODUCT_NAME = {json.dumps(name)};
-    public const PRODUCT_ID = {json.dumps(pid)};
+    public const PRODUCT_ID = {json.dumps(product_id)};
+    public const PACKAGE_ID = {json.dumps(package_id)};
 
     public static function manifest(): array
     {{
@@ -125,6 +138,7 @@ final class {cls}
             'provider' => 'Google',
             'product' => self::PRODUCT_NAME,
             'product_id' => self::PRODUCT_ID,
+            'package_id' => self::PACKAGE_ID,
             'layer' => 'CORE',
             'directory_membership' => $data['directory_membership'],
             'profile_status' => $data['profile_status'],
