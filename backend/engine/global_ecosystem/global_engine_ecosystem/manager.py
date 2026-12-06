@@ -1,12 +1,12 @@
-"""GLOBAL ENGINE ECOSYSTEM catalog, discovery, and hierarchy manager.
+"""GLOBAL ENGINE ECOSYSTEM master-catalog validation and hierarchy manager.
 
-The ENGINE manager owns its catalog data and discovers ENGINE modules from this
-package only. It does not import sibling API, CORE, DATABASE, STORAGE, or SERVER
-implementations.
+Root catalog discovery is delegated to catalog.py; typed identities are
+owned by models.py. This manager does not import sibling API or CORE layers.
 """
 from __future__ import annotations
 
 import json
+from pathlib import Path
 from datetime import datetime, timezone
 from typing import Any
 
