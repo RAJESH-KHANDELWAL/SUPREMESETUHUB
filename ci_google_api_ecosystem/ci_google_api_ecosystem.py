@@ -46,6 +46,24 @@ def main() -> int:
         print(f"GOOGLE API CI ERROR: {exc}", file=sys.stderr)
         return 2
 
+    mirror_pairs = (
+        (
+            repo_root / "ci_google_api_ecosystem/ci_google_api_ecosystem.py",
+            repo_root / "backend/ci_google_api_ecosystem/ci_google_api_ecosystem.py",
+        ),
+        (
+            repo_root / "ci_google_api_ecosystem/ci_google_api_ecosystem.php",
+            repo_root / "backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php",
+        ),
+    )
+    for primary, mirror in mirror_pairs:
+        if not primary.is_file() or not mirror.is_file():
+            print(f"GOOGLE API CI ERROR: Mirrored CI runner is missing: {primary} / {mirror}", file=sys.stderr)
+            return 2
+        if primary.read_bytes() != mirror.read_bytes():
+            print(f"GOOGLE API CI ERROR: CI runner copies differ: {primary} / {mirror}", file=sys.stderr)
+            return 2
+
     api_root = repo_root / API_ROOT
     required = [
         api_root / "README.md",
