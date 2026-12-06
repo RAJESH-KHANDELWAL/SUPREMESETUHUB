@@ -64,6 +64,31 @@ def test_all_engine_categories_have_independent_runtime_modules():
         assert required.issubset({item.name for item in package.iterdir()})
 
 
+def test_google_gemini_has_an_independent_engine_boundary_and_runtime_registration():
+    from pathlib import Path
+    from backend.engine.global_ecosystem.global_engine_ecosystem.global_ai_engine_ecosystem import (
+        EcosystemEngineManager,
+    )
+    from backend.engine.global_ecosystem.global_engine_ecosystem.global_ai_engine_ecosystem.google_ai_engine_ecosystem import (
+        PROVIDER_ID, ADAPTER_PROVIDER_ID, ProviderEngine,
+    )
+    import backend.engine.global_ecosystem.global_engine_ecosystem.global_ai_engine_ecosystem as ai_engine
+
+    assert PROVIDER_ID == "google"
+    assert ADAPTER_PROVIDER_ID == "google_gemini"
+    package = Path(ai_engine.__file__).parent / "google_ai_engine_ecosystem"
+    assert (package / "engine.py").is_file()
+    assert ProviderEngine().health()["status"] == "NOT_CONFIGURED"
+
+    manager = EcosystemEngineManager()
+    assert "google_gemini" in manager.registry.list_ids()
+    google_status = next(
+        item for item in manager.provider_status()
+        if item["provider_id"] == "google_gemini"
+    )
+    assert google_status["live_verified"] is False
+
+
 def test_provider_engine_packages_are_scaffolded_without_sibling_layer_imports():
     from pathlib import Path
     import backend.engine.global_ecosystem.global_engine_ecosystem as engine_root
