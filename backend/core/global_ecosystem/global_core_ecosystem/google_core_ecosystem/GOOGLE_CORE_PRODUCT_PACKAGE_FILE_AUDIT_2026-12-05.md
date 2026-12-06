@@ -195,3 +195,11 @@ The new workflow order has been committed. A successful run of that revised orde
 - Each run executed both mirrored entry points independently. Each entry point passed 36 tests and syntax-checked 345 PHP files.
 - The four-layer runtime test group was included in the 36 passing tests.
 - PHP syntax checking is not PHP behavioral testing. The 109 product-specific profiles remain pending official-source verification, and live Google connectivity remains unverified.
+
+
+## Workflow consolidation — 2026-12-06
+
+- The seven-group Google Core runner and PHP syntax validation were promoted into the permanent `.github/workflows/google-core-domain-tests.yml`.
+- The temporary `.github/workflows/ci-google-core-ecosystem-temporary.yml` was removed after its equivalent root/backend CI commands passed in push run 47599525143 and PR run 47599528355.
+- Both workflow reference copies remain present and byte-identical: `.github/workflow/test_google_core_ecosystem.yml` and `workflow/test_google_core_ecosystem.yml`.
+- The permanent workflow run is queued/in progress at the time of this update; its result must be recorded separately.
