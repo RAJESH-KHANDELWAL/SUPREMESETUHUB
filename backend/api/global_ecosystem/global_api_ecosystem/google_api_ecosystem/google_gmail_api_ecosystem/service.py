@@ -5,6 +5,7 @@ Tokens are stored outside the repository. Never commit OAuth credentials or toke
 from __future__ import annotations
 
 import base64
+import hmac
 import json
 import os
 import tempfile
@@ -72,7 +73,13 @@ class GmailAPIService:
         return {"authorization_url": url, "state": state}
 
     def complete_authorization(self, code: str, state: str, expected_state: str) -> dict[str, Any]:
-        if not state or not expected_state or state != expected_state:
+        if (
+            not isinstance(state, str)
+            or not isinstance(expected_state, str)
+            or not state
+            or not expected_state
+            or not hmac.compare_digest(state, expected_state)
+        ):
             raise GmailConfigurationError("OAuth state validation failed")
         flow = self._flow(state=state)
         flow.fetch_token(code=code)
@@ -117,10 +124,20 @@ class GmailAPIService:
             from google.auth.transport.requests import Request
         except ImportError as exc:
             raise GmailConfigurationError("Google authentication libraries are not installed") from exc
-        credentials = Credentials.from_authorized_user_file(str(self.token_path), SCOPES)
+        try:
+            credentials = Credentials.from_authorized_user_file(str(self.token_path), SCOPES)
+        except (OSError, ValueError):
+            raise GmailNotConnectedError(
+                "Gmail authorization record is unreadable; reconnect the mailbox"
+            ) from None
         if credentials.expired and credentials.refresh_token:
-            credentials.refresh(Request())
-            self._persist_credentials(credentials)
+            try:
+                credentials.refresh(Request())
+                self._persist_credentials(credentials)
+            except Exception:
+                raise GmailNotConnectedError(
+                    "Gmail token refresh failed; reconnect the mailbox"
+                ) from None
         if not credentials.valid:
             raise GmailNotConnectedError("Gmail authorization expired; reconnect the mailbox")
         return credentials
