@@ -50,7 +50,10 @@ class GoogleEngineEcosystemManager:
         index = load_index()
         products = index["product_ecosystems"]
         verified_count = sum(
-            row["technical_mapping_status"] == "OFFICIAL_TECHNICAL_EVIDENCE_FOUND"
+            row["technical_mapping_status"] in {
+                "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+                "LIVE_INTEGRATION_VERIFIED",
+            }
             for row in products
         )
         pending_count = sum(
