@@ -35,10 +35,18 @@ The Python runner:
 
 The GitHub Actions workflow runs both PHP entry points independently and repeats the mirror comparison.
 
-## Evidence and execution boundary
+## Inventory and evidence boundary
 
-The current inventory contains 64 repository product namespaces. This is a repository count, not Google's official product/API count. A product folder or passing offline test does not prove a Google internal engine, official technical mapping, live API connection, OAuth authorization, or remote workload execution.
+The current repository inventory contains **147 ENGINE product packages**:
 
-Product mappings remain pending until product-specific official technical evidence and capability scope are recorded. Live integration status must only change after a separately approved and evidenced live test. Never place credentials or tokens in source files, catalogues, or test output.
+- **129 canonical packages** aligned with the Google CORE product index.
+- **18 supplemental ENGINE namespaces**, separately classified and retained.
+- All 147 package folders are expected to be represented in the ENGINE mapping matrix and product index.
+
+These are repository inventory counts, not Google's official product/API counts. The supplemental namespaces are repository-defined extensions, not a claim that Google publishes an equivalent taxonomy.
+
+The current mapping evidence records **1 package with official technical evidence**, **146 packages pending technical mapping**, and **0 verified live integrations**. An official API contract or product folder does not prove live Google connectivity, OAuth authorization, or remote workload execution.
+
+Do not promote a mapping or live-integration status without product-specific official technical evidence and a separately approved, evidenced live test. Never place credentials or tokens in source files, catalogues, or test output.
 
 A non-zero exit code indicates a failed validation step.
