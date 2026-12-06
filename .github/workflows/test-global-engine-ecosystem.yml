@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   test-global-engine:
-    name: Google Engine product tests, PHP syntax, and hierarchy checks
+    name: Google Engine product tests, PHP syntax, and catalog checks
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
