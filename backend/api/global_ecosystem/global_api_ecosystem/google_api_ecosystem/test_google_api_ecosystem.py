@@ -261,3 +261,16 @@ def test_shared_transport_rejects_malformed_bearer_tokens():
     service.API_ROOT = "https://drive.googleapis.com/drive/v3"
     with pytest.raises(ValueError, match="GOOGLE_OAUTH_ACCESS_TOKEN_REQUIRED"):
         service.request("GET", "files", access_token="token\nInjected: yes")
+
+
+def test_shared_transport_rejects_non_google_api_hosts_and_ports():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {})
+    service.API_ROOT = "https://attacker.example/v1"
+    with pytest.raises(ValueError, match="GOOGLE_API_ROOT_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
+        service.build_url("items")
+    service.API_ROOT = "https://drive.googleapis.com:8443/drive/v3"
+    with pytest.raises(ValueError, match="GOOGLE_API_ROOT_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
+        service.build_url("files")
