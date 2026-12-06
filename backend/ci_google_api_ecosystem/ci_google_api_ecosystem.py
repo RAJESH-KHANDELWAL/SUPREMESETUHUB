@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run the standalone offline Google API Ecosystem regression suite.
 
-Run from the repository root with either:
+Mirrored in both API CI directories. Run from the repository root with either:
     python ci_google_api_ecosystem/ci_google_api_ecosystem.py
     python backend/ci_google_api_ecosystem/ci_google_api_ecosystem.py
 """
@@ -12,13 +12,10 @@ import subprocess
 import sys
 from pathlib import Path
 
-API_ROOT = Path(
-    "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem"
-)
+API_ROOT = "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem"
 TEST_PATHS = (
-    API_ROOT / "test.py",
-    API_ROOT,
-    Path("backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/product_ecosystem_index.json"),
+    f"{API_ROOT}/test.py",
+    f"{API_ROOT}/test_google_api_ecosystem.py",
 )
 
 
@@ -27,7 +24,7 @@ def find_repository_root(start: Path) -> Path:
         if (candidate / API_ROOT / "README.md").is_file():
             return candidate
     raise FileNotFoundError(
-        "Repository root not found: expected " + str(API_ROOT / "README.md")
+        "Repository root not found: expected " + API_ROOT + "/README.md"
     )
 
 
@@ -36,7 +33,7 @@ def main() -> int:
     parser.add_argument(
         "--install-deps",
         action="store_true",
-        help="Install backend/requirements.txt before running the test suite.",
+        help="Install backend/requirements.txt and pytest before running tests.",
     )
     args = parser.parse_args()
 
@@ -55,21 +52,30 @@ def main() -> int:
             repo_root / "ci_google_api_ecosystem/ci_google_api_ecosystem.php",
             repo_root / "backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php",
         ),
+        (
+            repo_root / "ci_google_api_ecosystem/README.md",
+            repo_root / "backend/ci_google_api_ecosystem/README.md",
+        ),
     )
     for primary, mirror in mirror_pairs:
         if not primary.is_file() or not mirror.is_file():
-            print(f"GOOGLE API CI ERROR: Mirrored CI runner is missing: {primary} / {mirror}", file=sys.stderr)
+            print(
+                f"GOOGLE API CI ERROR: Mirrored CI file is missing: {primary} / {mirror}",
+                file=sys.stderr,
+            )
             return 2
         if primary.read_bytes() != mirror.read_bytes():
-            print(f"GOOGLE API CI ERROR: CI runner copies differ: {primary} / {mirror}", file=sys.stderr)
+            print(
+                f"GOOGLE API CI ERROR: Mirrored CI files differ: {primary} / {mirror}",
+                file=sys.stderr,
+            )
             return 2
 
     api_root = repo_root / API_ROOT
     required = [
         api_root / "README.md",
-        api_root / "test.py",
-        api_root / "test_google_api_ecosystem.py",
-        repo_root / TEST_PATHS[2],
+        *(repo_root / path for path in TEST_PATHS),
+        repo_root / "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/product_ecosystem_index.json",
     ]
     missing = [str(path.relative_to(repo_root)) for path in required if not path.is_file()]
     if missing:
@@ -81,7 +87,15 @@ def main() -> int:
     if args.install_deps:
         requirements = repo_root / "backend" / "requirements.txt"
         install = subprocess.run(
-            [sys.executable, "-m", "pip", "install", "-r", str(requirements), "pytest>=8.0,<9.0"],
+            [
+                sys.executable,
+                "-m",
+                "pip",
+                "install",
+                "-r",
+                str(requirements),
+                "pytest>=8.0,<9.0",
+            ],
             cwd=repo_root,
             check=False,
         )
@@ -89,17 +103,11 @@ def main() -> int:
             print("GOOGLE API CI ERROR: Dependency installation failed.", file=sys.stderr)
             return install.returncode
 
-    command = [
-        sys.executable,
-        "-m",
-        "pytest",
-        "-q",
-        str(api_root / "test.py"),
-        str(api_root),
-    ]
+    command = [sys.executable, "-m", "pytest", "-q", *TEST_PATHS]
     print("GOOGLE API ECOSYSTEM CI")
     print(f"Repository: {repo_root}")
-    print("Coverage: provider tests, 129-product Core parity, package structure, product tests")
+    print("Test groups: 2 (provider smoke tests + API registry/catalog/adapter tests)")
+    print("Coverage: 129-product Core parity, 23 API families, adapter imports, transport safeguards")
     print("Command:", " ".join(command))
     result = subprocess.run(command, cwd=repo_root, check=False)
     if result.returncode == 0:
