@@ -1,4 +1,4 @@
-"""Audit Google ENGINE package scaffold and exact mapping-matrix parity."""
+"""Audit Google ENGINE package scaffold and cross-catalogue parity."""
 from __future__ import annotations
 
 import json
@@ -18,7 +18,18 @@ ROOT_REQUIRED = (
     "ENGINE_ARCHITECTURE.md",
     "engine_capability_taxonomy.json",
     "product_engine_mapping_matrix.json",
+    "product_ecosystem_index.json",
 )
+
+
+def _read_json(path: Path, label: str) -> tuple[dict[str, Any] | None, str | None]:
+    try:
+        value = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(value, dict):
+            raise ValueError(f"{label} must be a JSON object")
+        return value, None
+    except (OSError, json.JSONDecodeError, ValueError) as exc:
+        return None, str(exc)
 
 
 def audit_structure() -> dict[str, Any]:
@@ -42,33 +53,60 @@ def audit_structure() -> dict[str, Any]:
     matrix_missing_folders: list[str] = []
     matrix_untracked_folders: list[str] = []
     declared_count_matches = False
+    matrix_by_package: dict[str, dict[str, Any]] = {}
     matrix_path = ROOT / "product_engine_mapping_matrix.json"
+    matrix, matrix_error = _read_json(matrix_path, "mapping matrix") if matrix_path.is_file() else (None, "mapping matrix missing")
 
-    if matrix_path.is_file():
+    if matrix is not None:
         try:
-            matrix = json.loads(matrix_path.read_text(encoding="utf-8"))
             packages = matrix.get("packages", [])
             if not isinstance(packages, list):
                 raise ValueError("matrix packages must be a list")
-            names = [
-                row.get("package")
-                for row in packages
-                if isinstance(row, dict) and isinstance(row.get("package"), str)
-            ]
-            if len(names) != len(packages):
-                raise ValueError("every matrix package must be an object with a string package field")
+            if any(not isinstance(row, dict) or not isinstance(row.get("package"), str) or not row["package"].strip() for row in packages):
+                raise ValueError("every matrix package must be an object with a non-empty string package field")
+            names = [row["package"] for row in packages]
             matrix_count = len(names)
-            matrix_duplicate_packages = sorted(
-                name for name in set(names)
-                if names.count(name) > 1
-            )
+            matrix_duplicate_packages = sorted(name for name in set(names) if names.count(name) > 1)
+            matrix_by_package = {row["package"]: row for row in packages}
             actual = set(folders)
             declared = set(names)
             matrix_missing_folders = sorted(actual - declared)
             matrix_untracked_folders = sorted(declared - actual)
             declared_count_matches = matrix.get("repository_package_count") == matrix_count
-        except (OSError, json.JSONDecodeError, ValueError, AttributeError) as exc:
+        except (ValueError, AttributeError) as exc:
             matrix_error = str(exc)
+
+    index_count = None
+    index_error = None
+    index_duplicate_folders: list[str] = []
+    index_missing_folders: list[str] = []
+    index_untracked_folders: list[str] = []
+    index_identity_mismatches: list[str] = []
+    index_path = ROOT / "product_ecosystem_index.json"
+    index, index_error = _read_json(index_path, "product ecosystem index") if index_path.is_file() else (None, "product ecosystem index missing")
+
+    if index is not None:
+        try:
+            rows = index.get("product_ecosystems")
+            if not isinstance(rows, list):
+                raise ValueError("product index product_ecosystems must be a list")
+            if any(not isinstance(row, dict) or not isinstance(row.get("folder"), str) or not isinstance(row.get("product_id"), str) for row in rows):
+                raise ValueError("every product index row must contain string folder and product_id fields")
+            names = [row["folder"] for row in rows]
+            index_count = len(names)
+            index_duplicate_folders = sorted(name for name in set(names) if names.count(name) > 1)
+            actual = set(folders)
+            declared = set(names)
+            index_missing_folders = sorted(actual - declared)
+            index_untracked_folders = sorted(declared - actual)
+            if index.get("layer_package_count") != index_count:
+                raise ValueError("product index declared count does not match its rows")
+            for row in rows:
+                matrix_row = matrix_by_package.get(row["folder"])
+                if matrix_row is None or matrix_row.get("product_slug") != row["product_id"]:
+                    index_identity_mismatches.append(row["folder"])
+        except (ValueError, AttributeError) as exc:
+            index_error = str(exc)
 
     matrix_count_matches = matrix_count == len(folders)
     matrix_inventory_matches = (
@@ -77,6 +115,15 @@ def audit_structure() -> dict[str, Any]:
         and not matrix_untracked_folders
         and not matrix_duplicate_packages
         and declared_count_matches
+        and matrix_error is None
+    )
+    index_inventory_matches = (
+        index_count == len(folders)
+        and not index_missing_folders
+        and not index_untracked_folders
+        and not index_duplicate_folders
+        and not index_identity_mismatches
+        and index_error is None
     )
     status = (
         "ok"
@@ -84,7 +131,7 @@ def audit_structure() -> dict[str, Any]:
         and not missing
         and not missing_root
         and matrix_inventory_matches
-        and not matrix_error
+        and index_inventory_matches
         else "incomplete"
     )
     return {
@@ -97,11 +144,18 @@ def audit_structure() -> dict[str, Any]:
         "matrix_missing_folders": matrix_missing_folders,
         "matrix_untracked_folders": matrix_untracked_folders,
         "matrix_duplicate_packages": matrix_duplicate_packages,
+        "matrix_error": matrix_error,
+        "index_package_count": index_count,
+        "index_inventory_matches": index_inventory_matches,
+        "index_missing_folders": index_missing_folders,
+        "index_untracked_folders": index_untracked_folders,
+        "index_duplicate_folders": index_duplicate_folders,
+        "index_identity_mismatches": sorted(index_identity_mismatches),
+        "index_error": index_error,
         "required_package_files": list(REQUIRED),
         "missing_package_files": missing,
         "required_root_files": list(ROOT_REQUIRED),
         "missing_root_files": missing_root,
-        "matrix_error": matrix_error,
         "status": status,
     }
 
