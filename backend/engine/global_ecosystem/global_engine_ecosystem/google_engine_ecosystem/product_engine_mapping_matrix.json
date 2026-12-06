@@ -183,11 +183,41 @@
     {
       "package": "google_drive_engine_ecosystem",
       "product_slug": "drive",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "files.list",
+        "files.get",
+        "files.create",
+        "files.update",
+        "files.delete",
+        "files.copy",
+        "files.export",
+        "files.download",
+        "files.watch",
+        "permissions.list",
+        "permissions.create",
+        "permissions.update",
+        "permissions.delete"
+      ],
+      "official_technical_sources": [
+        {
+          "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3",
+          "source_owner": "Google",
+          "evidence": "Official Drive API v3 REST reference documents files, drives, permissions, comments, revisions, and related resource methods; supports mapping these documented operations to a repository adapter contract."
+        },
+        {
+          "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files",
+          "source_owner": "Google",
+          "evidence": "Official files resource reference documents list, get, create, update, delete, copy, export, download, and watch operations."
+        },
+        {
+          "url": "https://developers.google.com/workspace/drive/api/guides/create-file",
+          "source_owner": "Google",
+          "evidence": "Official guide documents creating files and uploading file data through the Drive API."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Drive API v3 operations are mapped to the repository's injectable ENGINE adapter contract. The current ProviderEngine has no configured handler; this is a documentation-backed contract mapping, not a completed API client or live integration."
     },
     {
       "package": "google_earth_engine_ecosystem",
