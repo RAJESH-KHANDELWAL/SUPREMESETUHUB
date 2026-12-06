@@ -184,5 +184,14 @@ The new workflow order has been committed. A successful run of that revised orde
 - All 109 official-directory packages have at least one supported root metadata contract: `product_manifest.json`, `ecosystem_manifest.json`, or `catalog_scope.json`.
 - Current metadata partition: 47 packages have a root `product_manifest.json`; of the remaining 62, 47 have `ecosystem_manifest.json` and 15 rely on `catalog_scope.json` without `ecosystem_manifest.json`. Some packages contain more than one metadata file; counts are based on the fallback contract partition.
 - Current direct package-local test coverage: 67/109 packages have a visible test file or `tests/` directory; 42/109 do not. A local `test_manifest.py` is structural metadata coverage, not product behavior coverage.
-- Added the four-layer runtime test module to both mirrored CI runners as the seventh test group. The updated run is pending; its result will be recorded only after GitHub Actions completes.
+- Added the four-layer runtime test module to both mirrored CI runners as the seventh test group. Push run [47599525143](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47599525143) and PR run [47599528355](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47599528355) both passed: root and backend entry points each reported 36 tests passed and 345 PHP files syntax-checked; mirrored parity checks passed.
 - All 109 detailed product profiles remain `pending_product_specific_official_source_verification`. No product-specific profile has been marked verified merely because a folder or manifest exists.
+
+
+## Final seven-group CI evidence — 2026-12-06
+
+- Push run [47599525143](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47599525143): success.
+- PR run [47599528355](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47599528355): success.
+- Each run executed both mirrored entry points independently. Each entry point passed 36 tests and syntax-checked 345 PHP files.
+- The four-layer runtime test group was included in the 36 passing tests.
+- PHP syntax checking is not PHP behavioral testing. The 109 product-specific profiles remain pending official-source verification, and live Google connectivity remains unverified.
