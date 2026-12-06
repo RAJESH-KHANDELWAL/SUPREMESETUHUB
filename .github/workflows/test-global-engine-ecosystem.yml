@@ -46,3 +46,5 @@ jobs:
           cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
           cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
           cmp ci_google_engine_ecosystem/README.md backend/ci_google_engine_ecosystem/README.md
+          cmp .github/workflows/test-global-ecosystem.yml .github/workflow/test-global-ecosystem.yml
+          cmp .github/workflows/test-global-ecosystem.yml workflow/test-global-ecosystem.yml
