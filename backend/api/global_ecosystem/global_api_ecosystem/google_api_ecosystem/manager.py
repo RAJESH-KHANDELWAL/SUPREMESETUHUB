@@ -12,7 +12,7 @@ class GoogleAPIEcosystemManager:
         return {"provider": self.PROVIDER, "provider_api_work": "Google APIs, developer interfaces and integration services", "api_ecosystem": self.NAME, "api_path": self.ROOT_PATH, "service_groups": list_google_api_groups()["groups"]}
     def status(self) -> dict[str, Any]:
         catalog = GOOGLE_API_ECOSYSTEM
-        return {"success": True, "provider": self.PROVIDER, "name": self.NAME, "status": catalog["status"], "api_count": len(GOOGLE_API_PRODUCTS), "product_count": len(GOOGLE_API_PRODUCTS), "api_family_count": len(catalog["children"]), "adapter_family_count": len(catalog["children"]), "live_connection_verified": False, "api_calls_performed": 0}
+        return {"success": True, "provider": self.PROVIDER, "layer": "API", "name": self.NAME, "ecosystem": self.NAME, "status": catalog["status"], "root_path": self.ROOT_PATH, "api_count": len(GOOGLE_API_PRODUCTS), "product_count": len(GOOGLE_API_PRODUCTS), "api_family_count": len(catalog["children"]), "adapter_family_count": len(catalog["children"]), "live_connection_verified": False, "api_calls_performed": 0, "remote_requests_performed": 0}
     def list_groups(self) -> dict[str, Any]:
         return list_google_api_groups()
     def list_apis(self) -> dict[str, Any]:
