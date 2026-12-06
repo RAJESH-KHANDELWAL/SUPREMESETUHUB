@@ -32,7 +32,6 @@ def test_engine_mirrors_every_api_provider_directory_without_importing_it():
     for relative in api_dirs:
         engine_dir = ENGINE_ROOT / _engine_relative(relative)
         if relative.name == "tests":
-            # API test directories are represented by one ENGINE-side test.py file.
             engine_test = engine_dir.parent / "test.py"
             assert engine_test.is_file(), f"Missing ENGINE test file: {engine_test}"
             continue
@@ -105,7 +104,7 @@ def test_kamasutra_manager_configures_and_executes_a_registered_child_engine():
 
 
 def test_engine_ecosystem_source_has_no_api_or_core_imports():
-    pattern = re.compile(r"^\\s*(?:from|import)\\s+backend\\.(?:api|core)(?:\\.|\\s|$)", re.MULTILINE)
+    pattern = re.compile(r"^\s*(?:from|import)\s+backend\.(?:api|core)(?:\.|\s|$)", re.MULTILINE)
     for source in (BACKEND / "engine" / "global_ecosystem").rglob("*.py"):
         if pattern.search(source.read_text(encoding="utf-8")):
             raise AssertionError(f"Cross-layer import found in {source}")
