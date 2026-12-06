@@ -54,6 +54,17 @@ def test_root_structure_audit_checks_both_catalogues_and_identity_parity():
     assert report["index_untracked_folders"] == []
     assert report["index_duplicate_folders"] == []
     assert report["index_identity_mismatches"] == []
+    assert report["index_mapping_status_mismatches"] == []
+    assert report["index_live_status_mismatches"] == []
+    assert report["matrix_evidence_issues"] == []
+    manager_status = GoogleEngineEcosystemManager().status()
+    assert report["technical_mapping_verified_count"] == manager_status["technical_mapping_verified_count"]
+    assert report["live_integration_verified_count"] == manager_status["live_connection_verified_count"]
+    assert report["technical_mapping_status"] == (
+        "VERIFIED" if report["technical_mapping_verified_count"] == report["folder_count"]
+        else "PARTIAL" if report["technical_mapping_verified_count"]
+        else "PENDING"
+    )
     assert report["folder_count"] == len(CHILD_ECOSYSTEMS)
 
 
