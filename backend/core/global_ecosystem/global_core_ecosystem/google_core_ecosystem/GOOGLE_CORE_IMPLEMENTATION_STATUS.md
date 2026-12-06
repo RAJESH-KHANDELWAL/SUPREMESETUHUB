@@ -96,4 +96,14 @@ These are repository-defined responsibilities, not Google's published internal a
 - Added `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/tests/test_four_layer_runtime.py` to both mirrored Google Core CI runners.
 - The runtime test group exercises the injected CORE → API → ENGINE → STORAGE request path, verifies Google API host restrictions, and checks storage path-traversal rejection.
 - Both mirrored Python runners and both README files were updated to include the seventh test group and were verified to remain byte-identical.
-- CI for the updated seven-group runner is pending; no pass is claimed for this additional test group until the latest workflow runs finish.
+- The updated seven-group runner passed in push run [47599525143](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47599525143) and PR run [47599528355](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47599528355). Each independent root/backend entry point completed **36 tests passed** and PHP syntax validation of 345 files; both mirrored parity checks passed.
+
+
+## Seven-group CI result — 2026-12-06
+
+- Push run [47599525143](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47599525143) passed.
+- Pull-request run [47599528355](https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB/actions/runs/47599528355) passed.
+- Both runs executed the root and backend CI entry points independently. Each entry point passed **36 tests** and checked **345 PHP files** for syntax errors.
+- Across the two independent entry points, each workflow run performed 690 PHP syntax checks.
+- The new four-layer runtime composition tests are included in the 36-test suite.
+- These are offline tests and syntax checks; they do not verify live Google OAuth, account access, API connectivity, deployment, or product entitlements.
