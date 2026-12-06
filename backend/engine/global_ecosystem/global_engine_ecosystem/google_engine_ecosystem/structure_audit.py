@@ -54,6 +54,10 @@ def audit_structure() -> dict[str, Any]:
     matrix_untracked_folders: list[str] = []
     declared_count_matches = False
     matrix_by_package: dict[str, dict[str, Any]] = {}
+    matrix_status_counts: dict[str, int] = {}
+    matrix_evidence_issues: list[str] = []
+    technical_mapping_verified_count = 0
+    live_integration_verified_count = 0
     matrix_path = ROOT / "product_engine_mapping_matrix.json"
     matrix, matrix_error = _read_json(matrix_path, "mapping matrix") if matrix_path.is_file() else (None, "mapping matrix missing")
 
@@ -68,6 +72,53 @@ def audit_structure() -> dict[str, Any]:
             matrix_count = len(names)
             matrix_duplicate_packages = sorted(name for name in set(names) if names.count(name) > 1)
             matrix_by_package = {row["package"]: row for row in packages}
+            allowed_statuses = {
+                "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+                "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+                "REPOSITORY_CONTRACT_ONLY",
+                "LIVE_INTEGRATION_VERIFIED",
+            }
+            for row in packages:
+                package = row["package"]
+                status_value = row.get("mapping_status")
+                sources = row.get("official_technical_sources", [])
+                capabilities = row.get("engine_capabilities", [])
+                live_verified = row.get("live_integration_verified")
+                if not isinstance(status_value, str) or status_value not in allowed_statuses:
+                    matrix_evidence_issues.append(f"{package}: invalid or missing mapping_status")
+                    continue
+                matrix_status_counts[status_value] = matrix_status_counts.get(status_value, 0) + 1
+                if not isinstance(sources, list):
+                    matrix_evidence_issues.append(f"{package}: official_technical_sources must be a list")
+                    sources = []
+                if not isinstance(capabilities, list):
+                    matrix_evidence_issues.append(f"{package}: engine_capabilities must be a list")
+                    capabilities = []
+                if not isinstance(live_verified, bool):
+                    matrix_evidence_issues.append(f"{package}: live_integration_verified must be boolean")
+                if status_value == "OFFICIAL_TECHNICAL_EVIDENCE_FOUND":
+                    technical_mapping_verified_count += 1
+                    if not capabilities:
+                        matrix_evidence_issues.append(f"{package}: verified mapping has no engine_capabilities")
+                    if not sources:
+                        matrix_evidence_issues.append(f"{package}: verified mapping has no official technical source")
+                    for source in sources:
+                        if (
+                            not isinstance(source, dict)
+                            or not str(source.get("url", "")).startswith("https://")
+                            or not str(source.get("source_owner", "")).strip()
+                            or not str(source.get("evidence", "")).strip()
+                        ):
+                            matrix_evidence_issues.append(f"{package}: incomplete official technical source record")
+                            break
+                if status_value == "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED" and (sources or capabilities):
+                    matrix_evidence_issues.append(f"{package}: pending mapping must not declare technical sources or capabilities")
+                if live_verified is True:
+                    live_integration_verified_count += 1
+                    if status_value != "LIVE_INTEGRATION_VERIFIED":
+                        matrix_evidence_issues.append(f"{package}: live integration flag conflicts with mapping_status")
+                if status_value == "LIVE_INTEGRATION_VERIFIED" and live_verified is not True:
+                    matrix_evidence_issues.append(f"{package}: live integration status lacks a true verification flag")
             actual = set(folders)
             declared = set(names)
             matrix_missing_folders = sorted(actual - declared)
@@ -116,6 +167,7 @@ def audit_structure() -> dict[str, Any]:
         and not matrix_duplicate_packages
         and declared_count_matches
         and matrix_error is None
+        and not matrix_evidence_issues
     )
     index_inventory_matches = (
         index_count == len(folders)
@@ -145,6 +197,15 @@ def audit_structure() -> dict[str, Any]:
         "matrix_untracked_folders": matrix_untracked_folders,
         "matrix_duplicate_packages": matrix_duplicate_packages,
         "matrix_error": matrix_error,
+        "mapping_status_counts": dict(sorted(matrix_status_counts.items())),
+        "technical_mapping_verified_count": technical_mapping_verified_count,
+        "live_integration_verified_count": live_integration_verified_count,
+        "matrix_evidence_issues": sorted(set(matrix_evidence_issues)),
+        "technical_mapping_status": (
+            "VERIFIED" if technical_mapping_verified_count == len(folders) and folders
+            else "PARTIAL" if technical_mapping_verified_count
+            else "PENDING"
+        ),
         "index_package_count": index_count,
         "index_inventory_matches": index_inventory_matches,
         "index_missing_folders": index_missing_folders,
