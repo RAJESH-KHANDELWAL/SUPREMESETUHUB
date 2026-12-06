@@ -58,12 +58,10 @@ def audit_structure() -> dict[str, Any]:
             if len(names) != len(packages):
                 raise ValueError("every matrix package must be an object with a string package field")
             matrix_count = len(names)
-            seen: set[str] = set()
             matrix_duplicate_packages = sorted(
                 name for name in set(names)
                 if names.count(name) > 1
             )
-            seen.update(names)
             actual = set(folders)
             declared = set(names)
             matrix_missing_folders = sorted(actual - declared)
