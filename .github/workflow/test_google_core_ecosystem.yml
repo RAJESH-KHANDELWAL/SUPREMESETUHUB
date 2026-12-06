@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - google-core-audit-20261205
   pull_request:
     branches:
       - main
@@ -14,7 +15,7 @@ permissions:
 
 jobs:
   google-core-ci:
-    name: Google Core Python tests and PHP syntax validation
+    name: Google Core Python tests, PHP syntax validation, and parity
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -37,8 +38,21 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
 
-      - name: Run combined Google Core CI
+      - name: Run root Google Core CI entry point
         env:
           PYTHON: python
           PYTHONPATH: .
         run: php ci_google_core_ecosystem/ci_google_core_ecosystem.php
+
+      - name: Run backend Google Core CI entry point independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+
+      - name: Verify mirrored runners and reference workflow copies
+        run: |
+          cmp ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
+          cmp ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+          cmp ci_google_core_ecosystem/README.md backend/ci_google_core_ecosystem/README.md
+          cmp .github/workflow/test_google_core_ecosystem.yml workflow/test_google_core_ecosystem.yml
