@@ -31,10 +31,12 @@ def build_gmail_engine(api_service: Any) -> GoogleGmailEngine:
         cc = payload.get("cc")
         if cc is not None and not isinstance(cc, str):
             raise TypeError("GMAIL_SEND_CC_MUST_BE_STRING")
+        # Normalize address/header fields, but preserve the message body verbatim.
+        cc = cc.strip() or None if cc is not None else None
         return send_email(
-            to=payload.get("to"),
-            subject=payload.get("subject"),
-            body=payload.get("body"),
+            to=payload["to"].strip(),
+            subject=payload["subject"].strip(),
+            body=payload["body"],
             cc=cc,
         )
 
