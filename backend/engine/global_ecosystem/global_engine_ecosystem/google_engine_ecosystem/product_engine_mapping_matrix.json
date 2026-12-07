@@ -323,11 +323,24 @@
     {
       "package": "google_admin_sdk_engine_ecosystem",
       "product_slug": "google_workspace_admin",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_WORKSPACE_USERS",
+        "MANAGE_GROUPS_AND_MEMBERS",
+        "MANAGE_ORGANIZATIONAL_UNITS",
+        "MANAGE_MOBILE_AND_CHROME_OS_DEVICES",
+        "MANAGE_DOMAIN_SCHEMAS_AND_ROLES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Workspace Admin SDK Directory API official technical reference",
+          "url": "https://developers.google.com/workspace/admin/directory/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Admin SDK Directory API REST reference documents users, groups, members, organizational units, devices, schemas, roles, resources and related directory operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_one_engine_ecosystem",
@@ -1167,11 +1180,24 @@
     {
       "package": "google_firebase_realtime_database_engine_ecosystem",
       "product_slug": "firebase_realtime_database",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_DATABASE_DATA",
+        "WRITE_AND_UPDATE_DATABASE_DATA",
+        "DELETE_DATABASE_DATA",
+        "QUERY_AND_FILTER_DATABASE_DATA",
+        "STREAM_DATABASE_CHANGES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase Realtime Database official technical reference",
+          "url": "https://firebase.google.com/docs/reference/rest/database",
+          "source_owner": "Google",
+          "evidence": "Official Firebase Realtime Database REST API documentation defines HTTPS REST endpoints using .json paths and documents read/write data operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_hosting_engine_ecosystem",
@@ -1239,11 +1265,23 @@
     {
       "package": "google_cloud_iam_engine_ecosystem",
       "product_slug": "google_cloud_iam",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_SERVICE_ACCOUNTS",
+        "READ_AND_UPDATE_SERVICE_ACCOUNT_IAM_POLICIES",
+        "ENABLE_AND_DISABLE_SERVICE_ACCOUNTS",
+        "TEST_SERVICE_ACCOUNT_PERMISSIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud IAM official technical reference",
+          "url": "https://cloud.google.com/iam/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official IAM API REST reference documents service account create, get, list, patch, delete, enable, disable and IAM policy operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_secret_manager_engine_ecosystem",
@@ -1505,11 +1543,24 @@
     {
       "package": "google_adsense_engine_ecosystem",
       "product_slug": "google_adsense",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_AND_MANAGE_ADSENSE_ACCOUNTS",
+        "MANAGE_AD_CLIENTS_AND_AD_UNITS",
+        "MANAGE_CUSTOM_AND_URL_CHANNELS",
+        "READ_ALERTS_PAYMENTS_AND_POLICY_ISSUES",
+        "GENERATE_EARNINGS_AND_PERFORMANCE_REPORTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google AdSense official technical reference",
+          "url": "https://developers.google.com/adsense/management/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official AdSense Management API v2 REST reference documents accounts, ad clients, ad units, channels, alerts, payments, policy issues, reports and sites."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_admob_engine_ecosystem",
@@ -1553,11 +1604,21 @@
     {
       "package": "google_maps_elevation_engine_ecosystem",
       "product_slug": "google_maps_elevation",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "GET_ELEVATION_FOR_LOCATIONS",
+        "SAMPLE_ELEVATION_ALONG_PATHS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Maps Elevation API official technical reference",
+          "url": "https://developers.google.com/maps/documentation/elevation/requests-elevation",
+          "source_owner": "Google",
+          "evidence": "Official Elevation API documentation specifies requests for point locations and sampled paths and documents elevation, coordinates, resolution and response status."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_maps_time_zone_engine_ecosystem",
