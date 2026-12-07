@@ -183,7 +183,7 @@ jobs:
           set -euo pipefail
           engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
           package_count=$(find "$engine_root" -mindepth 1 -maxdepth 1 -type d -name 'google_*_engine_ecosystem' | wc -l)
-          mapfile -d '' package_tests < <(find "$engine_root" -mindepth 2 -maxdepth 2 -type f \\( -name 'test_manager.py' -o -name 'test.py' \\) -print0 | sort -z)
+          mapfile -d '' package_tests < <(find "$engine_root" -mindepth 2 -maxdepth 2 -type f \( -name 'test_manager.py' -o -name 'test.py' \) -print0 | sort -z)
           if [[ "$package_count" -ne 147 ]]; then
             echo "Expected 147 Google ENGINE package directories; found $package_count."
             exit 1
