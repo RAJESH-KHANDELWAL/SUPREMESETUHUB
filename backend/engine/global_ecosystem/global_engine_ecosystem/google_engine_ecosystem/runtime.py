@@ -81,9 +81,12 @@ class GoogleEngineRuntime:
             output = handler(dict(payload or {}))
             record.update(status="SUCCEEDED", output=output)
         except Exception as exc:
+            # Provider/transport exceptions can contain bearer tokens, request
+            # details or remote response bodies. Persist only the exception
+            # class; never copy raw exception text into execution records.
             record.update(
                 status="FAILED",
-                error={"type": type(exc).__name__, "message": str(exc)},
+                error={"type": type(exc).__name__, "message": "HANDLER_EXECUTION_FAILED"},
             )
         record["finished_at"] = datetime.now(timezone.utc).isoformat()
 
