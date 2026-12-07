@@ -219,11 +219,13 @@ def audit_structure() -> dict[str, Any]:
         # Package-local scopes may use the concise Google product slug
         # (for example, "chat") while the shared catalog qualifies it
         # ("google_chat"). Accept only that explicit prefix variant.
-        accepted_slugs = {
-            canonical_slug,
-            canonical_slug.removeprefix("google_")
-            if isinstance(canonical_slug, str) else None,
-        }
+        accepted_slugs = {canonical_slug}
+        if isinstance(canonical_slug, str):
+            # Canonical inventory IDs may be namespace-qualified while the
+            # package-local scope retains the product's concise slug.
+            for prefix in ("google_", "engine_extension_"):
+                if canonical_slug.startswith(prefix):
+                    accepted_slugs.add(canonical_slug.removeprefix(prefix))
         if (
             not isinstance(scope_slug, str)
             or scope_slug not in accepted_slugs
