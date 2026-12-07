@@ -1,0 +1,39 @@
+name: GOOGLE ENGINE ECOSYSTEM TESTS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  google-engine-ecosystem-tests:
+    name: Google ENGINE Python and PHP tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt
+      - name: Run Google ENGINE Python ecosystem tests
+        env:
+          PYTHONPATH: .
+        run: python -m pytest backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.py -q
+      - name: Run Google ENGINE PHP ecosystem tests
+        run: php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
