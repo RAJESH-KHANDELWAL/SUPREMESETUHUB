@@ -137,6 +137,8 @@ def build_calendar_engine(
         }
         if operation not in allowed_operations:
             raise ValueError("CALENDAR_ENGINE_OPERATION_NOT_SUPPORTED")
+        if set(payload) - {"calendar_id", "event_id", "query", "body"}:
+            raise ValueError("CALENDAR_REQUEST_PAYLOAD_CONTAINS_UNSUPPORTED_FIELDS")
 
         query = payload.get("query")
         body = payload.get("body")
