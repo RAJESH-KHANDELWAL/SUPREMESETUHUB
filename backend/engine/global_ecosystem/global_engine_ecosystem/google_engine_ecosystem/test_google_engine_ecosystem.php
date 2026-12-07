@@ -52,6 +52,47 @@ try {
     assertGoogleEngineTest($exception->getMessage() === 'ENGINE_PRODUCT_INDEX_COUNT_MISMATCH', 'index count mismatch error contract mismatch');
 }
 
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+unset($invalidIndex['product_ecosystems'][0]['product_name']);
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'missing required product field must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assertGoogleEngineTest(str_starts_with($exception->getMessage(), 'ENGINE_PRODUCT_ROW_MISSING_FIELD:'), 'missing product field error contract mismatch');
+}
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$invalidIndex['canonical_core_product_count']++;
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'canonical inventory count mismatch must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assertGoogleEngineTest($exception->getMessage() === 'ENGINE_CANONICAL_CORE_PRODUCT_COUNT_MISMATCH', 'canonical count error contract mismatch');
+}
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$supplementalIndex = null;
+foreach ($invalidIndex['product_ecosystems'] as $position => $row) {
+    if (($row['inventory_class'] ?? null) === 'SUPPLEMENTAL_ENGINE_NAMESPACE') {
+        $supplementalIndex = $position;
+        break;
+    }
+}
+assertGoogleEngineTest($supplementalIndex !== null, 'fixture must contain a supplemental ENGINE namespace');
+unset($invalidIndex['product_ecosystems'][$supplementalIndex]['inventory_class']);
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'unclassified supplemental namespace must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assertGoogleEngineTest(str_starts_with($exception->getMessage(), 'ENGINE_SUPPLEMENTAL_PRODUCT_MISSING_CLASSIFICATION:'), 'supplemental classification error contract mismatch');
+}
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$invalidIndex['supplemental_engine_namespace_count']++;
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'supplemental inventory count mismatch must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assertGoogleEngineTest($exception->getMessage() === 'ENGINE_SUPPLEMENTAL_NAMESPACE_COUNT_MISMATCH', 'supplemental count error contract mismatch');
+}
+
 $products = GoogleEngineEcosystemManager::listProducts();
 assertGoogleEngineTest(count($products) === 147, 'PHP product listing must return all indexed products');
 $pending = GoogleEngineEcosystemManager::listProducts('NOT_YET_VERIFIED');
