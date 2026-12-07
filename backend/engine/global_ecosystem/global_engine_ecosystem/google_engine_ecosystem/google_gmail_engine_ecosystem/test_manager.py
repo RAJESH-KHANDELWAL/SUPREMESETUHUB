@@ -65,3 +65,23 @@ class CatalogScopeTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_handler_exception_is_propagated_and_health_does_not_claim_live_access():
+    failure = RuntimeError("offline provider failure")
+
+    def fail(_operation, _payload):
+        raise failure
+
+    engine = ProviderEngine(fail)
+    try:
+        engine.execute("send", {})
+    except RuntimeError as exc:
+        assert exc is failure
+    else:
+        raise AssertionError("Provider handler failures must propagate to the caller")
+
+    health = engine.health()
+    assert health["status"] == "ADAPTER_CONFIGURED"
+    assert health["dispatch_enabled"] is True
+    assert health["live_connection_verified"] is False
