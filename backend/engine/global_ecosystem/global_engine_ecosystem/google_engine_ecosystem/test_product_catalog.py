@@ -28,6 +28,12 @@ class ProductCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "VALID_ENGINE_PRODUCT_ID_REQUIRED"):
             product_catalog.get_product("  ")
 
+    def test_rejects_boolean_layer_package_count(self):
+        data = product_catalog.load_index()
+        data["layer_package_count"] = True
+        with self.assertRaisesRegex(ValueError, "ENGINE_LAYER_PACKAGE_COUNT_MUST_BE_NON_NEGATIVE_INTEGER"):
+            product_catalog._validate_index(data)
+
     def test_rejects_index_count_mismatch(self):
         data = product_catalog.load_index()
         data["layer_package_count"] += 1
