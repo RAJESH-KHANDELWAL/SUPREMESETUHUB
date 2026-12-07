@@ -2,21 +2,23 @@
   "schema_version": 1,
   "provider": "Google",
   "product": {
-    "name": "Google Admin SDK",
-    "slug": "admin_sdk"
+    "name": "Google Workspace Admin SDK Directory API",
+    "slug": "workspace_admin"
   },
   "ecosystem": [
-    "ENGINE"
+    "engine"
   ],
-  "classification_note": "ENGINE is a repository-defined technical view, not Google's published architecture taxonomy.",
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
   "official_sources": [
     {
-      "name": "Google Admin SDK official documentation",
-      "url": "https://developers.google.com/admin-sdk",
+      "name": "Admin SDK Directory API REST reference",
+      "url": "https://developers.google.com/workspace/admin/directory/reference/rest",
       "source_owner": "Google",
-      "evidence_status": "VERIFIED_OFFICIAL_DEVELOPER_DOCUMENTATION"
+      "evidence": "Documents users, groups, members, organizational units, devices, schemas, roles, resources and related directory operations."
     }
   ],
-  "mapping_status": "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
-  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation."
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation.",
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components."
 }
