@@ -461,11 +461,23 @@
     {
       "package": "google_search_console_engine_ecosystem",
       "product_slug": "google_search_console",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "QUERY_SEARCH_ANALYTICS",
+        "MANAGE_SITEMAPS",
+        "MANAGE_SEARCH_CONSOLE_SITES",
+        "INSPECT_URL_INDEX_STATUS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Search Console API official REST API reference",
+          "url": "https://developers.google.com/webmaster-tools/v1/api_reference_index",
+          "source_owner": "Google",
+          "evidence": "Official Search Console API reference documents Search Analytics, Sitemaps, Sites and URL Inspection services, including query, submit, list, get, add and delete operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_analytics_engine_ecosystem",
@@ -707,11 +719,24 @@
     {
       "package": "google_cloud_functions_engine_ecosystem",
       "product_slug": "cloud_functions",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_CLOUD_FUNCTIONS",
+        "GET_AND_LIST_FUNCTIONS",
+        "MANAGE_FUNCTION_SOURCE_UPLOADS_AND_DOWNLOADS",
+        "MANAGE_FUNCTION_IAM_POLICIES",
+        "TRACK_FUNCTION_OPERATIONS_AND_RUNTIMES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Functions API official REST API reference",
+          "url": "https://cloud.google.com/functions/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Functions API REST reference documents function lifecycle, source upload/download URLs, IAM policy, operations and runtime resources."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_sql_engine_ecosystem",
@@ -756,11 +781,25 @@
     {
       "package": "google_youtube_engine_ecosystem",
       "product_slug": "youtube",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_AND_MANAGE_CHANNELS_AND_VIDEOS",
+        "MANAGE_PLAYLISTS_AND_PLAYLIST_ITEMS",
+        "SEARCH_YOUTUBE_CONTENT",
+        "MANAGE_COMMENTS_AND_MODERATION",
+        "MANAGE_LIVE_BROADCASTS_AND_STREAMS",
+        "READ_SUBSCRIPTIONS_AND_MEMBERSHIPS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "YouTube Data API v3 official REST API reference",
+          "url": "https://developers.google.com/youtube/data/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official YouTube Data API v3 REST reference documents activities, channels, videos, playlists, comments, search, subscriptions, live broadcasts, live streams and related resources."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_youtube_analytics_engine_ecosystem",
