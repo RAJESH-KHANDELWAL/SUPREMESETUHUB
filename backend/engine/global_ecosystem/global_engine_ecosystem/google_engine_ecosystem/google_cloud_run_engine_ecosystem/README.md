@@ -1,10 +1,9 @@
-# Cloud Run — ENGINE namespace
+# Google Cloud Run — ENGINE ecosystem
 
-- Canonical product ID: `cloud_run`
-- CORE package: `google_cloud_run_core_ecosystem`
-- API package: `google_cloud_run_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://cloud.google.com/run/docs/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Official Cloud Run Admin API reference documents service, job, execution and operation resources. Documentation-backed capability mapping only; no live connection is claimed.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
