@@ -30,7 +30,7 @@
 - API's additional 25 ecosystem folders exist on disk but are not in the canonical 129-record catalog. The API README already directs maintainers to preserve these folders and verify their Core mapping and purpose before catalog inclusion.
 - ENGINE index and mapping matrix each contain 147 records; all 147 direct ENGINE ecosystem folders match the inventory.
 - ENGINE composition: 129 canonical CORE-aligned packages plus 18 supplemental ENGINE namespaces.
-- ENGINE mapping matrix: 132 records are `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`; 15 records have official technical evidence recorded (Google Gmail, Drive, Calendar, Chat, Meet, Contacts, Docs, Sheets, Forms, Apps Script, Cloud Storage, Maps Routes, Cloud Run, Pub/Sub and Cloud Translation). This is documentation-backed capability mapping, not proof of completed live integrations.
+- ENGINE mapping matrix: 126 records are `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`; 21 records have official technical evidence recorded (Google Gmail, Drive, Calendar, Chat, Meet, Contacts, Docs, Sheets, Forms, Apps Script, Cloud Storage, Maps Routes, Cloud Run, Pub/Sub, Cloud Translation, BigQuery, Firestore, Analytics, Vision, Speech-to-Text and Text-to-Speech). This is documentation-backed capability mapping, not proof of completed live integrations.
 
 ## Why CORE and API remain at 129 in the canonical catalogs
 
@@ -54,4 +54,4 @@ API's 25 additional package folders are not automatically 25 verified public API
 
 The correct provider-root comparison is **CORE 129 catalog / 229 product folders; API 129 catalog / 154 product folders; ENGINE 147 inventory / 147 product folders**. Do not confuse these nested provider-root counts with the 82 CORE and 62 API directories at their parent layer roots. Therefore, CORE and API do contain additional ecosystem package namespaces beyond 129, but the evidence does not justify calling all of them additional canonical Google products or verified APIs.
 
-The ENGINE mapping baseline now records 15 packages with official technical evidence, 132 pending technical mapping, and 0 verified live integrations. This audit does not claim live Google connectivity and does not report CI as passed.
+The ENGINE mapping baseline now records 21 packages with official technical evidence, 126 pending technical mapping, and 0 verified live integrations. This audit does not claim live Google connectivity and does not report CI as passed.
