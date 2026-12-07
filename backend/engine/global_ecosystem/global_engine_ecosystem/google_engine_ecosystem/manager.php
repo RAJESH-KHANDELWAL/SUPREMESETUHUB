@@ -44,7 +44,14 @@ final class GoogleEngineEcosystemManager
             throw new UnexpectedValueException('ENGINE_OFFICIAL_DIRECTORY_MATCH_COUNT_EXCEEDS_PACKAGE_COUNT');
         }
         $products = $data['product_ecosystems'];
-        if (!is_array($products) || count($products) !== $data['layer_package_count']) {
+        if (!is_array($products)) {
+            throw new UnexpectedValueException('ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST');
+        }
+        $expectedProductKeys = $products === [] ? [] : range(0, count($products) - 1);
+        if (array_keys($products) !== $expectedProductKeys) {
+            throw new UnexpectedValueException('ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST');
+        }
+        if (count($products) !== $data['layer_package_count']) {
             throw new UnexpectedValueException('ENGINE_PRODUCT_INDEX_COUNT_MISMATCH');
         }
         $productIds = [];
