@@ -18,4 +18,4 @@ The host must inject the API service and access-token provider. ENGINE does not 
 
 The repository's CORE/API/ENGINE/SERVER/Storage/Database labels are a repository-defined technical view, not Google's published taxonomy.
 
-Files: `catalog_scope.json`, `engine.py`, `manager.py`, `manager.php`, `test_manager.py`, `test_api_adapter.py`.
+Files: `catalog_scope.json`, `engine.py`, `manager.py`, `manager.php`, `test_manager.py`, `test.py`.
