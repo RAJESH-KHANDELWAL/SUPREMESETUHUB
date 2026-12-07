@@ -750,11 +750,24 @@
     {
       "package": "google_kubernetes_engine_engine_ecosystem",
       "product_slug": "google_kubernetes_engine",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_GKE_CLUSTERS",
+        "MANAGE_NODE_POOLS",
+        "READ_SERVER_CONFIG_AND_LOCATIONS",
+        "MANAGE_CLUSTER_UPGRADES_AND_MAINTENANCE",
+        "TRACK_AND_CANCEL_CLUSTER_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Kubernetes Engine API official REST API reference",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Kubernetes Engine API v1 REST reference documents projects, locations, clusters, node pools, server configuration and long-running operations, including create/get/list/update/delete methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_run_engine_ecosystem",
@@ -802,11 +815,24 @@
     {
       "package": "google_cloud_sql_engine_ecosystem",
       "product_slug": "cloud_sql",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_CLOUD_SQL_INSTANCES",
+        "MANAGE_DATABASES_AND_USERS",
+        "MANAGE_BACKUPS_AND_RESTORE_OPERATIONS",
+        "MANAGE_INSTANCE_IMPORT_EXPORT_AND_FAILOVER",
+        "READ_AND_MANAGE_INSTANCE_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud SQL Admin API official REST API reference",
+          "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud SQL Admin API REST reference documents instances, databases, users, backup runs, backups, operations, SSL certificates, tiers and import/export/failover operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_pub_sub_engine_ecosystem",
@@ -1006,20 +1032,47 @@
     {
       "package": "google_document_ai_engine_ecosystem",
       "product_slug": "google_document_ai",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "DISCOVER_PROCESSOR_TYPES",
+        "CREATE_AND_MANAGE_PROCESSORS",
+        "PROCESS_SINGLE_DOCUMENTS",
+        "BATCH_PROCESS_DOCUMENTS",
+        "MANAGE_PROCESSOR_VERSIONS_AND_EVALUATIONS",
+        "MANAGE_DOCUMENT_SCHEMAS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Document AI API official REST API reference",
+          "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Document AI REST reference documents processor types, processors, process/batchProcess, processor versions, evaluations, schemas and long-running operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_recaptcha_engine_ecosystem",
       "product_slug": "google_recaptcha",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_RECAPTCHA_KEYS",
+        "READ_KEY_METRICS_AND_POLICIES",
+        "MANAGE_IP_OVERRIDES",
+        "MIGRATE_LEGACY_RECAPTCHA_KEYS",
+        "SEARCH_RELATED_ACCOUNT_GROUPS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google reCAPTCHA Enterprise API official REST API reference",
+          "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official reCAPTCHA Enterprise REST reference documents project keys, key metrics and policies, IP overrides, legacy key migration and related account group resources."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_safe_browsing_engine_ecosystem",
