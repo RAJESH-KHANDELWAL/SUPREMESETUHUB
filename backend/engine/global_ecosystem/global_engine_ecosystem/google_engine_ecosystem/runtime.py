@@ -50,10 +50,14 @@ class GoogleEngineRuntime:
         return {
             "provider": "GOOGLE",
             "layer": "ENGINE",
-            "status": "READY" if configured else "NOT_CONFIGURED",
+            # Registered local handlers enable dispatch; they do not prove a
+            # provider API session or remote connection is ready.
+            "status": "HANDLERS_REGISTERED" if configured else "NOT_CONFIGURED",
             "registered_operation_count": operation_count,
             "persistent_storage_configured": self._storage is not None,
             "execution_enabled": configured,
+            "handler_dispatch_configured": configured,
+            "live_connection_verified": False,
         }
 
     def execute(self, operation: str, payload: dict[str, Any] | None = None) -> dict[str, Any]:
