@@ -288,6 +288,34 @@ def test_gmail_adapter_rejects_missing_or_wrongly_typed_fields_before_api_call()
     assert service.calls == 0
 
 
+def test_drive_adapter_normalizes_method_and_trims_request_path():
+    class FakeDriveAPI:
+        def __init__(self):
+            self.request_args = None
+
+        def request(self, method, path, **kwargs):
+            self.request_args = (method, path, kwargs)
+            return {"files": []}
+
+    service = FakeDriveAPI()
+    manager = GoogleEngineEcosystemManager()
+    manager.register_api_adapters(
+        drive_service=service,
+        drive_access_token_provider=lambda: "offline-token",
+    )
+
+    result = manager.get("google.drive").execute(
+        "request",
+        {"method": " get ", "path": "  /files  "},
+    )
+    assert result == {"files": []}
+    assert service.request_args == (
+        "GET",
+        "/files",
+        {"access_token": "offline-token", "query": None, "body": None},
+    )
+
+
 def test_drive_adapter_rejects_invalid_request_before_token_acquisition():
     class FakeDriveAPI:
         def request(self, method, path, **kwargs):
