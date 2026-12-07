@@ -367,6 +367,8 @@ def test_drive_adapter_rejects_invalid_request_before_token_acquisition():
         {"method": "GET", "path": "//attacker.example/files"},
         {"method": "GET", "path": "\\\\attacker.example\\files"},
         {"method": "GET", "path": "/files/%2e%2e/private"},
+        {"method": "GET", "path": "/files/%00private"},
+        {"method": "GET", "path": "/files/%0d%0aheader"},
         {"method": "GET", "path": "/files?redirect=https://attacker.example"},
         {"method": "GET", "path": "/files#fragment"},
         {"method": "GET", "path": "/files", "query": "not-a-dictionary"},
