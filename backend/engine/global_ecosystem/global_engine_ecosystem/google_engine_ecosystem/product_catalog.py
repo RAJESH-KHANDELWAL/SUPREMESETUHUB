@@ -147,7 +147,19 @@ def load_index() -> dict[str, Any]:
     return _validate_index(data)
 
 
+_ALLOWED_MAPPING_STATUSES = {
+    "NOT_YET_VERIFIED",
+    "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+    "REPOSITORY_CONTRACT_ONLY",
+    "LIVE_INTEGRATION_VERIFIED",
+}
+
+
 def list_products(status: str | None = None) -> list[dict[str, Any]]:
+    if status is not None and (
+        not isinstance(status, str) or status not in _ALLOWED_MAPPING_STATUSES
+    ):
+        raise ValueError("INVALID_ENGINE_TECHNICAL_MAPPING_STATUS")
     rows = load_index()["product_ecosystems"]
     return [
         row for row in rows
