@@ -82,6 +82,7 @@ class CatalogScopeTest(unittest.TestCase):
             ("freebusy", {"body": {"items": "not-a-list"}}),
             ("list_events", {"calendar_id": "  "}),
             ("list_events", {"calendar_id": "primary", "query": "not-a-dictionary"}),
+            ("list_calendars", {"access_token": "untrusted"}),
         ]
         for operation, payload in invalid:
             with self.assertRaises((TypeError, ValueError)):
