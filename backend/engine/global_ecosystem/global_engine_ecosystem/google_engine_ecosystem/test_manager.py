@@ -106,3 +106,107 @@ def test_python_and_php_provider_entry_points_exist():
     root = Path(__file__).resolve().parent
     assert (root / "manager.py").is_file()
     assert (root / "manager.php").is_file()
+
+
+
+def test_explicit_gmail_api_service_is_wired_to_engine_dispatch():
+    class FakeGmailAPI:
+        def __init__(self):
+            self.sent = None
+
+        def send_email(self, **kwargs):
+            self.sent = kwargs
+            return {"message_id": "offline-test"}
+
+    service = FakeGmailAPI()
+    manager = GoogleEngineEcosystemManager()
+    registered = manager.register_api_adapters(gmail_service=service)
+
+    assert "google.gmail" in registered
+    engine = manager.get("google.gmail")
+    assert engine.health()["status"] == "ADAPTER_CONFIGURED"
+    assert engine.health()["live_connection_verified"] is False
+    result = engine.execute(
+        "send_email",
+        {"to": "test@example.com", "subject": "Test", "body": "Offline"},
+    )
+    assert result == {"message_id": "offline-test"}
+    assert service.sent == {
+        "to": "test@example.com",
+        "subject": "Test",
+        "body": "Offline",
+        "cc": None,
+    }
+
+
+def test_explicit_drive_api_service_uses_injected_token_provider():
+    class FakeDriveAPI:
+        def __init__(self):
+            self.request_args = None
+
+        def request(self, method, path, **kwargs):
+            self.request_args = (method, path, kwargs)
+            return {"files": []}
+
+    service = FakeDriveAPI()
+    token_calls = []
+    manager = GoogleEngineEcosystemManager()
+    manager.register_api_adapters(
+        drive_service=service,
+        drive_access_token_provider=lambda: token_calls.append("called") or "offline-token",
+    )
+
+    engine = manager.get("google.drive")
+    result = engine.execute(
+        "request",
+        {"method": "GET", "path": "/files", "query": {"pageSize": 5}},
+    )
+    assert result == {"files": []}
+    assert token_calls == ["called"]
+    assert service.request_args == (
+        "GET",
+        "/files",
+        {
+            "access_token": "offline-token",
+            "query": {"pageSize": 5},
+            "body": None,
+        },
+    )
+    assert engine.health()["live_connection_verified"] is False
+
+
+def test_drive_adapter_requires_token_provider_and_rejects_token_in_payload():
+    class FakeDriveAPI:
+        def request(self, method, path, **kwargs):
+            return {}
+
+    manager = GoogleEngineEcosystemManager()
+    try:
+        manager.register_api_adapters(drive_service=FakeDriveAPI())
+    except ValueError as exc:
+        assert str(exc) == "DRIVE_ACCESS_TOKEN_PROVIDER_REQUIRED"
+    else:
+        raise AssertionError("Drive registration must require an injected token provider")
+
+    manager.register_api_adapters(
+        drive_service=FakeDriveAPI(),
+        drive_access_token_provider=lambda: "offline-token",
+    )
+    engine = manager.get("google.drive")
+    try:
+        engine.execute(
+            "request",
+            {"method": "GET", "path": "/files", "access_token": "untrusted"},
+        )
+    except ValueError as exc:
+        assert str(exc) == "DRIVE_REQUEST_PAYLOAD_CONTAINS_UNSUPPORTED_FIELDS"
+    else:
+        raise AssertionError("ENGINE payload must not accept access tokens")
+
+
+def test_api_adapter_registration_is_explicit_and_does_not_claim_live_access():
+    manager = GoogleEngineEcosystemManager()
+    assert manager.registry.count() == 0
+    status = manager.status()
+    assert status["registered_runtime_item_count"] == 0
+    assert status["live_connection_verified"] is False
