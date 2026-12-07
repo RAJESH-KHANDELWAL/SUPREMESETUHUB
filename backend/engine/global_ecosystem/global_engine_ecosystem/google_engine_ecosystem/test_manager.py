@@ -374,3 +374,36 @@ def test_php_manager_rejects_product_row_json_array_instead_of_object():
 
     assert _php_manager_status_error(index) == "ENGINE_PRODUCT_ROW_MUST_BE_AN_OBJECT:0"
 
+def _php_validate_product_index_error(index_data):
+    php = shutil.which("php")
+    if php is None:
+        pytest.skip("PHP CLI is not installed")
+
+    manager_path = Path(__file__).resolve().with_name("manager.php")
+    encoded_data = json.dumps(json.dumps(index_data))
+    script = (
+        f"require {json.dumps(str(manager_path))}; "
+        f"$data = json_decode({encoded_data}, true, 512, JSON_THROW_ON_ERROR); "
+        "try { GoogleEngineEcosystemManager::validateProductIndex($data); echo 'ACCEPTED'; } "
+        "catch (Throwable $error) { echo $error->getMessage(); }"
+    )
+    result = subprocess.run(
+        [php, "-r", script],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    return result.stdout
+
+
+def test_php_public_validator_rejects_associative_product_ecosystem_map():
+    index = deepcopy(manager_module.load_index())
+    index["product_ecosystems"] = {
+        "not-a-list-entry": index["product_ecosystems"][0]
+    }
+    index["layer_package_count"] = 1
+    index["canonical_core_product_count"] = 1
+    index["supplemental_engine_namespace_count"] = 0
+
+    assert _php_validate_product_index_error(index) == "ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST"
+
