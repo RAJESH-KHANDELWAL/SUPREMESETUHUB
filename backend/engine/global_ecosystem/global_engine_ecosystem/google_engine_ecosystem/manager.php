@@ -151,9 +151,9 @@ final class GoogleEngineEcosystemManager
         ];
     }
 
-    public static function listProducts(?string $status = null): array
+    public static function listProducts(mixed $status = null): array
     {
-        if ($status !== null && !in_array($status, self::MAPPING_STATUSES, true)) {
+        if ($status !== null && (!is_string($status) || !in_array($status, self::MAPPING_STATUSES, true))) {
             throw new InvalidArgumentException('INVALID_ENGINE_TECHNICAL_MAPPING_STATUS');
         }
         $rows = self::loadProductIndex()['product_ecosystems'];
