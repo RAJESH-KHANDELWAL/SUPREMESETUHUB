@@ -106,6 +106,7 @@ class GoogleEngineEcosystemManager:
             ),
             "live_connection_verified_count": live_count,
             "registered_runtime_item_count": self.registry.count(),
+            "runtime_registry_available": True,
             "live_connection_verified": live_count > 0,
             "remote_workloads_executed": 0,
         }
