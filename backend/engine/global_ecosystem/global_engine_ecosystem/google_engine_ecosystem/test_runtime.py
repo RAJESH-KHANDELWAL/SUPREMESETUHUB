@@ -191,11 +191,6 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
 
         self.assertEqual(len({result["execution_id"] for result in results}), worker_count)
         self.assertEqual(len(storage.records), worker_count)
-        results_by_worker = {
-            result.get("output", {}).get("worker", result.get("execution_id")): result
-            for result in results
-        }
-
         for payload, result in zip(payloads, results):
             persisted = runtime.get_execution(result["execution_id"])
             self.assertEqual(persisted["operation"], "parallel-mixed")
