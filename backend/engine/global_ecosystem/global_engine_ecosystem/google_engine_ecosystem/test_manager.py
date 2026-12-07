@@ -39,7 +39,7 @@ def test_engine_manager_discovers_all_google_product_packages():
     assert status["layer"] == "ENGINE"
     assert status["product_ecosystem_count"] == len(CHILD_ECOSYSTEMS)
     assert status["live_connection_verified"] is False
-    assert status["technical_mapping_verified_count"] == 42
+    assert status["technical_mapping_verified_count"] == 46
     assert status["technical_mapping_pending_count"] == (
         status["product_index_count"] - status["technical_mapping_verified_count"]
     )
@@ -57,9 +57,9 @@ def test_repository_contract_only_mapping_is_counted_separately(monkeypatch):
 
     status = GoogleEngineEcosystemManager().status()
     # Move Gmail from official-evidence mapping to repository-contract-only;
-    # the forty-one other official-evidence mappings remain verified in this test.
-    assert status["technical_mapping_verified_count"] == 41
-    assert status["technical_mapping_pending_count"] == 105
+    # the forty-five other official-evidence mappings remain verified in this test.
+    assert status["technical_mapping_verified_count"] == 45
+    assert status["technical_mapping_pending_count"] == 101
     assert status["repository_contract_only_count"] == 1
     assert status["technical_mapping_status_counts"]["REPOSITORY_CONTRACT_ONLY"] == 1
     assert status["technical_mapping_counts_reconcile"] is True
