@@ -270,11 +270,17 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
 
     def test_provider_engine_readiness_and_validation(self):
         engine = ProviderEngine()
-        self.assertEqual(engine.health()["status"], "NOT_CONFIGURED")
+        health = engine.health()
+        self.assertEqual(health["status"], "NOT_CONFIGURED")
+        self.assertFalse(health["handler_dispatch_configured"])
+        self.assertFalse(health["live_connection_verified"])
         with self.assertRaisesRegex(RuntimeError, "NOT_CONFIGURED"):
             engine.execute("search")
         configured = ProviderEngine(lambda operation, payload: (operation, payload))
-        self.assertEqual(configured.health()["status"], "READY")
+        configured_health = configured.health()
+        self.assertEqual(configured_health["status"], "HANDLER_CONFIGURED")
+        self.assertTrue(configured_health["handler_dispatch_configured"])
+        self.assertFalse(configured_health["live_connection_verified"])
         self.assertEqual(configured.execute(" search ", {"q": "google"}), ("search", {"q": "google"}))
 
 
