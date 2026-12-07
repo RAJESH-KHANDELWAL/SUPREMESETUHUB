@@ -34,15 +34,19 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
         self.assertEqual(result["output"], {"message": "hello"})
         self.assertEqual(result["layer"], "ENGINE")
 
-    def test_failed_execution_is_recorded_without_losing_failure_details(self):
+    def test_failed_execution_does_not_persist_sensitive_exception_text(self):
         runtime = GoogleEngineRuntime()
+        secret = "Bearer highly-sensitive-token"
+
         def fail(_payload):
-            raise ValueError("expected failure")
+            raise ValueError(secret)
+
         runtime.register("fail", fail)
         result = runtime.execute("fail")
         self.assertEqual(result["status"], "FAILED")
         self.assertEqual(result["error"]["type"], "ValueError")
-        self.assertEqual(result["error"]["message"], "expected failure")
+        self.assertEqual(result["error"]["message"], "HANDLER_EXECUTION_FAILED")
+        self.assertNotIn(secret, str(result))
 
     def test_execution_is_persisted_and_retrievable(self):
         storage = MemoryStorage()
