@@ -11,6 +11,7 @@ _REQUIRED_TOP_LEVEL = {
     "provider",
     "layer",
     "layer_package_count",
+    "official_directory_match_count",
     "canonical_core_product_count",
     "supplemental_engine_namespace_count",
     "product_ecosystems",
@@ -31,8 +32,15 @@ def _validate_index(data: Any) -> dict[str, Any]:
     missing = sorted(_REQUIRED_TOP_LEVEL - data.keys())
     if missing:
         raise ValueError(f"ENGINE_PRODUCT_INDEX_MISSING_FIELDS:{','.join(missing)}")
+    if not isinstance(data["schema_version"], str) or not data["schema_version"].strip():
+        raise ValueError("ENGINE_PRODUCT_INDEX_SCHEMA_VERSION_REQUIRED")
+    if data["provider"] != "Google":
+        raise ValueError("UNEXPECTED_ENGINE_PRODUCT_INDEX_PROVIDER")
     if data["layer"] != "ENGINE":
         raise ValueError("UNEXPECTED_ECOSYSTEM_LAYER")
+    directory_count = data["official_directory_match_count"]
+    if not isinstance(directory_count, int) or isinstance(directory_count, bool) or directory_count < 0:
+        raise ValueError("ENGINE_OFFICIAL_DIRECTORY_MATCH_COUNT_MUST_BE_NON_NEGATIVE_INTEGER")
     if not isinstance(data["product_ecosystems"], list):
         raise ValueError("ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST")
     if (
@@ -88,8 +96,14 @@ def _validate_index(data: Any) -> dict[str, Any]:
             raise ValueError(f"ENGINE_PRODUCT_PATH_FOLDER_MISMATCH:{product_id}")
         if folder in folders:
             raise ValueError(f"DUPLICATE_ENGINE_PRODUCT_FOLDER:{folder}")
-        if not isinstance(row["technical_mapping_status"], str) or not row["technical_mapping_status"].strip():
-            raise ValueError(f"ENGINE_TECHNICAL_MAPPING_STATUS_REQUIRED:{product_id}")
+        allowed_mapping_statuses = {
+            "NOT_YET_VERIFIED",
+            "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+            "REPOSITORY_CONTRACT_ONLY",
+            "LIVE_INTEGRATION_VERIFIED",
+        }
+        if row["technical_mapping_status"] not in allowed_mapping_statuses:
+            raise ValueError(f"INVALID_ENGINE_TECHNICAL_MAPPING_STATUS:{product_id}")
         if not isinstance(row["live_connection_verified"], bool):
             raise ValueError(f"ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:{product_id}")
         inventory_class = row.get("inventory_class")
