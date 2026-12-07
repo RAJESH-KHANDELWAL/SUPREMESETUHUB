@@ -41,6 +41,8 @@ class GoogleEngineEcosystemManager:
         gmail_service: Any | None = None,
         drive_service: Any | None = None,
         drive_access_token_provider: Any | None = None,
+        calendar_service: Any | None = None,
+        calendar_access_token_provider: Any | None = None,
     ) -> dict[str, Any]:
         """Explicitly connect injected API services to product ENGINE handlers.
 
@@ -53,6 +55,8 @@ class GoogleEngineEcosystemManager:
             gmail_service=gmail_service,
             drive_service=drive_service,
             drive_access_token_provider=drive_access_token_provider,
+            calendar_service=calendar_service,
+            calendar_access_token_provider=calendar_access_token_provider,
         )
 
     def prepare_official_catalog(
