@@ -1,6 +1,8 @@
-"""Offline checks for the Google Engine provider manager and package inventory."""
+""""Offline checks for the Google Engine provider manager and package inventory."""
+from copy import deepcopy
 from pathlib import Path
 
+from . import manager as manager_module
 from .catalog import CHILD_ECOSYSTEMS
 from .manager import GoogleEngineEcosystemManager
 from .structure_audit import audit_structure
@@ -24,8 +26,24 @@ def test_engine_manager_discovers_all_google_product_packages():
     assert status["technical_mapping_pending_count"] == (
         status["product_index_count"] - status["technical_mapping_verified_count"]
     )
+    assert status["repository_contract_only_count"] == 0
+    assert status["technical_mapping_counts_reconcile"] is True
     assert status["live_connection_verified_count"] == 0
     assert status["remote_workloads_executed"] == 0
+
+
+def test_repository_contract_only_mapping_is_counted_separately(monkeypatch):
+    index = deepcopy(manager_module.load_index())
+    index["product_ecosystems"][0]["technical_mapping_status"] = "REPOSITORY_CONTRACT_ONLY"
+    index["product_ecosystems"][0]["live_connection_verified"] = False
+    monkeypatch.setattr(manager_module, "load_index", lambda: index)
+
+    status = GoogleEngineEcosystemManager().status()
+    assert status["technical_mapping_verified_count"] == 0
+    assert status["technical_mapping_pending_count"] == 146
+    assert status["repository_contract_only_count"] == 1
+    assert status["technical_mapping_status_counts"]["REPOSITORY_CONTRACT_ONLY"] == 1
+    assert status["technical_mapping_counts_reconcile"] is True
 
 
 def test_every_discovered_product_package_has_required_scaffold_files():

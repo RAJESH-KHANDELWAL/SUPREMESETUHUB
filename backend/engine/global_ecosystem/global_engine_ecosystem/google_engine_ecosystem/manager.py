@@ -1,4 +1,4 @@
-"""Provider-level manager for Google's ENGINE ecosystem.
+""""Provider-level manager for Google's ENGINE ecosystem.
 
 Indexes repository product namespaces and exposes the source-attributed product
 index. It does not claim live Google connectivity or execute remote workloads.
@@ -49,17 +49,21 @@ class GoogleEngineEcosystemManager:
     def status(self) -> dict[str, Any]:
         index = load_index()
         products = index["product_ecosystems"]
-        verified_count = sum(
-            row["technical_mapping_status"] in {
+        mapping_status_counts = {
+            status: sum(row["technical_mapping_status"] == status for row in products)
+            for status in (
+                "NOT_YET_VERIFIED",
                 "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+                "REPOSITORY_CONTRACT_ONLY",
                 "LIVE_INTEGRATION_VERIFIED",
-            }
-            for row in products
+            )
+        }
+        verified_count = (
+            mapping_status_counts["OFFICIAL_TECHNICAL_EVIDENCE_FOUND"]
+            + mapping_status_counts["LIVE_INTEGRATION_VERIFIED"]
         )
-        pending_count = sum(
-            row["technical_mapping_status"] == "NOT_YET_VERIFIED"
-            for row in products
-        )
+        pending_count = mapping_status_counts["NOT_YET_VERIFIED"]
+        repository_contract_only_count = mapping_status_counts["REPOSITORY_CONTRACT_ONLY"]
         live_count = sum(row["live_connection_verified"] for row in products)
         return {
             "provider": self.PROVIDER,
@@ -74,8 +78,14 @@ class GoogleEngineEcosystemManager:
             "canonical_core_product_count": index.get("canonical_core_product_count", 0),
             "supplemental_engine_namespace_count": index.get("supplemental_engine_namespace_count", 0),
             "official_directory_match_count": index["official_directory_match_count"],
+            "technical_mapping_status_counts": mapping_status_counts,
             "technical_mapping_verified_count": verified_count,
             "technical_mapping_pending_count": pending_count,
+            "repository_contract_only_count": repository_contract_only_count,
+            "technical_mapping_counts_reconcile": (
+                verified_count + pending_count + repository_contract_only_count
+                == index["layer_package_count"]
+            ),
             "live_connection_verified_count": live_count,
             "registered_runtime_item_count": self.registry.count(),
             "live_connection_verified": live_count > 0,
