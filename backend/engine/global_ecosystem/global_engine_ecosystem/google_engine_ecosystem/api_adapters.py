@@ -6,6 +6,7 @@ module never creates OAuth credentials, stores tokens, or claims live access.
 from __future__ import annotations
 
 from typing import Any, Callable
+from urllib.parse import unquote, urlsplit
 
 from .google_drive_engine_ecosystem.engine import ProviderEngine as GoogleDriveEngine
 from .google_gmail_engine_ecosystem.engine import ProviderEngine as GoogleGmailEngine
@@ -65,11 +66,19 @@ def build_drive_engine(
         if method not in {"GET", "POST", "PUT", "PATCH", "DELETE"}:
             raise ValueError("DRIVE_REQUEST_METHOD_NOT_SUPPORTED")
         path = path.strip()
-        relative_path = path.lstrip("/")
+        parsed_path = urlsplit(path)
+        decoded_path = unquote(parsed_path.path)
+        relative_path = decoded_path.lstrip("/")
         if (
-            relative_path.startswith(("http:", "https:"))
+            parsed_path.scheme
+            or parsed_path.netloc
+            or parsed_path.query
+            or parsed_path.fragment
+            or decoded_path.startswith("//")
+            or decoded_path.startswith("\\\\")
             or any(part == ".." for part in relative_path.split("/"))
-            or "\\" in relative_path
+            or "\\\\" in decoded_path
+            or any(ord(character) < 32 for character in path)
         ):
             raise ValueError("DRIVE_REQUEST_PATH_MUST_BE_RELATIVE")
         query = payload.get("query")
