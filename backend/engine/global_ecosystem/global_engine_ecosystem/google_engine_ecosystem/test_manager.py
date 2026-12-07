@@ -56,8 +56,8 @@ def test_repository_contract_only_mapping_is_counted_separately(monkeypatch):
     monkeypatch.setattr(manager_module, "load_index", lambda: index)
 
     status = GoogleEngineEcosystemManager().status()
-    # Preserve the two remaining official-evidence packages while moving one
-    # pending package into the repository-contract-only category.
+    # Move Gmail from official-evidence mapping to repository-contract-only;
+    # Drive and Calendar remain the two official-evidence mappings in this test.
     assert status["technical_mapping_verified_count"] == 2
     assert status["technical_mapping_pending_count"] == 144
     assert status["repository_contract_only_count"] == 1
