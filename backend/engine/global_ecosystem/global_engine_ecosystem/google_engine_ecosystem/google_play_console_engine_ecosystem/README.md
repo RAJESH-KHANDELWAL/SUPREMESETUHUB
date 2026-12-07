@@ -1,10 +1,9 @@
-# Google Play Console — ENGINE namespace
+# Google Play Developer API — ENGINE ecosystem
 
-- Canonical product ID: `google_play_console`
-- CORE package: `google_play_console_core_ecosystem`
-- API package: `google_play_console_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/android-publisher/api-ref/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents applications, edits, APKs, bundles, subscriptions, purchases, orders, reviews and developer users.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
