@@ -45,6 +45,7 @@ def test_product_index_rejects_path_traversal_in_folder_names():
         "provider": "Google",
         "layer": "ENGINE",
         "layer_package_count": 1,
+        "official_directory_match_count": 0,
         "canonical_core_product_count": 1,
         "supplemental_engine_namespace_count": 0,
         "product_ecosystems": [{
