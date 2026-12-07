@@ -104,12 +104,87 @@ def build_drive_engine(
     return GoogleDriveEngine(dispatch)
 
 
+
+
+def build_calendar_engine(
+    api_service: Any,
+    access_token_provider: Callable[[], str],
+):
+    """Bind a deliberately small, documented Calendar REST surface to ENGINE."""
+    from .google_calendar_engine_ecosystem.engine import ProviderEngine
+
+    request = getattr(api_service, "request", None)
+    if not callable(request):
+        raise TypeError("CALENDAR_API_SERVICE_MUST_EXPOSE_REQUEST")
+    if not callable(access_token_provider):
+        raise TypeError("CALENDAR_ACCESS_TOKEN_PROVIDER_MUST_BE_CALLABLE")
+
+    from urllib.parse import quote
+
+    def required_id(payload: dict[str, Any], field: str) -> str:
+        value = payload.get(field)
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError("CALENDAR_" + field.upper() + "_REQUIRED")
+        return quote(value.strip(), safe="")
+
+    def dispatch(operation: str, payload: dict[str, Any]) -> Any:
+        if not isinstance(payload, dict):
+            raise TypeError("CALENDAR_PAYLOAD_MUST_BE_A_DICTIONARY")
+        allowed_operations = {
+            "list_events", "get_event", "create_event", "update_event",
+            "patch_event", "delete_event", "list_calendars", "get_calendar",
+            "freebusy",
+        }
+        if operation not in allowed_operations:
+            raise ValueError("CALENDAR_ENGINE_OPERATION_NOT_SUPPORTED")
+
+        query = payload.get("query")
+        body = payload.get("body")
+        if query is not None and not isinstance(query, dict):
+            raise TypeError("CALENDAR_REQUEST_QUERY_MUST_BE_A_DICTIONARY")
+        if body is not None and not isinstance(body, (dict, list)):
+            raise TypeError("CALENDAR_REQUEST_BODY_MUST_BE_A_DICTIONARY_OR_LIST")
+
+        calendar_id = required_id(payload, "calendar_id") if operation not in {
+            "list_calendars", "freebusy"
+        } else None
+        event_id = required_id(payload, "event_id") if operation in {
+            "get_event", "update_event", "patch_event", "delete_event"
+        } else None
+
+        routes = {
+            "list_calendars": ("GET", "/users/me/calendarList", False),
+            "get_calendar": ("GET", f"/calendars/{calendar_id}", False),
+            "list_events": ("GET", f"/calendars/{calendar_id}/events", False),
+            "get_event": ("GET", f"/calendars/{calendar_id}/events/{event_id}", False),
+            "create_event": ("POST", f"/calendars/{calendar_id}/events", True),
+            "update_event": ("PUT", f"/calendars/{calendar_id}/events/{event_id}", True),
+            "patch_event": ("PATCH", f"/calendars/{calendar_id}/events/{event_id}", True),
+            "delete_event": ("DELETE", f"/calendars/{calendar_id}/events/{event_id}", False),
+            "freebusy": ("POST", "/freeBusy", True),
+        }
+        method, path, body_required = routes[operation]
+        if body_required and not isinstance(body, dict):
+            raise ValueError("CALENDAR_REQUEST_BODY_REQUIRED")
+        if operation == "freebusy" and not isinstance(body.get("items"), list):
+            raise ValueError("CALENDAR_FREEBUSY_ITEMS_REQUIRED")
+
+        token = access_token_provider()
+        if not isinstance(token, str) or not token.strip():
+            raise RuntimeError("CALENDAR_ACCESS_TOKEN_PROVIDER_RETURNED_NO_TOKEN")
+        return request(method, path, access_token=token, query=query, body=body)
+
+    return ProviderEngine(dispatch)
+
+
 def register_google_api_adapters(
     registry: Any,
     *,
     gmail_service: Any | None = None,
     drive_service: Any | None = None,
     drive_access_token_provider: Callable[[], str] | None = None,
+    calendar_service: Any | None = None,
+    calendar_access_token_provider: Callable[[], str] | None = None,
 ) -> dict[str, Any]:
     """Register only explicitly supplied API services in an ENGINE registry."""
     register_many = getattr(registry, "register_many", None)
@@ -119,6 +194,10 @@ def register_google_api_adapters(
         raise ValueError("DRIVE_ACCESS_TOKEN_PROVIDER_REQUIRED")
     if drive_service is None and drive_access_token_provider is not None:
         raise ValueError("DRIVE_API_SERVICE_REQUIRED_WITH_TOKEN_PROVIDER")
+    if calendar_service is not None and calendar_access_token_provider is None:
+        raise ValueError("CALENDAR_ACCESS_TOKEN_PROVIDER_REQUIRED")
+    if calendar_service is None and calendar_access_token_provider is not None:
+        raise ValueError("CALENDAR_API_SERVICE_REQUIRED_WITH_TOKEN_PROVIDER")
 
     # Build and validate every adapter before mutating the registry, so a bad
     # second service cannot leave the first product half-registered.
@@ -129,6 +208,10 @@ def register_google_api_adapters(
         engines["google.drive"] = build_drive_engine(
             drive_service, drive_access_token_provider
         )
+    if calendar_service is not None:
+        engines["google.calendar"] = build_calendar_engine(
+            calendar_service, calendar_access_token_provider
+        )
 
     # The registry performs conflict detection and insertion under one lock.
     # This prevents a Gmail+Drive batch from leaving only one product installed.
@@ -138,5 +221,6 @@ def register_google_api_adapters(
 __all__ = [
     "build_gmail_engine",
     "build_drive_engine",
+    "build_calendar_engine",
     "register_google_api_adapters",
 ]
