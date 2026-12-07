@@ -93,6 +93,32 @@ try {
     assertGoogleEngineTest($exception->getMessage() === 'ENGINE_SUPPLEMENTAL_NAMESPACE_COUNT_MISMATCH', 'supplemental count error contract mismatch');
 }
 
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$invalidIndex['product_ecosystems'][1]['product_id'] = $invalidIndex['product_ecosystems'][0]['product_id'];
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'duplicate product IDs must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assertGoogleEngineTest(str_starts_with($exception->getMessage(), 'DUPLICATE_ENGINE_PRODUCT_ID:'), 'duplicate product ID error contract mismatch');
+}
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$invalidIndex['product_ecosystems'][1]['folder'] = $invalidIndex['product_ecosystems'][0]['folder'];
+$invalidIndex['product_ecosystems'][1]['path'] = $invalidIndex['product_ecosystems'][0]['path'];
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'duplicate product folders must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assertGoogleEngineTest(str_starts_with($exception->getMessage(), 'DUPLICATE_ENGINE_PRODUCT_FOLDER:'), 'duplicate product folder error contract mismatch');
+}
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$invalidIndex['product_ecosystems'][0]['path'] .= '/unexpected';
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'product path/folder mismatch must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assertGoogleEngineTest(str_starts_with($exception->getMessage(), 'ENGINE_PRODUCT_PATH_FOLDER_MISMATCH:'), 'product path mismatch error contract mismatch');
+}
+
 $products = GoogleEngineEcosystemManager::listProducts();
 assertGoogleEngineTest(count($products) === 147, 'PHP product listing must return all indexed products');
 $pending = GoogleEngineEcosystemManager::listProducts('NOT_YET_VERIFIED');
