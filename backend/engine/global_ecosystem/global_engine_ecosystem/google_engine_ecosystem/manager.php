@@ -40,9 +40,8 @@ final class GoogleEngineEcosystemManager
                 throw new UnexpectedValueException('INVALID_ENGINE_PRODUCT_INDEX_COUNT:' . $field);
             }
         }
-        if ($data['official_directory_match_count'] > $data['layer_package_count']) {
-            throw new UnexpectedValueException('ENGINE_OFFICIAL_DIRECTORY_MATCH_COUNT_EXCEEDS_PACKAGE_COUNT');
-        }
+        // Validate the collection shape before semantic count constraints so malformed
+        // associative maps receive the stable list-contract error first.
         $products = $data['product_ecosystems'];
         if (!is_array($products)) {
             throw new UnexpectedValueException('ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST');
@@ -50,6 +49,9 @@ final class GoogleEngineEcosystemManager
         $expectedProductKeys = $products === [] ? [] : range(0, count($products) - 1);
         if (array_keys($products) !== $expectedProductKeys) {
             throw new UnexpectedValueException('ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST');
+        }
+        if ($data['official_directory_match_count'] > $data['layer_package_count']) {
+            throw new UnexpectedValueException('ENGINE_OFFICIAL_DIRECTORY_MATCH_COUNT_EXCEEDS_PACKAGE_COUNT');
         }
         if (count($products) !== $data['layer_package_count']) {
             throw new UnexpectedValueException('ENGINE_PRODUCT_INDEX_COUNT_MISMATCH');
