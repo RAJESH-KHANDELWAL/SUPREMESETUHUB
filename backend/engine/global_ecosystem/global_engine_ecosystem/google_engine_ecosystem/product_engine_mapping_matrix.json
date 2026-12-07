@@ -1712,20 +1712,46 @@
     {
       "package": "google_dataflow_engine_ecosystem",
       "product_slug": "google_dataflow",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_DATAFLOW_JOBS",
+        "LIST_AND_INSPECT_JOB_STATE_AND_METRICS",
+        "UPDATE_AND_SNAPSHOT_STREAMING_JOBS",
+        "LAUNCH_CLASSIC_AND_FLEX_TEMPLATES",
+        "READ_JOB_MESSAGES_AND_STAGE_EXECUTION_DETAILS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Dataflow API official REST API reference",
+          "url": "https://docs.cloud.google.com/dataflow/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Dataflow REST reference documents project jobs, job messages, regional jobs, stages, classic templates and Flex Templates, including create/get/list/update/snapshot/launch operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_dataproc_engine_ecosystem",
       "product_slug": "google_dataproc",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_INTERACTIVE_SESSIONS",
+        "MANAGE_SESSION_TEMPLATES",
+        "MANAGE_WORKFLOW_TEMPLATES",
+        "INSTANTIATE_AND_TERMINATE_SPARK_WORKFLOWS",
+        "MANAGE_TEMPLATE_IAM_POLICIES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Dataproc API official REST API reference",
+          "url": "https://docs.cloud.google.com/managed-spark/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Managed Spark/Dataproc REST reference documents session templates, interactive sessions, workflow templates, instantiate/terminate operations and IAM policy methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_composer_engine_ecosystem",
