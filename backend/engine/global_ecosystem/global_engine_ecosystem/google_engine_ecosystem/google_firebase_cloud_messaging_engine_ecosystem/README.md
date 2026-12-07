@@ -1,10 +1,9 @@
-# Firebase Cloud Messaging — ENGINE namespace
+# Firebase Cloud Messaging API — ENGINE ecosystem
 
-- Canonical product ID: `firebase_cloud_messaging`
-- CORE package: `google_firebase_cloud_messaging_core_ecosystem`
-- API package: `google_firebase_cloud_messaging_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://firebase.google.com/docs/reference/fcm/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents projects.messages.send for sending messages to registration tokens, topics or conditions.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
