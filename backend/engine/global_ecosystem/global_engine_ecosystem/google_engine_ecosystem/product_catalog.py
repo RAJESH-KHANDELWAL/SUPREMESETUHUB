@@ -76,7 +76,6 @@ def _validate_index(data: Any) -> dict[str, Any]:
             folder.startswith("google_")
             and folder.endswith("_engine_ecosystem")
             and "\\" not in folder
-            and "\\\\" not in folder
         ):
             raise ValueError(f"INVALID_ENGINE_PRODUCT_FOLDER:{position}")
         expected_path = (
