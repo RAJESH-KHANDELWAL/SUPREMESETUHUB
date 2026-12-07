@@ -61,9 +61,11 @@ def build_drive_engine(
         path = payload.get("path")
         if not isinstance(method, str) or not isinstance(path, str) or not path.strip():
             raise ValueError("DRIVE_REQUEST_METHOD_AND_PATH_REQUIRED")
-        if method.strip().upper() not in {"GET", "POST", "PUT", "PATCH", "DELETE"}:
+        method = method.strip().upper()
+        if method not in {"GET", "POST", "PUT", "PATCH", "DELETE"}:
             raise ValueError("DRIVE_REQUEST_METHOD_NOT_SUPPORTED")
-        relative_path = path.strip().lstrip("/")
+        path = path.strip()
+        relative_path = path.lstrip("/")
         if (
             relative_path.startswith(("http:", "https:"))
             or any(part == ".." for part in relative_path.split("/"))
