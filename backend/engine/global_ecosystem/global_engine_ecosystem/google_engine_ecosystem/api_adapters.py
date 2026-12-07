@@ -79,21 +79,24 @@ def register_google_api_adapters(
     register = getattr(registry, "register", None)
     if not callable(register):
         raise TypeError("ENGINE_REGISTRY_MUST_EXPOSE_REGISTER")
+    if drive_service is not None and drive_access_token_provider is None:
+        raise ValueError("DRIVE_ACCESS_TOKEN_PROVIDER_REQUIRED")
+    if drive_service is None and drive_access_token_provider is not None:
+        raise ValueError("DRIVE_API_SERVICE_REQUIRED_WITH_TOKEN_PROVIDER")
+
+    # Build and validate every adapter before mutating the registry, so a bad
+    # second service cannot leave the first product half-registered.
+    engines: dict[str, Any] = {}
+    if gmail_service is not None:
+        engines["google.gmail"] = build_gmail_engine(gmail_service)
+    if drive_service is not None:
+        engines["google.drive"] = build_drive_engine(
+            drive_service, drive_access_token_provider
+        )
 
     registered: dict[str, Any] = {}
-    if gmail_service is not None:
-        registered["google.gmail"] = register(
-            "google.gmail", build_gmail_engine(gmail_service)
-        )
-    if drive_service is not None:
-        if drive_access_token_provider is None:
-            raise ValueError("DRIVE_ACCESS_TOKEN_PROVIDER_REQUIRED")
-        registered["google.drive"] = register(
-            "google.drive",
-            build_drive_engine(drive_service, drive_access_token_provider),
-        )
-    elif drive_access_token_provider is not None:
-        raise ValueError("DRIVE_API_SERVICE_REQUIRED_WITH_TOKEN_PROVIDER")
+    for key, engine in engines.items():
+        registered[key] = register(key, engine)
     return registered
 
 
