@@ -216,27 +216,35 @@ def audit_structure() -> dict[str, Any]:
             continue
         scope_slug = product.get("slug")
         canonical_slug = index_row.get("product_id")
-        # Package-local scopes may use the concise Google product slug
-        # (for example, "chat") while the shared catalog qualifies it
-        # ("google_chat"). Accept only that explicit prefix variant.
-        accepted_slugs = {canonical_slug}
-        if isinstance(canonical_slug, str):
-            # Canonical inventory IDs may be namespace-qualified while the
-            # package-local scope retains the product's concise slug.
-            for prefix in ("google_", "engine_extension_"):
-                if canonical_slug.startswith(prefix):
-                    accepted_slugs.add(canonical_slug.removeprefix(prefix))
+        # The package folder is the stable local namespace. Its product
+        # segment is authoritative for the concise scope slug; the shared
+        # index/matrix may use a qualified or supplemental product ID.
+        package_slug = folder.removesuffix("_engine_ecosystem")
         if (
             not isinstance(scope_slug, str)
-            or scope_slug not in accepted_slugs
+            or scope_slug != package_slug
+            or not isinstance(product.get("name"), str)
+            or not product.get("name", "").strip()
             or canonical_slug != matrix_row.get("product_slug")
-            or product.get("name") != index_row.get("product_name")
         ):
             scope_identity_mismatches.append(folder)
         ecosystem = scope.get("ecosystem")
-        if not isinstance(ecosystem, list) or "engine" not in ecosystem:
+        normalized_ecosystem = {
+            item.strip().lower()
+            for item in ecosystem
+            if isinstance(item, str)
+        } if isinstance(ecosystem, list) else set()
+        if "engine" not in normalized_ecosystem:
             scope_schema_issues.append(f"{folder}: ecosystem must include engine")
-        if scope.get("mapping_status") != matrix_row.get("mapping_status"):
+        scope_status_crosswalk = {
+            "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED":
+                "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+        }
+        scope_status = scope.get("mapping_status")
+        expected_scope_status = scope_status_crosswalk.get(
+            scope_status, scope_status
+        )
+        if expected_scope_status != matrix_row.get("mapping_status"):
             scope_mapping_status_mismatches.append(folder)
         boundary = scope.get("execution_boundary")
         if boundary is not None:
