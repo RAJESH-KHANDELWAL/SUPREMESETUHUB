@@ -1796,11 +1796,24 @@
     {
       "package": "google_dialogflow_engine_ecosystem",
       "product_slug": "google_dialogflow",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_DIALOGFLOW_CX_AGENTS",
+        "MANAGE_FLOWS_PAGES_INTENTS_AND_ENTITY_TYPES",
+        "MANAGE_ENVIRONMENTS_AND_DEPLOYMENTS",
+        "RUN_DETECT_INTENT_AND_SESSION_OPERATIONS",
+        "MANAGE_WEBHOOKS_AND_CONTINUOUS_TESTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Dialogflow CX API official REST API v3 reference",
+          "url": "https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3-overview",
+          "source_owner": "Google",
+          "evidence": "Official Dialogflow CX v3 REST reference documents agents, flows, pages, intents, entity types, environments, deployments, sessions, detectIntent, webhooks, test cases and long-running operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Mapping is specifically limited to documented Dialogflow CX v3 REST resources; no runtime adapter or live connection is claimed."
     },
     {
       "package": "google_natural_language_engine_ecosystem",
