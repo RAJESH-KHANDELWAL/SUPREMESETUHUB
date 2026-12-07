@@ -487,7 +487,7 @@
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
       "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
-      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "technical_mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
       "live_connection_verified": false
     },
     {
@@ -652,7 +652,7 @@
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
       "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
-      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "technical_mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
       "live_connection_verified": false
     },
     {
@@ -1327,7 +1327,7 @@
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
       "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
-      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "technical_mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
       "live_connection_verified": false
     },
     {
@@ -1372,7 +1372,7 @@
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
       "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
-      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "technical_mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
       "live_connection_verified": false
     },
     {
@@ -1402,7 +1402,7 @@
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
       "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
-      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "technical_mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
       "live_connection_verified": false
     },
     {
@@ -1642,7 +1642,7 @@
       "canonical_source": "GOOGLE_CORE_PRODUCT_INDEX_AND_GOOGLE_API_PRODUCT_CATALOG",
       "official_directory_status": "NOT_VERIFIED_IN_GOOGLE_ABOUT_PRODUCTS",
       "classification_status": "REPOSITORY_DEFINED_NOT_GOOGLE_TAXONOMY",
-      "technical_mapping_status": "NOT_YET_VERIFIED",
+      "technical_mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
       "live_connection_verified": false
     },
     {
