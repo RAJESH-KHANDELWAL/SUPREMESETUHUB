@@ -310,3 +310,15 @@ def test_drive_adapter_rejects_invalid_request_before_token_acquisition():
         else:
             raise AssertionError("Invalid Drive request must be rejected")
     assert token_calls == []
+
+
+def test_manager_status_reports_runtime_registry_observability():
+    manager = GoogleEngineEcosystemManager()
+    status = manager.status()
+    assert status["runtime_registry_available"] is True
+    assert status["registered_runtime_item_count"] == manager.registry.count()
+
+    # The PHP manager is a read-only metadata facade, not a runtime registry.
+    php_manager = Path(__file__).resolve().with_name("manager.php").read_text(encoding="utf-8")
+    assert "'registered_runtime_item_count' => null" in php_manager
+    assert "'runtime_registry_available' => false" in php_manager
