@@ -1,10 +1,9 @@
-# Cloud Functions — ENGINE namespace
+# Google Cloud Functions API — ENGINE ecosystem
 
-- Canonical product ID: `cloud_functions`
-- CORE package: `google_cloud_functions_core_ecosystem`
-- API package: `google_cloud_functions_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://cloud.google.com/functions/docs/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents function lifecycle, source upload/download URLs, IAM policy, operations and runtime resources.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
