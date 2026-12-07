@@ -23,11 +23,18 @@ def build_gmail_engine(api_service: Any) -> GoogleGmailEngine:
         allowed = {"to", "subject", "body", "cc"}
         if set(payload) - allowed:
             raise ValueError("GMAIL_SEND_PAYLOAD_CONTAINS_UNSUPPORTED_FIELDS")
+        for field in ("to", "subject", "body"):
+            value = payload.get(field)
+            if not isinstance(value, str) or not value.strip():
+                raise ValueError("GMAIL_SEND_" + field.upper() + "_REQUIRED")
+        cc = payload.get("cc")
+        if cc is not None and not isinstance(cc, str):
+            raise TypeError("GMAIL_SEND_CC_MUST_BE_STRING")
         return send_email(
             to=payload.get("to"),
             subject=payload.get("subject"),
             body=payload.get("body"),
-            cc=payload.get("cc"),
+            cc=cc,
         )
 
     return GoogleGmailEngine(dispatch)
@@ -52,8 +59,23 @@ def build_drive_engine(
             raise ValueError("DRIVE_REQUEST_PAYLOAD_CONTAINS_UNSUPPORTED_FIELDS")
         method = payload.get("method")
         path = payload.get("path")
-        if not isinstance(method, str) or not isinstance(path, str):
+        if not isinstance(method, str) or not isinstance(path, str) or not path.strip():
             raise ValueError("DRIVE_REQUEST_METHOD_AND_PATH_REQUIRED")
+        if method.strip().upper() not in {"GET", "POST", "PUT", "PATCH", "DELETE"}:
+            raise ValueError("DRIVE_REQUEST_METHOD_NOT_SUPPORTED")
+        relative_path = path.strip().lstrip("/")
+        if (
+            relative_path.startswith(("http:", "https:"))
+            or any(part == ".." for part in relative_path.split("/"))
+            or "\\" in relative_path
+        ):
+            raise ValueError("DRIVE_REQUEST_PATH_MUST_BE_RELATIVE")
+        query = payload.get("query")
+        body = payload.get("body")
+        if query is not None and not isinstance(query, dict):
+            raise TypeError("DRIVE_REQUEST_QUERY_MUST_BE_A_DICTIONARY")
+        if body is not None and not isinstance(body, (dict, list)):
+            raise TypeError("DRIVE_REQUEST_BODY_MUST_BE_A_DICTIONARY_OR_LIST")
         token = access_token_provider()
         if not isinstance(token, str) or not token.strip():
             raise RuntimeError("DRIVE_ACCESS_TOKEN_PROVIDER_RETURNED_NO_TOKEN")
@@ -61,8 +83,8 @@ def build_drive_engine(
             method,
             path,
             access_token=token,
-            query=payload.get("query"),
-            body=payload.get("body"),
+            query=query,
+            body=body,
         )
 
     return GoogleDriveEngine(dispatch)
