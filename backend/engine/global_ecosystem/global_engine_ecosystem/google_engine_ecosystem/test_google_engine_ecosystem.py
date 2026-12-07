@@ -92,6 +92,10 @@ def test_product_index_rejects_path_traversal_in_folder_names():
     with pytest.raises(ValueError, match="UNEXPECTED_ENGINE_PRODUCT_INDEX_PROVIDER"):
         _validate_index(invalid_provider)
 
+    invalid_directory_count = dict(valid_data, official_directory_match_count=1)
+    with pytest.raises(ValueError, match="ENGINE_OFFICIAL_DIRECTORY_MATCH_COUNT_EXCEEDS_PACKAGE_COUNT"):
+        _validate_index(invalid_directory_count)
+
     invalid_status = dict(valid_data)
     invalid_status["layer_package_count"] = 1
     invalid_status["canonical_core_product_count"] = 1
@@ -108,6 +112,23 @@ def test_product_index_rejects_path_traversal_in_folder_names():
     }]
     with pytest.raises(ValueError, match="INVALID_ENGINE_TECHNICAL_MAPPING_STATUS"):
         _validate_index(invalid_status)
+
+    malformed_status = dict(valid_data)
+    malformed_status["layer_package_count"] = 1
+    malformed_status["canonical_core_product_count"] = 1
+    malformed_status["product_ecosystems"] = [{
+        "product_id": "gmail",
+        "product_name": "Gmail",
+        "folder": "google_gmail_engine_ecosystem",
+        "path": (
+            "backend/engine/global_ecosystem/global_engine_ecosystem/"
+            "google_engine_ecosystem/google_gmail_engine_ecosystem"
+        ),
+        "technical_mapping_status": [],
+        "live_connection_verified": False,
+    }]
+    with pytest.raises(ValueError, match="INVALID_ENGINE_TECHNICAL_MAPPING_STATUS"):
+        _validate_index(malformed_status)
 
     false_live_claim = dict(valid_data)
     false_live_claim["layer_package_count"] = 1
