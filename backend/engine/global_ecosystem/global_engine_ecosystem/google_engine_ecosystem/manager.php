@@ -13,14 +13,67 @@ final class GoogleEngineEcosystemManager
         'LIVE_INTEGRATION_VERIFIED',
     ];
 
+    public static function validateProductIndex(array $data): array
+    {
+        foreach ([
+            'schema_version',
+            'provider',
+            'layer',
+            'layer_package_count',
+            'official_directory_match_count',
+            'canonical_core_product_count',
+            'supplemental_engine_namespace_count',
+            'product_ecosystems',
+        ] as $field) {
+            if (!array_key_exists($field, $data)) {
+                throw new UnexpectedValueException('ENGINE_PRODUCT_INDEX_MISSING_FIELD:' . $field);
+            }
+        }
+        if (!is_string($data['schema_version']) || trim($data['schema_version']) === '') {
+            throw new UnexpectedValueException('ENGINE_PRODUCT_INDEX_SCHEMA_VERSION_REQUIRED');
+        }
+        if ($data['provider'] !== self::PROVIDER || $data['layer'] !== 'ENGINE') {
+            throw new UnexpectedValueException('INVALID_GOOGLE_ENGINE_PRODUCT_INDEX_IDENTITY');
+        }
+        foreach (['layer_package_count', 'official_directory_match_count', 'canonical_core_product_count', 'supplemental_engine_namespace_count'] as $field) {
+            if (!is_int($data[$field]) || $data[$field] < 0) {
+                throw new UnexpectedValueException('INVALID_ENGINE_PRODUCT_INDEX_COUNT:' . $field);
+            }
+        }
+        if ($data['official_directory_match_count'] > $data['layer_package_count']) {
+            throw new UnexpectedValueException('ENGINE_OFFICIAL_DIRECTORY_MATCH_COUNT_EXCEEDS_PACKAGE_COUNT');
+        }
+        $products = $data['product_ecosystems'];
+        if (!is_array($products) || count($products) !== $data['layer_package_count']) {
+            throw new UnexpectedValueException('ENGINE_PRODUCT_INDEX_COUNT_MISMATCH');
+        }
+        foreach ($products as $position => $row) {
+            if (!is_array($row)) {
+                throw new UnexpectedValueException('ENGINE_PRODUCT_ROW_MUST_BE_AN_OBJECT:' . $position);
+            }
+            $status = $row['technical_mapping_status'] ?? null;
+            if (!is_string($status) || !in_array($status, self::MAPPING_STATUSES, true)) {
+                throw new UnexpectedValueException('INVALID_ENGINE_TECHNICAL_MAPPING_STATUS:' . $position);
+            }
+            $live = $row['live_connection_verified'] ?? null;
+            if (!is_bool($live)) {
+                throw new UnexpectedValueException('ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:' . $position);
+            }
+            if (($status === 'LIVE_INTEGRATION_VERIFIED') !== $live) {
+                throw new UnexpectedValueException('ENGINE_LIVE_CONNECTION_STATUS_MISMATCH:' . $position);
+            }
+        }
+        return $data;
+    }
+
     private static function loadProductIndex(): array
     {
         $path = __DIR__ . DIRECTORY_SEPARATOR . 'product_ecosystem_index.json';
         $data = json_decode((string) file_get_contents($path), true, 512, JSON_THROW_ON_ERROR);
-        if (!is_array($data) || !isset($data['product_ecosystems']) || !is_array($data['product_ecosystems'])) {
+        if (!is_array($data)) {
             throw new UnexpectedValueException('INVALID_GOOGLE_ENGINE_PRODUCT_INDEX');
         }
-        return $data;
+        return self::validateProductIndex($data);
     }
 
     public static function listChildEcosystems(): array
