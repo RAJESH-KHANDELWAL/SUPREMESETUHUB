@@ -489,11 +489,22 @@
     {
       "package": "google_ads_engine_ecosystem",
       "product_slug": "google_ads",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "QUERY_GOOGLE_ADS_RESOURCES_OVER_REST",
+        "MUTATE_ADS_RESOURCES_OVER_REST",
+        "USE_RESOURCE_ORIENTED_API_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Ads official REST API reference",
+          "url": "https://developers.google.com/google-ads/api/rest/overview",
+          "source_owner": "Google",
+          "evidence": "Official Google Ads API documentation confirms REST and gRPC interfaces with resource-oriented operations; exact resource coverage and versioning must be scoped separately."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_ad_manager_engine_ecosystem",
@@ -1237,38 +1248,89 @@
     {
       "package": "google_secret_manager_engine_ecosystem",
       "product_slug": "google_secret_manager",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_SECRETS",
+        "ADD_AND_ACCESS_SECRET_VERSIONS",
+        "ENABLE_DISABLE_AND_DESTROY_SECRET_VERSIONS",
+        "MANAGE_SECRET_IAM_POLICIES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Secret Manager official REST API reference",
+          "url": "https://cloud.google.com/secret-manager/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Secret Manager API v1 REST reference documents secrets, secret versions, access, lifecycle and IAM policy methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_kms_engine_ecosystem",
       "product_slug": "google_cloud_kms",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_KEY_RINGS_AND_CRYPTO_KEYS",
+        "MANAGE_CRYPTO_KEY_VERSIONS",
+        "PERFORM_CRYPTOGRAPHIC_OPERATIONS",
+        "MANAGE_IMPORT_JOBS_AND_EKM_CONNECTIONS",
+        "READ_AND_UPDATE_KEY_POLICIES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud KMS official REST API reference",
+          "url": "https://cloud.google.com/kms/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud KMS API v1 REST reference documents key rings, crypto keys, key versions, import jobs, EKM connections and cryptographic operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_logging_engine_ecosystem",
       "product_slug": "google_cloud_logging",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "WRITE_LOG_ENTRIES",
+        "LIST_AND_TAIL_LOG_ENTRIES",
+        "MANAGE_LOGS_AND_EXCLUSIONS",
+        "MANAGE_LOG_SCOPES_AND_SINKS",
+        "READ_AND_UPDATE_LOGGING_SETTINGS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Logging official REST API reference",
+          "url": "https://cloud.google.com/logging/docs/reference/v2/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Logging API v2 REST reference documents log entries, logs, exclusions, log scopes, settings and related resource methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_monitoring_engine_ecosystem",
       "product_slug": "google_cloud_monitoring",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "QUERY_TIME_SERIES",
+        "MANAGE_ALERT_POLICIES",
+        "MANAGE_MONITORED_RESOURCE_GROUPS",
+        "MANAGE_METRIC_DESCRIPTORS",
+        "READ_ALERTS_AND_MONITORED_RESOURCE_DESCRIPTORS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Monitoring official REST API reference",
+          "url": "https://cloud.google.com/monitoring/api/ref_v3/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Monitoring API v3 REST reference documents time series, alert policies, alerts, groups, metric descriptors and monitored resource descriptors."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_build_engine_ecosystem",
@@ -1415,11 +1477,21 @@
     {
       "package": "google_video_intelligence_engine_ecosystem",
       "product_slug": "google_video_intelligence",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "ANNOTATE_VIDEOS_ASYNCHRONOUSLY",
+        "TRACK_VIDEO_ANNOTATION_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Video Intelligence official REST API reference",
+          "url": "https://cloud.google.com/video-intelligence/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Video Intelligence API v1 REST reference documents video annotation and long-running operation resources; product documentation describes object, scene, explicit-content and speech transcription analysis."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_recommendations_ai_engine_ecosystem",
