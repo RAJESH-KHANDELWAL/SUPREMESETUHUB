@@ -35,3 +35,37 @@ def test_google_engine_structure_audit_is_complete():
 def test_provider_engine_requires_an_explicit_handler():
     engine = ProviderEngine()
     assert engine.health()["status"] == "NOT_CONFIGURED"
+
+
+def test_product_index_rejects_path_traversal_in_folder_names():
+    from .product_catalog import _validate_index
+
+    data = {
+        "schema_version": "1.0.0",
+        "provider": "Google",
+        "layer": "ENGINE",
+        "layer_package_count": 1,
+        "canonical_core_product_count": 1,
+        "supplemental_engine_namespace_count": 0,
+        "product_ecosystems": [{
+            "product_id": "gmail",
+            "product_name": "Gmail",
+            "folder": "google_gmail_engine_ecosystem",
+            "path": (
+                "backend/engine/global_ecosystem/global_engine_ecosystem/"
+                "google_engine_ecosystem/google_gmail_engine_ecosystem"
+            ),
+            "technical_mapping_status": "NOT_YET_VERIFIED",
+            "live_connection_verified": False,
+        }],
+    }
+    assert _validate_index(data)["layer"] == "ENGINE"
+
+    data["product_ecosystems"][0]["folder"] = "google_../../outside_engine_ecosystem"
+    data["product_ecosystems"][0]["path"] = (
+        "backend/engine/global_ecosystem/global_engine_ecosystem/"
+        "google_engine_ecosystem/google_../../outside_engine_ecosystem"
+    )
+    import pytest
+    with pytest.raises(ValueError, match="INVALID_ENGINE_PRODUCT_FOLDER"):
+        _validate_index(data)

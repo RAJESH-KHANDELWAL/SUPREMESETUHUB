@@ -73,9 +73,11 @@ def _validate_index(data: Any) -> dict[str, Any]:
         if product_id in product_ids:
             raise ValueError(f"DUPLICATE_ENGINE_PRODUCT_ID:{product_id}")
         if not isinstance(folder, str) or not (
-            folder.startswith("google_")
+            folder.isascii()
+            and folder.islower()
+            and folder.startswith("google_")
             and folder.endswith("_engine_ecosystem")
-            and "\\" not in folder
+            and folder.replace("_", "").isalnum()
         ):
             raise ValueError(f"INVALID_ENGINE_PRODUCT_FOLDER:{position}")
         expected_path = (
