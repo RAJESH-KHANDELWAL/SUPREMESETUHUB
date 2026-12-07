@@ -35,7 +35,11 @@ def _validate_index(data: Any) -> dict[str, Any]:
         raise ValueError("UNEXPECTED_ECOSYSTEM_LAYER")
     if not isinstance(data["product_ecosystems"], list):
         raise ValueError("ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST")
-    if not isinstance(data["layer_package_count"], int) or data["layer_package_count"] < 0:
+    if (
+        not isinstance(data["layer_package_count"], int)
+        or isinstance(data["layer_package_count"], bool)
+        or data["layer_package_count"] < 0
+    ):
         raise ValueError("ENGINE_LAYER_PACKAGE_COUNT_MUST_BE_NON_NEGATIVE_INTEGER")
     rows = data["product_ecosystems"]
     if len(rows) != data["layer_package_count"]:
