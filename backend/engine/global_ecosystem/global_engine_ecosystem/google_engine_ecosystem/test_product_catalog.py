@@ -24,6 +24,19 @@ class ProductCatalogTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(folders), len(set(folders)))
 
+    def test_list_products_filters_all_supported_mapping_statuses(self):
+        rows = product_catalog.load_index()["product_ecosystems"]
+        statuses = (
+            "NOT_YET_VERIFIED",
+            "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+            "REPOSITORY_CONTRACT_ONLY",
+            "LIVE_INTEGRATION_VERIFIED",
+        )
+        for status in statuses:
+            with self.subTest(status=status):
+                expected = [row for row in rows if row["technical_mapping_status"] == status]
+                self.assertEqual(product_catalog.list_products(status), expected)
+
     def test_list_products_rejects_invalid_mapping_status(self):
         with self.assertRaisesRegex(ValueError, "INVALID_ENGINE_TECHNICAL_MAPPING_STATUS"):
             product_catalog.list_products("INVALID_STATUS")
