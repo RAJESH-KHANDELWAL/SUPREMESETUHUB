@@ -1787,11 +1787,25 @@
     {
       "package": "google_vertex_ai_search_engine_ecosystem",
       "product_slug": "google_vertex_ai_search",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_DISCOVERY_ENGINE_DATA_STORES_AND_ENGINES",
+        "MANAGE_SERVING_CONFIGURATIONS",
+        "SEARCH_AND_ANSWER_USER_QUERIES",
+        "CREATE_AND_MANAGE_CONVERSATIONS_AND_SESSIONS",
+        "MANAGE_SCHEMAS_AND_USER_EVENTS",
+        "READ_AND_UPDATE_ENGINE_ANALYTICS_CONFIGURATION"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Discovery Engine API REST reference",
+          "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Discovery Engine REST reference documents data stores, engines, serving configurations, search/searchLite, answer, recommend, conversations, sessions, schemas, user events and analytics configuration."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Mapping is limited to documented Discovery Engine resources used by Vertex AI Search/Agent Builder; no ENGINE runtime adapter or live connection is claimed."
     },
     {
       "package": "google_dialogflow_engine_ecosystem",
