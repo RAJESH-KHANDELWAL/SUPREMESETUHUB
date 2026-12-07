@@ -106,6 +106,16 @@ def _validate_index(data: Any) -> dict[str, Any]:
             raise ValueError(f"INVALID_ENGINE_TECHNICAL_MAPPING_STATUS:{product_id}")
         if not isinstance(row["live_connection_verified"], bool):
             raise ValueError(f"ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:{product_id}")
+        if (
+            row["technical_mapping_status"] == "LIVE_INTEGRATION_VERIFIED"
+            and row["live_connection_verified"] is not True
+        ):
+            raise ValueError(f"ENGINE_LIVE_MAPPING_STATUS_REQUIRES_VERIFIED_CONNECTION:{product_id}")
+        if (
+            row["live_connection_verified"] is True
+            and row["technical_mapping_status"] != "LIVE_INTEGRATION_VERIFIED"
+        ):
+            raise ValueError(f"ENGINE_LIVE_CONNECTION_STATUS_MISMATCH:{product_id}")
         inventory_class = row.get("inventory_class")
         if inventory_class == "SUPPLEMENTAL_ENGINE_NAMESPACE":
             supplemental_count += 1
