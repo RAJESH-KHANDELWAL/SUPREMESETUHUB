@@ -1,10 +1,9 @@
-# Dataflow — ENGINE namespace
+# Google Cloud Dataflow API — ENGINE ecosystem
 
-- Canonical product ID: `google_dataflow`
-- CORE package: `google_dataflow_core_ecosystem`
-- API package: `google_dataflow_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://docs.cloud.google.com/dataflow/docs/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents project jobs, job messages, regional jobs, stages, classic templates and Flex Templates, including create/get/list/update/snapshot/launch operations.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
