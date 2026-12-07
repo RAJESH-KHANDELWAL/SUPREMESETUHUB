@@ -121,8 +121,23 @@ try {
 
 $products = GoogleEngineEcosystemManager::listProducts();
 assertGoogleEngineTest(count($products) === 147, 'PHP product listing must return all indexed products');
-$pending = GoogleEngineEcosystemManager::listProducts('NOT_YET_VERIFIED');
-assertGoogleEngineTest(count($pending) === ($status['technical_mapping_pending_count'] ?? -1), 'status-filtered product listing mismatch');
+$mappingStatuses = [
+    'NOT_YET_VERIFIED',
+    'OFFICIAL_TECHNICAL_EVIDENCE_FOUND',
+    'REPOSITORY_CONTRACT_ONLY',
+    'LIVE_INTEGRATION_VERIFIED',
+];
+foreach ($mappingStatuses as $mappingStatus) {
+    $filtered = GoogleEngineEcosystemManager::listProducts($mappingStatus);
+    $expectedCount = $status['technical_mapping_status_counts'][$mappingStatus] ?? -1;
+    assertGoogleEngineTest(count($filtered) === $expectedCount, 'PHP status filter count mismatch: ' . $mappingStatus);
+    foreach ($filtered as $filteredProduct) {
+        assertGoogleEngineTest(
+            ($filteredProduct['technical_mapping_status'] ?? null) === $mappingStatus,
+            'PHP status filter returned a product with the wrong mapping status: ' . $mappingStatus
+        );
+    }
+}
 try {
     GoogleEngineEcosystemManager::listProducts('INVALID_STATUS');
     assertGoogleEngineTest(false, 'invalid product status must be rejected');
