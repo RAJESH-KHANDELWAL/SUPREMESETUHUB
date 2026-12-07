@@ -35,6 +35,26 @@ class GoogleEngineEcosystemManager:
     def list_products(self) -> list[dict[str, Any]]:
         return list_product_records()
 
+    def register_api_adapters(
+        self,
+        *,
+        gmail_service: Any | None = None,
+        drive_service: Any | None = None,
+        drive_access_token_provider: Any | None = None,
+    ) -> dict[str, Any]:
+        """Explicitly connect injected API services to product ENGINE handlers.
+
+        OAuth setup and token acquisition remain owned by the API/host layer.
+        """
+        from .api_adapters import register_google_api_adapters
+
+        return register_google_api_adapters(
+            self.registry,
+            gmail_service=gmail_service,
+            drive_service=drive_service,
+            drive_access_token_provider=drive_access_token_provider,
+        )
+
     def prepare_official_catalog(
         self,
         products: list[dict[str, Any]],
