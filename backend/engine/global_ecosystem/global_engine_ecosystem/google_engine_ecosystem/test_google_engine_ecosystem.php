@@ -41,7 +41,7 @@ try {
     GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
     assertGoogleEngineTest(false, 'non-boolean live flag in index must be rejected');
 } catch (UnexpectedValueException $exception) {
-    assert(str_starts_with($exception->getMessage(), 'ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:');
+    assertGoogleEngineTest(str_starts_with($exception->getMessage(), 'ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:'), 'invalid live flag error contract mismatch');
 }
 $invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
 $invalidIndex['layer_package_count']++;
@@ -49,7 +49,7 @@ try {
     GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
     assertGoogleEngineTest(false, 'index row count mismatch must be rejected');
 } catch (UnexpectedValueException $exception) {
-    assert($exception->getMessage() === 'ENGINE_PRODUCT_INDEX_COUNT_MISMATCH');
+    assertGoogleEngineTest($exception->getMessage() === 'ENGINE_PRODUCT_INDEX_COUNT_MISMATCH', 'index count mismatch error contract mismatch');
 }
 
 $products = GoogleEngineEcosystemManager::listProducts();
