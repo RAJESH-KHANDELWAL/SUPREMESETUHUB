@@ -214,9 +214,20 @@ def audit_structure() -> dict[str, Any]:
         if index_row is None or matrix_row is None:
             scope_identity_mismatches.append(folder)
             continue
+        scope_slug = product.get("slug")
+        canonical_slug = index_row.get("product_id")
+        # Package-local scopes may use the concise Google product slug
+        # (for example, "chat") while the shared catalog qualifies it
+        # ("google_chat"). Accept only that explicit prefix variant.
+        accepted_slugs = {
+            canonical_slug,
+            canonical_slug.removeprefix("google_")
+            if isinstance(canonical_slug, str) else None,
+        }
         if (
-            product.get("slug") != index_row.get("product_id")
-            or product.get("slug") != matrix_row.get("product_slug")
+            not isinstance(scope_slug, str)
+            or scope_slug not in accepted_slugs
+            or canonical_slug != matrix_row.get("product_slug")
             or product.get("name") != index_row.get("product_name")
         ):
             scope_identity_mismatches.append(folder)
