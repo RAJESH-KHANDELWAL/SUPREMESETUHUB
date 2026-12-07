@@ -1,5 +1,7 @@
 # Offline checks for the Google Engine provider manager and package inventory.
 from copy import deepcopy
+from datetime import date
+import json
 from pathlib import Path
 
 from . import manager as manager_module
@@ -16,6 +18,16 @@ REQUIRED = (
     "test.py",
 )
 
+
+
+def test_mapping_matrix_snapshot_date_is_valid_and_matches_declared_inventory():
+    root = Path(__file__).resolve().parent
+    matrix = json.loads(
+        (root / "product_engine_mapping_matrix.json").read_text(encoding="utf-8")
+    )
+    date.fromisoformat(matrix["snapshot_date"])
+    assert matrix["repository_package_count"] == len(matrix["packages"])
+    assert len(matrix["packages"]) == len(CHILD_ECOSYSTEMS)
 
 def test_engine_manager_discovers_all_google_product_packages():
     status = GoogleEngineEcosystemManager().status()
