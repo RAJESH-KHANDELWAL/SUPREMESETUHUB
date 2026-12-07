@@ -219,7 +219,7 @@ def audit_structure() -> dict[str, Any]:
         # The package folder is the stable local namespace. Its product
         # segment is authoritative for the concise scope slug; the shared
         # index/matrix may use a qualified or supplemental product ID.
-        package_slug = folder.removesuffix("_engine_ecosystem")
+        package_slug = folder.removeprefix("google_").removesuffix("_engine_ecosystem")
         if (
             not isinstance(scope_slug, str)
             or scope_slug != package_slug
