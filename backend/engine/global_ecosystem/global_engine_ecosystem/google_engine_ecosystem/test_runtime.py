@@ -209,6 +209,57 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
                 self.assertEqual(persisted["status"], "SUCCEEDED")
                 self.assertNotIn("error", persisted)
 
+    def test_concurrent_storage_failure_does_not_block_other_persistence(self):
+        from threading import Lock
+
+        class FailOneWriteStorage(MemoryStorage):
+            def __init__(self):
+                super().__init__()
+                self._write_lock = Lock()
+                self._failed_once = False
+
+            def put(self, collection, key, value):
+                with self._write_lock:
+                    if not self._failed_once:
+                        self._failed_once = True
+                        raise OSError("storage unavailable for one execution")
+                    super().put(collection, key, value)
+
+        storage = FailOneWriteStorage()
+        runtime = GoogleEngineRuntime(storage=storage)
+        worker_count = 8
+        barrier = Barrier(worker_count)
+
+        def echo_after_barrier(payload):
+            barrier.wait()
+            return payload
+
+        runtime.register("parallel-storage", echo_after_barrier)
+        payloads = [{"worker": index} for index in range(worker_count)]
+
+        def execute_and_capture(payload):
+            try:
+                return runtime.execute("parallel-storage", payload)
+            except OSError as exc:
+                return exc
+
+        with ThreadPoolExecutor(max_workers=worker_count) as pool:
+            outcomes = list(pool.map(execute_and_capture, payloads))
+
+        failures = [outcome for outcome in outcomes if isinstance(outcome, OSError)]
+        successes = [outcome for outcome in outcomes if isinstance(outcome, dict)]
+        self.assertEqual(len(failures), 1)
+        self.assertEqual(str(failures[0]), "storage unavailable for one execution")
+        self.assertEqual(len(successes), worker_count - 1)
+        self.assertEqual(len({result["execution_id"] for result in successes}), len(successes))
+        self.assertEqual(len(storage.records), worker_count - 1)
+        for result in successes:
+            self.assertEqual(result["status"], "SUCCEEDED")
+            persisted = runtime.get_execution(result["execution_id"])
+            self.assertEqual(persisted["status"], "SUCCEEDED")
+            self.assertEqual(persisted["operation"], "parallel-storage")
+            self.assertNotIn("output", persisted)
+
     def test_handler_runs_outside_registry_lock(self):
         runtime = GoogleEngineRuntime()
         runtime.register("slow", lambda payload: payload)
