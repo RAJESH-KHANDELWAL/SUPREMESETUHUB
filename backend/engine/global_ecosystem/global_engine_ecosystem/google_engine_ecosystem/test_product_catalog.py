@@ -40,6 +40,24 @@ class ProductCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ENGINE_PRODUCT_INDEX_COUNT_MISMATCH"):
             product_catalog._validate_index(data)
 
+    def test_rejects_blank_product_name(self):
+        data = product_catalog.load_index()
+        data["product_ecosystems"][0]["product_name"] = " "
+        with self.assertRaisesRegex(ValueError, "ENGINE_PRODUCT_NAME_REQUIRED"):
+            product_catalog._validate_index(data)
+
+    def test_rejects_product_path_folder_mismatch(self):
+        data = product_catalog.load_index()
+        data["product_ecosystems"][0]["path"] = "backend/other/location"
+        with self.assertRaisesRegex(ValueError, "ENGINE_PRODUCT_PATH_FOLDER_MISMATCH"):
+            product_catalog._validate_index(data)
+
+    def test_rejects_whitespace_padded_product_id(self):
+        data = product_catalog.load_index()
+        data["product_ecosystems"][0]["product_id"] = " gmail "
+        with self.assertRaisesRegex(ValueError, "ENGINE_PRODUCT_ID_REQUIRED"):
+            product_catalog._validate_index(data)
+
     def test_rejects_duplicate_product_ids(self):
         data = product_catalog.load_index()
         data["product_ecosystems"][1]["product_id"] = data["product_ecosystems"][0]["product_id"]
