@@ -1,10 +1,9 @@
-# Google Geocoding — ENGINE namespace
+# Google Maps Geocoding API — ENGINE ecosystem
 
-- Canonical product ID: `google_geocoding`
-- CORE package: `google_geocoding_core_ecosystem`
-- API package: `google_geocoding_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/maps/documentation/geocoding/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents address geocoding, reverse geocoding, Place ID lookup and destination search.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
