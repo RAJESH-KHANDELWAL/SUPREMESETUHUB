@@ -159,3 +159,94 @@ def test_product_index_rejects_path_traversal_in_folder_names():
     }]
     with pytest.raises(ValueError, match="ENGINE_LIVE_MAPPING_STATUS_REQUIRES_VERIFIED_CONNECTION"):
         _validate_index(false_live_claim)
+
+
+
+def test_gmail_api_service_is_wired_to_product_engine_dispatch():
+    from .api_adapters import build_gmail_engine
+
+    class FakeGmailAPI:
+        def __init__(self):
+            self.sent = None
+
+        def send_email(self, **kwargs):
+            self.sent = kwargs
+            return {"message_id": "offline-test"}
+
+    service = FakeGmailAPI()
+    engine = build_gmail_engine(service)
+    assert engine.execute(
+        "send_email",
+        {"to": "test@example.com", "subject": "Test", "body": "Offline"},
+    ) == {"message_id": "offline-test"}
+    assert service.sent == {
+        "to": "test@example.com",
+        "subject": "Test",
+        "body": "Offline",
+        "cc": None,
+    }
+    assert engine.health()["live_connection_verified"] is False
+
+
+def test_drive_api_service_uses_injected_token_provider_not_engine_payload():
+    from .api_adapters import build_drive_engine
+
+    class FakeDriveAPI:
+        def __init__(self):
+            self.request_args = None
+
+        def request(self, method, path, **kwargs):
+            self.request_args = (method, path, kwargs)
+            return {"files": []}
+
+    service = FakeDriveAPI()
+    engine = build_drive_engine(service, lambda: "offline-token")
+    assert engine.execute(
+        "request",
+        {"method": "GET", "path": "/files", "query": {"pageSize": 5}},
+    ) == {"files": []}
+    assert service.request_args == (
+        "GET",
+        "/files",
+        {"access_token": "offline-token", "query": {"pageSize": 5}, "body": None},
+    )
+    import pytest
+    with pytest.raises(ValueError, match="PAYLOAD_CONTAINS_UNSUPPORTED_FIELDS"):
+        engine.execute(
+            "request",
+            {"method": "GET", "path": "/files", "access_token": "not-accepted"},
+        )
+    assert engine.health()["live_connection_verified"] is False
+
+
+def test_manager_registers_only_explicitly_injected_google_api_services():
+    class FakeGmailAPI:
+        def send_email(self, **kwargs):
+            return {"message_id": "offline-test"}
+
+    manager = GoogleEngineEcosystemManager()
+    assert manager.registry.count() == 0
+    registered = manager.register_api_adapters(gmail_service=FakeGmailAPI())
+    assert set(registered) == {"google.gmail"}
+    assert manager.get("google.gmail") is registered["google.gmail"]
+    assert registered["google.gmail"].health()["live_connection_verified"] is False
+
+
+def test_drive_registration_requires_token_provider_before_registry_mutation():
+    import pytest
+
+    class FakeGmailAPI:
+        def send_email(self, **kwargs):
+            return {}
+
+    class FakeDriveAPI:
+        def request(self, method, path, **kwargs):
+            return {}
+
+    manager = GoogleEngineEcosystemManager()
+    with pytest.raises(ValueError, match="DRIVE_ACCESS_TOKEN_PROVIDER_REQUIRED"):
+        manager.register_api_adapters(
+            gmail_service=FakeGmailAPI(),
+            drive_service=FakeDriveAPI(),
+        )
+    assert manager.registry.count() == 0
