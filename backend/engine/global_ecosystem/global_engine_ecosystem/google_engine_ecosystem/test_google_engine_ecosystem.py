@@ -108,3 +108,20 @@ def test_product_index_rejects_path_traversal_in_folder_names():
     }]
     with pytest.raises(ValueError, match="INVALID_ENGINE_TECHNICAL_MAPPING_STATUS"):
         _validate_index(invalid_status)
+
+    false_live_claim = dict(valid_data)
+    false_live_claim["layer_package_count"] = 1
+    false_live_claim["canonical_core_product_count"] = 1
+    false_live_claim["product_ecosystems"] = [{
+        "product_id": "gmail",
+        "product_name": "Gmail",
+        "folder": "google_gmail_engine_ecosystem",
+        "path": (
+            "backend/engine/global_ecosystem/global_engine_ecosystem/"
+            "google_engine_ecosystem/google_gmail_engine_ecosystem"
+        ),
+        "technical_mapping_status": "LIVE_INTEGRATION_VERIFIED",
+        "live_connection_verified": False,
+    }]
+    with pytest.raises(ValueError, match="ENGINE_LIVE_MAPPING_STATUS_REQUIRES_VERIFIED_CONNECTION"):
+        _validate_index(false_live_claim)
