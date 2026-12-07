@@ -69,3 +69,41 @@ def test_product_index_rejects_path_traversal_in_folder_names():
     import pytest
     with pytest.raises(ValueError, match="INVALID_ENGINE_PRODUCT_FOLDER"):
         _validate_index(data)
+
+    valid_data = {
+        "schema_version": "1.0.0",
+        "provider": "Google",
+        "layer": "ENGINE",
+        "layer_package_count": 0,
+        "official_directory_match_count": 0,
+        "canonical_core_product_count": 0,
+        "supplemental_engine_namespace_count": 0,
+        "product_ecosystems": [],
+    }
+    assert _validate_index(valid_data)["provider"] == "Google"
+
+    missing_runtime_field = dict(valid_data)
+    missing_runtime_field.pop("official_directory_match_count")
+    with pytest.raises(ValueError, match="ENGINE_PRODUCT_INDEX_MISSING_FIELDS"):
+        _validate_index(missing_runtime_field)
+
+    invalid_provider = dict(valid_data, provider="Other")
+    with pytest.raises(ValueError, match="UNEXPECTED_ENGINE_PRODUCT_INDEX_PROVIDER"):
+        _validate_index(invalid_provider)
+
+    invalid_status = dict(valid_data)
+    invalid_status["layer_package_count"] = 1
+    invalid_status["canonical_core_product_count"] = 1
+    invalid_status["product_ecosystems"] = [{
+        "product_id": "gmail",
+        "product_name": "Gmail",
+        "folder": "google_gmail_engine_ecosystem",
+        "path": (
+            "backend/engine/global_ecosystem/global_engine_ecosystem/"
+            "google_engine_ecosystem/google_gmail_engine_ecosystem"
+        ),
+        "technical_mapping_status": "UNKNOWN_STATUS",
+        "live_connection_verified": False,
+    }]
+    with pytest.raises(ValueError, match="INVALID_ENGINE_TECHNICAL_MAPPING_STATUS"):
+        _validate_index(invalid_status)
