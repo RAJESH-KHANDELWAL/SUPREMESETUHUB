@@ -39,7 +39,7 @@ def test_engine_manager_discovers_all_google_product_packages():
     assert status["layer"] == "ENGINE"
     assert status["product_ecosystem_count"] == len(CHILD_ECOSYSTEMS)
     assert status["live_connection_verified"] is False
-    assert status["technical_mapping_verified_count"] == 2
+    assert status["technical_mapping_verified_count"] == 3
     assert status["technical_mapping_pending_count"] == (
         status["product_index_count"] - status["technical_mapping_verified_count"]
     )
@@ -56,10 +56,10 @@ def test_repository_contract_only_mapping_is_counted_separately(monkeypatch):
     monkeypatch.setattr(manager_module, "load_index", lambda: index)
 
     status = GoogleEngineEcosystemManager().status()
-    # Preserve the one existing official-evidence package while moving one
+    # Preserve the two remaining official-evidence packages while moving one
     # pending package into the repository-contract-only category.
-    assert status["technical_mapping_verified_count"] == 1
-    assert status["technical_mapping_pending_count"] == 145
+    assert status["technical_mapping_verified_count"] == 2
+    assert status["technical_mapping_pending_count"] == 144
     assert status["repository_contract_only_count"] == 1
     assert status["technical_mapping_status_counts"]["REPOSITORY_CONTRACT_ONLY"] == 1
     assert status["technical_mapping_counts_reconcile"] is True
