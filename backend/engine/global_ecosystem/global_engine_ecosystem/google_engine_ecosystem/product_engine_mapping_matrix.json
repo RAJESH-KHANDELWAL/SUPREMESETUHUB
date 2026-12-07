@@ -1627,38 +1627,87 @@
     {
       "package": "google_cloud_armor_engine_ecosystem",
       "product_slug": "google_cloud_armor",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_SECURITY_POLICIES",
+        "MANAGE_POLICY_RULES_AND_ASSOCIATIONS",
+        "READ_PRECONFIGURED_WAF_EXPRESSION_SETS",
+        "ATTACH_SECURITY_POLICIES_TO_BACKEND_SERVICES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Compute Engine API v1 REST reference",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
+          "source_owner": "Google",
+          "evidence": "The official Compute Engine REST reference documents global/regional securityPolicies, firewallPolicies, policy rules and backendServices.setSecurityPolicy methods used to manage Cloud Armor policies."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity."
     },
     {
       "package": "google_cloud_cdn_engine_ecosystem",
       "product_slug": "google_cloud_cdn",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CONFIGURE_CDN_ON_BACKEND_SERVICES",
+        "MANAGE_BACKEND_BUCKETS",
+        "READ_AND_UPDATE_BACKEND_SERVICE_CDN_CONFIGURATION"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Compute Engine API v1 REST reference",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
+          "source_owner": "Google",
+          "evidence": "The official Compute Engine REST reference documents backendServices and backendBuckets resources and their create/get/list/patch/update methods; CDN configuration is represented in these backend resource configurations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity."
     },
     {
       "package": "google_cloud_load_balancing_engine_ecosystem",
       "product_slug": "google_cloud_load_balancing",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_BACKEND_SERVICES_AND_BACKEND_BUCKETS",
+        "MANAGE_FORWARDING_RULES_AND_TARGET_PROXIES",
+        "MANAGE_URL_MAPS_AND_HEALTH_CHECKS",
+        "MANAGE_NETWORK_ENDPOINT_GROUPS",
+        "READ_BACKEND_HEALTH"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Compute Engine API v1 REST reference",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
+          "source_owner": "Google",
+          "evidence": "The official Compute Engine REST reference documents backend services, backend buckets, forwarding rules, target proxies, URL maps, health checks, network endpoint groups and backend health methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity."
     },
     {
       "package": "google_cloud_vpc_engine_ecosystem",
       "product_slug": "google_cloud_vpc",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_VPC_NETWORKS",
+        "MANAGE_SUBNETWORKS_AND_IP_RANGES",
+        "MANAGE_NETWORK_ROUTES_AND_PEERING",
+        "READ_EFFECTIVE_FIREWALLS_AND_NETWORK_POLICIES",
+        "MANAGE_NETWORK_ATTACHMENTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Compute Engine API v1 REST reference",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
+          "source_owner": "Google",
+          "evidence": "The official Compute Engine REST reference documents networks, subnetworks, routes, network attachments, firewall policies and methods for peering, CIDR expansion and effective firewall retrieval."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity."
     },
     {
       "package": "google_dataflow_engine_ecosystem",
