@@ -1,18 +1,25 @@
 {
   "schema_version": 1,
   "product": {
-    "name": "Cloud Armor",
+    "name": "Google Cloud Armor",
     "slug": "google_cloud_armor",
     "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
   },
   "ecosystem": [
     "engine"
   ],
-  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official Compute Engine API resources support these mapped capabilities; no dedicated API separation or live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Compute Engine API v1 REST reference",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
+      "source_owner": "Google",
+      "evidence": "The official Compute Engine REST reference documents global/regional securityPolicies, firewallPolicies, policy rules and backendServices.setSecurityPolicy methods used to manage Cloud Armor policies."
+    }
+  ],
   "inventory_count": null,
-  "count_note": "No product-specific ENGINE component count asserted.",
+  "count_note": "No ENGINE component count asserted; REST API resources are not a count of repository implementation components.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
