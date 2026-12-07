@@ -97,7 +97,13 @@ class GoogleEngineRuntime:
         # Persistence errors are deliberately visible to the caller: returning
         # an apparently durable result when storage failed would be misleading.
         if self._storage is not None:
-            self._storage.put(self.COLLECTION, execution_id, record)
+            # Handler outputs may contain message bodies, file metadata, or
+            # credentials returned by an integration. Keep them in the
+            # immediate response only; persist execution metadata, not output.
+            persisted_record = {
+                key: value for key, value in record.items() if key != "output"
+            }
+            self._storage.put(self.COLLECTION, execution_id, persisted_record)
         return record
 
     def get_execution(self, execution_id: str) -> dict[str, Any] | None:
