@@ -168,6 +168,13 @@ jobs:
           php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
           php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
 
+      - name: Run Google ENGINE Python and PHP ecosystem tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.py -q
+          php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
+
       - name: Run ALL backend/test Python Tests
         env:
           PYTHONPATH: .
