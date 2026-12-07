@@ -1,4 +1,4 @@
-""""Offline checks for the Google Engine provider manager and package inventory."""
+# Offline checks for the Google Engine provider manager and package inventory.
 from copy import deepcopy
 from pathlib import Path
 

@@ -1,8 +1,6 @@
-""""Provider-level manager for Google's ENGINE ecosystem.
-
-Indexes repository product namespaces and exposes the source-attributed product
-index. It does not claim live Google connectivity or execute remote workloads.
-"""
+# Provider-level manager for Google's ENGINE ecosystem.
+# This indexes repository namespaces; it does not claim live Google connectivity
+# or execute remote workloads.
 from __future__ import annotations
 
 from typing import Any
