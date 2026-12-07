@@ -39,8 +39,10 @@ def test_repository_contract_only_mapping_is_counted_separately(monkeypatch):
     monkeypatch.setattr(manager_module, "load_index", lambda: index)
 
     status = GoogleEngineEcosystemManager().status()
-    assert status["technical_mapping_verified_count"] == 0
-    assert status["technical_mapping_pending_count"] == 146
+    # Preserve the one existing official-evidence package while moving one
+    # pending package into the repository-contract-only category.
+    assert status["technical_mapping_verified_count"] == 1
+    assert status["technical_mapping_pending_count"] == 145
     assert status["repository_contract_only_count"] == 1
     assert status["technical_mapping_status_counts"]["REPOSITORY_CONTRACT_ONLY"] == 1
     assert status["technical_mapping_counts_reconcile"] is True
