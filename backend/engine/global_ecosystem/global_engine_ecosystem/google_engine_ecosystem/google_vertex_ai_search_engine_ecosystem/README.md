@@ -1,10 +1,9 @@
-# Vertex AI Search — ENGINE namespace
+# Google Cloud Vertex AI Search / Discovery Engine API — ENGINE ecosystem
 
-- Canonical product ID: `google_vertex_ai_search`
-- CORE package: `google_vertex_ai_search_core_ecosystem`
-- API package: `google_vertex_ai_search_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+The official Discovery Engine REST reference documents data stores, engines, serving configurations, search/searchLite, answer, recommend, conversations, sessions, schemas, user events and analytics configuration.
+
+This mapping is limited to documented Discovery Engine resources used by Vertex AI Search/Agent Builder; it does not imply all Vertex AI platform services. No ENGINE runtime adapter, OAuth authorization, live API connection, or production execution is verified.
