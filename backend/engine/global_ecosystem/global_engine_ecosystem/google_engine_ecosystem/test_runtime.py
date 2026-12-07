@@ -24,11 +24,18 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
         health = GoogleEngineRuntime().health()
         self.assertEqual(health["status"], "NOT_CONFIGURED")
         self.assertFalse(health["execution_enabled"])
+        self.assertFalse(health["handler_dispatch_configured"])
+        self.assertFalse(health["live_connection_verified"])
         self.assertEqual(health["registered_operation_count"], 0)
 
     def test_register_and_execute_success(self):
         runtime = GoogleEngineRuntime()
         runtime.register("echo", lambda payload: payload)
+        health = runtime.health()
+        self.assertEqual(health["status"], "HANDLERS_REGISTERED")
+        self.assertTrue(health["execution_enabled"])
+        self.assertTrue(health["handler_dispatch_configured"])
+        self.assertFalse(health["live_connection_verified"])
         result = runtime.execute("echo", {"message": "hello"})
         self.assertEqual(result["status"], "SUCCEEDED")
         self.assertEqual(result["output"], {"message": "hello"})
