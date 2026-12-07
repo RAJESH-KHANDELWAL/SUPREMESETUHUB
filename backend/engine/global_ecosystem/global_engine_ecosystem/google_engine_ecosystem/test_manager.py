@@ -210,3 +210,46 @@ def test_api_adapter_registration_is_explicit_and_does_not_claim_live_access():
     status = manager.status()
     assert status["registered_runtime_item_count"] == 0
     assert status["live_connection_verified"] is False
+
+def test_api_adapter_batch_registration_is_atomic_on_existing_drive_conflict():
+    class FakeGmailAPI:
+        def send_email(self, **kwargs):
+            return {"message_id": "offline-test"}
+
+    class FakeDriveAPI:
+        def request(self, method, path, **kwargs):
+            return {}
+
+    manager = GoogleEngineEcosystemManager()
+    existing_drive = object()
+    manager.register("google.drive", existing_drive)
+
+    try:
+        manager.register_api_adapters(
+            gmail_service=FakeGmailAPI(),
+            drive_service=FakeDriveAPI(),
+            drive_access_token_provider=lambda: "offline-token",
+        )
+    except ValueError as exc:
+        assert str(exc) == "ENGINE_ALREADY_REGISTERED: google.drive"
+    else:
+        raise AssertionError("Conflicting Drive registration must fail")
+
+    # The Gmail adapter must not be left partially registered.
+    assert manager.get("google.gmail") is None
+    assert manager.get("google.drive") is existing_drive
+    assert manager.registry.count() == 1
+
+
+def test_engine_registry_register_many_rejects_duplicate_batch_without_mutation():
+    from .registry import EngineRegistry
+
+    registry = EngineRegistry()
+    try:
+        registry.register_many({" google.gmail ": object(), "google.gmail": object()})
+    except ValueError as exc:
+        assert str(exc) == "ENGINE_DUPLICATE_ID_IN_REGISTRATION_BATCH: google.gmail"
+    else:
+        raise AssertionError("Duplicate normalized IDs must be rejected")
+
+    assert registry.count() == 0
