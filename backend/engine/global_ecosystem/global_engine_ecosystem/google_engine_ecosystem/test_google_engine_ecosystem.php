@@ -16,9 +16,27 @@ $status = GoogleEngineEcosystemManager::status();
 assertGoogleEngineTest(($status['layer'] ?? null) === 'ENGINE', 'layer must be ENGINE');
 assertGoogleEngineTest(($status['ecosystem'] ?? null) === 'GOOGLE ENGINE ECOSYSTEM', 'ecosystem identity mismatch');
 assertGoogleEngineTest(($status['live_connection_verified'] ?? null) === false, 'offline boundary must remain explicit');
+assertGoogleEngineTest(($status['product_index_count'] ?? null) === 147, 'product index count must match the validated inventory');
+assertGoogleEngineTest(($status['canonical_core_product_count'] ?? null) === 129, 'canonical package count mismatch');
+assertGoogleEngineTest(($status['supplemental_engine_namespace_count'] ?? null) === 18, 'supplemental package count mismatch');
+assertGoogleEngineTest(($status['technical_mapping_counts_reconcile'] ?? false) === true, 'technical mapping counts must reconcile');
+assertGoogleEngineTest(array_sum($status['technical_mapping_status_counts'] ?? []) === 147, 'mapping status counts must total the product inventory');
+assertGoogleEngineTest(($status['live_connection_verified_count'] ?? -1) === 0, 'no live integration is verified');
 
 $inventory = GoogleEngineEcosystemManager::listChildEcosystems();
 assertGoogleEngineTest(($inventory['count'] ?? -1) === count($inventory['children'] ?? []), 'inventory count mismatch');
+assertGoogleEngineTest(($inventory['provider'] ?? null) === 'Google', 'provider identity mismatch');
+
+$products = GoogleEngineEcosystemManager::listProducts();
+assertGoogleEngineTest(count($products) === 147, 'PHP product listing must return all indexed products');
+$pending = GoogleEngineEcosystemManager::listProducts('NOT_YET_VERIFIED');
+assertGoogleEngineTest(count($pending) === ($status['technical_mapping_pending_count'] ?? -1), 'status-filtered product listing mismatch');
+try {
+    GoogleEngineEcosystemManager::listProducts('INVALID_STATUS');
+    assertGoogleEngineTest(false, 'invalid product status must be rejected');
+} catch (InvalidArgumentException $exception) {
+    assertGoogleEngineTest($exception->getMessage() === 'INVALID_ENGINE_TECHNICAL_MAPPING_STATUS', 'invalid status error contract mismatch');
+}
 
 $normalized = GoogleEngineEcosystemManager::normalizeOperation([
     'operation_id' => '  offline-smoke  ',
