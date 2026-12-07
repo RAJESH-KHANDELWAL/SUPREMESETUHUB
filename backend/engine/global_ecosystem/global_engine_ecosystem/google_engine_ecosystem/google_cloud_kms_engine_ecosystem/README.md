@@ -1,10 +1,9 @@
-# Cloud Key Management Service — ENGINE namespace
+# Google Cloud KMS — ENGINE ecosystem
 
-- Canonical product ID: `google_cloud_kms`
-- CORE package: `google_cloud_kms_core_ecosystem`
-- API package: `google_cloud_kms_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://cloud.google.com/kms/docs/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents key rings, crypto keys, key versions, import jobs, EKM connections and cryptographic operations.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
