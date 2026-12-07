@@ -132,7 +132,27 @@ final class GoogleEngineEcosystemManager
     private static function loadProductIndex(): array
     {
         $path = __DIR__ . DIRECTORY_SEPARATOR . 'product_ecosystem_index.json';
-        $data = json_decode((string) file_get_contents($path), true, 512, JSON_THROW_ON_ERROR);
+        $contents = file_get_contents($path);
+        if ($contents === false) {
+            throw new UnexpectedValueException('GOOGLE_ENGINE_PRODUCT_INDEX_UNREADABLE');
+        }
+
+        // Preserve JSON object/list distinctions before decoding into PHP arrays.
+        // Associative decoding alone turns both JSON objects and arrays into arrays.
+        $shape = json_decode($contents, false, 512, JSON_THROW_ON_ERROR);
+        if (!$shape instanceof stdClass) {
+            throw new UnexpectedValueException('INVALID_GOOGLE_ENGINE_PRODUCT_INDEX');
+        }
+        if (!isset($shape->product_ecosystems) || !is_array($shape->product_ecosystems)) {
+            throw new UnexpectedValueException('ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST');
+        }
+        foreach ($shape->product_ecosystems as $position => $row) {
+            if (!$row instanceof stdClass) {
+                throw new UnexpectedValueException('ENGINE_PRODUCT_ROW_MUST_BE_AN_OBJECT:' . $position);
+            }
+        }
+
+        $data = json_decode($contents, true, 512, JSON_THROW_ON_ERROR);
         if (!is_array($data)) {
             throw new UnexpectedValueException('INVALID_GOOGLE_ENGINE_PRODUCT_INDEX');
         }
