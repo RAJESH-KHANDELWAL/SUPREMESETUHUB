@@ -1,10 +1,9 @@
-# Android Management API — ENGINE namespace
+# Android Management API — ENGINE ecosystem
 
-- Canonical product ID: `google_android_management`
-- CORE package: `google_android_management_core_ecosystem`
-- API package: `google_android_management_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/android/management/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents enterprises, applications, devices, operations, enrollment tokens, migration tokens, policies, web apps and provisioning resources.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
