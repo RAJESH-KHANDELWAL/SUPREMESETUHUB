@@ -2,17 +2,24 @@
   "schema_version": 1,
   "product": {
     "name": "Android Management API",
-    "slug": "google_android_management",
+    "slug": "android_management",
     "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
   },
   "ecosystem": [
     "engine"
   ],
-  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Android Management API v1 REST reference",
+      "url": "https://developers.google.com/android/management/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents enterprises, applications, devices, operations, enrollment tokens, migration tokens, policies, web apps and provisioning resources."
+    }
+  ],
   "inventory_count": null,
-  "count_note": "No product-specific ENGINE component count asserted.",
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
