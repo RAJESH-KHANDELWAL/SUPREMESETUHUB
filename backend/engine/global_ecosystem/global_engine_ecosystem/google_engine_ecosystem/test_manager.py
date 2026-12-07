@@ -259,6 +259,38 @@ def test_engine_registry_register_many_rejects_duplicate_batch_without_mutation(
 
     assert registry.count() == 0
 
+def test_gmail_adapter_normalizes_recipient_headers_and_preserves_body():
+    class FakeGmailAPI:
+        def __init__(self):
+            self.sent = None
+
+        def send_email(self, **kwargs):
+            self.sent = kwargs
+            return {"message_id": "normalized-offline-test"}
+
+    service = FakeGmailAPI()
+    manager = GoogleEngineEcosystemManager()
+    manager.register_api_adapters(gmail_service=service)
+
+    result = manager.get("google.gmail").execute(
+        "send_email",
+        {
+            "to": "  person@example.com  ",
+            "subject": "  Quarterly update  ",
+            "body": "  Keep this body exactly as supplied.  ",
+            "cc": "   ",
+        },
+    )
+
+    assert result == {"message_id": "normalized-offline-test"}
+    assert service.sent == {
+        "to": "person@example.com",
+        "subject": "Quarterly update",
+        "body": "  Keep this body exactly as supplied.  ",
+        "cc": None,
+    }
+
+
 def test_gmail_adapter_rejects_missing_or_wrongly_typed_fields_before_api_call():
     class FakeGmailAPI:
         def __init__(self):
