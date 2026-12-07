@@ -27,7 +27,20 @@ def test_google_engine_structure_audit_is_complete():
     assert audit["index_supplemental_namespace_count"] == 18
     assert audit["index_classification_issues"] == []
     assert audit["matrix_inventory_matches"] is True
-    assert audit["index_inventory_matches"] is True, audit
+    assert audit["index_inventory_matches"] is True, (
+        "index audit diagnostics: "
+        + repr({
+            key: audit[key]
+            for key in (
+                "index_missing_folders", "index_untracked_folders",
+                "index_duplicate_folders", "index_identity_mismatches",
+                "index_mapping_status_mismatches", "index_live_status_mismatches",
+                "scope_identity_mismatches", "scope_mapping_status_mismatches",
+                "scope_live_status_mismatches", "scope_schema_issues",
+                "scope_source_mismatches", "index_error",
+            )
+        })
+    )
     assert audit["missing_package_files"] == {}
     assert audit["status"] == "ok"
 
