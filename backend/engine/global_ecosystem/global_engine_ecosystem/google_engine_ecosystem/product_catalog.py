@@ -50,6 +50,8 @@ def _validate_index(data: Any) -> dict[str, Any]:
     ):
         raise ValueError("ENGINE_LAYER_PACKAGE_COUNT_MUST_BE_NON_NEGATIVE_INTEGER")
     rows = data["product_ecosystems"]
+    if directory_count > data["layer_package_count"]:
+        raise ValueError("ENGINE_OFFICIAL_DIRECTORY_MATCH_COUNT_EXCEEDS_PACKAGE_COUNT")
     if len(rows) != data["layer_package_count"]:
         raise ValueError("ENGINE_PRODUCT_INDEX_COUNT_MISMATCH")
     for count_field in ("canonical_core_product_count", "supplemental_engine_namespace_count"):
@@ -102,18 +104,19 @@ def _validate_index(data: Any) -> dict[str, Any]:
             "REPOSITORY_CONTRACT_ONLY",
             "LIVE_INTEGRATION_VERIFIED",
         }
-        if row["technical_mapping_status"] not in allowed_mapping_statuses:
+        mapping_status = row["technical_mapping_status"]
+        if not isinstance(mapping_status, str) or mapping_status not in allowed_mapping_statuses:
             raise ValueError(f"INVALID_ENGINE_TECHNICAL_MAPPING_STATUS:{product_id}")
         if not isinstance(row["live_connection_verified"], bool):
             raise ValueError(f"ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:{product_id}")
         if (
-            row["technical_mapping_status"] == "LIVE_INTEGRATION_VERIFIED"
+            mapping_status == "LIVE_INTEGRATION_VERIFIED"
             and row["live_connection_verified"] is not True
         ):
             raise ValueError(f"ENGINE_LIVE_MAPPING_STATUS_REQUIRES_VERIFIED_CONNECTION:{product_id}")
         if (
             row["live_connection_verified"] is True
-            and row["technical_mapping_status"] != "LIVE_INTEGRATION_VERIFIED"
+            and mapping_status != "LIVE_INTEGRATION_VERIFIED"
         ):
             raise ValueError(f"ENGINE_LIVE_CONNECTION_STATUS_MISMATCH:{product_id}")
         inventory_class = row.get("inventory_class")
