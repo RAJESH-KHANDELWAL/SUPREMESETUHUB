@@ -553,11 +553,25 @@
     {
       "package": "google_play_console_engine_ecosystem",
       "product_slug": "google_play_console",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_PLAY_APP_EDITS_AND_RELEASES",
+        "UPLOAD_AND_MANAGE_APKS_AND_BUNDLES",
+        "MANAGE_IN_APP_PRODUCTS_AND_SUBSCRIPTIONS",
+        "READ_PURCHASES_AND_ORDERS",
+        "READ_AND_REPLY_TO_APP_REVIEWS",
+        "MANAGE_DEVELOPER_ACCOUNT_USERS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Play Developer API official REST API reference",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest",
+          "source_owner": "Google",
+          "evidence": "Official Google Play Developer API v3 REST reference documents applications, edits, APKs, bundles, subscriptions, purchases, orders, reviews and developer users."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_play_services_engine_ecosystem",
@@ -690,11 +704,23 @@
     {
       "package": "google_compute_engine_engine_ecosystem",
       "product_slug": "google_compute_engine",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_COMPUTE_ENGINE_INSTANCES",
+        "MANAGE_INSTANCE_NETWORK_INTERFACES_AND_DISKS",
+        "LIST_AND_GET_COMPUTE_RESOURCES",
+        "MANAGE_INSTANCE_LIFECYCLE_AND_POLICIES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Compute Engine API official REST API reference",
+          "url": "https://cloud.google.com/compute/docs/reference/rest/v1",
+          "source_owner": "Google",
+          "evidence": "Official Compute Engine API v1 REST reference documents instances and methods for listing, attaching disks, configuring network interfaces and managing VM resources."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_kubernetes_engine_engine_ecosystem",
@@ -1274,11 +1300,24 @@
     {
       "package": "google_firebase_hosting_engine_ecosystem",
       "product_slug": "firebase_hosting",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_HOSTING_SITES",
+        "MANAGE_CUSTOM_DOMAINS",
+        "MANAGE_HOSTING_CHANNELS_AND_RELEASES",
+        "TRACK_HOSTING_OPERATIONS",
+        "DEPLOY_HOSTING_CONFIGURATIONS_AND_CONTENT"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase Hosting API official REST API reference",
+          "url": "https://firebase.google.com/docs/reference/hosting/rest",
+          "source_owner": "Google",
+          "evidence": "Official Firebase Hosting REST API documents site and custom-domain resources and programmatic site management and deployments."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_app_distribution_engine_ecosystem",
@@ -1301,11 +1340,24 @@
     {
       "package": "google_firebase_remote_config_engine_ecosystem",
       "product_slug": "firebase_remote_config",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "GET_AND_PUBLISH_REMOTE_CONFIG_TEMPLATES",
+        "MANAGE_NAMESPACES",
+        "LIST_TEMPLATE_VERSIONS",
+        "ROLL_BACK_REMOTE_CONFIG_TEMPLATES",
+        "MANAGE_EXPERIMENTS_AND_ROLLOUTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase Remote Config API official REST API reference",
+          "url": "https://firebase.google.com/docs/reference/remote-config/rest",
+          "source_owner": "Google",
+          "evidence": "Official Firebase Remote Config REST API documents project templates, namespaces, version listing, rollback, experiments and rollouts."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_performance_engine_ecosystem",
@@ -1319,11 +1371,20 @@
     {
       "package": "google_firebase_cloud_messaging_engine_ecosystem",
       "product_slug": "firebase_cloud_messaging",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SEND_CROSS_PLATFORM_PUSH_MESSAGES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase Cloud Messaging API official REST API reference",
+          "url": "https://firebase.google.com/docs/reference/fcm/rest",
+          "source_owner": "Google",
+          "evidence": "Official Firebase Cloud Messaging REST API v1 documents the projects.messages.send method for sending messages to registration tokens, topics or conditions."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_app_check_engine_ecosystem",
@@ -1551,11 +1612,24 @@
     {
       "package": "google_app_engine_engine_ecosystem",
       "product_slug": "google_app_engine",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_APP_ENGINE_APPLICATIONS",
+        "MANAGE_SERVICES_AND_VERSIONS",
+        "MANAGE_DOMAIN_MAPPINGS_AND_CERTIFICATES",
+        "MANAGE_FIREWALL_INGRESS_RULES",
+        "TRACK_APP_ENGINE_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google App Engine Admin API official REST API reference",
+          "url": "https://cloud.google.com/appengine/docs/admin-api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official App Engine Admin API REST reference documents apps, authorized certificates/domains, domain mappings, firewall ingress rules, services, versions, instances and operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_vertex_ai_search_engine_ecosystem",
