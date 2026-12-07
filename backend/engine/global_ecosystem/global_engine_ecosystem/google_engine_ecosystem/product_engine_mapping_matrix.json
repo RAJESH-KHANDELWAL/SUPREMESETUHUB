@@ -489,7 +489,11 @@
         "MANAGE_CUSTOM_DIMENSIONS_AND_METRICS",
         "MANAGE_KEY_EVENTS",
         "MANAGE_GOOGLE_ADS_AND_FIREBASE_LINKS",
-        "READ_ACCOUNT_SUMMARIES_AND_CHANGE_HISTORY"
+        "READ_ACCOUNT_SUMMARIES_AND_CHANGE_HISTORY",
+        "RUN_ANALYTICS_REPORTS",
+        "RUN_BATCH_REPORTS_AND_PIVOT_REPORTS",
+        "READ_REPORTING_DIMENSION_AND_METRIC_METADATA",
+        "RUN_REALTIME_REPORTS"
       ],
       "official_technical_sources": [
         {
@@ -497,10 +501,16 @@
           "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest",
           "source_owner": "Google",
           "evidence": "Official Google Analytics Admin API REST reference documents account, property, data stream, key event, custom dimension/metric, link and access-report resources. Alpha/beta availability is version-dependent."
+        },
+        {
+          "name": "Google Analytics Data API REST reference",
+          "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/rest",
+          "source_owner": "Google",
+          "evidence": "Documents runReport, batchRunReports, runPivotReport, batchRunPivotReports, runRealtimeReport and metadata methods for Analytics reporting data."
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google Analytics Admin API and Data API documentation reviewed. Capability mapping spans configuration and reporting APIs; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_tag_manager_engine_ecosystem",
@@ -1151,11 +1161,23 @@
     {
       "package": "google_cloud_identity_engine_ecosystem",
       "product_slug": "google_cloud_identity",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_CLOUD_IDENTITY_GROUPS_AND_MEMBERSHIPS",
+        "MANAGE_DEVICES_AND_DEVICE_USERS",
+        "MANAGE_ALLOWLISTED_DOMAINS",
+        "MANAGE_USER_INVITATIONS_AND_DEVICE_ACCESS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Identity API official technical reference",
+          "url": "https://cloud.google.com/identity/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Identity API REST reference documents groups, memberships, devices, device users, allowlisted domains and user invitations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_vault_engine_ecosystem",
@@ -1187,11 +1209,22 @@
     {
       "package": "google_firebase_authentication_engine_ecosystem",
       "product_slug": "firebase_authentication",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SIGN_IN_WITH_CUSTOM_TOKENS",
+        "EXCHANGE_AUTH_TOKENS",
+        "MANAGE_AUTHENTICATION_SESSIONS_AND_TOKENS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase Authentication / Identity Toolkit official technical reference",
+          "url": "https://cloud.google.com/identity-platform/docs/use-rest-api",
+          "source_owner": "Google",
+          "evidence": "Official Identity Platform REST guide documents user sign-in operations and token exchange endpoints over HTTPS; API key and project configuration are required."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_firestore_engine_ecosystem",
@@ -1662,20 +1695,42 @@
     {
       "package": "google_maps_time_zone_engine_ecosystem",
       "product_slug": "google_maps_time_zone",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "RESOLVE_TIME_ZONE_FROM_COORDINATES_AND_TIMESTAMP",
+        "RETURN_UTC_AND_DAYLIGHT_SAVING_OFFSETS",
+        "RETURN_LOCALIZED_TIME_ZONE_NAMES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Maps Time Zone API official technical reference",
+          "url": "https://developers.google.com/maps/documentation/timezone/quick-reference",
+          "source_owner": "Google",
+          "evidence": "Official Maps Time Zone API reference documents coordinate-and-timestamp requests and responses containing time zone ID/name, UTC offset and daylight-saving offset."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_maps_directions_legacy_engine_ecosystem",
       "product_slug": "google_maps_directions_legacy",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "COMPUTE_DRIVING_DIRECTIONS",
+        "COMPUTE_WALKING_CYCLING_AND_TRANSIT_DIRECTIONS",
+        "RETURN_ROUTE_LEGS_AND_STEPS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Maps Directions API (Legacy) official technical reference",
+          "url": "https://developers.google.com/maps/documentation/directions/quick-reference",
+          "source_owner": "Google",
+          "evidence": "Official Google documentation describes Directions API as Legacy, supported for existing projects but unavailable for enabling in new projects from October 2026; Routes API is the replacement."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_art_and_culture_engine_ecosystem",
