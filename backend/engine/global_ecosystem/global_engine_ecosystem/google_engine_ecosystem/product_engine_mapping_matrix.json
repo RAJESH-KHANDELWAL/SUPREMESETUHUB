@@ -12,11 +12,43 @@
     {
       "package": "google_gmail_engine_ecosystem",
       "product_slug": "gmail",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "LIST_AND_READ_MESSAGES_AND_THREADS",
+        "READ_MESSAGE_ATTACHMENTS",
+        "CREATE_AND_SEND_MESSAGES_AND_DRAFTS",
+        "MANAGE_LABELS_AND_MESSAGE_STATE",
+        "MANAGE_FILTERS_AND_MAILBOX_SETTINGS",
+        "WATCH_MAILBOX_CHANGES_WITH_PUSH_NOTIFICATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Gmail API overview",
+          "url": "https://developers.google.com/workspace/gmail/api/guides",
+          "source_owner": "Google",
+          "evidence": "Defines Gmail API as a REST API for authorized mailbox access and sending mail; documents message, thread, draft, label, filter, and push-notification concepts."
+        },
+        {
+          "name": "Gmail API REST reference",
+          "url": "https://developers.google.com/workspace/gmail/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Defines the v1 users resource and REST resources/methods for drafts, history, labels, messages, attachments, settings, and threads."
+        },
+        {
+          "name": "Gmail messages REST resource",
+          "url": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages",
+          "source_owner": "Google",
+          "evidence": "Documents message list/get/send/modify/trash/untrash and related batch/import/insert operations."
+        },
+        {
+          "name": "Gmail API authorization scopes",
+          "url": "https://developers.google.com/workspace/gmail/api/auth/scopes",
+          "source_owner": "Google",
+          "evidence": "Defines Gmail OAuth scopes and their sensitivity/restriction classifications; recommends requesting the narrowest scopes needed."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Gmail API documentation reviewed for REST resources, message operations, and OAuth scope boundaries. Evidence supports a technical capability map only; no ENGINE client or live Gmail connection is claimed."
     },
     {
       "package": "google_chat_engine_ecosystem",
