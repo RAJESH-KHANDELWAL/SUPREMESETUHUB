@@ -216,13 +216,20 @@ def audit_structure() -> dict[str, Any]:
             continue
         scope_slug = product.get("slug")
         canonical_slug = index_row.get("product_id")
-        # The package folder is the stable local namespace. Its product
-        # segment is authoritative for the concise scope slug; the shared
-        # index/matrix may use a qualified or supplemental product ID.
+        # Package scopes may use the local folder slug, the canonical
+        # catalogue ID, or its explicit namespace-stripped form. Keep these
+        # as identity aliases; display names are labels and may legitimately
+        # differ between a product/API surface and its catalogue grouping.
         package_slug = folder.removeprefix("google_").removesuffix("_engine_ecosystem")
+        accepted_slugs = {package_slug}
+        if isinstance(canonical_slug, str):
+            accepted_slugs.add(canonical_slug)
+            for prefix in ("google_", "engine_extension_"):
+                if canonical_slug.startswith(prefix):
+                    accepted_slugs.add(canonical_slug.removeprefix(prefix))
         if (
             not isinstance(scope_slug, str)
-            or scope_slug != package_slug
+            or scope_slug not in accepted_slugs
             or not isinstance(product.get("name"), str)
             or not product.get("name", "").strip()
             or canonical_slug != matrix_row.get("product_slug")
