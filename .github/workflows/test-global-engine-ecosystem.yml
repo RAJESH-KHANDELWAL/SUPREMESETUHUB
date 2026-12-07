@@ -37,6 +37,25 @@ jobs:
         env:
           PYTHONPATH: .
         run: python -m pytest backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.py -q
+      - name: Run every Google ENGINE package test
+        env:
+          PYTHONPATH: .
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+          package_count=$(find "$engine_root" -mindepth 1 -maxdepth 1 -type d -name 'google_*_engine_ecosystem' | wc -l)
+          mapfile -d '' package_tests < <(find "$engine_root" -mindepth 2 -maxdepth 2 -type f \\( -name 'test_manager.py' -o -name 'test.py' \\) -print0 | sort -z)
+          if [[ "$package_count" -ne 147 ]]; then
+            echo "Expected 147 Google ENGINE package directories; found $package_count."
+            exit 1
+          fi
+          if [[ "${#package_tests[@]}" -ne "$((package_count * 2))" ]]; then
+            echo "Expected 2 test files per package ($((package_count * 2))); found ${#package_tests[@]}."
+            exit 1
+          fi
+          python -m pytest --import-mode=importlib -q "${package_tests[@]}"
+
       - name: Run Google ENGINE PHP ecosystem tests
         run: php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
       - name: Run root Google Engine CI entry point
