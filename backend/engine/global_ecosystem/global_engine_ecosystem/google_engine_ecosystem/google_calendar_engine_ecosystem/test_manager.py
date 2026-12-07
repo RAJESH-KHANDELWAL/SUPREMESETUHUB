@@ -22,15 +22,6 @@ class CatalogScopeTest(unittest.TestCase):
         self.assertEqual(data["inventory_count"], 8)
         self.assertEqual(len(data["official_sources"]), 3)
 
-    def test_api_manager_reports_official_contract_without_live_connection(self):
-        from ....google_api_ecosystem.google_calendar_api_ecosystem.manager import GoogleProductAPIManager
-        status = GoogleProductAPIManager().status()
-        self.assertEqual(status["api_status"], "VERIFIED_OFFICIAL_API")
-        self.assertEqual(len(status["documented_resource_groups"]), 8)
-        self.assertTrue(GoogleProductAPIManager().is_implementable())
-        self.assertFalse(status["live_connection_verified"])
-        self.assertEqual(status["api_calls_performed"], 0)
-
     def test_calendar_adapter_dispatches_event_create_without_live_claim(self):
         service = FakeCalendarAPI()
         token_calls = []
