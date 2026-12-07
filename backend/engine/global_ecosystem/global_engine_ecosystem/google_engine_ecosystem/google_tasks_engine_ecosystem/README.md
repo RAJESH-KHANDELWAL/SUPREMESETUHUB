@@ -1,5 +1,9 @@
-# Google Tasks — ENGINE ecosystem
+# Google Tasks API — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/tasks/reference/rest
 
-This is the repository's engine view of **Google Tasks**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents task lists and tasks resources and create, list, get, update, delete, move and clear methods.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.
