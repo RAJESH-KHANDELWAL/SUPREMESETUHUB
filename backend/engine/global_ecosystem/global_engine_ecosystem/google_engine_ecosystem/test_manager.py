@@ -3,6 +3,11 @@ from copy import deepcopy
 from datetime import date
 import json
 from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+
+import pytest
 
 from . import manager as manager_module
 from .catalog import CHILD_ECOSYSTEMS
@@ -322,3 +327,50 @@ def test_manager_status_reports_runtime_registry_observability():
     php_manager = Path(__file__).resolve().with_name("manager.php").read_text(encoding="utf-8")
     assert "'registered_runtime_item_count' => null" in php_manager
     assert "'runtime_registry_available' => false" in php_manager
+
+def _php_manager_status_error(index_data):
+    php = shutil.which("php")
+    if php is None:
+        pytest.skip("PHP CLI is not installed")
+
+    with tempfile.TemporaryDirectory() as temporary_directory:
+        root = Path(temporary_directory)
+        manager_path = root / "manager.php"
+        manager_path.write_text(
+            Path(__file__).with_name("manager.php").read_text(encoding="utf-8"),
+            encoding="utf-8",
+        )
+        (root / "product_ecosystem_index.json").write_text(
+            json.dumps(index_data),
+            encoding="utf-8",
+        )
+        script = (
+            f"require {json.dumps(str(manager_path))}; "
+            "try { GoogleEngineEcosystemManager::status(); echo 'ACCEPTED'; } "
+            "catch (Throwable $error) { echo $error->getMessage(); }"
+        )
+        result = subprocess.run(
+            [php, "-r", script],
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        return result.stdout
+
+
+def test_php_manager_rejects_product_ecosystems_json_object_instead_of_list():
+    index = deepcopy(manager_module.load_index())
+    index["product_ecosystems"] = {
+        str(position): row
+        for position, row in enumerate(index["product_ecosystems"])
+    }
+
+    assert _php_manager_status_error(index) == "ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST"
+
+
+def test_php_manager_rejects_product_row_json_array_instead_of_object():
+    index = deepcopy(manager_module.load_index())
+    index["product_ecosystems"][0] = ["not", "a", "product", "object"]
+
+    assert _php_manager_status_error(index) == "ENGINE_PRODUCT_ROW_MUST_BE_AN_OBJECT:0"
+
