@@ -256,11 +256,24 @@
     {
       "package": "google_slides_engine_ecosystem",
       "product_slug": "google_slides",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_PRESENTATIONS",
+        "GET_PRESENTATIONS_AND_PAGES",
+        "BATCH_UPDATE_PRESENTATION_CONTENT_AND_LAYOUT",
+        "CREATE_AND_UPDATE_SLIDES_AND_PAGE_ELEMENTS",
+        "GET_PAGE_THUMBNAILS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Slides API official REST API reference",
+          "url": "https://developers.google.com/workspace/slides/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official REST reference documents presentations and pages resources, including create/get/batchUpdate, page get and thumbnail methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_forms_engine_ecosystem",
@@ -305,11 +318,23 @@
     {
       "package": "google_tasks_engine_ecosystem",
       "product_slug": "tasks",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "LIST_AND_MANAGE_TASK_LISTS",
+        "CREATE_AND_GET_TASKS",
+        "UPDATE_AND_DELETE_TASKS",
+        "MOVE_TASKS_AND_CLEAR_COMPLETED_TASKS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Tasks API official REST API reference",
+          "url": "https://developers.google.com/tasks/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official REST reference documents task lists and tasks resources and create, list, get, update, delete, move and clear methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_jamboard_engine_ecosystem",
