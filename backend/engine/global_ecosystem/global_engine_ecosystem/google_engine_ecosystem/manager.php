@@ -47,21 +47,84 @@ final class GoogleEngineEcosystemManager
         if (!is_array($products) || count($products) !== $data['layer_package_count']) {
             throw new UnexpectedValueException('ENGINE_PRODUCT_INDEX_COUNT_MISMATCH');
         }
+        $productIds = [];
+        $folders = [];
+        $supplementalCount = 0;
+        $requiredProductFields = [
+            'product_id', 'product_name', 'folder', 'path',
+            'technical_mapping_status', 'live_connection_verified',
+        ];
         foreach ($products as $position => $row) {
             if (!is_array($row)) {
                 throw new UnexpectedValueException('ENGINE_PRODUCT_ROW_MUST_BE_AN_OBJECT:' . $position);
             }
-            $status = $row['technical_mapping_status'] ?? null;
+            foreach ($requiredProductFields as $field) {
+                if (!array_key_exists($field, $row)) {
+                    throw new UnexpectedValueException('ENGINE_PRODUCT_ROW_MISSING_FIELD:' . $position . ':' . $field);
+                }
+            }
+            $productId = $row['product_id'];
+            $productName = $row['product_name'];
+            $folder = $row['folder'];
+            $path = $row['path'];
+            if (!is_string($productId) || trim($productId) === '' || $productId !== trim($productId)) {
+                throw new UnexpectedValueException('ENGINE_PRODUCT_ID_REQUIRED:' . $position);
+            }
+            if (!is_string($productName) || trim($productName) === '') {
+                throw new UnexpectedValueException('ENGINE_PRODUCT_NAME_REQUIRED:' . $position);
+            }
+            if (!is_string($path) || trim($path) === '') {
+                throw new UnexpectedValueException('ENGINE_PRODUCT_PATH_REQUIRED:' . $position);
+            }
+            if (!is_string($folder) || preg_match('/^[a-z0-9_]+$/D', $folder) !== 1
+                || !str_starts_with($folder, 'google_') || !str_ends_with($folder, '_engine_ecosystem')) {
+                throw new UnexpectedValueException('INVALID_ENGINE_PRODUCT_FOLDER:' . $position);
+            }
+            $expectedPath = 'backend/engine/global_ecosystem/global_engine_ecosystem/'
+                . 'google_engine_ecosystem/' . $folder;
+            if ($path !== $expectedPath) {
+                throw new UnexpectedValueException('ENGINE_PRODUCT_PATH_FOLDER_MISMATCH:' . $productId);
+            }
+            if (isset($productIds[$productId])) {
+                throw new UnexpectedValueException('DUPLICATE_ENGINE_PRODUCT_ID:' . $productId);
+            }
+            if (isset($folders[$folder])) {
+                throw new UnexpectedValueException('DUPLICATE_ENGINE_PRODUCT_FOLDER:' . $folder);
+            }
+            $status = $row['technical_mapping_status'];
             if (!is_string($status) || !in_array($status, self::MAPPING_STATUSES, true)) {
                 throw new UnexpectedValueException('INVALID_ENGINE_TECHNICAL_MAPPING_STATUS:' . $position);
             }
-            $live = $row['live_connection_verified'] ?? null;
+            $live = $row['live_connection_verified'];
             if (!is_bool($live)) {
                 throw new UnexpectedValueException('ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:' . $position);
             }
             if (($status === 'LIVE_INTEGRATION_VERIFIED') !== $live) {
                 throw new UnexpectedValueException('ENGINE_LIVE_CONNECTION_STATUS_MISMATCH:' . $position);
             }
+            $inventoryClass = $row['inventory_class'] ?? null;
+            if ($inventoryClass === 'SUPPLEMENTAL_ENGINE_NAMESPACE') {
+                $supplementalCount++;
+                if (!str_starts_with($productId, 'engine_extension_')) {
+                    throw new UnexpectedValueException('INVALID_ENGINE_SUPPLEMENTAL_PRODUCT_ID:' . $productId);
+                }
+            } elseif ($inventoryClass !== null) {
+                throw new UnexpectedValueException('INVALID_ENGINE_INVENTORY_CLASS:' . $productId);
+            } elseif (str_starts_with($productId, 'engine_extension_')) {
+                throw new UnexpectedValueException('ENGINE_SUPPLEMENTAL_PRODUCT_MISSING_CLASSIFICATION:' . $productId);
+            }
+            $productIds[$productId] = true;
+            $folders[$folder] = true;
+        }
+        if ($supplementalCount !== $data['supplemental_engine_namespace_count']) {
+            throw new UnexpectedValueException('ENGINE_SUPPLEMENTAL_NAMESPACE_COUNT_MISMATCH');
+        }
+        $canonicalCount = count($products) - $supplementalCount;
+        if ($canonicalCount !== $data['canonical_core_product_count']) {
+            throw new UnexpectedValueException('ENGINE_CANONICAL_CORE_PRODUCT_COUNT_MISMATCH');
+        }
+        if ($canonicalCount + $supplementalCount !== $data['layer_package_count']) {
+            throw new UnexpectedValueException('ENGINE_INVENTORY_CLASS_COUNTS_DO_NOT_RECONCILE');
         }
         return $data;
     }
