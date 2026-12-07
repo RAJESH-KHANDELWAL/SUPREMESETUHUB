@@ -49,6 +49,10 @@ class CatalogScopeTest(unittest.TestCase):
         with self.assertRaisesRegex(TypeError, "PAYLOAD_MUST_BE_A_DICTIONARY"):
             engine.execute("list", "invalid")
 
+    def test_unconfigured_engine_cannot_execute(self):
+        with self.assertRaisesRegex(RuntimeError, "HANDLER_NOT_CONFIGURED"):
+            ProviderEngine().execute("list")
+
     def test_non_callable_handler_is_rejected(self):
         with self.assertRaisesRegex(TypeError, "HANDLER_MUST_BE_CALLABLE"):
             ProviderEngine(object())
