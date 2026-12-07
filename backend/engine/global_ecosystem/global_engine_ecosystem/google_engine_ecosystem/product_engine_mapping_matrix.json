@@ -432,11 +432,25 @@
     {
       "package": "google_analytics_engine_ecosystem",
       "product_slug": "analytics",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_ANALYTICS_ACCOUNTS_AND_PROPERTIES",
+        "MANAGE_DATA_STREAMS",
+        "MANAGE_CUSTOM_DIMENSIONS_AND_METRICS",
+        "MANAGE_KEY_EVENTS",
+        "MANAGE_GOOGLE_ADS_AND_FIREBASE_LINKS",
+        "READ_ACCOUNT_SUMMARIES_AND_CHANGE_HISTORY"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Analytics official REST API reference",
+          "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest",
+          "source_owner": "Google",
+          "evidence": "Official Google Analytics Admin API REST reference documents account, property, data stream, key event, custom dimension/metric, link and access-report resources. Alpha/beta availability is version-dependent."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_tag_manager_engine_ecosystem",
@@ -522,11 +536,25 @@
     {
       "package": "google_bigquery_engine_ecosystem",
       "product_slug": "bigquery",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_PROJECTS_AND_DATASETS",
+        "MANAGE_TABLES_AND_SCHEMAS",
+        "RUN_QUERY_JOBS",
+        "GET_QUERY_RESULTS",
+        "MANAGE_ROUTINES_AND_MODELS",
+        "STREAM_TABLE_DATA"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google BigQuery official REST API reference",
+          "url": "https://cloud.google.com/bigquery/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official BigQuery API v2 REST reference documents projects, datasets, jobs, models, routines, tables, table data and row access policies, including query and job execution methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_look_studio_engine_ecosystem",
@@ -752,29 +780,67 @@
     {
       "package": "google_speech_engine_ecosystem",
       "product_slug": "google_speech",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "RECOGNIZE_SPEECH_SYNCHRONOUSLY",
+        "RECOGNIZE_SPEECH_ASYNCHRONOUSLY",
+        "MANAGE_RECOGNITION_CONFIGURATIONS",
+        "MANAGE_CUSTOM_CLASSES_AND_PHRASE_SETS",
+        "TRACK_LONG_RUNNING_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Speech-to-Text official REST API reference",
+          "url": "https://cloud.google.com/speech-to-text/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Speech-to-Text REST reference documents recognition methods, long-running operations, custom classes and phrase sets."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_text_to_speech_engine_ecosystem",
       "product_slug": "google_text_to_speech",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SYNTHESIZE_SPEECH",
+        "LIST_SUPPORTED_VOICES",
+        "SYNTHESIZE_LONG_AUDIO_ASYNCHRONOUSLY",
+        "TRACK_LONG_RUNNING_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Text-to-Speech official REST API reference",
+          "url": "https://cloud.google.com/text-to-speech/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Text-to-Speech REST reference documents text synthesis, supported voices and long-audio synthesis operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_vision_engine_ecosystem",
       "product_slug": "google_vision",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "ANNOTATE_IMAGES",
+        "ANNOTATE_FILES_ASYNCHRONOUSLY",
+        "RUN_BATCH_IMAGE_ANNOTATION",
+        "MANAGE_LONG_RUNNING_OPERATIONS",
+        "PRODUCT_SEARCH_RESOURCES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Vision official REST API reference",
+          "url": "https://cloud.google.com/vision/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Vision API v1 REST reference documents image and file annotation methods, asynchronous batch processing, operations and product search resource groups."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_document_ai_engine_ecosystem",
@@ -1017,11 +1083,25 @@
     {
       "package": "google_cloud_firestore_engine_ecosystem",
       "product_slug": "cloud_firestore",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_DATABASES",
+        "CREATE_READ_UPDATE_AND_DELETE_DOCUMENTS",
+        "RUN_QUERIES_AND_AGGREGATIONS",
+        "BATCH_READ_AND_WRITE_DOCUMENTS",
+        "MANAGE_TRANSACTIONS",
+        "IMPORT_AND_EXPORT_DOCUMENTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Firestore official REST API reference",
+          "url": "https://cloud.google.com/firestore/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Firestore REST reference documents databases, documents, transactions, queries, aggregation, import/export, indexes and operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_realtime_database_engine_ecosystem",
