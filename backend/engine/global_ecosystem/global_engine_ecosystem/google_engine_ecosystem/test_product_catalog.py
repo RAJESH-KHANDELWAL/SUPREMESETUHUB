@@ -46,6 +46,12 @@ class ProductCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ENGINE_PRODUCT_NAME_REQUIRED"):
             product_catalog._validate_index(data)
 
+    def test_rejects_folder_path_separators(self):
+        data = product_catalog.load_index()
+        data["product_ecosystems"][0]["folder"] = "google_bad\\folder_engine_ecosystem"
+        with self.assertRaisesRegex(ValueError, "INVALID_ENGINE_PRODUCT_FOLDER"):
+            product_catalog._validate_index(data)
+
     def test_rejects_product_path_folder_mismatch(self):
         data = product_catalog.load_index()
         data["product_ecosystems"][0]["path"] = "backend/other/location"
