@@ -134,6 +134,37 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
         self.assertEqual(outcomes.count("duplicate"), 11)
         self.assertEqual(runtime.health()["registered_operation_count"], 1)
 
+    def test_concurrent_executions_persist_isolated_metadata(self):
+        storage = MemoryStorage()
+        runtime = GoogleEngineRuntime(storage=storage)
+        worker_count = 8
+        barrier = Barrier(worker_count)
+
+        def echo_after_barrier(payload):
+            barrier.wait()
+            return payload
+
+        runtime.register("parallel-echo", echo_after_barrier)
+        payloads = [{"worker": index} for index in range(worker_count)]
+
+        with ThreadPoolExecutor(max_workers=worker_count) as pool:
+            results = list(
+                pool.map(lambda payload: runtime.execute("parallel-echo", payload), payloads)
+            )
+
+        execution_ids = {result["execution_id"] for result in results}
+        self.assertEqual(len(execution_ids), worker_count)
+        self.assertEqual(len(storage.records), worker_count)
+        self.assertEqual(
+            {str(result["output"]) for result in results},
+            {str(payload) for payload in payloads},
+        )
+        for result in results:
+            persisted = runtime.get_execution(result["execution_id"])
+            self.assertEqual(persisted["status"], "SUCCEEDED")
+            self.assertEqual(persisted["operation"], "parallel-echo")
+            self.assertNotIn("output", persisted)
+
     def test_handler_runs_outside_registry_lock(self):
         runtime = GoogleEngineRuntime()
         runtime.register("slow", lambda payload: payload)
