@@ -135,6 +135,11 @@ def audit_structure() -> dict[str, Any]:
     index_identity_mismatches: list[str] = []
     index_mapping_status_mismatches: list[str] = []
     index_live_status_mismatches: list[str] = []
+    scope_identity_mismatches: list[str] = []
+    scope_mapping_status_mismatches: list[str] = []
+    scope_live_status_mismatches: list[str] = []
+    scope_schema_issues: list[str] = []
+    scope_source_mismatches: list[str] = []
     index_canonical_count = 0
     index_supplemental_count = 0
     index_classification_issues: list[str] = []
@@ -188,6 +193,62 @@ def audit_structure() -> dict[str, Any]:
         except (ValueError, AttributeError) as exc:
             index_error = str(exc)
 
+    # Reconcile every package-local scope declaration with the canonical index and matrix.
+    index_by_folder = {
+        row.get("folder"): row
+        for row in (index or {}).get("product_ecosystems", [])
+        if isinstance(row, dict) and isinstance(row.get("folder"), str)
+    }
+    for folder in folders:
+        scope_path = ROOT / folder / "catalog_scope.json"
+        scope, scope_error = _read_json(scope_path, f"{folder} catalog scope")
+        if scope is None:
+            scope_schema_issues.append(f"{folder}: {scope_error or 'catalog scope unreadable'}")
+            continue
+        product = scope.get("product")
+        if not isinstance(product, dict):
+            scope_schema_issues.append(f"{folder}: product must be an object")
+            continue
+        index_row = index_by_folder.get(folder)
+        matrix_row = matrix_by_package.get(folder)
+        if index_row is None or matrix_row is None:
+            scope_identity_mismatches.append(folder)
+            continue
+        if (
+            product.get("slug") != index_row.get("product_id")
+            or product.get("slug") != matrix_row.get("product_slug")
+            or product.get("name") != index_row.get("product_name")
+        ):
+            scope_identity_mismatches.append(folder)
+        ecosystem = scope.get("ecosystem")
+        if not isinstance(ecosystem, list) or "engine" not in ecosystem:
+            scope_schema_issues.append(f"{folder}: ecosystem must include engine")
+        if scope.get("mapping_status") != matrix_row.get("mapping_status"):
+            scope_mapping_status_mismatches.append(folder)
+        boundary = scope.get("execution_boundary")
+        if boundary is not None:
+            if not isinstance(boundary, dict):
+                scope_schema_issues.append(f"{folder}: execution_boundary must be an object")
+            elif boundary.get("live_connection_verified") is not matrix_row.get("live_integration_verified"):
+                scope_live_status_mismatches.append(folder)
+        scope_sources = scope.get("official_sources", [])
+        matrix_sources = matrix_row.get("official_technical_sources", [])
+        if not isinstance(scope_sources, list):
+            scope_schema_issues.append(f"{folder}: official_sources must be a list")
+            scope_sources = []
+        if not isinstance(matrix_sources, list):
+            matrix_sources = []
+        scope_urls = {
+            source.get("url") for source in scope_sources
+            if isinstance(source, dict) and isinstance(source.get("url"), str)
+        }
+        missing_urls = {
+            source.get("url") for source in matrix_sources
+            if isinstance(source, dict) and isinstance(source.get("url"), str)
+        } - scope_urls
+        if missing_urls:
+            scope_source_mismatches.append(folder)
+
     matrix_count_matches = matrix_count == len(folders)
     matrix_inventory_matches = (
         matrix_count_matches
@@ -207,6 +268,11 @@ def audit_structure() -> dict[str, Any]:
         and not index_identity_mismatches
         and not index_mapping_status_mismatches
         and not index_live_status_mismatches
+        and not scope_identity_mismatches
+        and not scope_mapping_status_mismatches
+        and not scope_live_status_mismatches
+        and not scope_schema_issues
+        and not scope_source_mismatches
         and not index_classification_issues
         and index_canonical_count == index.get("canonical_core_product_count", -1)
         and index_supplemental_count == index.get("supplemental_engine_namespace_count", -1)
@@ -253,6 +319,11 @@ def audit_structure() -> dict[str, Any]:
         "index_identity_mismatches": sorted(index_identity_mismatches),
         "index_mapping_status_mismatches": sorted(index_mapping_status_mismatches),
         "index_live_status_mismatches": sorted(index_live_status_mismatches),
+        "scope_identity_mismatches": sorted(scope_identity_mismatches),
+        "scope_mapping_status_mismatches": sorted(scope_mapping_status_mismatches),
+        "scope_live_status_mismatches": sorted(scope_live_status_mismatches),
+        "scope_schema_issues": sorted(scope_schema_issues),
+        "scope_source_mismatches": sorted(scope_source_mismatches),
         "index_error": index_error,
         "required_package_files": list(REQUIRED),
         "missing_package_files": missing,
