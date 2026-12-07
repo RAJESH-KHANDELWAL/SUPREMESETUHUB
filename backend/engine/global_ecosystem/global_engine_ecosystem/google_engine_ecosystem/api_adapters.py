@@ -75,9 +75,9 @@ def build_drive_engine(
             or parsed_path.query
             or parsed_path.fragment
             or decoded_path.startswith("//")
-            or decoded_path.startswith("\\\\")
+            or decoded_path.startswith("\\")
             or any(part == ".." for part in relative_path.split("/"))
-            or "\\\\" in decoded_path
+            or "\\" in decoded_path
             or any(ord(character) < 32 for character in path)
         ):
             raise ValueError("DRIVE_REQUEST_PATH_MUST_BE_RELATIVE")
