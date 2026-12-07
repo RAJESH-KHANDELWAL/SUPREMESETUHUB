@@ -76,9 +76,9 @@ def register_google_api_adapters(
     drive_access_token_provider: Callable[[], str] | None = None,
 ) -> dict[str, Any]:
     """Register only explicitly supplied API services in an ENGINE registry."""
-    register = getattr(registry, "register", None)
-    if not callable(register):
-        raise TypeError("ENGINE_REGISTRY_MUST_EXPOSE_REGISTER")
+    register_many = getattr(registry, "register_many", None)
+    if not callable(register_many):
+        raise TypeError("ENGINE_REGISTRY_MUST_EXPOSE_ATOMIC_REGISTER_MANY")
     if drive_service is not None and drive_access_token_provider is None:
         raise ValueError("DRIVE_ACCESS_TOKEN_PROVIDER_REQUIRED")
     if drive_service is None and drive_access_token_provider is not None:
@@ -94,10 +94,9 @@ def register_google_api_adapters(
             drive_service, drive_access_token_provider
         )
 
-    registered: dict[str, Any] = {}
-    for key, engine in engines.items():
-        registered[key] = register(key, engine)
-    return registered
+    # The registry performs conflict detection and insertion under one lock.
+    # This prevents a Gmail+Drive batch from leaving only one product installed.
+    return register_many(engines)
 
 
 __all__ = [
