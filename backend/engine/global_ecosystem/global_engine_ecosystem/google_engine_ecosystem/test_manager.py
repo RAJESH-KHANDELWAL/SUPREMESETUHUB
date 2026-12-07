@@ -253,3 +253,60 @@ def test_engine_registry_register_many_rejects_duplicate_batch_without_mutation(
         raise AssertionError("Duplicate normalized IDs must be rejected")
 
     assert registry.count() == 0
+
+def test_gmail_adapter_rejects_missing_or_wrongly_typed_fields_before_api_call():
+    class FakeGmailAPI:
+        def __init__(self):
+            self.calls = 0
+
+        def send_email(self, **kwargs):
+            self.calls += 1
+            return {}
+
+    service = FakeGmailAPI()
+    manager = GoogleEngineEcosystemManager()
+    manager.register_api_adapters(gmail_service=service)
+    engine = manager.get("google.gmail")
+
+    invalid_payloads = [
+        {"to": "", "subject": "Subject", "body": "Body"},
+        {"to": "person@example.com", "subject": None, "body": "Body"},
+        {"to": "person@example.com", "subject": "Subject", "body": "Body", "cc": 7},
+    ]
+    for payload in invalid_payloads:
+        try:
+            engine.execute("send_email", payload)
+        except (TypeError, ValueError):
+            pass
+        else:
+            raise AssertionError("Invalid Gmail payload must be rejected")
+    assert service.calls == 0
+
+
+def test_drive_adapter_rejects_invalid_request_before_token_acquisition():
+    class FakeDriveAPI:
+        def request(self, method, path, **kwargs):
+            raise AssertionError("Invalid request must not reach API service")
+
+    token_calls = []
+    manager = GoogleEngineEcosystemManager()
+    manager.register_api_adapters(
+        drive_service=FakeDriveAPI(),
+        drive_access_token_provider=lambda: token_calls.append("called") or "offline-token",
+    )
+    engine = manager.get("google.drive")
+
+    invalid_payloads = [
+        {"method": "TRACE", "path": "/files"},
+        {"method": "GET", "path": "https://attacker.example/files"},
+        {"method": "GET", "path": "/files", "query": "not-a-dictionary"},
+        {"method": "POST", "path": "/files", "body": "not-json-data"},
+    ]
+    for payload in invalid_payloads:
+        try:
+            engine.execute("request", payload)
+        except (TypeError, ValueError):
+            pass
+        else:
+            raise AssertionError("Invalid Drive request must be rejected")
+    assert token_calls == []
