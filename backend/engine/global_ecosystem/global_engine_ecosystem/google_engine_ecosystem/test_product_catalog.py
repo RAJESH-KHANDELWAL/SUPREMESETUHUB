@@ -24,6 +24,14 @@ class ProductCatalogTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len(folders), len(set(folders)))
 
+    def test_list_products_rejects_invalid_mapping_status(self):
+        with self.assertRaisesRegex(ValueError, "INVALID_ENGINE_TECHNICAL_MAPPING_STATUS"):
+            product_catalog.list_products("INVALID_STATUS")
+
+    def test_list_products_rejects_non_string_mapping_status(self):
+        with self.assertRaisesRegex(ValueError, "INVALID_ENGINE_TECHNICAL_MAPPING_STATUS"):
+            product_catalog.list_products(123)
+
     def test_lookup_requires_a_valid_id(self):
         with self.assertRaisesRegex(ValueError, "VALID_ENGINE_PRODUCT_ID_REQUIRED"):
             product_catalog.get_product("  ")
