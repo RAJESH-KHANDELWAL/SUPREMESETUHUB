@@ -24,7 +24,7 @@ def test_calendar_adapter_dispatches_documented_events_and_calendar_routes():
 
     assert "google.calendar" in registered
     engine = manager.get("google.calendar")
-    assert engine.health()["status"] == "READY"
+    assert engine.health()["status"] == "ADAPTER_CONFIGURED"
 
     result = engine.execute(
         "create_event",
