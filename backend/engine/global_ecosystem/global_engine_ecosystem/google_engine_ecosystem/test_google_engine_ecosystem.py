@@ -27,7 +27,7 @@ def test_google_engine_structure_audit_is_complete():
     assert audit["index_supplemental_namespace_count"] == 18
     assert audit["index_classification_issues"] == []
     assert audit["matrix_inventory_matches"] is True
-    assert audit["index_inventory_matches"] is True
+    assert audit["index_inventory_matches"] is True, audit
     assert audit["missing_package_files"] == {}
     assert audit["status"] == "ok"
 
