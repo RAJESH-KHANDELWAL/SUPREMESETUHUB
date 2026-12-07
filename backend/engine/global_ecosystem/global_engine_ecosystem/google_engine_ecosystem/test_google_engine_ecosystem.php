@@ -145,6 +145,13 @@ try {
     assertGoogleEngineTest($exception->getMessage() === 'INVALID_ENGINE_TECHNICAL_MAPPING_STATUS', 'invalid status error contract mismatch');
 }
 
+try {
+    GoogleEngineEcosystemManager::listProducts(123);
+    assertGoogleEngineTest(false, 'non-string product status must be rejected');
+} catch (InvalidArgumentException $exception) {
+    assertGoogleEngineTest($exception->getMessage() === 'INVALID_ENGINE_TECHNICAL_MAPPING_STATUS', 'non-string status error contract mismatch');
+}
+
 $normalized = GoogleEngineEcosystemManager::normalizeOperation([
     'operation_id' => '  offline-smoke  ',
     'operation_type' => '  INSPECT  ',
