@@ -46,7 +46,7 @@ The root `structure_audit.py` checks package/file parity. Missing evidence is re
 ## Current inventory snapshot
 **Repository snapshot: 2026-12-07.** The Google ENGINE provider root contains **147 direct `*_engine_ecosystem` package directories**: **129 canonical CORE-aligned packages** plus **18 supplemental ENGINE namespaces**. These are repository-defined inventory counts, not an official Google product, API, or internal-engine census.
 
-The product index and mapping matrix each contain 147 unique package records and reconcile with the 147 direct package directories. The current evidence baseline is **62 packages with official technical evidence recorded, 85 packages pending product-specific technical mapping, and 0 verified live integrations**. Official documentation evidence does not by itself prove that a runnable provider adapter, OAuth authorization, or live connection exists.
+The product index and mapping matrix each contain 147 unique package records and reconcile with the 147 direct package directories. The current evidence baseline is **64 packages with official technical evidence recorded, 83 packages pending product-specific technical mapping, and 0 verified live integrations**. Official documentation evidence does not by itself prove that a runnable provider adapter, OAuth authorization, or live connection exists.
 
 See `README.md`, `product_ecosystem_index.json`, `product_engine_mapping_matrix.json`, and `structure_audit.py` for the detailed inventory and validation contract.
 
