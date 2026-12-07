@@ -209,7 +209,8 @@ final class GoogleEngineEcosystemManager
                 === ($index['layer_package_count'] ?? count($products))
             ),
             'live_connection_verified_count' => $liveCount,
-            'registered_runtime_item_count' => 0,
+            'registered_runtime_item_count' => null,
+            'runtime_registry_available' => false,
             'live_connection_verified' => $liveCount > 0,
             'remote_workloads_executed' => 0,
         ];
