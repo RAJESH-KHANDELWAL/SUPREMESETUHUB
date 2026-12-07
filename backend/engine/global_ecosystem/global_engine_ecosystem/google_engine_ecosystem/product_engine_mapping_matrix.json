@@ -215,20 +215,43 @@
     {
       "package": "google_docs_engine_ecosystem",
       "product_slug": "docs",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "GET_DOCUMENTS",
+        "CREATE_DOCUMENTS",
+        "BATCH_UPDATE_DOCUMENT_CONTENT_AND_FORMATTING"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Docs official REST API reference",
+          "url": "https://developers.google.com/workspace/docs/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Google Docs API v1 REST reference documents documents.get, documents.create and documents.batchUpdate for reading and modifying document content and structure."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_sheets_engine_ecosystem",
       "product_slug": "sheets",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "GET_AND_CREATE_SPREADSHEETS",
+        "BATCH_UPDATE_SPREADSHEETS",
+        "READ_AND_WRITE_CELL_VALUES",
+        "MANAGE_SHEETS_AND_DEVELOPER_METADATA"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Sheets official REST API reference",
+          "url": "https://developers.google.com/workspace/sheets/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Google Sheets API v4 REST reference documents spreadsheets, sheets, values and developerMetadata resources for reading and writing spreadsheet data."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_slides_engine_ecosystem",
@@ -242,11 +265,24 @@
     {
       "package": "google_forms_engine_ecosystem",
       "product_slug": "google_forms",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "GET_AND_CREATE_FORMS",
+        "BATCH_UPDATE_FORMS",
+        "LIST_AND_READ_RESPONSES",
+        "MANAGE_RESPONSE_WATCHES",
+        "SET_PUBLISH_SETTINGS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Forms official REST API reference",
+          "url": "https://developers.google.com/workspace/forms/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Google Forms API v1 REST reference documents forms, responses and watches resources, including create, get, batchUpdate, response listing and watch lifecycle operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_sites_engine_ecosystem",
@@ -341,11 +377,21 @@
     {
       "package": "google_routes_engine_ecosystem",
       "product_slug": "google_routes",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "COMPUTE_ROUTES",
+        "COMPUTE_ROUTE_MATRIX"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Maps Routes official REST API reference",
+          "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Google Maps Routes API v2 REST reference documents computeRoutes and computeRouteMatrix methods for route and distance calculations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_geocoding_engine_ecosystem",
@@ -503,11 +549,23 @@
     {
       "package": "google_cloud_storage_engine_ecosystem",
       "product_slug": "google_cloud_storage",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_BUCKETS",
+        "MANAGE_OBJECTS",
+        "UPLOAD_AND_DOWNLOAD_OBJECTS",
+        "MANAGE_OBJECT_METADATA_AND_ACL"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Storage official REST API reference",
+          "url": "https://cloud.google.com/storage/docs/json_api/v1",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Storage JSON API v1 documentation defines programmatic access to manipulate Cloud Storage resources through REST, including buckets and objects."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_dns_engine_ecosystem",
@@ -539,11 +597,23 @@
     {
       "package": "google_cloud_run_engine_ecosystem",
       "product_slug": "cloud_run",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_CLOUD_RUN_SERVICES",
+        "MANAGE_JOBS_AND_EXECUTIONS",
+        "READ_AND_MANAGE_REVISIONS_AND_OPERATIONS",
+        "MANAGE_IAM_POLICIES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Run official REST API reference",
+          "url": "https://cloud.google.com/run/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Run Admin API REST reference documents service, job, execution, revision, task and operation resources and lifecycle methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_functions_engine_ecosystem",
@@ -566,11 +636,24 @@
     {
       "package": "google_pub_sub_engine_ecosystem",
       "product_slug": "pub_sub",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_TOPICS",
+        "PUBLISH_MESSAGES",
+        "MANAGE_SUBSCRIPTIONS",
+        "PULL_AND_ACKNOWLEDGE_MESSAGES",
+        "MANAGE_SCHEMAS_AND_SNAPSHOTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Pub/Sub official REST API reference",
+          "url": "https://cloud.google.com/pubsub/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Pub/Sub API v1 REST reference documents topics, subscriptions, schemas and snapshots, including publish, pull and resource lifecycle methods."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_workspace_marketplace_engine_ecosystem",
@@ -647,11 +730,24 @@
     {
       "package": "google_translate_engine_ecosystem",
       "product_slug": "google_translate",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "TRANSLATE_TEXT",
+        "DETECT_LANGUAGE",
+        "LIST_SUPPORTED_LANGUAGES",
+        "TRANSLATE_DOCUMENTS",
+        "MANAGE_GLOSSARIES_AND_MODELS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Translation official REST API reference",
+          "url": "https://cloud.google.com/translate/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Cloud Translation API REST reference documents v3 projects and locations methods for text/document translation, language detection, supported languages, glossaries and models."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_speech_engine_ecosystem",
@@ -791,11 +887,24 @@
     {
       "package": "google_apps_script_engine_ecosystem",
       "product_slug": "google_apps_script",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_SCRIPT_PROJECTS",
+        "CREATE_AND_MANAGE_DEPLOYMENTS",
+        "MANAGE_SCRIPT_VERSIONS",
+        "RUN_SCRIPT_FUNCTIONS",
+        "LIST_SCRIPT_PROCESS_EXECUTIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Apps Script official REST API reference",
+          "url": "https://developers.google.com/apps-script/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Official Apps Script API REST reference documents processes, projects, deployments, versions and scripts resources for managing and executing Apps Script projects."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_blogger_engine_ecosystem",
