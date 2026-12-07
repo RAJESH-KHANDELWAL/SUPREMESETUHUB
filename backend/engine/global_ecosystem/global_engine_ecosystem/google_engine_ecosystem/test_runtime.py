@@ -165,6 +165,55 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
             self.assertEqual(persisted["operation"], "parallel-echo")
             self.assertNotIn("output", persisted)
 
+    def test_concurrent_success_and_failure_persist_isolated_safe_metadata(self):
+        storage = MemoryStorage()
+        runtime = GoogleEngineRuntime(storage=storage)
+        worker_count = 8
+        barrier = Barrier(worker_count)
+        secret = "Bearer concurrent-sensitive-token"
+
+        def mixed_handler(payload):
+            barrier.wait()
+            if payload["should_fail"]:
+                raise RuntimeError(f"{secret}: worker={payload['worker']}")
+            return {"worker": payload["worker"]}
+
+        runtime.register("parallel-mixed", mixed_handler)
+        payloads = [
+            {"worker": index, "should_fail": index % 2 == 1}
+            for index in range(worker_count)
+        ]
+
+        with ThreadPoolExecutor(max_workers=worker_count) as pool:
+            results = list(
+                pool.map(lambda payload: runtime.execute("parallel-mixed", payload), payloads)
+            )
+
+        self.assertEqual(len({result["execution_id"] for result in results}), worker_count)
+        self.assertEqual(len(storage.records), worker_count)
+        results_by_worker = {
+            result.get("output", {}).get("worker", result.get("execution_id")): result
+            for result in results
+        }
+
+        for payload, result in zip(payloads, results):
+            persisted = runtime.get_execution(result["execution_id"])
+            self.assertEqual(persisted["operation"], "parallel-mixed")
+            self.assertNotIn("output", persisted)
+            self.assertNotIn(secret, str(persisted))
+            if payload["should_fail"]:
+                self.assertEqual(result["status"], "FAILED")
+                self.assertEqual(persisted["status"], "FAILED")
+                self.assertEqual(persisted["error"]["type"], "RuntimeError")
+                self.assertEqual(
+                    persisted["error"]["message"], "HANDLER_EXECUTION_FAILED"
+                )
+            else:
+                self.assertEqual(result["status"], "SUCCEEDED")
+                self.assertEqual(result["output"], {"worker": payload["worker"]})
+                self.assertEqual(persisted["status"], "SUCCEEDED")
+                self.assertNotIn("error", persisted)
+
     def test_handler_runs_outside_registry_lock(self):
         runtime = GoogleEngineRuntime()
         runtime.register("slow", lambda payload: payload)
