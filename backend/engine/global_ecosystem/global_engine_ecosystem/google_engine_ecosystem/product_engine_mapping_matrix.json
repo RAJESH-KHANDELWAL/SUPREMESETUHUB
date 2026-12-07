@@ -87,17 +87,20 @@
         {
           "name": "Google Calendar API overview",
           "url": "https://developers.google.com/workspace/calendar/api/guides/overview",
-          "evidence": "Defines the Calendar REST API and core Calendar, Event, Calendar List, Setting and ACL resources."
+          "evidence": "Defines the Calendar REST API and core Calendar, Event, Calendar List, Setting and ACL resources.",
+          "source_owner": "Google"
         },
         {
           "name": "Google Calendar API reference",
           "url": "https://developers.google.com/workspace/calendar/api/v3/reference",
-          "evidence": "Documents Calendar API resource groups and REST methods, including Events, Calendars and Freebusy."
+          "evidence": "Documents Calendar API resource groups and REST methods, including Events, Calendars and Freebusy.",
+          "source_owner": "Google"
         },
         {
           "name": "Google Calendar API OAuth scopes",
           "url": "https://developers.google.com/workspace/calendar/api/auth",
-          "evidence": "Documents Calendar OAuth scopes; the adapter relies on a host-injected access-token provider and does not request or persist credentials."
+          "evidence": "Documents Calendar OAuth scopes; the adapter relies on a host-injected access-token provider and does not request or persist credentials.",
+          "source_owner": "Google"
         }
       ],
       "live_integration_verified": false,
