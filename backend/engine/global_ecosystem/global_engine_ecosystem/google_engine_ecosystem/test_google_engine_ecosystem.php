@@ -27,6 +27,31 @@ $inventory = GoogleEngineEcosystemManager::listChildEcosystems();
 assertGoogleEngineTest(($inventory['count'] ?? -1) === count($inventory['children'] ?? []), 'inventory count mismatch');
 assertGoogleEngineTest(($inventory['provider'] ?? null) === 'Google', 'provider identity mismatch');
 
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$invalidIndex['product_ecosystems'][0]['technical_mapping_status'] = 'UNKNOWN_STATUS';
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'unknown mapping status in index must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assertGoogleEngineTest(str_starts_with($exception->getMessage(), 'INVALID_ENGINE_TECHNICAL_MAPPING_STATUS:'), 'unknown mapping status error contract mismatch');
+}
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$invalidIndex['product_ecosystems'][0]['live_connection_verified'] = 'false';
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'non-boolean live flag in index must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assert(str_starts_with($exception->getMessage(), 'ENGINE_LIVE_CONNECTION_FLAG_MUST_BE_BOOLEAN:');
+}
+$invalidIndex = json_decode((string) file_get_contents(__DIR__ . '/product_ecosystem_index.json'), true, 512, JSON_THROW_ON_ERROR);
+$invalidIndex['layer_package_count']++;
+try {
+    GoogleEngineEcosystemManager::validateProductIndex($invalidIndex);
+    assertGoogleEngineTest(false, 'index row count mismatch must be rejected');
+} catch (UnexpectedValueException $exception) {
+    assert($exception->getMessage() === 'ENGINE_PRODUCT_INDEX_COUNT_MISMATCH');
+}
+
 $products = GoogleEngineEcosystemManager::listProducts();
 assertGoogleEngineTest(count($products) === 147, 'PHP product listing must return all indexed products');
 $pending = GoogleEngineEcosystemManager::listProducts('NOT_YET_VERIFIED');
