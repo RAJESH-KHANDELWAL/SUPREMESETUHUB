@@ -66,6 +66,37 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
         self.assertEqual(persisted["operation"], "echo")
         self.assertNotIn("output", persisted)
 
+    def test_failed_execution_persists_safe_failure_metadata(self):
+        storage = MemoryStorage()
+        runtime = GoogleEngineRuntime(storage=storage)
+        secret = "Bearer highly-sensitive-token"
+
+        def fail(_payload):
+            raise RuntimeError(secret)
+
+        runtime.register("fail", fail)
+        result = runtime.execute("fail")
+        persisted = runtime.get_execution(result["execution_id"])
+        self.assertEqual(result["status"], "FAILED")
+        self.assertEqual(persisted["status"], "FAILED")
+        self.assertEqual(persisted["error"]["type"], "RuntimeError")
+        self.assertEqual(persisted["error"]["message"], "HANDLER_EXECUTION_FAILED")
+        self.assertNotIn(secret, str(persisted))
+        self.assertNotIn("output", persisted)
+
+    def test_storage_write_failure_is_propagated(self):
+        class FailingStorage:
+            def put(self, _collection, _key, _value):
+                raise OSError("storage unavailable")
+
+            def get(self, _collection, _key):
+                return None
+
+        runtime = GoogleEngineRuntime(storage=FailingStorage())
+        runtime.register("echo", lambda payload: payload)
+        with self.assertRaisesRegex(OSError, "storage unavailable"):
+            runtime.execute("echo", {"safe": True})
+
     def test_invalid_storage_adapter_is_rejected(self):
         with self.assertRaisesRegex(TypeError, "STORAGE_ADAPTER"):
             GoogleEngineRuntime(storage=object())
