@@ -61,15 +61,30 @@ def _validate_index(data: Any) -> dict[str, Any]:
                 f"ENGINE_PRODUCT_ROW_MISSING_FIELDS:{position}:{','.join(missing_fields)}"
             )
         product_id = row["product_id"]
+        product_name = row["product_name"]
         folder = row["folder"]
-        if not isinstance(product_id, str) or not product_id.strip():
+        path = row["path"]
+        if not isinstance(product_id, str) or not product_id.strip() or product_id != product_id.strip():
             raise ValueError(f"ENGINE_PRODUCT_ID_REQUIRED:{position}")
+        if not isinstance(product_name, str) or not product_name.strip():
+            raise ValueError(f"ENGINE_PRODUCT_NAME_REQUIRED:{position}")
+        if not isinstance(path, str) or not path.strip():
+            raise ValueError(f"ENGINE_PRODUCT_PATH_REQUIRED:{position}")
         if product_id in product_ids:
             raise ValueError(f"DUPLICATE_ENGINE_PRODUCT_ID:{product_id}")
         if not isinstance(folder, str) or not (
-            folder.startswith("google_") and folder.endswith("_engine_ecosystem")
+            folder.startswith("google_")
+            and folder.endswith("_engine_ecosystem")
+            and "/" not in folder
+            and "\\\\" not in folder
         ):
             raise ValueError(f"INVALID_ENGINE_PRODUCT_FOLDER:{position}")
+        expected_path = (
+            "backend/engine/global_ecosystem/global_engine_ecosystem/"
+            f"google_engine_ecosystem/{folder}"
+        )
+        if path != expected_path:
+            raise ValueError(f"ENGINE_PRODUCT_PATH_FOLDER_MISMATCH:{product_id}")
         if folder in folders:
             raise ValueError(f"DUPLICATE_ENGINE_PRODUCT_FOLDER:{folder}")
         if not isinstance(row["technical_mapping_status"], str) or not row["technical_mapping_status"].strip():
