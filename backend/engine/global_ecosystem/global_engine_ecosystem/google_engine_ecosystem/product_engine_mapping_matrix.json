@@ -71,11 +71,37 @@
     {
       "package": "google_calendar_engine_ecosystem",
       "product_slug": "calendar",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "list_calendars",
+        "get_calendar",
+        "list_events",
+        "get_event",
+        "create_event",
+        "update_event",
+        "patch_event",
+        "delete_event",
+        "freebusy"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Calendar API overview",
+          "url": "https://developers.google.com/workspace/calendar/api/guides/overview",
+          "evidence": "Defines the Calendar REST API and core Calendar, Event, Calendar List, Setting and ACL resources."
+        },
+        {
+          "name": "Google Calendar API reference",
+          "url": "https://developers.google.com/workspace/calendar/api/v3/reference",
+          "evidence": "Documents Calendar API resource groups and REST methods, including Events, Calendars and Freebusy."
+        },
+        {
+          "name": "Google Calendar API OAuth scopes",
+          "url": "https://developers.google.com/workspace/calendar/api/auth",
+          "evidence": "Documents Calendar OAuth scopes; the adapter relies on a host-injected access-token provider and does not request or persist credentials."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "A limited Calendar REST adapter is implemented and offline-tested for the listed operations. API service and access-token provider are injected. This is not a complete Calendar API implementation and does not verify live connectivity."
     },
     {
       "package": "google_contacts_engine_ecosystem",
