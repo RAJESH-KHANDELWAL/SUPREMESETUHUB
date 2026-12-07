@@ -60,7 +60,11 @@ class GoogleEngineRuntimeTests(unittest.TestCase):
         runtime = GoogleEngineRuntime(storage=storage)
         runtime.register("echo", lambda payload: payload)
         result = runtime.execute("echo", {"n": 1})
-        self.assertEqual(runtime.get_execution(result["execution_id"]), result)
+        self.assertEqual(result["output"], {"n": 1})
+        persisted = runtime.get_execution(result["execution_id"])
+        self.assertEqual(persisted["status"], "SUCCEEDED")
+        self.assertEqual(persisted["operation"], "echo")
+        self.assertNotIn("output", persisted)
 
     def test_invalid_storage_adapter_is_rejected(self):
         with self.assertRaisesRegex(TypeError, "STORAGE_ADAPTER"):
