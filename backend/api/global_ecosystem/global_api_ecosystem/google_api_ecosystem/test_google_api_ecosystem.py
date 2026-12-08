@@ -431,3 +431,82 @@ def test_shared_transport_rejects_encoded_path_traversal_and_query_injection():
     ):
         with pytest.raises(ValueError, match="API_PATH_MUST_BE_RELATIVE"):
             service.build_url(path)
+
+
+def test_google_oauth_authorization_code_exchange_uses_form_encoded_token_contract():
+    from urllib.parse import parse_qs
+    from .google_identity_oauth_api_ecosystem.service import GoogleIdentityOAuthAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body, timeout=timeout)
+        return {
+            "status_code": 200,
+            "headers": {"Content-Type": "application/json"},
+            "body": {"access_token": "test-access-token", "expires_in": 3600},
+        }
+
+    service = GoogleIdentityOAuthAPIService(transport=fake_transport)
+    result = service.exchange_authorization_code(
+        code="authorization-code",
+        client_id="client-id",
+        client_secret="client-secret",
+        redirect_uri="https://example.com/oauth/callback",
+    )
+
+    assert result["body"]["access_token"] == "test-access-token"
+    assert captured["method"] == "POST"
+    assert captured["url"] == "https://oauth2.googleapis.com/token"
+    assert captured["headers"]["Content-Type"] == "application/x-www-form-urlencoded"
+    assert "Authorization" not in captured["headers"]
+    assert parse_qs(captured["body"].decode("utf-8")) == {
+        "code": ["authorization-code"],
+        "client_id": ["client-id"],
+        "client_secret": ["client-secret"],
+        "redirect_uri": ["https://example.com/oauth/callback"],
+        "grant_type": ["authorization_code"],
+    }
+
+
+def test_google_oauth_authorization_code_exchange_validates_inputs_and_sanitizes_errors():
+    import pytest
+    from .transport import GoogleAPIRequestError
+    from .google_identity_oauth_api_ecosystem.service import GoogleIdentityOAuthAPIService
+
+    service = GoogleIdentityOAuthAPIService(
+        transport=lambda *args: {
+            "status_code": 400,
+            "headers": {},
+            "body": {"error": "invalid_grant", "private": "sensitive provider detail"},
+        }
+    )
+    with pytest.raises(ValueError, match="GOOGLE_OAUTH_CODE_REQUIRED_OR_INVALID"):
+        service.exchange_authorization_code(
+            code="",
+            client_id="client-id",
+            redirect_uri="https://example.com/callback",
+        )
+    with pytest.raises(GoogleAPIRequestError, match="GOOGLE_OAUTH_TOKEN_ENDPOINT_HTTP_ERROR:400") as caught:
+        service.exchange_authorization_code(
+            code="authorization-code",
+            client_id="client-id",
+            redirect_uri="https://example.com/callback",
+        )
+    assert "sensitive provider detail" not in str(caught.value)
+
+
+def test_google_oauth_authorization_code_exchange_rejects_invalid_token_payload():
+    import pytest
+    from .transport import GoogleAPIRequestError
+    from .google_identity_oauth_api_ecosystem.service import GoogleIdentityOAuthAPIService
+
+    service = GoogleIdentityOAuthAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {"expires_in": 3600}}
+    )
+    with pytest.raises(GoogleAPIRequestError, match="GOOGLE_OAUTH_INVALID_TOKEN_RESPONSE"):
+        service.exchange_authorization_code(
+            code="authorization-code",
+            client_id="client-id",
+            redirect_uri="https://example.com/callback",
+        )
