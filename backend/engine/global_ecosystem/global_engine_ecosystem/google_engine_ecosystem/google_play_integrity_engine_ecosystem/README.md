@@ -1,10 +1,9 @@
-# Play Integrity — ENGINE namespace
+# Google Play Integrity API — ENGINE ecosystem
 
-- Canonical product ID: `google_play_integrity`
-- CORE package: `google_play_integrity_core_ecosystem`
-- API package: `google_play_integrity_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developer.android.com/google/play/integrity/standard
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents server-side decodeIntegrityToken REST request and response-verdict flow. Service-account OAuth with the playintegrity scope and a linked Play Console app are prerequisites; token issuance is performed by the client SDK.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
