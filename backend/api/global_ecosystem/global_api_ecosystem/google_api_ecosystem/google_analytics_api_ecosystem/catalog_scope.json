@@ -3,21 +3,54 @@
   "product": {
     "name": "Google Analytics",
     "slug": "analytics",
-    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+    "official_listing_status": "OFFICIAL_GOOGLE_DEVELOPER_API_DOCUMENTATION"
   },
   "ecosystem": [
-    "api"
+    "data_api",
+    "admin_api"
   ],
-  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "classification_note": "API families are grouped from Google's official GA4 documentation; this is not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "default_read_oauth_scope": "https://www.googleapis.com/auth/analytics.readonly",
+  "optional_admin_write_oauth_scope": "https://www.googleapis.com/auth/analytics.edit",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Analytics Data API overview",
+      "url": "https://developers.google.com/analytics/devguides/reporting/data/v1",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Documents GA4 Data API v1beta, REST reporting, property-scoped report requests and OAuth authorization."
+    },
+    {
+      "name": "Data API properties.runReport",
+      "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties/runReport",
+      "source_owner": "Google",
+      "evidence": "Documents POST properties/{property}:runReport, request and response schemas, and analytics.readonly or analytics OAuth scopes."
+    },
+    {
+      "name": "Google Analytics Admin API REST reference",
+      "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest",
+      "source_owner": "Google",
+      "evidence": "Documents Admin API v1beta resources for accounts and properties on analyticsadmin.googleapis.com."
+    },
+    {
+      "name": "Admin API accounts.list",
+      "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/accounts/list",
+      "source_owner": "Google",
+      "evidence": "Documents GET accounts, pagination, page size up to 200 and analytics.readonly or analytics.edit scopes."
+    },
+    {
+      "name": "Admin API properties.list",
+      "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties/list",
+      "source_owner": "Google",
+      "evidence": "Documents listing child properties under an account with a parent filter and pagination."
+    },
+    {
+      "name": "Google OAuth scopes",
+      "url": "https://developers.google.com/identity/protocols/oauth2/scopes",
+      "source_owner": "Google",
+      "evidence": "Defines analytics.readonly for viewing/downloading Analytics data and analytics.edit for managing Analytics entities."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No total component count asserted; this package currently implements selected GA4 Data and Admin API methods only."
 }
