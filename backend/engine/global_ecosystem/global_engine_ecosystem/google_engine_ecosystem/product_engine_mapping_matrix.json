@@ -720,6 +720,46 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase projects resource",
+          "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects",
+          "source_owner": "Google",
+          "evidence": "Documents listing/getting/updating Firebase projects, Analytics linking and Admin SDK configuration.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase Android apps resource",
+          "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.androidApps",
+          "source_owner": "Google",
+          "evidence": "Documents create/list/get/update/remove and configuration retrieval for Android apps.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase iOS apps resource",
+          "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.iosApps",
+          "source_owner": "Google",
+          "evidence": "Documents create/list/get/update/remove and configuration retrieval for iOS apps.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase web apps resource",
+          "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.webApps",
+          "source_owner": "Google",
+          "evidence": "Documents create/list/get/update/remove and configuration retrieval for web apps.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1353,6 +1393,56 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "BigQuery datasets resource",
+          "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/datasets",
+          "source_owner": "Google",
+          "evidence": "Documents dataset list/get/insert/update/patch/delete operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "BigQuery tables resource",
+          "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+          "source_owner": "Google",
+          "evidence": "Documents table metadata and schema management methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "BigQuery jobs query method",
+          "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/query",
+          "source_owner": "Google",
+          "evidence": "Documents synchronous SQL query execution and returned job/query results.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "BigQuery jobs getQueryResults method",
+          "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/getQueryResults",
+          "source_owner": "Google",
+          "evidence": "Documents retrieval and pagination of query job results.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "BigQuery tabledata insertAll method",
+          "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/tabledata/insertAll",
+          "source_owner": "Google",
+          "evidence": "Documents streaming insertion of table rows.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1735,6 +1825,66 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube channels resource",
+          "url": "https://developers.google.com/youtube/v3/docs/channels",
+          "source_owner": "Google",
+          "evidence": "Documents channel resource list and update operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube videos resource",
+          "url": "https://developers.google.com/youtube/v3/docs/videos",
+          "source_owner": "Google",
+          "evidence": "Documents video resource list/insert/update/delete methods subject to authorization and quota.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube playlistItems resource",
+          "url": "https://developers.google.com/youtube/v3/docs/playlistItems",
+          "source_owner": "Google",
+          "evidence": "Documents playlist item list/insert/update/delete operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube commentThreads resource",
+          "url": "https://developers.google.com/youtube/v3/docs/commentThreads",
+          "source_owner": "Google",
+          "evidence": "Documents comment thread list/insert operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube liveBroadcasts resource",
+          "url": "https://developers.google.com/youtube/v3/docs/liveBroadcasts",
+          "source_owner": "Google",
+          "evidence": "Documents live broadcast lifecycle methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube liveStreams resource",
+          "url": "https://developers.google.com/youtube/v3/docs/liveStreams",
+          "source_owner": "Google",
+          "evidence": "Documents live stream resource methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2099,6 +2249,36 @@
           "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest",
           "source_owner": "Google",
           "evidence": "Official Document AI REST reference documents processor types, processors, process/batchProcess, processor versions, evaluations, schemas and long-running operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Document AI processors resource",
+          "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/projects.locations.processors",
+          "source_owner": "Google",
+          "evidence": "Documents processor type discovery, create/list/get/delete, enable/disable and process/batchProcess methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Document AI processor versions resource",
+          "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/projects.locations.processors.processorVersions",
+          "source_owner": "Google",
+          "evidence": "Documents processor version list/get/train/deploy/undeploy and evaluation methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Document AI schemas resource",
+          "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/projects.locations.schemas",
+          "source_owner": "Google",
+          "evidence": "Documents schema create/list/get/update and schema version operations.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
