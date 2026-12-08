@@ -16,6 +16,12 @@
       "url": "https://docs.cloud.google.com/appengine/docs/admin-api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents apps, authorized certificates, domain mappings, firewall ingress rules, services, versions, instances and long-running operations. Exact resource availability varies by API version."
+    },
+    {
+      "name": "App Engine apps.services REST resource",
+      "url": "https://docs.cloud.google.com/appengine/docs/admin-api/reference/rest/v1/apps.services",
+      "source_owner": "Google",
+      "evidence": "Documents service get/list/patch/delete and nested version deployment and lifecycle methods."
     }
   ],
   "inventory_count": null,
