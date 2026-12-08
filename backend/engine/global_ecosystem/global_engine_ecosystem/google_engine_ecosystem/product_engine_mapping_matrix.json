@@ -1226,6 +1226,56 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Ad Manager networks resource",
+          "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks",
+          "source_owner": "Google",
+          "evidence": "Documents network get/list/patch and related network metadata.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Ad Manager sites resource",
+          "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.sites",
+          "source_owner": "Google",
+          "evidence": "Documents site creation, retrieval, listing, batch update and deactivation.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Ad Manager reports resource",
+          "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.reports",
+          "source_owner": "Google",
+          "evidence": "Documents report create/get/list/patch and asynchronous execution.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Ad Manager report results resource",
+          "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.reports.results",
+          "source_owner": "Google",
+          "evidence": "Documents fetching rows from completed reports.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Ad Manager roles resource",
+          "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.roles",
+          "source_owner": "Google",
+          "evidence": "Documents reading network roles.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2632,6 +2682,66 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Classroom courses resource",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses",
+          "source_owner": "Google",
+          "evidence": "Documents course creation, retrieval, listing, updating and deletion.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Classroom students resource",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.students",
+          "source_owner": "Google",
+          "evidence": "Documents adding/removing students and listing course roster.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Classroom teachers resource",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.teachers",
+          "source_owner": "Google",
+          "evidence": "Documents adding/removing teachers and listing course teachers.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Classroom coursework resource",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.courseWork",
+          "source_owner": "Google",
+          "evidence": "Documents creating, reading, updating and deleting coursework.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Classroom student submissions resource",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.courseWork.studentSubmissions",
+          "source_owner": "Google",
+          "evidence": "Documents reading, updating, returning, reclaiming and turning in student submissions.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Classroom registrations resource",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/registrations",
+          "source_owner": "Google",
+          "evidence": "Documents creating/deleting push notification registrations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3243,6 +3353,56 @@
           "source_owner": "Google",
           "evidence": "The documented v1alpha API exposes issue/event/report resources, issue state updates, notes, alert policy generation and user crash-report deletion. API is alpha; do not infer full Crashlytics console parity.",
           "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Crashlytics issues resource",
+          "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.issues",
+          "source_owner": "Google",
+          "evidence": "Documents issue retrieval, listing and state changes.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Crashlytics events resource",
+          "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.events",
+          "source_owner": "Google",
+          "evidence": "Documents listing and batch retrieval of crash events.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Crashlytics issue notes resource",
+          "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.issues.notes",
+          "source_owner": "Google",
+          "evidence": "Documents creating, listing and deleting issue notes.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Crashlytics reports resource",
+          "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.reports",
+          "source_owner": "Google",
+          "evidence": "Documents listing and retrieving crash reports.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Crashlytics users resource",
+          "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.users",
+          "source_owner": "Google",
+          "evidence": "Documents requesting deletion of a user's crash reports.",
+          "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
@@ -4198,6 +4358,66 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Merchant API accounts resource",
+          "url": "https://developers.google.com/merchant/api/reference/rest/accounts_v1/accounts",
+          "source_owner": "Google",
+          "evidence": "Documents Merchant Center account resource management.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Merchant API data sources resource",
+          "url": "https://developers.google.com/merchant/api/reference/rest/datasources_v1/accounts.dataSources",
+          "source_owner": "Google",
+          "evidence": "Documents primary, supplemental, local inventory, regional inventory, promotion and review data sources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Merchant API products resource",
+          "url": "https://developers.google.com/merchant/api/reference/rest/products_v1/accounts.products",
+          "source_owner": "Google",
+          "evidence": "Documents Merchant product resource management.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Merchant API product inputs resource",
+          "url": "https://developers.google.com/merchant/api/reference/rest/products_v1/accounts.productInputs",
+          "source_owner": "Google",
+          "evidence": "Documents inserting and managing product input records.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Merchant API reports resource",
+          "url": "https://developers.google.com/merchant/api/reference/rest/reports_v1/accounts.reports",
+          "source_owner": "Google",
+          "evidence": "Documents report search for product performance and competitive insights.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Merchant API notifications resource",
+          "url": "https://developers.google.com/merchant/api/reference/rest/notifications_v1/accounts.notifications",
+          "source_owner": "Google",
+          "evidence": "Documents account notification subscription management.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4879,6 +5099,56 @@
           "url": "https://developers.google.com/android-publisher/api-ref/rest",
           "source_owner": "Google",
           "evidence": "Documents Android Publisher v3 app edits, APK/AAB uploads, tracks, listings, purchases/subscriptions, orders and developer account users. Requires explicit Play Console account permissions and configured API access.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Play edits resource",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/edits",
+          "source_owner": "Google",
+          "evidence": "Documents transactional app edit creation, commit, validation and deletion.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Play purchases subscriptionsv2 resource",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2",
+          "source_owner": "Google",
+          "evidence": "Documents retrieval of subscription purchase state and related line items.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Play purchases products resource",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.products",
+          "source_owner": "Google",
+          "evidence": "Documents retrieval and acknowledgement of in-app product purchases.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Play orders resource",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/orders",
+          "source_owner": "Google",
+          "evidence": "Documents order retrieval and supported refund operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Play users resource",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/users",
+          "source_owner": "Google",
+          "evidence": "Documents developer account user resource methods where available.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
