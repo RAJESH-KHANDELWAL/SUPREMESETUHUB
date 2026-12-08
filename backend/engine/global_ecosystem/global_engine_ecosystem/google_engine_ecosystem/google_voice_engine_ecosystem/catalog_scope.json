@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/workspace/admin/reports/reference/rest",
       "source_owner": "Google",
       "evidence": "The Reports API activities.list supports the `voice` applicationName for Google Voice log events. This is administrative audit/event retrieval only; it is not a public API for placing calls, managing Voice numbers or reading call content."
+    },
+    {
+      "name": "Admin SDK Reports API activities.list method reference — Voice",
+      "url": "https://developers.google.com/workspace/admin/reports/reference/rest/v1/activities/list",
+      "source_owner": "Google",
+      "evidence": "The activities.list method retrieves activity records by applicationName and explicitly lists `voice` as a supported application, enabling Workspace Voice administrative audit-event retrieval."
     }
   ],
   "inventory_count": null,
