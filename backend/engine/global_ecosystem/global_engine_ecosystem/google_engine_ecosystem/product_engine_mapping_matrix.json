@@ -26,25 +26,41 @@
           "name": "Gmail API overview",
           "url": "https://developers.google.com/workspace/gmail/api/guides",
           "source_owner": "Google",
-          "evidence": "Defines Gmail API as a REST API for authorized mailbox access and sending mail; documents message, thread, draft, label, filter, and push-notification concepts."
+          "evidence": "Defines Gmail API as a REST API for authorized mailbox access and sending mail; documents message, thread, draft, label, filter, and push-notification concepts.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Gmail API REST reference",
           "url": "https://developers.google.com/workspace/gmail/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Defines the v1 users resource and REST resources/methods for drafts, history, labels, messages, attachments, settings, and threads."
+          "evidence": "Defines the v1 users resource and REST resources/methods for drafts, history, labels, messages, attachments, settings, and threads.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Gmail messages REST resource",
           "url": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages",
           "source_owner": "Google",
-          "evidence": "Documents message list/get/send/modify/trash/untrash and related batch/import/insert operations."
+          "evidence": "Documents message list/get/send/modify/trash/untrash and related batch/import/insert operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Gmail API authorization scopes",
           "url": "https://developers.google.com/workspace/gmail/api/auth/scopes",
           "source_owner": "Google",
-          "evidence": "Defines Gmail OAuth scopes and their sensitivity/restriction classifications; recommends requesting the narrowest scopes needed."
+          "evidence": "Defines Gmail OAuth scopes and their sensitivity/restriction classifications; recommends requesting the narrowest scopes needed.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -66,7 +82,11 @@
           "name": "Google Chat API REST reference",
           "url": "https://developers.google.com/workspace/chat/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Google Chat API REST reference documents spaces, members, messages, attachments, reactions, threads, space events and related user resources."
+          "evidence": "Official Google Chat API REST reference documents spaces, members, messages, attachments, reactions, threads, space events and related user resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -89,7 +109,11 @@
           "name": "Google Meet API REST reference",
           "url": "https://developers.google.com/workspace/meet/api/reference/rest/v2",
           "source_owner": "Google",
-          "evidence": "Official Google Meet API v2 REST reference documents meeting spaces, members, conference records, participants, participant sessions, recordings, transcripts, transcript entries and smart notes."
+          "evidence": "Official Google Meet API v2 REST reference documents meeting spaces, members, conference records, participants, participant sessions, recordings, transcripts, transcript entries and smart notes.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -115,19 +139,31 @@
           "name": "Google Calendar API overview",
           "url": "https://developers.google.com/workspace/calendar/api/guides/overview",
           "evidence": "Defines the Calendar REST API and core Calendar, Event, Calendar List, Setting and ACL resources.",
-          "source_owner": "Google"
+          "source_owner": "Google",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Google Calendar API reference",
           "url": "https://developers.google.com/workspace/calendar/api/v3/reference",
           "evidence": "Documents Calendar API resource groups and REST methods, including Events, Calendars and Freebusy.",
-          "source_owner": "Google"
+          "source_owner": "Google",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Google Calendar API OAuth scopes",
           "url": "https://developers.google.com/workspace/calendar/api/auth",
           "evidence": "Documents Calendar OAuth scopes; the adapter relies on a host-injected access-token provider and does not request or persist credentials.",
-          "source_owner": "Google"
+          "source_owner": "Google",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -149,7 +185,11 @@
           "name": "Google People API REST reference",
           "url": "https://developers.google.com/people/api/rest",
           "source_owner": "Google",
-          "evidence": "Official Google People API REST reference documents contacts, contact groups, other contacts, people and connections. The People API is the current documented API surface for Google Contacts; the legacy Contacts API was shut down."
+          "evidence": "Official Google People API REST reference documents contacts, contact groups, other contacts, people and connections. The People API is the current documented API surface for Google Contacts; the legacy Contacts API was shut down.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -170,7 +210,11 @@
           "name": "Google Workspace Admin SDK Reports API — Voice activity events",
           "url": "https://developers.google.com/workspace/admin/reports/reference/rest",
           "source_owner": "Google",
-          "evidence": "The Reports API activities.list supports the `voice` applicationName for Google Voice log events. This is administrative audit/event retrieval only; it is not a public API for placing calls, managing Voice numbers or reading call content."
+          "evidence": "The Reports API activities.list supports the `voice` applicationName for Google Voice log events. This is administrative audit/event retrieval only; it is not a public API for placing calls, managing Voice numbers or reading call content.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -192,7 +236,11 @@
           "name": "Google Groups Settings API reference",
           "url": "https://developers.google.com/workspace/admin/groups-settings/v1/reference",
           "source_owner": "Google",
-          "evidence": "Documents get, update and patch operations on a Groups resource, including group access, notifications, discussion archiving and moderation settings. It does not manage all group membership or Gmail message operations."
+          "evidence": "Documents get, update and patch operations on a Groups resource, including group access, notifications, discussion archiving and moderation settings. It does not manage all group membership or Gmail message operations.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -221,17 +269,29 @@
         {
           "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3",
           "source_owner": "Google",
-          "evidence": "Official Drive API v3 REST reference documents files, drives, permissions, comments, revisions, and related resource methods; supports mapping these documented operations to a repository adapter contract."
+          "evidence": "Official Drive API v3 REST reference documents files, drives, permissions, comments, revisions, and related resource methods; supports mapping these documented operations to a repository adapter contract.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files",
           "source_owner": "Google",
-          "evidence": "Official files resource reference documents list, get, create, update, delete, copy, export, download, and watch operations."
+          "evidence": "Official files resource reference documents list, get, create, update, delete, copy, export, download, and watch operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "url": "https://developers.google.com/workspace/drive/api/guides/create-file",
           "source_owner": "Google",
-          "evidence": "Official guide documents creating files and uploading file data through the Drive API."
+          "evidence": "Official guide documents creating files and uploading file data through the Drive API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -251,7 +311,11 @@
           "name": "Google Docs official REST API reference",
           "url": "https://developers.google.com/workspace/docs/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Google Docs API v1 REST reference documents documents.get, documents.create and documents.batchUpdate for reading and modifying document content and structure."
+          "evidence": "Official Google Docs API v1 REST reference documents documents.get, documents.create and documents.batchUpdate for reading and modifying document content and structure.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -272,7 +336,11 @@
           "name": "Google Sheets official REST API reference",
           "url": "https://developers.google.com/workspace/sheets/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Google Sheets API v4 REST reference documents spreadsheets, sheets, values and developerMetadata resources for reading and writing spreadsheet data."
+          "evidence": "Official Google Sheets API v4 REST reference documents spreadsheets, sheets, values and developerMetadata resources for reading and writing spreadsheet data.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -294,7 +362,11 @@
           "name": "Google Slides API official REST API reference",
           "url": "https://developers.google.com/workspace/slides/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official REST reference documents presentations and pages resources, including create/get/batchUpdate, page get and thumbnail methods."
+          "evidence": "Official REST reference documents presentations and pages resources, including create/get/batchUpdate, page get and thumbnail methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -316,7 +388,11 @@
           "name": "Google Forms official REST API reference",
           "url": "https://developers.google.com/workspace/forms/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Google Forms API v1 REST reference documents forms, responses and watches resources, including create, get, batchUpdate, response listing and watch lifecycle operations."
+          "evidence": "Official Google Forms API v1 REST reference documents forms, responses and watches resources, including create, get, batchUpdate, response listing and watch lifecycle operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -338,7 +414,11 @@
           "name": "Google Sites Data API (classic Sites only; deprecated)",
           "url": "https://developers.google.com/workspace/sites",
           "source_owner": "Google",
-          "evidence": "The Sites Data API is deprecated and can access only classic Google Sites, not the rebuilt Sites product launched in 2016. Mapping is historical/legacy compatibility only; do not use as a new Sites integration."
+          "evidence": "The Sites Data API is deprecated and can access only classic Google Sites, not the rebuilt Sites product launched in 2016. Mapping is historical/legacy compatibility only; do not use as a new Sites integration.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -359,7 +439,11 @@
           "name": "Google Keep API REST reference",
           "url": "https://developers.google.com/workspace/keep/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents enterprise Keep note and attachment resources plus note permission management. The API is intended for enterprise administration/security workflows; access is constrained by Workspace authorization and scopes."
+          "evidence": "Documents enterprise Keep note and attachment resources plus note permission management. The API is intended for enterprise administration/security workflows; access is constrained by Workspace authorization and scopes.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -380,7 +464,11 @@
           "name": "Google Tasks API official REST API reference",
           "url": "https://developers.google.com/tasks/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official REST reference documents task lists and tasks resources and create, list, get, update, delete, move and clear methods."
+          "evidence": "Official REST reference documents task lists and tasks resources and create, list, get, update, delete, move and clear methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -421,7 +509,11 @@
           "name": "Google Workspace Admin SDK Directory API official technical reference",
           "url": "https://developers.google.com/workspace/admin/directory/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Admin SDK Directory API REST reference documents users, groups, members, organizational units, devices, schemas, roles, resources and related directory operations."
+          "evidence": "Official Admin SDK Directory API REST reference documents users, groups, members, organizational units, devices, schemas, roles, resources and related directory operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -462,13 +554,21 @@
           "name": "Google Cloud Resource Manager and Service Usage REST references",
           "url": "https://docs.cloud.google.com/resource-manager/reference/rest",
           "source_owner": "Google",
-          "evidence": "This is a bounded Google Cloud control-plane scope using Resource Manager for organization/folder/project hierarchy and Service Usage for service enablement and quota visibility. It does not represent all Google Cloud product APIs."
+          "evidence": "This is a bounded Google Cloud control-plane scope using Resource Manager for organization/folder/project hierarchy and Service Usage for service enablement and quota visibility. It does not represent all Google Cloud product APIs.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Google Cloud Service Usage API REST reference",
           "url": "https://docs.cloud.google.com/service-usage/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents enabling and disabling services, listing available or enabled services, and reading service quota metrics; this supports the bounded Service Usage portion of the package scope."
+          "evidence": "Documents enabling and disabling services, listing available or enabled services, and reading service quota metrics; this supports the bounded Service Usage portion of the package scope.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -491,7 +591,11 @@
           "name": "Firebase Management API REST reference",
           "url": "https://firebase.google.com/docs/reference/firebase-management/rest",
           "source_owner": "Google",
-          "evidence": "Documents programmatic setup and management of Firebase projects, project resources and Firebase apps, including Android/iOS/web apps and Analytics linking. This is project-management scope, not the full set of Firebase service APIs."
+          "evidence": "Documents programmatic setup and management of Firebase projects, project resources and Firebase apps, including Android/iOS/web apps and Analytics linking. This is project-management scope, not the full set of Firebase service APIs.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -512,13 +616,21 @@
           "name": "Google Maps Platform Places API (New) REST reference",
           "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
           "source_owner": "Google",
-          "evidence": "This mapping is intentionally limited to Places API (New) search, autocomplete, place details and photos, paired with Routes API v2 route and route-matrix methods. It does not represent the full Google Maps Platform API catalogue; API key/OAuth, billing, field masks, regional terms and usage policies apply."
+          "evidence": "This mapping is intentionally limited to Places API (New) search, autocomplete, place details and photos, paired with Routes API v2 route and route-matrix methods. It does not represent the full Google Maps Platform API catalogue; API key/OAuth, billing, field masks, regional terms and usage policies apply.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Google Maps Platform Routes API v2 REST reference",
           "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents the computeRoutes and computeRouteMatrix REST methods used for route and route-matrix calculations."
+          "evidence": "Documents the computeRoutes and computeRouteMatrix REST methods used for route and route-matrix calculations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -540,7 +652,11 @@
           "name": "Google Places API official REST API reference",
           "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Places API (New) REST reference documents places and photos resources, including autocomplete, place details, nearby search, text search and photo media retrieval."
+          "evidence": "Official Places API (New) REST reference documents places and photos resources, including autocomplete, place details, nearby search, text search and photo media retrieval.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -559,7 +675,11 @@
           "name": "Google Maps Routes official REST API reference",
           "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Google Maps Routes API v2 REST reference documents computeRoutes and computeRouteMatrix methods for route and distance calculations."
+          "evidence": "Official Google Maps Routes API v2 REST reference documents computeRoutes and computeRouteMatrix methods for route and distance calculations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -580,7 +700,11 @@
           "name": "Google Maps Geocoding API official REST API reference",
           "url": "https://developers.google.com/maps/documentation/geocoding/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Geocoding API REST reference documents address-to-coordinate, coordinate-to-address and place-ID geocoding methods, including destination search methods."
+          "evidence": "Official Geocoding API REST reference documents address-to-coordinate, coordinate-to-address and place-ID geocoding methods, including destination search methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -603,7 +727,11 @@
           "name": "Google Earth Engine API REST reference",
           "url": "https://developers.google.com/earth-engine/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents project configuration, algorithms, assets, tables, images, thumbnails, value computations, exports and long-running operations. API version availability and Earth Engine access eligibility apply."
+          "evidence": "Documents project configuration, algorithms, assets, tables, images, thumbnails, value computations, exports and long-running operations. API version availability and Earth Engine access eligibility apply.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -623,7 +751,11 @@
           "name": "Custom Search JSON API / Programmable Search Engine reference",
           "url": "https://developers.google.com/custom-search/v1/overview",
           "source_owner": "Google",
-          "evidence": "Documents a REST API for querying a configured Programmable Search Engine. The API is closed to new customers; existing customers must transition by January 1, 2027. This is not unrestricted Google Search access."
+          "evidence": "Documents a REST API for querying a configured Programmable Search Engine. The API is closed to new customers; existing customers must transition by January 1, 2027. This is not unrestricted Google Search access.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -644,7 +776,11 @@
           "name": "Google Search Console API official REST API reference",
           "url": "https://developers.google.com/webmaster-tools/v1/api_reference_index",
           "source_owner": "Google",
-          "evidence": "Official Search Console API reference documents Search Analytics, Sitemaps, Sites and URL Inspection services, including query, submit, list, get, add and delete operations."
+          "evidence": "Official Search Console API reference documents Search Analytics, Sitemaps, Sites and URL Inspection services, including query, submit, list, get, add and delete operations.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -671,13 +807,21 @@
           "name": "Google Analytics official REST API reference",
           "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest",
           "source_owner": "Google",
-          "evidence": "Official Google Analytics Admin API REST reference documents account, property, data stream, key event, custom dimension/metric, link and access-report resources. Alpha/beta availability is version-dependent."
+          "evidence": "Official Google Analytics Admin API REST reference documents account, property, data stream, key event, custom dimension/metric, link and access-report resources. Alpha/beta availability is version-dependent.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Google Analytics Data API REST reference",
           "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/rest",
           "source_owner": "Google",
-          "evidence": "Documents runReport, batchRunReports, runPivotReport, batchRunPivotReports, runRealtimeReport and metadata methods for Analytics reporting data."
+          "evidence": "Documents runReport, batchRunReports, runPivotReport, batchRunPivotReports, runRealtimeReport and metadata methods for Analytics reporting data.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -700,7 +844,11 @@
           "name": "Tag Manager API REST reference",
           "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents accounts, containers, workspaces, tags, triggers, variables, folders, templates, transformations, versions, environments and publishing resources across the documented API versions."
+          "evidence": "Documents accounts, containers, workspaces, tags, triggers, variables, folders, templates, transformations, versions, environments and publishing resources across the documented API versions.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -720,7 +868,11 @@
           "name": "Google Ads official REST API reference",
           "url": "https://developers.google.com/google-ads/api/rest/overview",
           "source_owner": "Google",
-          "evidence": "Official Google Ads API documentation confirms REST and gRPC interfaces with resource-oriented operations; exact resource coverage and versioning must be scoped separately."
+          "evidence": "Official Google Ads API documentation confirms REST and gRPC interfaces with resource-oriented operations; exact resource coverage and versioning must be scoped separately.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -743,7 +895,11 @@
           "name": "Google Ad Manager API REST reference",
           "url": "https://developers.google.com/ad-manager/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "The current REST API (Beta) documents networks, reports and report results, sites, roles, rich-media companies and forecast operations. Scope is limited to resources exposed by this REST reference; it does not imply parity with every legacy SOAP API feature."
+          "evidence": "The current REST API (Beta) documents networks, reports and report results, sites, roles, rich-media companies and forecast operations. Scope is limited to resources exposed by this REST reference; it does not imply parity with every legacy SOAP API feature.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -766,7 +922,11 @@
           "name": "Google Play Developer API official REST API reference",
           "url": "https://developers.google.com/android-publisher/api-ref/rest",
           "source_owner": "Google",
-          "evidence": "Official Google Play Developer API v3 REST reference documents applications, edits, APKs, bundles, subscriptions, purchases, orders, reviews and developer users."
+          "evidence": "Official Google Play Developer API v3 REST reference documents applications, edits, APKs, bundles, subscriptions, purchases, orders, reviews and developer users.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -787,7 +947,11 @@
           "name": "Google Play services API client guide",
           "url": "https://developers.google.com/android/guides/api-client",
           "source_owner": "Google",
-          "evidence": "Google Play services is a collection of Android client SDK APIs, not one unified REST service. Individual APIs require their own dependencies, client objects, device compatibility and authorization."
+          "evidence": "Google Play services is a collection of Android client SDK APIs, not one unified REST service. Individual APIs require their own dependencies, client objects, device compatibility and authorization.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -809,7 +973,11 @@
           "name": "Gemini API documentation (Interactions API)",
           "url": "https://ai.google.dev/gemini-api/docs",
           "source_owner": "Google",
-          "evidence": "Google's current default API is the Interactions API (GA, June 2026), a stateful REST interface for Gemini models and agents. GenerateContent remains supported but is treated as legacy for new projects."
+          "evidence": "Google's current default API is the Interactions API (GA, June 2026), a stateful REST interface for Gemini models and agents. GenerateContent remains supported but is treated as legacy for new projects.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "ai.google.dev",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -832,7 +1000,11 @@
           "name": "Gemini Enterprise Agent Platform REST API reference (successor to Vertex AI branding)",
           "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest",
           "source_owner": "Google",
-          "evidence": "Google's current Cloud documentation presents Gemini Enterprise Agent Platform API REST resources for endpoints, models, deployments, prediction, embeddings and generation. Existing Vertex AI terminology and service compatibility must be checked per API/version; do not assume a simple product rename for every feature."
+          "evidence": "Google's current Cloud documentation presents Gemini Enterprise Agent Platform API REST resources for endpoints, models, deployments, prediction, embeddings and generation. Existing Vertex AI terminology and service compatibility must be checked per API/version; do not assume a simple product rename for every feature.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -853,7 +1025,11 @@
           "name": "Google AI Studio / Gemini API getting started",
           "url": "https://aistudio.google.com/docs/get-started",
           "source_owner": "Google",
-          "evidence": "AI Studio creates/manages API keys and provides the developer interface for the Gemini API. The callable API is the Gemini Interactions API; AI Studio itself is not a separate general-purpose REST service."
+          "evidence": "AI Studio creates/manages API keys and provides the developer interface for the Gemini API. The callable API is the Gemini Interactions API; AI Studio itself is not a separate general-purpose REST service.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "aistudio.google.com",
+          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -875,7 +1051,11 @@
           "name": "Colab API REST reference",
           "url": "https://developers.google.com/colab/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents Colab runtime assignments and runtime specifications (v1beta), subscription lookup, and long-running operation methods. This does not imply access to notebook UI internals or arbitrary user notebooks."
+          "evidence": "Documents Colab runtime assignments and runtime specifications (v1beta), subscription lookup, and long-running operation methods. This does not imply access to notebook UI internals or arbitrary user notebooks.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -898,7 +1078,11 @@
           "name": "Google BigQuery official REST API reference",
           "url": "https://cloud.google.com/bigquery/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official BigQuery API v2 REST reference documents projects, datasets, jobs, models, routines, tables, table data and row access policies, including query and job execution methods."
+          "evidence": "Official BigQuery API v2 REST reference documents projects, datasets, jobs, models, routines, tables, table data and row access policies, including query and job execution methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -920,7 +1104,11 @@
           "name": "Data Studio API REST reference (current Looker Studio successor name)",
           "url": "https://developers.google.com/data-studio/integrate/api/reference",
           "source_owner": "Google",
-          "evidence": "The Data Studio API supports searching assets, reading/updating permissions, adding/revoking members and soft/hard deletion. It is available only to users in Google Workspace or Cloud Identity organizations and requires administrator authorization. API does not expose deep report internals."
+          "evidence": "The Data Studio API supports searching assets, reading/updating permissions, adding/revoking members and soft/hard deletion. It is available only to users in Google Workspace or Cloud Identity organizations and requires administrator authorization. API does not expose deep report internals.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -943,7 +1131,11 @@
           "name": "Looker API 4.0 reference",
           "url": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest",
           "source_owner": "Google",
-          "evidence": "Documents Looker's JSON REST API for query execution, content, users, schedules, alerts and administration. Requires an instance-specific API host and configured API credentials/service account; API 3.1 is removed."
+          "evidence": "Documents Looker's JSON REST API for query execution, content, users, schedules, alerts and administration. Requires an instance-specific API host and configured API credentials/service account; API 3.1 is removed.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -964,7 +1156,11 @@
           "name": "Google Cloud Storage official REST API reference",
           "url": "https://cloud.google.com/storage/docs/json_api/v1",
           "source_owner": "Google",
-          "evidence": "Official Cloud Storage JSON API v1 documentation defines programmatic access to manipulate Cloud Storage resources through REST, including buckets and objects."
+          "evidence": "Official Cloud Storage JSON API v1 documentation defines programmatic access to manipulate Cloud Storage resources through REST, including buckets and objects.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -985,7 +1181,11 @@
           "name": "Google Cloud DNS official REST API reference",
           "url": "https://cloud.google.com/dns/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud DNS API REST reference documents managed zones, resource record sets, changes, DNS keys and locations."
+          "evidence": "Official Cloud DNS API REST reference documents managed zones, resource record sets, changes, DNS keys and locations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1006,7 +1206,11 @@
           "name": "Google Compute Engine API official REST API reference",
           "url": "https://cloud.google.com/compute/docs/reference/rest/v1",
           "source_owner": "Google",
-          "evidence": "Official Compute Engine API v1 REST reference documents instances and methods for listing, attaching disks, configuring network interfaces and managing VM resources."
+          "evidence": "Official Compute Engine API v1 REST reference documents instances and methods for listing, attaching disks, configuring network interfaces and managing VM resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1028,7 +1232,11 @@
           "name": "Google Kubernetes Engine API official REST API reference",
           "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Kubernetes Engine API v1 REST reference documents projects, locations, clusters, node pools, server configuration and long-running operations, including create/get/list/update/delete methods."
+          "evidence": "Official Kubernetes Engine API v1 REST reference documents projects, locations, clusters, node pools, server configuration and long-running operations, including create/get/list/update/delete methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1049,7 +1257,11 @@
           "name": "Google Cloud Run official REST API reference",
           "url": "https://cloud.google.com/run/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Run Admin API REST reference documents service, job, execution, revision, task and operation resources and lifecycle methods."
+          "evidence": "Official Cloud Run Admin API REST reference documents service, job, execution, revision, task and operation resources and lifecycle methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1071,7 +1283,11 @@
           "name": "Google Cloud Functions API official REST API reference",
           "url": "https://cloud.google.com/functions/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Functions API REST reference documents function lifecycle, source upload/download URLs, IAM policy, operations and runtime resources."
+          "evidence": "Official Cloud Functions API REST reference documents function lifecycle, source upload/download URLs, IAM policy, operations and runtime resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1093,7 +1309,11 @@
           "name": "Google Cloud SQL Admin API official REST API reference",
           "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud SQL Admin API REST reference documents instances, databases, users, backup runs, backups, operations, SSL certificates, tiers and import/export/failover operations."
+          "evidence": "Official Cloud SQL Admin API REST reference documents instances, databases, users, backup runs, backups, operations, SSL certificates, tiers and import/export/failover operations.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1115,7 +1335,11 @@
           "name": "Google Cloud Pub/Sub official REST API reference",
           "url": "https://cloud.google.com/pubsub/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Pub/Sub API v1 REST reference documents topics, subscriptions, schemas and snapshots, including publish, pull and resource lifecycle methods."
+          "evidence": "Official Cloud Pub/Sub API v1 REST reference documents topics, subscriptions, schemas and snapshots, including publish, pull and resource lifecycle methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1135,7 +1359,11 @@
           "name": "Google Workspace Marketplace API REST reference",
           "url": "https://developers.google.com/workspace/marketplace/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents licensing and billing integration resources for Workspace Marketplace applications, including customer and user license information. Deprecated install-tracking methods should not be treated as current."
+          "evidence": "Documents licensing and billing integration resources for Workspace Marketplace applications, including customer and user license information. Deprecated install-tracking methods should not be treated as current.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1158,7 +1386,11 @@
           "name": "YouTube Data API v3 official REST API reference",
           "url": "https://developers.google.com/youtube/data/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official YouTube Data API v3 REST reference documents activities, channels, videos, playlists, comments, search, subscriptions, live broadcasts, live streams and related resources."
+          "evidence": "Official YouTube Data API v3 REST reference documents activities, channels, videos, playlists, comments, search, subscriptions, live broadcasts, live streams and related resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1180,7 +1412,11 @@
           "name": "YouTube Analytics API reference",
           "url": "https://developers.google.com/youtube/analytics/reference",
           "source_owner": "Google",
-          "evidence": "Documents authorized analytics report queries and group management for channels, videos, playlists and assets. Reports require supported metrics/dimensions and OAuth scopes; monetary reporting uses a separate scope."
+          "evidence": "Documents authorized analytics report queries and group management for channels, videos, playlists and assets. Reports require supported metrics/dimensions and OAuth scopes; monetary reporting uses a separate scope.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1202,13 +1438,21 @@
           "name": "Photos Library API REST reference",
           "url": "https://developers.google.com/photos/library/reference/rest/",
           "source_owner": "Google",
-          "evidence": "The Library API manages only media and albums created by the calling application; the Photos Picker API is the supported user-mediated selection path for other library content. Do not claim unrestricted access to a user's entire Photos library."
+          "evidence": "The Library API manages only media and albums created by the calling application; the Photos Picker API is the supported user-mediated selection path for other library content. Do not claim unrestricted access to a user's entire Photos library.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Google Photos Picker API REST reference",
           "url": "https://developers.google.com/photos/picker/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents user-mediated photo selection through Picker sessions and listing only the media items selected in a session; this supports the package's SELECT_USER_MEDIA_THROUGH_PICKER_API capability."
+          "evidence": "Documents user-mediated photo selection through Picker sessions and listing only the media items selected in a session; this supports the package's SELECT_USER_MEDIA_THROUGH_PICKER_API capability.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1229,7 +1473,11 @@
           "name": "Google Books API v1 reference (Play Books content discovery scope)",
           "url": "https://developers.google.com/books/docs/v1/reference",
           "source_owner": "Google",
-          "evidence": "The public Google Books API provides volume search/retrieval and bookshelf resources, including authorized My Library methods. This does not expose the consumer Play Books storefront or purchase-management APIs."
+          "evidence": "The public Google Books API provides volume search/retrieval and bookshelf resources, including authorized My Library methods. This does not expose the consumer Play Books storefront or purchase-management APIs.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1269,7 +1517,11 @@
           "name": "Google Merchant API REST reference (merchant-side Shopping integration)",
           "url": "https://developers.google.com/merchant/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "The Merchant API is the supported merchant-side interface for product, inventory, promotion and reporting data used across Google shopping surfaces. This does not provide an API to browse or automate the consumer Google Shopping UI."
+          "evidence": "The Merchant API is the supported merchant-side interface for product, inventory, promotion and reporting data used across Google shopping surfaces. This does not provide an API to browse or automate the consumer Google Shopping UI.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1292,13 +1544,21 @@
           "name": "Google Business Profile API REST reference",
           "url": "https://developers.google.com/my-business/reference/rest/",
           "source_owner": "Google",
-          "evidence": "The federated Business Profile API references document account, location, review, post, media, verification and related resources. Separate Performance API documentation covers profile performance metrics. API access and quotas require approved access; not every account automatically receives quota."
+          "evidence": "The federated Business Profile API references document account, location, review, post, media, verification and related resources. Separate Performance API documentation covers profile performance metrics. API access and quotas require approved access; not every account automatically receives quota.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Business Profile Performance API REST reference",
           "url": "https://developers.google.com/my-business/reference/performance/rest",
           "source_owner": "Google",
-          "evidence": "Documents Business Profile performance and search keyword impression metrics; API access and quota approval may be required."
+          "evidence": "Documents Business Profile performance and search keyword impression metrics; API access and quota approval may be required.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1320,7 +1580,11 @@
           "name": "Google Cloud Translation official REST API reference",
           "url": "https://cloud.google.com/translate/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Translation API REST reference documents v3 projects and locations methods for text/document translation, language detection, supported languages, glossaries and models."
+          "evidence": "Official Cloud Translation API REST reference documents v3 projects and locations methods for text/document translation, language detection, supported languages, glossaries and models.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1342,7 +1606,11 @@
           "name": "Google Cloud Speech-to-Text official REST API reference",
           "url": "https://cloud.google.com/speech-to-text/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Speech-to-Text REST reference documents recognition methods, long-running operations, custom classes and phrase sets."
+          "evidence": "Official Cloud Speech-to-Text REST reference documents recognition methods, long-running operations, custom classes and phrase sets.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1363,7 +1631,11 @@
           "name": "Google Cloud Text-to-Speech official REST API reference",
           "url": "https://cloud.google.com/text-to-speech/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Text-to-Speech REST reference documents text synthesis, supported voices and long-audio synthesis operations."
+          "evidence": "Official Cloud Text-to-Speech REST reference documents text synthesis, supported voices and long-audio synthesis operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1385,7 +1657,11 @@
           "name": "Google Cloud Vision official REST API reference",
           "url": "https://cloud.google.com/vision/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Vision API v1 REST reference documents image and file annotation methods, asynchronous batch processing, operations and product search resource groups."
+          "evidence": "Official Cloud Vision API v1 REST reference documents image and file annotation methods, asynchronous batch processing, operations and product search resource groups.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1408,7 +1684,11 @@
           "name": "Google Cloud Document AI API official REST API reference",
           "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Document AI REST reference documents processor types, processors, process/batchProcess, processor versions, evaluations, schemas and long-running operations."
+          "evidence": "Official Document AI REST reference documents processor types, processors, process/batchProcess, processor versions, evaluations, schemas and long-running operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1430,7 +1710,11 @@
           "name": "Google reCAPTCHA Enterprise API official REST API reference",
           "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official reCAPTCHA Enterprise REST reference documents project keys, key metrics and policies, IP overrides, legacy key migration and related account group resources."
+          "evidence": "Official reCAPTCHA Enterprise REST reference documents project keys, key metrics and policies, IP overrides, legacy key migration and related account group resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1451,13 +1735,21 @@
           "name": "Google Web Risk API REST reference (commercial URL protection path)",
           "url": "https://docs.cloud.google.com/web-risk/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "For commercial or revenue-generating use, Google directs developers to Web Risk rather than the Safe Browsing API. Web Risk REST docs cover URI/hash lookup, threat-list diffs, URI submission and long-running operations. Safe Browsing API itself remains non-commercial only unless a separate agreement applies."
+          "evidence": "For commercial or revenue-generating use, Google directs developers to Web Risk rather than the Safe Browsing API. Web Risk REST docs cover URI/hash lookup, threat-list diffs, URI submission and long-running operations. Safe Browsing API itself remains non-commercial only unless a separate agreement applies.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Google Safe Browsing API appropriate usage",
           "url": "https://developers.google.com/safe-browsing/reference/Appropriate.Usage",
           "source_owner": "Google",
-          "evidence": "The Safe Browsing API is non-commercial only; commercial or revenue-generating uses should use Web Risk unless a separate agreement authorizes Safe Browsing."
+          "evidence": "The Safe Browsing API is non-commercial only; commercial or revenue-generating uses should use Web Risk unless a separate agreement authorizes Safe Browsing.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1478,7 +1770,11 @@
           "name": "Google OpenID Connect API reference",
           "url": "https://developers.google.com/identity/openid-connect/reference",
           "source_owner": "Google",
-          "evidence": "Documents Google OpenID Connect authorization, token validation/discovery and the UserInfo endpoint. Scope is limited to identity protocol endpoints; it does not imply access to Google Authenticator or arbitrary account administration."
+          "evidence": "Documents Google OpenID Connect authorization, token validation/discovery and the UserInfo endpoint. Scope is limited to identity protocol endpoints; it does not imply access to Google Authenticator or arbitrary account administration.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1519,7 +1815,11 @@
           "name": "Google Wallet Objects API REST reference",
           "url": "https://developers.google.com/wallet/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents issuer and pass class/object resources for event tickets, flights, loyalty, transit, gift cards and generic passes, with get/insert/list/patch/update and message operations."
+          "evidence": "Documents issuer and pass class/object resources for event tickets, flights, loyalty, transit, gift cards and generic passes, with get/insert/list/patch/update and message operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1540,7 +1840,11 @@
           "name": "Google Pay API Android and Web developer references",
           "url": "https://developers.google.com/pay/api",
           "source_owner": "Google",
-          "evidence": "Documents client SDK integration for Android and Web, readiness checks, payment-sheet presentation and payment authorization callbacks. Payment processing remains with the merchant's payment processor; Google Pay API is not a general-purpose server-side payment processor."
+          "evidence": "Documents client SDK integration for Android and Web, readiness checks, payment-sheet presentation and payment authorization callbacks. Payment processing remains with the merchant's payment processor; Google Pay API is not a general-purpose server-side payment processor.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1561,7 +1865,11 @@
           "name": "Google Flights Search partner integration documentation",
           "url": "https://developers.google.com/travel/flights",
           "source_owner": "Google",
-          "evidence": "Google Flights Search offers partner onboarding for airlines and online travel agencies, with detailed specifications shared only with selected partners under NDA. This is not a public consumer flight-search API and does not permit unrestricted flight-price queries."
+          "evidence": "Google Flights Search offers partner onboarding for airlines and online travel agencies, with detailed specifications shared only with selected partners under NDA. This is not a public consumer flight-search API and does not permit unrestricted flight-price queries.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1582,7 +1890,11 @@
           "name": "Google Travel Partner API v3 REST reference (Hotel Center only)",
           "url": "https://developers.google.com/hotels/hotel-prices/api-reference/rest",
           "source_owner": "Google",
-          "evidence": "The Travel Partner API v3 provides REST resources for Hotel Center account links, brands, hotel views, listings and reports. Access is restricted to trusted hotel partners; this is not a consumer Google Travel booking/search API."
+          "evidence": "The Travel Partner API v3 provides REST resources for Hotel Center account links, brands, hotel views, listings and reports. Access is restricted to trusted hotel partners; this is not a consumer Google Travel booking/search API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1605,7 +1917,11 @@
           "name": "Google Classroom API REST reference",
           "url": "https://developers.google.com/workspace/classroom/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents courses, rosters, invitations, announcements, coursework, materials, student submissions, topics, registrations and user profiles. Preview/deprecated methods remain subject to the reference's availability notes."
+          "evidence": "Documents courses, rosters, invitations, announcements, coursework, materials, student submissions, topics, registrations and user profiles. Preview/deprecated methods remain subject to the reference's availability notes.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1626,7 +1942,11 @@
           "name": "Google Workspace LTI / Assignments LTI official integration documentation",
           "url": "https://support.google.com/edu/assignments/answer/14997308?hl=en",
           "source_owner": "Google",
-          "evidence": "Assignments LTI is now part of Google Workspace LTI and uses the 1EdTech Learning Tools Interoperability standard. Official Google documentation describes supported LMS integration, assignment distribution and grading; it is an LTI integration, not a standalone Google REST API."
+          "evidence": "Assignments LTI is now part of Google Workspace LTI and uses the 1EdTech Learning Tools Interoperability standard. Official Google documentation describes supported LMS integration, assignment distribution and grading; it is an LTI integration, not a standalone Google REST API.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "support.google.com",
+          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1648,7 +1968,11 @@
           "name": "AppSheet API integration documentation",
           "url": "https://support.google.com/appsheet/answer/10105398?hl=en",
           "source_owner": "Google",
-          "evidence": "Official AppSheet documentation describes the REST API for table read/add/update/delete and invoking configured actions. The documented API is Enterprise-plan scoped; API access keys and region-specific endpoints are required."
+          "evidence": "Official AppSheet documentation describes the REST API for table read/add/update/delete and invoking configured actions. The documented API is Enterprise-plan scoped; API access keys and region-specific endpoints are required.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "support.google.com",
+          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1670,7 +1994,11 @@
           "name": "Google Apps Script official REST API reference",
           "url": "https://developers.google.com/apps-script/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Apps Script API REST reference documents processes, projects, deployments, versions and scripts resources for managing and executing Apps Script projects."
+          "evidence": "Official Apps Script API REST reference documents processes, projects, deployments, versions and scripts resources for managing and executing Apps Script projects.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1692,7 +2020,11 @@
           "name": "Blogger API v3 REST reference",
           "url": "https://developers.google.com/blogger/docs/3.0/reference",
           "source_owner": "Google",
-          "evidence": "Documents REST resources for blogs, posts, pages, comments and user/blog metadata with get/list/insert/update/patch/delete operations."
+          "evidence": "Documents REST resources for blogs, posts, pages, comments and user/blog metadata with get/list/insert/update/patch/delete operations.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1713,7 +2045,11 @@
           "name": "Google Books API v1 reference",
           "url": "https://developers.google.com/books/docs/v1/reference",
           "source_owner": "Google",
-          "evidence": "Documents REST resources for volume search/retrieval and public bookshelf listing/retrieval. Private library methods and broader account access are not implied."
+          "evidence": "Documents REST resources for volume search/retrieval and public bookshelf listing/retrieval. Private library methods and broader account access are not implied.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1734,7 +2070,11 @@
           "name": "Google Fonts Developer API",
           "url": "https://developers.google.com/fonts/docs/developer_api",
           "source_owner": "Google",
-          "evidence": "Documents a REST API for listing Google Fonts family metadata, including styles, subsets, variants, version, modification date, files and optional axes/tags. Requests require an API key."
+          "evidence": "Documents a REST API for listing Google Fonts family metadata, including styles, subsets, variants, version, modification date, files and optional axes/tags. Requests require an API key.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1756,7 +2096,11 @@
           "name": "Google Developer Knowledge API REST/RPC and MCP reference",
           "url": "https://developers.google.com/knowledge/api",
           "source_owner": "Google",
-          "evidence": "The Developer Knowledge API provides REST/RPC, official client libraries and an MCP server with search_documents, get_documents and answer_query tools over Google's public developer documentation. This is documentation retrieval, not a general API for managing all Google developer accounts or products."
+          "evidence": "The Developer Knowledge API provides REST/RPC, official client libraries and an MCP server with search_documents, get_documents and answer_query tools over Google's public developer documentation. This is documentation retrieval, not a general API for managing all Google developer accounts or products.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1778,7 +2122,11 @@
           "name": "Google Play Developer Reporting API REST reference",
           "url": "https://developers.google.com/play/developer/reporting/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents app search, Android vitals metric-set queries, anomalies, error issues/reports and release filter options. Reference includes v1beta1 and v1alpha1 surfaces; availability and permissions are version-dependent."
+          "evidence": "Documents app search, Android vitals metric-set queries, anomalies, error issues/reports and release filter options. Reference includes v1beta1 and v1alpha1 surfaces; availability and permissions are version-dependent.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1800,7 +2148,11 @@
           "name": "Android Management API official REST API reference",
           "url": "https://developers.google.com/android/management/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Android Management API v1 REST reference documents enterprises, applications, devices, operations, enrollment tokens, migration tokens, policies, web apps and provisioning resources."
+          "evidence": "Official Android Management API v1 REST reference documents enterprises, applications, devices, operations, enrollment tokens, migration tokens, policies, web apps and provisioning resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1821,7 +2173,11 @@
           "name": "Google Play Integrity API standard request documentation",
           "url": "https://developer.android.com/google/play/integrity/standard",
           "source_owner": "Google",
-          "evidence": "Documents server-side decodeIntegrityToken REST request and response-verdict flow. Service-account OAuth with the playintegrity scope and a linked Play Console app are prerequisites; token issuance is performed by the client SDK."
+          "evidence": "Documents server-side decodeIntegrityToken REST request and response-verdict flow. Service-account OAuth with the playintegrity scope and a linked Play Console app are prerequisites; token issuance is performed by the client SDK.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1842,7 +2198,11 @@
           "name": "Google Cloud Identity API official technical reference",
           "url": "https://cloud.google.com/identity/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Identity API REST reference documents groups, memberships, devices, device users, allowlisted domains and user invitations."
+          "evidence": "Official Cloud Identity API REST reference documents groups, memberships, devices, device users, allowlisted domains and user invitations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1864,7 +2224,11 @@
           "name": "Google Vault API REST reference",
           "url": "https://developers.google.com/workspace/vault/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents matters, permissions, saved queries, exports and operations for Workspace retention/eDiscovery. Required Vault privileges and matter access are enforced; this is not general mailbox/file access."
+          "evidence": "Documents matters, permissions, saved queries, exports and operations for Workspace retention/eDiscovery. Required Vault privileges and matter access are enforced; this is not general mailbox/file access.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1885,13 +2249,21 @@
           "name": "Android Management API and Chrome Management API references",
           "url": "https://developers.google.com/android/management/reference/rest",
           "source_owner": "Google",
-          "evidence": "This package is a bounded cross-product endpoint-management scope: Android Management API for Android fleets and Chrome Management API for ChromeOS/Chrome Browser fleets. It is not a single Google Endpoint Management API."
+          "evidence": "This package is a bounded cross-product endpoint-management scope: Android Management API for Android fleets and Chrome Management API for ChromeOS/Chrome Browser fleets. It is not a single Google Endpoint Management API.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Chrome Management API REST reference",
           "url": "https://developers.google.com/chrome/management/reference/rest",
           "source_owner": "Google",
-          "evidence": "Provides administrator APIs for ChromeOS and Chrome Browser device, profile, telemetry, enrollment, certificate provisioning and reporting management."
+          "evidence": "Provides administrator APIs for ChromeOS and Chrome Browser device, profile, telemetry, enrollment, certificate provisioning and reporting management.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1913,13 +2285,21 @@
           "name": "Google Workspace Migrate official service-account and API requirements",
           "url": "https://support.google.com/workspacemigrate/answer/10839762?hl=en",
           "source_owner": "Google",
-          "evidence": "Google Workspace Migrate is an installed migration platform, not a general-purpose public REST API. Official setup docs list the underlying Google APIs and required service-account/domain-wide delegation scopes, including the migrate.deployment.interop scope."
+          "evidence": "Google Workspace Migrate is an installed migration platform, not a general-purpose public REST API. Official setup docs list the underlying Google APIs and required service-account/domain-wide delegation scopes, including the migrate.deployment.interop scope.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "support.google.com",
+          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
         },
         {
           "name": "Google Workspace Migrate source and target connection requirements",
           "url": "https://support.google.com/workspacemigrate/answer/10048241?hl=en",
           "source_owner": "Google",
-          "evidence": "Describes service-account OAuth, domain-wide delegation and the Workspace APIs/scopes required to connect source and target domains."
+          "evidence": "Describes service-account OAuth, domain-wide delegation and the Workspace APIs/scopes required to connect source and target domains.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "support.google.com",
+          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1939,7 +2319,11 @@
           "name": "Firebase Authentication / Identity Toolkit official technical reference",
           "url": "https://cloud.google.com/identity-platform/docs/use-rest-api",
           "source_owner": "Google",
-          "evidence": "Official Identity Platform REST guide documents user sign-in operations and token exchange endpoints over HTTPS; API key and project configuration are required."
+          "evidence": "Official Identity Platform REST guide documents user sign-in operations and token exchange endpoints over HTTPS; API key and project configuration are required.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1962,7 +2346,11 @@
           "name": "Google Cloud Firestore official REST API reference",
           "url": "https://cloud.google.com/firestore/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Firestore REST reference documents databases, documents, transactions, queries, aggregation, import/export, indexes and operations."
+          "evidence": "Official Cloud Firestore REST reference documents databases, documents, transactions, queries, aggregation, import/export, indexes and operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1984,7 +2372,11 @@
           "name": "Firebase Realtime Database official technical reference",
           "url": "https://firebase.google.com/docs/reference/rest/database",
           "source_owner": "Google",
-          "evidence": "Official Firebase Realtime Database REST API documentation defines HTTPS REST endpoints using .json paths and documents read/write data operations."
+          "evidence": "Official Firebase Realtime Database REST API documentation defines HTTPS REST endpoints using .json paths and documents read/write data operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2006,7 +2398,11 @@
           "name": "Firebase Hosting API official REST API reference",
           "url": "https://firebase.google.com/docs/reference/hosting/rest",
           "source_owner": "Google",
-          "evidence": "Official Firebase Hosting REST API documents site and custom-domain resources and programmatic site management and deployments."
+          "evidence": "Official Firebase Hosting REST API documents site and custom-domain resources and programmatic site management and deployments.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2028,7 +2424,11 @@
           "name": "Firebase App Distribution API REST reference",
           "url": "https://firebase.google.com/docs/reference/app-distribution/rest",
           "source_owner": "Google",
-          "evidence": "Documents app releases, binary upload, release distribution, tester and group management, feedback reports and long-running operations."
+          "evidence": "Documents app releases, binary upload, release distribution, tester and group management, feedback reports and long-running operations.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2051,7 +2451,11 @@
           "name": "Firebase Crashlytics API REST reference",
           "url": "https://firebase.google.com/docs/reference/crashlytics/rest",
           "source_owner": "Google",
-          "evidence": "The documented v1alpha API exposes issue/event/report resources, issue state updates, notes, alert policy generation and user crash-report deletion. API is alpha; do not infer full Crashlytics console parity."
+          "evidence": "The documented v1alpha API exposes issue/event/report resources, issue state updates, notes, alert policy generation and user crash-report deletion. API is alpha; do not infer full Crashlytics console parity.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2073,7 +2477,11 @@
           "name": "Firebase Remote Config API official REST API reference",
           "url": "https://firebase.google.com/docs/reference/remote-config/rest",
           "source_owner": "Google",
-          "evidence": "Official Firebase Remote Config REST API documents project templates, namespaces, version listing, rollback, experiments and rollouts."
+          "evidence": "Official Firebase Remote Config REST API documents project templates, namespaces, version listing, rollback, experiments and rollouts.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2094,7 +2502,11 @@
           "name": "Firebase Performance Monitoring Android SDK API reference",
           "url": "https://firebase.google.com/docs/reference/android/com/google/firebase/perf/FirebasePerformance",
           "source_owner": "Google",
-          "evidence": "Documents the FirebasePerformance SDK surface for collection controls, custom traces and HTTP metrics. Performance Monitoring is an app SDK that sends telemetry to Firebase; no public REST API for querying the full Performance dashboard data is established by this reference."
+          "evidence": "Documents the FirebasePerformance SDK surface for collection controls, custom traces and HTTP metrics. Performance Monitoring is an app SDK that sends telemetry to Firebase; no public REST API for querying the full Performance dashboard data is established by this reference.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2112,7 +2524,11 @@
           "name": "Firebase Cloud Messaging API official REST API reference",
           "url": "https://firebase.google.com/docs/reference/fcm/rest",
           "source_owner": "Google",
-          "evidence": "Official Firebase Cloud Messaging REST API v1 documents the projects.messages.send method for sending messages to registration tokens, topics or conditions."
+          "evidence": "Official Firebase Cloud Messaging REST API v1 documents the projects.messages.send method for sending messages to registration tokens, topics or conditions.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2133,7 +2549,11 @@
           "name": "Firebase App Check API REST reference",
           "url": "https://firebase.google.com/docs/reference/appcheck/rest",
           "source_owner": "Google",
-          "evidence": "Documents App Check REST endpoints including public JWKS and Apple App Attest assertion/attestation exchange. The surface is limited to documented API methods; it is not a general-purpose backend proxy."
+          "evidence": "Documents App Check REST endpoints including public JWKS and Apple App Attest assertion/attestation exchange. The surface is limited to documented API methods; it is not a general-purpose backend proxy.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2154,7 +2574,11 @@
           "name": "Google Cloud IAM official technical reference",
           "url": "https://cloud.google.com/iam/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official IAM API REST reference documents service account create, get, list, patch, delete, enable, disable and IAM policy operations."
+          "evidence": "Official IAM API REST reference documents service account create, get, list, patch, delete, enable, disable and IAM policy operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2175,7 +2599,11 @@
           "name": "Google Cloud Secret Manager official REST API reference",
           "url": "https://cloud.google.com/secret-manager/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Secret Manager API v1 REST reference documents secrets, secret versions, access, lifecycle and IAM policy methods."
+          "evidence": "Official Secret Manager API v1 REST reference documents secrets, secret versions, access, lifecycle and IAM policy methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2197,7 +2625,11 @@
           "name": "Google Cloud KMS official REST API reference",
           "url": "https://cloud.google.com/kms/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud KMS API v1 REST reference documents key rings, crypto keys, key versions, import jobs, EKM connections and cryptographic operations."
+          "evidence": "Official Cloud KMS API v1 REST reference documents key rings, crypto keys, key versions, import jobs, EKM connections and cryptographic operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2219,7 +2651,11 @@
           "name": "Google Cloud Logging official REST API reference",
           "url": "https://cloud.google.com/logging/docs/reference/v2/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Logging API v2 REST reference documents log entries, logs, exclusions, log scopes, settings and related resource methods."
+          "evidence": "Official Cloud Logging API v2 REST reference documents log entries, logs, exclusions, log scopes, settings and related resource methods.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2241,7 +2677,11 @@
           "name": "Google Cloud Monitoring official REST API reference",
           "url": "https://cloud.google.com/monitoring/api/ref_v3/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Monitoring API v3 REST reference documents time series, alert policies, alerts, groups, metric descriptors and monitored resource descriptors."
+          "evidence": "Official Cloud Monitoring API v3 REST reference documents time series, alert policies, alerts, groups, metric descriptors and monitored resource descriptors.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2263,7 +2703,11 @@
           "name": "Google Cloud Build official REST API reference",
           "url": "https://cloud.google.com/build/docs/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Cloud Build API v1 REST reference documents builds, triggers, worker pools, operations and connected repository resources."
+          "evidence": "Official Cloud Build API v1 REST reference documents builds, triggers, worker pools, operations and connected repository resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2284,7 +2728,11 @@
           "name": "Google Artifact Registry official REST API reference",
           "url": "https://cloud.google.com/artifact-registry/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Artifact Registry API v1 REST reference documents repositories, packages, versions and multiple artifact-format resources, with IAM policy operations."
+          "evidence": "Official Artifact Registry API v1 REST reference documents repositories, packages, versions and multiple artifact-format resources, with IAM policy operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2305,7 +2753,11 @@
           "name": "Google Compute Engine API v1 REST reference",
           "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
           "source_owner": "Google",
-          "evidence": "The official Compute Engine REST reference documents global/regional securityPolicies, firewallPolicies, policy rules and backendServices.setSecurityPolicy methods used to manage Cloud Armor policies."
+          "evidence": "The official Compute Engine REST reference documents global/regional securityPolicies, firewallPolicies, policy rules and backendServices.setSecurityPolicy methods used to manage Cloud Armor policies.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2325,7 +2777,11 @@
           "name": "Google Compute Engine API v1 REST reference",
           "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
           "source_owner": "Google",
-          "evidence": "The official Compute Engine REST reference documents backendServices and backendBuckets resources and their create/get/list/patch/update methods; CDN configuration is represented in these backend resource configurations."
+          "evidence": "The official Compute Engine REST reference documents backendServices and backendBuckets resources and their create/get/list/patch/update methods; CDN configuration is represented in these backend resource configurations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2347,7 +2803,11 @@
           "name": "Google Compute Engine API v1 REST reference",
           "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
           "source_owner": "Google",
-          "evidence": "The official Compute Engine REST reference documents backend services, backend buckets, forwarding rules, target proxies, URL maps, health checks, network endpoint groups and backend health methods."
+          "evidence": "The official Compute Engine REST reference documents backend services, backend buckets, forwarding rules, target proxies, URL maps, health checks, network endpoint groups and backend health methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2369,7 +2829,11 @@
           "name": "Google Compute Engine API v1 REST reference",
           "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
           "source_owner": "Google",
-          "evidence": "The official Compute Engine REST reference documents networks, subnetworks, routes, network attachments, firewall policies and methods for peering, CIDR expansion and effective firewall retrieval."
+          "evidence": "The official Compute Engine REST reference documents networks, subnetworks, routes, network attachments, firewall policies and methods for peering, CIDR expansion and effective firewall retrieval.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2391,7 +2855,11 @@
           "name": "Google Cloud Dataflow API official REST API reference",
           "url": "https://docs.cloud.google.com/dataflow/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Dataflow REST reference documents project jobs, job messages, regional jobs, stages, classic templates and Flex Templates, including create/get/list/update/snapshot/launch operations."
+          "evidence": "Official Dataflow REST reference documents project jobs, job messages, regional jobs, stages, classic templates and Flex Templates, including create/get/list/update/snapshot/launch operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2413,7 +2881,11 @@
           "name": "Google Cloud Dataproc API official REST API reference",
           "url": "https://docs.cloud.google.com/managed-spark/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Managed Spark/Dataproc REST reference documents session templates, interactive sessions, workflow templates, instantiate/terminate operations and IAM policy methods."
+          "evidence": "Official Managed Spark/Dataproc REST reference documents session templates, interactive sessions, workflow templates, instantiate/terminate operations and IAM policy methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2435,7 +2907,11 @@
           "name": "Cloud Composer API REST reference",
           "url": "https://docs.cloud.google.com/composer/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents management of Managed Service for Apache Airflow environments, including create, get, list, update, delete, upgrade checks, Airflow command execution and long-running operations. It is environment control-plane API evidence, not unrestricted DAG execution."
+          "evidence": "Documents management of Managed Service for Apache Airflow environments, including create, get, list, update, delete, upgrade checks, Airflow command execution and long-running operations. It is environment control-plane API evidence, not unrestricted DAG execution.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2457,7 +2933,11 @@
           "name": "Google App Engine Admin API official REST API reference",
           "url": "https://docs.cloud.google.com/appengine/docs/admin-api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official App Engine Admin API REST reference documents apps, authorized certificates/domains, domain mappings, firewall ingress rules, services, versions, instances and operations."
+          "evidence": "Official App Engine Admin API REST reference documents apps, authorized certificates/domains, domain mappings, firewall ingress rules, services, versions, instances and operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2480,7 +2960,11 @@
           "name": "Google Cloud Discovery Engine API REST reference",
           "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Discovery Engine REST reference documents data stores, engines, serving configurations, search/searchLite, answer, recommend, conversations, sessions, schemas, user events and analytics configuration."
+          "evidence": "Official Discovery Engine REST reference documents data stores, engines, serving configurations, search/searchLite, answer, recommend, conversations, sessions, schemas, user events and analytics configuration.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2502,7 +2986,11 @@
           "name": "Google Cloud Dialogflow CX API official REST API v3 reference",
           "url": "https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3-overview",
           "source_owner": "Google",
-          "evidence": "Official Dialogflow CX v3 REST reference documents agents, flows, pages, intents, entity types, environments, deployments, sessions, detectIntent, webhooks, test cases and long-running operations."
+          "evidence": "Official Dialogflow CX v3 REST reference documents agents, flows, pages, intents, entity types, environments, deployments, sessions, detectIntent, webhooks, test cases and long-running operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2524,7 +3012,11 @@
           "name": "Cloud Natural Language API REST reference",
           "url": "https://docs.cloud.google.com/natural-language/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents the Natural Language API v2 REST service and its text-analysis methods. Capability mapping is limited to documented analysis operations and does not imply custom model training or unrelated Vertex AI functions."
+          "evidence": "Documents the Natural Language API v2 REST service and its text-analysis methods. Capability mapping is limited to documented analysis operations and does not imply custom model training or unrelated Vertex AI functions.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2543,7 +3035,11 @@
           "name": "Google Cloud Video Intelligence official REST API reference",
           "url": "https://cloud.google.com/video-intelligence/docs/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official Video Intelligence API v1 REST reference documents video annotation and long-running operation resources; product documentation describes object, scene, explicit-content and speech transcription analysis."
+          "evidence": "Official Video Intelligence API v1 REST reference documents video annotation and long-running operation resources; product documentation describes object, scene, explicit-content and speech transcription analysis.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2565,7 +3061,11 @@
           "name": "AI Commerce Search / Retail API REST reference (successor to Recommendations AI)",
           "url": "https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/reference/rest",
           "source_owner": "Google",
-          "evidence": "Recommendations AI migrated to the Retail API, now presented as AI Commerce Search (Retail Search, Browse and Recommendations). The legacy recommendationengine.googleapis.com API is no longer updated; use retail.googleapis.com."
+          "evidence": "Recommendations AI migrated to the Retail API, now presented as AI Commerce Search (Retail Search, Browse and Recommendations). The legacy recommendationengine.googleapis.com API is no longer updated; use retail.googleapis.com.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2587,7 +3087,11 @@
           "name": "Google AdSense official technical reference",
           "url": "https://developers.google.com/adsense/management/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official AdSense Management API v2 REST reference documents accounts, ad clients, ad units, channels, alerts, payments, policy issues, reports and sites."
+          "evidence": "Official AdSense Management API v2 REST reference documents accounts, ad clients, ad units, channels, alerts, payments, policy issues, reports and sites.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2608,7 +3112,11 @@
           "name": "Google AdMob official REST API reference",
           "url": "https://developers.google.com/admob/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Official AdMob API REST reference documents account, ad source, adapter, ad unit, app, mediation group and reporting resources."
+          "evidence": "Official AdMob API REST reference documents account, ad source, adapter, ad unit, app, mediation group and reporting resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2631,7 +3139,11 @@
           "name": "Google Merchant API REST reference",
           "url": "https://developers.google.com/merchant/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents Merchant Center account, data source, product, inventory, promotion, notification, quota, review and reporting sub-APIs. Individual sub-API versions and resource availability vary."
+          "evidence": "Documents Merchant Center account, data source, product, inventory, promotion, notification, quota, review and reporting sub-APIs. Individual sub-API versions and resource availability vary.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2653,13 +3165,21 @@
           "name": "Google Street View Publish API REST reference",
           "url": "https://developers.google.com/streetview/publish/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents photo and photo-sequence upload, create, get, update, delete and batch methods for user-generated 360-degree imagery. The separate Street View Static API returns non-interactive panoramas and metadata and requires Maps Platform billing/API key."
+          "evidence": "Documents photo and photo-sequence upload, create, get, update, delete and batch methods for user-generated 360-degree imagery. The separate Street View Static API returns non-interactive panoramas and metadata and requires Maps Platform billing/API key.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Street View Static API quick reference",
           "url": "https://developers.google.com/maps/documentation/streetview/quick-reference",
           "source_owner": "Google",
-          "evidence": "Documents static Street View panorama and metadata requests using a Maps Platform API key; usage requires billing and is subject to coverage and policy restrictions."
+          "evidence": "Documents static Street View panorama and metadata requests using a Maps Platform API key; usage requires billing and is subject to coverage and policy restrictions.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2678,7 +3198,11 @@
           "name": "Google Maps Elevation API official technical reference",
           "url": "https://developers.google.com/maps/documentation/elevation/requests-elevation",
           "source_owner": "Google",
-          "evidence": "Official Elevation API documentation specifies requests for point locations and sampled paths and documents elevation, coordinates, resolution and response status."
+          "evidence": "Official Elevation API documentation specifies requests for point locations and sampled paths and documents elevation, coordinates, resolution and response status.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2698,7 +3222,11 @@
           "name": "Google Maps Time Zone API official technical reference",
           "url": "https://developers.google.com/maps/documentation/timezone/quick-reference",
           "source_owner": "Google",
-          "evidence": "Official Maps Time Zone API reference documents coordinate-and-timestamp requests and responses containing time zone ID/name, UTC offset and daylight-saving offset."
+          "evidence": "Official Maps Time Zone API reference documents coordinate-and-timestamp requests and responses containing time zone ID/name, UTC offset and daylight-saving offset.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2718,7 +3246,11 @@
           "name": "Google Maps Directions API (Legacy) official technical reference",
           "url": "https://developers.google.com/maps/documentation/directions/quick-reference",
           "source_owner": "Google",
-          "evidence": "Official Google documentation describes Directions API as Legacy, supported for existing projects but unavailable for enabling in new projects from October 2026; Routes API is the replacement."
+          "evidence": "Official Google documentation describes Directions API as Legacy, supported for existing projects but unavailable for enabling in new projects from October 2026; Routes API is the replacement.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2805,7 +3337,11 @@
           "name": "Google Play Games Services REST API reference",
           "url": "https://developer.android.com/games/services/web/api/rest",
           "source_owner": "Google",
-          "evidence": "Documents application, player, achievement, event, leaderboard, score, snapshot and stats resources for Play Games Services v1."
+          "evidence": "Documents application, player, achievement, event, leaderboard, score, snapshot and stats resources for Play Games Services v1.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2891,7 +3427,11 @@
           "name": "Smart Device Management API REST reference",
           "url": "https://developers.google.com/nest/device-access/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents device, structure and room resources plus device command execution. Access is limited to registered Device Access projects and eligible users/partners; commercial offerings require qualification and certification."
+          "evidence": "Documents device, structure and room resources plus device command execution. Access is limited to registered Device Access projects and eligible users/partners; commercial offerings require qualification and certification.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2912,7 +3452,11 @@
           "name": "Android platform SDK API reference",
           "url": "https://developer.android.com/reference",
           "source_owner": "Google",
-          "evidence": "The Android API reference documents platform framework and library APIs for Android application development. It is an on-device SDK surface, not a single Google server-side API."
+          "evidence": "The Android API reference documents platform framework and library APIs for Android application development. It is an on-device SDK surface, not a single Google server-side API.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2934,7 +3478,11 @@
           "name": "Android Management API REST reference",
           "url": "https://developers.google.com/android/management/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents enterprises, policies, devices, applications, enrollment/migration tokens, web apps, operations and provisioning resources for enterprise mobility management."
+          "evidence": "Documents enterprises, policies, devices, applications, enrollment/migration tokens, web apps, operations and provisioning resources for enterprise mobility management.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2956,13 +3504,21 @@
           "name": "Chrome Web Store API v2 REST reference",
           "url": "https://developer.chrome.com/docs/webstore/api/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents Chrome Web Store v2 media and publisher item resources for extension metadata and release management. The API cannot create a first item; initial upload occurs in the Developer Dashboard. Chrome Management API is a separate administrator API for managed browsers."
+          "evidence": "Documents Chrome Web Store v2 media and publisher item resources for extension metadata and release management. The API cannot create a first item; initial upload occurs in the Developer Dashboard. Chrome Management API is a separate administrator API for managed browsers.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developer.chrome.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Chrome Management API REST reference",
           "url": "https://developers.google.com/chrome/management/reference/rest",
           "source_owner": "Google",
-          "evidence": "Separate enterprise administrator API for managed Chrome Browser and ChromeOS devices, profiles, telemetry, certificates and reports."
+          "evidence": "Separate enterprise administrator API for managed Chrome Browser and ChromeOS devices, profiles, telemetry, certificates and reports.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2984,7 +3540,11 @@
           "name": "Chrome Management API REST reference",
           "url": "https://developers.google.com/chrome/management/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents administrator-facing ChromeOS and Chrome Browser app, profile, telemetry, certificate provisioning, enrollment, connector and reporting resources. API version and admin privileges apply."
+          "evidence": "Documents administrator-facing ChromeOS and Chrome Browser app, profile, telemetry, certificate provisioning, enrollment, connector and reporting resources. API version and admin privileges apply.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3005,7 +3565,11 @@
           "name": "Google Fit REST API (legacy/deprecation notice)",
           "url": "https://developers.google.com/fit/rest",
           "source_owner": "Google",
-          "evidence": "Google Fit APIs are deprecated in 2026, new developers have been unable to sign up since May 1, 2024, and support ends at the end of 2026. Existing integrations only; migrate cloud integrations to Google Health API or mobile step tracking to Health Connect."
+          "evidence": "Google Fit APIs are deprecated in 2026, new developers have been unable to sign up since May 1, 2024, and support ends at the end of 2026. Existing integrations only; migrate cloud integrations to Google Health API or mobile step tracking to Health Connect.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3027,7 +3591,11 @@
           "name": "Google Health API REST reference",
           "url": "https://developers.google.com/health/reference/rest",
           "source_owner": "Google",
-          "evidence": "Google Health API v4 is the supported successor to the legacy Fitbit Web API, which was turned off on November 2, 2026. It provides user profile/settings, health data points, paired devices and subscriber notifications; supported data types and scopes vary by release."
+          "evidence": "Google Health API v4 is the supported successor to the legacy Fitbit Web API, which was turned off on November 2, 2026. It provides user profile/settings, health data points, paired devices and subscriber notifications; supported data types and scopes vary by release.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3048,7 +3616,11 @@
           "name": "Flutter / Dart API reference",
           "url": "https://api.flutter.dev/",
           "source_owner": "Google",
-          "evidence": "Official API reference covers all libraries exported by the Flutter SDK and associated Dart libraries. This is framework SDK evidence, not a Google-hosted REST API."
+          "evidence": "Official API reference covers all libraries exported by the Flutter SDK and associated Dart libraries. This is framework SDK evidence, not a Google-hosted REST API.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "api.flutter.dev",
+          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3070,7 +3642,11 @@
           "name": "Google Home APIs for Android overview",
           "url": "https://developers.home.google.com/apis/android/overview",
           "source_owner": "Google",
-          "evidence": "Documents Android SDK APIs for home structures, rooms, devices, traits, events, device groups and automations. OAuth consent and per-structure device permissions are required; SDK and launch eligibility vary by platform and release."
+          "evidence": "Documents Android SDK APIs for home structures, rooms, devices, traits, events, device groups and automations. OAuth consent and per-structure device permissions are required; SDK and launch eligibility vary by platform and release.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.home.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3091,31 +3667,51 @@
           "name": "Google Maps Platform API references (limited extension scope)",
           "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
           "source_owner": "Google",
-          "evidence": "Maps extension scope is limited to documented Places API New, Routes API v2, Maps Static API, Street View Static/Publish APIs and Navigation Connect. It does not claim coverage of every Maps Platform SDK or service."
+          "evidence": "Maps extension scope is limited to documented Places API New, Routes API v2, Maps Static API, Street View Static/Publish APIs and Navigation Connect. It does not claim coverage of every Maps Platform SDK or service.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Routes API v2 REST reference",
           "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents route computation and route matrices."
+          "evidence": "Documents route computation and route matrices.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Maps Static API reference",
           "url": "https://developers.google.com/maps/documentation/maps-static/reference",
           "source_owner": "Google",
-          "evidence": "Documents static map image requests and map metadata."
+          "evidence": "Documents static map image requests and map metadata.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Street View Publish API reference",
           "url": "https://developers.google.com/streetview/publish/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents 360-degree photo and photo-sequence publishing operations."
+          "evidence": "Documents 360-degree photo and photo-sequence publishing operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Navigation Connect API REST reference",
           "url": "https://developers.google.com/maps/documentation/navigation/connect/reference/rest",
           "source_owner": "Google",
-          "evidence": "Documents creation and retrieval of server-tracked trips, trip authorization tokens, trip state and execution data; Navigation Connect is a limited-availability preview API requiring OAuth/service-account authorization and app verification."
+          "evidence": "Documents creation and retrieval of server-tracked trips, trip authorization tokens, trip state and execution data; Navigation Connect is a limited-availability preview API requiring OAuth/service-account authorization and app verification.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3137,7 +3733,11 @@
           "name": "Google People API REST reference",
           "url": "https://developers.google.com/people/api/rest",
           "source_owner": "Google",
-          "evidence": "Documents profile, people connections, contacts, contact groups and directory people resources. Data access is constrained by user consent, OAuth scopes and Workspace directory permissions."
+          "evidence": "Documents profile, people connections, contacts, contact groups and directory people resources. Data access is constrained by user consent, OAuth scopes and Workspace directory permissions.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3160,7 +3760,11 @@
           "name": "Google Play Developer API REST reference",
           "url": "https://developers.google.com/android-publisher/api-ref/rest",
           "source_owner": "Google",
-          "evidence": "Documents Android Publisher v3 app edits, APK/AAB uploads, tracks, listings, purchases/subscriptions, orders and developer account users. Requires explicit Play Console account permissions and configured API access."
+          "evidence": "Documents Android Publisher v3 app edits, APK/AAB uploads, tracks, listings, purchases/subscriptions, orders and developer account users. Requires explicit Play Console account permissions and configured API access.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3181,7 +3785,11 @@
           "name": "TensorFlow official API documentation",
           "url": "https://www.tensorflow.org/api_docs",
           "source_owner": "Google",
-          "evidence": "Documents TensorFlow framework APIs across Python, JavaScript, C++ and Java. Python is the most complete and stable surface; other language API stability guarantees differ. This is framework SDK evidence, not a hosted Google REST service."
+          "evidence": "Documents TensorFlow framework APIs across Python, JavaScript, C++ and Java. Python is the most complete and stable surface; other language API stability guarantees differ. This is framework SDK evidence, not a hosted Google REST service.",
+          "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "www.tensorflow.org",
+          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3202,7 +3810,11 @@
           "name": "Google Trends API alpha documentation",
           "url": "https://developers.google.com/search/apis/trends",
           "source_owner": "Google",
-          "evidence": "Google provides a limited-access API alpha for programmatic Trends data, including a rolling five-year window, regular time aggregation and geographic comparisons. Access requires applying for alpha testing; it is not generally available."
+          "evidence": "Google provides a limited-access API alpha for programmatic Trends data, including a rolling five-year window, regular time aggregation and geographic comparisons. Access requires applying for alpha testing; it is not generally available.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3222,7 +3834,11 @@
           "name": "Android TV Input Framework documentation",
           "url": "https://source.android.com/docs/devices/tv",
           "source_owner": "Google",
-          "evidence": "Documents the Android TV Input Framework API for device manufacturers and custom TV input modules. It is an Android platform framework, not a general API for controlling the Google TV consumer service."
+          "evidence": "Documents the Android TV Input Framework API for device manufacturers and custom TV input modules. It is an Android platform framework, not a general API for controlling the Google TV consumer service.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "source.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3244,7 +3860,11 @@
           "name": "Google Maps Platform Navigation Connect API (Waze integration successor)",
           "url": "https://developers.google.com/maps/documentation/navigation/connect",
           "source_owner": "Google",
-          "evidence": "Navigation Connect is the current preview API for creating trips, launching Google Maps or Waze navigation and receiving real-time trip data. The Waze Transport SDK ended support on November 1, 2026; Navigation Connect requires app verification and driver consent."
+          "evidence": "Navigation Connect is the current preview API for creating trips, launching Google Maps or Waze navigation and receiving real-time trip data. The Waze Transport SDK ended support on November 1, 2026; Navigation Connect requires app verification and driver consent.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3265,7 +3885,11 @@
           "name": "Wear OS developer documentation and SDK references",
           "url": "https://developer.android.com/wear",
           "source_owner": "Google",
-          "evidence": "Official Android developer documentation covers Wear OS app APIs and platform SDKs, including Watch Face Format (required for watch faces as of January 2026) and Watch Face Push. This is an on-device SDK surface, not a unified Google REST API."
+          "evidence": "Official Android developer documentation covers Wear OS app APIs and platform SDKs, including Watch Face Format (required for watch faces as of January 2026) and Watch Face Push. This is an on-device SDK surface, not a unified Google REST API.",
+          "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
