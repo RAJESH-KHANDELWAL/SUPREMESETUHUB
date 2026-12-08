@@ -1,10 +1,9 @@
-# Google Store — ENGINE namespace
+# Google Store — ENGINE ecosystem
 
-- Canonical product ID: `google_store`
-- CORE package: `google_store_core_ecosystem`
-- API package: `google_store_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+**Mapping status:** `NO_PUBLIC_API_DOCUMENTED`
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+Official product reference: https://store.google.com/
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Google Store is a consumer retail storefront. No public developer API for consumer browsing, checkout or order management was found in Google's developer documentation.
+
+This is an evidence-based audit classification, not a claim that no private/internal API exists. No public product-specific developer API was identified in the official documentation reviewed; no adapter or live connection should be invented.
