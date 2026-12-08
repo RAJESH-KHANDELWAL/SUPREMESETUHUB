@@ -16,6 +16,42 @@
       "url": "https://developers.google.com/youtube/data/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents activities, channels, videos, playlists, comments, search, subscriptions, live broadcasts, live streams and related resources."
+    },
+    {
+      "name": "YouTube channels resource",
+      "url": "https://developers.google.com/youtube/v3/docs/channels",
+      "source_owner": "Google",
+      "evidence": "Documents channel resource list and update operations."
+    },
+    {
+      "name": "YouTube videos resource",
+      "url": "https://developers.google.com/youtube/v3/docs/videos",
+      "source_owner": "Google",
+      "evidence": "Documents video resource list/insert/update/delete methods subject to authorization and quota."
+    },
+    {
+      "name": "YouTube playlistItems resource",
+      "url": "https://developers.google.com/youtube/v3/docs/playlistItems",
+      "source_owner": "Google",
+      "evidence": "Documents playlist item list/insert/update/delete operations."
+    },
+    {
+      "name": "YouTube commentThreads resource",
+      "url": "https://developers.google.com/youtube/v3/docs/commentThreads",
+      "source_owner": "Google",
+      "evidence": "Documents comment thread list/insert operations."
+    },
+    {
+      "name": "YouTube liveBroadcasts resource",
+      "url": "https://developers.google.com/youtube/v3/docs/liveBroadcasts",
+      "source_owner": "Google",
+      "evidence": "Documents live broadcast lifecycle methods."
+    },
+    {
+      "name": "YouTube liveStreams resource",
+      "url": "https://developers.google.com/youtube/v3/docs/liveStreams",
+      "source_owner": "Google",
+      "evidence": "Documents live stream resource methods."
     }
   ],
   "inventory_count": null,
