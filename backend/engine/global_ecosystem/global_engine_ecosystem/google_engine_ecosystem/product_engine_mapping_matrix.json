@@ -309,11 +309,23 @@
     {
       "package": "google_keep_engine_ecosystem",
       "product_slug": "google_keep",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_LIST_ENTERPRISE_KEEP_NOTES",
+        "READ_AND_DELETE_KEEP_NOTES",
+        "DOWNLOAD_NOTE_ATTACHMENTS",
+        "MANAGE_NOTE_PERMISSIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Keep API REST reference",
+          "url": "https://developers.google.com/workspace/keep/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents enterprise Keep note and attachment resources plus note permission management. The API is intended for enterprise administration/security workflows; access is constrained by Workspace authorization and scopes."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_tasks_engine_ecosystem",
@@ -397,11 +409,23 @@
     {
       "package": "google_maps_platform_engine_ecosystem",
       "product_slug": "maps",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SEARCH_PLACES_BY_TEXT_AND_NEARBY_LOCATION",
+        "AUTOCOMPLETE_PLACE_QUERIES",
+        "READ_PLACE_DETAILS_AND_PHOTOS",
+        "COMPUTE_ROUTES_AND_ROUTE_MATRICES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Maps Platform Places API (New) REST reference",
+          "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
+          "source_owner": "Google",
+          "evidence": "This mapping is intentionally limited to Places API (New) search, autocomplete, place details and photos, paired with Routes API v2 route and route-matrix methods. It does not represent the full Google Maps Platform API catalogue; API key/OAuth, billing, field masks, regional terms and usage policies apply."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_places_engine_ecosystem",
@@ -468,11 +492,25 @@
     {
       "package": "google_earth_engine_ecosystem",
       "product_slug": "google_earth",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_AND_MANAGE_EARTH_ENGINE_PROJECT_CONFIG",
+        "LIST_AND_MANAGE_GEOSPATIAL_ASSETS",
+        "RUN_DOCUMENTED_IMAGE_AND_TABLE_OPERATIONS",
+        "EXPORT_TABLES_AND_VIDEOS",
+        "READ_AND_MANAGE_ASSET_IAM_POLICIES",
+        "TRACK_LONG_RUNNING_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Earth Engine API REST reference",
+          "url": "https://developers.google.com/earth-engine/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents project configuration, algorithms, assets, tables, images, thumbnails, value computations, exports and long-running operations. API version availability and Earth Engine access eligibility apply."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_search_engine_ecosystem",
@@ -1318,20 +1356,44 @@
     {
       "package": "google_books_engine_ecosystem",
       "product_slug": "google_books",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SEARCH_BOOK_VOLUMES",
+        "READ_VOLUME_METADATA",
+        "LIST_PUBLIC_USER_BOOKSHELVES",
+        "READ_PUBLIC_BOOKSHELF_VOLUMES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Books API v1 reference",
+          "url": "https://developers.google.com/books/docs/v1/reference",
+          "source_owner": "Google",
+          "evidence": "Documents REST resources for volume search/retrieval and public bookshelf listing/retrieval. Private library methods and broader account access are not implied."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_fonts_engine_ecosystem",
       "product_slug": "google_fonts",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "LIST_GOOGLE_FONTS_FAMILIES",
+        "FILTER_AND_SORT_FONT_CATALOGUE",
+        "READ_FONT_VARIANTS_AND_SUBSETS",
+        "READ_FONT_VERSION_AND_FILE_METADATA"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Fonts Developer API",
+          "url": "https://developers.google.com/fonts/docs/developer_api",
+          "source_owner": "Google",
+          "evidence": "Documents a REST API for listing Google Fonts family metadata, including styles, subsets, variants, version, modification date, files and optional axes/tags. Requests require an API key."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_developers_engine_ecosystem",
@@ -2214,11 +2276,24 @@
     {
       "package": "google_play_games_engine_ecosystem",
       "product_slug": "google_play_games",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_GAME_APPLICATION_METADATA",
+        "MANAGE_PLAYER_ACHIEVEMENTS_AND_EVENTS",
+        "READ_AND_SUBMIT_LEADERBOARD_SCORES",
+        "READ_PLAYER_SNAPSHOTS_AND_STATS",
+        "VERIFY_GAME_APPLICATION_TOKENS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Play Games Services REST API reference",
+          "url": "https://developer.android.com/games/services/web/api/rest",
+          "source_owner": "Google",
+          "evidence": "Documents application, player, achievement, event, leaderboard, score, snapshot and stats resources for Play Games Services v1."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_family_link_engine_ecosystem",
