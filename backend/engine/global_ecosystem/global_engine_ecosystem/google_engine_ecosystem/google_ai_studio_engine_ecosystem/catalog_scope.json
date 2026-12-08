@@ -16,6 +16,12 @@
       "url": "https://aistudio.google.com/docs/get-started",
       "source_owner": "Google",
       "evidence": "AI Studio creates/manages API keys and provides the developer interface for the Gemini API. The callable API is the Gemini Interactions API; AI Studio itself is not a separate general-purpose REST service."
+    },
+    {
+      "name": "Gemini API REST reference",
+      "url": "https://ai.google.dev/api",
+      "source_owner": "Google",
+      "evidence": "Documents the callable Gemini API REST surface, including model resources and generateContent/token-counting operations. This is API evidence for the Gemini service used through AI Studio, not a separate AI Studio backend API."
     }
   ],
   "inventory_count": null,
