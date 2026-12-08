@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/google-ads/api/rest/overview",
       "source_owner": "Google",
       "evidence": "Confirms REST and gRPC interfaces with resource-oriented operations; exact resource coverage and versioning must be scoped separately."
+    },
+    {
+      "name": "Google Ads API REST examples",
+      "url": "https://developers.google.com/google-ads/api/rest/examples",
+      "source_owner": "Google",
+      "evidence": "Provides official REST request examples for Search queries, customer account creation, listing accessible customers and asset mutation, complementing the REST interface overview."
     }
   ],
   "inventory_count": null,
