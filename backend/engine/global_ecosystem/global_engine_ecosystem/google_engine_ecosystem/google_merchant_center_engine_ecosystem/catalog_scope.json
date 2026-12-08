@@ -16,6 +16,42 @@
       "url": "https://developers.google.com/merchant/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents Merchant Center account, data source, product, inventory, promotion, notification, quota, review and reporting sub-APIs. Individual sub-API versions and resource availability vary."
+    },
+    {
+      "name": "Merchant API accounts resource",
+      "url": "https://developers.google.com/merchant/api/reference/rest/accounts_v1/accounts",
+      "source_owner": "Google",
+      "evidence": "Documents Merchant Center account resource management."
+    },
+    {
+      "name": "Merchant API data sources resource",
+      "url": "https://developers.google.com/merchant/api/reference/rest/datasources_v1/accounts.dataSources",
+      "source_owner": "Google",
+      "evidence": "Documents primary, supplemental, local inventory, regional inventory, promotion and review data sources."
+    },
+    {
+      "name": "Merchant API products resource",
+      "url": "https://developers.google.com/merchant/api/reference/rest/products_v1/accounts.products",
+      "source_owner": "Google",
+      "evidence": "Documents Merchant product resource management."
+    },
+    {
+      "name": "Merchant API product inputs resource",
+      "url": "https://developers.google.com/merchant/api/reference/rest/products_v1/accounts.productInputs",
+      "source_owner": "Google",
+      "evidence": "Documents inserting and managing product input records."
+    },
+    {
+      "name": "Merchant API reports resource",
+      "url": "https://developers.google.com/merchant/api/reference/rest/reports_v1/accounts.reports",
+      "source_owner": "Google",
+      "evidence": "Documents report search for product performance and competitive insights."
+    },
+    {
+      "name": "Merchant API notifications resource",
+      "url": "https://developers.google.com/merchant/api/reference/rest/notifications_v1/accounts.notifications",
+      "source_owner": "Google",
+      "evidence": "Documents account notification subscription management."
     }
   ],
   "inventory_count": null,
