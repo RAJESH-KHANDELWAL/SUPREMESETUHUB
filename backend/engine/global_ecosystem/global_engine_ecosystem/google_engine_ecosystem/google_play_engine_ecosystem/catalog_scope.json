@@ -16,6 +16,36 @@
       "url": "https://developers.google.com/android-publisher/api-ref/rest",
       "source_owner": "Google",
       "evidence": "Documents Android Publisher v3 app edits, APK/AAB uploads, tracks, listings, purchases/subscriptions, orders and developer account users. Requires explicit Play Console account permissions and configured API access."
+    },
+    {
+      "name": "Google Play edits resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/edits",
+      "source_owner": "Google",
+      "evidence": "Documents transactional app edit creation, commit, validation and deletion."
+    },
+    {
+      "name": "Google Play purchases subscriptionsv2 resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2",
+      "source_owner": "Google",
+      "evidence": "Documents retrieval of subscription purchase state and related line items."
+    },
+    {
+      "name": "Google Play purchases products resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.products",
+      "source_owner": "Google",
+      "evidence": "Documents retrieval and acknowledgement of in-app product purchases."
+    },
+    {
+      "name": "Google Play orders resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/orders",
+      "source_owner": "Google",
+      "evidence": "Documents order retrieval and supported refund operations."
+    },
+    {
+      "name": "Google Play users resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/users",
+      "source_owner": "Google",
+      "evidence": "Documents developer account user resource methods where available."
     }
   ],
   "inventory_count": null,
