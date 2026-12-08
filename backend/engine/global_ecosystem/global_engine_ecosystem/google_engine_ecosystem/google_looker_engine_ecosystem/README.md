@@ -1,10 +1,9 @@
-# Looker — ENGINE namespace
+# Looker — ENGINE ecosystem
 
-- Canonical product ID: `looker`
-- CORE package: `google_looker_core_ecosystem`
-- API package: `google_looker_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://docs.cloud.google.com/looker/docs/reference/looker-api/latest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents Looker's JSON REST API for query execution, content, users, schedules, alerts and administration. Requires an instance-specific API host and configured API credentials/service account; API 3.1 is removed.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
