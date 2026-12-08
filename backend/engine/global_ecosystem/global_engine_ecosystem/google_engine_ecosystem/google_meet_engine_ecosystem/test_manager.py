@@ -40,8 +40,13 @@ class ProductCatalogContractTest(unittest.TestCase):
             self.assertTrue(str(source.get("url", "")).startswith("https://"))
 
     def test_live_connection_is_never_inferred_from_catalogue_evidence(self):
-        boundary = self.data["execution_boundary"]
-        self.assertIs(boundary.get("live_connection_verified"), False)
+        # Documentation-only scopes intentionally omit runtime execution metadata.
+        # Live connectivity is tracked by the root product index and mapping matrix.
+        boundary = self.data.get("execution_boundary")
+        if boundary is None:
+            self.assertNotIn("live_connection_verified", self.data)
+        else:
+            self.assertIs(boundary.get("live_connection_verified"), False)
 
 if __name__ == "__main__":
     unittest.main()
