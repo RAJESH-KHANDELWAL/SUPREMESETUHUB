@@ -951,11 +951,22 @@
     {
       "package": "google_workspace_marketplace_engine_ecosystem",
       "product_slug": "google_workspace_marketplace",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_MARKETPLACE_CUSTOMER_LICENSES",
+        "READ_AND_MANAGE_USER_LICENSE_ASSIGNMENTS",
+        "CHECK_LICENSE_STATUS_FOR_MARKETPLACE_APPS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Workspace Marketplace API REST reference",
+          "url": "https://developers.google.com/workspace/marketplace/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents licensing and billing integration resources for Workspace Marketplace applications, including customer and user license information. Deprecated install-tracking methods should not be treated as current."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_youtube_engine_ecosystem",
@@ -1531,11 +1542,24 @@
     {
       "package": "google_vault_engine_ecosystem",
       "product_slug": "google_vault",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_VAULT_MATTERS_AND_COLLABORATORS",
+        "CREATE_AND_MANAGE_SEARCH_QUERIES",
+        "CREATE_AND_MANAGE_EXPORTS",
+        "COUNT_MATCHING_ACCOUNTS",
+        "TRACK_EXPORT_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Vault API REST reference",
+          "url": "https://developers.google.com/workspace/vault/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents matters, permissions, saved queries, exports and operations for Workspace retention/eDiscovery. Required Vault privileges and matter access are enforced; this is not general mailbox/file access."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_endpoint_management_engine_ecosystem",
@@ -2222,11 +2246,25 @@
     {
       "package": "google_merchant_center_engine_ecosystem",
       "product_slug": "google_merchant_center",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_MERCHANT_ACCOUNTS_AND_DATA_SOURCES",
+        "MANAGE_PRODUCTS_AND_INVENTORIES",
+        "MANAGE_PROMOTIONS_AND_LOCAL_INVENTORY",
+        "READ_MERCHANT_REPORTS_AND_INSIGHTS",
+        "MANAGE_NOTIFICATIONS_AND_QUOTAS",
+        "MANAGE_PRODUCT_REVIEWS_WHERE_SUPPORTED"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Merchant API REST reference",
+          "url": "https://developers.google.com/merchant/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents Merchant Center account, data source, product, inventory, promotion, notification, quota, review and reporting sub-APIs. Individual sub-API versions and resource availability vary."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_street_view_engine_ecosystem",
@@ -2388,11 +2426,23 @@
     {
       "package": "google_nest_engine_ecosystem",
       "product_slug": "google_nest",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "LIST_AND_READ_AUTHORIZED_NEST_DEVICES",
+        "READ_DEVICE_TRAITS_AND_STATE",
+        "EXECUTE_SUPPORTED_DEVICE_TRAIT_COMMANDS",
+        "LIST_STRUCTURES_AND_ROOMS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Smart Device Management API REST reference",
+          "url": "https://developers.google.com/nest/device-access/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents device, structure and room resources plus device command execution. Access is limited to registered Device Access projects and eligible users/partners; commercial offerings require qualification and certification."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_android_engine_ecosystem",
@@ -2415,20 +2465,46 @@
     {
       "package": "google_chrome_engine_ecosystem",
       "product_slug": "engine_extension_chrome",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_CHROME_WEB_STORE_ITEM_METADATA",
+        "UPLOAD_AND_PUBLISH_EXISTING_EXTENSION_VERSIONS",
+        "READ_AND_MANAGE_CHROME_BROWSER_PROFILES",
+        "MANAGE_BROWSER_ENROLLMENT_TOKENS_AND_CONNECTOR_CONFIGS",
+        "READ_CHROME_MANAGEMENT_REPORTS_AND_TELEMETRY"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Chrome Web Store API v2 REST reference",
+          "url": "https://developer.chrome.com/docs/webstore/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents Chrome Web Store v2 media and publisher item resources for extension metadata and release management. The API cannot create a first item; initial upload occurs in the Developer Dashboard. Chrome Management API is a separate administrator API for managed browsers."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_chromeos_engine_ecosystem",
       "product_slug": "engine_extension_chromeos",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_CHROME_OS_DEVICE_AND_TELEMETRY_REPORTS",
+        "MANAGE_BROWSER_ENROLLMENT_TOKENS",
+        "MANAGE_CHROME_DEVICE_CERTIFICATE_PROVISIONING",
+        "READ_APP_AND_PROFILE_INVENTORY",
+        "MANAGE_CHROME_MANAGEMENT_CONNECTOR_CONFIGS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Chrome Management API REST reference",
+          "url": "https://developers.google.com/chrome/management/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents administrator-facing ChromeOS and Chrome Browser app, profile, telemetry, certificate provisioning, enrollment, connector and reporting resources. API version and admin privileges apply."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_fit_engine_ecosystem",
@@ -2442,11 +2518,24 @@
     {
       "package": "google_fitbit_engine_ecosystem",
       "product_slug": "engine_extension_fitbit",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_AND_WRITE_SUPPORTED_HEALTH_DATA_POINTS",
+        "MANAGE_USER_PROFILES_AND_SETTINGS",
+        "MANAGE_DATA_SOURCE_SUBSCRIPTIONS_AND_WEBHOOKS",
+        "RECONCILE_AND_ROLL_UP_HEALTH_DATA_STREAMS",
+        "EXPORT_SUPPORTED_EXERCISE_DATA"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Health API REST reference",
+          "url": "https://developers.google.com/health/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Google Health API v4 is the supported successor to the legacy Fitbit Web API, which was turned off on November 2, 2026. It provides user profile/settings, health data points, paired devices and subscriber notifications; supported data types and scopes vary by release."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_flutter_engine_ecosystem",
@@ -2460,11 +2549,24 @@
     {
       "package": "google_home_engine_ecosystem",
       "product_slug": "engine_extension_home",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_HOME_STRUCTURES_ROOMS_AND_DEVICES",
+        "READ_DEVICE_TRAITS_AND_EVENTS",
+        "EXECUTE_SUPPORTED_DEVICE_COMMANDS",
+        "MANAGE_DEVICE_GROUPS_AND_AUTOMATIONS_WHERE_SUPPORTED",
+        "REQUEST_USER_CONSENT_AND_DEVICE_PERMISSIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Home APIs for Android overview",
+          "url": "https://developers.home.google.com/apis/android/overview",
+          "source_owner": "Google",
+          "evidence": "Documents Android SDK APIs for home structures, rooms, devices, traits, events, device groups and automations. OAuth consent and per-structure device permissions are required; SDK and launch eligibility vary by platform and release."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_maps_engine_ecosystem",
