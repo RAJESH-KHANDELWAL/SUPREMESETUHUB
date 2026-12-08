@@ -184,10 +184,11 @@ class GoogleRESTAPIService:
             if len(payload) > MAX_REQUEST_BODY_BYTES:
                 raise ValueError("GOOGLE_API_REQUEST_BODY_TOO_LARGE")
 
+        request_url = self.build_url(path, query)
         try:
             result = self._transport(
                 verb,
-                self.build_url(path, query),
+                request_url,
                 request_headers,
                 payload,
                 self._timeout_seconds,
