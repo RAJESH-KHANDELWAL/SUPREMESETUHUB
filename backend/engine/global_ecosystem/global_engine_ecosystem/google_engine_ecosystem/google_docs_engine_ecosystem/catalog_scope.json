@@ -16,6 +16,18 @@
       "url": "https://developers.google.com/workspace/docs/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents documents.get, documents.create and documents.batchUpdate for reading and modifying document content and structure."
+    },
+    {
+      "name": "Google Docs documents.get method reference",
+      "url": "https://developers.google.com/workspace/docs/api/reference/rest/v1/documents/get",
+      "source_owner": "Google",
+      "evidence": "The documents.get method retrieves the latest version of a specified document by documentId."
+    },
+    {
+      "name": "Google Docs documents resource reference",
+      "url": "https://developers.google.com/workspace/docs/api/reference/rest/v1/documents",
+      "source_owner": "Google",
+      "evidence": "The documents resource defines get, create and batchUpdate methods for reading, creating and applying updates to document content and structure."
     }
   ],
   "inventory_count": null,
