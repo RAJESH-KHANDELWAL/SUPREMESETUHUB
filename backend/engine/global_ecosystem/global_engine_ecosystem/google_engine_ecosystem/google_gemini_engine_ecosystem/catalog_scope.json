@@ -15,6 +15,12 @@
       "url": "https://ai.google.dev/gemini-api/docs",
       "source_owner": "Google",
       "evidence": "Google's current default API is the Interactions API (GA, June 2026), a stateful REST interface for Gemini models and agents. GenerateContent remains supported but is treated as legacy for new projects."
+    },
+    {
+      "name": "Gemini Interactions API capabilities",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions",
+      "source_owner": "Google",
+      "evidence": "Documents stateful model and agent interactions, background execution, previous interaction IDs, and observable execution steps."
     }
   ],
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
