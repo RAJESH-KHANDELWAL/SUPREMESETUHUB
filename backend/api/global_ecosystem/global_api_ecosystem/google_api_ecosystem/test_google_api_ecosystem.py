@@ -391,3 +391,21 @@ def test_urllib_transport_bounds_success_response_body(monkeypatch):
     monkeypatch.setattr(transport, "urlopen", lambda *args, **kwargs: OversizedResponse())
     with pytest.raises(transport.GoogleAPIRequestError, match="GOOGLE_API_RESPONSE_TOO_LARGE"):
         transport._urllib_transport("GET", "https://www.googleapis.com/test", {}, None, 1)
+
+
+
+def test_shared_transport_rejects_non_object_query_and_header_inputs():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+
+    with pytest.raises(ValueError, match="GOOGLE_API_QUERY_PARAMETERS_MUST_BE_AN_OBJECT"):
+        service.build_url("files", query=[("pageSize", "10")])
+    with pytest.raises(ValueError, match="GOOGLE_API_QUERY_PARAMETERS_MUST_BE_AN_OBJECT"):
+        service.request("GET", "files", access_token="token", query="pageSize=10")
+    with pytest.raises(ValueError, match="GOOGLE_API_HEADERS_MUST_BE_AN_OBJECT"):
+        service.request("GET", "files", access_token="token", headers=[("X-Test", "value")])
