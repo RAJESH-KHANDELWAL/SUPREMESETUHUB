@@ -2956,6 +2956,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Text-to-Speech text.synthesize method",
+          "url": "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize",
+          "source_owner": "Google",
+          "evidence": "Documents synchronous speech synthesis, required input/voice/audio configuration and the returned audioContent payload.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4169,6 +4179,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase App Distribution projects.apps.releases REST resource",
+          "url": "https://firebase.google.com/docs/reference/app-distribution/rest/v1/projects.apps.releases",
+          "source_owner": "Google",
+          "evidence": "Documents release upload/distribution lifecycle resource methods including batchDelete, distribute, get, list and patch.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4273,6 +4293,16 @@
           "source_owner": "Google",
           "evidence": "Official Firebase Remote Config REST API documents project templates, namespaces, version listing, rollback, experiments and rollouts.",
           "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase Remote Config projects.remoteConfig REST resource",
+          "url": "https://firebase.google.com/docs/reference/remote-config/rest/v1/projects.remoteConfig",
+          "source_owner": "Google",
+          "evidence": "Documents downloading defaults, listing template versions and rolling back a published Remote Config template.",
+          "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
