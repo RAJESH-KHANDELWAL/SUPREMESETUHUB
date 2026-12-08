@@ -5613,6 +5613,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Elevation API overview",
+          "url": "https://developers.google.com/maps/documentation/elevation/overview",
+          "source_owner": "Google",
+          "evidence": "Describes the Elevation API's point and path elevation use cases, coordinate inputs, elevation/resolution outputs, request workflow and supported client libraries; complements the detailed request/response reference.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -5850,6 +5860,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Device Access program getting started",
+          "url": "https://developers.google.com/nest/device-access/get-started",
+          "source_owner": "Google",
+          "evidence": "Documents Device Access registration, supported Nest-device activation, Google Cloud project setup, Smart Device Management API enablement and OAuth 2.0 client-ID prerequisites. Access remains gated by supported devices and program eligibility.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -5903,6 +5923,16 @@
           "evidence": "Documents enterprises, policies, devices, applications, enrollment/migration tokens, web apps, operations and provisioning resources for enterprise mobility management.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Android Management API introduction",
+          "url": "https://developers.google.com/android/management/introduction",
+          "source_owner": "Google",
+          "evidence": "Explains Android Enterprise EMM lifecycle and policy-driven management, including enterprises, policies, enrollment tokens, enrolled devices and Android Device Policy enforcement. Production use is intended for EMM providers and requires the applicable release process.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
@@ -5969,6 +5999,16 @@
           "evidence": "Documents administrator-facing ChromeOS and Chrome Browser app, profile, telemetry, certificate provisioning, enrollment, connector and reporting resources. API version and admin privileges apply.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Chrome Management API overview",
+          "url": "https://developers.google.com/chrome/management",
+          "source_owner": "Google",
+          "evidence": "Defines the Chrome Management API suite for administrator programmatic management and insights, including Reports, App Details, Telemetry, Profiles, Certificate Provisioning, Security Insights, Connectors and Chrome Policy APIs; complements the REST resource reference.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
