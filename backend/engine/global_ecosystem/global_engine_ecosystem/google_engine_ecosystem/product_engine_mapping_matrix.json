@@ -613,6 +613,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Sites Data API developer guide (classic Sites)",
+          "url": "https://developers.google.com/workspace/sites/docs/developers_guide",
+          "source_owner": "Google",
+          "evidence": "Describes the single supported classic Sites Data API version and its Java, Python and HTTP/XML documentation paths. This is legacy documentation only; it does not provide access to rebuilt Google Sites.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -6546,6 +6556,16 @@
           "source_owner": "Google",
           "evidence": "Google provides a limited-access API alpha for programmatic Trends data, including a rolling five-year window, regular time aggregation and geographic comparisons. Access requires applying for alpha testing; it is not generally available.",
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Introducing the Google Trends API (alpha)",
+          "url": "https://developers.google.com/search/blog/2025/07/trends-api",
+          "source_owner": "Google",
+          "evidence": "Google's Search Central announcement describes the limited alpha's programmatic search-interest data, consistent scaling, five-year rolling window and daily/weekly/monthly/yearly aggregation. Access remains limited to selected alpha testers.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
