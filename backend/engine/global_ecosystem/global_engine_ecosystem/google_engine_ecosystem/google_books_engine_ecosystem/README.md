@@ -1,10 +1,9 @@
-# Google Books — ENGINE namespace
+# Google Books — ENGINE ecosystem
 
-- Canonical product ID: `google_books`
-- CORE package: `google_books_core_ecosystem`
-- API package: `google_books_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/books/docs/v1/reference
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents REST resources for volume search/retrieval and public bookshelf listing/retrieval. Private library methods and broader account access are not implied.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, OAuth/API key authorization, live API connection, or production execution is verified.
