@@ -154,6 +154,8 @@ class ProductCatalogTests(unittest.TestCase):
             self.assertTrue(row["mapping_status_reason"].strip())
             self.assertTrue(row["official_technical_sources"])
             self.assertTrue(all(source["source_owner"] == "Google" and source["url"].startswith("https://") and source["evidence"].strip() for source in row["official_technical_sources"]))
+            self.assertTrue(all(source.get("evidence_type") and source.get("evidence_role") for source in row["official_technical_sources"]))
+            self.assertTrue(all(source["evidence_role"] in {"DISPOSITION_SUPPORT", "RELATED_API_NOT_EQUIVALENT"} for source in row["official_technical_sources"]))
             self.assertEqual(row["engine_capabilities"], [])
             self.assertIs(row["live_integration_verified"], False)
             self.assertIn("reviewed 2026-12-08", row["notes"].lower())
