@@ -20,7 +20,7 @@ class NamespaceCatalogTest(unittest.TestCase):
         self.assertIsNone(data.get("inventory_count"), "unverified component counts must remain unset")
         note = data.get("execution_boundary", {}).get("implementation_note", "").lower()
         self.assertIn("audit-event surface", note)
-        self.assertNotIn("lti workflow", note)
+        self.assertIn("does not claim", note)
         self.assertNotIn("general google voice api", note)
 
 
