@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from datetime import date
+import re
 from urllib.parse import quote, urlsplit
 
 from ..transport import GoogleRESTAPIService
@@ -118,10 +119,17 @@ class GoogleSearchConsoleAPIService(GoogleRESTAPIService):
             raise ValueError("GOOGLE_SEARCH_CONSOLE_QUERY_MUST_BE_NONEMPTY_OBJECT")
         start_date = request_body.get("startDate")
         end_date = request_body.get("endDate")
+        if (
+            not isinstance(start_date, str)
+            or not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", start_date)
+            or not isinstance(end_date, str)
+            or not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", end_date)
+        ):
+            raise ValueError("GOOGLE_SEARCH_CONSOLE_DATE_RANGE_INVALID")
         try:
             parsed_start = date.fromisoformat(start_date)
             parsed_end = date.fromisoformat(end_date)
-        except (TypeError, ValueError):
+        except ValueError:
             raise ValueError("GOOGLE_SEARCH_CONSOLE_DATE_RANGE_INVALID") from None
         if parsed_end < parsed_start:
             raise ValueError("GOOGLE_SEARCH_CONSOLE_DATE_RANGE_INVALID")
@@ -201,6 +209,13 @@ class GoogleSearchConsoleAPIService(GoogleRESTAPIService):
             raise ValueError("GOOGLE_SEARCH_CONSOLE_LANGUAGE_CODE_INVALID")
         if not inspection.startswith(("http://", "https://")):
             raise ValueError("GOOGLE_SEARCH_CONSOLE_INSPECTION_URL_INVALID")
+        inspection_host = (urlsplit(inspection).hostname or "").lower()
+        if site.startswith("sc-domain:"):
+            domain = site[len("sc-domain:"):].lower()
+            if inspection_host != domain and not inspection_host.endswith("." + domain):
+                raise ValueError("GOOGLE_SEARCH_CONSOLE_INSPECTION_URL_OUTSIDE_PROPERTY")
+        elif not inspection.startswith(site):
+            raise ValueError("GOOGLE_SEARCH_CONSOLE_INSPECTION_URL_OUTSIDE_PROPERTY")
         return self._request_surface(
             "url_inspection",
             "POST",
