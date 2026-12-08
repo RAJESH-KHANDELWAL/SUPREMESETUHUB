@@ -1,10 +1,9 @@
-# Google Play Games — ENGINE namespace
+# Google Play Games Services — ENGINE ecosystem
 
-- Canonical product ID: `google_play_games`
-- CORE package: `google_play_games_core_ecosystem`
-- API package: `google_play_games_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developer.android.com/games/services/web/api/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents application, player, achievement, event, leaderboard, score, snapshot and stats resources for Play Games Services v1.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, OAuth authorization, live API connection, or production execution is verified.
