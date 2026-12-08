@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/nest/device-access/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents device, structure and room resources plus device command execution. Access is limited to registered Device Access projects and eligible users/partners; commercial offerings require qualification and certification."
+    },
+    {
+      "name": "Device Access program getting started",
+      "url": "https://developers.google.com/nest/device-access/get-started",
+      "source_owner": "Google",
+      "evidence": "Documents Device Access registration, supported Nest-device activation, Google Cloud project setup, Smart Device Management API enablement and OAuth 2.0 client-ID prerequisites. Access remains gated by supported devices and program eligibility."
     }
   ],
   "inventory_count": null,
