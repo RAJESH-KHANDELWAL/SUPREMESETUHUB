@@ -16,6 +16,24 @@
       "url": "https://developers.google.com/workspace/chat/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents REST resources and methods for spaces, members, messages, attachments, reactions, threads and space events."
+    },
+    {
+      "name": "Google Chat spaces.messages REST resource",
+      "url": "https://developers.google.com/workspace/chat/api/reference/rest/v1/spaces.messages",
+      "source_owner": "Google",
+      "evidence": "Documents creating, getting, listing, updating, deleting and searching messages in spaces."
+    },
+    {
+      "name": "Google Chat spaces.members REST resource",
+      "url": "https://developers.google.com/workspace/chat/api/reference/rest/v1/spaces.members",
+      "source_owner": "Google",
+      "evidence": "Documents creating, getting, listing, updating and deleting space memberships."
+    },
+    {
+      "name": "Google Chat message reactions REST resource",
+      "url": "https://developers.google.com/workspace/chat/api/reference/rest/v1/spaces.messages.reactions",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing and deleting reactions on messages."
     }
   ],
   "inventory_count": null,
