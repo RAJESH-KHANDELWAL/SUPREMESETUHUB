@@ -1,10 +1,9 @@
-# Google Endpoint Management — ENGINE namespace
+# Google Endpoint Management — ENGINE ecosystem
 
-- Canonical product ID: `google_endpoint_management`
-- CORE package: `google_endpoint_management_core_ecosystem`
-- API package: `google_endpoint_management_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/android/management/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+This package is a bounded cross-product endpoint-management scope: Android Management API for Android fleets and Chrome Management API for ChromeOS/Chrome Browser fleets. It is not a single Google Endpoint Management API.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
