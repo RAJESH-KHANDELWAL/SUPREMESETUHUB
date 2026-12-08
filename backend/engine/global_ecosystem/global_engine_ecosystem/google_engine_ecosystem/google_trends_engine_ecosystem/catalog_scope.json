@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/search/apis/trends",
       "source_owner": "Google",
       "evidence": "Google provides a limited-access API alpha for programmatic Trends data, including a rolling five-year window, regular time aggregation and geographic comparisons. Access requires applying for alpha testing; it is not generally available."
+    },
+    {
+      "name": "Introducing the Google Trends API (alpha)",
+      "url": "https://developers.google.com/search/blog/2025/07/trends-api",
+      "source_owner": "Google",
+      "evidence": "Google's Search Central announcement describes the limited alpha's programmatic search-interest data, consistent scaling, five-year rolling window and daily/weekly/monthly/yearly aggregation. Access remains limited to selected alpha testers."
     }
   ],
   "inventory_count": null,
