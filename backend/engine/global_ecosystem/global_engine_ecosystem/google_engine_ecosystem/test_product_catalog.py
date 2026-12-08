@@ -198,6 +198,48 @@ class ProductCatalogTests(unittest.TestCase):
                     mapping["live_integration_verified"],
                 )
 
+    def test_official_technical_evidence_has_typed_and_domain_scoped_sources(self):
+        import json
+        from urllib.parse import urlparse
+
+        root = product_catalog.INDEX_PATH.parent
+        matrix = json.loads(
+            (root / "product_engine_mapping_matrix.json").read_text(encoding="utf-8")
+        )
+        allowed_types = {
+            "REST_API_REFERENCE",
+            "API_TECHNICAL_DOCUMENTATION",
+            "SDK_OR_PLATFORM_REFERENCE",
+            "OFFICIAL_TECHNICAL_GUIDE",
+        }
+        allowed_roles = {
+            "PRIMARY_TECHNICAL_REFERENCE",
+            "SUPPORTING_TECHNICAL_REFERENCE",
+        }
+        official_rows = [
+            row for row in matrix["packages"]
+            if row["mapping_status"] == "OFFICIAL_TECHNICAL_EVIDENCE_FOUND"
+        ]
+        self.assertEqual(len(official_rows), 135)
+        for row in official_rows:
+            with self.subTest(package=row["package"]):
+                self.assertEqual(
+                    row.get("capability_scope"),
+                    "DOCUMENTATION_BACKED_SCOPE_ONLY",
+                )
+                for source in row["official_technical_sources"]:
+                    parsed = urlparse(source["url"])
+                    self.assertEqual(parsed.scheme, "https")
+                    self.assertTrue(source["source_owner"].strip())
+                    self.assertIn(source.get("evidence_type"), allowed_types)
+                    self.assertIn(source.get("evidence_role"), allowed_roles)
+                    self.assertEqual(source.get("source_domain"), parsed.hostname)
+                    self.assertIn(
+                        source.get("source_domain_class"),
+                        {"GOOGLE_CONTROLLED_DOMAIN", "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"},
+                    )
+                    self.assertTrue(source["evidence"].strip())
+
 
 if __name__ == "__main__":
     unittest.main()
