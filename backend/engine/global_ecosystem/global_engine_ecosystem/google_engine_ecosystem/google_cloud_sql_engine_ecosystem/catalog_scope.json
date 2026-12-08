@@ -16,6 +16,24 @@
       "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest",
       "source_owner": "Google",
       "evidence": "Documents instances, databases, users, backup runs, backups, operations, SSL certificates, tiers and import/export/failover operations."
+    },
+    {
+      "name": "Cloud SQL Admin API instances REST resource",
+      "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/instances",
+      "source_owner": "Google",
+      "evidence": "Documents instance create/get/list/update/patch/delete, import/export, restart, failover, replica, restore and maintenance operations."
+    },
+    {
+      "name": "Cloud SQL Admin API databases REST resource",
+      "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/databases",
+      "source_owner": "Google",
+      "evidence": "Documents database create/get/list/update/patch/delete operations for a Cloud SQL instance."
+    },
+    {
+      "name": "Cloud SQL Admin API backupRuns REST resource",
+      "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/backupRuns",
+      "source_owner": "Google",
+      "evidence": "Documents creating, getting, listing and deleting on-demand or scheduled backup runs."
     }
   ],
   "inventory_count": null,
