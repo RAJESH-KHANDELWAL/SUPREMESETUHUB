@@ -9,13 +9,21 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "PRODUCT_RETIRED_OR_MERGED",
+  "official_sources": [
+    {
+      "name": "Google Workspace official Jamboard end-of-life announcement",
+      "url": "https://workspaceupdates.googleblog.com/2023/09/the-next-phase-of-digital-whiteboarding-for-google-workspace.html",
+      "source_owner": "Google",
+      "evidence": "Jamboard app was wound down on 2024-12-31 and Jam files were scheduled for permanent deletion; no new API integration is possible. Use supported third-party whiteboarding integrations instead."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
-    "adapter_status": "NOT_CONFIGURED",
+    "adapter_status": "NOT_APPLICABLE",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
-  }
+    "implementation_note": "Product is retired or merged. Do not implement a standalone legacy product adapter; use only supported successor products where their APIs match the required use case."
+  },
+  "mapping_status_reason": "Jamboard app was wound down on 2024-12-31 and Jam files were scheduled for permanent deletion; no new API integration is possible. Use supported third-party whiteboarding integrations instead."
 }
