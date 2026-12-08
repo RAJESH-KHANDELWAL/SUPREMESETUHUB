@@ -16,6 +16,24 @@
       "url": "https://developers.google.com/android-publisher/api-ref/rest",
       "source_owner": "Google",
       "evidence": "Documents applications, edits, APKs, bundles, subscriptions, purchases, orders, reviews and developer users."
+    },
+    {
+      "name": "Google Play Android Publisher edits.tracks REST resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/edits.tracks",
+      "source_owner": "Google",
+      "evidence": "Documents track create/get/list/patch/update operations within an app edit."
+    },
+    {
+      "name": "Google Play Android Publisher reviews REST resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/reviews",
+      "source_owner": "Google",
+      "evidence": "Documents retrieving/listing app reviews and replying to or updating replies."
+    },
+    {
+      "name": "Google Play Android Publisher subscriptionsv2 REST resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2",
+      "source_owner": "Google",
+      "evidence": "Documents subscription purchase retrieval and supported subscription lifecycle actions."
     }
   ],
   "inventory_count": null,
