@@ -582,3 +582,87 @@ def test_google_maps_api_key_request_sanitizes_http_errors():
             "GET", "geocode/json", api_key="restricted-test-key"
         )
     assert "private provider detail" not in str(caught.value)
+
+
+def test_google_ads_customer_request_uses_v26_oauth_and_optional_manager_header():
+    from urllib.parse import urlsplit
+    from .google_ads_api_ecosystem.service import GoogleAdsAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"results": []}}
+
+    service = GoogleAdsAPIService(transport=fake_transport)
+    result = service.request_for_customer(
+        "POST",
+        "123-456-7890",
+        "googleAds:search",
+        access_token="oauth-access-token",
+        login_customer_id="987-654-3210",
+        body={"query": "SELECT customer.id FROM customer"},
+    )
+
+    assert result == {"results": []}
+    assert urlsplit(captured["url"]).netloc == "googleads.googleapis.com"
+    assert urlsplit(captured["url"]).path == (
+        "/v26/customers/1234567890/googleAds:search"
+    )
+    assert captured["headers"]["Authorization"] == "Bearer oauth-access-token"
+    assert captured["headers"]["login-customer-id"] == "9876543210"
+    assert "developer-token" not in {
+        name.casefold() for name in captured["headers"]
+    }
+
+
+def test_google_ads_customer_request_omits_manager_header_for_direct_access():
+    from .google_ads_api_ecosystem.service import GoogleAdsAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(url=url, headers=headers)
+        return {"status_code": 200, "headers": {}, "body": {"ok": True}}
+
+    service = GoogleAdsAPIService(transport=fake_transport)
+    service.request_for_customer(
+        "GET",
+        "1234567890",
+        "campaigns",
+        access_token="oauth-access-token",
+    )
+
+    assert captured["url"].endswith("/v26/customers/1234567890/campaigns")
+    assert "login-customer-id" not in captured["headers"]
+
+
+def test_google_ads_customer_request_validates_account_context():
+    import pytest
+    from .google_ads_api_ecosystem.service import GoogleAdsAPIService
+
+    service = GoogleAdsAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+
+    with pytest.raises(ValueError, match="GOOGLE_ADS_CUSTOMER_ID_MUST_BE_10_DIGITS"):
+        service.request_for_customer(
+            "GET", "12345", "campaigns", access_token="oauth-access-token"
+        )
+    with pytest.raises(ValueError, match="GOOGLE_ADS_LOGIN_CUSTOMER_ID_MUST_BE_10_DIGITS"):
+        service.request_for_customer(
+            "GET",
+            "1234567890",
+            "campaigns",
+            access_token="oauth-access-token",
+            login_customer_id="manager-id",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_ADS_METHOD_PATH_REQUIRED"):
+        service.request_for_customer(
+            "GET", "1234567890", " ", access_token="oauth-access-token"
+        )
+    with pytest.raises(ValueError, match="GOOGLE_ADS_CUSTOMER_PATH_MUST_NOT_DUPLICATE_CUSTOMER_ID"):
+        service.request_for_customer(
+            "GET", "1234567890", "customers/9999999999/campaigns",
+            access_token="oauth-access-token"
+        )
