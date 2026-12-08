@@ -866,3 +866,128 @@ def test_google_analytics_api_surface_and_live_status_are_not_overclaimed():
             "unknown", "GET", "accounts", access_token="token"
         )
     assert service.status()["live_connection_verified"] is False
+
+def test_google_search_console_lists_sites_with_readonly_oauth():
+    from .google_search_console_api_ecosystem.service import (
+        SEARCH_CONSOLE_READONLY_SCOPE,
+        GoogleSearchConsoleAPIService,
+    )
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"siteEntry": []}}
+
+    service = GoogleSearchConsoleAPIService(transport=fake_transport)
+    result = service.list_sites(access_token="search-console-token")
+
+    assert SEARCH_CONSOLE_READONLY_SCOPE == "https://www.googleapis.com/auth/webmasters.readonly"
+    assert result == {"siteEntry": []}
+    assert captured["method"] == "GET"
+    assert captured["url"] == "https://www.googleapis.com/webmasters/v3/sites"
+    assert captured["headers"]["Authorization"] == "Bearer search-console-token"
+
+
+def test_google_search_console_queries_analytics_with_encoded_site_and_bounded_rows():
+    from .google_search_console_api_ecosystem.service import GoogleSearchConsoleAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"rows": []}}
+
+    service = GoogleSearchConsoleAPIService(transport=fake_transport)
+    request = {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30",
+        "dimensions": ["query", "page"],
+        "rowLimit": 25000,
+        "startRow": 25000,
+    }
+    result = service.query_search_analytics(
+        "https://example.com/",
+        request,
+        access_token="search-console-token",
+    )
+
+    assert result == {"rows": []}
+    assert captured["method"] == "POST"
+    assert captured["url"] == (
+        "https://www.googleapis.com/webmasters/v3/sites/"
+        "https%3A%2F%2Fexample.com%2F/searchAnalytics/query"
+    )
+    assert captured["headers"]["Authorization"] == "Bearer search-console-token"
+    assert captured["body"] == request
+
+
+def test_google_search_console_lists_sitemaps_and_inspects_indexed_url():
+    from urllib.parse import parse_qs, urlsplit
+    from .google_search_console_api_ecosystem.service import GoogleSearchConsoleAPIService
+
+    captured = []
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.append((method, url, headers, body))
+        return {"status_code": 200, "headers": {}, "body": {"sitemap": []}}
+
+    service = GoogleSearchConsoleAPIService(transport=fake_transport)
+    service.list_sitemaps(
+        "sc-domain:example.com",
+        access_token="search-console-token",
+        sitemap_index="https://example.com/sitemap_index.xml",
+    )
+    service.inspect_url(
+        "https://example.com/page",
+        "sc-domain:example.com",
+        access_token="search-console-token",
+    )
+
+    sitemap = urlsplit(captured[0][1])
+    assert captured[0][0] == "GET"
+    assert sitemap.netloc == "www.googleapis.com"
+    assert sitemap.path == (
+        "/webmasters/v3/sites/sc-domain%3Aexample.com/sitemaps"
+    )
+    assert parse_qs(sitemap.query) == {
+        "sitemapIndex": ["https://example.com/sitemap_index.xml"]
+    }
+    assert captured[1][0] == "POST"
+    assert captured[1][1] == (
+        "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect"
+    )
+    assert captured[1][2]["Authorization"] == "Bearer search-console-token"
+    assert captured[1][3] == {
+        "inspectionUrl": "https://example.com/page",
+        "siteUrl": "sc-domain:example.com",
+        "languageCode": "en-US",
+    }
+
+
+def test_google_search_console_rejects_invalid_inputs_and_unknown_surfaces():
+    import pytest
+    from .google_search_console_api_ecosystem.service import GoogleSearchConsoleAPIService
+
+    service = GoogleSearchConsoleAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_SITE_URL_INVALID"):
+        service.get_site("../attacker", access_token="token")
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_DATE_RANGE_INVALID"):
+        service.query_search_analytics(
+            "sc-domain:example.com",
+            {"startDate": "2026-12-02", "endDate": "2026-12-01"},
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_ROW_LIMIT_OUT_OF_RANGE"):
+        service.query_search_analytics(
+            "sc-domain:example.com",
+            {"startDate": "2026-12-01", "endDate": "2026-12-02", "rowLimit": 25001},
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_API_SURFACE_NOT_SUPPORTED"):
+        service._request_surface(
+            "attacker", "GET", "sites", access_token="token"
+        )
+
