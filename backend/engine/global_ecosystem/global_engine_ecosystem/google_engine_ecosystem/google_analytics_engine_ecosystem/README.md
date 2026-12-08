@@ -1,11 +1,18 @@
 # Google Analytics — ENGINE ecosystem
 
-Official technical references:
-- https://developers.google.com/analytics/devguides/config/admin/v1/rest
-- https://developers.google.com/analytics/devguides/reporting/data/v1/rest
+## Official API references
 
-**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+- Admin API: https://developers.google.com/analytics/devguides/config/admin/v1/rest
+- Data API: https://developers.google.com/analytics/devguides/reporting/data/v1/rest
 
-The Admin API documents account, property, data stream, key event, custom dimension/metric and link resources. The Data API documents report, batch report, pivot, realtime and metadata methods. Alpha/beta availability and report metric/dimension compatibility are version-dependent.
+## Resource-level references
 
-This is a repository-defined technical view, not Google's internal architecture or taxonomy. No ENGINE runtime implementation, credentials, or live API connection is verified.
+- [Google Analytics DataStreams REST resource](https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties.dataStreams) — Documents create, delete, get, list and patch operations for property data streams.
+- [Google Analytics CustomDimensions REST resource](https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties.customDimensions) — Documents create, get, list, patch and archive operations for property custom dimensions.
+- [Google Analytics CustomMetrics REST resource](https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties.customMetrics) — Documents create, get, list, patch and archive operations for property custom metrics.
+- [Google Analytics KeyEvents REST resource](https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties.keyEvents) — Documents create, delete, get, list and patch operations for key events; legacy conversionEvents methods are deprecated in favor of KeyEvents.
+- [Google Analytics Data API Properties REST resource](https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties) — Documents report, realtime report, pivot report, batch reporting, metadata and dimension/metric compatibility methods.
+
+The Admin API references cover configuration resources; the Data API reference covers reporting and realtime reporting methods. Legacy `conversionEvents` methods are deprecated; use `keyEvents` methods instead.
+
+Alpha/beta availability and method support are version-dependent. Official documentation supports capability mapping only; no ENGINE runtime adapter, OAuth authorization, or live connection is claimed.
