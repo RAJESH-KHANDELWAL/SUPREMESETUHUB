@@ -3837,6 +3837,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Developer Knowledge API REST reference",
+          "url": "https://developers.google.com/knowledge/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Defines the Developer Knowledge API v1/v1alpha REST resources and methods for answerQuery, document search, batch retrieval and full-document retrieval, including service endpoint and discovery documents.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4433,6 +4443,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Get started with Performance Monitoring for Android",
+          "url": "https://firebase.google.com/docs/perf-mon/get-started-android",
+          "source_owner": "Google",
+          "evidence": "Documents Android SDK setup, Gradle plugin/dependency integration, automatic trace collection, custom code traces and diagnostic logging. It is SDK instrumentation guidance, not a public REST API for querying dashboard telemetry.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4492,6 +4512,16 @@
           "evidence": "Documents App Check REST endpoints including public JWKS and Apple App Attest assertion/attestation exchange. The surface is limited to documented API methods; it is not a general-purpose backend proxy.",
           "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase App Check overview",
+          "url": "https://firebase.google.com/docs/app-check",
+          "source_owner": "Google",
+          "evidence": "Explains App Check's attestation model, supported platform providers, token issuance and enforcement boundaries, and supported Firebase/Google services. This complements the REST reference and does not imply that the ENGINE implements attestation.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
