@@ -2653,6 +2653,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firestore documents REST resource",
+          "url": "https://docs.cloud.google.com/firestore/docs/reference/rest/v1/projects.databases.documents",
+          "evidence": "Documents get/list/create/patch/delete, batchGet/batchWrite, transactions, runQuery, runAggregationQuery, listen and write operations.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2953,6 +2963,26 @@
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud KMS CryptoKey REST resource",
+          "url": "https://docs.cloud.google.com/kms/docs/reference/rest/v1/projects.locations.keyRings.cryptoKeys",
+          "evidence": "Documents CryptoKey creation, retrieval, listing, encryption/decryption, IAM policy and primary key-version update methods.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud KMS CryptoKeyVersion REST resource",
+          "url": "https://docs.cloud.google.com/kms/docs/reference/rest/v1/projects.locations.keyRings.cryptoKeys.cryptoKeyVersions",
+          "evidence": "Documents individual key versions and version-specific cryptographic operations, including signing and asymmetric decryption.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
@@ -3526,6 +3556,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Video Intelligence videos.annotate method",
+          "url": "https://docs.cloud.google.com/video-intelligence/docs/reference/rest/v1/videos/annotate",
+          "evidence": "Documents asynchronous video annotation, feature selection, and retrieval of progress/results through long-running Operations.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3605,6 +3645,16 @@
           "url": "https://developers.google.com/admob/api/reference/rest",
           "source_owner": "Google",
           "evidence": "Official AdMob API REST reference documents account, ad source, adapter, ad unit, app, mediation group and reporting resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "AdMob accounts REST resource",
+          "url": "https://developers.google.com/admob/api/reference/rest/v1/accounts",
+          "evidence": "Documents publisher account get/list methods and account metadata used by the API.",
+          "source_owner": "Google",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
