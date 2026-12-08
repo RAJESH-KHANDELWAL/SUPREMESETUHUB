@@ -16,6 +16,12 @@
       "url": "https://firebase.google.com/docs/reference/android/com/google/firebase/perf/FirebasePerformance",
       "source_owner": "Google",
       "evidence": "Documents the FirebasePerformance SDK surface for collection controls, custom traces and HTTP metrics. Performance Monitoring is an app SDK that sends telemetry to Firebase; no public REST API for querying the full Performance dashboard data is established by this reference."
+    },
+    {
+      "name": "Get started with Performance Monitoring for Android",
+      "url": "https://firebase.google.com/docs/perf-mon/get-started-android",
+      "source_owner": "Google",
+      "evidence": "Documents Android SDK setup, Gradle plugin/dependency integration, automatic trace collection, custom code traces and diagnostic logging. It is SDK instrumentation guidance, not a public REST API for querying dashboard telemetry."
     }
   ],
   "inventory_count": null,
