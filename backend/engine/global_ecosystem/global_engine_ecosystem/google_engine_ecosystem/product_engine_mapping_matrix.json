@@ -1040,6 +1040,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "ai.google.dev",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Gemini Interactions API capabilities",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions",
+          "source_owner": "Google",
+          "evidence": "Documents stateful model and agent interactions, background execution, previous interaction IDs, and observable execution steps.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2107,6 +2117,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "support.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "AppSheet API integration points",
+          "url": "https://support.google.com/appsheet/answer/11628886?hl=en",
+          "source_owner": "Google",
+          "evidence": "Documents REST API inbound operations for add, delete, edit, find, and invoking predefined actions.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "support.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2325,6 +2345,16 @@
           "source_owner": "Google",
           "evidence": "Documents server-side decodeIntegrityToken REST request and response-verdict flow. Service-account OAuth with the playintegrity scope and a linked Play Console app are prerequisites; token issuance is performed by the client SDK.",
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Play Integrity verdict reference",
+          "url": "https://developer.android.com/google/play/integrity/verdicts",
+          "source_owner": "Google",
+          "evidence": "Documents app, device, account, and request integrity verdict fields and their interpretation.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developer.android.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
@@ -4029,6 +4059,36 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.home.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Home device APIs",
+          "url": "https://developers.home.google.com/apis/android/device",
+          "source_owner": "Google",
+          "evidence": "Documents device access, metadata, traits, state reads, and supported device commands.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.home.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Home structure APIs",
+          "url": "https://developers.home.google.com/apis/android/structure",
+          "source_owner": "Google",
+          "evidence": "Documents structure and room operations, including room naming and moving devices.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.home.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Home Permissions API",
+          "url": "https://developers.home.google.com/apis/android/permissions",
+          "source_owner": "Google",
+          "evidence": "Documents user-granted structure access and device permission flows.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.home.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4232,6 +4292,16 @@
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "source.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Android TvInputManager API reference",
+          "url": "https://developer.android.com/reference/android/media/tv/TvInputManager",
+          "source_owner": "Google",
+          "evidence": "Documents the Android TV input manager API, installed input discovery, sessions, and callbacks.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
