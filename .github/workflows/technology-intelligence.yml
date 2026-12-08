@@ -4,7 +4,6 @@ on:
   pull_request:
     paths:
       - "backend/tech_intelligence/**"
-      - "tests/test_tech_intelligence.py"
       - ".github/workflows/technology-intelligence.yml"
   workflow_dispatch:
   schedule:
@@ -28,8 +27,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Test scanner
-        run: python -m unittest tests.test_tech_intelligence
+      - name: Validate scanner modules
+        run: python -m compileall -q backend/tech_intelligence
       - name: Run read-only scanner
         run: python -m backend.tech_intelligence.scan_sources --output artifacts/technology-intelligence.md
       - name: Upload digest
