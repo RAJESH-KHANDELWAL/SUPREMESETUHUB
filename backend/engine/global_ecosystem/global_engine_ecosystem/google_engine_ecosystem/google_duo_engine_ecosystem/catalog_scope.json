@@ -18,6 +18,12 @@
       "evidence": "Google announced the Duo experience upgrade and consolidation into Google Meet in 2022. Meet APIs are not assumed to be a drop-in replacement for every former consumer Duo calling feature.",
       "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
       "evidence_role": "DISPOSITION_SUPPORT"
+    },
+    {
+      "name": "Google Meet Help — Transition from legacy calls to the new Meet calling experience",
+      "url": "https://support.google.com/meet/answer/15226472?hl=en",
+      "source_owner": "Google",
+      "evidence": "Google states Duo was upgraded and rebranded to Google Meet in 2022 and that legacy Duo calling is being upgraded to Meet calling, with some legacy Duo features no longer available."
     }
   ],
   "inventory_count": null,
