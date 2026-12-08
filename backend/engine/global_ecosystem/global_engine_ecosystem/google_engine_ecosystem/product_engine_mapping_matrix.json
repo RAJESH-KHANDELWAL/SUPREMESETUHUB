@@ -3692,6 +3692,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Books Volume REST resource",
+          "url": "https://developers.google.com/books/docs/v1/reference/volumes",
+          "source_owner": "Google",
+          "evidence": "Documents the Volume resource and books.volumes.list/get methods, including the distinction between public volume data and authenticated private bookshelf data.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3799,6 +3809,16 @@
           "url": "https://developers.google.com/android/management/reference/rest",
           "source_owner": "Google",
           "evidence": "Official Android Management API v1 REST reference documents enterprises, applications, devices, operations, enrollment tokens, migration tokens, policies, web apps and provisioning resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Android Management enterprises.devices REST resource",
+          "url": "https://developers.google.com/android/management/reference/rest/v1/enterprises.devices",
+          "source_owner": "Google",
+          "evidence": "Documents device get/list/patch/delete and issueCommand operations within an enterprise.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
@@ -4370,6 +4390,16 @@
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "IAM projects.serviceAccounts REST resource",
+          "url": "https://docs.cloud.google.com/iam/docs/reference/rest/v1/projects.serviceAccounts",
+          "source_owner": "Google",
+          "evidence": "Documents service-account create/get/list/patch/delete, enable/disable, IAM policy and permission-test methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
@@ -5190,6 +5220,16 @@
           "url": "https://developers.google.com/adsense/management/reference/rest",
           "source_owner": "Google",
           "evidence": "Official AdSense Management API v2 REST reference documents accounts, ad clients, ad units, channels, alerts, payments, policy issues, reports and sites.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "AdSense accounts.reports REST resource",
+          "url": "https://developers.google.com/adsense/management/reference/rest/v2/accounts.reports",
+          "source_owner": "Google",
+          "evidence": "Documents ad hoc report generation, CSV reports and retrieval of saved reports for AdSense accounts.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
