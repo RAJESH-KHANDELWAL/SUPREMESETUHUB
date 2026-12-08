@@ -16,6 +16,30 @@
       "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents projects, locations, clusters, node pools, server configuration and long-running operations, including create/get/list/update/delete methods."
+    },
+    {
+      "name": "GKE v1 clusters resource",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.clusters",
+      "source_owner": "Google",
+      "evidence": "Documents cluster lifecycle and configuration operations."
+    },
+    {
+      "name": "GKE v1 node pools resource",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.clusters.nodePools",
+      "source_owner": "Google",
+      "evidence": "Documents node pool create/get/list/update/delete and upgrade operations."
+    },
+    {
+      "name": "GKE v1 locations resource",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations",
+      "source_owner": "Google",
+      "evidence": "Documents location-level operations and server configuration."
+    },
+    {
+      "name": "GKE v1 operations resource",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.operations",
+      "source_owner": "Google",
+      "evidence": "Documents listing, retrieval and cancellation of long-running operations."
     }
   ],
   "inventory_count": null,
