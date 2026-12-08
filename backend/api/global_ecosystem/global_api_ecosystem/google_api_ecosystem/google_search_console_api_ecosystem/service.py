@@ -121,9 +121,9 @@ class GoogleSearchConsoleAPIService(GoogleRESTAPIService):
         end_date = request_body.get("endDate")
         if (
             not isinstance(start_date, str)
-            or not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", start_date)
+            or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", start_date)
             or not isinstance(end_date, str)
-            or not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", end_date)
+            or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", end_date)
         ):
             raise ValueError("GOOGLE_SEARCH_CONSOLE_DATE_RANGE_INVALID")
         try:
