@@ -16,6 +16,24 @@
       "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents processor types, processors, process/batchProcess, processor versions, evaluations, schemas and long-running operations."
+    },
+    {
+      "name": "Document AI processors resource",
+      "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/projects.locations.processors",
+      "source_owner": "Google",
+      "evidence": "Documents processor type discovery, create/list/get/delete, enable/disable and process/batchProcess methods."
+    },
+    {
+      "name": "Document AI processor versions resource",
+      "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/projects.locations.processors.processorVersions",
+      "source_owner": "Google",
+      "evidence": "Documents processor version list/get/train/deploy/undeploy and evaluation methods."
+    },
+    {
+      "name": "Document AI schemas resource",
+      "url": "https://docs.cloud.google.com/document-ai/docs/reference/rest/v1/projects.locations.schemas",
+      "source_owner": "Google",
+      "evidence": "Documents schema create/list/get/update and schema version operations."
     }
   ],
   "inventory_count": null,
