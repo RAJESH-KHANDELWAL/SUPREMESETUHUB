@@ -1437,6 +1437,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Ads API REST examples",
+          "url": "https://developers.google.com/google-ads/api/rest/examples",
+          "source_owner": "Google",
+          "evidence": "Provides official REST request examples for Search queries, customer account creation, listing accessible customers and asset mutation, complementing the REST interface overview.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2442,6 +2452,16 @@
           "url": "https://developers.google.com/workspace/marketplace/reference/rest",
           "source_owner": "Google",
           "evidence": "Documents licensing and billing integration resources for Workspace Marketplace applications, including customer and user license information. Deprecated install-tracking methods should not be treated as current.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Workspace Marketplace userLicense REST resource",
+          "url": "https://developers.google.com/workspace/marketplace/reference/rest/v2/userLicense",
+          "source_owner": "Google",
+          "evidence": "Documents user license state, enabled status and the userLicense.get method for determining whether a domain user may use a Marketplace app.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
@@ -3907,6 +3927,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Identity groups REST resource",
+          "url": "https://docs.cloud.google.com/identity/docs/reference/rest/v1/groups",
+          "source_owner": "Google",
+          "evidence": "Documents group create/get/list/search/patch/delete and security-settings methods, including the group resource representation.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4950,6 +4980,16 @@
           "url": "https://docs.cloud.google.com/dataflow/docs/reference/rest",
           "source_owner": "Google",
           "evidence": "Official Dataflow REST reference documents project jobs, job messages, regional jobs, stages, classic templates and Flex Templates, including create/get/list/update/snapshot/launch operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Dataflow v1b3 projects.jobs REST resource",
+          "url": "https://docs.cloud.google.com/dataflow/docs/reference/rest/v1b3/projects.jobs",
+          "source_owner": "Google",
+          "evidence": "Documents job create/get/list/aggregated/getMetrics/snapshot/update methods and job state/resource fields.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
