@@ -9,13 +9,20 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "AppSheet API integration documentation",
+      "url": "https://support.google.com/appsheet/answer/10105398?hl=en",
+      "source_owner": "Google",
+      "evidence": "Official AppSheet documentation describes the REST API for table read/add/update/delete and invoking configured actions. The documented API is Enterprise-plan scoped; API access keys and region-specific endpoints are required."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+    "implementation_note": "Official documentation is mapped only. API keys, billing, user permissions, enterprise plan eligibility and regional policies remain prerequisites; no ENGINE adapter or live connection is claimed."
   }
 }
