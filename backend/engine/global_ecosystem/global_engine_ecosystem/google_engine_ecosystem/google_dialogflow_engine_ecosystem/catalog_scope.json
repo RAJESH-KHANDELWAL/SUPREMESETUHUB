@@ -16,6 +16,12 @@
       "url": "https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3-overview",
       "source_owner": "Google",
       "evidence": "Documents agents, flows, pages, intents, entity types, environments, deployments, sessions, detectIntent, webhooks, test cases and long-running operations."
+    },
+    {
+      "name": "Dialogflow CX projects.locations.agents REST resource",
+      "url": "https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3/projects.locations.agents",
+      "source_owner": "Google",
+      "evidence": "Documents agent create/get/list/patch/delete/export/restore and validation/generative-settings methods."
     }
   ],
   "inventory_count": null,
