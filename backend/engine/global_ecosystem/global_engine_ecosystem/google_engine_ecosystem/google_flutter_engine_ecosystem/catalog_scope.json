@@ -16,6 +16,12 @@
       "url": "https://api.flutter.dev/",
       "source_owner": "Google",
       "evidence": "Official API reference covers all libraries exported by the Flutter SDK and associated Dart libraries. This is framework SDK evidence, not a Google-hosted REST API."
+    },
+    {
+      "name": "Flutter architectural overview",
+      "url": "https://docs.flutter.dev/resources/architectural-overview",
+      "source_owner": "Google",
+      "evidence": "Documents Flutter's framework, engine, embedder and runner layers, including rendering, Dart runtime and platform integration boundaries. It complements the SDK API reference and clarifies that Flutter Engine is an app runtime component, not a hosted Google REST API."
     }
   ],
   "inventory_count": null,
