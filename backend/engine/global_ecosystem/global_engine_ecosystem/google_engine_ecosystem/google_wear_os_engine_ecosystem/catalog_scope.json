@@ -16,6 +16,12 @@
       "url": "https://developer.android.com/wear",
       "source_owner": "Google",
       "evidence": "Official Android developer documentation covers Wear OS app APIs and platform SDKs, including Watch Face Format (required for watch faces as of January 2026) and Watch Face Push. This is an on-device SDK surface, not a unified Google REST API."
+    },
+    {
+      "name": "Create and run your first Wear OS app",
+      "url": "https://developer.android.com/training/wearables/get-started/creating",
+      "source_owner": "Google",
+      "evidence": "Documents Wear OS app project creation, emulator and physical-watch setup, standalone/hybrid app models, Compose for Wear OS, Data Layer synchronization, foreground services and watch-specific development workflow."
     }
   ],
   "inventory_count": null,
