@@ -18,6 +18,12 @@
       "evidence": "Google announced the Jamboard app wind-down: editing stopped on 2024-10-01, view-only continued through 2024-12-31, and the app was shut down with Jam files no longer accessible after that date. This supports retiring the standalone Jamboard package.",
       "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
       "evidence_role": "DISPOSITION_SUPPORT"
+    },
+    {
+      "name": "Google Workspace Learning Center — Jamboard device end-of-life information",
+      "url": "https://support.google.com/a/users/answer/13342662?hl=en",
+      "source_owner": "Google",
+      "evidence": "Google documents that Jamboard device fleet management ended on 2024-10-01, devices entered unlicensed mode, Jamboard settings were removed from Admin console, and the app no longer creates or modifies Jams from that date. This independently corroborates the retired standalone product status."
     }
   ],
   "inventory_count": null,
