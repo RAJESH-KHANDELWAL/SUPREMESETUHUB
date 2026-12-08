@@ -2889,7 +2889,9 @@
         "READ_KEY_METRICS_AND_POLICIES",
         "MANAGE_IP_OVERRIDES",
         "MIGRATE_LEGACY_RECAPTCHA_KEYS",
-        "SEARCH_RELATED_ACCOUNT_GROUPS"
+        "SEARCH_RELATED_ACCOUNT_GROUPS",
+        "CREATE_AND_ANNOTATE_RECAPTCHA_RISK_ASSESSMENTS",
+        "MANAGE_RECAPTCHA_ENTERPRISE_FIREWALL_POLICIES"
       ],
       "official_technical_sources": [
         {
@@ -2901,10 +2903,50 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "reCAPTCHA Enterprise Assessments REST resource",
+          "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest/v1/projects.assessments",
+          "source_owner": "Google",
+          "evidence": "Creates and annotates risk assessments for events; assessment responses include token properties and risk analysis.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "reCAPTCHA Enterprise FirewallPolicies REST resource",
+          "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest/v1/projects.firewallpolicies",
+          "source_owner": "Google",
+          "evidence": "Creates, deletes, gets, lists, patches and reorders project firewall policies.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "reCAPTCHA Enterprise RelatedAccountGroups REST resource",
+          "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest/v1/projects.relatedaccountgroups",
+          "source_owner": "Google",
+          "evidence": "Lists groups of related accounts; Google documents this Related Accounts feature as Enterprise-subscription and Pre-GA limited.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "reCAPTCHA Enterprise RelatedAccountGroupMemberships REST resource",
+          "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest/v1/projects.relatedaccountgroups.memberships",
+          "source_owner": "Google",
+          "evidence": "Lists memberships within a related-account group; access is subject to Related Accounts feature availability.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "notes": "Official REST mapping covers keys, metrics, policies, IP overrides, migration, risk assessments, firewall policies and related-account resources. Related Accounts is a Pre-GA feature requiring an Enterprise subscription. No ENGINE runtime implementation, credentials, or live connection is claimed.",
       "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY",
       "engine_implementation_status": "DOCUMENTATION_ONLY_NO_RUNTIME_ADAPTER_CLAIMED"
     },
