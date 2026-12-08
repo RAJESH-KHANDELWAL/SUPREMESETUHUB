@@ -16,6 +16,24 @@
       "url": "https://developers.google.com/colab/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents Colab runtime assignments and runtime specifications (v1beta), subscription lookup, and long-running operation methods. This does not imply access to notebook UI internals or arbitrary user notebooks."
+    },
+    {
+      "name": "Colab runtime assignments resource",
+      "url": "https://developers.google.com/colab/api/reference/rest/v1beta/runtimes",
+      "source_owner": "Google",
+      "evidence": "Documents create/get/list/delete runtime assignments and runtime connection information."
+    },
+    {
+      "name": "Colab runtime specifications resource",
+      "url": "https://developers.google.com/colab/api/reference/rest/v1beta/runtimespecs",
+      "source_owner": "Google",
+      "evidence": "Documents listing runtime specifications and eligibility."
+    },
+    {
+      "name": "Colab long-running operations resource",
+      "url": "https://developers.google.com/colab/api/reference/rest/v1/operations",
+      "source_owner": "Google",
+      "evidence": "Documents getting, listing and waiting for long-running operations."
     }
   ],
   "inventory_count": null,
