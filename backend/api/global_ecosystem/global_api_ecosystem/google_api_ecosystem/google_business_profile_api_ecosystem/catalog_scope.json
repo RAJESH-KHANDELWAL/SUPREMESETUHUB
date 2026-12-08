@@ -48,7 +48,7 @@
     },
     {
       "name": "Business Information API accounts.locations.list",
-      "url": "https://developers.google.com/my-business/reference/businessinformation/rest/v1/accounts.locations/list",
+      "url": "https://developers.google.com/my-business/reference/businessinformation/rest",
       "source_owner": "Google",
       "evidence": "Documents location listing under an account and the required readMask query parameter."
     }
