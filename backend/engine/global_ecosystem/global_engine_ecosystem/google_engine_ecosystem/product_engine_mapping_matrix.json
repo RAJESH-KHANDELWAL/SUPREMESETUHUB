@@ -1356,6 +1356,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Run IAM permissions reference",
+          "url": "https://docs.cloud.google.com/run/docs/reference/iam/permissions",
+          "source_owner": "Google",
+          "evidence": "Lists Cloud Run IAM permissions for services, revisions, jobs and executions, including getIamPolicy and setIamPolicy permissions.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1671,6 +1681,46 @@
           "evidence": "Documents Business Profile performance and search keyword impression metrics; API access and quota approval may be required.",
           "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Business Profile locations REST resource",
+          "url": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations",
+          "source_owner": "Google",
+          "evidence": "Documents location listing, retrieval, creation, updates, place-ID association, insights reporting, and verification entry points.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Business Profile local posts REST resource",
+          "url": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations.localPosts",
+          "source_owner": "Google",
+          "evidence": "Documents create, delete, get, list, patch and insights methods for local posts.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Business Profile reviews REST resource",
+          "url": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations.reviews",
+          "source_owner": "Google",
+          "evidence": "Documents listing and retrieval of reviews and updating or deleting review replies.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Business Profile verifications REST resource",
+          "url": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations.verifications",
+          "source_owner": "Google",
+          "evidence": "Documents listing verifications and completing pending verification attempts.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
