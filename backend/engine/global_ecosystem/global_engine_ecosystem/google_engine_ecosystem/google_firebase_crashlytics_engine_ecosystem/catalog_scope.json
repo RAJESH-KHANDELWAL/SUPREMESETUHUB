@@ -16,6 +16,36 @@
       "url": "https://firebase.google.com/docs/reference/crashlytics/rest",
       "source_owner": "Google",
       "evidence": "The documented v1alpha API exposes issue/event/report resources, issue state updates, notes, alert policy generation and user crash-report deletion. API is alpha; do not infer full Crashlytics console parity."
+    },
+    {
+      "name": "Crashlytics issues resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.issues",
+      "source_owner": "Google",
+      "evidence": "Documents issue retrieval, listing and state changes."
+    },
+    {
+      "name": "Crashlytics events resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.events",
+      "source_owner": "Google",
+      "evidence": "Documents listing and batch retrieval of crash events."
+    },
+    {
+      "name": "Crashlytics issue notes resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.issues.notes",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing and deleting issue notes."
+    },
+    {
+      "name": "Crashlytics reports resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.reports",
+      "source_owner": "Google",
+      "evidence": "Documents listing and retrieving crash reports."
+    },
+    {
+      "name": "Crashlytics users resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.users",
+      "source_owner": "Google",
+      "evidence": "Documents requesting deletion of a user's crash reports."
     }
   ],
   "inventory_count": null,
