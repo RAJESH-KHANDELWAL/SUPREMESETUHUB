@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/logging/docs/reference/v2/rest",
       "source_owner": "Google",
       "evidence": "Documents log entries, logs, exclusions, log scopes, settings and related resource methods."
+    },
+    {
+      "name": "Cloud Logging entries.write method",
+      "url": "https://docs.cloud.google.com/logging/docs/reference/v2/rest/v2/entries/write",
+      "source_owner": "Google",
+      "evidence": "Documents the entries.write HTTP method, request body, partial-success behavior and logging.logEntries.create permission."
     }
   ],
   "inventory_count": null,
