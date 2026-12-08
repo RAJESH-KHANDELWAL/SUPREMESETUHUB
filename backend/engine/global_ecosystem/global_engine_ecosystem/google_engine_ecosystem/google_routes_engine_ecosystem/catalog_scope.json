@@ -16,6 +16,18 @@
       "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents computeRoutes and computeRouteMatrix methods for route and distance calculations."
+    },
+    {
+      "name": "Google Routes API v2 computeRoutes method",
+      "url": "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "source_owner": "Google",
+      "evidence": "The computeRoutes method returns primary and optional alternate routes for specified terminal and intermediate waypoints through a POST REST endpoint."
+    },
+    {
+      "name": "Google Routes API v2 computeRouteMatrix method",
+      "url": "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRouteMatrix",
+      "source_owner": "Google",
+      "evidence": "The computeRouteMatrix method calculates route information for each origin-destination combination through a REST endpoint."
     }
   ],
   "inventory_count": null,
