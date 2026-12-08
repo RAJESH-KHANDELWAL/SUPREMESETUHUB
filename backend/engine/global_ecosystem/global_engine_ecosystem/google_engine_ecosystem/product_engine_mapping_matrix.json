@@ -1612,6 +1612,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Set up Google Play services",
+          "url": "https://developers.google.com/android/guides/setup",
+          "source_owner": "Google",
+          "evidence": "Documents project setup, Maven SDK dependencies, supported device/emulator requirements, availability checks and the product-specific client SDK dependency catalogue. This complements the API-client guide without implying a unified server REST API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3227,6 +3237,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Using OAuth 2.0 to Access Google APIs",
+          "url": "https://developers.google.com/identity/protocols/oauth2/",
+          "source_owner": "Google",
+          "evidence": "Documents Google OAuth 2.0 application flows, credential types, authorization scopes, access-token issuance, API bearer-token use, refresh tokens and consent. It is protocol guidance, not evidence of a configured ENGINE OAuth client or live token lifecycle.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4075,6 +4095,16 @@
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase Auth REST API reference",
+          "url": "https://firebase.google.com/docs/reference/rest/auth/",
+          "source_owner": "Google",
+          "evidence": "Documents Firebase Authentication REST endpoints for account creation, sign-in, token exchange, provider assertions, account updates and related authentication operations; requests require HTTPS and a project API key.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
