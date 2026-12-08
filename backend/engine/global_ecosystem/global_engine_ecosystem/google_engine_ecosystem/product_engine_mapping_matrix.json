@@ -333,6 +333,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Groups Settings groups resource",
+          "url": "https://developers.google.com/workspace/admin/groups-settings/v1/reference/groups",
+          "source_owner": "Google",
+          "evidence": "Documents get/update/patch operations on group settings. It does not provide group membership management; that belongs to the Admin SDK Directory API.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -463,6 +473,26 @@
           "url": "https://developers.google.com/workspace/slides/api/reference/rest",
           "source_owner": "Google",
           "evidence": "Official REST reference documents presentations and pages resources, including create/get/batchUpdate, page get and thumbnail methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Slides presentations resource",
+          "url": "https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations",
+          "source_owner": "Google",
+          "evidence": "Documents create/get/batchUpdate operations for presentations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Slides presentation pages resource",
+          "url": "https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations.pages",
+          "source_owner": "Google",
+          "evidence": "Documents page retrieval and thumbnail generation methods.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
@@ -821,6 +851,46 @@
           "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
           "source_owner": "Google",
           "evidence": "Official Places API (New) REST reference documents places and photos resources, including autocomplete, place details, nearby search, text search and photo media retrieval.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Places API searchText method",
+          "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places/searchText",
+          "source_owner": "Google",
+          "evidence": "Documents text-based place search with filters and pagination.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Places API searchNearby method",
+          "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places/searchNearby",
+          "source_owner": "Google",
+          "evidence": "Documents location-restricted nearby place search.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Places API autocomplete method",
+          "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places/autocomplete",
+          "source_owner": "Google",
+          "evidence": "Documents place/query prediction requests.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Places API place photos resource",
+          "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places.photos",
+          "source_owner": "Google",
+          "evidence": "Documents retrieval of photo media using photo resource names.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
@@ -1305,6 +1375,26 @@
           "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest",
           "source_owner": "Google",
           "evidence": "Google's current Cloud documentation presents Gemini Enterprise Agent Platform API REST resources for endpoints, models, deployments, prediction, embeddings and generation. Existing Vertex AI terminology and service compatibility must be checked per API/version; do not assume a simple product rename for every feature.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Gemini Enterprise Agent Platform endpoints resource",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest/v1/projects.locations.endpoints",
+          "source_owner": "Google",
+          "evidence": "Documents endpoint lifecycle, model deployment/undeployment, prediction, explanation, multimodal generation, streaming and token operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Gemini Enterprise Agent Platform models resource",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest/v1/projects.locations.models",
+          "source_owner": "Google",
+          "evidence": "Documents model resource operations; model availability and method coverage vary by model and location.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
