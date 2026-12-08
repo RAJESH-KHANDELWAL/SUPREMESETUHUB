@@ -3,7 +3,7 @@ import json
 import unittest
 from pathlib import Path
 
-from engine import ProviderEngine
+from .engine import ProviderEngine
 
 ROOT = Path(__file__).resolve().parent
 
