@@ -2758,10 +2758,30 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Armor securityPolicies REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/securityPolicies",
+          "source_owner": "Google",
+          "evidence": "Documents Cloud Armor security policy resources, WAF expression sets, policy rules and associations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine backendServices REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendServices",
+          "source_owner": "Google",
+          "evidence": "Documents backend services and the securityPolicy association used to attach Cloud Armor policies.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed."
     },
     {
       "package": "google_cloud_cdn_engine_ecosystem",
@@ -2782,10 +2802,30 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine backendServices REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendServices",
+          "source_owner": "Google",
+          "evidence": "Documents backend service resources and the cdnPolicy configuration for Cloud CDN.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine backendBuckets REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendBuckets",
+          "source_owner": "Google",
+          "evidence": "Documents backend bucket resources used as Cloud CDN origins.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed."
     },
     {
       "package": "google_cloud_load_balancing_engine_ecosystem",
@@ -2808,10 +2848,60 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine backendServices REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendServices",
+          "source_owner": "Google",
+          "evidence": "Documents backend services and backend health.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine forwardingRules REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/forwardingRules",
+          "source_owner": "Google",
+          "evidence": "Documents forwarding rules and their frontend target/backend associations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine urlMaps REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/urlMaps",
+          "source_owner": "Google",
+          "evidence": "Documents URL maps and routing configuration.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine healthChecks REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/healthChecks",
+          "source_owner": "Google",
+          "evidence": "Documents health check resources used by load balancers.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine networkEndpointGroups REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/networkEndpointGroups",
+          "source_owner": "Google",
+          "evidence": "Documents network endpoint group resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed."
     },
     {
       "package": "google_cloud_vpc_engine_ecosystem",
@@ -2834,10 +2924,50 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine networks REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/networks",
+          "source_owner": "Google",
+          "evidence": "Documents VPC networks, network peering and effective firewall retrieval.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine subnetworks REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/subnetworks",
+          "source_owner": "Google",
+          "evidence": "Documents subnetworks and IP range configuration.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine routes REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/routes",
+          "source_owner": "Google",
+          "evidence": "Documents VPC network route resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Compute Engine networkAttachments REST resource",
+          "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/networkAttachments",
+          "source_owner": "Google",
+          "evidence": "Documents network attachment resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed."
     },
     {
       "package": "google_dataflow_engine_ecosystem",
