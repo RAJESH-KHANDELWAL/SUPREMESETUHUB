@@ -16,6 +16,24 @@
       "url": "https://developers.google.com/youtube/analytics/reference",
       "source_owner": "Google",
       "evidence": "Documents authorized analytics report queries and group management for channels, videos, playlists and assets. Reports require supported metrics/dimensions and OAuth scopes; monetary reporting uses a separate scope."
+    },
+    {
+      "name": "YouTube Analytics reports query method",
+      "url": "https://developers.google.com/youtube/analytics/reference/reports/query",
+      "source_owner": "Google",
+      "evidence": "Documents channel/content-owner analytics report queries with metrics, dimensions, filters and sorting."
+    },
+    {
+      "name": "YouTube Analytics groups resource",
+      "url": "https://developers.google.com/youtube/analytics/reference/groups",
+      "source_owner": "Google",
+      "evidence": "Documents list/insert/update/delete of Analytics groups; membership requires groupItems methods."
+    },
+    {
+      "name": "YouTube Analytics groupItems resource",
+      "url": "https://developers.google.com/youtube/analytics/reference/groupItems",
+      "source_owner": "Google",
+      "evidence": "Documents list/insert/delete of items in Analytics groups."
     }
   ],
   "inventory_count": null,
