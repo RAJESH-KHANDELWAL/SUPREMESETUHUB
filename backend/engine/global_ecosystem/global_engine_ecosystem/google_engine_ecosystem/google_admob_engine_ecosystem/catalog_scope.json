@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/admob/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents account, ad source, adapter, ad unit, app, mediation group and reporting resources."
+    },
+    {
+      "name": "AdMob accounts REST resource",
+      "url": "https://developers.google.com/admob/api/reference/rest/v1/accounts",
+      "source_owner": "Google",
+      "evidence": "Documents publisher account get/list methods and account metadata used by the API."
     }
   ],
   "inventory_count": null,
