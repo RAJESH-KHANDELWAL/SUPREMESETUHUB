@@ -1,10 +1,9 @@
-# Cloud Composer — ENGINE namespace
+# Cloud Composer — ENGINE ecosystem
 
-- Canonical product ID: `google_cloud_composer`
-- CORE package: `google_cloud_composer_core_ecosystem`
-- API package: `google_cloud_composer_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://docs.cloud.google.com/composer/docs/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents management of Managed Service for Apache Airflow environments, including create, get, list, update, delete, upgrade checks, Airflow command execution and long-running operations. This is environment control-plane API evidence, not unrestricted DAG execution.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Evidence supports only the documented API surface. No product-specific ENGINE adapter, OAuth authorization, live API connection, or production execution is verified.
