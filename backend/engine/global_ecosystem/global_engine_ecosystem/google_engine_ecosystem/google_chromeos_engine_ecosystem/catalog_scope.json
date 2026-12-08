@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/chrome/management/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents administrator-facing ChromeOS and Chrome Browser app, profile, telemetry, certificate provisioning, enrollment, connector and reporting resources. API version and admin privileges apply."
+    },
+    {
+      "name": "Chrome Management API overview",
+      "url": "https://developers.google.com/chrome/management",
+      "source_owner": "Google",
+      "evidence": "Defines the Chrome Management API suite for administrator programmatic management and insights, including Reports, App Details, Telemetry, Profiles, Certificate Provisioning, Security Insights, Connectors and Chrome Policy APIs; complements the REST resource reference."
     }
   ],
   "inventory_count": null,
