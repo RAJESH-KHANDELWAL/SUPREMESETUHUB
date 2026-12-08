@@ -12,10 +12,16 @@
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Cloud Vision API v1 REST reference",
+      "name": "Google Cloud Vision official REST API reference",
       "url": "https://cloud.google.com/vision/docs/reference/rest",
       "source_owner": "Google",
-      "evidence": "Documents image and file annotation methods, asynchronous batch processing, operations and product search resource groups."
+      "evidence": "Official Cloud Vision API v1 REST reference documents image and file annotation methods, asynchronous batch processing, operations and product search resource groups."
+    },
+    {
+      "name": "Vision API Product Search REST reference",
+      "url": "https://docs.cloud.google.com/vision/product-search/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents Product Search resources including product sets and product operations alongside Vision annotation resources."
     }
   ],
   "inventory_count": null,
