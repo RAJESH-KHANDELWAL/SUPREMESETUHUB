@@ -16,6 +16,36 @@
       "url": "https://cloud.google.com/bigquery/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents projects, datasets, jobs, models, routines, tables, table data and row access policies, including query and job execution methods."
+    },
+    {
+      "name": "BigQuery datasets resource",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/datasets",
+      "source_owner": "Google",
+      "evidence": "Documents dataset list/get/insert/update/patch/delete operations."
+    },
+    {
+      "name": "BigQuery tables resource",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/tables",
+      "source_owner": "Google",
+      "evidence": "Documents table metadata and schema management methods."
+    },
+    {
+      "name": "BigQuery jobs query method",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/query",
+      "source_owner": "Google",
+      "evidence": "Documents synchronous SQL query execution and returned job/query results."
+    },
+    {
+      "name": "BigQuery jobs getQueryResults method",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/jobs/getQueryResults",
+      "source_owner": "Google",
+      "evidence": "Documents retrieval and pagination of query job results."
+    },
+    {
+      "name": "BigQuery tabledata insertAll method",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/rest/v2/tabledata/insertAll",
+      "source_owner": "Google",
+      "evidence": "Documents streaming insertion of table rows."
     }
   ],
   "inventory_count": null,
