@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/iam/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents service account create, get, list, patch, delete, enable, disable and IAM policy operations."
+    },
+    {
+      "name": "IAM projects.serviceAccounts REST resource",
+      "url": "https://docs.cloud.google.com/iam/docs/reference/rest/v1/projects.serviceAccounts",
+      "source_owner": "Google",
+      "evidence": "Documents service-account create/get/list/patch/delete, enable/disable, IAM policy and permission-test methods."
     }
   ],
   "inventory_count": null,
