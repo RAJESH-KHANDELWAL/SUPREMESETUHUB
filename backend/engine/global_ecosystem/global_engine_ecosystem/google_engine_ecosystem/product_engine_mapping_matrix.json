@@ -1751,6 +1751,86 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Data Studio Assets search method",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference/assets/search",
+          "source_owner": "Google",
+          "evidence": "Searches a user's Data Studio assets and returns asset metadata; assetTypes is required.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Data Studio Assets delete method",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference/assets/delete",
+          "source_owner": "Google",
+          "evidence": "Soft deletes a Data Studio asset.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Data Studio Assets undelete method",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference/assets/undelete",
+          "source_owner": "Google",
+          "evidence": "Restores a soft-deleted Data Studio asset.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Data Studio Assets purge method",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference/assets/purge",
+          "source_owner": "Google",
+          "evidence": "Hard-deletes assets; currently supports one asset by name and uses a long-running operation.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Data Studio Permissions get method",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference/permissions/get",
+          "source_owner": "Google",
+          "evidence": "Reads permissions for an asset.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Data Studio Permissions patch method",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference/permissions/patch",
+          "source_owner": "Google",
+          "evidence": "Updates asset permissions; OWNER role cannot be updated.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Data Studio Permissions addMembers method",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference/permissions/addMembers",
+          "source_owner": "Google",
+          "evidence": "Adds members to an asset; members cannot be added to OWNER role.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Data Studio Permissions revokeAllPermissions method",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference/permissions/revokeAllPermissions",
+          "source_owner": "Google",
+          "evidence": "Removes specified members; owners and the authorized user cannot be removed.",
+          "evidence_type": "REST_API_RESOURCE_REFERENCE",
+          "evidence_role": "RESOURCE_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
