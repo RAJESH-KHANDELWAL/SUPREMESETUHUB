@@ -5022,6 +5022,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Dataproc projects.locations.sessions REST resource",
+          "url": "https://docs.cloud.google.com/managed-spark/docs/reference/rest/v1/projects.locations.sessions",
+          "source_owner": "Google",
+          "evidence": "Documents interactive session create/get/list/delete/terminate operations and session state/runtime configuration.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -5046,6 +5056,16 @@
           "url": "https://docs.cloud.google.com/composer/docs/reference/rest",
           "source_owner": "Google",
           "evidence": "Documents management of Managed Service for Apache Airflow environments, including create, get, list, update, delete, upgrade checks, Airflow command execution and long-running operations. It is environment control-plane API evidence, not unrestricted DAG execution.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Composer projects.locations.environments REST resource",
+          "url": "https://docs.cloud.google.com/composer/docs/reference/rest/v1/projects.locations.environments",
+          "source_owner": "Google",
+          "evidence": "Documents environment create/get/list/patch/delete, upgrade checks, Airflow command execution and environment lifecycle operations.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
