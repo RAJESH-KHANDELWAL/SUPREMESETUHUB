@@ -16,6 +16,30 @@
       "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents accounts, containers, workspaces, tags, triggers, variables, folders, templates, transformations, versions, environments and publishing resources across the documented API versions."
+    },
+    {
+      "name": "Tag Manager workspaces REST resource",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces",
+      "source_owner": "Google",
+      "evidence": "Documents workspace create/get/list/update, status, sync, conflict resolution, quick preview and container-version creation."
+    },
+    {
+      "name": "Tag Manager workspace tags REST resource",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing, getting, updating, deleting and reverting tags in a workspace."
+    },
+    {
+      "name": "Tag Manager workspace triggers REST resource",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing, getting, updating, deleting and reverting triggers in a workspace."
+    },
+    {
+      "name": "Tag Manager workspace variables REST resource",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing, getting, updating, deleting and reverting variables in a workspace."
     }
   ],
   "inventory_count": null,
