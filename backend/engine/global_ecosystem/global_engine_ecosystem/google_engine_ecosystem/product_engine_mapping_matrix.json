@@ -396,7 +396,9 @@
           "name": "Google Workspace official Jamboard end-of-life announcement",
           "url": "https://workspaceupdates.googleblog.com/2023/09/the-next-phase-of-digital-whiteboarding-for-google-workspace.html",
           "source_owner": "Google",
-          "evidence": "Jamboard app was wound down on 2024-12-31 and Jam files were scheduled for permanent deletion; no new API integration is possible. Use supported third-party whiteboarding integrations instead."
+          "evidence": "Google announced the Jamboard app wind-down: editing stopped on 2024-10-01, view-only continued through 2024-12-31, and the app was shut down with Jam files no longer accessible after that date. This supports retiring the standalone Jamboard package.",
+          "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
@@ -435,7 +437,9 @@
           "name": "Google One official product documentation",
           "url": "https://one.google.com/about",
           "source_owner": "Google",
-          "evidence": "Official product documentation describes consumer storage, backup and membership features; no public developer API for managing Google One subscriptions or member benefits was found in Google's developer documentation."
+          "evidence": "Describes Google One consumer membership, storage and benefits. This is product documentation, not a developer API reference; no public API for subscription or benefit administration was identified in the official developer-documentation review.",
+          "evidence_type": "PRODUCT_DOCUMENTATION",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
@@ -1241,12 +1245,14 @@
           "name": "Google Developers Blog — retirement of Google News Search API",
           "url": "https://developers.googleblog.com/en/retirement-of-certain-google-search-apis/",
           "source_owner": "Google",
-          "evidence": "Google News Search API was shut down on 2016-02-15. No current public Google News query API was found; RSS feeds are not treated as a supported REST API."
+          "evidence": "Google explicitly announced that the legacy Google News Search API ceased operations on 2016-02-15. RSS endpoints are not treated as a documented, supported REST API.",
+          "evidence_type": "API_RETIREMENT_NOTICE",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
       "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
-      "mapping_status_reason": "Google News Search API was shut down on 2016-02-15. No current public Google News query API was found; RSS feeds are not treated as a supported REST API."
+      "mapping_status_reason": "The legacy Google News Search API was explicitly shut down on 2016-02-15. No current public, documented Google News product API was identified; undocumented RSS endpoints are not treated as supported API contracts."
     },
     {
       "package": "google_shopping_engine_ecosystem",
@@ -1488,7 +1494,9 @@
           "name": "Google Account Help — Google Authenticator setup",
           "url": "https://support.google.com/accounts/answer/1066447?hl=en",
           "source_owner": "Google",
-          "evidence": "Google Authenticator is a user-facing TOTP authenticator app. No public Google Authenticator product API for reading or managing codes/accounts was found; do not infer access to authenticator secrets."
+          "evidence": "Describes user-facing one-time-code generation and encrypted code synchronization. It does not document a public API for reading, exporting or administering authenticator secrets.",
+          "evidence_type": "HELP_CENTER_PRODUCT_DOCUMENTATION",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
@@ -2726,7 +2734,9 @@
           "name": "Google Arts & Culture Platform partner FAQ",
           "url": "https://support.google.com/culturalinstitute/partners/answer/6002688?hl=en",
           "source_owner": "Google",
-          "evidence": "The publishing platform is available to eligible non-profit cultural institutions by invitation. No public developer REST API or general programmatic publishing interface was found."
+          "evidence": "The publishing platform is invitation-only for eligible cultural institutions. The page describes partner publishing access, not a public developer REST API.",
+          "evidence_type": "PARTNER_ACCESS_DOCUMENTATION",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
@@ -2743,12 +2753,22 @@
           "name": "YouTube official Google Podcasts discontinuation announcement",
           "url": "https://blog.youtube/news-and-events/podcast-destination-on-youtube-music/",
           "source_owner": "Google",
-          "evidence": "Google Podcasts was discontinued during 2024 and listeners were directed to migrate subscriptions to YouTube Music or export them. No active Google Podcasts API surface remains."
+          "evidence": "Google announced Google Podcasts discontinuation and subscription migration to YouTube Music; US listening ended in April 2024 and migration/export support ran through July 2024. The standalone Google Podcasts product is retired.",
+          "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
+          "evidence_role": "DISPOSITION_SUPPORT"
+        },
+        {
+          "name": "Google Podcasts migration and discontinuation announcement",
+          "url": "https://blog.youtube/news-and-events/migrating-your-podcasts/",
+          "source_owner": "Google",
+          "evidence": "Google announced the migration/export window and discontinuation of Google Podcasts in 2024; US listening ended in April 2024 and subscription migration/export support continued through July 2024.",
+          "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
       "notes": "Reviewed 2026-12-08 against official Google lifecycle announcements. This status records a retired or merged standalone product; successor products and APIs remain separate scopes. No legacy adapter or live integration is claimed.",
-      "mapping_status_reason": "Google Podcasts was discontinued during 2024 and listeners were directed to migrate subscriptions to YouTube Music or export them. No active Google Podcasts API surface remains."
+      "mapping_status_reason": "Google Podcasts was discontinued in 2024; Google announced migration/export to YouTube Music and the end of the standalone product. YouTube Music is a separate successor product scope."
     },
     {
       "package": "google_duo_engine_ecosystem",
@@ -2760,7 +2780,9 @@
           "name": "Google official Duo-to-Meet transition announcement",
           "url": "https://blog.google/products-and-platforms/products/duo/duo-meet/",
           "source_owner": "Google",
-          "evidence": "Google Duo was upgraded and merged into Google Meet in 2022. Meet APIs are not a drop-in replacement for every consumer Duo calling feature; the legacy Duo product is not mapped as an independent API."
+          "evidence": "Google announced the Duo experience upgrade and consolidation into Google Meet in 2022. Meet APIs are not assumed to be a drop-in replacement for every former consumer Duo calling feature.",
+          "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
@@ -2799,12 +2821,22 @@
           "name": "Google Family Link official product documentation",
           "url": "https://families.google/familylink/",
           "source_owner": "Google",
-          "evidence": "Family Link is a parent-facing family supervision product. No public developer API for reading or changing Family Link parental controls was found; Android Management API is a separate enterprise product."
+          "evidence": "Describes consumer parental supervision features. No public Family Link API for reading or changing family supervision controls was identified.",
+          "evidence_type": "PRODUCT_DOCUMENTATION",
+          "evidence_role": "DISPOSITION_SUPPORT"
+        },
+        {
+          "name": "Android Management API introduction (separate enterprise API)",
+          "url": "https://developers.google.com/android/management/introduction",
+          "source_owner": "Google",
+          "evidence": "Documents an enterprise mobility-management API for EMM providers managing organization device fleets. This is not a Family Link API and must not be used to claim consumer parental-control access.",
+          "evidence_type": "RELATED_API_SCOPE",
+          "evidence_role": "RELATED_API_NOT_EQUIVALENT"
         }
       ],
       "live_integration_verified": false,
       "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
-      "mapping_status_reason": "Family Link is a parent-facing family supervision product. No public developer API for reading or changing Family Link parental controls was found; Android Management API is a separate enterprise product."
+      "mapping_status_reason": "No public Family Link API for consumer parental-control settings was identified. Android Management API is a separate enterprise EMM API and is not a substitute."
     },
     {
       "package": "google_store_engine_ecosystem",
@@ -2816,7 +2848,9 @@
           "name": "Google Store official product website",
           "url": "https://store.google.com/",
           "source_owner": "Google",
-          "evidence": "Google Store is a consumer retail storefront. No public developer API for consumer browsing, checkout or order management was found in Google's developer documentation."
+          "evidence": "Describes the consumer retail storefront and account-facing shopping/order services. It is not a public developer API reference; no public storefront, checkout or consumer-order API was identified.",
+          "evidence_type": "PRODUCT_DOCUMENTATION",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
@@ -2833,7 +2867,9 @@
           "name": "Google Pixel official product catalogue",
           "url": "https://store.google.com/category/phones",
           "source_owner": "Google",
-          "evidence": "Pixel is a hardware product family; Android platform and Camera APIs do not constitute a Pixel-specific public product API. No public Pixel device-management or retail API was found."
+          "evidence": "Identifies Pixel as a consumer hardware product family. Android platform APIs and enterprise device-management APIs are separate surfaces, not a Pixel-specific public product API.",
+          "evidence_type": "PRODUCT_CATALOG",
+          "evidence_role": "DISPOSITION_SUPPORT"
         }
       ],
       "live_integration_verified": false,
@@ -3245,12 +3281,22 @@
           "name": "YouTube Kids official Help Center",
           "url": "https://support.google.com/youtubekids/?hl=en",
           "source_owner": "Google",
-          "evidence": "YouTube Kids is a supervised consumer viewing experience. YouTube Data API does not expose a dedicated YouTube Kids API or parental-control surface; no public product-specific API was found."
+          "evidence": "Describes the supervised YouTube Kids experience and family controls. YouTube Data API is a separate general YouTube API and does not document a dedicated YouTube Kids parental-control API.",
+          "evidence_type": "HELP_CENTER_PRODUCT_DOCUMENTATION",
+          "evidence_role": "DISPOSITION_SUPPORT"
+        },
+        {
+          "name": "YouTube Data API overview (general YouTube API, not YouTube Kids)",
+          "url": "https://developers.google.com/youtube/data/getting-started",
+          "source_owner": "Google",
+          "evidence": "Documents general YouTube resources and operations. It does not document a dedicated YouTube Kids parental-control or supervised-child-settings API.",
+          "evidence_type": "RELATED_API_SCOPE",
+          "evidence_role": "RELATED_API_NOT_EQUIVALENT"
         }
       ],
       "live_integration_verified": false,
       "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
-      "mapping_status_reason": "YouTube Kids is a supervised consumer viewing experience. YouTube Data API does not expose a dedicated YouTube Kids API or parental-control surface; no public product-specific API was found."
+      "mapping_status_reason": "No dedicated public YouTube Kids API or parental-control surface was identified. The general YouTube Data API does not establish access to YouTube Kids supervision settings."
     },
     {
       "package": "google_youtube_music_engine_ecosystem",
@@ -3262,12 +3308,22 @@
           "name": "YouTube Music official Help Center",
           "url": "https://support.google.com/youtubemusic/?hl=en",
           "source_owner": "Google",
-          "evidence": "YouTube Music is a consumer streaming service. YouTube Data API does not expose the YouTube Music catalogue, playback, subscriptions or personal music-library controls as a dedicated public API."
+          "evidence": "Describes the consumer YouTube Music service and its library/membership features. Google's public YouTube API catalogue documents YouTube Data, Analytics and Reporting APIs, not a dedicated YouTube Music catalogue, playback or personal-library API.",
+          "evidence_type": "HELP_CENTER_PRODUCT_DOCUMENTATION",
+          "evidence_role": "DISPOSITION_SUPPORT"
+        },
+        {
+          "name": "YouTube APIs and services catalogue (no dedicated YouTube Music API listed)",
+          "url": "https://developers.google.com/youtube/apis",
+          "source_owner": "Google",
+          "evidence": "Lists Google's public YouTube APIs, including Data, Analytics and Reporting APIs. It does not list a dedicated YouTube Music catalogue, playback, subscription or personal-library API.",
+          "evidence_type": "RELATED_API_SCOPE",
+          "evidence_role": "RELATED_API_NOT_EQUIVALENT"
         }
       ],
       "live_integration_verified": false,
       "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
-      "mapping_status_reason": "YouTube Music is a consumer streaming service. YouTube Data API does not expose the YouTube Music catalogue, playback, subscriptions or personal music-library controls as a dedicated public API."
+      "mapping_status_reason": "Google's public YouTube API catalogue does not document a dedicated YouTube Music API for catalogue, playback, subscriptions or personal-library controls."
     }
   ]
 }
