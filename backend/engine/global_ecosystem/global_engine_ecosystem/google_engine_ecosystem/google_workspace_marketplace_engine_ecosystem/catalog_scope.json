@@ -9,13 +9,20 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Workspace Marketplace API REST reference",
+      "url": "https://developers.google.com/workspace/marketplace/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents licensing and billing integration resources for Workspace Marketplace applications, including customer and user license information. Deprecated install-tracking methods should not be treated as current."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+    "implementation_note": "Official API evidence is mapped only. Required marketplace licensing privileges or user consent/OAuth scopes and supported data types remain prerequisites; no ENGINE adapter or live connection is claimed."
   }
 }
