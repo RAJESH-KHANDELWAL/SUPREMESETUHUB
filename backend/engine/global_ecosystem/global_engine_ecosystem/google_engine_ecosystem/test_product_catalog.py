@@ -31,6 +31,8 @@ class ProductCatalogTests(unittest.TestCase):
             "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
             "REPOSITORY_CONTRACT_ONLY",
             "LIVE_INTEGRATION_VERIFIED",
+            "NO_PUBLIC_API_DOCUMENTED",
+            "PRODUCT_RETIRED_OR_MERGED",
         )
         for status in statuses:
             with self.subTest(status=status):
@@ -157,6 +159,42 @@ class ProductCatalogTests(unittest.TestCase):
             self.assertIn("reviewed 2026-12-08", row["notes"].lower())
         self.assertEqual(index_by_folder["google_youtube_kids_engine_ecosystem"]["product_name"], "YouTube Kids")
         self.assertEqual(index_by_folder["google_youtube_music_engine_ecosystem"]["product_name"], "YouTube Music")
+
+
+    def test_matrix_index_and_package_scope_evidence_stay_in_sync(self):
+        root = product_catalog.INDEX_PATH.parent
+        import json
+
+        index = product_catalog.load_index()
+        matrix = json.loads(
+            (root / "product_engine_mapping_matrix.json").read_text(encoding="utf-8")
+        )
+        index_by_folder = {
+            row["folder"]: row for row in index["product_ecosystems"]
+        }
+        matrix_by_folder = {
+            row["package"]: row for row in matrix["packages"]
+        }
+        self.assertEqual(set(index_by_folder), set(matrix_by_folder))
+
+        for folder, mapping in matrix_by_folder.items():
+            with self.subTest(package=folder):
+                scope = json.loads(
+                    (root / folder / "catalog_scope.json").read_text(encoding="utf-8")
+                )
+                self.assertEqual(scope["mapping_status"], mapping["mapping_status"])
+                self.assertEqual(
+                    {source["url"] for source in scope["official_sources"]},
+                    {source["url"] for source in mapping["official_technical_sources"]},
+                )
+                self.assertEqual(
+                    index_by_folder[folder]["technical_mapping_status"],
+                    mapping["mapping_status"],
+                )
+                self.assertIs(
+                    index_by_folder[folder]["live_connection_verified"],
+                    mapping["live_integration_verified"],
+                )
 
 
 if __name__ == "__main__":
