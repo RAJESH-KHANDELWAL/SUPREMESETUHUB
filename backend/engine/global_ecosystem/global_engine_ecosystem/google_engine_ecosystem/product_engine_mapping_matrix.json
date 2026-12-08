@@ -863,11 +863,24 @@
     {
       "package": "google_look_studio_engine_ecosystem",
       "product_slug": "look_studio",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SEARCH_DATA_STUDIO_REPORT_AND_DATA_SOURCE_ASSETS",
+        "READ_ASSET_METADATA",
+        "READ_AND_UPDATE_ASSET_PERMISSIONS",
+        "ADD_AND_REVOKE_ASSET_MEMBERS",
+        "SOFT_DELETE_UNDELETE_AND_PURGE_ASSETS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Data Studio API REST reference (current Looker Studio successor name)",
+          "url": "https://developers.google.com/data-studio/integrate/api/reference",
+          "source_owner": "Google",
+          "evidence": "The Data Studio API supports searching assets, reading/updating permissions, adding/revoking members and soft/hard deletion. It is available only to users in Google Workspace or Cloud Identity organizations and requires administrator authorization. API does not expose deep report internals."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_looker_engine_ecosystem",
@@ -1913,11 +1926,23 @@
     {
       "package": "google_firebase_performance_engine_ecosystem",
       "product_slug": "firebase_performance",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "ENABLE_OR_DISABLE_PERFORMANCE_COLLECTION",
+        "CREATE_CUSTOM_PERFORMANCE_TRACES",
+        "CREATE_HTTP_NETWORK_METRICS",
+        "READ_SDK_CONFIGURATION_AND_INSTRUMENTATION_STATE"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase Performance Monitoring Android SDK API reference",
+          "url": "https://firebase.google.com/docs/reference/android/com/google/firebase/perf/FirebasePerformance",
+          "source_owner": "Google",
+          "evidence": "Documents the FirebasePerformance SDK surface for collection controls, custom traces and HTTP metrics. Performance Monitoring is an app SDK that sends telemetry to Firebase; no public REST API for querying the full Performance dashboard data is established by this reference."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_cloud_messaging_engine_ecosystem",
@@ -2960,11 +2985,23 @@
     {
       "package": "google_wear_os_engine_ecosystem",
       "product_slug": "engine_extension_wear_os",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "BUILD_WEAR_OS_APPS_WITH_PLATFORM_SDK_APIS",
+        "IMPLEMENT_WATCH_FACE_FORMAT_XML",
+        "USE_WEAR_OS_WATCH_FACE_PUSH_WHERE_ELIGIBLE",
+        "INTEGRATE_WEAR_OS_HEALTH_AND_DATA_LAYER_APIS_WHERE_SUPPORTED"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Wear OS developer documentation and SDK references",
+          "url": "https://developer.android.com/wear",
+          "source_owner": "Google",
+          "evidence": "Official Android developer documentation covers Wear OS app APIs and platform SDKs, including Watch Face Format (required for watch faces as of January 2026) and Watch Face Push. This is an on-device SDK surface, not a unified Google REST API."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_youtube_kids_engine_ecosystem",
