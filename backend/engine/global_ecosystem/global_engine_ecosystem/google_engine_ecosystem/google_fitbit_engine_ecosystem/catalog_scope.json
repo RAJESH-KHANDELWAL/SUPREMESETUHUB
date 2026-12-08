@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/health/reference/rest",
       "source_owner": "Google",
       "evidence": "Google Health API v4 is the supported successor to the legacy Fitbit Web API, which was turned off on November 2, 2026. It provides user profile/settings, health data points, paired devices and subscriber notifications; supported data types and scopes vary by release."
+    },
+    {
+      "name": "About the Google Health API",
+      "url": "https://developers.google.com/health/about",
+      "source_owner": "Google",
+      "evidence": "Documents the Fitbit Web API shutdown and migration to Google Health API, including supported Fitbit/Pixel Watch data sources and evolving data-type availability. The package's legacy Fitbit scope must not imply that old Fitbit OAuth endpoints remain operational."
     }
   ],
   "inventory_count": null,
