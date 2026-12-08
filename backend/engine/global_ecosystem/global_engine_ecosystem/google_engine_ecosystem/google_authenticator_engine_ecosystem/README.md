@@ -1,5 +1,9 @@
 # Google Authenticator — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+**Mapping status:** `NO_PUBLIC_API_DOCUMENTED`
 
-This is the repository's engine view of **Google Authenticator**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+Official product reference: https://support.google.com/accounts/answer/1066447?hl=en
+
+Google Authenticator is a user-facing TOTP authenticator app. No public Google Authenticator product API for reading or managing codes/accounts was found; do not infer access to authenticator secrets.
+
+This is an evidence-based audit classification, not a claim that no private/internal API exists. No public product-specific developer API was identified in the official documentation reviewed; no adapter or live connection should be invented.
