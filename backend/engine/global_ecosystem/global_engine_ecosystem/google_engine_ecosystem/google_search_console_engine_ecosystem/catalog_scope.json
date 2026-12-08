@@ -16,6 +16,18 @@
       "url": "https://developers.google.com/webmaster-tools/v1/api_reference_index",
       "source_owner": "Google",
       "evidence": "Documents Search Analytics, Sitemaps, Sites and URL Inspection services, including query, submit, list, get, add and delete operations."
+    },
+    {
+      "name": "Google Search Console Search Analytics query method",
+      "url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+      "source_owner": "Google",
+      "evidence": "The query method retrieves Search traffic data for a verified site with filters, date ranges and grouping dimensions."
+    },
+    {
+      "name": "Google Search Console URL Inspection API reference",
+      "url": "https://developers.google.com/webmaster-tools/v1/urlInspection.index/inspect",
+      "source_owner": "Google",
+      "evidence": "The URL Inspection inspect method returns information about the indexed version of a specified URL for a Search Console property."
     }
   ],
   "inventory_count": null,
