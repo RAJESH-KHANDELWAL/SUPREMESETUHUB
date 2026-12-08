@@ -1,10 +1,9 @@
-# Google Arts & Culture — ENGINE namespace
+# Google Arts & Culture — ENGINE ecosystem
 
-- Canonical product ID: `google_art_and_culture`
-- CORE package: `google_art_and_culture_core_ecosystem`
-- API package: `google_art_and_culture_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+**Mapping status:** `NO_PUBLIC_API_DOCUMENTED`
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+Official product reference: https://support.google.com/culturalinstitute/partners/answer/6002688?hl=en
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+The publishing platform is available to eligible non-profit cultural institutions by invitation. No public developer REST API or general programmatic publishing interface was found.
+
+This is an evidence-based audit classification, not a claim that no private/internal API exists. No public product-specific developer API was identified in the official documentation reviewed; no adapter or live connection should be invented.
