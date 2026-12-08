@@ -1481,20 +1481,47 @@
     {
       "package": "google_firebase_app_distribution_engine_ecosystem",
       "product_slug": "firebase_app_distribution",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_APP_DISTRIBUTION_RELEASES",
+        "UPLOAD_APP_RELEASE_BINARIES",
+        "DISTRIBUTE_RELEASES_TO_TESTERS",
+        "MANAGE_TESTER_GROUPS_AND_MEMBERS",
+        "READ_RELEASE_FEEDBACK_REPORTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase App Distribution API REST reference",
+          "url": "https://firebase.google.com/docs/reference/app-distribution/rest",
+          "source_owner": "Google",
+          "evidence": "Documents app releases, binary upload, release distribution, tester and group management, feedback reports and long-running operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_crashlytics_engine_ecosystem",
       "product_slug": "firebase_crashlytics",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "LIST_AND_READ_CRASH_ISSUES",
+        "READ_CRASH_EVENTS_AND_REPORTS",
+        "UPDATE_CRASH_ISSUE_STATE",
+        "MANAGE_ISSUE_NOTES",
+        "GENERATE_CRASHLYTICS_ALERT_POLICIES",
+        "REQUEST_USER_CRASH_REPORT_DELETION"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase Crashlytics API REST reference",
+          "url": "https://firebase.google.com/docs/reference/crashlytics/rest",
+          "source_owner": "Google",
+          "evidence": "The documented v1alpha API exposes issue/event/report resources, issue state updates, notes, alert policy generation and user crash-report deletion. API is alpha; do not infer full Crashlytics console parity."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_remote_config_engine_ecosystem",
@@ -1548,11 +1575,23 @@
     {
       "package": "google_firebase_app_check_engine_ecosystem",
       "product_slug": "firebase_app_check",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_APP_CHECK_PUBLIC_JWKS",
+        "EXCHANGE_APP_ATTEST_ATTESTATIONS",
+        "EXCHANGE_APP_ATTEST_ASSERTIONS",
+        "VERIFY_APP_CHECK_ATTESTATION_FLOWS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase App Check API REST reference",
+          "url": "https://firebase.google.com/docs/reference/appcheck/rest",
+          "source_owner": "Google",
+          "evidence": "Documents App Check REST endpoints including public JWKS and Apple App Attest assertion/attestation exchange. The surface is limited to documented API methods; it is not a general-purpose backend proxy."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_iam_engine_ecosystem",
