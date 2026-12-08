@@ -1,10 +1,9 @@
-# Firebase App Check — ENGINE namespace
+# Firebase App Check — ENGINE ecosystem
 
-- Canonical product ID: `firebase_app_check`
-- CORE package: `google_firebase_app_check_core_ecosystem`
-- API package: `google_firebase_app_check_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://firebase.google.com/docs/reference/appcheck/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents App Check REST endpoints including public JWKS and Apple App Attest assertion/attestation exchange. The surface is limited to documented API methods; it is not a general-purpose backend proxy.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, OAuth authorization, live API connection, or production execution is verified.
