@@ -749,3 +749,111 @@ def test_google_business_profile_rejects_unknown_hosts_and_invalid_account_input
         service.list_locations("123", access_token="token", read_mask=" ")
     with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_PAGE_SIZE_OUT_OF_RANGE"):
         service.list_accounts(access_token="token", page_size=0)
+
+
+def test_google_analytics_run_report_uses_ga4_data_api_and_readonly_oauth():
+    from .google_analytics_api_ecosystem.service import (
+        ANALYTICS_READONLY_SCOPE,
+        GoogleAnalyticsAPIService,
+    )
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"rowCount": 0, "rows": []}}
+
+    service = GoogleAnalyticsAPIService(transport=fake_transport)
+    result = service.run_report(
+        "123456789",
+        {
+            "dateRanges": [{"startDate": "7daysAgo", "endDate": "yesterday"}],
+            "metrics": [{"name": "activeUsers"}],
+        },
+        access_token="analytics-read-token",
+    )
+
+    assert ANALYTICS_READONLY_SCOPE == "https://www.googleapis.com/auth/analytics.readonly"
+    assert result == {"rowCount": 0, "rows": []}
+    assert captured["method"] == "POST"
+    assert captured["url"] == (
+        "https://analyticsdata.googleapis.com/v1beta/properties/123456789:runReport"
+    )
+    assert captured["headers"]["Authorization"] == "Bearer analytics-read-token"
+    assert b"activeUsers" in captured["body"]
+
+
+def test_google_analytics_admin_lists_accounts_and_properties():
+    from urllib.parse import parse_qs, urlsplit
+    from .google_analytics_api_ecosystem.service import GoogleAnalyticsAPIService
+
+    captured = []
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.append((method, url, headers, body))
+        return {"status_code": 200, "headers": {}, "body": {"accounts": [], "properties": []}}
+
+    service = GoogleAnalyticsAPIService(transport=fake_transport)
+    service.list_accounts(access_token="analytics-token", page_size=200)
+    service.list_properties(
+        "123456",
+        access_token="analytics-token",
+        page_size=50,
+        page_token="next-page",
+    )
+
+    assert captured[0][0] == "GET"
+    assert captured[0][1] == "https://analyticsadmin.googleapis.com/v1beta/accounts?pageSize=200"
+    assert captured[0][2]["Authorization"] == "Bearer analytics-token"
+    parsed = urlsplit(captured[1][1])
+    assert parsed.netloc == "analyticsadmin.googleapis.com"
+    assert parsed.path == "/v1beta/properties"
+    assert parse_qs(parsed.query) == {
+        "filter": ["parent:accounts/123456"],
+        "pageSize": ["50"],
+        "pageToken": ["next-page"],
+    }
+
+
+def test_google_analytics_rejects_invalid_property_account_and_pagination_inputs():
+    import pytest
+    from .google_analytics_api_ecosystem.service import GoogleAnalyticsAPIService
+
+    service = GoogleAnalyticsAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_PROPERTY_ID_INVALID"):
+        service.run_report(
+            "properties/123", {"metrics": [{"name": "activeUsers"}]},
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_REPORT_REQUEST_MUST_BE_NONEMPTY_OBJECT"):
+        service.run_report("123", {}, access_token="token")
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_ACCOUNT_ID_INVALID"):
+        service.list_properties("../123", access_token="token")
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_PAGE_SIZE_OUT_OF_RANGE"):
+        service.list_accounts(access_token="token", page_size=201)
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_PAGE_TOKEN_INVALID"):
+        service.list_accounts(access_token="token", page_token=" ")
+
+
+def test_google_analytics_api_surface_and_live_status_are_not_overclaimed():
+    from .google_analytics_api_ecosystem.manager import get_manager
+    from .google_analytics_api_ecosystem.service import (
+        API_ROOTS,
+        GoogleAnalyticsAPIService,
+    )
+
+    assert API_ROOTS["data"] == "https://analyticsdata.googleapis.com/v1beta"
+    assert API_ROOTS["admin"] == "https://analyticsadmin.googleapis.com/v1beta"
+    status = get_manager().status()
+    assert status["api_status"] == "VERIFIED_OFFICIAL_API"
+    assert status["live_connection_verified"] is False
+    service = GoogleAnalyticsAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_API_SURFACE_NOT_SUPPORTED"):
+        service._request_surface(
+            "unknown", "GET", "accounts", access_token="token"
+        )
+    assert service.status()["live_connection_verified"] is False
