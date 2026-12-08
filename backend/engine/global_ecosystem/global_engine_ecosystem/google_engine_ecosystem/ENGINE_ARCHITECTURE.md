@@ -44,7 +44,7 @@ The root `structure_audit.py` checks package/file parity. Missing evidence is re
 - Treat deprecated, preview, region-restricted and edition-gated capabilities explicitly when official sources state them.
 
 ## Current inventory snapshot
-**Repository snapshot: 2026-12-07.** The Google ENGINE provider root contains **147 direct `*_engine_ecosystem` package directories**: **129 canonical CORE-aligned packages** plus **18 supplemental ENGINE namespaces**. These are repository-defined inventory counts, not an official Google product, API, or internal-engine census.
+**Repository snapshot: 2026-12-08.** The Google ENGINE provider root contains **147 direct `*_engine_ecosystem` package directories**: **129 canonical CORE-aligned packages** plus **18 supplemental ENGINE namespaces**. These are repository-defined inventory counts, not an official Google product, API, or internal-engine census.
 
 The product index and mapping matrix each contain 147 unique package records and reconcile with the 147 direct package directories. The current evidence baseline is **135 packages with official technical evidence recorded, 0 packages pending product-specific technical mapping, and 0 verified live integrations**. Official documentation evidence does not by itself prove that a runnable provider adapter, OAuth authorization, or live connection exists.
 
