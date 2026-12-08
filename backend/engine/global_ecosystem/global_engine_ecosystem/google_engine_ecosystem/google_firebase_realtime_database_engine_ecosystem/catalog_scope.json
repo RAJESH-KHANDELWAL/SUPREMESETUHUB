@@ -16,6 +16,12 @@
       "url": "https://firebase.google.com/docs/reference/rest/database",
       "source_owner": "Google",
       "evidence": "Defines HTTPS REST endpoints using .json paths and documents read/write data operations."
+    },
+    {
+      "name": "Realtime Database retrieve data guide",
+      "url": "https://firebase.google.com/docs/database/rest/retrieve-data",
+      "source_owner": "Google",
+      "evidence": "Documents REST read requests against database locations, including JSON responses and authentication/query options."
     }
   ],
   "inventory_count": null,
