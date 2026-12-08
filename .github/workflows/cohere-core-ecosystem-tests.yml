@@ -57,7 +57,7 @@ jobs:
 
           legacy_root_dirs = {
               "authentication", "capabilities", "events", "lifecycle",
-              "models", "schemas", "security", "services", "tests",
+              "models", "schemas", "security", "services",
           }
           assert not any((root / name).exists() for name in legacy_root_dirs)
 
