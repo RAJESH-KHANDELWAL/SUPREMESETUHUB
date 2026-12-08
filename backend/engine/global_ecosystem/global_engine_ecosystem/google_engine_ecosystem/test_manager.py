@@ -501,3 +501,133 @@ def test_php_public_validator_rejects_associative_product_ecosystem_map():
 
     assert _php_validate_product_index_error(index) == "ENGINE_PRODUCT_ECOSYSTEMS_MUST_BE_A_LIST"
 
+
+
+def test_explicit_calendar_api_service_is_wired_to_engine_dispatch():
+    class FakeCalendarAPI:
+        def __init__(self):
+            self.request_args = None
+
+        def request(self, method, path, **kwargs):
+            self.request_args = (method, path, kwargs)
+            return {"items": [{"id": "event-1"}]}
+
+    service = FakeCalendarAPI()
+    token_calls = []
+    manager = GoogleEngineEcosystemManager()
+    registered = manager.register_api_adapters(
+        calendar_service=service,
+        calendar_access_token_provider=lambda: token_calls.append("called") or "offline-token",
+    )
+
+    assert "google.calendar" in registered
+    engine = manager.get("google.calendar")
+    assert engine.health()["status"] == "ADAPTER_CONFIGURED"
+    assert engine.health()["live_connection_verified"] is False
+    result = engine.execute(
+        "list_events",
+        {"calendar_id": "primary", "query": {"maxResults": 5}},
+    )
+    assert result == {"items": [{"id": "event-1"}]}
+    assert token_calls == ["called"]
+    assert service.request_args == (
+        "GET",
+        "/calendars/primary/events",
+        {
+            "access_token": "offline-token",
+            "query": {"maxResults": 5},
+            "body": None,
+        },
+    )
+
+
+def test_calendar_adapter_encodes_resource_ids_and_routes_event_operations():
+    class FakeCalendarAPI:
+        def __init__(self):
+            self.calls = []
+
+        def request(self, method, path, **kwargs):
+            self.calls.append((method, path, kwargs))
+            return {"ok": True}
+
+    service = FakeCalendarAPI()
+    manager = GoogleEngineEcosystemManager()
+    manager.register_api_adapters(
+        calendar_service=service,
+        calendar_access_token_provider=lambda: "offline-token",
+    )
+    engine = manager.get("google.calendar")
+
+    engine.execute(
+        "create_event",
+        {"calendar_id": "team/calendar", "body": {"summary": "Review"}},
+    )
+    engine.execute(
+        "get_event",
+        {"calendar_id": "team/calendar", "event_id": "event/one"},
+    )
+
+    assert service.calls == [
+        (
+            "POST",
+            "/calendars/team%2Fcalendar/events",
+            {
+                "access_token": "offline-token",
+                "query": None,
+                "body": {"summary": "Review"},
+            },
+        ),
+        (
+            "GET",
+            "/calendars/team%2Fcalendar/events/event%2Fone",
+            {
+                "access_token": "offline-token",
+                "query": None,
+                "body": None,
+            },
+        ),
+    ]
+
+
+def test_calendar_adapter_validates_operations_and_requires_token_provider():
+    class FakeCalendarAPI:
+        def __init__(self):
+            self.calls = 0
+
+        def request(self, method, path, **kwargs):
+            self.calls += 1
+            return {}
+
+    service = FakeCalendarAPI()
+    manager = GoogleEngineEcosystemManager()
+    try:
+        manager.register_api_adapters(calendar_service=service)
+    except ValueError as exc:
+        assert str(exc) == "CALENDAR_ACCESS_TOKEN_PROVIDER_REQUIRED"
+    else:
+        raise AssertionError("Calendar registration must require a token provider")
+
+    token_calls = []
+    manager.register_api_adapters(
+        calendar_service=service,
+        calendar_access_token_provider=lambda: token_calls.append("called") or "offline-token",
+    )
+    engine = manager.get("google.calendar")
+
+    invalid_calls = [
+        ("unknown_operation", {"calendar_id": "primary"}),
+        ("create_event", {"calendar_id": "primary", "body": []}),
+        ("get_event", {"calendar_id": "primary", "event_id": ""}),
+        ("list_events", {"calendar_id": "primary", "access_token": "untrusted"}),
+    ]
+    for operation, payload in invalid_calls:
+        try:
+            engine.execute(operation, payload)
+        except (TypeError, ValueError):
+            pass
+        else:
+            raise AssertionError("Invalid Calendar operation/payload must be rejected")
+
+    assert service.calls == 0
+    assert token_calls == []
+    assert engine.health()["live_connection_verified"] is False
