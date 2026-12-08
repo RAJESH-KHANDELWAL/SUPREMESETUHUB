@@ -9,15 +9,20 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Trends API alpha documentation",
+      "url": "https://developers.google.com/search/apis/trends",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Google provides a limited-access API alpha for programmatic Trends data, including a rolling five-year window, regular time aggregation and geographic comparisons. Access requires applying for alpha testing; it is not generally available."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Access eligibility, API key/OAuth, billing, alpha invitation or migration requirements remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }
