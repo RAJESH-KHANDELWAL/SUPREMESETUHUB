@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/workspace/keep/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents enterprise Keep note and attachment resources plus note permission management. The API is intended for enterprise administration/security workflows; access is constrained by Workspace authorization and scopes."
+    },
+    {
+      "name": "Google Keep notes REST resource reference",
+      "url": "https://developers.google.com/workspace/keep/api/reference/rest/v1/notes",
+      "source_owner": "Google",
+      "evidence": "The notes resource defines create, delete, get and list operations for enterprise Keep notes, and documents note fields including body, attachments and permissions."
     }
   ],
   "inventory_count": null,
