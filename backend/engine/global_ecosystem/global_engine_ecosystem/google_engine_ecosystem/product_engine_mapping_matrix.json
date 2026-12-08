@@ -6670,6 +6670,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developer.android.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Create and run your first Wear OS app",
+          "url": "https://developer.android.com/training/wearables/get-started/creating",
+          "source_owner": "Google",
+          "evidence": "Documents Wear OS app project creation, emulator and physical-watch setup, standalone/hybrid app models, Compose for Wear OS, Data Layer synchronization, foreground services and watch-specific development workflow.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
