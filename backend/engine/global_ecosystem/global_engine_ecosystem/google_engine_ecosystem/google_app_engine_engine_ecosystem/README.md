@@ -1,10 +1,9 @@
-# App Engine — ENGINE namespace
+# App Engine — ENGINE ecosystem
 
-- Canonical product ID: `google_app_engine`
-- CORE package: `google_app_engine_core_ecosystem`
-- API package: `google_app_engine_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://docs.cloud.google.com/appengine/docs/admin-api/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+The App Engine Admin API documents application administration, authorized certificates, domain mappings, firewall ingress rules, services, versions, instances and operations. This records the documented control-plane API surface only.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE runtime adapter, credentials, or live connection is verified.
