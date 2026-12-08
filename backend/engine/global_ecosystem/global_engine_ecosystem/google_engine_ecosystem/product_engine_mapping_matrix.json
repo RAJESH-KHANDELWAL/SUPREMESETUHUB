@@ -387,7 +387,8 @@
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
-          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN",
+          "name": "Google Drive API v3 REST reference"
         },
         {
           "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files",
@@ -396,7 +397,8 @@
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
-          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN",
+          "name": "Google Drive API v3 files resource"
         },
         {
           "url": "https://developers.google.com/workspace/drive/api/guides/create-file",
@@ -405,7 +407,8 @@
           "evidence_type": "API_TECHNICAL_DOCUMENTATION",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
-          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN",
+          "name": "Create and manage files"
         }
       ],
       "live_integration_verified": false,
