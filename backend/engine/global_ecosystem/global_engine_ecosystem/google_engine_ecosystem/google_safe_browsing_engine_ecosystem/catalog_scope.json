@@ -9,13 +9,26 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Web Risk API REST reference (commercial URL protection path)",
+      "url": "https://docs.cloud.google.com/web-risk/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "For commercial or revenue-generating use, Google directs developers to Web Risk rather than the Safe Browsing API. Web Risk REST docs cover URI/hash lookup, threat-list diffs, URI submission and long-running operations. Safe Browsing API itself remains non-commercial only unless a separate agreement applies."
+    },
+    {
+      "name": "Google Safe Browsing API appropriate usage",
+      "url": "https://developers.google.com/safe-browsing/reference/Appropriate.Usage",
+      "source_owner": "Google",
+      "evidence": "The Safe Browsing API is non-commercial only; commercial or revenue-generating uses should use Web Risk unless a separate agreement authorizes Safe Browsing."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+    "implementation_note": "Commercial workloads must use Web Risk, not the non-commercial Safe Browsing API, unless a separate Google agreement permits otherwise. No ENGINE adapter, billing setup, or live connection is claimed."
   }
 }
