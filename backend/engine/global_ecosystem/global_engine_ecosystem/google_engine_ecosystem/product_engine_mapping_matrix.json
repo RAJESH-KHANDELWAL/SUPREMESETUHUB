@@ -415,6 +415,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Forms setPublishSettings method",
+          "url": "https://developers.google.com/workspace/forms/api/reference/rest/v1/forms/setPublishSettings",
+          "source_owner": "Google",
+          "evidence": "Documents the forms.setPublishSettings REST method for publishing and unpublishing supported forms and setting response acceptance state.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -743,6 +753,16 @@
           "url": "https://developers.google.com/maps/documentation/geocoding/reference/rest",
           "source_owner": "Google",
           "evidence": "Official Geocoding API REST reference documents address-to-coordinate, coordinate-to-address and place-ID geocoding methods, including destination search methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Geocoding API reverse geocoding guide",
+          "url": "https://developers.google.com/maps/documentation/geocoding/reverse-geocoding",
+          "source_owner": "Google",
+          "evidence": "Documents coordinate-to-address reverse geocoding, including latitude/longitude request parameters and place/address results.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
