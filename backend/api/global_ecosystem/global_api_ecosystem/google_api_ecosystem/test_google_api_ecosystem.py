@@ -991,3 +991,14 @@ def test_google_search_console_rejects_invalid_inputs_and_unknown_surfaces():
             "attacker", "GET", "sites", access_token="token"
         )
 
+def test_google_search_console_manager_separates_official_api_from_live_status():
+    from .google_search_console_api_ecosystem.manager import get_manager
+
+    status = get_manager().status()
+    assert status["api_status"] == "VERIFIED_OFFICIAL_API"
+    assert status["implementation_status"] == "READ_ONLY_REST_ADAPTER_IMPLEMENTED"
+    assert status["required_oauth_scope"] == (
+        "https://www.googleapis.com/auth/webmasters.readonly"
+    )
+    assert status["live_connection_verified"] is False
+
