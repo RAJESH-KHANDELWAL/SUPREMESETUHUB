@@ -16,6 +16,30 @@
       "url": "https://firebase.google.com/docs/reference/firebase-management/rest",
       "source_owner": "Google",
       "evidence": "Documents programmatic setup and management of Firebase projects, project resources and Firebase apps, including Android/iOS/web apps and Analytics linking. This is project-management scope, not the full set of Firebase service APIs."
+    },
+    {
+      "name": "Firebase projects resource",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects",
+      "source_owner": "Google",
+      "evidence": "Documents listing/getting/updating Firebase projects, Analytics linking and Admin SDK configuration."
+    },
+    {
+      "name": "Firebase Android apps resource",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.androidApps",
+      "source_owner": "Google",
+      "evidence": "Documents create/list/get/update/remove and configuration retrieval for Android apps."
+    },
+    {
+      "name": "Firebase iOS apps resource",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.iosApps",
+      "source_owner": "Google",
+      "evidence": "Documents create/list/get/update/remove and configuration retrieval for iOS apps."
+    },
+    {
+      "name": "Firebase web apps resource",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.webApps",
+      "source_owner": "Google",
+      "evidence": "Documents create/list/get/update/remove and configuration retrieval for web apps."
     }
   ],
   "inventory_count": null,
