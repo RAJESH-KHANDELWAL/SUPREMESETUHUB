@@ -9,13 +9,20 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google AI Studio / Gemini API getting started",
+      "url": "https://aistudio.google.com/docs/get-started",
+      "source_owner": "Google",
+      "evidence": "AI Studio creates/manages API keys and provides the developer interface for the Gemini API. The callable API is the Gemini Interactions API; AI Studio itself is not a separate general-purpose REST service."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+    "implementation_note": "Official API evidence is mapped only. API key or instance-specific authentication, billing, authorization and product eligibility remain prerequisites; no ENGINE adapter or live connection is claimed."
   }
 }
