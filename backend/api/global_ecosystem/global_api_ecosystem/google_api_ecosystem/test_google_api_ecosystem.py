@@ -838,6 +838,7 @@ def test_google_analytics_rejects_invalid_property_account_and_pagination_inputs
 
 
 def test_google_analytics_api_surface_and_live_status_are_not_overclaimed():
+    import pytest
     from .google_analytics_api_ecosystem.manager import get_manager
     from .google_analytics_api_ecosystem.service import (
         API_ROOTS,
