@@ -17,6 +17,10 @@ class GoogleAPIRequestError(RuntimeError):
         self.status_code = status_code
 
 
+MAX_REQUEST_BODY_BYTES = 10 * 1024 * 1024
+MAX_RESPONSE_BODY_BYTES = 10 * 1024 * 1024
+
+
 HTTPTransport = Callable[
     [str, str, dict[str, str], bytes | None, float],
     dict[str, Any],
@@ -33,7 +37,9 @@ def _urllib_transport(
     request = Request(url, data=body, headers=headers, method=method)
     try:
         with urlopen(request, timeout=timeout) as response:
-            raw = response.read()
+            raw = response.read(MAX_RESPONSE_BODY_BYTES + 1)
+            if len(raw) > MAX_RESPONSE_BODY_BYTES:
+                raise GoogleAPIRequestError("GOOGLE_API_RESPONSE_TOO_LARGE")
             text = raw.decode("utf-8") if raw else ""
             try:
                 payload: Any = json.loads(text) if text else None
@@ -45,7 +51,9 @@ def _urllib_transport(
                 "body": payload,
             }
     except HTTPError as exc:
-        raw = exc.read()
+        raw = exc.read(MAX_RESPONSE_BODY_BYTES + 1)
+        if len(raw) > MAX_RESPONSE_BODY_BYTES:
+            raise GoogleAPIRequestError("GOOGLE_API_RESPONSE_TOO_LARGE") from None
         text = raw.decode("utf-8", errors="replace") if raw else ""
         try:
             payload = json.loads(text) if text else None
@@ -158,7 +166,12 @@ class GoogleRESTAPIService:
         payload = None
         if body is not None:
             request_headers["Content-Type"] = "application/json"
-            payload = json.dumps(body, separators=(",", ":")).encode("utf-8")
+            try:
+                payload = json.dumps(body, separators=(",", ":")).encode("utf-8")
+            except (TypeError, ValueError):
+                raise ValueError("GOOGLE_API_REQUEST_BODY_MUST_BE_JSON_SERIALIZABLE") from None
+            if len(payload) > MAX_REQUEST_BODY_BYTES:
+                raise ValueError("GOOGLE_API_REQUEST_BODY_TOO_LARGE")
 
         try:
             result = self._transport(
