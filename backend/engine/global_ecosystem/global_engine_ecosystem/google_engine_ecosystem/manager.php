@@ -11,6 +11,8 @@ final class GoogleEngineEcosystemManager
         'OFFICIAL_TECHNICAL_EVIDENCE_FOUND',
         'REPOSITORY_CONTRACT_ONLY',
         'LIVE_INTEGRATION_VERIFIED',
+        'NO_PUBLIC_API_DOCUMENTED',
+        'PRODUCT_RETIRED_OR_MERGED',
     ];
 
     public static function validateProductIndex(array $data): array
@@ -211,6 +213,8 @@ final class GoogleEngineEcosystemManager
             + $mappingStatusCounts['LIVE_INTEGRATION_VERIFIED'];
         $pendingCount = $mappingStatusCounts['NOT_YET_VERIFIED'];
         $repositoryContractOnlyCount = $mappingStatusCounts['REPOSITORY_CONTRACT_ONLY'];
+        $noPublicApiDocumentedCount = $mappingStatusCounts['NO_PUBLIC_API_DOCUMENTED'];
+        $productRetiredOrMergedCount = $mappingStatusCounts['PRODUCT_RETIRED_OR_MERGED'];
         $liveCount = count(array_filter(
             $products,
             static fn(array $row): bool => ($row['live_connection_verified'] ?? false) === true
@@ -233,8 +237,12 @@ final class GoogleEngineEcosystemManager
             'technical_mapping_verified_count' => $verifiedCount,
             'technical_mapping_pending_count' => $pendingCount,
             'repository_contract_only_count' => $repositoryContractOnlyCount,
+            'no_public_api_documented_count' => $noPublicApiDocumentedCount,
+            'product_retired_or_merged_count' => $productRetiredOrMergedCount,
+            'no_public_api_or_retired_count' => $noPublicApiDocumentedCount + $productRetiredOrMergedCount,
             'technical_mapping_counts_reconcile' => (
                 $verifiedCount + $pendingCount + $repositoryContractOnlyCount
+                + $noPublicApiDocumentedCount + $productRetiredOrMergedCount
                 === ($index['layer_package_count'] ?? count($products))
             ),
             'live_connection_verified_count' => $liveCount,
