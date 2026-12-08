@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/maps/documentation/elevation/requests-elevation",
       "source_owner": "Google",
       "evidence": "Specifies requests for point locations and sampled paths and documents elevation, coordinates, resolution and response status."
+    },
+    {
+      "name": "Elevation API overview",
+      "url": "https://developers.google.com/maps/documentation/elevation/overview",
+      "source_owner": "Google",
+      "evidence": "Describes the Elevation API's point and path elevation use cases, coordinate inputs, elevation/resolution outputs, request workflow and supported client libraries; complements the detailed request/response reference."
     }
   ],
   "inventory_count": null,
