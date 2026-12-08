@@ -118,6 +118,26 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Meet conferenceRecords REST resource",
+          "url": "https://developers.google.com/workspace/meet/api/reference/rest/v2/conferenceRecords",
+          "evidence": "Documents conference record retrieval and listing, participant/session resources, recordings, smart notes, transcripts and transcript entries.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Meet spaces REST resource",
+          "url": "https://developers.google.com/workspace/meet/api/reference/rest/v2/spaces",
+          "evidence": "Documents creating, retrieving, updating meeting spaces and ending active conferences.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -796,6 +816,26 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Earth Engine projects assets REST resource",
+          "url": "https://developers.google.com/earth-engine/reference/rest/v1/projects.assets",
+          "evidence": "Documents project asset operations including asset creation/copying and resource access.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Earth Engine projects maps REST resource",
+          "url": "https://developers.google.com/earth-engine/reference/rest/v1/projects.maps",
+          "evidence": "Documents map creation and map tile retrieval for visualizing computation results.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -921,6 +961,46 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Tag Manager workspaces REST resource",
+          "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces",
+          "evidence": "Documents workspace create/get/list/update, status, sync, conflict resolution, quick preview and container-version creation.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Tag Manager workspace tags REST resource",
+          "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags",
+          "evidence": "Documents creating, listing, getting, updating, deleting and reverting tags in a workspace.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Tag Manager workspace triggers REST resource",
+          "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers",
+          "evidence": "Documents creating, listing, getting, updating, deleting and reverting triggers in a workspace.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Tag Manager workspace variables REST resource",
+          "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables",
+          "evidence": "Documents creating, listing, getting, updating, deleting and reverting variables in a workspace.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1001,6 +1081,36 @@
           "url": "https://developers.google.com/android-publisher/api-ref/rest",
           "source_owner": "Google",
           "evidence": "Official Google Play Developer API v3 REST reference documents applications, edits, APKs, bundles, subscriptions, purchases, orders, reviews and developer users.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Play Android Publisher edits.tracks REST resource",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/edits.tracks",
+          "evidence": "Documents track create/get/list/patch/update operations within an app edit.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Play Android Publisher reviews REST resource",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/reviews",
+          "evidence": "Documents retrieving/listing app reviews and replying to or updating replies.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Play Android Publisher subscriptionsv2 REST resource",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2",
+          "evidence": "Documents subscription purchase retrieval and supported subscription lifecycle actions.",
+          "source_owner": "Google",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
