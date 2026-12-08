@@ -2921,6 +2921,12 @@
           "url": "https://developer.chrome.com/docs/webstore/api/reference/rest",
           "source_owner": "Google",
           "evidence": "Documents Chrome Web Store v2 media and publisher item resources for extension metadata and release management. The API cannot create a first item; initial upload occurs in the Developer Dashboard. Chrome Management API is a separate administrator API for managed browsers."
+        },
+        {
+          "name": "Chrome Management API REST reference",
+          "url": "https://developers.google.com/chrome/management/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Separate enterprise administrator API for managed Chrome Browser and ChromeOS devices, profiles, telemetry, certificates and reports."
         }
       ],
       "live_integration_verified": false,
@@ -3050,6 +3056,30 @@
           "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
           "source_owner": "Google",
           "evidence": "Maps extension scope is limited to documented Places API New, Routes API v2, Maps Static API, Street View Static/Publish APIs and Navigation Connect. It does not claim coverage of every Maps Platform SDK or service."
+        },
+        {
+          "name": "Routes API v2 REST reference",
+          "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents route computation and route matrices."
+        },
+        {
+          "name": "Maps Static API reference",
+          "url": "https://developers.google.com/maps/documentation/maps-static/reference",
+          "source_owner": "Google",
+          "evidence": "Documents static map image requests and map metadata."
+        },
+        {
+          "name": "Street View Publish API reference",
+          "url": "https://developers.google.com/streetview/publish/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents 360-degree photo and photo-sequence publishing operations."
+        },
+        {
+          "name": "Navigation Connect API REST reference",
+          "url": "https://developers.google.com/maps/documentation/navigation/connect/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents creation and retrieval of server-tracked trips, trip authorization tokens, trip state and execution data; Navigation Connect is a limited-availability preview API requiring OAuth/service-account authorization and app verification."
         }
       ],
       "live_integration_verified": false,
