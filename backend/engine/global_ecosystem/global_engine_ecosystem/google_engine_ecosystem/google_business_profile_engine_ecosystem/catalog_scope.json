@@ -21,7 +21,31 @@
       "name": "Business Profile Performance API REST reference",
       "url": "https://developers.google.com/my-business/reference/performance/rest",
       "source_owner": "Google",
-      "evidence": "Documents profile performance and search keyword impression metrics; quota/access approval may be required."
+      "evidence": "Documents Business Profile performance and search keyword impression metrics; API access and quota approval may be required."
+    },
+    {
+      "name": "Business Profile locations REST resource",
+      "url": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations",
+      "source_owner": "Google",
+      "evidence": "Documents location listing, retrieval, creation, updates, place-ID association, insights reporting, and verification entry points."
+    },
+    {
+      "name": "Business Profile local posts REST resource",
+      "url": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations.localPosts",
+      "source_owner": "Google",
+      "evidence": "Documents create, delete, get, list, patch and insights methods for local posts."
+    },
+    {
+      "name": "Business Profile reviews REST resource",
+      "url": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations.reviews",
+      "source_owner": "Google",
+      "evidence": "Documents listing and retrieval of reviews and updating or deleting review replies."
+    },
+    {
+      "name": "Business Profile verifications REST resource",
+      "url": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations.verifications",
+      "source_owner": "Google",
+      "evidence": "Documents listing verifications and completing pending verification attempts."
     }
   ],
   "inventory_count": null,
