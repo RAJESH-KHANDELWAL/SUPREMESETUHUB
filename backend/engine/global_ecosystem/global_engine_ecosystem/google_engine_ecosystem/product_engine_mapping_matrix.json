@@ -4073,6 +4073,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Realtime Database retrieve data guide",
+          "url": "https://firebase.google.com/docs/database/rest/retrieve-data",
+          "source_owner": "Google",
+          "evidence": "Documents REST read requests against database locations, including JSON responses and authentication/query options.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4098,6 +4108,16 @@
           "source_owner": "Google",
           "evidence": "Official Firebase Hosting REST API documents site and custom-domain resources and programmatic site management and deployments.",
           "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase Hosting sites REST resource",
+          "url": "https://firebase.google.com/docs/reference/hosting/rest/v1beta1/sites",
+          "source_owner": "Google",
+          "evidence": "Documents the Hosting sites resource and its REST methods for programmatic site management.",
+          "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
@@ -4287,6 +4307,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "firebase.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Firebase Cloud Messaging projects.messages.send method",
+          "url": "https://firebase.google.com/docs/reference/fcm/rest/v1/projects.messages/send",
+          "source_owner": "Google",
+          "evidence": "Documents the HTTP v1 send method for delivering messages to an FCM target.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "firebase.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4364,6 +4394,16 @@
           "url": "https://cloud.google.com/secret-manager/docs/reference/rest",
           "source_owner": "Google",
           "evidence": "Official Secret Manager API v1 REST reference documents secrets, secret versions, access, lifecycle and IAM policy methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Secret Manager projects.secrets REST resource",
+          "url": "https://cloud.google.com/secret-manager/docs/reference/rest/v1/projects.secrets",
+          "source_owner": "Google",
+          "evidence": "Documents the v1 projects.secrets resource and methods for creating, listing, getting, patching and deleting secrets.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
