@@ -21,7 +21,7 @@ class NamespaceCatalogTest(unittest.TestCase):
         note = data.get("execution_boundary", {}).get("implementation_note", "").lower()
         self.assertIn("audit-event surface", note)
         self.assertIn("does not claim", note)
-        self.assertNotIn("general google voice api", note)
+        self.assertIn("does not claim a general google voice api", note)
 
 
 if __name__ == "__main__":
