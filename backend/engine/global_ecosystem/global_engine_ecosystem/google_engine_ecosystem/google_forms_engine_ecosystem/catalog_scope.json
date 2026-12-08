@@ -12,10 +12,16 @@
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google Forms API v1 REST reference",
+      "name": "Google Forms official REST API reference",
       "url": "https://developers.google.com/workspace/forms/api/reference/rest",
       "source_owner": "Google",
-      "evidence": "Documents forms, responses and watches resources, including create, get, batchUpdate, response listing and watch lifecycle operations."
+      "evidence": "Official Google Forms API v1 REST reference documents forms, responses and watches resources, including create, get, batchUpdate, response listing and watch lifecycle operations."
+    },
+    {
+      "name": "Google Forms setPublishSettings method",
+      "url": "https://developers.google.com/workspace/forms/api/reference/rest/v1/forms/setPublishSettings",
+      "source_owner": "Google",
+      "evidence": "Documents the forms.setPublishSettings REST method for publishing and unpublishing supported forms and setting response acceptance state."
     }
   ],
   "inventory_count": null,
