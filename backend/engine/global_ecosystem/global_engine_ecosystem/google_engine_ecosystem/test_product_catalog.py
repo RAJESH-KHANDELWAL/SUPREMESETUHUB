@@ -222,6 +222,13 @@ class ProductCatalogTests(unittest.TestCase):
             "LIMITED_ADAPTER_OFFLINE_TESTED_NOT_LIVE_VERIFIED",
             "ADAPTER_CONTRACT_ONLY_HANDLER_NOT_CONFIGURED",
         }
+        google_controlled_hosts = {
+            "developers.google.com", "docs.cloud.google.com", "cloud.google.com",
+            "firebase.google.com", "ai.google.dev", "aistudio.google.com",
+            "support.google.com", "developer.android.com", "developer.chrome.com",
+            "developers.home.google.com", "source.android.com",
+        }
+        google_ecosystem_project_hosts = {"api.flutter.dev", "www.tensorflow.org"}
         official_rows = [
             row for row in matrix["packages"]
             if row["mapping_status"] == "OFFICIAL_TECHNICAL_EVIDENCE_FOUND"
@@ -252,10 +259,14 @@ class ProductCatalogTests(unittest.TestCase):
                     self.assertIn(source.get("evidence_type"), allowed_types)
                     self.assertIn(source.get("evidence_role"), allowed_roles)
                     self.assertEqual(source.get("source_domain"), parsed.hostname)
-                    self.assertIn(
-                        source.get("source_domain_class"),
-                        {"GOOGLE_CONTROLLED_DOMAIN", "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"},
+                    expected_domain_class = (
+                        "GOOGLE_CONTROLLED_DOMAIN"
+                        if parsed.hostname in google_controlled_hosts
+                        else "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
+                        if parsed.hostname in google_ecosystem_project_hosts
+                        else None
                     )
+                    self.assertEqual(source.get("source_domain_class"), expected_domain_class)
                     self.assertTrue(source["evidence"].strip())
 
 
