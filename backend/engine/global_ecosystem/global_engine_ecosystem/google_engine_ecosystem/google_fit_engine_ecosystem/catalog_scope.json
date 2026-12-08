@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/fit/rest",
       "source_owner": "Google",
       "evidence": "Google Fit APIs are deprecated in 2026, new developers have been unable to sign up since May 1, 2024, and support ends at the end of 2026. Existing integrations only; migrate cloud integrations to Google Health API or mobile step tracking to Health Connect."
+    },
+    {
+      "name": "Google Fit migration guide",
+      "url": "https://developer.android.com/health-and-fitness/health-connect/migration/fit",
+      "source_owner": "Google",
+      "evidence": "Documents the end-of-2026 Google Fit API support window and migration paths to Health Connect for mobile-centric use cases or Google Health API for cloud integrations. This is lifecycle/migration evidence, not a new Fit API."
     }
   ],
   "inventory_count": null,
