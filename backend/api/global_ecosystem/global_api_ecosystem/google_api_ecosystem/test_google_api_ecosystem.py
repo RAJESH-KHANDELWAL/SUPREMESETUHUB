@@ -794,16 +794,21 @@ def test_google_analytics_admin_lists_accounts_and_properties():
         return {"status_code": 200, "headers": {}, "body": {"accounts": [], "properties": []}}
 
     service = GoogleAnalyticsAPIService(transport=fake_transport)
-    service.list_accounts(access_token="analytics-token", page_size=200)
+    service.list_accounts(
+        access_token="analytics-token", page_size=200, show_deleted=True
+    )
     service.list_properties(
         "123456",
         access_token="analytics-token",
         page_size=50,
         page_token="next-page",
+        show_deleted=True,
     )
 
     assert captured[0][0] == "GET"
-    assert captured[0][1] == "https://analyticsadmin.googleapis.com/v1beta/accounts?pageSize=200"
+    assert captured[0][1] == (
+        "https://analyticsadmin.googleapis.com/v1beta/accounts?pageSize=200&showDeleted=true"
+    )
     assert captured[0][2]["Authorization"] == "Bearer analytics-token"
     parsed = urlsplit(captured[1][1])
     assert parsed.netloc == "analyticsadmin.googleapis.com"
@@ -812,6 +817,7 @@ def test_google_analytics_admin_lists_accounts_and_properties():
         "filter": ["parent:accounts/123456"],
         "pageSize": ["50"],
         "pageToken": ["next-page"],
+        "showDeleted": ["true"],
     }
 
 
@@ -835,6 +841,8 @@ def test_google_analytics_rejects_invalid_property_account_and_pagination_inputs
         service.list_accounts(access_token="token", page_size=201)
     with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_PAGE_TOKEN_INVALID"):
         service.list_accounts(access_token="token", page_token=" ")
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_SHOW_DELETED_MUST_BE_BOOLEAN"):
+        service.list_accounts(access_token="token", show_deleted="true")
 
 
 def test_google_analytics_api_surface_and_live_status_are_not_overclaimed():
