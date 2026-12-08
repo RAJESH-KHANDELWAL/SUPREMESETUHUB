@@ -1095,7 +1095,7 @@
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "aistudio.google.com",
-          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2078,7 +2078,7 @@
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "support.google.com",
-          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2106,7 +2106,7 @@
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "support.google.com",
-          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2447,7 +2447,7 @@
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "support.google.com",
-          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         },
         {
           "name": "Google Workspace Migrate source and target connection requirements",
@@ -2457,7 +2457,7 @@
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "support.google.com",
-          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
