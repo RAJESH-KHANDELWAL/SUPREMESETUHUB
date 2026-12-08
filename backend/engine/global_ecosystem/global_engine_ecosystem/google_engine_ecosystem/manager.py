@@ -78,6 +78,8 @@ class GoogleEngineEcosystemManager:
                 "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
                 "REPOSITORY_CONTRACT_ONLY",
                 "LIVE_INTEGRATION_VERIFIED",
+                "NO_PUBLIC_API_DOCUMENTED",
+                "PRODUCT_RETIRED_OR_MERGED",
             )
         }
         verified_count = (
@@ -86,6 +88,8 @@ class GoogleEngineEcosystemManager:
         )
         pending_count = mapping_status_counts["NOT_YET_VERIFIED"]
         repository_contract_only_count = mapping_status_counts["REPOSITORY_CONTRACT_ONLY"]
+        no_public_api_documented_count = mapping_status_counts["NO_PUBLIC_API_DOCUMENTED"]
+        product_retired_or_merged_count = mapping_status_counts["PRODUCT_RETIRED_OR_MERGED"]
         live_count = sum(row["live_connection_verified"] for row in products)
         return {
             "provider": self.PROVIDER,
@@ -104,8 +108,12 @@ class GoogleEngineEcosystemManager:
             "technical_mapping_verified_count": verified_count,
             "technical_mapping_pending_count": pending_count,
             "repository_contract_only_count": repository_contract_only_count,
+            "no_public_api_documented_count": no_public_api_documented_count,
+            "product_retired_or_merged_count": product_retired_or_merged_count,
+            "no_public_api_or_retired_count": no_public_api_documented_count + product_retired_or_merged_count,
             "technical_mapping_counts_reconcile": (
                 verified_count + pending_count + repository_contract_only_count
+                + no_public_api_documented_count + product_retired_or_merged_count
                 == index["layer_package_count"]
             ),
             "live_connection_verified_count": live_count,
