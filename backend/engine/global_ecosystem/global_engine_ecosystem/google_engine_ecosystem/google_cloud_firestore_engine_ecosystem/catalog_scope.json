@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/firestore/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents databases, documents, transactions, queries, aggregation, import/export, indexes and operations."
+    },
+    {
+      "name": "Firestore documents REST resource",
+      "url": "https://docs.cloud.google.com/firestore/docs/reference/rest/v1/projects.databases.documents",
+      "source_owner": "Google",
+      "evidence": "Documents get/list/create/patch/delete, batchGet/batchWrite, transactions, runQuery, runAggregationQuery, listen and write operations."
     }
   ],
   "inventory_count": null,
