@@ -16,6 +16,18 @@
       "url": "https://developers.google.com/workspace/slides/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents presentations and pages resources, including create/get/batchUpdate, page get and thumbnail methods."
+    },
+    {
+      "name": "Google Slides presentations resource",
+      "url": "https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations",
+      "source_owner": "Google",
+      "evidence": "Documents create/get/batchUpdate operations for presentations."
+    },
+    {
+      "name": "Google Slides presentation pages resource",
+      "url": "https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations.pages",
+      "source_owner": "Google",
+      "evidence": "Documents page retrieval and thumbnail generation methods."
     }
   ],
   "inventory_count": null,
