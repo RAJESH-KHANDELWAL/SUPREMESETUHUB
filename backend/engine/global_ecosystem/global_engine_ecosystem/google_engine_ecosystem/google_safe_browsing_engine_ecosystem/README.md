@@ -1,10 +1,11 @@
-# Google Safe Browsing — ENGINE namespace
+# Google Safe Browsing / Web Risk — ENGINE ecosystem
 
-- Canonical product ID: `google_safe_browsing`
-- CORE package: `google_safe_browsing_core_ecosystem`
-- API package: `google_safe_browsing_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://docs.cloud.google.com/web-risk/docs/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+For commercial or revenue-generating use, Google directs developers to Web Risk rather than the Safe Browsing API. Web Risk REST docs cover URI/hash lookup, threat-list diffs, URI submission and long-running operations. Safe Browsing API itself remains non-commercial only unless a separate agreement applies.
+
+**Important usage boundary:** Google Safe Browsing is non-commercial only unless a separate agreement applies. For commercial/revenue-generating URL protection, use Web Risk. This mapping records the commercial Web Risk path and the distinction; it does not authorize either service.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, billing configuration, live API connection, or production execution is verified.
