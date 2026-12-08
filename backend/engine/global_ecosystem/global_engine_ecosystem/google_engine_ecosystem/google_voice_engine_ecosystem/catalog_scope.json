@@ -9,15 +9,20 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Workspace Admin SDK Reports API — Voice activity events",
+      "url": "https://developers.google.com/workspace/admin/reports/reference/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "The Reports API activities.list supports the `voice` applicationName for Google Voice log events. This is administrative audit/event retrieval only; it is not a public API for placing calls, managing Voice numbers or reading call content."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. This package scope is limited to administrative audit or the supported LTI workflow; no general Voice API, standalone Assignments REST API, ENGINE adapter or live connection is claimed."
+  }
 }
