@@ -15,12 +15,22 @@
       "name": "YouTube Music official Help Center",
       "url": "https://support.google.com/youtubemusic/?hl=en",
       "source_owner": "Google",
-      "evidence": "YouTube Music is a consumer streaming service. YouTube Data API does not expose the YouTube Music catalogue, playback, subscriptions or personal music-library controls as a dedicated public API."
+      "evidence": "Describes the consumer YouTube Music service and its library/membership features. Google's public YouTube API catalogue documents YouTube Data, Analytics and Reporting APIs, not a dedicated YouTube Music catalogue, playback or personal-library API.",
+      "evidence_type": "HELP_CENTER_PRODUCT_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
+    },
+    {
+      "name": "YouTube APIs and services catalogue (no dedicated YouTube Music API listed)",
+      "url": "https://developers.google.com/youtube/apis",
+      "source_owner": "Google",
+      "evidence": "Lists Google's public YouTube APIs, including Data, Analytics and Reporting APIs. It does not list a dedicated YouTube Music catalogue, playback, subscription or personal-library API.",
+      "evidence_type": "RELATED_API_SCOPE",
+      "evidence_role": "RELATED_API_NOT_EQUIVALENT"
     }
   ],
   "inventory_count": null,
   "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
-  "mapping_status_reason": "YouTube Music is a consumer streaming service. YouTube Data API does not expose the YouTube Music catalogue, playback, subscriptions or personal music-library controls as a dedicated public API.",
+  "mapping_status_reason": "Google's public YouTube API catalogue does not document a dedicated YouTube Music API for catalogue, playback, subscriptions or personal-library controls.",
   "execution_boundary": {
     "adapter_status": "NOT_APPLICABLE",
     "live_connection_verified": false,
