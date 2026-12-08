@@ -9,13 +9,20 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Data Studio API REST reference",
+      "url": "https://developers.google.com/data-studio/integrate/api/reference",
+      "source_owner": "Google",
+      "evidence": "The Data Studio API supports searching assets, reading/updating permissions, adding/revoking members and soft/hard deletion. It is available only to users in Google Workspace or Cloud Identity organizations and requires administrator authorization. API does not expose deep report internals."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+    "implementation_note": "Official API/SDK documentation is mapped only. Workspace admin authorization, app SDK configuration, platform support and user permissions remain prerequisites; no ENGINE adapter or live connection is claimed."
   }
 }
