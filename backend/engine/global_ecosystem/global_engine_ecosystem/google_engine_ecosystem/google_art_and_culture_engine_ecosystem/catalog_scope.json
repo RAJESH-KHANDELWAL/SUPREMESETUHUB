@@ -15,7 +15,9 @@
       "name": "Google Arts & Culture Platform partner FAQ",
       "url": "https://support.google.com/culturalinstitute/partners/answer/6002688?hl=en",
       "source_owner": "Google",
-      "evidence": "The publishing platform is available to eligible non-profit cultural institutions by invitation. No public developer REST API or general programmatic publishing interface was found."
+      "evidence": "The publishing platform is invitation-only for eligible cultural institutions. The page describes partner publishing access, not a public developer REST API.",
+      "evidence_type": "PARTNER_ACCESS_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
