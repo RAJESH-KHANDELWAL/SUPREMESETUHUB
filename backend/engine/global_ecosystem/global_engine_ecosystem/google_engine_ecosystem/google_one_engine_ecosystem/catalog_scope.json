@@ -15,7 +15,9 @@
       "name": "Google One official product documentation",
       "url": "https://one.google.com/about",
       "source_owner": "Google",
-      "evidence": "Official product documentation describes consumer storage, backup and membership features; no public developer API for managing Google One subscriptions or member benefits was found in Google's developer documentation."
+      "evidence": "Describes Google One consumer membership, storage and benefits. This is product documentation, not a developer API reference; no public API for subscription or benefit administration was identified in the official developer-documentation review.",
+      "evidence_type": "PRODUCT_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
