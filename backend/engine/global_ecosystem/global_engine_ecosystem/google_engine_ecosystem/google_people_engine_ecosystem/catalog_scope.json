@@ -15,6 +15,12 @@
       "url": "https://developers.google.com/people/api/rest",
       "source_owner": "Google",
       "evidence": "Documents profile, people connections, contacts, contact groups and directory people resources. Data access is constrained by user consent, OAuth scopes and Workspace directory permissions."
+    },
+    {
+      "name": "People API people.connections.list method",
+      "url": "https://developers.google.com/people/api/rest/v1/people.connections/list",
+      "source_owner": "Google",
+      "evidence": "Documents listing the authenticated user's contacts, pagination, incremental sync tokens, field masks and required contacts OAuth scopes."
     }
   ],
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
