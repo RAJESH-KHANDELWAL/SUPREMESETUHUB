@@ -1,5 +1,9 @@
-# Wear OS by Google — ENGINE ecosystem
+# Wear OS SDK — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developer.android.com/wear
 
-This is the repository's engine view of **Wear OS by Google**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Official Android developer documentation covers Wear OS app APIs and platform SDKs, including Watch Face Format (required for watch faces as of January 2026) and Watch Face Push. This is an on-device SDK surface, not a unified Google REST API.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
