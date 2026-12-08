@@ -39,8 +39,8 @@
   "inventory_count": null,
   "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
   "execution_boundary": {
-    "adapter_status": "NOT_VERIFIED_IN_ENGINE_LAYER",
+    "adapter_status": "INJECTED_SEND_OPERATION_ADAPTER_IMPLEMENTED",
     "live_connection_verified": false,
-    "implementation_note": "Official Gmail API documentation supports this technical capability map. This catalog entry does not claim that an ENGINE-side Gmail client, OAuth authorization, or live mailbox connection has been implemented or tested. Authentication and API-client ownership remain outside this ENGINE layer."
+    "implementation_note": "The ENGINE layer implements an injected Gmail send-operation adapter: it validates a narrow send_email payload and delegates to a host-supplied api_service.send_email callable. It does not create OAuth credentials, acquire or refresh tokens, configure a Google API client, or verify a live mailbox connection. The adapter supports sending only; the broader REST resources documented above are capability evidence, not implemented ENGINE operations."
   }
 }
