@@ -9,13 +9,20 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Looker API 4.0 reference",
+      "url": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest",
+      "source_owner": "Google",
+      "evidence": "Documents Looker's JSON REST API for query execution, content, users, schedules, alerts and administration. Requires an instance-specific API host and configured API credentials/service account; API 3.1 is removed."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+    "implementation_note": "Official API evidence is mapped only. API key or instance-specific authentication, billing, authorization and product eligibility remain prerequisites; no ENGINE adapter or live connection is claimed."
   }
 }
