@@ -97,6 +97,8 @@ class GoogleRESTAPIService:
         }
 
     def build_url(self, path: str, query: dict[str, Any] | None = None) -> str:
+        if query is not None and not isinstance(query, dict):
+            raise ValueError("GOOGLE_API_QUERY_PARAMETERS_MUST_BE_AN_OBJECT")
         if not isinstance(self.API_ROOT, str) or not self.API_ROOT.startswith("https://"):
             raise ValueError("HTTPS_API_ROOT_REQUIRED")
         if not isinstance(path, str) or not path.strip():
@@ -147,6 +149,9 @@ class GoogleRESTAPIService:
             or any(ch in access_token for ch in ("\r", "\n"))
         ):
             raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN_REQUIRED")
+
+        if headers is not None and not isinstance(headers, dict):
+            raise ValueError("GOOGLE_API_HEADERS_MUST_BE_AN_OBJECT")
 
         request_headers = {
             "Authorization": f"Bearer {access_token}",
