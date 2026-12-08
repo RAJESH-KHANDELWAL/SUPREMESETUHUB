@@ -16,6 +16,18 @@
       "url": "https://developers.google.com/earth-engine/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents project configuration, algorithms, assets, tables, images, thumbnails, value computations, exports and long-running operations. API version availability and Earth Engine access eligibility apply."
+    },
+    {
+      "name": "Earth Engine projects assets REST resource",
+      "url": "https://developers.google.com/earth-engine/reference/rest/v1/projects.assets",
+      "source_owner": "Google",
+      "evidence": "Documents project asset operations including asset creation/copying and resource access."
+    },
+    {
+      "name": "Earth Engine projects maps REST resource",
+      "url": "https://developers.google.com/earth-engine/reference/rest/v1/projects.maps",
+      "source_owner": "Google",
+      "evidence": "Documents map creation and map tile retrieval for visualizing computation results."
     }
   ],
   "inventory_count": null,
