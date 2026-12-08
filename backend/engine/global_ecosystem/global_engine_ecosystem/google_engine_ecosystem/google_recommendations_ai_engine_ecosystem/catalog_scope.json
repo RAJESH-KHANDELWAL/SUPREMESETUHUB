@@ -16,6 +16,18 @@
       "url": "https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/reference/rest",
       "source_owner": "Google",
       "evidence": "Recommendations AI migrated to the Retail API, now presented as AI Commerce Search (Retail Search, Browse and Recommendations). The legacy recommendationengine.googleapis.com API is no longer updated; use retail.googleapis.com."
+    },
+    {
+      "name": "AI Commerce Search servingConfigs REST resource",
+      "url": "https://docs.cloud.google.com/retail/docs/reference/rest/v2/projects.locations.catalogs.servingConfigs",
+      "source_owner": "Google",
+      "evidence": "Documents serving configurations, search and recommendation prediction methods, model selection and personalization settings."
+    },
+    {
+      "name": "AI Commerce Search userEvents REST resource",
+      "url": "https://docs.cloud.google.com/retail/docs/reference/rest/v2/projects.locations.catalogs.userEvents",
+      "source_owner": "Google",
+      "evidence": "Documents user-event collection, import, purge, rejoin and write methods used by retail search and recommendation systems."
     }
   ],
   "inventory_count": null,
