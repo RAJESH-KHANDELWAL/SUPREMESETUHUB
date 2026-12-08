@@ -12,16 +12,16 @@
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google Analytics Admin API REST reference",
+      "name": "Google Analytics official REST API reference",
       "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest",
       "source_owner": "Google",
-      "evidence": "Documents accounts, properties, data streams, key events, custom dimensions/metrics, links and related administration resources."
+      "evidence": "Official Google Analytics Admin API REST reference documents account, property, data stream, key event, custom dimension/metric, link and access-report resources. Alpha/beta availability is version-dependent."
     },
     {
       "name": "Google Analytics Data API REST reference",
       "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/rest",
       "source_owner": "Google",
-      "evidence": "Documents runReport, batchRunReports, runPivotReport, batchRunPivotReports, runRealtimeReport and reporting metadata methods."
+      "evidence": "Documents runReport, batchRunReports, runPivotReport, batchRunPivotReports, runRealtimeReport and metadata methods for Analytics reporting data."
     }
   ],
   "inventory_count": null,
