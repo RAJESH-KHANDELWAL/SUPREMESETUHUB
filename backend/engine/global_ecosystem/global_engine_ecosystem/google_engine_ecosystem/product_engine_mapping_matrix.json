@@ -459,6 +459,12 @@
           "url": "https://docs.cloud.google.com/resource-manager/reference/rest",
           "source_owner": "Google",
           "evidence": "This is a bounded Google Cloud control-plane scope using Resource Manager for organization/folder/project hierarchy and Service Usage for service enablement and quota visibility. It does not represent all Google Cloud product APIs."
+        },
+        {
+          "name": "Google Cloud Service Usage API REST reference",
+          "url": "https://docs.cloud.google.com/service-usage/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents enabling and disabling services, listing available or enabled services, and reading service quota metrics; this supports the bounded Service Usage portion of the package scope."
         }
       ],
       "live_integration_verified": false,
@@ -503,6 +509,12 @@
           "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
           "source_owner": "Google",
           "evidence": "This mapping is intentionally limited to Places API (New) search, autocomplete, place details and photos, paired with Routes API v2 route and route-matrix methods. It does not represent the full Google Maps Platform API catalogue; API key/OAuth, billing, field masks, regional terms and usage policies apply."
+        },
+        {
+          "name": "Google Maps Platform Routes API v2 REST reference",
+          "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents the computeRoutes and computeRouteMatrix REST methods used for route and route-matrix calculations."
         }
       ],
       "live_integration_verified": false,
