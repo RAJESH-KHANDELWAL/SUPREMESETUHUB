@@ -9,15 +9,20 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Health API REST reference",
+      "url": "https://developers.google.com/health/reference/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Google Health API v4 is the supported successor to the legacy Fitbit Web API, which was turned off on November 2, 2026. It provides user profile/settings, health data points, paired devices and subscriber notifications; supported data types and scopes vary by release."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. Required marketplace licensing privileges or user consent/OAuth scopes and supported data types remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }
