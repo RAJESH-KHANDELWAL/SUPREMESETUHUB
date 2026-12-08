@@ -1446,6 +1446,12 @@
           "url": "https://docs.cloud.google.com/web-risk/docs/reference/rest",
           "source_owner": "Google",
           "evidence": "For commercial or revenue-generating use, Google directs developers to Web Risk rather than the Safe Browsing API. Web Risk REST docs cover URI/hash lookup, threat-list diffs, URI submission and long-running operations. Safe Browsing API itself remains non-commercial only unless a separate agreement applies."
+        },
+        {
+          "name": "Google Safe Browsing API appropriate usage",
+          "url": "https://developers.google.com/safe-browsing/reference/Appropriate.Usage",
+          "source_owner": "Google",
+          "evidence": "The Safe Browsing API is non-commercial only; commercial or revenue-generating uses should use Web Risk unless a separate agreement authorizes Safe Browsing."
         }
       ],
       "live_integration_verified": false,
