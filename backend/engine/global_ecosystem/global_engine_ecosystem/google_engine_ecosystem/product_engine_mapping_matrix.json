@@ -640,6 +640,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Keep notes REST resource reference",
+          "url": "https://developers.google.com/workspace/keep/api/reference/rest/v1/notes",
+          "source_owner": "Google",
+          "evidence": "The notes resource defines create, delete, get and list operations for enterprise Keep notes, and documents note fields including body, attachments and permissions.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1180,6 +1190,16 @@
           "evidence": "Documents a REST API for querying a configured Programmable Search Engine. The API is closed to new customers; existing customers must transition by January 1, 2027. This is not unrestricted Google Search access.",
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Custom Search JSON API cse.list method reference",
+          "url": "https://developers.google.com/custom-search/v1/reference/rest/v1/cse/list",
+          "source_owner": "Google",
+          "evidence": "The cse.list method performs a GET request to retrieve search metadata and results for a configured Programmable Search Engine using cx and q parameters. Existing-customer/availability restrictions remain applicable.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
@@ -2007,6 +2027,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Cloud Storage Buckets REST resource reference",
+          "url": "https://cloud.google.com/storage/docs/json_api/v1/buckets",
+          "source_owner": "Google",
+          "evidence": "The Buckets resource reference documents bucket representation and methods for managing bucket resources, including access controls and metadata.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2089,6 +2119,16 @@
           "evidence": "Official Compute Engine API v1 REST reference documents instances and methods for listing, attaching disks, configuring network interfaces and managing VM resources.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Compute Engine instances REST resource reference",
+          "url": "https://cloud.google.com/compute/docs/reference/rest/v1/instances",
+          "source_owner": "Google",
+          "evidence": "The instances resource reference documents methods for listing, retrieving, creating, updating, starting, stopping, attaching disks and managing VM instance configuration.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
