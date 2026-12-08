@@ -9,15 +9,20 @@
     "engine"
   ],
   "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Custom Search JSON API / Programmable Search Engine reference",
+      "url": "https://developers.google.com/custom-search/v1/overview",
       "source_owner": "Google",
-      "evidence": "Product appears in Google's official products directory; this listing alone does not prove the internal technical architecture of this domain."
+      "evidence": "Documents a REST API for querying a configured Programmable Search Engine. The API is closed to new customers; existing customers must transition by January 1, 2027. This is not unrestricted Google Search access."
     }
   ],
   "inventory_count": null,
-  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation."
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. Customer admin privileges, enrollment permissions, OAuth scopes and API eligibility remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }
