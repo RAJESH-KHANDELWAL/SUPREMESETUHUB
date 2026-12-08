@@ -15,6 +15,18 @@
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest",
       "source_owner": "Google",
       "evidence": "Google's current Cloud documentation presents Gemini Enterprise Agent Platform API REST resources for endpoints, models, deployments, prediction, embeddings and generation. Existing Vertex AI terminology and service compatibility must be checked per API/version; do not assume a simple product rename for every feature."
+    },
+    {
+      "name": "Gemini Enterprise Agent Platform endpoints resource",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest/v1/projects.locations.endpoints",
+      "source_owner": "Google",
+      "evidence": "Documents endpoint lifecycle, model deployment/undeployment, prediction, explanation, multimodal generation, streaming and token operations."
+    },
+    {
+      "name": "Gemini Enterprise Agent Platform models resource",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest/v1/projects.locations.models",
+      "source_owner": "Google",
+      "evidence": "Documents model resource operations; model availability and method coverage vary by model and location."
     }
   ],
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
