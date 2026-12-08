@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/adsense/management/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents accounts, ad clients, ad units, channels, alerts, payments, policy issues, reports and sites."
+    },
+    {
+      "name": "AdSense accounts.reports REST resource",
+      "url": "https://developers.google.com/adsense/management/reference/rest/v2/accounts.reports",
+      "source_owner": "Google",
+      "evidence": "Documents ad hoc report generation, CSV reports and retrieval of saved reports for AdSense accounts."
     }
   ],
   "inventory_count": null,
