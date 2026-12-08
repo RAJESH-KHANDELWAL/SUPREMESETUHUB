@@ -16,6 +16,36 @@
       "url": "https://developers.google.com/apps-script/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents processes, projects, deployments, versions and scripts resources for managing and executing Apps Script projects."
+    },
+    {
+      "name": "Apps Script projects REST resource",
+      "url": "https://developers.google.com/apps-script/api/reference/rest/v1/projects",
+      "source_owner": "Google",
+      "evidence": "Documents project create/get/content/metrics/updateContent methods."
+    },
+    {
+      "name": "Apps Script deployments REST resource",
+      "url": "https://developers.google.com/apps-script/api/reference/rest/v1/projects.deployments",
+      "source_owner": "Google",
+      "evidence": "Documents deployment create/get/list/update/delete methods."
+    },
+    {
+      "name": "Apps Script versions REST resource",
+      "url": "https://developers.google.com/apps-script/api/reference/rest/v1/projects.versions",
+      "source_owner": "Google",
+      "evidence": "Documents immutable version create/get/list methods."
+    },
+    {
+      "name": "Apps Script processes REST resource",
+      "url": "https://developers.google.com/apps-script/api/reference/rest/v1/processes",
+      "source_owner": "Google",
+      "evidence": "Documents execution process listing and status information."
+    },
+    {
+      "name": "Apps Script scripts REST resource",
+      "url": "https://developers.google.com/apps-script/api/reference/rest/v1/scripts",
+      "source_owner": "Google",
+      "evidence": "Documents the scripts.run method for remote function execution."
     }
   ],
   "inventory_count": null,
