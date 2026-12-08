@@ -16,6 +16,12 @@
       "url": "https://developer.android.com/google/play/integrity/standard",
       "source_owner": "Google",
       "evidence": "Documents server-side decodeIntegrityToken REST request and response-verdict flow. Service-account OAuth with the playintegrity scope and a linked Play Console app are prerequisites; token issuance is performed by the client SDK."
+    },
+    {
+      "name": "Play Integrity verdict reference",
+      "url": "https://developer.android.com/google/play/integrity/verdicts",
+      "source_owner": "Google",
+      "evidence": "Documents app, device, account, and request integrity verdict fields and their interpretation."
     }
   ],
   "inventory_count": null,
