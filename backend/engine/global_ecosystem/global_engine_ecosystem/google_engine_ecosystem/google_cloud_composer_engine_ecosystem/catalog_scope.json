@@ -16,6 +16,12 @@
       "url": "https://docs.cloud.google.com/composer/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents management of Managed Service for Apache Airflow environments, including create, get, list, update, delete, upgrade checks, Airflow command execution and long-running operations. This is environment control-plane API evidence, not unrestricted DAG execution."
+    },
+    {
+      "name": "Cloud Composer projects.locations.environments REST resource",
+      "url": "https://docs.cloud.google.com/composer/docs/reference/rest/v1/projects.locations.environments",
+      "source_owner": "Google",
+      "evidence": "Documents environment create/get/list/patch/delete, upgrade checks, Airflow command execution and environment lifecycle operations."
     }
   ],
   "inventory_count": null,
