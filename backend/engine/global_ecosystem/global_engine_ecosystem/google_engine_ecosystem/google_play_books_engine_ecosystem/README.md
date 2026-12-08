@@ -1,10 +1,9 @@
-# Google Play Books — ENGINE namespace
+# Google Play Books (Books API scope) — ENGINE ecosystem
 
-- Canonical product ID: `google_play_books`
-- CORE package: `google_play_books_core_ecosystem`
-- API package: `google_play_books_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/books/docs/v1/reference
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+The public Google Books API provides volume search/retrieval and bookshelf resources, including authorized My Library methods. This does not expose the consumer Play Books storefront or purchase-management APIs.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
