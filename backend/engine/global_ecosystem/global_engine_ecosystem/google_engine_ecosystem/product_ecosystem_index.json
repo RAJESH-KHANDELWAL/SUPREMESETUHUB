@@ -2162,7 +2162,7 @@
       "live_connection_verified": false
     }
   ],
-  "snapshot_date": "2026-12-07",
+  "snapshot_date": "2026-12-08",
   "canonical_core_product_count": 129,
   "supplemental_engine_namespace_count": 18,
   "inventory_semantics": "129 canonical products aligned to the CORE product index, plus retained supplemental ENGINE namespaces. Repository taxonomy only; not Google's official product taxonomy."
