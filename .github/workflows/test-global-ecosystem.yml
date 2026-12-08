@@ -213,6 +213,10 @@ jobs:
           python -m pytest backend/test/test_google_core_ecosystem.py -q
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py -q
           python -m pytest backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/test_google_api_ecosystem.py -q
+          python -m pytest --import-mode=importlib -q \
+            backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_drive_api_ecosystem/test_manager.py \
+            backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_gmail_api_ecosystem/test_manager.py \
+            backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_calendar_api_ecosystem/test_manager.py
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py -q
 
       - name: Run Culture Service Work Business Layer Tests
