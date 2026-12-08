@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/workspace/vault/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents matters, permissions, saved queries, exports and operations for Workspace retention/eDiscovery. Required Vault privileges and matter access are enforced; this is not general mailbox/file access."
+    },
+    {
+      "name": "Google Vault matters.count REST method",
+      "url": "https://developers.google.com/workspace/vault/reference/rest/v1/matters/count",
+      "source_owner": "Google",
+      "evidence": "Documents matters.count, which counts total, queried, matching, non-queryable accounts and account errors for a specified query."
     }
   ],
   "inventory_count": null,
