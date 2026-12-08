@@ -1,10 +1,9 @@
-# Google Workspace Migrate — ENGINE namespace
+# Google Workspace Migrate — ENGINE ecosystem
 
-- Canonical product ID: `google_workspace_migrate`
-- CORE package: `google_workspace_migrate_core_ecosystem`
-- API package: `google_workspace_migrate_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://support.google.com/workspacemigrate/answer/10839762?hl=en
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Google Workspace Migrate is an installed migration platform, not a general-purpose public REST API. Official setup docs list the underlying Google APIs and required service-account/domain-wide delegation scopes, including the migrate.deployment.interop scope.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
