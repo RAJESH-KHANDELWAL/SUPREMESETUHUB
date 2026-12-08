@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/maps/documentation/navigation/connect",
       "source_owner": "Google",
       "evidence": "Navigation Connect is the current preview API for creating trips, launching Google Maps or Waze navigation and receiving real-time trip data. The Waze Transport SDK ended support on November 1, 2026; Navigation Connect requires app verification and driver consent."
+    },
+    {
+      "name": "Set up the Navigation Connect API",
+      "url": "https://developers.google.com/maps/documentation/navigation/connect/setup-api",
+      "source_owner": "Google",
+      "evidence": "Documents Navigation Connect API enablement and mandatory app verification steps before an application can connect to Google Maps or Waze and receive trip data. This is the supported successor path; the Waze Transport SDK ended support on November 1, 2026."
     }
   ],
   "inventory_count": null,
