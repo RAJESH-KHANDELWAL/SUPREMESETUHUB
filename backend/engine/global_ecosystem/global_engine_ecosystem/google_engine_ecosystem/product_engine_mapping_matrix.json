@@ -64,7 +64,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "The ENGINE layer implements only an injected send_email adapter that validates a narrow payload and delegates to a host-supplied API service. It does not create OAuth credentials, acquire or refresh tokens, configure a Google API client, or verify a live mailbox connection. Other Gmail REST capabilities listed here are official documentation scope, not implemented ENGINE operations."
+      "notes": "The ENGINE layer implements only an injected send_email adapter that validates a narrow payload and delegates to a host-supplied API service. It does not create OAuth credentials, acquire or refresh tokens, configure a Google API client, or verify a live mailbox connection. Other Gmail REST capabilities listed here are official documentation scope, not implemented ENGINE operations.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_chat_engine_ecosystem",
@@ -90,7 +91,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. The source establishes a documented API surface and repository capability mapping only; no ENGINE runtime implementation or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. The source establishes a documented API surface and repository capability mapping only; no ENGINE runtime implementation or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_meet_engine_ecosystem",
@@ -117,7 +119,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. The source establishes a documented API surface and repository capability mapping only; no ENGINE runtime implementation or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. The source establishes a documented API surface and repository capability mapping only; no ENGINE runtime implementation or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_calendar_engine_ecosystem",
@@ -167,7 +170,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "A limited Calendar REST adapter is implemented and offline-tested for the listed operations. API service and access-token provider are injected. This is not a complete Calendar API implementation and does not verify live connectivity."
+      "notes": "A limited Calendar REST adapter is implemented and offline-tested for the listed operations. API service and access-token provider are injected. This is not a complete Calendar API implementation and does not verify live connectivity.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_contacts_engine_ecosystem",
@@ -193,7 +197,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. The source establishes a documented API surface and repository capability mapping only; no ENGINE runtime implementation or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. The source establishes a documented API surface and repository capability mapping only; no ENGINE runtime implementation or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_voice_engine_ecosystem",
@@ -218,7 +223,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_groups_engine_ecosystem",
@@ -244,7 +250,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_drive_engine_ecosystem",
@@ -295,7 +302,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Drive API v3 operations are mapped to the repository's injectable ENGINE adapter contract. The current ProviderEngine has no configured handler; this is a documentation-backed contract mapping, not a completed API client or live integration."
+      "notes": "Official Drive API v3 operations are mapped to the repository's injectable ENGINE adapter contract. The current ProviderEngine has no configured handler; this is a documentation-backed contract mapping, not a completed API client or live integration.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_docs_engine_ecosystem",
@@ -319,7 +327,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_sheets_engine_ecosystem",
@@ -344,7 +353,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_slides_engine_ecosystem",
@@ -370,7 +380,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_forms_engine_ecosystem",
@@ -396,7 +407,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_sites_engine_ecosystem",
@@ -422,7 +434,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_keep_engine_ecosystem",
@@ -447,7 +460,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_tasks_engine_ecosystem",
@@ -472,7 +486,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_jamboard_engine_ecosystem",
@@ -517,7 +532,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_one_engine_ecosystem",
@@ -572,7 +588,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_engine_ecosystem",
@@ -599,7 +616,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_maps_platform_engine_ecosystem",
@@ -634,7 +652,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_places_engine_ecosystem",
@@ -660,7 +679,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_routes_engine_ecosystem",
@@ -683,7 +703,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_geocoding_engine_ecosystem",
@@ -708,7 +729,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_earth_engine_ecosystem",
@@ -735,7 +757,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_search_engine_ecosystem",
@@ -759,7 +782,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_search_console_engine_ecosystem",
@@ -784,7 +808,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_analytics_engine_ecosystem",
@@ -825,7 +850,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google Analytics Admin API and Data API documentation reviewed. Capability mapping spans configuration and reporting APIs; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google Analytics Admin API and Data API documentation reviewed. Capability mapping spans configuration and reporting APIs; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_tag_manager_engine_ecosystem",
@@ -852,7 +878,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_ads_engine_ecosystem",
@@ -876,7 +903,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_ad_manager_engine_ecosystem",
@@ -903,7 +931,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_play_console_engine_ecosystem",
@@ -930,7 +959,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_play_services_engine_ecosystem",
@@ -955,7 +985,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_gemini_engine_ecosystem",
@@ -981,7 +1012,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_vertex_ai_engine_ecosystem",
@@ -1008,7 +1040,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_ai_studio_engine_ecosystem",
@@ -1033,7 +1066,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_colab_engine_ecosystem",
@@ -1059,7 +1093,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_bigquery_engine_ecosystem",
@@ -1086,7 +1121,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_look_studio_engine_ecosystem",
@@ -1112,7 +1148,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_looker_engine_ecosystem",
@@ -1139,7 +1176,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_storage_engine_ecosystem",
@@ -1164,7 +1202,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_dns_engine_ecosystem",
@@ -1189,7 +1228,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_compute_engine_engine_ecosystem",
@@ -1214,7 +1254,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_kubernetes_engine_engine_ecosystem",
@@ -1240,7 +1281,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_run_engine_ecosystem",
@@ -1265,7 +1307,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_functions_engine_ecosystem",
@@ -1291,7 +1334,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_sql_engine_ecosystem",
@@ -1317,7 +1361,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_pub_sub_engine_ecosystem",
@@ -1343,7 +1388,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_workspace_marketplace_engine_ecosystem",
@@ -1367,7 +1413,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_youtube_engine_ecosystem",
@@ -1394,7 +1441,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_youtube_analytics_engine_ecosystem",
@@ -1420,7 +1468,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_photos_engine_ecosystem",
@@ -1456,7 +1505,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_play_books_engine_ecosystem",
@@ -1481,7 +1531,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_news_engine_ecosystem",
@@ -1525,7 +1576,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_business_profile_engine_ecosystem",
@@ -1562,7 +1614,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_translate_engine_ecosystem",
@@ -1588,7 +1641,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_speech_engine_ecosystem",
@@ -1614,7 +1668,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_text_to_speech_engine_ecosystem",
@@ -1639,7 +1694,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_vision_engine_ecosystem",
@@ -1665,7 +1721,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_document_ai_engine_ecosystem",
@@ -1692,7 +1749,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_recaptcha_engine_ecosystem",
@@ -1718,7 +1776,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_safe_browsing_engine_ecosystem",
@@ -1753,7 +1812,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_identity_oauth_engine_ecosystem",
@@ -1778,7 +1838,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_authenticator_engine_ecosystem",
@@ -1823,7 +1884,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_pay_engine_ecosystem",
@@ -1848,7 +1910,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_flights_engine_ecosystem",
@@ -1873,7 +1936,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/partner integration and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/partner integration and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_travel_engine_ecosystem",
@@ -1898,7 +1962,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_classroom_engine_ecosystem",
@@ -1925,7 +1990,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_assignments_engine_ecosystem",
@@ -1950,7 +2016,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_appsheet_engine_ecosystem",
@@ -1976,7 +2043,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_apps_script_engine_ecosystem",
@@ -2002,7 +2070,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_blogger_engine_ecosystem",
@@ -2028,7 +2097,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_books_engine_ecosystem",
@@ -2053,7 +2123,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_fonts_engine_ecosystem",
@@ -2078,7 +2149,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_developers_engine_ecosystem",
@@ -2104,7 +2176,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/partner integration and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/partner integration and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_play_console_reporting_engine_ecosystem",
@@ -2130,7 +2203,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_android_management_engine_ecosystem",
@@ -2156,7 +2230,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_play_integrity_engine_ecosystem",
@@ -2181,7 +2256,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_identity_engine_ecosystem",
@@ -2206,7 +2282,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_vault_engine_ecosystem",
@@ -2232,7 +2309,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_endpoint_management_engine_ecosystem",
@@ -2267,7 +2345,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_workspace_migrate_engine_ecosystem",
@@ -2303,7 +2382,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_authentication_engine_ecosystem",
@@ -2327,7 +2407,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_firestore_engine_ecosystem",
@@ -2354,7 +2435,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_realtime_database_engine_ecosystem",
@@ -2380,7 +2462,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_hosting_engine_ecosystem",
@@ -2406,7 +2489,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_app_distribution_engine_ecosystem",
@@ -2432,7 +2516,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_crashlytics_engine_ecosystem",
@@ -2459,7 +2544,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_remote_config_engine_ecosystem",
@@ -2485,7 +2571,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_performance_engine_ecosystem",
@@ -2510,7 +2597,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_cloud_messaging_engine_ecosystem",
@@ -2532,7 +2620,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_firebase_app_check_engine_ecosystem",
@@ -2557,7 +2646,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_iam_engine_ecosystem",
@@ -2582,7 +2672,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_secret_manager_engine_ecosystem",
@@ -2607,7 +2698,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_kms_engine_ecosystem",
@@ -2633,7 +2725,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_logging_engine_ecosystem",
@@ -2659,7 +2752,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_monitoring_engine_ecosystem",
@@ -2685,7 +2779,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_build_engine_ecosystem",
@@ -2711,7 +2806,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_artifact_registry_engine_ecosystem",
@@ -2736,7 +2832,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_armor_engine_ecosystem",
@@ -2781,7 +2878,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_cdn_engine_ecosystem",
@@ -2825,7 +2923,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_load_balancing_engine_ecosystem",
@@ -2901,7 +3000,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_vpc_engine_ecosystem",
@@ -2967,7 +3067,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed."
+      "notes": "Official Google REST API documentation reviewed. This is evidence-backed capability mapping only; it does not claim a dedicated product-specific API, an ENGINE runtime adapter, or live connectivity. Resource-level REST references have been added to substantiate the specific Cloud resource families mapped here; ENGINE runtime implementation and live connectivity are not claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_dataflow_engine_ecosystem",
@@ -2993,7 +3094,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_dataproc_engine_ecosystem",
@@ -3019,7 +3121,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_cloud_composer_engine_ecosystem",
@@ -3045,7 +3148,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_app_engine_engine_ecosystem",
@@ -3071,7 +3175,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_vertex_ai_search_engine_ecosystem",
@@ -3098,7 +3203,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Mapping is limited to documented Discovery Engine resources used by Vertex AI Search/Agent Builder; no ENGINE runtime adapter or live connection is claimed."
+      "notes": "Mapping is limited to documented Discovery Engine resources used by Vertex AI Search/Agent Builder; no ENGINE runtime adapter or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_dialogflow_engine_ecosystem",
@@ -3124,7 +3230,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Mapping is specifically limited to documented Dialogflow CX v3 REST resources; no runtime adapter or live connection is claimed."
+      "notes": "Mapping is specifically limited to documented Dialogflow CX v3 REST resources; no runtime adapter or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_natural_language_engine_ecosystem",
@@ -3150,7 +3257,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_video_intelligence_engine_ecosystem",
@@ -3173,7 +3281,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_recommendations_ai_engine_ecosystem",
@@ -3199,7 +3308,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_adsense_engine_ecosystem",
@@ -3225,7 +3335,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_admob_engine_ecosystem",
@@ -3250,7 +3361,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical API documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_merchant_center_engine_ecosystem",
@@ -3277,7 +3389,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_street_view_engine_ecosystem",
@@ -3313,7 +3426,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the referenced product API surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_maps_elevation_engine_ecosystem",
@@ -3336,7 +3450,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_maps_time_zone_engine_ecosystem",
@@ -3360,7 +3475,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_maps_directions_legacy_engine_ecosystem",
@@ -3384,7 +3500,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. This records documented API capability mapping only; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_art_and_culture_engine_ecosystem",
@@ -3475,7 +3592,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is intentionally limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_family_link_engine_ecosystem",
@@ -3565,7 +3683,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_android_engine_ecosystem",
@@ -3590,7 +3709,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_android_enterprise_engine_ecosystem",
@@ -3616,7 +3736,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_chrome_engine_ecosystem",
@@ -3652,7 +3773,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_chromeos_engine_ecosystem",
@@ -3678,7 +3800,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_fit_engine_ecosystem",
@@ -3703,7 +3826,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_fitbit_engine_ecosystem",
@@ -3729,7 +3853,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_flutter_engine_ecosystem",
@@ -3754,7 +3879,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_home_engine_ecosystem",
@@ -3780,7 +3906,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_maps_engine_ecosystem",
@@ -3845,7 +3972,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_people_engine_ecosystem",
@@ -3871,7 +3999,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_play_engine_ecosystem",
@@ -3898,7 +4027,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_tensorflow_engine_ecosystem",
@@ -3923,7 +4053,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_trends_engine_ecosystem",
@@ -3948,7 +4079,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_tv_engine_ecosystem",
@@ -3972,7 +4104,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_waze_engine_ecosystem",
@@ -3998,7 +4131,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_wear_os_engine_ecosystem",
@@ -4023,7 +4157,8 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated organization/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed.",
+      "capability_scope": "DOCUMENTATION_BACKED_SCOPE_ONLY"
     },
     {
       "package": "google_youtube_kids_engine_ecosystem",
