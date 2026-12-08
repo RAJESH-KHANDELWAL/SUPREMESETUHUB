@@ -1240,6 +1240,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Looker API Query methods",
+          "url": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest/methods/Query/run_query",
+          "source_owner": "Google",
+          "evidence": "Documents retrieving query objects and running saved queries with multiple result formats through the Looker API.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1854,6 +1864,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Vision API Product Search REST reference",
+          "url": "https://docs.cloud.google.com/vision/product-search/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents Product Search resources including product sets and product operations alongside Vision annotation resources.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1945,6 +1965,16 @@
           "source_owner": "Google",
           "evidence": "The Safe Browsing API is non-commercial only; commercial or revenue-generating uses should use Web Risk unless a separate agreement authorizes Safe Browsing.",
           "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Safe Browsing threatMatches.find REST method",
+          "url": "https://developers.google.com/safe-browsing/reference/rest/v4/threatMatches/find",
+          "source_owner": "Google",
+          "evidence": "Documents threatMatches.find for submitting threat metadata and URL entries to identify matches against Google Safe Browsing lists; API use is non-commercial only.",
+          "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
@@ -2479,6 +2509,16 @@
           "url": "https://developers.google.com/workspace/vault/reference/rest",
           "source_owner": "Google",
           "evidence": "Documents matters, permissions, saved queries, exports and operations for Workspace retention/eDiscovery. Required Vault privileges and matter access are enforced; this is not general mailbox/file access.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Vault matters.count REST method",
+          "url": "https://developers.google.com/workspace/vault/reference/rest/v1/matters/count",
+          "source_owner": "Google",
+          "evidence": "Documents matters.count, which counts total, queried, matching, non-queryable accounts and account errors for a specified query.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
