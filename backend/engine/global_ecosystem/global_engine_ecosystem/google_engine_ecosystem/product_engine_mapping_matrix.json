@@ -3795,6 +3795,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Play Developer Reporting vitals.errors.issues.search method",
+          "url": "https://developers.google.com/play/developer/reporting/reference/rest/v1beta1/vitals.errors.issues/search",
+          "source_owner": "Google",
+          "evidence": "Documents the v1beta1 search method for grouped app error issues, supported filters, pagination and the playdeveloperreporting OAuth scope.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
