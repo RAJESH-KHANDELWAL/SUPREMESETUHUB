@@ -9,15 +9,21 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "YouTube Music official Help Center",
+      "url": "https://support.google.com/youtubemusic/?hl=en",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "YouTube Music is a consumer streaming service. YouTube Data API does not expose the YouTube Music catalogue, playback, subscriptions or personal music-library controls as a dedicated public API."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "mapping_status_reason": "YouTube Music is a consumer streaming service. YouTube Data API does not expose the YouTube Music catalogue, playback, subscriptions or personal music-library controls as a dedicated public API.",
+  "execution_boundary": {
+    "adapter_status": "NOT_APPLICABLE",
+    "live_connection_verified": false,
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Related general APIs or on-device SDKs do not imply access to this consumer product's private data or controls."
+  }
 }
