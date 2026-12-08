@@ -77,6 +77,8 @@ def audit_structure() -> dict[str, Any]:
                 "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
                 "REPOSITORY_CONTRACT_ONLY",
                 "LIVE_INTEGRATION_VERIFIED",
+                "NO_PUBLIC_API_DOCUMENTED",
+                "PRODUCT_RETIRED_OR_MERGED",
             }
             for row in packages:
                 package = row["package"]
@@ -113,6 +115,25 @@ def audit_structure() -> dict[str, Any]:
                             break
                 if status_value == "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED" and (sources or capabilities):
                     matrix_evidence_issues.append(f"{package}: pending mapping must not declare technical sources or capabilities")
+                if status_value in {"NO_PUBLIC_API_DOCUMENTED", "PRODUCT_RETIRED_OR_MERGED"}:
+                    reason = row.get("mapping_status_reason")
+                    if not isinstance(reason, str) or not reason.strip():
+                        matrix_evidence_issues.append(f"{package}: no-API/retired status requires mapping_status_reason")
+                    if capabilities:
+                        matrix_evidence_issues.append(f"{package}: no-API/retired status must not declare engine_capabilities")
+                    if not sources:
+                        matrix_evidence_issues.append(f"{package}: no-API/retired status requires official product/lifecycle evidence")
+                    for source in sources:
+                        if (
+                            not isinstance(source, dict)
+                            or not str(source.get("url", "")).startswith("https://")
+                            or not str(source.get("source_owner", "")).strip()
+                            or not str(source.get("evidence", "")).strip()
+                        ):
+                            matrix_evidence_issues.append(f"{package}: incomplete no-API/retired evidence record")
+                            break
+                    if live_verified is True:
+                        matrix_evidence_issues.append(f"{package}: no-API/retired status cannot claim live integration")
                 if live_verified is True:
                     live_integration_verified_count += 1
                     if status_value != "LIVE_INTEGRATION_VERIFIED":
@@ -184,6 +205,8 @@ def audit_structure() -> dict[str, Any]:
                     "OFFICIAL_TECHNICAL_EVIDENCE_FOUND": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
                     "REPOSITORY_CONTRACT_ONLY": "REPOSITORY_CONTRACT_ONLY",
                     "LIVE_INTEGRATION_VERIFIED": "LIVE_INTEGRATION_VERIFIED",
+                    "NO_PUBLIC_API_DOCUMENTED": "NO_PUBLIC_API_DOCUMENTED",
+                    "PRODUCT_RETIRED_OR_MERGED": "PRODUCT_RETIRED_OR_MERGED",
                 }
                 expected_status = status_crosswalk.get(matrix_row.get("mapping_status"))
                 if row.get("technical_mapping_status") != expected_status:
