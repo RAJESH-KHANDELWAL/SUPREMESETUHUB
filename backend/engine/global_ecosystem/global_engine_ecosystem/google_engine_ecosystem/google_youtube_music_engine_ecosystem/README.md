@@ -1,5 +1,9 @@
 # YouTube Music — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+**Mapping status:** `NO_PUBLIC_API_DOCUMENTED`
 
-This is the repository's engine view of **YouTube Music**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+Official product reference: https://support.google.com/youtubemusic/?hl=en
+
+YouTube Music is a consumer streaming service. YouTube Data API does not expose the YouTube Music catalogue, playback, subscriptions or personal music-library controls as a dedicated public API.
+
+This is an evidence-based audit classification, not a claim that no private/internal API exists. No public product-specific developer API was identified in the official documentation reviewed; no adapter or live connection should be invented.
