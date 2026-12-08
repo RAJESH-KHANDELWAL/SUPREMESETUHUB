@@ -510,3 +510,75 @@ def test_google_oauth_authorization_code_exchange_rejects_invalid_token_payload(
             client_id="client-id",
             redirect_uri="https://example.com/callback",
         )
+
+
+def test_google_maps_api_key_request_uses_dedicated_query_parameter_without_bearer_header():
+    from urllib.parse import parse_qs, urlsplit
+    from .google_maps_platform_api_ecosystem.service import GoogleMapsPlatformAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body, timeout=timeout)
+        return {
+            "status_code": 200,
+            "headers": {"Content-Type": "application/json"},
+            "body": {"status": "OK", "results": []},
+        }
+
+    service = GoogleMapsPlatformAPIService(transport=fake_transport)
+    result = service.request_response_with_api_key(
+        "GET",
+        "geocode/json",
+        api_key="restricted-test-key",
+        query={"address": "Jaipur"},
+    )
+
+    assert result["body"]["status"] == "OK"
+    assert captured["method"] == "GET"
+    assert urlsplit(captured["url"]).scheme == "https"
+    assert urlsplit(captured["url"]).netloc == "maps.googleapis.com"
+    assert urlsplit(captured["url"]).path == "/maps/api/geocode/json"
+    assert parse_qs(urlsplit(captured["url"]).query) == {
+        "address": ["Jaipur"],
+        "key": ["restricted-test-key"],
+    }
+    assert "Authorization" not in captured["headers"]
+    assert captured["body"] is None
+
+
+def test_google_maps_api_key_request_validates_key_and_rejects_duplicate_key_parameter():
+    import pytest
+    from .google_maps_platform_api_ecosystem.service import GoogleMapsPlatformAPIService
+
+    service = GoogleMapsPlatformAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+    with pytest.raises(ValueError, match="GOOGLE_MAPS_API_KEY_REQUIRED_OR_INVALID"):
+        service.request_with_api_key("GET", "geocode/json", api_key=" ")
+    with pytest.raises(ValueError, match="GOOGLE_MAPS_API_KEY_MUST_USE_DEDICATED_ARGUMENT"):
+        service.request_with_api_key(
+            "GET",
+            "geocode/json",
+            api_key="restricted-test-key",
+            query={"key": "attacker-controlled-key"},
+        )
+
+
+def test_google_maps_api_key_request_sanitizes_http_errors():
+    import pytest
+    from .transport import GoogleAPIRequestError
+    from .google_maps_platform_api_ecosystem.service import GoogleMapsPlatformAPIService
+
+    service = GoogleMapsPlatformAPIService(
+        transport=lambda *args: {
+            "status_code": 403,
+            "headers": {},
+            "body": {"error_message": "private provider detail"},
+        }
+    )
+    with pytest.raises(GoogleAPIRequestError, match="GOOGLE_MAPS_API_HTTP_ERROR:403") as caught:
+        service.request_with_api_key(
+            "GET", "geocode/json", api_key="restricted-test-key"
+        )
+    assert "private provider detail" not in str(caught.value)
