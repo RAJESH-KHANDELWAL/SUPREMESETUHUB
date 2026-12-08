@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/workspace/sites",
       "source_owner": "Google",
       "evidence": "The Sites Data API is deprecated and can access only classic Google Sites, not the rebuilt Sites product launched in 2016. Mapping is historical/legacy compatibility only; do not use as a new Sites integration."
+    },
+    {
+      "name": "Google Sites Data API developer guide (classic Sites)",
+      "url": "https://developers.google.com/workspace/sites/docs/developers_guide",
+      "source_owner": "Google",
+      "evidence": "Describes the single supported classic Sites Data API version and its Java, Python and HTTP/XML documentation paths. This is legacy documentation only; it does not provide access to rebuilt Google Sites."
     }
   ],
   "inventory_count": null,
