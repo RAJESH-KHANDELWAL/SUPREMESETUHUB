@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/maps/documentation/directions/quick-reference",
       "source_owner": "Google",
       "evidence": "Documents directions for driving, walking, cycling and transit. Google classifies it as Legacy; existing projects remain supported, but new projects should use Routes API."
+    },
+    {
+      "name": "Directions API (Legacy) overview",
+      "url": "https://developers.google.com/maps/documentation/directions/overview",
+      "source_owner": "Google",
+      "evidence": "Documents the HTTP directions service, origin/destination and waypoint inputs, supported travel modes, route/leg/step response structure, JSON/XML formats and migration context. This remains legacy evidence, not a recommendation for new integrations."
     }
   ],
   "inventory_count": null,
