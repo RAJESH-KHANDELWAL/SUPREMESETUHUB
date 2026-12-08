@@ -1,7 +1,9 @@
-# Vertex AI — ENGINE ecosystem
+# Gemini Enterprise Agent Platform (Vertex AI successor branding) — ENGINE ecosystem
 
-Product/API domain: **Vertex AI**. This repository folder records the ENGINE view only. Official source: https://cloud.google.com/vertex-ai/docs
+Official technical reference: https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest
 
-**Evidence:** VERIFIED_OFFICIAL_PRODUCT_DOCUMENTATION. The source identifies the public product/API domain; it does not disclose or prove Google's internal engine architecture. No remote workload is executed by this scaffold.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Files: `catalog_scope.json`, `engine.py`, `manager.py`, `manager.php`, `test_manager.py`.
+Google's current Cloud documentation presents Gemini Enterprise Agent Platform API REST resources for endpoints, models, deployments, prediction, embeddings and generation. Existing Vertex AI terminology and service compatibility must be checked per API/version; do not assume a simple product rename for every feature.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
