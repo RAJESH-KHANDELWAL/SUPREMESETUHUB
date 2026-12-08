@@ -890,6 +890,7 @@ def test_google_search_console_lists_sites_with_readonly_oauth():
 
 
 def test_google_search_console_queries_analytics_with_encoded_site_and_bounded_rows():
+    import json
     from .google_search_console_api_ecosystem.service import GoogleSearchConsoleAPIService
 
     captured = {}
@@ -919,10 +920,11 @@ def test_google_search_console_queries_analytics_with_encoded_site_and_bounded_r
         "https%3A%2F%2Fexample.com%2F/searchAnalytics/query"
     )
     assert captured["headers"]["Authorization"] == "Bearer search-console-token"
-    assert captured["body"] == request
+    assert json.loads(captured["body"].decode("utf-8")) == request
 
 
 def test_google_search_console_lists_sitemaps_and_inspects_indexed_url():
+    import json
     from urllib.parse import parse_qs, urlsplit
     from .google_search_console_api_ecosystem.service import GoogleSearchConsoleAPIService
 
@@ -958,7 +960,7 @@ def test_google_search_console_lists_sitemaps_and_inspects_indexed_url():
         "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect"
     )
     assert captured[1][2]["Authorization"] == "Bearer search-console-token"
-    assert captured[1][3] == {
+    assert json.loads(captured[1][3].decode("utf-8")) == {
         "inspectionUrl": "https://example.com/page",
         "siteUrl": "sc-domain:example.com",
         "languageCode": "en-US",
