@@ -1,10 +1,9 @@
-# Recommendations AI — ENGINE namespace
+# Recommendations AI / AI Commerce Search — ENGINE ecosystem
 
-- Canonical product ID: `google_recommendations_ai`
-- CORE package: `google_recommendations_ai_core_ecosystem`
-- API package: `google_recommendations_ai_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Recommendations AI migrated to the Retail API, now presented as AI Commerce Search (Retail Search, Browse and Recommendations). The legacy recommendationengine.googleapis.com API is no longer updated; use retail.googleapis.com.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
