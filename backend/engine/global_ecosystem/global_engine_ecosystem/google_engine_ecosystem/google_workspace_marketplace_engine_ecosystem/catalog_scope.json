@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/workspace/marketplace/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents licensing and billing integration resources for Workspace Marketplace applications, including customer and user license information. Deprecated install-tracking methods should not be treated as current."
+    },
+    {
+      "name": "Google Workspace Marketplace userLicense REST resource",
+      "url": "https://developers.google.com/workspace/marketplace/reference/rest/v2/userLicense",
+      "source_owner": "Google",
+      "evidence": "Documents user license state, enabled status and the userLicense.get method for determining whether a domain user may use a Marketplace app."
     }
   ],
   "inventory_count": null,
