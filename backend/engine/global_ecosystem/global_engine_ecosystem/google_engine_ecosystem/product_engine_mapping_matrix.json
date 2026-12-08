@@ -540,11 +540,25 @@
     {
       "package": "google_tag_manager_engine_ecosystem",
       "product_slug": "google_tag_manager",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_ACCOUNTS_AND_CONTAINERS",
+        "MANAGE_WORKSPACES_AND_TAGS",
+        "MANAGE_TRIGGERS_AND_VARIABLES",
+        "MANAGE_TEMPLATES_AND_TRANSFORMATIONS",
+        "CREATE_AND_PUBLISH_VERSIONS",
+        "MANAGE_ENVIRONMENTS_AND_PERMISSIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Tag Manager API REST reference",
+          "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents accounts, containers, workspaces, tags, triggers, variables, folders, templates, transformations, versions, environments and publishing resources across the documented API versions."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_ads_engine_ecosystem",
@@ -569,11 +583,25 @@
     {
       "package": "google_ad_manager_engine_ecosystem",
       "product_slug": "google_ad_manager",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_AND_UPDATE_AD_MANAGER_NETWORKS",
+        "MANAGE_SITES",
+        "READ_NETWORK_ROLES_AND_RICH_MEDIA_COMPANIES",
+        "CREATE_AND_RUN_REPORTS",
+        "FETCH_REPORT_RESULTS",
+        "RUN_AVAILABILITY_AND_DELIVERY_FORECASTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Ad Manager API REST reference",
+          "url": "https://developers.google.com/ad-manager/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "The current REST API (Beta) documents networks, reports and report results, sites, roles, rich-media companies and forecast operations. Scope is limited to resources exposed by this REST reference; it does not imply parity with every legacy SOAP API feature."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_play_console_engine_ecosystem",
@@ -637,11 +665,24 @@
     {
       "package": "google_colab_engine_ecosystem",
       "product_slug": "google_colab",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_ASSIGN_COLAB_RUNTIMES",
+        "LIST_AND_GET_RUNTIME_ASSIGNMENTS",
+        "DELETE_RUNTIME_ASSIGNMENTS",
+        "LIST_RUNTIME_SPECS_AND_ELIGIBILITY",
+        "TRACK_RUNTIME_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Colab API REST reference",
+          "url": "https://developers.google.com/colab/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents Colab runtime assignments and runtime specifications (v1beta), subscription lookup, and long-running operation methods. This does not imply access to notebook UI internals or arbitrary user notebooks."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_bigquery_engine_ecosystem",
@@ -891,20 +932,46 @@
     {
       "package": "google_youtube_analytics_engine_ecosystem",
       "product_slug": "youtube_analytics",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "QUERY_CHANNEL_AND_CONTENT_OWNER_REPORTS",
+        "FILTER_AND_GROUP_ANALYTICS_METRICS",
+        "MANAGE_ANALYTICS_GROUPS",
+        "MANAGE_GROUP_ITEMS",
+        "READ_MONETARY_REPORTS_WITH_REQUIRED_SCOPE"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "YouTube Analytics API reference",
+          "url": "https://developers.google.com/youtube/analytics/reference",
+          "source_owner": "Google",
+          "evidence": "Documents authorized analytics report queries and group management for channels, videos, playlists and assets. Reports require supported metrics/dimensions and OAuth scopes; monetary reporting uses a separate scope."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_photos_engine_ecosystem",
       "product_slug": "photos",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_APP_CREATED_ALBUMS",
+        "UPLOAD_AND_CREATE_APP_MEDIA_ITEMS",
+        "LIST_AND_GET_APP_CREATED_MEDIA_ITEMS",
+        "SEARCH_APP_CREATED_MEDIA_ITEMS",
+        "SELECT_USER_MEDIA_THROUGH_PICKER_API"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Photos Library API REST reference",
+          "url": "https://developers.google.com/photos/library/reference/rest/",
+          "source_owner": "Google",
+          "evidence": "The Library API manages only media and albums created by the calling application; the Photos Picker API is the supported user-mediated selection path for other library content. Do not claim unrestricted access to a user's entire Photos library."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_play_books_engine_ecosystem",
@@ -1140,11 +1207,25 @@
     {
       "package": "google_classroom_engine_ecosystem",
       "product_slug": "google_classroom",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_COURSES_AND_COURSE_METADATA",
+        "MANAGE_TEACHERS_AND_STUDENTS",
+        "MANAGE_COURSEWORK_AND_MATERIALS",
+        "READ_AND_MANAGE_STUDENT_SUBMISSIONS",
+        "MANAGE_ANNOUNCEMENTS_TOPICS_AND_INVITATIONS",
+        "MANAGE_PUSH_NOTIFICATION_REGISTRATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Classroom API REST reference",
+          "url": "https://developers.google.com/workspace/classroom/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents courses, rosters, invitations, announcements, coursework, materials, student submissions, topics, registrations and user profiles. Preview/deprecated methods remain subject to the reference's availability notes."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_assignments_engine_ecosystem",
@@ -1756,11 +1837,24 @@
     {
       "package": "google_cloud_composer_engine_ecosystem",
       "product_slug": "google_cloud_composer",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_COMPOSER_ENVIRONMENTS",
+        "CHECK_ENVIRONMENT_UPGRADES",
+        "EXECUTE_AIRFLOW_COMMANDS",
+        "TRACK_ENVIRONMENT_OPERATIONS",
+        "MANAGE_ENVIRONMENT_CONFIGURATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Cloud Composer API REST reference",
+          "url": "https://docs.cloud.google.com/composer/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents management of Managed Service for Apache Airflow environments, including create, get, list, update, delete, upgrade checks, Airflow command execution and long-running operations. It is environment control-plane API evidence, not unrestricted DAG execution."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_app_engine_engine_ecosystem",
@@ -1832,11 +1926,24 @@
     {
       "package": "google_natural_language_engine_ecosystem",
       "product_slug": "google_natural_language",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "ANALYZE_SENTIMENT",
+        "ANALYZE_ENTITIES_AND_ENTITY_SENTIMENT",
+        "ANALYZE_SYNTAX",
+        "CLASSIFY_CONTENT",
+        "MODERATE_TEXT_WITH_SUPPORTED_FEATURES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Cloud Natural Language API REST reference",
+          "url": "https://docs.cloud.google.com/natural-language/docs/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents the Natural Language API v2 REST service and its text-analysis methods. Capability mapping is limited to documented analysis operations and does not imply custom model training or unrelated Vertex AI functions."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google technical documentation reviewed. Capability mapping is limited to the documented API surface; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_video_intelligence_engine_ecosystem",
