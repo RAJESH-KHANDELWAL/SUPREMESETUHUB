@@ -16,6 +16,18 @@
       "url": "https://cloud.google.com/kms/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents key rings, crypto keys, key versions, import jobs, EKM connections and cryptographic operations."
+    },
+    {
+      "name": "Cloud KMS CryptoKey REST resource",
+      "url": "https://docs.cloud.google.com/kms/docs/reference/rest/v1/projects.locations.keyRings.cryptoKeys",
+      "source_owner": "Google",
+      "evidence": "Documents CryptoKey creation, retrieval, listing, encryption/decryption, IAM policy and primary key-version update methods."
+    },
+    {
+      "name": "Cloud KMS CryptoKeyVersion REST resource",
+      "url": "https://docs.cloud.google.com/kms/docs/reference/rest/v1/projects.locations.keyRings.cryptoKeys.cryptoKeyVersions",
+      "source_owner": "Google",
+      "evidence": "Documents individual key versions and version-specific cryptographic operations, including signing and asymmetric decryption."
     }
   ],
   "inventory_count": null,
