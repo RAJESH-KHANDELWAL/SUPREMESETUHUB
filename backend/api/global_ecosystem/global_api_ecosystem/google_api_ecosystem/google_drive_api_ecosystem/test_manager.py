@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from manager import get_manager
+from .manager import get_manager
 
 
 class CatalogScopeTest(unittest.TestCase):
