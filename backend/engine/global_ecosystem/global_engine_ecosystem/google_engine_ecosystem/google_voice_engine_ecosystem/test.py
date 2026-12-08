@@ -18,6 +18,10 @@ class NamespaceCatalogTest(unittest.TestCase):
         data = json.loads((ROOT / "catalog_scope.json").read_text(encoding="utf-8"))
         self.assertIn("classification_note", data)
         self.assertIsNone(data.get("inventory_count"), "unverified component counts must remain unset")
+        note = data.get("execution_boundary", {}).get("implementation_note", "").lower()
+        self.assertIn("audit-event surface", note)
+        self.assertNotIn("lti workflow", note)
+        self.assertNotIn("general google voice api", note)
 
 
 if __name__ == "__main__":

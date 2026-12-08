@@ -23,6 +23,6 @@
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "Official documentation is mapped only. This package scope is limited to administrative audit or the supported LTI workflow; no general Voice API, standalone Assignments REST API, ENGINE adapter or live connection is claimed."
+    "implementation_note": "This package is limited to the documented Google Workspace Admin SDK Reports API Voice audit-event surface. It does not claim a general Google Voice API, an LTI workflow, call placement, Voice-number management, call-content access, an ENGINE adapter, or a live connection."
   }
 }
