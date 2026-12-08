@@ -2447,7 +2447,7 @@
       "official_technical_sources": [
         {
           "name": "Google App Engine Admin API official REST API reference",
-          "url": "https://cloud.google.com/appengine/docs/admin-api/reference/rest",
+          "url": "https://docs.cloud.google.com/appengine/docs/admin-api/reference/rest",
           "source_owner": "Google",
           "evidence": "Official App Engine Admin API REST reference documents apps, authorized certificates/domains, domain mappings, firewall ingress rules, services, versions, instances and operations."
         }
@@ -2646,6 +2646,12 @@
           "url": "https://developers.google.com/streetview/publish/reference/rest",
           "source_owner": "Google",
           "evidence": "Documents photo and photo-sequence upload, create, get, update, delete and batch methods for user-generated 360-degree imagery. The separate Street View Static API returns non-interactive panoramas and metadata and requires Maps Platform billing/API key."
+        },
+        {
+          "name": "Street View Static API quick reference",
+          "url": "https://developers.google.com/maps/documentation/streetview/quick-reference",
+          "source_owner": "Google",
+          "evidence": "Documents static Street View panorama and metadata requests using a Maps Platform API key; usage requires billing and is subject to coverage and policy restrictions."
         }
       ],
       "live_integration_verified": false,
