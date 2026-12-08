@@ -250,3 +250,41 @@ def test_drive_registration_requires_token_provider_before_registry_mutation():
             drive_service=FakeDriveAPI(),
         )
     assert manager.registry.count() == 0
+
+
+
+def test_gmail_catalog_matches_the_limited_injected_engine_adapter():
+    import json
+    from pathlib import Path
+
+    catalog = json.loads(
+        Path(__file__).with_name("google_gmail_engine_ecosystem").joinpath("catalog_scope.json").read_text(encoding="utf-8")
+    )
+    boundary = catalog["execution_boundary"]
+    assert boundary["adapter_status"] == "INJECTED_SEND_OPERATION_ADAPTER_IMPLEMENTED"
+    assert boundary["live_connection_verified"] is False
+    note = boundary["implementation_note"]
+    assert "send-operation adapter" in note
+    assert "does not create OAuth credentials" in note
+    assert "live mailbox connection" in note
+
+
+def test_gmail_engine_adapter_rejects_unsupported_operations_and_payload_fields():
+    import pytest
+    from .api_adapters import build_gmail_engine
+
+    class FakeGmailAPI:
+        def send_email(self, **kwargs):
+            return {"message_id": "offline-test"}
+
+    engine = build_gmail_engine(FakeGmailAPI())
+    with pytest.raises(ValueError, match="GMAIL_ENGINE_OPERATION_NOT_SUPPORTED"):
+        engine.execute("list_messages", {})
+    with pytest.raises(ValueError, match="GMAIL_SEND_PAYLOAD_CONTAINS_UNSUPPORTED_FIELDS"):
+        engine.execute(
+            "send_email",
+            {"to": "test@example.com", "subject": "Test", "body": "Offline", "access_token": "secret"},
+        )
+    with pytest.raises(ValueError, match="GMAIL_SEND_TO_REQUIRED"):
+        engine.execute("send_email", {"to": " ", "subject": "Test", "body": "Offline"})
+    assert engine.health()["live_connection_verified"] is False
