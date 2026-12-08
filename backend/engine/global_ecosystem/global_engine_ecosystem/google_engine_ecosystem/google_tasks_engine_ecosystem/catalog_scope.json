@@ -16,6 +16,18 @@
       "url": "https://developers.google.com/tasks/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents task lists and tasks resources and create, list, get, update, delete, move and clear methods."
+    },
+    {
+      "name": "Google Tasks tasklists REST resource reference",
+      "url": "https://developers.google.com/workspace/tasks/reference/rest/v1/tasklists",
+      "source_owner": "Google",
+      "evidence": "The tasklists resource documents list, get, insert, patch, update and delete operations for a user's task lists."
+    },
+    {
+      "name": "Google Tasks tasks REST resource reference",
+      "url": "https://developers.google.com/workspace/tasks/reference/rest/v1/tasks",
+      "source_owner": "Google",
+      "evidence": "The tasks resource documents list, get, insert, patch, update, delete, move and clear operations for tasks in a task list."
     }
   ],
   "inventory_count": null,
