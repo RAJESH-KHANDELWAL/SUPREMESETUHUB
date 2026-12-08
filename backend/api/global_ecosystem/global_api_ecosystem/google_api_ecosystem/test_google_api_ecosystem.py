@@ -980,6 +980,18 @@ def test_google_search_console_rejects_invalid_inputs_and_unknown_surfaces():
             {"startDate": "2026-12-02", "endDate": "2026-12-01"},
             access_token="token",
         )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_DATE_RANGE_INVALID"):
+        service.query_search_analytics(
+            "sc-domain:example.com",
+            {"startDate": "20261201", "endDate": "2026-12-02"},
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_INSPECTION_URL_OUTSIDE_PROPERTY"):
+        service.inspect_url(
+            "https://attacker.example/page",
+            "sc-domain:example.com",
+            access_token="token",
+        )
     with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_ROW_LIMIT_OUT_OF_RANGE"):
         service.query_search_analytics(
             "sc-domain:example.com",
