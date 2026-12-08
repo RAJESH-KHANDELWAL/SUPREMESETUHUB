@@ -1,10 +1,9 @@
-# Google Tag Manager — ENGINE namespace
+# Google Tag Manager — ENGINE ecosystem
 
-- Canonical product ID: `google_tag_manager`
-- CORE package: `google_tag_manager_core_ecosystem`
-- API package: `google_tag_manager_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/tag-platform/tag-manager/api/reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents accounts, containers, workspaces, tags, triggers, variables, folders, templates, transformations, versions, environments and publishing resources across the documented API versions.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Evidence supports only the documented API surface. No product-specific ENGINE adapter, OAuth authorization, live API connection, or production execution is verified.
