@@ -16,6 +16,24 @@
       "url": "https://cloud.google.com/functions/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents function lifecycle, source upload/download URLs, IAM policy, operations and runtime resources."
+    },
+    {
+      "name": "Cloud Functions v2 functions resource",
+      "url": "https://docs.cloud.google.com/functions/docs/reference/rest/v2/projects.locations.functions",
+      "source_owner": "Google",
+      "evidence": "Documents function get/list/patch, source upload/download URL generation and IAM policy methods."
+    },
+    {
+      "name": "Cloud Functions v2 operations resource",
+      "url": "https://docs.cloud.google.com/functions/docs/reference/rest/v2/projects.locations.operations",
+      "source_owner": "Google",
+      "evidence": "Documents retrieval and listing of long-running function operations."
+    },
+    {
+      "name": "Cloud Functions v2 runtimes resource",
+      "url": "https://docs.cloud.google.com/functions/docs/reference/rest/v2/projects.locations.runtimes",
+      "source_owner": "Google",
+      "evidence": "Documents listing supported runtimes for a project/location."
     }
   ],
   "inventory_count": null,
