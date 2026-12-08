@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/android/guides/api-client",
       "source_owner": "Google",
       "evidence": "Google Play services is a collection of Android client SDK APIs, not one unified REST service. Individual APIs require their own dependencies, client objects, device compatibility and authorization."
+    },
+    {
+      "name": "Set up Google Play services",
+      "url": "https://developers.google.com/android/guides/setup",
+      "source_owner": "Google",
+      "evidence": "Documents project setup, Maven SDK dependencies, supported device/emulator requirements, availability checks and the product-specific client SDK dependency catalogue. This complements the API-client guide without implying a unified server REST API."
     }
   ],
   "inventory_count": null,
