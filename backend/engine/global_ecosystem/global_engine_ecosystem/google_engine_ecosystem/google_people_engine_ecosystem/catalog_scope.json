@@ -11,12 +11,17 @@
   "classification_note": "ENGINE is a repository-defined technical view, not Google's published architecture taxonomy.",
   "official_sources": [
     {
-      "name": "Google People API official documentation",
-      "url": "https://developers.google.com/people",
+      "name": "Google People API REST reference",
+      "url": "https://developers.google.com/people/api/rest",
       "source_owner": "Google",
-      "evidence_status": "VERIFIED_OFFICIAL_DEVELOPER_DOCUMENTATION"
+      "evidence": "Documents profile, people connections, contacts, contact groups and directory people resources. Data access is constrained by user consent, OAuth scopes and Workspace directory permissions."
     }
   ],
-  "mapping_status": "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
-  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation."
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. User consent, OAuth scopes, account permissions and product-specific authorization remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }
