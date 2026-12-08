@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/custom-search/v1/overview",
       "source_owner": "Google",
       "evidence": "Documents a REST API for querying a configured Programmable Search Engine. The API is closed to new customers; existing customers must transition by January 1, 2027. This is not unrestricted Google Search access."
+    },
+    {
+      "name": "Custom Search JSON API cse.list method reference",
+      "url": "https://developers.google.com/custom-search/v1/reference/rest/v1/cse/list",
+      "source_owner": "Google",
+      "evidence": "The cse.list method performs a GET request to retrieve search metadata and results for a configured Programmable Search Engine using cx and q parameters. Existing-customer/availability restrictions remain applicable."
     }
   ],
   "inventory_count": null,
