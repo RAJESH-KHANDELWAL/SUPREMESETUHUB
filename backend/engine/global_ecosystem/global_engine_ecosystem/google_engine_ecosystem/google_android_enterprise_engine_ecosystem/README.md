@@ -1,5 +1,9 @@
-# Android Enterprise — ENGINE ecosystem
+# Android Enterprise / Android Management API — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/android/management/reference/rest
 
-This is the repository's engine view of **Android Enterprise**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents enterprises, policies, devices, applications, enrollment/migration tokens, web apps, operations and provisioning resources for enterprise mobility management.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
