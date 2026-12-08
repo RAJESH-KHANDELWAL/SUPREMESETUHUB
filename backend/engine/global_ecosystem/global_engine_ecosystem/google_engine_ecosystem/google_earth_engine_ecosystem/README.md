@@ -1,5 +1,9 @@
-# Google Earth — ENGINE ecosystem
+# Google Earth Engine — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/earth-engine/reference/rest
 
-This is the repository's engine view of **Google Earth**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents project configuration, algorithms, assets, tables, images, thumbnails, value computations, exports and long-running operations. API version availability and Earth Engine access eligibility apply.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, OAuth authorization, live API connection, or production execution is verified.
