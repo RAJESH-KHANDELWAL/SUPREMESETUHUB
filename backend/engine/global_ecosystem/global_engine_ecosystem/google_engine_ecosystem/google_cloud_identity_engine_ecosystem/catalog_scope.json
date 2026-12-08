@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/identity/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents groups, memberships, devices, device users, allowlisted domains and user invitations."
+    },
+    {
+      "name": "Cloud Identity groups REST resource",
+      "url": "https://docs.cloud.google.com/identity/docs/reference/rest/v1/groups",
+      "source_owner": "Google",
+      "evidence": "Documents group create/get/list/search/patch/delete and security-settings methods, including the group resource representation."
     }
   ],
   "inventory_count": null,
