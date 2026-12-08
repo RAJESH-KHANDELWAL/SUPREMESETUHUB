@@ -16,6 +16,24 @@
       "url": "https://developers.google.com/blogger/docs/3.0/reference",
       "source_owner": "Google",
       "evidence": "Documents REST resources for blogs, posts, pages, comments and user/blog metadata with get/list/insert/update/patch/delete operations."
+    },
+    {
+      "name": "Blogger posts REST resource",
+      "url": "https://developers.google.com/blogger/docs/3.0/reference/posts",
+      "source_owner": "Google",
+      "evidence": "Documents post listing, retrieval, search, insert, delete, update, publish and revert methods."
+    },
+    {
+      "name": "Blogger pages REST resource",
+      "url": "https://developers.google.com/blogger/docs/3.0/reference/pages",
+      "source_owner": "Google",
+      "evidence": "Documents static page list/get/insert/delete/patch/update methods."
+    },
+    {
+      "name": "Blogger comments REST resource",
+      "url": "https://developers.google.com/blogger/docs/3.0/reference/comments",
+      "source_owner": "Google",
+      "evidence": "Documents comment list/get/approve/delete/spam/remove-content methods."
     }
   ],
   "inventory_count": null,
