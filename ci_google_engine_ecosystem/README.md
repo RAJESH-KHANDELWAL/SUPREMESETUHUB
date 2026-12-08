@@ -45,8 +45,11 @@ The current repository inventory contains **147 ENGINE product packages**:
 
 These are repository inventory counts, not Google's official product/API counts. The supplemental namespaces are repository-defined extensions, not a claim that Google publishes an equivalent taxonomy.
 
-The current mapping evidence records **126 packages with official technical evidence**, **21 packages pending technical mapping**, and **0 verified live integrations**. An official API contract or product folder does not prove live Google connectivity, OAuth authorization, or remote workload execution.
+The current mapping evidence records **135 packages with official technical evidence**, **0 packages pending technical mapping**, and **0 verified live integrations**. An official API contract or product folder does not prove live Google connectivity, OAuth authorization, or remote workload execution.
 
 Do not promote a mapping or live-integration status without product-specific official technical evidence and a separately approved, evidenced live test. Never place credentials or tokens in source files, catalogues, or test output.
 
 A non-zero exit code indicates a failed validation step.
+
+
+Final inventory disposition: 135 with official technical evidence; 9 `NO_PUBLIC_API_DOCUMENTED`; 3 `PRODUCT_RETIRED_OR_MERGED`; 0 pending; 0 verified live integrations. No-API and retired categories are not counted as implemented integrations.
