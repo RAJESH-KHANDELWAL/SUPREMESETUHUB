@@ -9,15 +9,26 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Business Profile API REST reference",
+      "url": "https://developers.google.com/my-business/reference/rest/",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "The federated Business Profile API references document account, location, review, post, media, verification and related resources. Separate Performance API documentation covers profile performance metrics. API access and quotas require approved access; not every account automatically receives quota."
+    },
+    {
+      "name": "Business Profile Performance API REST reference",
+      "url": "https://developers.google.com/my-business/reference/performance/rest",
+      "source_owner": "Google",
+      "evidence": "Documents profile performance and search keyword impression metrics; quota/access approval may be required."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "API access and quota approval are separate prerequisites. No product-specific ENGINE adapter, authorization, or live connection is claimed."
+  }
 }
