@@ -16,6 +16,42 @@
       "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents data stores, engines, serving configurations, search/searchLite, answer, recommend, conversations, sessions, schemas, user events and analytics configuration."
+    },
+    {
+      "name": "Discovery Engine DataStores REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores",
+      "source_owner": "Google",
+      "evidence": "Documents DataStore create, delete, get, list, patch, IAM policy and site-search-engine operations."
+    },
+    {
+      "name": "Discovery Engine ServingConfigs REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores.servingConfigs",
+      "source_owner": "Google",
+      "evidence": "Documents serving configuration lifecycle and answer, recommend, search, searchLite and streaming-answer methods."
+    },
+    {
+      "name": "Discovery Engine Conversations REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores.conversations",
+      "source_owner": "Google",
+      "evidence": "Documents conversation creation, retrieval, listing, update, deletion and converse operations."
+    },
+    {
+      "name": "Discovery Engine Sessions REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.collections.engines.sessions",
+      "source_owner": "Google",
+      "evidence": "Documents engine session creation, retrieval, listing, update and deletion; related answer resources are also documented."
+    },
+    {
+      "name": "Discovery Engine Schemas REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores.schemas",
+      "source_owner": "Google",
+      "evidence": "Documents schema create, delete, get, list and patch operations."
+    },
+    {
+      "name": "Discovery Engine UserEvents REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores.userEvents",
+      "source_owner": "Google",
+      "evidence": "Documents user-event collect, import, purge and write operations."
     }
   ],
   "inventory_count": null,
