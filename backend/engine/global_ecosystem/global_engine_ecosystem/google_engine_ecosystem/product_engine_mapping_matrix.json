@@ -3095,6 +3095,26 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Artifact Registry packages REST resource",
+          "url": "https://docs.cloud.google.com/artifact-registry/docs/reference/rest/v1/projects.locations.repositories.packages",
+          "evidence": "Documents package get/list/patch/delete methods within a repository.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Artifact Registry versions REST resource",
+          "url": "https://docs.cloud.google.com/artifact-registry/docs/reference/rest/v1/projects.locations.repositories.packages.versions",
+          "evidence": "Documents package version resources and list/get/update/delete operations.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3590,6 +3610,26 @@
           "url": "https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/reference/rest",
           "source_owner": "Google",
           "evidence": "Recommendations AI migrated to the Retail API, now presented as AI Commerce Search (Retail Search, Browse and Recommendations). The legacy recommendationengine.googleapis.com API is no longer updated; use retail.googleapis.com.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "AI Commerce Search servingConfigs REST resource",
+          "url": "https://docs.cloud.google.com/retail/docs/reference/rest/v2/projects.locations.catalogs.servingConfigs",
+          "evidence": "Documents serving configurations, search and recommendation prediction methods, model selection and personalization settings.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "AI Commerce Search userEvents REST resource",
+          "url": "https://docs.cloud.google.com/retail/docs/reference/rest/v2/projects.locations.catalogs.userEvents",
+          "evidence": "Documents user-event collection, import, purge, rejoin and write methods used by retail search and recommendation systems.",
+          "source_owner": "Google",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
