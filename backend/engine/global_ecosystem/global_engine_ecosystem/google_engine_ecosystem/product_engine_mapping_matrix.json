@@ -158,11 +158,23 @@
     {
       "package": "google_voice_engine_ecosystem",
       "product_slug": "google_voice",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_GOOGLE_VOICE_ADMIN_AUDIT_EVENTS",
+        "QUERY_VOICE_LOG_EVENTS_THROUGH_ADMIN_SDK_REPORTS_API",
+        "FILTER_EVENTS_BY_USER_AND_TIME_WINDOW",
+        "MONITOR_VOICE_AUDIT_EVENT_RETENTION"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Workspace Admin SDK Reports API — Voice activity events",
+          "url": "https://developers.google.com/workspace/admin/reports/reference/rest",
+          "source_owner": "Google",
+          "evidence": "The Reports API activities.list supports the `voice` applicationName for Google Voice log events. This is administrative audit/event retrieval only; it is not a public API for placing calls, managing Voice numbers or reading call content."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_groups_engine_ecosystem",
@@ -1476,11 +1488,23 @@
     {
       "package": "google_travel_engine_ecosystem",
       "product_slug": "google_travel",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_HOTEL_CENTER_ACCOUNT_LINKS_AND_BRANDS",
+        "READ_AND_UPDATE_HOTEL_VIEWS_AND_LISTINGS",
+        "READ_PROPERTY_PERFORMANCE_PARTICIPATION_PRICE_ACCURACY_AND_COVERAGE_REPORTS",
+        "MANAGE_HOTEL_DATA_FOR_TRUSTED_PARTNER_ACCOUNTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Travel Partner API v3 REST reference (Hotel Center only)",
+          "url": "https://developers.google.com/hotels/hotel-prices/api-reference/rest",
+          "source_owner": "Google",
+          "evidence": "The Travel Partner API v3 provides REST resources for Hotel Center account links, brands, hotel views, listings and reports. Access is restricted to trusted hotel partners; this is not a consumer Google Travel booking/search API."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_classroom_engine_ecosystem",
@@ -1508,11 +1532,23 @@
     {
       "package": "google_assignments_engine_ecosystem",
       "product_slug": "google_assignments",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "INTEGRATE_ASSIGNMENTS_LTI_IN_SUPPORTED_LMS_PLATFORMS",
+        "LAUNCH_ASSIGNMENT_WORKFLOWS_THROUGH_LTI_1_1_OR_1_3",
+        "DISTRIBUTE_AND_GRADE_STUDENT_WORK_WITH_WORKSPACE_APPS",
+        "USE_ORIGINALITY_REPORTS_WHERE_EDITION_AND_LMS_SUPPORT_ALLOW"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Workspace LTI / Assignments LTI official integration documentation",
+          "url": "https://support.google.com/edu/assignments/answer/14997308?hl=en",
+          "source_owner": "Google",
+          "evidence": "Assignments LTI is now part of Google Workspace LTI and uses the 1EdTech Learning Tools Interoperability standard. Official Google documentation describes supported LMS integration, assignment distribution and grading; it is an LTI integration, not a standalone Google REST API."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_appsheet_engine_ecosystem",
@@ -1763,11 +1799,24 @@
     {
       "package": "google_workspace_migrate_engine_ecosystem",
       "product_slug": "google_workspace_migrate",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "ORCHESTRATE_GOOGLE_WORKSPACE_DATA_MIGRATION_WITH_APPROVED_ADMIN_SCOPES",
+        "CONNECT_SOURCE_AND_TARGET_WORKSPACE_DOMAINS",
+        "USE_ADMIN_SDK_PEOPLE_GMAIL_CALENDAR_DRIVE_GROUPS_AND_TASKS_APIS_AS_REQUIRED",
+        "AUTHORIZE_DOMAIN_WIDE_DELEGATION_FOR_MIGRATION_SERVICE_ACCOUNTS",
+        "TRACK_MIGRATION_TOOL_JOBS_AND_ERRORS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Workspace Migrate official service-account and API requirements",
+          "url": "https://support.google.com/workspacemigrate/answer/10839762?hl=en",
+          "source_owner": "Google",
+          "evidence": "Google Workspace Migrate is an installed migration platform, not a general-purpose public REST API. Official setup docs list the underlying Google APIs and required service-account/domain-wide delegation scopes, including the migrate.deployment.interop scope."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API, protocol or admin workflow; no broader consumer-product API, ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_authentication_engine_ecosystem",
