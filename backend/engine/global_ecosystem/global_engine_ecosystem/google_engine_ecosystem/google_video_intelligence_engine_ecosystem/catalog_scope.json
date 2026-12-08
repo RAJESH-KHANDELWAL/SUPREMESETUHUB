@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/video-intelligence/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents video annotation and long-running operation resources; product documentation describes video object, scene, explicit-content and speech analysis."
+    },
+    {
+      "name": "Video Intelligence videos.annotate method",
+      "url": "https://docs.cloud.google.com/video-intelligence/docs/reference/rest/v1/videos/annotate",
+      "source_owner": "Google",
+      "evidence": "Documents asynchronous video annotation, feature selection, and retrieval of progress/results through long-running Operations."
     }
   ],
   "inventory_count": null,
