@@ -16,6 +16,36 @@
       "url": "https://developers.google.com/wallet/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents issuer and pass class/object resources for event tickets, flights, loyalty, transit, gift cards and generic passes, with get/insert/list/patch/update and message operations."
+    },
+    {
+      "name": "Google Wallet issuers resource",
+      "url": "https://developers.google.com/wallet/reference/rest/v1/issuer",
+      "source_owner": "Google",
+      "evidence": "Documents issuer retrieval and listing."
+    },
+    {
+      "name": "Google Wallet generic classes resource",
+      "url": "https://developers.google.com/wallet/reference/rest/v1/genericclass",
+      "source_owner": "Google",
+      "evidence": "Documents generic pass class get/insert/list/patch/update methods."
+    },
+    {
+      "name": "Google Wallet generic objects resource",
+      "url": "https://developers.google.com/wallet/reference/rest/v1/genericobject",
+      "source_owner": "Google",
+      "evidence": "Documents generic pass object get/insert/list/patch/update and message operations."
+    },
+    {
+      "name": "Google Wallet event ticket class resource",
+      "url": "https://developers.google.com/wallet/reference/rest/v1/eventticketclass",
+      "source_owner": "Google",
+      "evidence": "Documents event ticket class resource operations."
+    },
+    {
+      "name": "Google Wallet event ticket object resource",
+      "url": "https://developers.google.com/wallet/reference/rest/v1/eventticketobject",
+      "source_owner": "Google",
+      "evidence": "Documents event ticket object resource operations."
     }
   ],
   "inventory_count": null,
