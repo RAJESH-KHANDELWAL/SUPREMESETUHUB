@@ -11,12 +11,17 @@
   "classification_note": "ENGINE is a repository-defined technical view, not Google's published architecture taxonomy.",
   "official_sources": [
     {
-      "name": "Vertex AI official documentation",
-      "url": "https://cloud.google.com/vertex-ai/docs",
+      "name": "Gemini Enterprise Agent Platform REST API reference",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest",
       "source_owner": "Google",
-      "evidence_status": "VERIFIED_OFFICIAL_PRODUCT_DOCUMENTATION"
+      "evidence": "Google's current Cloud documentation presents Gemini Enterprise Agent Platform API REST resources for endpoints, models, deployments, prediction, embeddings and generation. Existing Vertex AI terminology and service compatibility must be checked per API/version; do not assume a simple product rename for every feature."
     }
   ],
-  "mapping_status": "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
-  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation."
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only and limited to the documented product surface. API keys/OAuth, billing, IAM permissions and model/service availability remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }
