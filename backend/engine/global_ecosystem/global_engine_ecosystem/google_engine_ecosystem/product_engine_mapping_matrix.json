@@ -4514,6 +4514,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Logging entries.write method",
+          "url": "https://docs.cloud.google.com/logging/docs/reference/v2/rest/v2/entries/write",
+          "source_owner": "Google",
+          "evidence": "Documents the entries.write HTTP method, request body, partial-success behavior and logging.logEntries.create permission.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4542,6 +4552,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Monitoring projects.alertPolicies REST resource",
+          "url": "https://docs.cloud.google.com/monitoring/api/ref_v3/rest/v3/projects.alertPolicies",
+          "source_owner": "Google",
+          "evidence": "Documents alert policy create/get/list/patch/delete methods and alert conditions, notification channels and strategies.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -4569,6 +4589,16 @@
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Build projects.builds REST resource",
+          "url": "https://docs.cloud.google.com/build/docs/api/reference/rest/v1/projects.builds",
+          "source_owner": "Google",
+          "evidence": "Documents build create/get/list/approve/cancel/retry operations and the Build resource.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
@@ -5110,6 +5140,16 @@
           "source_owner": "Google",
           "evidence": "Documents the Natural Language API v2 REST service and its text-analysis methods. Capability mapping is limited to documented analysis operations and does not imply custom model training or unrelated Vertex AI functions.",
           "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Natural Language sentiment analysis guide",
+          "url": "https://docs.cloud.google.com/natural-language/docs/analyzing-sentiment",
+          "source_owner": "Google",
+          "evidence": "Documents the documents:analyzeSentiment method, request structure, Cloud Storage input option and sentiment response interpretation.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
