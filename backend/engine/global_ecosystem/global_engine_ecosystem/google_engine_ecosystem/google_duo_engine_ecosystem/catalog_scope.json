@@ -9,13 +9,21 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "PRODUCT_RETIRED_OR_MERGED",
+  "official_sources": [
+    {
+      "name": "Google official Duo-to-Meet transition announcement",
+      "url": "https://blog.google/products-and-platforms/products/duo/duo-meet/",
+      "source_owner": "Google",
+      "evidence": "Google Duo was upgraded and merged into Google Meet in 2022. Meet APIs are not a drop-in replacement for every consumer Duo calling feature; the legacy Duo product is not mapped as an independent API."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
-    "adapter_status": "NOT_CONFIGURED",
+    "adapter_status": "NOT_APPLICABLE",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
-  }
+    "implementation_note": "Product is retired or merged. Do not implement a standalone legacy product adapter; use only supported successor products where their APIs match the required use case."
+  },
+  "mapping_status_reason": "Google Duo was upgraded and merged into Google Meet in 2022. Meet APIs are not a drop-in replacement for every consumer Duo calling feature; the legacy Duo product is not mapped as an independent API."
 }
