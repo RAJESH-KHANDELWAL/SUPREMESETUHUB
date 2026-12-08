@@ -9,15 +9,20 @@
     "engine"
   ],
   "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Photos Library API REST reference",
+      "url": "https://developers.google.com/photos/library/reference/rest/",
       "source_owner": "Google",
-      "evidence": "Product appears in Google's official products directory; this listing alone does not prove the internal technical architecture of this domain."
+      "evidence": "The Library API manages only media and albums created by the calling application; the Photos Picker API is the supported user-mediated selection path for other library content. Do not claim unrestricted access to a user's entire Photos library."
     }
   ],
   "inventory_count": null,
-  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation."
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped for this product. No product-specific ENGINE adapter, OAuth authorization, or live connection is claimed."
+  }
 }
