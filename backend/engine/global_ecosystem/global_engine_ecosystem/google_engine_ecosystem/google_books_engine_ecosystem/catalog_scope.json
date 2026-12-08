@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/books/docs/v1/reference",
       "source_owner": "Google",
       "evidence": "Documents REST resources for volume search/retrieval and public bookshelf listing/retrieval. Private library methods and broader account access are not implied."
+    },
+    {
+      "name": "Google Books Volume REST resource",
+      "url": "https://developers.google.com/books/docs/v1/reference/volumes",
+      "source_owner": "Google",
+      "evidence": "Documents the Volume resource and books.volumes.list/get methods, including the distinction between public volume data and authenticated private bookshelf data."
     }
   ],
   "inventory_count": null,
