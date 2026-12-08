@@ -667,6 +667,26 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Tasks tasklists REST resource reference",
+          "url": "https://developers.google.com/workspace/tasks/reference/rest/v1/tasklists",
+          "source_owner": "Google",
+          "evidence": "The tasklists resource documents list, get, insert, patch, update and delete operations for a user's task lists.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Tasks tasks REST resource reference",
+          "url": "https://developers.google.com/workspace/tasks/reference/rest/v1/tasks",
+          "source_owner": "Google",
+          "evidence": "The tasks resource documents list, get, insert, patch, update, delete, move and clear operations for tasks in a task list.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1030,6 +1050,26 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Routes API v2 computeRoutes method",
+          "url": "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+          "source_owner": "Google",
+          "evidence": "The computeRoutes method returns primary and optional alternate routes for specified terminal and intermediate waypoints through a POST REST endpoint.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Routes API v2 computeRouteMatrix method",
+          "url": "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRouteMatrix",
+          "source_owner": "Google",
+          "evidence": "The computeRouteMatrix method calculates route information for each origin-destination combination through a REST endpoint.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1167,6 +1207,26 @@
           "evidence": "Official Search Console API reference documents Search Analytics, Sitemaps, Sites and URL Inspection services, including query, submit, list, get, add and delete operations.",
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Search Console Search Analytics query method",
+          "url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+          "source_owner": "Google",
+          "evidence": "The query method retrieves Search traffic data for a verified site with filters, date ranges and grouping dimensions.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Search Console URL Inspection API reference",
+          "url": "https://developers.google.com/webmaster-tools/v1/urlInspection.index/inspect",
+          "source_owner": "Google",
+          "evidence": "The URL Inspection inspect method returns information about the indexed version of a specified URL for a Search Console property.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
@@ -1972,6 +2032,36 @@
           "evidence": "Official Cloud DNS API REST reference documents managed zones, resource record sets, changes, DNS keys and locations.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Cloud DNS managedZones REST resource reference",
+          "url": "https://cloud.google.com/dns/docs/reference/rest/v1/managedZones",
+          "source_owner": "Google",
+          "evidence": "The managedZones resource documents operations for creating, retrieving, listing, updating and deleting managed DNS zones.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Cloud DNS resourceRecordSets REST resource reference",
+          "url": "https://cloud.google.com/dns/docs/reference/rest/v1/resourceRecordSets",
+          "source_owner": "Google",
+          "evidence": "The resourceRecordSets resource documents create, delete, get, list and patch operations for DNS records.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Cloud DNS changes REST resource reference",
+          "url": "https://cloud.google.com/dns/docs/reference/rest/v1/changes",
+          "source_owner": "Google",
+          "evidence": "The changes resource documents create, get and list operations for atomic updates to a managed zone's ResourceRecordSet collection.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
