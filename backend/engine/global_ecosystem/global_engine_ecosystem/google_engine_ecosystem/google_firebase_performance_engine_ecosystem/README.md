@@ -1,10 +1,9 @@
-# Firebase Performance Monitoring — ENGINE namespace
+# Firebase Performance Monitoring SDK — ENGINE ecosystem
 
-- Canonical product ID: `firebase_performance`
-- CORE package: `google_firebase_performance_core_ecosystem`
-- API package: `google_firebase_performance_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://firebase.google.com/docs/reference/android/com/google/firebase/perf/FirebasePerformance
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Documents the FirebasePerformance SDK surface for collection controls, custom traces and HTTP metrics. Performance Monitoring is an app SDK that sends telemetry to Firebase; no public REST API for querying the full Performance dashboard data is established by this reference.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
