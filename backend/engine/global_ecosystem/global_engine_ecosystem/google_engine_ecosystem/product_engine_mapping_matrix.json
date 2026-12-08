@@ -2253,6 +2253,36 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube Analytics reports query method",
+          "url": "https://developers.google.com/youtube/analytics/reference/reports/query",
+          "source_owner": "Google",
+          "evidence": "Documents channel/content-owner analytics report queries with metrics, dimensions, filters and sorting.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube Analytics groups resource",
+          "url": "https://developers.google.com/youtube/analytics/reference/groups",
+          "source_owner": "Google",
+          "evidence": "Documents list/insert/update/delete of Analytics groups; membership requires groupItems methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "YouTube Analytics groupItems resource",
+          "url": "https://developers.google.com/youtube/analytics/reference/groupItems",
+          "source_owner": "Google",
+          "evidence": "Documents list/insert/delete of items in Analytics groups.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2471,6 +2501,56 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Translation v3 projects translateText method",
+          "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects/translateText",
+          "source_owner": "Google",
+          "evidence": "Documents synchronous text translation.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Translation v3 projects detectLanguage method",
+          "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects/detectLanguage",
+          "source_owner": "Google",
+          "evidence": "Documents source-language detection.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Translation v3 projects supportedLanguages method",
+          "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects/supportedLanguages",
+          "source_owner": "Google",
+          "evidence": "Documents retrieval of supported translation languages.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Translation v3 locations translateDocument method",
+          "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects.locations/translateDocument",
+          "source_owner": "Google",
+          "evidence": "Documents synchronous document translation.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Translation v3 locations glossaries resource",
+          "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects.locations.glossaries",
+          "source_owner": "Google",
+          "evidence": "Documents glossary create/get/list/patch/delete operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2498,6 +2578,46 @@
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Speech-to-Text v2 recognizers resource",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers",
+          "source_owner": "Google",
+          "evidence": "Documents recognizer create/get/list/patch/delete, synchronous recognize and asynchronous batchRecognize.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Speech-to-Text v2 phraseSets resource",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.phraseSets",
+          "source_owner": "Google",
+          "evidence": "Documents phrase set create/get/list/patch/delete and undelete.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Speech-to-Text v2 customClasses resource",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.customClasses",
+          "source_owner": "Google",
+          "evidence": "Documents custom class create/get/list/patch/delete and undelete.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Speech-to-Text v2 operations resource",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.operations",
+          "source_owner": "Google",
+          "evidence": "Documents long-running operation get/list/cancel/delete methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
@@ -2768,6 +2888,56 @@
           "url": "https://developers.google.com/wallet/reference/rest",
           "source_owner": "Google",
           "evidence": "Documents issuer and pass class/object resources for event tickets, flights, loyalty, transit, gift cards and generic passes, with get/insert/list/patch/update and message operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Wallet issuers resource",
+          "url": "https://developers.google.com/wallet/reference/rest/v1/issuer",
+          "source_owner": "Google",
+          "evidence": "Documents issuer retrieval and listing.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Wallet generic classes resource",
+          "url": "https://developers.google.com/wallet/reference/rest/v1/genericclass",
+          "source_owner": "Google",
+          "evidence": "Documents generic pass class get/insert/list/patch/update methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Wallet generic objects resource",
+          "url": "https://developers.google.com/wallet/reference/rest/v1/genericobject",
+          "source_owner": "Google",
+          "evidence": "Documents generic pass object get/insert/list/patch/update and message operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Wallet event ticket class resource",
+          "url": "https://developers.google.com/wallet/reference/rest/v1/eventticketclass",
+          "source_owner": "Google",
+          "evidence": "Documents event ticket class resource operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Wallet event ticket object resource",
+          "url": "https://developers.google.com/wallet/reference/rest/v1/eventticketobject",
+          "source_owner": "Google",
+          "evidence": "Documents event ticket object resource operations.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
