@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/monitoring/api/ref_v3/rest",
       "source_owner": "Google",
       "evidence": "Documents time series, alert policies, alerts, groups, metric descriptors and monitored resource descriptors."
+    },
+    {
+      "name": "Cloud Monitoring projects.alertPolicies REST resource",
+      "url": "https://docs.cloud.google.com/monitoring/api/ref_v3/rest/v3/projects.alertPolicies",
+      "source_owner": "Google",
+      "evidence": "Documents alert policy create/get/list/patch/delete methods and alert conditions, notification channels and strategies."
     }
   ],
   "inventory_count": null,
