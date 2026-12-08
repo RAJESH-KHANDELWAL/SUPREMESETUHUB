@@ -313,11 +313,24 @@
     {
       "package": "google_sites_engine_ecosystem",
       "product_slug": "google_sites",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_CLASSIC_GOOGLE_SITES_ONLY",
+        "CREATE_AND_UPDATE_CLASSIC_SITE_PAGES",
+        "MANAGE_CLASSIC_SITE_ATTACHMENTS_AND_CONTENT",
+        "READ_CLASSIC_SITE_REVISIONS_AND_ACTIVITY",
+        "MANAGE_CLASSIC_SITE_SHARING_AND_TEMPLATES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Sites Data API (classic Sites only; deprecated)",
+          "url": "https://developers.google.com/workspace/sites",
+          "source_owner": "Google",
+          "evidence": "The Sites Data API is deprecated and can access only classic Google Sites, not the rebuilt Sites product launched in 2016. Mapping is historical/legacy compatibility only; do not use as a new Sites integration."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_keep_engine_ecosystem",
@@ -413,11 +426,25 @@
     {
       "package": "google_firebase_engine_ecosystem",
       "product_slug": "firebase",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "LIST_AND_MANAGE_FIREBASE_PROJECTS",
+        "ADD_OR_REMOVE_FIREBASE_RESOURCES",
+        "MANAGE_ANDROID_IOS_AND_WEB_APPS",
+        "READ_ADMIN_SDK_CONFIG",
+        "LINK_AND_UNLINK_GOOGLE_ANALYTICS",
+        "TRACK_LONG_RUNNING_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Firebase Management API REST reference",
+          "url": "https://firebase.google.com/docs/reference/firebase-management/rest",
+          "source_owner": "Google",
+          "evidence": "Documents programmatic setup and management of Firebase projects, project resources and Firebase apps, including Android/iOS/web apps and Analytics linking. This is project-management scope, not the full set of Firebase service APIs."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_maps_platform_engine_ecosystem",
@@ -528,11 +555,22 @@
     {
       "package": "google_search_engine_ecosystem",
       "product_slug": "google_search",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "QUERY_CONFIGURED_PROGRAMMABLE_SEARCH_ENGINES",
+        "RETRIEVE_WEB_AND_IMAGE_SEARCH_RESULTS",
+        "PAGINATE_AND_FILTER_SEARCH_RESULTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Custom Search JSON API / Programmable Search Engine reference",
+          "url": "https://developers.google.com/custom-search/v1/overview",
+          "source_owner": "Google",
+          "evidence": "Documents a REST API for querying a configured Programmable Search Engine. The API is closed to new customers; existing customers must transition by January 1, 2027. This is not unrestricted Google Search access."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_search_console_engine_ecosystem",
@@ -689,29 +727,68 @@
     {
       "package": "google_gemini_engine_ecosystem",
       "product_slug": "google_gemini",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_STATEFUL_MODEL_INTERACTIONS",
+        "GENERATE_MULTIMODAL_CONTENT",
+        "STREAM_MODEL_OUTPUT",
+        "CALL_TOOLS_AND_FUNCTIONS",
+        "RUN_AGENT_INTERACTIONS_AND_BACKGROUND_TASKS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Gemini API documentation (Interactions API)",
+          "url": "https://ai.google.dev/gemini-api/docs",
+          "source_owner": "Google",
+          "evidence": "Google's current default API is the Interactions API (GA, June 2026), a stateful REST interface for Gemini models and agents. GenerateContent remains supported but is treated as legacy for new projects."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_vertex_ai_engine_ecosystem",
       "product_slug": "vertex_ai",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_MODELS_AND_ENDPOINTS",
+        "DEPLOY_AND_UNDEPLOY_MODELS",
+        "RUN_PREDICTION_AND_EXPLANATION",
+        "GENERATE_AND_STREAM_MULTIMODAL_CONTENT",
+        "MANAGE_MODEL_VERSIONS_AND_IAM",
+        "RUN_EMBEDDING_AND_TOKEN_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Gemini Enterprise Agent Platform REST API reference (successor to Vertex AI branding)",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Google's current Cloud documentation presents Gemini Enterprise Agent Platform API REST resources for endpoints, models, deployments, prediction, embeddings and generation. Existing Vertex AI terminology and service compatibility must be checked per API/version; do not assume a simple product rename for every feature."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_ai_studio_engine_ecosystem",
       "product_slug": "google_ai_studio",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_GEMINI_API_KEYS_IN_AI_STUDIO",
+        "PROTOTYPE_AND_TEST_GEMINI_INTERACTIONS",
+        "CALL_GEMINI_INTERACTIONS_API_FROM_REST_OR_SDK",
+        "MONITOR_API_USAGE_AND_PROJECT_CONFIGURATION"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google AI Studio / Gemini API getting started",
+          "url": "https://aistudio.google.com/docs/get-started",
+          "source_owner": "Google",
+          "evidence": "AI Studio creates/manages API keys and provides the developer interface for the Gemini API. The callable API is the Gemini Interactions API; AI Studio itself is not a separate general-purpose REST service."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_colab_engine_ecosystem",
@@ -770,11 +847,25 @@
     {
       "package": "google_looker_engine_ecosystem",
       "product_slug": "looker",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "AUTHENTICATE_TO_LOOKER_INSTANCES",
+        "RUN_AND_RETRIEVE_QUERIES",
+        "MANAGE_USERS_AND_ROLES",
+        "MANAGE_DASHBOARDS_AND_CONTENT",
+        "MANAGE_SCHEDULES_AND_ALERTS",
+        "MANAGE_INSTANCE_CONFIGURATION"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Looker API 4.0 reference",
+          "url": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest",
+          "source_owner": "Google",
+          "evidence": "Documents Looker's JSON REST API for query execution, content, users, schedules, alerts and administration. Requires an instance-specific API host and configured API credentials/service account; API 3.1 is removed."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_cloud_storage_engine_ecosystem",
@@ -1038,11 +1129,23 @@
     {
       "package": "google_play_books_engine_ecosystem",
       "product_slug": "google_play_books",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SEARCH_AND_READ_BOOK_VOLUMES",
+        "READ_BOOK_METADATA_AND_CONTENT_LINKS",
+        "READ_PUBLIC_AND_AUTHORIZED_BOOKSHELVES",
+        "MANAGE_AUTHORIZED_MY_LIBRARY_BOOKSHELF_ITEMS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Books API v1 reference (Play Books content discovery scope)",
+          "url": "https://developers.google.com/books/docs/v1/reference",
+          "source_owner": "Google",
+          "evidence": "The public Google Books API provides volume search/retrieval and bookshelf resources, including authorized My Library methods. This does not expose the consumer Play Books storefront or purchase-management APIs."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_news_engine_ecosystem",
@@ -1396,11 +1499,24 @@
     {
       "package": "google_blogger_engine_ecosystem",
       "product_slug": "google_blogger",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "LIST_AND_READ_BLOGS",
+        "CREATE_AND_UPDATE_BLOG_POSTS",
+        "MANAGE_PAGES_AND_COMMENTS",
+        "READ_BLOG_PAGE_VIEWS_AND_USER_INFO",
+        "DELETE_SUPPORTED_BLOG_CONTENT"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Blogger API v3 REST reference",
+          "url": "https://developers.google.com/blogger/docs/3.0/reference",
+          "source_owner": "Google",
+          "evidence": "Documents REST resources for blogs, posts, pages, comments and user/blog metadata with get/list/insert/update/patch/delete operations."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_books_engine_ecosystem",
@@ -1564,11 +1680,23 @@
     {
       "package": "google_endpoint_management_engine_ecosystem",
       "product_slug": "google_endpoint_management",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_ANDROID_DEVICE_FLEETS_THROUGH_ANDROID_MANAGEMENT_API",
+        "MANAGE_CHROME_BROWSER_AND_CHROMEOS_DEVICES_THROUGH_CHROME_MANAGEMENT_API",
+        "READ_DEVICE_TELEMETRY_AND_REPORTS",
+        "MANAGE_ENROLLMENT_AND_CERTIFICATE_PROVISIONING"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Android Management API and Chrome Management API references",
+          "url": "https://developers.google.com/android/management/reference/rest",
+          "source_owner": "Google",
+          "evidence": "This package is a bounded cross-product endpoint-management scope: Android Management API for Android fleets and Chrome Management API for ChromeOS/Chrome Browser fleets. It is not a single Google Endpoint Management API."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_workspace_migrate_engine_ecosystem",
@@ -2194,11 +2322,24 @@
     {
       "package": "google_recommendations_ai_engine_ecosystem",
       "product_slug": "google_recommendations_ai",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "RUN_PERSONALIZED_RETAIL_SEARCH_AND_BROWSE",
+        "GENERATE_PRODUCT_RECOMMENDATIONS",
+        "MANAGE_CATALOG_AND_USER_EVENTS",
+        "MANAGE_SERVING_CONFIGURATIONS_AND_MODELS",
+        "READ_RETAIL_ANALYTICS_WHERE_SUPPORTED"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "AI Commerce Search / Retail API REST reference (successor to Recommendations AI)",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Recommendations AI migrated to the Retail API, now presented as AI Commerce Search (Retail Search, Browse and Recommendations). The legacy recommendationengine.googleapis.com API is no longer updated; use retail.googleapis.com."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_adsense_engine_ecosystem",
@@ -2456,11 +2597,24 @@
     {
       "package": "google_android_enterprise_engine_ecosystem",
       "product_slug": "engine_extension_android_enterprise",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_ANDROID_ENTERPRISES_AND_POLICIES",
+        "ENROLL_AND_MANAGE_ANDROID_DEVICES",
+        "MANAGE_ENROLLMENT_AND_MIGRATION_TOKENS",
+        "MANAGE_APPLICATIONS_AND_WEB_APPS",
+        "READ_DEVICE_STATE_AND_OPERATIONS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Android Management API REST reference",
+          "url": "https://developers.google.com/android/management/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Documents enterprises, policies, devices, applications, enrollment/migration tokens, web apps, operations and provisioning resources for enterprise mobility management."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_chrome_engine_ecosystem",
@@ -2580,20 +2734,47 @@
     {
       "package": "google_people_engine_ecosystem",
       "product_slug": "engine_extension_people",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_AUTHENTICATED_USER_PROFILE",
+        "LIST_AND_SEARCH_CONTACTS",
+        "CREATE_UPDATE_AND_DELETE_CONTACTS",
+        "MANAGE_CONTACT_GROUPS_AND_MEMBERS",
+        "READ_DOMAIN_DIRECTORY_PEOPLE_WHERE_AUTHORIZED"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google People API REST reference",
+          "url": "https://developers.google.com/people/api/rest",
+          "source_owner": "Google",
+          "evidence": "Documents profile, people connections, contacts, contact groups and directory people resources. Data access is constrained by user consent, OAuth scopes and Workspace directory permissions."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_play_engine_ecosystem",
       "product_slug": "engine_extension_play",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_PLAY_APP_EDITS_AND_RELEASE_TRACKS",
+        "UPLOAD_APK_AND_APP_BUNDLE_ARTIFACTS",
+        "MANAGE_STORE_LISTINGS_AND_APP_DETAILS",
+        "VERIFY_IN_APP_PURCHASES_AND_SUBSCRIPTIONS",
+        "READ_ORDERS_AND_PROCESS_SUPPORTED_REFUNDS",
+        "MANAGE_DEVELOPER_ACCOUNT_USERS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Play Developer API REST reference",
+          "url": "https://developers.google.com/android-publisher/api-ref/rest",
+          "source_owner": "Google",
+          "evidence": "Documents Android Publisher v3 app edits, APK/AAB uploads, tracks, listings, purchases/subscriptions, orders and developer account users. Requires explicit Play Console account permissions and configured API access."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_tensorflow_engine_ecosystem",
