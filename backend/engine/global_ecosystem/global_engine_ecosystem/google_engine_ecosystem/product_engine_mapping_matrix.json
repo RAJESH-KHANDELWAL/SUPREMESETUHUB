@@ -1736,6 +1736,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "aistudio.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Gemini API REST reference",
+          "url": "https://ai.google.dev/api",
+          "source_owner": "Google",
+          "evidence": "Documents the callable Gemini API REST surface, including model resources and generateContent/token-counting operations. This is API evidence for the Gemini service used through AI Studio, not a separate AI Studio backend API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "ai.google.dev",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -3809,6 +3819,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Fonts CSS API",
+          "url": "https://developers.google.com/fonts/docs/css2",
+          "source_owner": "Google",
+          "evidence": "Documents the CSS2 web-font delivery API, including family/axis request syntax, variable-font ranges, response stylesheet behavior and browser integration. This complements the Developer API's font metadata listing.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -5745,6 +5765,16 @@
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Directions API (Legacy) overview",
+          "url": "https://developers.google.com/maps/documentation/directions/overview",
+          "source_owner": "Google",
+          "evidence": "Documents the HTTP directions service, origin/destination and waypoint inputs, supported travel modes, route/leg/step response structure, JSON/XML formats and migration context. This remains legacy evidence, not a recommendation for new integrations.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -5836,6 +5866,16 @@
           "evidence": "Documents application, player, achievement, event, leaderboard, score, snapshot and stats resources for Play Games Services v1.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Set up Google Play Games Services",
+          "url": "https://developer.android.com/games/pgs/console/setup",
+          "source_owner": "Google",
+          "evidence": "Documents Play Console game-project setup, Google Cloud project linking, API enablement, developer permissions and credential configuration required before using Play Games Services.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developer.android.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
@@ -5965,6 +6005,16 @@
           "evidence": "The Android API reference documents platform framework and library APIs for Android application development. It is an on-device SDK surface, not a single Google server-side API.",
           "evidence_type": "SDK_OR_PLATFORM_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Android app fundamentals",
+          "url": "https://developer.android.com/guide/components/fundamentals",
+          "source_owner": "Google",
+          "evidence": "Documents Android application components and platform lifecycle concepts, including activities, services, broadcast receivers and content providers. It complements the platform API reference as framework-level SDK documentation, not a server API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developer.android.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
@@ -6108,6 +6158,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Fit migration guide",
+          "url": "https://developer.android.com/health-and-fitness/health-connect/migration/fit",
+          "source_owner": "Google",
+          "evidence": "Documents the end-of-2026 Google Fit API support window and migration paths to Health Connect for mobile-centric use cases or Google Health API for cloud integrations. This is lifecycle/migration evidence, not a new Fit API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developer.android.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -6134,6 +6194,16 @@
           "evidence": "Google Health API v4 is the supported successor to the legacy Fitbit Web API, which was turned off on November 2, 2026. It provides user profile/settings, health data points, paired devices and subscriber notifications; supported data types and scopes vary by release.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "About the Google Health API",
+          "url": "https://developers.google.com/health/about",
+          "source_owner": "Google",
+          "evidence": "Documents the Fitbit Web API shutdown and migration to Google Health API, including supported Fitbit/Pixel Watch data sources and evolving data-type availability. The package's legacy Fitbit scope must not imply that old Fitbit OAuth endpoints remain operational.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
@@ -6163,6 +6233,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "api.flutter.dev",
           "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
+        },
+        {
+          "name": "Flutter architectural overview",
+          "url": "https://docs.flutter.dev/resources/architectural-overview",
+          "source_owner": "Google",
+          "evidence": "Documents Flutter's framework, engine, embedder and runner layers, including rendering, Dart runtime and platform integration boundaries. It complements the SDK API reference and clarifies that Flutter Engine is an app runtime component, not a hosted Google REST API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "docs.flutter.dev",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -6432,6 +6512,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "www.tensorflow.org",
           "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
+        },
+        {
+          "name": "TensorFlow Serving RESTful API",
+          "url": "https://www.tensorflow.org/tfx/serving/api_rest",
+          "source_owner": "Google",
+          "evidence": "Documents TensorFlow ModelServer REST endpoints for model status, metadata, classification, regression and prediction, with JSON request/response formats. This is a separately deployed TensorFlow Serving surface, not a Google-hosted SaaS API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "www.tensorflow.org",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -6520,6 +6610,16 @@
           "source_owner": "Google",
           "evidence": "Navigation Connect is the current preview API for creating trips, launching Google Maps or Waze navigation and receiving real-time trip data. The Waze Transport SDK ended support on November 1, 2026; Navigation Connect requires app verification and driver consent.",
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Set up the Navigation Connect API",
+          "url": "https://developers.google.com/maps/documentation/navigation/connect/setup-api",
+          "source_owner": "Google",
+          "evidence": "Documents Navigation Connect API enablement and mandatory app verification steps before an application can connect to Google Maps or Waze and receive trip data. This is the supported successor path; the Waze Transport SDK ended support on November 1, 2026.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
