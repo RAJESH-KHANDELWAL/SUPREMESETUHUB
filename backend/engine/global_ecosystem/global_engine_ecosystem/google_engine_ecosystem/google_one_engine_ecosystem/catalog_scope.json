@@ -9,15 +9,21 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google One official product documentation",
+      "url": "https://one.google.com/about",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Official product documentation describes consumer storage, backup and membership features; no public developer API for managing Google One subscriptions or member benefits was found in Google's developer documentation."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "mapping_status_reason": "Official product documentation describes consumer storage, backup and membership features; no public developer API for managing Google One subscriptions or member benefits was found in Google's developer documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_APPLICABLE",
+    "live_connection_verified": false,
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Do not create a speculative adapter or treat consumer product web endpoints as supported APIs."
+  }
 }
