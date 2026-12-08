@@ -305,6 +305,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Admin SDK Reports API activities.list method reference — Voice",
+          "url": "https://developers.google.com/workspace/admin/reports/reference/rest/v1/activities/list",
+          "source_owner": "Google",
+          "evidence": "The activities.list method retrieves activity records by applicationName and explicitly lists `voice` as a supported application, enabling Workspace Voice administrative audit-event retrieval.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -422,6 +432,26 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Docs documents.get method reference",
+          "url": "https://developers.google.com/workspace/docs/api/reference/rest/v1/documents/get",
+          "source_owner": "Google",
+          "evidence": "The documents.get method retrieves the latest version of a specified document by documentId.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Docs documents resource reference",
+          "url": "https://developers.google.com/workspace/docs/api/reference/rest/v1/documents",
+          "source_owner": "Google",
+          "evidence": "The documents resource defines get, create and batchUpdate methods for reading, creating and applying updates to document content and structure.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -447,6 +477,26 @@
           "evidence": "Official Google Sheets API v4 REST reference documents spreadsheets, sheets, values and developerMetadata resources for reading and writing spreadsheet data.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Sheets spreadsheets resource reference",
+          "url": "https://developers.google.com/workspace/sheets/api/reference/rest/v4/spreadsheets",
+          "source_owner": "Google",
+          "evidence": "The spreadsheets resource defines create, get, getByDataFilter and batchUpdate operations for spreadsheet-level content and structure.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Sheets values.batchUpdate method reference",
+          "url": "https://developers.google.com/workspace/sheets/api/reference/rest/v4/spreadsheets.values/batchUpdate",
+          "source_owner": "Google",
+          "evidence": "The values.batchUpdate method sets values in one or more spreadsheet ranges using ValueRange request data.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "RESOURCE_METHOD_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
