@@ -16,6 +16,30 @@
       "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
       "source_owner": "Google",
       "evidence": "The official Compute Engine REST reference documents networks, subnetworks, routes, network attachments, firewall policies and methods for peering, CIDR expansion and effective firewall retrieval."
+    },
+    {
+      "name": "Compute Engine networks REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/networks",
+      "source_owner": "Google",
+      "evidence": "Documents VPC networks, network peering and effective firewall retrieval."
+    },
+    {
+      "name": "Compute Engine subnetworks REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/subnetworks",
+      "source_owner": "Google",
+      "evidence": "Documents subnetworks and IP range configuration."
+    },
+    {
+      "name": "Compute Engine routes REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/routes",
+      "source_owner": "Google",
+      "evidence": "Documents VPC network route resources."
+    },
+    {
+      "name": "Compute Engine networkAttachments REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/networkAttachments",
+      "source_owner": "Google",
+      "evidence": "Documents network attachment resources."
     }
   ],
   "inventory_count": null,
