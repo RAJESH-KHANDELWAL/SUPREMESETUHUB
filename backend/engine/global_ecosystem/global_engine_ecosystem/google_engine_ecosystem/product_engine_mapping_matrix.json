@@ -48,7 +48,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Official Gmail API documentation reviewed for REST resources, message operations, and OAuth scope boundaries. Evidence supports a technical capability map only; no ENGINE client or live Gmail connection is claimed."
+      "notes": "The ENGINE layer implements only an injected send_email adapter that validates a narrow payload and delegates to a host-supplied API service. It does not create OAuth credentials, acquire or refresh tokens, configure a Google API client, or verify a live mailbox connection. Other Gmail REST capabilities listed here are official documentation scope, not implemented ENGINE operations."
     },
     {
       "package": "google_chat_engine_ecosystem",
