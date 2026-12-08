@@ -15,7 +15,9 @@
       "name": "Google official Duo-to-Meet transition announcement",
       "url": "https://blog.google/products-and-platforms/products/duo/duo-meet/",
       "source_owner": "Google",
-      "evidence": "Google Duo was upgraded and merged into Google Meet in 2022. Meet APIs are not a drop-in replacement for every consumer Duo calling feature; the legacy Duo product is not mapped as an independent API."
+      "evidence": "Google announced the Duo experience upgrade and consolidation into Google Meet in 2022. Meet APIs are not assumed to be a drop-in replacement for every former consumer Duo calling feature.",
+      "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
