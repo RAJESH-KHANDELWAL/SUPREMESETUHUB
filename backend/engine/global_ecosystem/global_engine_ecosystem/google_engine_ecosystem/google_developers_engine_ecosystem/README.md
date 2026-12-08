@@ -1,10 +1,9 @@
-# Google Developers — ENGINE namespace
+# Google Developer Knowledge API — ENGINE ecosystem
 
-- Canonical product ID: `google_developers`
-- CORE package: `google_developers_core_ecosystem`
-- API package: `google_developers_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/knowledge/api
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+The Developer Knowledge API provides REST/RPC, official client libraries and an MCP server with search_documents, get_documents and answer_query tools over Google's public developer documentation. This is documentation retrieval, not a general API for managing all Google developer accounts or products.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
