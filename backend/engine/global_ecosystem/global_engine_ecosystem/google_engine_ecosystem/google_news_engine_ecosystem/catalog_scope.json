@@ -15,12 +15,14 @@
       "name": "Google Developers Blog — retirement of Google News Search API",
       "url": "https://developers.googleblog.com/en/retirement-of-certain-google-search-apis/",
       "source_owner": "Google",
-      "evidence": "Google News Search API was shut down on 2016-02-15. No current public Google News query API was found; RSS feeds are not treated as a supported REST API."
+      "evidence": "Google explicitly announced that the legacy Google News Search API ceased operations on 2016-02-15. RSS endpoints are not treated as a documented, supported REST API.",
+      "evidence_type": "API_RETIREMENT_NOTICE",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
   "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
-  "mapping_status_reason": "Google News Search API was shut down on 2016-02-15. No current public Google News query API was found; RSS feeds are not treated as a supported REST API.",
+  "mapping_status_reason": "The legacy Google News Search API was explicitly shut down on 2016-02-15. No current public, documented Google News product API was identified; undocumented RSS endpoints are not treated as supported API contracts.",
   "execution_boundary": {
     "adapter_status": "NOT_APPLICABLE",
     "live_connection_verified": false,
