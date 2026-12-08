@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/text-to-speech/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents text synthesis, supported voices and long-audio synthesis operations."
+    },
+    {
+      "name": "Cloud Text-to-Speech text.synthesize method",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize",
+      "source_owner": "Google",
+      "evidence": "Documents synchronous speech synthesis, required input/voice/audio configuration and the returned audioContent payload."
     }
   ],
   "inventory_count": null,
