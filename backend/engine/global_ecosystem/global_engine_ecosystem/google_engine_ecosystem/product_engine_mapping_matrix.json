@@ -89,6 +89,36 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Chat spaces.messages REST resource",
+          "url": "https://developers.google.com/workspace/chat/api/reference/rest/v1/spaces.messages",
+          "evidence": "Documents creating, getting, listing, updating, deleting and searching messages in spaces.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Chat spaces.members REST resource",
+          "url": "https://developers.google.com/workspace/chat/api/reference/rest/v1/spaces.members",
+          "evidence": "Documents creating, getting, listing, updating and deleting space memberships.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Chat message reactions REST resource",
+          "url": "https://developers.google.com/workspace/chat/api/reference/rest/v1/spaces.messages.reactions",
+          "evidence": "Documents creating, listing and deleting reactions on messages.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -214,6 +244,36 @@
           "url": "https://developers.google.com/people/api/rest",
           "source_owner": "Google",
           "evidence": "Official Google People API REST reference documents contacts, contact groups, other contacts, people and connections. The People API is the current documented API surface for Google Contacts; the legacy Contacts API was shut down.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google People API people.connections REST resource",
+          "url": "https://developers.google.com/people/api/rest/v1/people.connections",
+          "evidence": "Documents listing a user's contacts and supported fields/page-token pagination.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google People API contactGroups REST resource",
+          "url": "https://developers.google.com/people/api/rest/v1/contactGroups",
+          "evidence": "Documents creating, listing, retrieving, updating and deleting contact groups.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google People API people REST resource",
+          "url": "https://developers.google.com/people/api/rest/v1/people",
+          "evidence": "Documents create/update/get/batch-get/search operations for contact and profile person resources.",
+          "source_owner": "Google",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
@@ -1559,6 +1619,36 @@
           "source_owner": "Google",
           "evidence": "Official Cloud SQL Admin API REST reference documents instances, databases, users, backup runs, backups, operations, SSL certificates, tiers and import/export/failover operations.",
           "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud SQL Admin API instances REST resource",
+          "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/instances",
+          "evidence": "Documents instance create/get/list/update/patch/delete, import/export, restart, failover, replica, restore and maintenance operations.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud SQL Admin API databases REST resource",
+          "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/databases",
+          "evidence": "Documents database create/get/list/update/patch/delete operations for a Cloud SQL instance.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud SQL Admin API backupRuns REST resource",
+          "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/backupRuns",
+          "evidence": "Documents creating, getting, listing and deleting on-demand or scheduled backup runs.",
+          "source_owner": "Google",
+          "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
