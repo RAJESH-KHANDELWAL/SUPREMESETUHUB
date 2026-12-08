@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/pay/api",
       "source_owner": "Google",
       "evidence": "Documents client SDK integration for Android and Web, readiness checks, payment-sheet presentation and payment authorization callbacks. Payment processing remains with the merchant's payment processor; Google Pay API is not a general-purpose server-side payment processor."
+    },
+    {
+      "name": "Set up Google Pay API for Android",
+      "url": "https://developers.google.com/pay/api/android/guides/setup",
+      "source_owner": "Google",
+      "evidence": "Documents Android app distribution and SDK prerequisites, Google Wallet readiness, policy requirements, Gradle dependency and manifest configuration, and publication steps for the Google Pay Android client integration."
     }
   ],
   "inventory_count": null,
