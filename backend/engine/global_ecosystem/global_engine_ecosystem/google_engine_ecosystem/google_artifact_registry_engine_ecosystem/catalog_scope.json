@@ -16,6 +16,18 @@
       "url": "https://cloud.google.com/artifact-registry/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents repositories, packages, versions and multiple artifact-format resources, with IAM policy operations."
+    },
+    {
+      "name": "Artifact Registry packages REST resource",
+      "url": "https://docs.cloud.google.com/artifact-registry/docs/reference/rest/v1/projects.locations.repositories.packages",
+      "source_owner": "Google",
+      "evidence": "Documents package get/list/patch/delete methods within a repository."
+    },
+    {
+      "name": "Artifact Registry versions REST resource",
+      "url": "https://docs.cloud.google.com/artifact-registry/docs/reference/rest/v1/projects.locations.repositories.packages.versions",
+      "source_owner": "Google",
+      "evidence": "Documents package version resources and list/get/update/delete operations."
     }
   ],
   "inventory_count": null,
