@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/storage/docs/json_api/v1",
       "source_owner": "Google",
       "evidence": "Defines programmatic REST access to manipulate Cloud Storage resources, including buckets and objects."
+    },
+    {
+      "name": "Google Cloud Storage Buckets REST resource reference",
+      "url": "https://cloud.google.com/storage/docs/json_api/v1/buckets",
+      "source_owner": "Google",
+      "evidence": "The Buckets resource reference documents bucket representation and methods for managing bucket resources, including access controls and metadata."
     }
   ],
   "inventory_count": null,
