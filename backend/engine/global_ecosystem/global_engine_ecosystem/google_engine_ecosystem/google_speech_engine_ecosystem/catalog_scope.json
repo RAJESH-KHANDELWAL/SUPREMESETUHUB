@@ -16,6 +16,30 @@
       "url": "https://cloud.google.com/speech-to-text/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents recognition methods, long-running operations, custom classes and phrase sets."
+    },
+    {
+      "name": "Speech-to-Text v2 recognizers resource",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers",
+      "source_owner": "Google",
+      "evidence": "Documents recognizer create/get/list/patch/delete, synchronous recognize and asynchronous batchRecognize."
+    },
+    {
+      "name": "Speech-to-Text v2 phraseSets resource",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.phraseSets",
+      "source_owner": "Google",
+      "evidence": "Documents phrase set create/get/list/patch/delete and undelete."
+    },
+    {
+      "name": "Speech-to-Text v2 customClasses resource",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.customClasses",
+      "source_owner": "Google",
+      "evidence": "Documents custom class create/get/list/patch/delete and undelete."
+    },
+    {
+      "name": "Speech-to-Text v2 operations resource",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.operations",
+      "source_owner": "Google",
+      "evidence": "Documents long-running operation get/list/cancel/delete methods."
     }
   ],
   "inventory_count": null,
