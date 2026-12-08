@@ -2688,6 +2688,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Google Books APIs overview",
+          "url": "https://developers.google.com/books/docs/overview",
+          "source_owner": "Google",
+          "evidence": "Defines the Google Books API family as the Books API plus Embedded Viewer API and distinguishes programmatic volume/bookshelf operations from embedded book viewing. It does not establish a consumer Play Books purchase or storefront-management API.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -2732,6 +2742,16 @@
           "evidence": "The Merchant API is the supported merchant-side interface for product, inventory, promotion and reporting data used across Google shopping surfaces. This does not provide an API to browse or automate the consumer Google Shopping UI.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Overview of Merchant API",
+          "url": "https://developers.google.com/merchant/api/overview",
+          "source_owner": "Google",
+          "evidence": "Describes Merchant API sub-APIs and merchant-side automation for accounts, products, inventories, data sources, promotions, reports and notifications, including OAuth/service-account authentication and project/account linking prerequisites.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
@@ -3368,6 +3388,16 @@
           "source_owner": "Google",
           "evidence": "Documents client SDK integration for Android and Web, readiness checks, payment-sheet presentation and payment authorization callbacks. Payment processing remains with the merchant's payment processor; Google Pay API is not a general-purpose server-side payment processor.",
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Set up Google Pay API for Android",
+          "url": "https://developers.google.com/pay/api/android/guides/setup",
+          "source_owner": "Google",
+          "evidence": "Documents Android app distribution and SDK prerequisites, Google Wallet readiness, policy requirements, Gradle dependency and manifest configuration, and publication steps for the Google Pay Android client integration.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
@@ -5646,6 +5676,16 @@
           "source_owner": "Google",
           "evidence": "Official Maps Time Zone API reference documents coordinate-and-timestamp requests and responses containing time zone ID/name, UTC offset and daylight-saving offset.",
           "evidence_type": "OFFICIAL_TECHNICAL_GUIDE",
+          "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Time Zone API overview",
+          "url": "https://developers.google.com/maps/documentation/timezone/overview",
+          "source_owner": "Google",
+          "evidence": "Describes coordinate-and-timestamp requests and responses containing time-zone ID/name, UTC and daylight-saving offsets, JSON/XML formats and supported client libraries; complements the request/response reference.",
+          "evidence_type": "API_TECHNICAL_DOCUMENTATION",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
