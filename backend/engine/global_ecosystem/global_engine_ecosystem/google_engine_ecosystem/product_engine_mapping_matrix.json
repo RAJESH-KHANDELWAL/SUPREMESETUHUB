@@ -417,11 +417,24 @@
     {
       "package": "google_cloud_engine_ecosystem",
       "product_slug": "cloud",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_AND_MANAGE_CLOUD_PROJECTS",
+        "MANAGE_ORGANIZATION_AND_FOLDER_RESOURCE_HIERARCHIES",
+        "READ_AND_UPDATE_PROJECT_METADATA_AND_IAM_POLICIES",
+        "ENABLE_AND_DISABLE_CLOUD_SERVICES",
+        "READ_SERVICE_QUOTAS_AND_USAGE_WHERE_SUPPORTED"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Cloud Resource Manager and Service Usage REST references",
+          "url": "https://docs.cloud.google.com/resource-manager/reference/rest",
+          "source_owner": "Google",
+          "evidence": "This is a bounded Google Cloud control-plane scope using Resource Manager for organization/folder/project hierarchy and Service Usage for service enablement and quota visibility. It does not represent all Google Cloud product APIs."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_firebase_engine_ecosystem",
@@ -718,11 +731,23 @@
     {
       "package": "google_play_services_engine_ecosystem",
       "product_slug": "google_play_services",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "INITIALIZE_GOOGLE_PLAY_SERVICES_API_CLIENTS",
+        "CHECK_API_AVAILABILITY_AND_CONNECTION_STATE",
+        "INTEGRATE_LOCATION_CAST_AUTH_GAMES_WALLET_AND_OTHER_LISTED_CLIENT_LIBRARIES",
+        "USE_SUPPORTED_ANDROID_DEVICE_SERVICE_SDKS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Play services API client guide",
+          "url": "https://developers.google.com/android/guides/api-client",
+          "source_owner": "Google",
+          "evidence": "Google Play services is a collection of Android client SDK APIs, not one unified REST service. Individual APIs require their own dependencies, client objects, device compatibility and authorization."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_gemini_engine_ecosystem",
@@ -1159,11 +1184,23 @@
     {
       "package": "google_shopping_engine_ecosystem",
       "product_slug": "google_shopping",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "MANAGE_MERCHANT_CENTER_PRODUCT_CATALOGS",
+        "UPDATE_PRODUCT_AND_INVENTORY_FEEDS",
+        "MANAGE_PROMOTIONS_AND_LOCAL_INVENTORY",
+        "READ_MERCHANT_REPORTS_AND_PRODUCT_INSIGHTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Merchant API REST reference (merchant-side Shopping integration)",
+          "url": "https://developers.google.com/merchant/api/reference/rest",
+          "source_owner": "Google",
+          "evidence": "The Merchant API is the supported merchant-side interface for product, inventory, promotion and reporting data used across Google shopping surfaces. This does not provide an API to browse or automate the consumer Google Shopping UI."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_business_profile_engine_ecosystem",
@@ -1396,11 +1433,23 @@
     {
       "package": "google_pay_engine_ecosystem",
       "product_slug": "google_pay",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CHECK_GOOGLE_PAY_READINESS",
+        "RENDER_AND_CONFIGURE_GOOGLE_PAY_BUTTONS",
+        "REQUEST_PAYMENT_DATA_FROM_ANDROID_AND_WEB_CLIENTS",
+        "HANDLE_PAYMENT_AUTHORIZATION_AND_DATA_CHANGE_CALLBACKS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Pay API Android and Web developer references",
+          "url": "https://developers.google.com/pay/api",
+          "source_owner": "Google",
+          "evidence": "Documents client SDK integration for Android and Web, readiness checks, payment-sheet presentation and payment authorization callbacks. Payment processing remains with the merchant's payment processor; Google Pay API is not a general-purpose server-side payment processor."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_flights_engine_ecosystem",
@@ -2588,11 +2637,23 @@
     {
       "package": "google_android_engine_ecosystem",
       "product_slug": "engine_extension_android",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "USE_ANDROID_PLATFORM_SDK_APIS",
+        "BUILD_ANDROID_APPLICATIONS_WITH_PLATFORM_FRAMEWORKS",
+        "INTEGRATE_SUPPORTED_GOOGLE_PLAY_SERVICES_CLIENT_APIS",
+        "USE_ANDROID_HEALTH_AND_DEVICE_CAPABILITIES_WHERE_SUPPORTED"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Android platform SDK API reference",
+          "url": "https://developer.android.com/reference",
+          "source_owner": "Google",
+          "evidence": "The Android API reference documents platform framework and library APIs for Android application development. It is an on-device SDK surface, not a single Google server-side API."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_android_enterprise_engine_ecosystem",
@@ -2663,11 +2724,23 @@
     {
       "package": "google_fit_engine_ecosystem",
       "product_slug": "engine_extension_fit",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "READ_AND_WRITE_LEGACY_GOOGLE_FIT_DATA_FOR_EXISTING_AUTHORIZED_PROJECTS",
+        "READ_DATA_SOURCES_DATASETS_AND_DATA_POINTS",
+        "MANAGE_FITNESS_SESSIONS_AND_AGGREGATIONS",
+        "MIGRATE_CLOUD_WORKLOADS_TO_GOOGLE_HEALTH_API_OR_HEALTH_CONNECT"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Fit REST API (legacy/deprecation notice)",
+          "url": "https://developers.google.com/fit/rest",
+          "source_owner": "Google",
+          "evidence": "Google Fit APIs are deprecated in 2026, new developers have been unable to sign up since May 1, 2024, and support ends at the end of 2026. Existing integrations only; migrate cloud integrations to Google Health API or mobile step tracking to Health Connect."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_fitbit_engine_ecosystem",
@@ -2694,11 +2767,23 @@
     {
       "package": "google_flutter_engine_ecosystem",
       "product_slug": "engine_extension_flutter",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "USE_FLUTTER_FRAMEWORK_AND_WIDGET_APIS",
+        "BUILD_MULTIPLATFORM_UI_WITH_FLUTTER_LIBRARIES",
+        "USE_DART_CORE_AND_ASYNC_LIBRARIES",
+        "INTEGRATE_SUPPORTED_FLUTTER_PACKAGES"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Flutter / Dart API reference",
+          "url": "https://api.flutter.dev/",
+          "source_owner": "Google",
+          "evidence": "Official API reference covers all libraries exported by the Flutter SDK and associated Dart libraries. This is framework SDK evidence, not a Google-hosted REST API."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_home_engine_ecosystem",
@@ -2725,11 +2810,23 @@
     {
       "package": "google_maps_engine_ecosystem",
       "product_slug": "engine_extension_maps",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SEARCH_AND_RETRIEVE_PLACES",
+        "COMPUTE_ROUTES_AND_ROUTE_MATRICES",
+        "REQUEST_STATIC_MAPS_AND_STREET_VIEW_IMAGES",
+        "CREATE_NAVIGATION_CONNECT_TRIPS_AND_READ_TRIP_STATUS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Maps Platform API references (limited extension scope)",
+          "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
+          "source_owner": "Google",
+          "evidence": "Maps extension scope is limited to documented Places API New, Routes API v2, Maps Static API, Street View Static/Publish APIs and Navigation Connect. It does not claim coverage of every Maps Platform SDK or service."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_people_engine_ecosystem",
@@ -2779,38 +2876,86 @@
     {
       "package": "google_tensorflow_engine_ecosystem",
       "product_slug": "engine_extension_tensorflow",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "USE_TENSORFLOW_PYTHON_FRAMEWORK_APIS",
+        "BUILD_AND_EXECUTE_TENSOR_GRAPHS",
+        "USE_TENSORFLOW_JAVASCRIPT_AND_CPP_APIS_WHERE_SUPPORTED",
+        "INTEGRATE_TENSORFLOW_SERVING_CLIENTS"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "TensorFlow official API documentation",
+          "url": "https://www.tensorflow.org/api_docs",
+          "source_owner": "Google",
+          "evidence": "Documents TensorFlow framework APIs across Python, JavaScript, C++ and Java. Python is the most complete and stable surface; other language API stability guarantees differ. This is framework SDK evidence, not a hosted Google REST service."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_trends_engine_ecosystem",
       "product_slug": "engine_extension_trends",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "REQUEST_TRENDS_DATA_FOR_ALPHA_TESTING",
+        "AGGREGATE_TRENDS_BY_DAY_WEEK_MONTH_AND_YEAR",
+        "COMPARE_REGIONS_AND_SUBREGIONS",
+        "QUERY_ROLLING_FIVE_YEAR_TRENDS_WINDOW"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Trends API alpha documentation",
+          "url": "https://developers.google.com/search/apis/trends",
+          "source_owner": "Google",
+          "evidence": "Google provides a limited-access API alpha for programmatic Trends data, including a rolling five-year window, regular time aggregation and geographic comparisons. Access requires applying for alpha testing; it is not generally available."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_tv_engine_ecosystem",
       "product_slug": "engine_extension_tv",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "IMPLEMENT_ANDROID_TV_INPUT_MODULES",
+        "INTEGRATE_TV_INPUT_MANAGER_AND_CHANNEL_METADATA",
+        "PUBLISH_SUPPORTED_PROGRAM_METADATA_FOR_TV_SEARCH_AND_DISCOVERY"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Android TV Input Framework documentation",
+          "url": "https://source.android.com/docs/devices/tv",
+          "source_owner": "Google",
+          "evidence": "Documents the Android TV Input Framework API for device manufacturers and custom TV input modules. It is an Android platform framework, not a general API for controlling the Google TV consumer service."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_waze_engine_ecosystem",
       "product_slug": "engine_extension_waze",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "CREATE_NAVIGATION_CONNECT_TRIPS",
+        "GENERATE_TRIP_AUTHORIZATION_TOKENS_AFTER_APP_VERIFICATION",
+        "LAUNCH_GOOGLE_MAPS_OR_WAZE_NAVIGATION",
+        "RECEIVE_REALTIME_TRIP_LOCATION_ETA_AND_STATUS",
+        "CONSUME_TRIP_UPDATES_VIA_REST_OR_PUBSUB"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Maps Platform Navigation Connect API (Waze integration successor)",
+          "url": "https://developers.google.com/maps/documentation/navigation/connect",
+          "source_owner": "Google",
+          "evidence": "Navigation Connect is the current preview API for creating trips, launching Google Maps or Waze navigation and receiving real-time trip data. The Waze Transport SDK ended support on November 1, 2026; Navigation Connect requires app verification and driver consent."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/SDK surface and stated lifecycle/eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_wear_os_engine_ecosystem",
