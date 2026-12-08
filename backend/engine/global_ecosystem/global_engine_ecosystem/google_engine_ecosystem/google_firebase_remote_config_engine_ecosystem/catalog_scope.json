@@ -16,6 +16,12 @@
       "url": "https://firebase.google.com/docs/reference/remote-config/rest",
       "source_owner": "Google",
       "evidence": "Documents project templates, namespaces, version listing, rollback, experiments and rollouts."
+    },
+    {
+      "name": "Firebase Remote Config projects.remoteConfig REST resource",
+      "url": "https://firebase.google.com/docs/reference/remote-config/rest/v1/projects.remoteConfig",
+      "source_owner": "Google",
+      "evidence": "Documents downloading defaults, listing template versions and rolling back a published Remote Config template."
     }
   ],
   "inventory_count": null,
