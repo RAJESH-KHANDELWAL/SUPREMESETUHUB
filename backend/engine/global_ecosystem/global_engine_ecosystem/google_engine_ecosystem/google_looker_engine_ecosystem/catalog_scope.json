@@ -16,6 +16,12 @@
       "url": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest",
       "source_owner": "Google",
       "evidence": "Documents Looker's JSON REST API for query execution, content, users, schedules, alerts and administration. Requires an instance-specific API host and configured API credentials/service account; API 3.1 is removed."
+    },
+    {
+      "name": "Looker API Query methods",
+      "url": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest/methods/Query/run_query",
+      "source_owner": "Google",
+      "evidence": "Documents retrieving query objects and running saved queries with multiple result formats through the Looker API."
     }
   ],
   "inventory_count": null,
