@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/maps/documentation/timezone/quick-reference",
       "source_owner": "Google",
       "evidence": "Documents coordinate-and-timestamp requests and responses containing time zone ID/name, UTC offset and daylight-saving offset."
+    },
+    {
+      "name": "Time Zone API overview",
+      "url": "https://developers.google.com/maps/documentation/timezone/overview",
+      "source_owner": "Google",
+      "evidence": "Describes coordinate-and-timestamp requests and responses containing time-zone ID/name, UTC and daylight-saving offsets, JSON/XML formats and supported client libraries; complements the request/response reference."
     }
   ],
   "inventory_count": null,
