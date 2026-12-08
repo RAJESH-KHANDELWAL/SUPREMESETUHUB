@@ -16,6 +16,12 @@
       "url": "https://developer.android.com/reference",
       "source_owner": "Google",
       "evidence": "The Android API reference documents platform framework and library APIs for Android application development. It is an on-device SDK surface, not a single Google server-side API."
+    },
+    {
+      "name": "Android app fundamentals",
+      "url": "https://developer.android.com/guide/components/fundamentals",
+      "source_owner": "Google",
+      "evidence": "Documents Android application components and platform lifecycle concepts, including activities, services, broadcast receivers and content providers. It complements the platform API reference as framework-level SDK documentation, not a server API."
     }
   ],
   "inventory_count": null,
