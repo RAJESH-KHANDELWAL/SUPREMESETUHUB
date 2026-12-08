@@ -12,10 +12,16 @@
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Geocoding API REST reference",
+      "name": "Google Maps Geocoding API official REST API reference",
       "url": "https://developers.google.com/maps/documentation/geocoding/reference/rest",
       "source_owner": "Google",
-      "evidence": "Documents address geocoding, reverse geocoding, Place ID lookup and destination search."
+      "evidence": "Official Geocoding API REST reference documents address-to-coordinate, coordinate-to-address and place-ID geocoding methods, including destination search methods."
+    },
+    {
+      "name": "Geocoding API reverse geocoding guide",
+      "url": "https://developers.google.com/maps/documentation/geocoding/reverse-geocoding",
+      "source_owner": "Google",
+      "evidence": "Documents coordinate-to-address reverse geocoding, including latitude/longitude request parameters and place/address results."
     }
   ],
   "inventory_count": null,
