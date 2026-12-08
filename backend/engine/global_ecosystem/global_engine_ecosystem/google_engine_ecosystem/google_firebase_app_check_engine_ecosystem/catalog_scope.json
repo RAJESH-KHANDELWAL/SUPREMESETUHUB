@@ -16,6 +16,12 @@
       "url": "https://firebase.google.com/docs/reference/appcheck/rest",
       "source_owner": "Google",
       "evidence": "Documents App Check REST endpoints including public JWKS and Apple App Attest assertion/attestation exchange. The surface is limited to documented API methods; it is not a general-purpose backend proxy."
+    },
+    {
+      "name": "Firebase App Check overview",
+      "url": "https://firebase.google.com/docs/app-check",
+      "source_owner": "Google",
+      "evidence": "Explains App Check's attestation model, supported platform providers, token issuance and enforcement boundaries, and supported Firebase/Google services. This complements the REST reference and does not imply that the ENGINE implements attestation."
     }
   ],
   "inventory_count": null,
