@@ -15,7 +15,9 @@
       "name": "YouTube official Google Podcasts discontinuation announcement",
       "url": "https://blog.youtube/news-and-events/podcast-destination-on-youtube-music/",
       "source_owner": "Google",
-      "evidence": "Google Podcasts was discontinued during 2024 and listeners were directed to migrate subscriptions to YouTube Music or export them. No active Google Podcasts API surface remains."
+      "evidence": "Google announced Google Podcasts discontinuation and subscription migration to YouTube Music; US listening ended in April 2024 and migration/export support ran through July 2024. The standalone Google Podcasts product is retired.",
+      "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
