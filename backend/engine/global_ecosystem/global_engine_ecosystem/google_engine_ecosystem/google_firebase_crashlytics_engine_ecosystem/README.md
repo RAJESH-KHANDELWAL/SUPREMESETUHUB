@@ -1,10 +1,9 @@
-# Firebase Crashlytics — ENGINE namespace
+# Firebase Crashlytics — ENGINE ecosystem
 
-- Canonical product ID: `firebase_crashlytics`
-- CORE package: `google_firebase_crashlytics_core_ecosystem`
-- API package: `google_firebase_crashlytics_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://firebase.google.com/docs/reference/crashlytics/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+The documented v1alpha API exposes issue/event/report resources, issue state updates, notes, alert policy generation and user crash-report deletion. API is alpha; do not infer full Crashlytics console parity.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. The API reference is alpha. No complete console parity, product-specific ENGINE adapter, OAuth authorization, live API connection, or production execution is verified.
