@@ -5,7 +5,7 @@ import json
 import socket
 from typing import Any, Callable
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import unquote, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 
@@ -104,10 +104,16 @@ class GoogleRESTAPIService:
         if not isinstance(path, str) or not path.strip():
             raise ValueError("API_PATH_REQUIRED")
         relative = path.lstrip("/")
+        decoded_relative = unquote(relative)
         if (
             relative.startswith(("http:", "https:"))
-            or any(part == ".." for part in relative.split("/"))
-            or "\\" in relative
+            or any(part in {".", ".."} for part in decoded_relative.split("/"))
+            or "\\" in decoded_relative
+            or "?" in relative
+            or "#" in relative
+            or any(ord(char) < 32 or ord(char) == 127 for char in decoded_relative)
+            or "?" in decoded_relative
+            or "#" in decoded_relative
         ):
             raise ValueError("API_PATH_MUST_BE_RELATIVE")
         root = self.API_ROOT.rstrip("/")
