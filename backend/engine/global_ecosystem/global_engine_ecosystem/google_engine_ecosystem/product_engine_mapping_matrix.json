@@ -1479,11 +1479,23 @@
     {
       "package": "google_flights_engine_ecosystem",
       "product_slug": "google_flights",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "ONBOARD_AIRLINE_AND_OTA_PARTNERS_TO_GOOGLE_FLIGHTS_SEARCH",
+        "IMPLEMENT_PARTNER_FARE_AND_AVAILABILITY_FEEDS_WHERE_APPROVED",
+        "SUPPLY_PARTNER_BOOKING_DEEP_LINKS_AND_INVENTORY_DATA",
+        "VALIDATE_PARTNER_INTEGRATION_ONLY_UNDER_GOOGLE_NDA"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Flights Search partner integration documentation",
+          "url": "https://developers.google.com/travel/flights",
+          "source_owner": "Google",
+          "evidence": "Google Flights Search offers partner onboarding for airlines and online travel agencies, with detailed specifications shared only with selected partners under NDA. This is not a public consumer flight-search API and does not permit unrestricted flight-price queries."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/partner integration and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_travel_engine_ecosystem",
@@ -1661,11 +1673,24 @@
     {
       "package": "google_developers_engine_ecosystem",
       "product_slug": "google_developers",
-      "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-      "engine_capabilities": [],
-      "official_technical_sources": [],
+      "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+      "engine_capabilities": [
+        "SEARCH_OFFICIAL_GOOGLE_DEVELOPER_DOCUMENTATION",
+        "RETRIEVE_FULL_DOCUMENTATION_MARKDOWN",
+        "ASK_GROUNDED_DOCUMENTATION_QUESTIONS",
+        "INTEGRATE_DEVELOPER_KNOWLEDGE_API_WITH_CLIENT_LIBRARIES_OR_MCP",
+        "AUTHENTICATE_WITH_API_KEY_OAUTH_OR_ADC"
+      ],
+      "official_technical_sources": [
+        {
+          "name": "Google Developer Knowledge API REST/RPC and MCP reference",
+          "url": "https://developers.google.com/knowledge/api",
+          "source_owner": "Google",
+          "evidence": "The Developer Knowledge API provides REST/RPC, official client libraries and an MCP server with search_documents, get_documents and answer_query tools over Google's public developer documentation. This is documentation retrieval, not a general API for managing all Google developer accounts or products."
+        }
+      ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied."
+      "notes": "Official Google documentation reviewed. Capability mapping is limited to the documented API/partner integration and stated eligibility restrictions; no ENGINE runtime implementation, credentials, or live connection is claimed."
     },
     {
       "package": "google_play_console_reporting_engine_ecosystem",
