@@ -22,6 +22,12 @@
       "url": "https://developers.google.com/safe-browsing/reference/Appropriate.Usage",
       "source_owner": "Google",
       "evidence": "The Safe Browsing API is non-commercial only; commercial or revenue-generating uses should use Web Risk unless a separate agreement authorizes Safe Browsing."
+    },
+    {
+      "name": "Safe Browsing threatMatches.find REST method",
+      "url": "https://developers.google.com/safe-browsing/reference/rest/v4/threatMatches/find",
+      "source_owner": "Google",
+      "evidence": "Documents threatMatches.find for submitting threat metadata and URL entries to identify matches against Google Safe Browsing lists; API use is non-commercial only."
     }
   ],
   "inventory_count": null,
