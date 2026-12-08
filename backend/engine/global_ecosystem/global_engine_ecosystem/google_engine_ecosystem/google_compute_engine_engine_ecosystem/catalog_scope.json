@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/compute/docs/reference/rest/v1",
       "source_owner": "Google",
       "evidence": "Documents instances and methods for listing, attaching disks, configuring network interfaces and managing VM resources."
+    },
+    {
+      "name": "Google Compute Engine instances REST resource reference",
+      "url": "https://cloud.google.com/compute/docs/reference/rest/v1/instances",
+      "source_owner": "Google",
+      "evidence": "The instances resource reference documents methods for listing, retrieving, creating, updating, starting, stopping, attaching disks and managing VM instance configuration."
     }
   ],
   "inventory_count": null,
