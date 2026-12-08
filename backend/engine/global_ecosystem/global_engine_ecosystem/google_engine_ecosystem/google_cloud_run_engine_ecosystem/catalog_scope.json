@@ -12,10 +12,16 @@
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Cloud Run Admin API REST reference",
+      "name": "Google Cloud Run official REST API reference",
       "url": "https://cloud.google.com/run/docs/reference/rest",
       "source_owner": "Google",
-      "evidence": "Documents service, job, execution, revision, task and operation resources and lifecycle methods."
+      "evidence": "Official Cloud Run Admin API REST reference documents service, job, execution, revision, task and operation resources and lifecycle methods."
+    },
+    {
+      "name": "Cloud Run IAM permissions reference",
+      "url": "https://docs.cloud.google.com/run/docs/reference/iam/permissions",
+      "source_owner": "Google",
+      "evidence": "Lists Cloud Run IAM permissions for services, revisions, jobs and executions, including getIamPolicy and setIamPolicy permissions."
     }
   ],
   "inventory_count": null,
