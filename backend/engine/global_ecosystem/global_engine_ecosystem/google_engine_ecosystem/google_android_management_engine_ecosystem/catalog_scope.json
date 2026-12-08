@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/android/management/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents enterprises, applications, devices, operations, enrollment tokens, migration tokens, policies, web apps and provisioning resources."
+    },
+    {
+      "name": "Android Management enterprises.devices REST resource",
+      "url": "https://developers.google.com/android/management/reference/rest/v1/enterprises.devices",
+      "source_owner": "Google",
+      "evidence": "Documents device get/list/patch/delete and issueCommand operations within an enterprise."
     }
   ],
   "inventory_count": null,
