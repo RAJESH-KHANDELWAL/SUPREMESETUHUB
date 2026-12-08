@@ -15,7 +15,9 @@
       "name": "Google Account Help — Google Authenticator setup",
       "url": "https://support.google.com/accounts/answer/1066447?hl=en",
       "source_owner": "Google",
-      "evidence": "Google Authenticator is a user-facing TOTP authenticator app. No public Google Authenticator product API for reading or managing codes/accounts was found; do not infer access to authenticator secrets."
+      "evidence": "Describes user-facing one-time-code generation and encrypted code synchronization. It does not document a public API for reading, exporting or administering authenticator secrets.",
+      "evidence_type": "HELP_CENTER_PRODUCT_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
