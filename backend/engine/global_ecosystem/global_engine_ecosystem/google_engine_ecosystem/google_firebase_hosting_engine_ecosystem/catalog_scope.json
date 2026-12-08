@@ -16,6 +16,12 @@
       "url": "https://firebase.google.com/docs/reference/hosting/rest",
       "source_owner": "Google",
       "evidence": "Documents site and custom-domain resources and programmatic site management and deployments."
+    },
+    {
+      "name": "Firebase Hosting sites REST resource",
+      "url": "https://firebase.google.com/docs/reference/hosting/rest/v1beta1/sites",
+      "source_owner": "Google",
+      "evidence": "Documents the Hosting sites resource and its REST methods for programmatic site management."
     }
   ],
   "inventory_count": null,
