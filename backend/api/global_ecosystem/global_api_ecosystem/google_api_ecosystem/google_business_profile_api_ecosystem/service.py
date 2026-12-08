@@ -65,7 +65,7 @@ class GoogleBusinessProfileAPIService(GoogleRESTAPIService):
     ) -> Any:
         query: dict[str, Any] = {}
         if page_size is not None:
-            if not isinstance(page_size, int) or isinstance(page_size, bool) or not 1 <= page_size <= 200:
+            if not isinstance(page_size, int) or isinstance(page_size, bool) or not 1 <= page_size <= 20:
                 raise ValueError("GOOGLE_BUSINESS_PROFILE_PAGE_SIZE_OUT_OF_RANGE")
             query["pageSize"] = page_size
         if page_token is not None:
