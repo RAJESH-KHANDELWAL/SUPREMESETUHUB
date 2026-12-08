@@ -1,10 +1,9 @@
-# Google AI Studio — ENGINE namespace
+# Google AI Studio — ENGINE ecosystem
 
-- Canonical product ID: `google_ai_studio`
-- CORE package: `google_ai_studio_core_ecosystem`
-- API package: `google_ai_studio_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://aistudio.google.com/docs/get-started
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+AI Studio creates/manages API keys and provides the developer interface for the Gemini API. The callable API is the Gemini Interactions API; AI Studio itself is not a separate general-purpose REST service.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
