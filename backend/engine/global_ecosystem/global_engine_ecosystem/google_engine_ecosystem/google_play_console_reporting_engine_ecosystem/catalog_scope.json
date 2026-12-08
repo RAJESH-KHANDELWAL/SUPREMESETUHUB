@@ -9,13 +9,20 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Play Developer Reporting API REST reference",
+      "url": "https://developers.google.com/play/developer/reporting/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents app search, Android vitals metric-set queries, anomalies, error issues/reports and release filter options. Reference includes v1beta1 and v1alpha1 surfaces; availability and permissions are version-dependent."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+    "implementation_note": "Official API evidence is mapped only. Developer account permissions and API-version availability remain prerequisites; no product-specific ENGINE adapter or live connection is claimed."
   }
 }
