@@ -16,6 +16,18 @@
       "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
       "source_owner": "Google",
       "evidence": "The official Compute Engine REST reference documents global/regional securityPolicies, firewallPolicies, policy rules and backendServices.setSecurityPolicy methods used to manage Cloud Armor policies."
+    },
+    {
+      "name": "Cloud Armor securityPolicies REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/securityPolicies",
+      "source_owner": "Google",
+      "evidence": "Documents Cloud Armor security policy resources, WAF expression sets, policy rules and associations."
+    },
+    {
+      "name": "Compute Engine backendServices REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendServices",
+      "source_owner": "Google",
+      "evidence": "Documents backend services and the securityPolicy association used to attach Cloud Armor policies."
     }
   ],
   "inventory_count": null,
