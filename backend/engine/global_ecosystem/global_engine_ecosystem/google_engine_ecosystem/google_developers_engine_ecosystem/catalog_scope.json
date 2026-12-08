@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/knowledge/api",
       "source_owner": "Google",
       "evidence": "The Developer Knowledge API provides REST/RPC, official client libraries and an MCP server with search_documents, get_documents and answer_query tools over Google's public developer documentation. This is documentation retrieval, not a general API for managing all Google developer accounts or products."
+    },
+    {
+      "name": "Developer Knowledge API REST reference",
+      "url": "https://developers.google.com/knowledge/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Defines the Developer Knowledge API v1/v1alpha REST resources and methods for answerQuery, document search, batch retrieval and full-document retrieval, including service endpoint and discovery documents."
     }
   ],
   "inventory_count": null,
