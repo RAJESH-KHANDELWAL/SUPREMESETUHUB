@@ -697,12 +697,12 @@ def test_google_business_profile_routes_account_list_with_oauth_bearer():
         return {"status_code": 200, "headers": {}, "body": {"accounts": []}}
 
     service = GoogleBusinessProfileAPIService(transport=fake_transport)
-    result = service.list_accounts(access_token="business-profile-token", page_size=25)
+    result = service.list_accounts(access_token="business-profile-token", page_size=20)
 
     assert result == {"accounts": []}
     assert captured["method"] == "GET"
     assert captured["url"] == (
-        "https://mybusinessaccountmanagement.googleapis.com/v1/accounts?pageSize=25"
+        "https://mybusinessaccountmanagement.googleapis.com/v1/accounts?pageSize=20"
     )
     assert captured["headers"]["Authorization"] == "Bearer business-profile-token"
 
