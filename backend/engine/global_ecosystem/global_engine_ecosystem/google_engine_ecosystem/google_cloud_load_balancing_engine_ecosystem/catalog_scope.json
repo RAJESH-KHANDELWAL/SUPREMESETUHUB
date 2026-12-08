@@ -16,6 +16,36 @@
       "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
       "source_owner": "Google",
       "evidence": "The official Compute Engine REST reference documents backend services, backend buckets, forwarding rules, target proxies, URL maps, health checks, network endpoint groups and backend health methods."
+    },
+    {
+      "name": "Compute Engine backendServices REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendServices",
+      "source_owner": "Google",
+      "evidence": "Documents backend services and backend health."
+    },
+    {
+      "name": "Compute Engine forwardingRules REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/forwardingRules",
+      "source_owner": "Google",
+      "evidence": "Documents forwarding rules and their frontend target/backend associations."
+    },
+    {
+      "name": "Compute Engine urlMaps REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/urlMaps",
+      "source_owner": "Google",
+      "evidence": "Documents URL maps and routing configuration."
+    },
+    {
+      "name": "Compute Engine healthChecks REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/healthChecks",
+      "source_owner": "Google",
+      "evidence": "Documents health check resources used by load balancers."
+    },
+    {
+      "name": "Compute Engine networkEndpointGroups REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/networkEndpointGroups",
+      "source_owner": "Google",
+      "evidence": "Documents network endpoint group resources."
     }
   ],
   "inventory_count": null,
