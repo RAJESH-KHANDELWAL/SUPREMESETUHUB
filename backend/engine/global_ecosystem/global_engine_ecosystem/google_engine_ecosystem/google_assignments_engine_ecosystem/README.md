@@ -1,10 +1,9 @@
-# Google Assignments — ENGINE namespace
+# Google Workspace LTI / Assignments LTI — ENGINE ecosystem
 
-- Canonical product ID: `google_assignments`
-- CORE package: `google_assignments_core_ecosystem`
-- API package: `google_assignments_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://support.google.com/edu/assignments/answer/14997308?hl=en
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Assignments LTI is now part of Google Workspace LTI and uses the 1EdTech Learning Tools Interoperability standard. Official Google documentation describes supported LMS integration, assignment distribution and grading; it is an LTI integration, not a standalone Google REST API.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
