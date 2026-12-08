@@ -123,5 +123,41 @@ class ProductCatalogTests(unittest.TestCase):
             product_catalog._validate_index(data)
 
 
+    def test_final_no_api_and_retired_product_dispositions_are_explicit(self):
+        index = product_catalog.load_index()
+        root = product_catalog.INDEX_PATH.parent
+        import json
+        matrix = json.loads((root / "product_engine_mapping_matrix.json").read_text(encoding="utf-8"))
+        index_by_folder = {row["folder"]: row for row in index["product_ecosystems"]}
+        matrix_by_folder = {row["package"]: row for row in matrix["packages"]}
+        expected_no_api = {
+            "google_one_engine_ecosystem", "google_news_engine_ecosystem",
+            "google_authenticator_engine_ecosystem", "google_art_and_culture_engine_ecosystem",
+            "google_family_link_engine_ecosystem", "google_store_engine_ecosystem",
+            "google_pixel_engine_ecosystem", "google_youtube_kids_engine_ecosystem",
+            "google_youtube_music_engine_ecosystem",
+        }
+        expected_retired = {
+            "google_jamboard_engine_ecosystem", "google_podcasts_engine_ecosystem",
+            "google_duo_engine_ecosystem",
+        }
+        self.assertEqual({p for p, row in matrix_by_folder.items() if row["mapping_status"] == "NO_PUBLIC_API_DOCUMENTED"}, expected_no_api)
+        self.assertEqual({p for p, row in matrix_by_folder.items() if row["mapping_status"] == "PRODUCT_RETIRED_OR_MERGED"}, expected_retired)
+        for folder, status in (
+            *((p, "NO_PUBLIC_API_DOCUMENTED") for p in expected_no_api),
+            *((p, "PRODUCT_RETIRED_OR_MERGED") for p in expected_retired),
+        ):
+            row = matrix_by_folder[folder]
+            self.assertEqual(index_by_folder[folder]["technical_mapping_status"], status)
+            self.assertTrue(row["mapping_status_reason"].strip())
+            self.assertTrue(row["official_technical_sources"])
+            self.assertTrue(all(source["source_owner"] == "Google" and source["url"].startswith("https://") and source["evidence"].strip() for source in row["official_technical_sources"]))
+            self.assertEqual(row["engine_capabilities"], [])
+            self.assertIs(row["live_integration_verified"], False)
+            self.assertIn("reviewed 2026-12-08", row["notes"].lower())
+        self.assertEqual(index_by_folder["google_youtube_kids_engine_ecosystem"]["product_name"], "YouTube Kids")
+        self.assertEqual(index_by_folder["google_youtube_music_engine_ecosystem"]["product_name"], "YouTube Music")
+
+
 if __name__ == "__main__":
     unittest.main()

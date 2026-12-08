@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-07",
+  "snapshot_date": "2026-12-08",
   "provider": "Google",
   "repository_layer": "ENGINE",
   "taxonomy_owner": "SUPREMESETUHUB",
@@ -400,7 +400,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied.",
+      "notes": "Reviewed 2026-12-08 against official Google lifecycle announcements. This status records a retired or merged standalone product; successor products and APIs remain separate scopes. No legacy adapter or live integration is claimed.",
       "mapping_status_reason": "Jamboard app was wound down on 2024-12-31 and Jam files were scheduled for permanent deletion; no new API integration is possible. Use supported third-party whiteboarding integrations instead."
     },
     {
@@ -439,7 +439,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "Official product documentation describes consumer storage, backup and membership features; no public developer API for managing Google One subscriptions or member benefits was found in Google's developer documentation."
     },
     {
@@ -1227,7 +1227,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "Google News Search API was shut down on 2016-02-15. No current public Google News query API was found; RSS feeds are not treated as a supported REST API."
     },
     {
@@ -1462,7 +1462,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "Google Authenticator is a user-facing TOTP authenticator app. No public Google Authenticator product API for reading or managing codes/accounts was found; do not infer access to authenticator secrets."
     },
     {
@@ -2682,7 +2682,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "The publishing platform is available to eligible non-profit cultural institutions by invitation. No public developer REST API or general programmatic publishing interface was found."
     },
     {
@@ -2699,7 +2699,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied.",
+      "notes": "Reviewed 2026-12-08 against official Google lifecycle announcements. This status records a retired or merged standalone product; successor products and APIs remain separate scopes. No legacy adapter or live integration is claimed.",
       "mapping_status_reason": "Google Podcasts was discontinued during 2024 and listeners were directed to migrate subscriptions to YouTube Music or export them. No active Google Podcasts API surface remains."
     },
     {
@@ -2716,7 +2716,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied.",
+      "notes": "Reviewed 2026-12-08 against official Google lifecycle announcements. This status records a retired or merged standalone product; successor products and APIs remain separate scopes. No legacy adapter or live integration is claimed.",
       "mapping_status_reason": "Google Duo was upgraded and merged into Google Meet in 2022. Meet APIs are not a drop-in replacement for every consumer Duo calling feature; the legacy Duo product is not mapped as an independent API."
     },
     {
@@ -2755,7 +2755,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "Family Link is a parent-facing family supervision product. No public developer API for reading or changing Family Link parental controls was found; Android Management API is a separate enterprise product."
     },
     {
@@ -2772,7 +2772,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Canonical CORE/API product mapped into ENGINE inventory. Product-specific technical evidence is pending; no runtime implementation or Google internal engine is implied.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "Google Store is a consumer retail storefront. No public developer API for consumer browsing, checkout or order management was found in Google's developer documentation."
     },
     {
@@ -2789,7 +2789,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "Pixel is a hardware product family; Android platform and Camera APIs do not constitute a Pixel-specific public product API. No public Pixel device-management or retail API was found."
     },
     {
@@ -3171,7 +3171,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "YouTube Kids is a supervised consumer viewing experience. YouTube Data API does not expose a dedicated YouTube Kids API or parental-control surface; no public product-specific API was found."
     },
     {
@@ -3188,7 +3188,7 @@
         }
       ],
       "live_integration_verified": false,
-      "notes": "Populate only after reviewing product-specific official Google technical documentation.",
+      "notes": "Reviewed 2026-12-08 against official Google product/help/developer documentation. This status means no public product-specific API for the stated capabilities was documented; it does not mean related platform APIs, partner-only interfaces or separate successor products do not exist. No adapter or live integration is claimed.",
       "mapping_status_reason": "YouTube Music is a consumer streaming service. YouTube Data API does not expose the YouTube Music catalogue, playback, subscriptions or personal music-library controls as a dedicated public API."
     }
   ]

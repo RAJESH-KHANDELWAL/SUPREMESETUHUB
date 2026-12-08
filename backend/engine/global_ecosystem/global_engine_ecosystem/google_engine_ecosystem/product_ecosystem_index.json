@@ -2139,7 +2139,7 @@
     },
     {
       "product_id": "engine_extension_youtube_kids",
-      "product_name": "Youtube Kids",
+      "product_name": "YouTube Kids",
       "folder": "google_youtube_kids_engine_ecosystem",
       "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_youtube_kids_engine_ecosystem",
       "source_product_id": "youtube_kids",
@@ -2151,7 +2151,7 @@
     },
     {
       "product_id": "engine_extension_youtube_music",
-      "product_name": "Youtube Music",
+      "product_name": "YouTube Music",
       "folder": "google_youtube_music_engine_ecosystem",
       "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_youtube_music_engine_ecosystem",
       "source_product_id": "youtube_music",

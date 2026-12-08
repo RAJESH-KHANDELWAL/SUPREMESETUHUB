@@ -37,7 +37,7 @@ These are repository-defined technical views, not Google's published architectur
 
 ## Package contract
 
-Every direct product namespace contains `README.md`, `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py` and `test.py`. Managers expose local metadata only. Product-specific technical mappings remain pending until official source evidence is recorded.
+Every direct product namespace contains `README.md`, `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py` and `test.py`. Managers expose local metadata only. Every inventory row has an explicit disposition: documented technical evidence, repository-contract-only, no public product-specific API documented, or retired/merged. A disposition is not proof of a deployed adapter or live connection.
 
 ## Evidence policy
 
@@ -45,5 +45,7 @@ Every direct product namespace contains `README.md`, `catalog_scope.json`, `mana
 - `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`: product-specific official documentation supports the mapped capability.
 - `REPOSITORY_CONTRACT_ONLY`: a local contract exists without a claim about Google's implementation.
 - `LIVE_INTEGRATION_VERIFIED`: only after a permitted live test with credentials and recorded evidence.
+- `NO_PUBLIC_API_DOCUMENTED`: official product/help/developer documentation review did not identify a public API for the stated product-specific capabilities; related platform APIs or partner-only workflows must be scoped separately.
+- `PRODUCT_RETIRED_OR_MERGED`: official lifecycle evidence shows the standalone product has been retired or incorporated into a successor; do not claim an active legacy API.
 
-Never infer OAuth authorization, API enablement, quota eligibility, remote execution or production readiness from package presence or offline tests.
+Current reconciled disposition: 135 with official technical evidence, 9 `NO_PUBLIC_API_DOCUMENTED`, 3 `PRODUCT_RETIRED_OR_MERGED`, 0 pending and 0 live integrations. Never infer OAuth authorization, API enablement, quota eligibility, remote execution or production readiness from package presence or offline tests.
