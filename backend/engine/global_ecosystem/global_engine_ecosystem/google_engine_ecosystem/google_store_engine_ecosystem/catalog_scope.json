@@ -15,7 +15,9 @@
       "name": "Google Store official product website",
       "url": "https://store.google.com/",
       "source_owner": "Google",
-      "evidence": "Google Store is a consumer retail storefront. No public developer API for consumer browsing, checkout or order management was found in Google's developer documentation."
+      "evidence": "Describes the consumer retail storefront and account-facing shopping/order services. It is not a public developer API reference; no public storefront, checkout or consumer-order API was identified.",
+      "evidence_type": "PRODUCT_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
