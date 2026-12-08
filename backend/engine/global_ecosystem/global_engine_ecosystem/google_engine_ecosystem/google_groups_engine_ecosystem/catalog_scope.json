@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/workspace/admin/groups-settings/v1/reference",
       "source_owner": "Google",
       "evidence": "Documents get, update and patch operations on a Groups resource, including group access, notifications, discussion archiving and moderation settings. It does not manage all group membership or Gmail message operations."
+    },
+    {
+      "name": "Google Groups Settings groups resource",
+      "url": "https://developers.google.com/workspace/admin/groups-settings/v1/reference/groups",
+      "source_owner": "Google",
+      "evidence": "Documents get/update/patch operations on group settings. It does not provide group membership management; that belongs to the Admin SDK Directory API."
     }
   ],
   "inventory_count": null,
