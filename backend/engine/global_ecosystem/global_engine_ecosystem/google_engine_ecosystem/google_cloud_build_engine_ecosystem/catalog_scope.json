@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/build/docs/api/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents builds, triggers, worker pools, operations and connected repository resources."
+    },
+    {
+      "name": "Cloud Build projects.builds REST resource",
+      "url": "https://docs.cloud.google.com/build/docs/api/reference/rest/v1/projects.builds",
+      "source_owner": "Google",
+      "evidence": "Documents build create/get/list/approve/cancel/retry operations and the Build resource."
     }
   ],
   "inventory_count": null,
