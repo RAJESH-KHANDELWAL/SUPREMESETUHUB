@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/secret-manager/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents secrets, secret versions, access, lifecycle and IAM policy methods."
+    },
+    {
+      "name": "Secret Manager projects.secrets REST resource",
+      "url": "https://cloud.google.com/secret-manager/docs/reference/rest/v1/projects.secrets",
+      "source_owner": "Google",
+      "evidence": "Documents the v1 projects.secrets resource and methods for creating, listing, getting, patching and deleting secrets."
     }
   ],
   "inventory_count": null,
