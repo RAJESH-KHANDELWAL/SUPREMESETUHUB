@@ -34,6 +34,12 @@
       "url": "https://developers.google.com/streetview/publish/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents 360-degree photo and photo-sequence publishing operations."
+    },
+    {
+      "name": "Navigation Connect API REST reference",
+      "url": "https://developers.google.com/maps/documentation/navigation/connect/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents creation and retrieval of server-tracked trips, trip authorization tokens, trip state and execution data; Navigation Connect is a limited-availability preview API requiring OAuth/service-account authorization and app verification."
     }
   ],
   "inventory_count": null,
