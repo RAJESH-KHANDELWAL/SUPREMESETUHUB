@@ -666,3 +666,86 @@ def test_google_ads_customer_request_validates_account_context():
             "GET", "1234567890", "customers/9999999999/campaigns",
             access_token="oauth-access-token"
         )
+
+
+def test_google_business_profile_uses_business_manage_scope_and_allowlisted_hosts():
+    from .google_business_profile_api_ecosystem.service import (
+        API_ROOTS,
+        BUSINESS_PROFILE_OAUTH_SCOPE,
+        GoogleBusinessProfileAPIService,
+    )
+
+    assert BUSINESS_PROFILE_OAUTH_SCOPE == "https://www.googleapis.com/auth/business.manage"
+    assert set(API_ROOTS) == {
+        "business_information", "account_management", "performance",
+        "notifications", "legacy",
+    }
+    assert all(root.startswith("https://") for root in API_ROOTS.values())
+    service = GoogleBusinessProfileAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    assert service.status()["live_connection_verified"] is False
+
+
+def test_google_business_profile_routes_account_list_with_oauth_bearer():
+    from .google_business_profile_api_ecosystem.service import GoogleBusinessProfileAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"accounts": []}}
+
+    service = GoogleBusinessProfileAPIService(transport=fake_transport)
+    result = service.list_accounts(access_token="business-profile-token", page_size=25)
+
+    assert result == {"accounts": []}
+    assert captured["method"] == "GET"
+    assert captured["url"] == (
+        "https://mybusinessaccountmanagement.googleapis.com/v1/accounts?pageSize=25"
+    )
+    assert captured["headers"]["Authorization"] == "Bearer business-profile-token"
+
+
+def test_google_business_profile_lists_locations_with_read_mask():
+    from urllib.parse import parse_qs, urlsplit
+    from .google_business_profile_api_ecosystem.service import GoogleBusinessProfileAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(url=url, headers=headers)
+        return {"status_code": 200, "headers": {}, "body": {"locations": []}}
+
+    service = GoogleBusinessProfileAPIService(transport=fake_transport)
+    service.list_locations(
+        "123456789",
+        access_token="business-profile-token",
+        read_mask="name,title",
+        page_size=20,
+    )
+
+    parsed = urlsplit(captured["url"])
+    assert parsed.netloc == "mybusinessbusinessinformation.googleapis.com"
+    assert parsed.path == "/v1/accounts/123456789/locations"
+    assert parse_qs(parsed.query) == {"readMask": ["name,title"], "pageSize": ["20"]}
+    assert captured["headers"]["Authorization"] == "Bearer business-profile-token"
+
+
+def test_google_business_profile_rejects_unknown_hosts_and_invalid_account_inputs():
+    import pytest
+    from .google_business_profile_api_ecosystem.service import GoogleBusinessProfileAPIService
+
+    service = GoogleBusinessProfileAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_API_SURFACE_NOT_SUPPORTED"):
+        service.request_for_api(
+            "attacker", "GET", "accounts", access_token="token"
+        )
+    with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_ACCOUNT_ID_INVALID"):
+        service.list_locations("../attacker", access_token="token")
+    with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_READ_MASK_REQUIRED"):
+        service.list_locations("123", access_token="token", read_mask=" ")
+    with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_PAGE_SIZE_OUT_OF_RANGE"):
+        service.list_accounts(access_token="token", page_size=0)
