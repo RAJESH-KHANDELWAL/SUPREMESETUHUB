@@ -18,6 +18,14 @@
       "evidence": "Google announced Google Podcasts discontinuation and subscription migration to YouTube Music; US listening ended in April 2024 and migration/export support ran through July 2024. The standalone Google Podcasts product is retired.",
       "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
       "evidence_role": "DISPOSITION_SUPPORT"
+    },
+    {
+      "name": "Google Podcasts migration and discontinuation announcement",
+      "url": "https://blog.youtube/news-and-events/migrating-your-podcasts/",
+      "source_owner": "Google",
+      "evidence": "Google announced the migration/export window and discontinuation of Google Podcasts in 2024; US listening ended in April 2024 and subscription migration/export support continued through July 2024.",
+      "evidence_type": "PRODUCT_LIFECYCLE_ANNOUNCEMENT",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
@@ -27,5 +35,5 @@
     "live_connection_verified": false,
     "implementation_note": "Product is retired or merged. Do not implement a standalone legacy product adapter; use only supported successor products where their APIs match the required use case."
   },
-  "mapping_status_reason": "Google Podcasts was discontinued during 2024 and listeners were directed to migrate subscriptions to YouTube Music or export them. No active Google Podcasts API surface remains."
+  "mapping_status_reason": "Google Podcasts was discontinued in 2024; Google announced migration/export to YouTube Music and the end of the standalone product. YouTube Music is a separate successor product scope."
 }
