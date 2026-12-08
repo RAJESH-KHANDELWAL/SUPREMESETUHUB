@@ -1,10 +1,9 @@
-# Google Play services — ENGINE namespace
+# Google Play services SDKs — ENGINE ecosystem
 
-- Canonical product ID: `google_play_services`
-- CORE package: `google_play_services_core_ecosystem`
-- API package: `google_play_services_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/android/guides/api-client
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Google Play services is a collection of Android client SDK APIs, not one unified REST service. Individual APIs require their own dependencies, client objects, device compatibility and authorization.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
