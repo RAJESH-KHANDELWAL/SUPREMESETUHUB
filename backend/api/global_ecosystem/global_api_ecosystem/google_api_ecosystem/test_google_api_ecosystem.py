@@ -409,3 +409,25 @@ def test_shared_transport_rejects_non_object_query_and_header_inputs():
         service.request("GET", "files", access_token="token", query="pageSize=10")
     with pytest.raises(ValueError, match="GOOGLE_API_HEADERS_MUST_BE_AN_OBJECT"):
         service.request("GET", "files", access_token="token", headers=[("X-Test", "value")])
+
+
+
+def test_shared_transport_rejects_encoded_path_traversal_and_query_injection():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+
+    for path in (
+        "%2e%2e/files",
+        "files/%2E%2E/other",
+        "files%2f..%2fother",
+        "files?alt=media",
+        "files%23fragment",
+        "files%5c..%5cother",
+    ):
+        with pytest.raises(ValueError, match="API_PATH_MUST_BE_RELATIVE"):
+            service.build_url(path)
