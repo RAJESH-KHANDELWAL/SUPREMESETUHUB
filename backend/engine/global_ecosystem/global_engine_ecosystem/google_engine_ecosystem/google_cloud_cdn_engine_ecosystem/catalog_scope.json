@@ -16,6 +16,18 @@
       "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
       "source_owner": "Google",
       "evidence": "The official Compute Engine REST reference documents backendServices and backendBuckets resources and their create/get/list/patch/update methods; CDN configuration is represented in these backend resource configurations."
+    },
+    {
+      "name": "Compute Engine backendServices REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendServices",
+      "source_owner": "Google",
+      "evidence": "Documents backend service resources and the cdnPolicy configuration for Cloud CDN."
+    },
+    {
+      "name": "Compute Engine backendBuckets REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendBuckets",
+      "source_owner": "Google",
+      "evidence": "Documents backend bucket resources used as Cloud CDN origins."
     }
   ],
   "inventory_count": null,
