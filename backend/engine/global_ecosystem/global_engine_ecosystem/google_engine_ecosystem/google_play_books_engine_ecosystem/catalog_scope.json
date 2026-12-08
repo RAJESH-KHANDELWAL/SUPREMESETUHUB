@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/books/docs/v1/reference",
       "source_owner": "Google",
       "evidence": "The public Google Books API provides volume search/retrieval and bookshelf resources, including authorized My Library methods. This does not expose the consumer Play Books storefront or purchase-management APIs."
+    },
+    {
+      "name": "Google Books APIs overview",
+      "url": "https://developers.google.com/books/docs/overview",
+      "source_owner": "Google",
+      "evidence": "Defines the Google Books API family as the Books API plus Embedded Viewer API and distinguishes programmatic volume/bookshelf operations from embedded book viewing. It does not establish a consumer Play Books purchase or storefront-management API."
     }
   ],
   "inventory_count": null,
