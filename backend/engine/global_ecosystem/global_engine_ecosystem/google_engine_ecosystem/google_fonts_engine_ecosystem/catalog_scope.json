@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/fonts/docs/developer_api",
       "source_owner": "Google",
       "evidence": "Documents a REST API for listing Google Fonts family metadata, including styles, subsets, variants, version, modification date, files and optional axes/tags. Requests require an API key."
+    },
+    {
+      "name": "Google Fonts CSS API",
+      "url": "https://developers.google.com/fonts/docs/css2",
+      "source_owner": "Google",
+      "evidence": "Documents the CSS2 web-font delivery API, including family/axis request syntax, variable-font ranges, response stylesheet behavior and browser integration. This complements the Developer API's font metadata listing."
     }
   ],
   "inventory_count": null,
