@@ -1,10 +1,9 @@
-# Google Travel — ENGINE namespace
+# Google Travel Partner API (Hotel Center scope) — ENGINE ecosystem
 
-- Canonical product ID: `google_travel`
-- CORE package: `google_travel_core_ecosystem`
-- API package: `google_travel_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/hotels/hotel-prices/api-reference/rest
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+The Travel Partner API v3 provides REST resources for Hotel Center account links, brands, hotel views, listings and reports. Access is restricted to trusted hotel partners; this is not a consumer Google Travel booking/search API.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
