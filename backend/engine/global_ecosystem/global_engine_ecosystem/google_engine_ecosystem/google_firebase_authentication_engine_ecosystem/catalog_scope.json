@@ -16,6 +16,12 @@
       "url": "https://cloud.google.com/identity-platform/docs/use-rest-api",
       "source_owner": "Google",
       "evidence": "Documents user sign-in operations and token exchange endpoints over HTTPS; API key and project configuration are required."
+    },
+    {
+      "name": "Firebase Auth REST API reference",
+      "url": "https://firebase.google.com/docs/reference/rest/auth/",
+      "source_owner": "Google",
+      "evidence": "Documents Firebase Authentication REST endpoints for account creation, sign-in, token exchange, provider assertions, account updates and related authentication operations; requests require HTTPS and a project API key."
     }
   ],
   "inventory_count": null,
