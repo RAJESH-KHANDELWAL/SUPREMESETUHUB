@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/merchant/api/reference/rest",
       "source_owner": "Google",
       "evidence": "The Merchant API is the supported merchant-side interface for product, inventory, promotion and reporting data used across Google shopping surfaces. This does not provide an API to browse or automate the consumer Google Shopping UI."
+    },
+    {
+      "name": "Overview of Merchant API",
+      "url": "https://developers.google.com/merchant/api/overview",
+      "source_owner": "Google",
+      "evidence": "Describes Merchant API sub-APIs and merchant-side automation for accounts, products, inventories, data sources, promotions, reports and notifications, including OAuth/service-account authentication and project/account linking prerequisites."
     }
   ],
   "inventory_count": null,
