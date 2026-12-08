@@ -1,10 +1,9 @@
-# Google Jamboard — ENGINE namespace
+# Google Jamboard — ENGINE ecosystem
 
-- Canonical product ID: `google_jamboard`
-- CORE package: `google_jamboard_core_ecosystem`
-- API package: `google_jamboard_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+**Mapping status:** `PRODUCT_RETIRED_OR_MERGED`
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+Official lifecycle reference: https://workspaceupdates.googleblog.com/2023/09/the-next-phase-of-digital-whiteboarding-for-google-workspace.html
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Jamboard app was wound down on 2024-12-31 and Jam files were scheduled for permanent deletion; no new API integration is possible. Use supported third-party whiteboarding integrations instead.
+
+No independent live API integration is claimed. Any successor product must be evaluated against its own API contract and cannot be assumed to provide feature parity with the retired product.
