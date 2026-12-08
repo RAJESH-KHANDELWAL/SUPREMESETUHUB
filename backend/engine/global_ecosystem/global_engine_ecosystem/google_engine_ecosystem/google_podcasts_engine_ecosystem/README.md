@@ -1,10 +1,9 @@
-# Google Podcasts — ENGINE namespace
+# Google Podcasts — ENGINE ecosystem
 
-- Canonical product ID: `google_podcasts`
-- CORE package: `google_podcasts_core_ecosystem`
-- API package: `google_podcasts_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+**Mapping status:** `PRODUCT_RETIRED_OR_MERGED`
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+Official lifecycle reference: https://blog.youtube/news-and-events/podcast-destination-on-youtube-music/
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+Google Podcasts was discontinued during 2024 and listeners were directed to migrate subscriptions to YouTube Music or export them. No active Google Podcasts API surface remains.
+
+No independent live API integration is claimed. Any successor product must be evaluated against its own API contract and cannot be assumed to provide feature parity with the retired product.
