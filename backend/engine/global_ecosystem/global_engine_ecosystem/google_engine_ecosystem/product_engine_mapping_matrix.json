@@ -5078,6 +5078,16 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "App Engine apps.services REST resource",
+          "url": "https://docs.cloud.google.com/appengine/docs/admin-api/reference/rest/v1/apps.services",
+          "source_owner": "Google",
+          "evidence": "Documents service get/list/patch/delete and nested version deployment and lifecycle methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -5191,6 +5201,16 @@
           "url": "https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3-overview",
           "source_owner": "Google",
           "evidence": "Official Dialogflow CX v3 REST reference documents agents, flows, pages, intents, entity types, environments, deployments, sessions, detectIntent, webhooks, test cases and long-running operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Dialogflow CX projects.locations.agents REST resource",
+          "url": "https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3/projects.locations.agents",
+          "source_owner": "Google",
+          "evidence": "Documents agent create/get/list/patch/delete/export/restore and validation/generative-settings methods.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
@@ -6132,6 +6152,16 @@
           "url": "https://developers.google.com/people/api/rest",
           "source_owner": "Google",
           "evidence": "Documents profile, people connections, contacts, contact groups and directory people resources. Data access is constrained by user consent, OAuth scopes and Workspace directory permissions.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "People API people.connections.list method",
+          "url": "https://developers.google.com/people/api/rest/v1/people.connections/list",
+          "source_owner": "Google",
+          "evidence": "Documents listing the authenticated user's contacts, pagination, incremental sync tokens, field masks and required contacts OAuth scopes.",
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
