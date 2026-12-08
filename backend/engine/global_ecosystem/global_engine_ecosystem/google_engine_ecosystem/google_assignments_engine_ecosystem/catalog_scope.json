@@ -9,13 +9,20 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Workspace LTI / Assignments LTI official integration documentation",
+      "url": "https://support.google.com/edu/assignments/answer/14997308?hl=en",
+      "source_owner": "Google",
+      "evidence": "Assignments LTI is now part of Google Workspace LTI and uses the 1EdTech Learning Tools Interoperability standard. Official Google documentation describes supported LMS integration, assignment distribution and grading; it is an LTI integration, not a standalone Google REST API."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
     "adapter_status": "NOT_CONFIGURED",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+    "implementation_note": "Official documentation is mapped only. This package scope is limited to administrative audit or the supported LTI workflow; no general Voice API, standalone Assignments REST API, ENGINE adapter or live connection is claimed."
   }
 }
