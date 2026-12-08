@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/android/management/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents enterprises, policies, devices, applications, enrollment/migration tokens, web apps, operations and provisioning resources for enterprise mobility management."
+    },
+    {
+      "name": "Android Management API introduction",
+      "url": "https://developers.google.com/android/management/introduction",
+      "source_owner": "Google",
+      "evidence": "Explains Android Enterprise EMM lifecycle and policy-driven management, including enterprises, policies, enrollment tokens, enrolled devices and Android Device Policy enforcement. Production use is intended for EMM providers and requires the applicable release process."
     }
   ],
   "inventory_count": null,
