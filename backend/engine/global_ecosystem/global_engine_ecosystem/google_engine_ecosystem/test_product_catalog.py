@@ -216,11 +216,29 @@ class ProductCatalogTests(unittest.TestCase):
             "PRIMARY_TECHNICAL_REFERENCE",
             "SUPPORTING_TECHNICAL_REFERENCE",
         }
+        allowed_implementation_statuses = {
+            "DOCUMENTATION_ONLY_NO_RUNTIME_ADAPTER_CLAIMED",
+            "INJECTED_ADAPTER_IMPLEMENTED_NOT_LIVE_VERIFIED",
+            "LIMITED_ADAPTER_OFFLINE_TESTED_NOT_LIVE_VERIFIED",
+            "ADAPTER_CONTRACT_ONLY_HANDLER_NOT_CONFIGURED",
+        }
         official_rows = [
             row for row in matrix["packages"]
             if row["mapping_status"] == "OFFICIAL_TECHNICAL_EVIDENCE_FOUND"
         ]
         self.assertEqual(len(official_rows), 135)
+        implementation_counts = {}
+        for row in official_rows:
+            status = row.get("engine_implementation_status")
+            self.assertIn(status, allowed_implementation_statuses)
+            implementation_counts[status] = implementation_counts.get(status, 0) + 1
+            self.assertIs(row["live_integration_verified"], False)
+        self.assertEqual(implementation_counts, {
+            "DOCUMENTATION_ONLY_NO_RUNTIME_ADAPTER_CLAIMED": 132,
+            "INJECTED_ADAPTER_IMPLEMENTED_NOT_LIVE_VERIFIED": 1,
+            "LIMITED_ADAPTER_OFFLINE_TESTED_NOT_LIVE_VERIFIED": 1,
+            "ADAPTER_CONTRACT_ONLY_HANDLER_NOT_CONFIGURED": 1,
+        })
         for row in official_rows:
             with self.subTest(package=row["package"]):
                 self.assertEqual(
