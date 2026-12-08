@@ -16,6 +16,30 @@
       "url": "https://cloud.google.com/pubsub/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents topics, subscriptions, schemas and snapshots, including publish, pull and resource lifecycle methods."
+    },
+    {
+      "name": "Pub/Sub topics resource",
+      "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics",
+      "source_owner": "Google",
+      "evidence": "Documents topic create/get/list/patch/delete and publish operations."
+    },
+    {
+      "name": "Pub/Sub subscriptions resource",
+      "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions",
+      "source_owner": "Google",
+      "evidence": "Documents subscription lifecycle, pull, acknowledge, seek and push configuration methods."
+    },
+    {
+      "name": "Pub/Sub schemas resource",
+      "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas",
+      "source_owner": "Google",
+      "evidence": "Documents schema create/get/list/validate/commit and revision operations."
+    },
+    {
+      "name": "Pub/Sub snapshots resource",
+      "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots",
+      "source_owner": "Google",
+      "evidence": "Documents snapshot create/get/list/patch/delete and IAM methods."
     }
   ],
   "inventory_count": null,
