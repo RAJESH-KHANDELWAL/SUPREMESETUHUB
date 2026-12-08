@@ -1,10 +1,9 @@
-# Looker Studio — ENGINE namespace
+# Data Studio API (Looker Studio) — ENGINE ecosystem
 
-- Canonical product ID: `look_studio`
-- CORE package: `google_look_studio_core_ecosystem`
-- API package: `google_look_studio_api_ecosystem`
-- Mapping status: `SOURCE_LISTED_NOT_TECHNICALLY_MAPPED`
+Official technical reference: https://developers.google.com/data-studio/integrate/api/reference
 
-This is a repository-defined ENGINE namespace and metadata contract. It does not assert that Google publishes or exposes an internal engine for this product.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Technical capabilities must be added only when supported by product-specific official documentation. Live integration remains unverified.
+The Data Studio API supports searching assets, reading/updating permissions, adding/revoking members and soft/hard deletion. It is available only to users in Google Workspace or Cloud Identity organizations and requires administrator authorization. API does not expose deep report internals.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
