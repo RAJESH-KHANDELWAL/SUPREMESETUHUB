@@ -16,6 +16,12 @@
       "url": "https://docs.cloud.google.com/managed-spark/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents session templates, interactive sessions, workflow templates, instantiate/terminate operations and IAM policy methods."
+    },
+    {
+      "name": "Dataproc projects.locations.sessions REST resource",
+      "url": "https://docs.cloud.google.com/managed-spark/docs/reference/rest/v1/projects.locations.sessions",
+      "source_owner": "Google",
+      "evidence": "Documents interactive session create/get/list/delete/terminate operations and session state/runtime configuration."
     }
   ],
   "inventory_count": null,
