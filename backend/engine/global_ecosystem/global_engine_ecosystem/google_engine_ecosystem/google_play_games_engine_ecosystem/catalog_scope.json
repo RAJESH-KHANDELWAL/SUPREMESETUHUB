@@ -16,6 +16,12 @@
       "url": "https://developer.android.com/games/services/web/api/rest",
       "source_owner": "Google",
       "evidence": "Documents application, player, achievement, event, leaderboard, score, snapshot and stats resources for Play Games Services v1."
+    },
+    {
+      "name": "Set up Google Play Games Services",
+      "url": "https://developer.android.com/games/pgs/console/setup",
+      "source_owner": "Google",
+      "evidence": "Documents Play Console game-project setup, Google Cloud project linking, API enablement, developer permissions and credential configuration required before using Play Games Services."
     }
   ],
   "inventory_count": null,
