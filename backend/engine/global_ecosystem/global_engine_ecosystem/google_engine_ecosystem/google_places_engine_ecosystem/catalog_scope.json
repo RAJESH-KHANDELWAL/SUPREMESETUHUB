@@ -16,6 +16,30 @@
       "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents place search, nearby search, autocomplete, place details and photo media resources."
+    },
+    {
+      "name": "Places API searchText method",
+      "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places/searchText",
+      "source_owner": "Google",
+      "evidence": "Documents text-based place search with filters and pagination."
+    },
+    {
+      "name": "Places API searchNearby method",
+      "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places/searchNearby",
+      "source_owner": "Google",
+      "evidence": "Documents location-restricted nearby place search."
+    },
+    {
+      "name": "Places API autocomplete method",
+      "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places/autocomplete",
+      "source_owner": "Google",
+      "evidence": "Documents place/query prediction requests."
+    },
+    {
+      "name": "Places API place photos resource",
+      "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest/v1/places.photos",
+      "source_owner": "Google",
+      "evidence": "Documents retrieval of photo media using photo resource names."
     }
   ],
   "inventory_count": null,
