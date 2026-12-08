@@ -16,6 +16,36 @@
       "url": "https://developers.google.com/ad-manager/api/reference/rest",
       "source_owner": "Google",
       "evidence": "The current REST API (Beta) documents networks, reports and report results, sites, roles, rich-media companies and forecast operations. Scope is limited to resources exposed by this REST reference; it does not imply parity with every legacy SOAP API feature."
+    },
+    {
+      "name": "Ad Manager networks resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks",
+      "source_owner": "Google",
+      "evidence": "Documents network get/list/patch and related network metadata."
+    },
+    {
+      "name": "Ad Manager sites resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.sites",
+      "source_owner": "Google",
+      "evidence": "Documents site creation, retrieval, listing, batch update and deactivation."
+    },
+    {
+      "name": "Ad Manager reports resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.reports",
+      "source_owner": "Google",
+      "evidence": "Documents report create/get/list/patch and asynchronous execution."
+    },
+    {
+      "name": "Ad Manager report results resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.reports.results",
+      "source_owner": "Google",
+      "evidence": "Documents fetching rows from completed reports."
+    },
+    {
+      "name": "Ad Manager roles resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.roles",
+      "source_owner": "Google",
+      "evidence": "Documents reading network roles."
     }
   ],
   "inventory_count": null,
