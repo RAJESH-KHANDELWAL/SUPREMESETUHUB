@@ -16,6 +16,12 @@
       "url": "https://developers.google.com/photos/library/reference/rest/",
       "source_owner": "Google",
       "evidence": "The Library API manages only media and albums created by the calling application; the Photos Picker API is the supported user-mediated selection path for other library content. Do not claim unrestricted access to a user's entire Photos library."
+    },
+    {
+      "name": "Google Photos Picker API REST reference",
+      "url": "https://developers.google.com/photos/picker/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents user-mediated photo selection through Picker sessions and listing only the media items selected in a session; this supports the package's SELECT_USER_MEDIA_THROUGH_PICKER_API capability."
     }
   ],
   "inventory_count": null,
