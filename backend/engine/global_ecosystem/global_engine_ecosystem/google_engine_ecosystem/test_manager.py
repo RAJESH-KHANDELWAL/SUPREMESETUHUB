@@ -58,7 +58,7 @@ def test_repository_contract_only_mapping_is_counted_separately(monkeypatch):
 
     status = GoogleEngineEcosystemManager().status()
     # Move Gmail from official-evidence mapping to repository-contract-only;
-    # all other official-evidence mappings remain verified in this test.
+    # remaining official mappings stay verified; no-API and retired rows remain separate.
     assert status["technical_mapping_verified_count"] == 134
     assert status["technical_mapping_pending_count"] == 0
     assert status["repository_contract_only_count"] == 1
@@ -426,6 +426,30 @@ def _php_manager_status_error(index_data):
             text=True,
         )
         return result.stdout
+
+
+def test_php_manager_status_counts_no_api_and_retired_products_separately():
+    php = shutil.which("php")
+    if php is None:
+        pytest.skip("PHP CLI is not installed")
+
+    manager_path = Path(__file__).with_name("manager.php")
+    script = (
+        f"require {json.dumps(str(manager_path))}; "
+        "echo json_encode(GoogleEngineEcosystemManager::status(), JSON_THROW_ON_ERROR);"
+    )
+    result = subprocess.run(
+        [php, "-r", script],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    status = json.loads(result.stdout)
+    assert status["technical_mapping_verified_count"] == 135
+    assert status["technical_mapping_pending_count"] == 0
+    assert status["no_public_api_documented_count"] == 9
+    assert status["product_retired_or_merged_count"] == 3
+    assert status["technical_mapping_counts_reconcile"] is True
 
 
 def test_php_manager_rejects_product_ecosystems_json_object_instead_of_list():
