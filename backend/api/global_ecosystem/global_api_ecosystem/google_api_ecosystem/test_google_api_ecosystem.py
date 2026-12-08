@@ -353,3 +353,41 @@ def test_gmail_oauth_rejects_mismatched_state_before_token_exchange():
     with pytest.raises(GmailConfigurationError, match="OAuth state validation failed"):
         service.complete_authorization("authorization-code", "attacker-state", "session-state")
 
+
+
+def test_shared_transport_rejects_oversized_or_non_json_request_bodies():
+    import pytest
+    from .transport import GoogleRESTAPIService, MAX_REQUEST_BODY_BYTES
+
+    service = GoogleRESTAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    with pytest.raises(ValueError, match="GOOGLE_API_REQUEST_BODY_TOO_LARGE"):
+        service.request(
+            "POST", "files", access_token="token",
+            body={"data": "x" * MAX_REQUEST_BODY_BYTES},
+        )
+    with pytest.raises(ValueError, match="GOOGLE_API_REQUEST_BODY_MUST_BE_JSON_SERIALIZABLE"):
+        service.request("POST", "files", access_token="token", body={"bad": object()})
+
+
+def test_urllib_transport_bounds_success_response_body(monkeypatch):
+    import pytest
+    from types import SimpleNamespace
+    from . import transport
+
+    class OversizedResponse:
+        status = 200
+        headers = {}
+        def __enter__(self):
+            return self
+        def __exit__(self, *args):
+            return False
+        def read(self, limit):
+            assert limit == transport.MAX_RESPONSE_BODY_BYTES + 1
+            return b"x" * limit
+
+    monkeypatch.setattr(transport, "urlopen", lambda *args, **kwargs: OversizedResponse())
+    with pytest.raises(transport.GoogleAPIRequestError, match="GOOGLE_API_RESPONSE_TOO_LARGE"):
+        transport._urllib_transport("GET", "https://www.googleapis.com/test", {}, None, 1)
