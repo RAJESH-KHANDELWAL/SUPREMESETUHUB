@@ -103,6 +103,8 @@ def _validate_index(data: Any) -> dict[str, Any]:
             "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
             "REPOSITORY_CONTRACT_ONLY",
             "LIVE_INTEGRATION_VERIFIED",
+            "NO_PUBLIC_API_DOCUMENTED",
+            "PRODUCT_RETIRED_OR_MERGED",
         }
         mapping_status = row["technical_mapping_status"]
         if not isinstance(mapping_status, str) or mapping_status not in allowed_mapping_statuses:
@@ -152,6 +154,8 @@ _ALLOWED_MAPPING_STATUSES = {
     "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
     "REPOSITORY_CONTRACT_ONLY",
     "LIVE_INTEGRATION_VERIFIED",
+    "NO_PUBLIC_API_DOCUMENTED",
+    "PRODUCT_RETIRED_OR_MERGED",
 }
 
 
