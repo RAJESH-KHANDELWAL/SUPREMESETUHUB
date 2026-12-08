@@ -664,6 +664,66 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Admin SDK Directory users resource",
+          "url": "https://developers.google.com/workspace/admin/directory/reference/rest/v1/users",
+          "source_owner": "Google",
+          "evidence": "Documents user creation, retrieval, listing, update, deletion and admin operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Admin SDK Directory groups and members resources",
+          "url": "https://developers.google.com/workspace/admin/directory/reference/rest/v1/groups",
+          "source_owner": "Google",
+          "evidence": "Documents group resource lifecycle and group membership operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Admin SDK Directory organizational units resource",
+          "url": "https://developers.google.com/workspace/admin/directory/reference/rest/v1/orgunits",
+          "source_owner": "Google",
+          "evidence": "Documents organizational unit create/get/list/update/delete operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Admin SDK Directory mobile devices resource",
+          "url": "https://developers.google.com/workspace/admin/directory/reference/rest/v1/mobiledevices",
+          "source_owner": "Google",
+          "evidence": "Documents mobile device list/get/delete and action operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Admin SDK Directory ChromeOS devices resource",
+          "url": "https://developers.google.com/workspace/admin/directory/reference/rest/v1/chromeosdevices",
+          "source_owner": "Google",
+          "evidence": "Documents ChromeOS device management operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Admin SDK Directory schemas resource",
+          "url": "https://developers.google.com/workspace/admin/directory/reference/rest/v1/schemas",
+          "source_owner": "Google",
+          "evidence": "Documents custom schema create/get/list/update/delete operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1504,6 +1564,36 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "developers.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Colab runtime assignments resource",
+          "url": "https://developers.google.com/colab/api/reference/rest/v1beta/runtimes",
+          "source_owner": "Google",
+          "evidence": "Documents create/get/list/delete runtime assignments and runtime connection information.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Colab runtime specifications resource",
+          "url": "https://developers.google.com/colab/api/reference/rest/v1beta/runtimespecs",
+          "source_owner": "Google",
+          "evidence": "Documents listing runtime specifications and eligibility.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Colab long-running operations resource",
+          "url": "https://developers.google.com/colab/api/reference/rest/v1/operations",
+          "source_owner": "Google",
+          "evidence": "Documents getting, listing and waiting for long-running operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "developers.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1759,6 +1849,46 @@
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "GKE v1 clusters resource",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.clusters",
+          "source_owner": "Google",
+          "evidence": "Documents cluster lifecycle and configuration operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "GKE v1 node pools resource",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.clusters.nodePools",
+          "source_owner": "Google",
+          "evidence": "Documents node pool create/get/list/update/delete and upgrade operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "GKE v1 locations resource",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations",
+          "source_owner": "Google",
+          "evidence": "Documents location-level operations and server configuration.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "GKE v1 operations resource",
+          "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.operations",
+          "source_owner": "Google",
+          "evidence": "Documents listing, retrieval and cancellation of long-running operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
       "live_integration_verified": false,
@@ -1823,6 +1953,36 @@
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Functions v2 functions resource",
+          "url": "https://docs.cloud.google.com/functions/docs/reference/rest/v2/projects.locations.functions",
+          "source_owner": "Google",
+          "evidence": "Documents function get/list/patch, source upload/download URL generation and IAM policy methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Functions v2 operations resource",
+          "url": "https://docs.cloud.google.com/functions/docs/reference/rest/v2/projects.locations.operations",
+          "source_owner": "Google",
+          "evidence": "Documents retrieval and listing of long-running function operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Cloud Functions v2 runtimes resource",
+          "url": "https://docs.cloud.google.com/functions/docs/reference/rest/v2/projects.locations.runtimes",
+          "source_owner": "Google",
+          "evidence": "Documents listing supported runtimes for a project/location.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
@@ -1909,6 +2069,46 @@
           "evidence_type": "REST_API_REFERENCE",
           "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
           "source_domain": "cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Pub/Sub topics resource",
+          "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics",
+          "source_owner": "Google",
+          "evidence": "Documents topic create/get/list/patch/delete and publish operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Pub/Sub subscriptions resource",
+          "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions",
+          "source_owner": "Google",
+          "evidence": "Documents subscription lifecycle, pull, acknowledge, seek and push configuration methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Pub/Sub schemas resource",
+          "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas",
+          "source_owner": "Google",
+          "evidence": "Documents schema create/get/list/validate/commit and revision operations.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
+          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+        },
+        {
+          "name": "Pub/Sub snapshots resource",
+          "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots",
+          "source_owner": "Google",
+          "evidence": "Documents snapshot create/get/list/patch/delete and IAM methods.",
+          "evidence_type": "REST_API_REFERENCE",
+          "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+          "source_domain": "docs.cloud.google.com",
           "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
         }
       ],
