@@ -9,13 +9,21 @@
     "engine"
   ],
   "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [],
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
+  "official_sources": [
+    {
+      "name": "Google Arts & Culture Platform partner FAQ",
+      "url": "https://support.google.com/culturalinstitute/partners/answer/6002688?hl=en",
+      "source_owner": "Google",
+      "evidence": "The publishing platform is available to eligible non-profit cultural institutions by invitation. No public developer REST API or general programmatic publishing interface was found."
+    }
+  ],
   "inventory_count": null,
   "count_note": "No product-specific ENGINE component count asserted.",
   "execution_boundary": {
-    "adapter_status": "NOT_CONFIGURED",
+    "adapter_status": "NOT_APPLICABLE",
     "live_connection_verified": false,
-    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
-  }
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Partner or consumer web interfaces are not treated as supported REST APIs."
+  },
+  "mapping_status_reason": "The publishing platform is available to eligible non-profit cultural institutions by invitation. No public developer REST API or general programmatic publishing interface was found."
 }
