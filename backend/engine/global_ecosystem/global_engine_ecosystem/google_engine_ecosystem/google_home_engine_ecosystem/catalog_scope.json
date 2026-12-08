@@ -16,6 +16,24 @@
       "url": "https://developers.home.google.com/apis/android/overview",
       "source_owner": "Google",
       "evidence": "Documents Android SDK APIs for home structures, rooms, devices, traits, events, device groups and automations. OAuth consent and per-structure device permissions are required; SDK and launch eligibility vary by platform and release."
+    },
+    {
+      "name": "Google Home device APIs",
+      "url": "https://developers.home.google.com/apis/android/device",
+      "source_owner": "Google",
+      "evidence": "Documents device access, metadata, traits, state reads, and supported device commands."
+    },
+    {
+      "name": "Google Home structure APIs",
+      "url": "https://developers.home.google.com/apis/android/structure",
+      "source_owner": "Google",
+      "evidence": "Documents structure and room operations, including room naming and moving devices."
+    },
+    {
+      "name": "Google Home Permissions API",
+      "url": "https://developers.home.google.com/apis/android/permissions",
+      "source_owner": "Google",
+      "evidence": "Documents user-granted structure access and device permission flows."
     }
   ],
   "inventory_count": null,
