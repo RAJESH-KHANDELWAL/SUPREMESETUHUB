@@ -16,6 +16,12 @@
       "url": "https://docs.cloud.google.com/natural-language/docs/reference/rest",
       "source_owner": "Google",
       "evidence": "Documents the Natural Language API v2 REST service and its text-analysis methods. Capability mapping is limited to documented analysis operations and does not imply custom model training or unrelated Vertex AI functions."
+    },
+    {
+      "name": "Cloud Natural Language sentiment analysis guide",
+      "url": "https://docs.cloud.google.com/natural-language/docs/analyzing-sentiment",
+      "source_owner": "Google",
+      "evidence": "Documents the documents:analyzeSentiment method, request structure, Cloud Storage input option and sentiment response interpretation."
     }
   ],
   "inventory_count": null,
