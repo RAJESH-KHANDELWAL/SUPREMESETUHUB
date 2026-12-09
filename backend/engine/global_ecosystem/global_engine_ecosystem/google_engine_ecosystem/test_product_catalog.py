@@ -217,6 +217,7 @@ class ProductCatalogTests(unittest.TestCase):
             "PRIMARY_TECHNICAL_REFERENCE",
             "SUPPORTING_TECHNICAL_REFERENCE",
             "RESOURCE_METHOD_REFERENCE",
+            "RESOURCE_REFERENCE",
         }
         allowed_implementation_statuses = {
             "DOCUMENTATION_ONLY_NO_RUNTIME_ADAPTER_CLAIMED",
