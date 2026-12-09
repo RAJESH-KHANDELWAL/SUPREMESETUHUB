@@ -219,6 +219,24 @@ jobs:
             backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_calendar_api_ecosystem/test_manager.py
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py -q
 
+      - name: Run Google STORAGE CI entry points
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: |
+          php ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+
+      - name: Run Google STORAGE Python ecosystem tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest --import-mode=importlib -q \
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/tests \
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/test.py \
+            backend/storage/global_ecosystem/global_storage_ecosystem/test_ecosystem.py \
+            backend/storage/global_ecosystem/global_storage_ecosystem/test_registry.py
+
       - name: Run Culture Service Work Business Layer Tests
         run: python -m pytest backend/core/global_ecosystem/global_core_ecosystem/global_vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_core_ecosystem/test_cultural_core_domains.py -q
 
