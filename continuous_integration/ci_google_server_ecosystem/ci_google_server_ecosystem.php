@@ -36,5 +36,9 @@ foreach ($scanRoots as $scanRoot) {
     }
 }
 echo "PHP SYNTAX CHECK: {$count} file(s) passed\n";
+$phpRegression = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_server_ecosystem.php';
+if (!is_file($phpRegression)) fail('Google SERVER PHP regression test is missing.');
+$testExit = runCommand([PHP_BINARY, $phpRegression], $repoRoot);
+if ($testExit !== 0) fail('Google SERVER PHP regression test failed.', $testExit);
 echo "GOOGLE SERVER CI RESULT: PASS\n";
 exit(0);
