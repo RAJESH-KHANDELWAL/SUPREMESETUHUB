@@ -4,7 +4,7 @@ declare(strict_types=1);
 /** Google SERVER CI: shared Python regression suite plus PHP syntax validation. */
 function ciFail(string $message, int $code = 2): void
 {
-    fwrite(STDERR, "GOOGLE SERVER CI ERROR: {$message}\\n");
+    fwrite(STDERR, "GOOGLE SERVER CI ERROR: {$message}\n");
     exit($code);
 }
 
@@ -30,11 +30,11 @@ if ($repoRoot === null) ciFail('Repository root/shared Google CI runner not foun
 
 $sharedRunner = $repoRoot . '/backend/ci_google_ecosystem/ci_google_ecosystem.py';
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
-echo "GOOGLE SERVER CI: shared Python regression suite\\n";
+echo "GOOGLE SERVER CI: shared Python regression suite\n";
 $pythonExit = ciRun([$python, $sharedRunner, 'server'], $repoRoot);
 if ($pythonExit !== 0) ciFail('Shared Python regression suite failed.', $pythonExit);
 
-$scanRoots = ["backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem","backend/global_ecosystem/google_ecosystem/google_server_ecosystem"]; 
+$scanRoots = ["backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem","backend/global_ecosystem/google_ecosystem/google_server_ecosystem"];
 $phpFiles = [];
 foreach ($scanRoots as $relativeRoot) {
     $scanRoot = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $relativeRoot);
@@ -48,13 +48,13 @@ foreach ($scanRoots as $relativeRoot) {
 }
 sort($phpFiles, SORT_STRING);
 if ($phpFiles === []) {
-    echo "PHP IMPLEMENTATION SYNTAX CHECK: N/A (no PHP ecosystem source files found)\\n";
+    echo "PHP IMPLEMENTATION SYNTAX CHECK: N/A (no PHP ecosystem source files found)\n";
 } else {
-    echo 'PHP IMPLEMENTATION SYNTAX CHECK: ' . count($phpFiles) . " file(s)\\n";
+    echo 'PHP IMPLEMENTATION SYNTAX CHECK: ' . count($phpFiles) . " file(s)\n";
     foreach ($phpFiles as $file) {
         $exitCode = ciRun([PHP_BINARY, '-l', $file], $repoRoot);
         if ($exitCode !== 0) ciFail('PHP syntax validation failed: ' . $file, $exitCode);
     }
 }
-echo "GOOGLE SERVER CI RESULT: PASS (Python regression + available PHP syntax checks)\\n";
+echo "GOOGLE SERVER CI RESULT: PASS (Python regression + available PHP syntax checks)\n";
 exit(0);
