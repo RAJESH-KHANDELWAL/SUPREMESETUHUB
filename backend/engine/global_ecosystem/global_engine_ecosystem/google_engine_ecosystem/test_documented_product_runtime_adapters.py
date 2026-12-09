@@ -27,8 +27,32 @@ class DocumentedProductRuntimeAdaptersTests(unittest.TestCase):
                 )
                 self.assertEqual(module.PRODUCT_ID, row["product_id"])
                 self.assertEqual(module.PACKAGE, row["folder"])
-                self.assertEqual(module.health()["status"], "NOT_CONFIGURED")
-                self.assertIs(module.health()["live_connection_verified"], False)
+                disconnected = module.health()
+                self.assertEqual(disconnected["status"], "NOT_CONFIGURED")
+                self.assertIs(disconnected["live_connection_verified"], False)
+
+                calls = []
+                def handler(capability, payload):
+                    calls.append((capability, payload))
+                    return {"accepted": capability, "payload": payload}
+
+                engine = module.create_engine(handler=handler)
+                configured = engine.health()
+                self.assertEqual(configured["status"], "READY")
+                self.assertIs(configured["live_connection_verified"], False)
+                self.assertEqual(configured["product_id"], row["product_id"])
+                if engine.capabilities:
+                    capability = engine.capabilities[0]
+                    result = module.execute(
+                        capability,
+                        {"offline_contract_test": True},
+                        handler=handler,
+                    )
+                    self.assertEqual(result["accepted"], capability)
+                    self.assertEqual(result["payload"], {"offline_contract_test": True})
+                    self.assertEqual(len(calls), 1)
+                with self.assertRaisesRegex(ValueError, "UNSUPPORTED_GOOGLE_PRODUCT_CAPABILITY"):
+                    module.execute("UNDECLARED_CAPABILITY_FOR_TEST", {}, handler=handler)
 
     def test_all_132_adapters_are_explicitly_not_live_configured(self):
         health = health_all()
