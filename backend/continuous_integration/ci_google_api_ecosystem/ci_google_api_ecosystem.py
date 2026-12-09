@@ -17,6 +17,7 @@ TEST_PATHS = (
     f"{API_ROOT}/test.py",
     f"{API_ROOT}/test_google_api_ecosystem.py",
     f"{API_ROOT}/official_catalog/test.py",
+    "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_api_ecosystem.py",
 )
 
 
