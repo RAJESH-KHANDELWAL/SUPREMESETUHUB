@@ -10,6 +10,15 @@ class GoogleProductEngineRegistryTests(unittest.TestCase):
         self.assertEqual(len(rows), 147)
         self.assertEqual(len({row["product_id"] for row in rows}), 147)
         self.assertTrue(all(row["live_connection_verified"] is False for row in rows))
+        self.assertTrue(all(row["implementation_status"] for row in rows))
+        self.assertEqual(
+            sum(row["implementation_status"] == "NO_RUNTIME_ADAPTER_NO_PUBLIC_API" for row in rows),
+            9,
+        )
+        self.assertEqual(
+            sum(row["implementation_status"] == "NO_RUNTIME_ADAPTER_RETIRED_OR_MERGED" for row in rows),
+            3,
+        )
 
     def test_documented_capability_requires_injected_handler(self):
         engine = get_product_engine("gmail")
@@ -34,6 +43,9 @@ class GoogleProductEngineRegistryTests(unittest.TestCase):
         no_api = next(row for row in rows if row["mapping_status"] == "NO_PUBLIC_API_DOCUMENTED")
         engine = get_product_engine(no_api["product_id"], lambda operation, payload: True)
         self.assertEqual(engine.capabilities, ())
+        self.assertEqual(engine.health()["status"], "NO_DOCUMENTED_CAPABILITIES")
+        self.assertIs(engine.health()["handler_configured"], True)
+        self.assertIs(engine.health()["live_connection_verified"], False)
         with self.assertRaisesRegex(ValueError, "UNSUPPORTED_GOOGLE_PRODUCT_CAPABILITY"):
             engine.execute("ANY_OPERATION", {})
 

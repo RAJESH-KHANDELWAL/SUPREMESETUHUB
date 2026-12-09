@@ -73,6 +73,12 @@ class GoogleProductEngine:
 
     def health(self) -> dict[str, Any]:
         configured = callable(self._handler)
+        supported = bool(self.capabilities)
+        status = (
+            "NO_DOCUMENTED_CAPABILITIES"
+            if not supported
+            else "READY" if configured else "NOT_CONFIGURED"
+        )
         return {
             "provider": self.provider,
             "layer": self.layer,
@@ -80,7 +86,8 @@ class GoogleProductEngine:
             "product_name": self.product["product_name"],
             "mapping_status": self.mapping.get("mapping_status"),
             "implementation_status": self.mapping.get("engine_implementation_status", "NOT_CONFIGURED"),
-            "status": "READY" if configured else "NOT_CONFIGURED",
+            "status": status,
+            "handler_configured": configured,
             "supported_capabilities": list(self.capabilities),
             "live_connection_verified": False,
         }
@@ -118,6 +125,11 @@ def list_product_engines() -> list[dict[str, Any]]:
             "mapping_status": mappings[row["folder"]].get("mapping_status"),
             "implementation_status": mappings[row["folder"]].get("engine_implementation_status", "NOT_CONFIGURED"),
             "capability_count": len(mappings[row["folder"]].get("engine_capabilities", [])),
+            "execution_status": (
+                "NOT_CONFIGURED"
+                if mappings[row["folder"]].get("engine_capabilities", [])
+                else "NO_DOCUMENTED_CAPABILITIES"
+            ),
             "live_connection_verified": False,
         }
         for row in products.values()
