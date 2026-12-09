@@ -14,6 +14,7 @@ ROOT_TESTS = (
     CLOUD_ROOT / "test_product_catalog.py",
     CLOUD_ROOT / "test_structure.py",
     PROVIDER_ROOT / "test_manager.py",
+    Path("backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_cloud_ecosystem.py"),
 )
 
 def find_root(start: Path) -> Path:
