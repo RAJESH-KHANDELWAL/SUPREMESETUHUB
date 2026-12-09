@@ -32,6 +32,21 @@ if ($repoRoot === null) fail('Repository root or Google STORAGE package is missi
 
 $runner = __DIR__ . '/ci_google_storage_ecosystem.py';
 if (!is_file($runner)) fail('Python CI runner is missing: ' . $runner);
+
+$mirrorPairs = [
+    [$repoRoot . '/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py', $repoRoot . '/backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py'],
+    [$repoRoot . '/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php', $repoRoot . '/backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php'],
+    [$repoRoot . '/ci_google_storage_ecosystem/README.md', $repoRoot . '/backend/ci_google_storage_ecosystem/README.md'],
+];
+foreach ($mirrorPairs as [$primary, $mirror]) {
+    if (!is_file($primary) || !is_file($mirror)) {
+        fail('Mirrored CI file is missing: ' . $primary . ' / ' . $mirror);
+    }
+    if (file_get_contents($primary) !== file_get_contents($mirror)) {
+        fail('Mirrored CI files differ: ' . $primary . ' / ' . $mirror);
+    }
+}
+
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 
 echo "GOOGLE STORAGE CI: Python regression suite\n";
