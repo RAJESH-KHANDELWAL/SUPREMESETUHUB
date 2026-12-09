@@ -1,27 +1,44 @@
 """Python regression tests for the independent Google Storage ecosystem."""
-from backend.storage.global_ecosystem.global_storage_ecosystem.manager import GlobalStorageEcosystemManager
+from backend.storage.global_ecosystem.global_storage_ecosystem.google_storage_ecosystem.manager import get_manager
 
 
-def test_google_storage_manager_initializes_independent_storage_catalog():
-    manager = GlobalStorageEcosystemManager()
+def test_google_storage_manager_reports_google_storage_layer(tmp_path):
+    manager = get_manager(tmp_path)
     status = manager.status()
-    assert status["success"] is True
-    assert status["ecosystem_id"] == "GLOBAL-STORAGE-ECOSYSTEM"
+    assert status["provider"] == "Google"
     assert status["layer"] == "STORAGE"
-    assert status["count"] > 0
+    assert status["ecosystem"] == "GOOGLE STORAGE ECOSYSTEM"
+    assert status["adapter"] == "LocalJSONStore"
+    assert status["provider_cloud_connection_verified"] is False
 
 
-def test_google_storage_health_does_not_claim_live_provider_connections():
-    health = GlobalStorageEcosystemManager().health()
-    assert health["registry_available"] is True
-    assert health["provider_connections_verified"] is False
+def test_google_storage_manager_persists_records_within_configured_root(tmp_path):
+    manager = get_manager(tmp_path)
+    result = manager.put("catalog", "google-products", {"provider": "Google", "ready": True})
+    assert result["stored"] is True
+    assert manager.get("catalog", "google-products") == {"provider": "Google", "ready": True}
+    assert manager.list_keys("catalog") == ["google-products"]
+    assert manager.delete("catalog", "google-products") is True
+    assert manager.get("catalog", "google-products") is None
 
 
-def test_google_storage_tree_and_connection_map_are_consistent():
-    manager = GlobalStorageEcosystemManager()
-    tree = manager.tree()
-    connection_map = manager.connection_map()
-    assert tree["success"] is True
-    assert tree["tree"]["ecosystem_id"] == "GLOBAL-STORAGE-ECOSYSTEM"
-    assert connection_map["node_count"] >= 1
-    assert connection_map["edge_count"] == connection_map["node_count"] - 1
+def test_google_storage_manager_rejects_unsafe_record_paths(tmp_path):
+    manager = get_manager(tmp_path)
+    import pytest
+    with pytest.raises(ValueError, match="INVALID_STORAGE_NAMESPACE"):
+        manager.put("../outside", "record", {"unsafe": True})
+
+
+def test_google_storage_official_catalog_snapshot_round_trip(tmp_path):
+    manager = get_manager(tmp_path)
+    result = manager.save_official_catalog_snapshot(
+        "snapshot-google-products",
+        {
+            "provider": "GOOGLE",
+            "sources": [{"url": "https://about.google/products/"}],
+            "counts": {"products": 1},
+            "ready_for_storage": True,
+        },
+    )
+    assert result["snapshot_id"] == "snapshot-google-products"
+    assert len(result["payload_sha256"]) == 64
