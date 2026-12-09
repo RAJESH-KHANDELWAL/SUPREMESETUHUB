@@ -1,25 +1,32 @@
 <?php
 declare(strict_types=1);
 
-/** Root/backend mirror entry point for Google SERVER CI. */
+/** Root/backend entry point for Google SERVER CI. */
 $repoRoot = null;
 for ($candidate = __DIR__; ; $candidate = dirname($candidate)) {
-    if (is_file($candidate . '/backend/ci/google_ecosystem_ci.py')) {
+    if (is_file($candidate . '/backend/ci_google_ecosystem/ci_google_ecosystem.py')) {
         $repoRoot = $candidate;
         break;
     }
     $parent = dirname($candidate);
-    if ($parent === $candidate) break;
+    if ($parent === $candidate) {
+        break;
+    }
 }
 if ($repoRoot === null) {
-    fwrite(STDERR, "Google SERVER CI: repository root/shared runner not found.\n");
+    fwrite(STDERR, "Google SERVER CI: shared runner not found.\\n");
     exit(2);
 }
+$runner = $repoRoot . '/backend/ci_google_ecosystem/ci_google_ecosystem.py';
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
-$runner = $repoRoot . '/backend/ci/google_ecosystem_ci.py';
-$process = proc_open([$python, $runner, 'server'], [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, $repoRoot);
+$process = proc_open(
+    [$python, $runner, 'server'],
+    [0 => STDIN, 1 => STDOUT, 2 => STDERR],
+    $pipes,
+    $repoRoot
+);
 if (!is_resource($process)) {
-    fwrite(STDERR, "Google SERVER CI: unable to start Python runner.\n");
+    fwrite(STDERR, "Google SERVER CI: unable to start shared runner.\\n");
     exit(2);
 }
 exit(proc_close($process));
