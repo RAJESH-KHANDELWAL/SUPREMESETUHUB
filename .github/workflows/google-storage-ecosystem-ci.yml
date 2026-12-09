@@ -52,7 +52,7 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt
       - name: Run shared Google Storage backend regression suite
-        run: python backend/ci_google_ecosystem/google_ecosystem_ci.py storage
+        run: python backend/ci_google_ecosystem/ci_google_ecosystem.py storage
       - name: Run root Google Storage CI entry point independently
         env:
           PYTHON: python
