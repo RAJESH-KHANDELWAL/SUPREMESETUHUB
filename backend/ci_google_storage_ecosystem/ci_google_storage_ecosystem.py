@@ -11,6 +11,11 @@ STORAGE_ROOT = Path(
     "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem"
 )
 TEST_ROOT = STORAGE_ROOT / "tests"
+REQUIRED_TESTS = (
+    TEST_ROOT / "test_foundation.py",
+    TEST_ROOT / "test_taxonomy.py",
+)
+ROOT_TESTS = (STORAGE_ROOT / "test.py",)
 
 
 def find_repository_root(start: Path) -> Path:
@@ -32,12 +37,18 @@ def main() -> int:
         return 2
 
     test_dir = root / TEST_ROOT
-    required = (test_dir / "test_foundation.py", test_dir / "test_taxonomy.py")
+    required = [root / path for path in REQUIRED_TESTS + ROOT_TESTS]
     missing = [str(path.relative_to(root)) for path in required if not path.is_file()]
     if missing:
         print("GOOGLE STORAGE CI ERROR: Required tests are missing:", file=sys.stderr)
         print("\n".join(f"  - {path}" for path in missing), file=sys.stderr)
         return 2
+
+    discovered = sorted(
+        path for path in test_dir.glob("test_*.py")
+        if path.is_file() and path not in required
+    )
+    tests = [*required, *discovered]
 
     if args.install_deps:
         requirements = root / "backend" / "requirements.txt"
@@ -51,11 +62,13 @@ def main() -> int:
 
     command = [
         sys.executable, "-m", "pytest", "-q", "--import-mode=importlib",
-        *(str(path) for path in required),
+        *(str(path.relative_to(root)) for path in tests),
     ]
     print("GOOGLE STORAGE CI")
     print(f"Repository: {root}")
-    print(f"Test files: {len(required)}")
+    print(f"Root test files: {len(ROOT_TESTS)}")
+    print(f"Taxonomy/foundation test files: {len(REQUIRED_TESTS)}")
+    print(f"Additional discovered test files: {len(discovered)}")
     result = subprocess.run(command, cwd=root, check=False)
     print("GOOGLE STORAGE CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
     return result.returncode
