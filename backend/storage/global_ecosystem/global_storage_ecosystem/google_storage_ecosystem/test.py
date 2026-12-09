@@ -31,3 +31,13 @@ class GoogleStorageManagerTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_manager_object_store_round_trip_and_delete():
+    with tempfile.TemporaryDirectory() as directory:
+        manager = GoogleStorageEcosystemManager(directory)
+        manager.put_object("profile-photo", b"image-content")
+        assert manager.get_object("profile-photo") == b"image-content"
+        assert manager.list_object_keys() == ["profile-photo"]
+        assert manager.delete_object("profile-photo") is True
+        assert manager.get_object("profile-photo") is None
