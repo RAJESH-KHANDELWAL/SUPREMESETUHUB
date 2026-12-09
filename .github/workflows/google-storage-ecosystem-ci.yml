@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
+      - "ci_google_storage_ecosystem/**"
       - "backend/ci_google_storage_ecosystem/**"
       - ".github/workflows/google-storage-ecosystem-ci.yml"
       - "backend/requirements.txt"
@@ -12,6 +13,7 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
+      - "ci_google_storage_ecosystem/**"
       - "backend/ci_google_storage_ecosystem/**"
       - ".github/workflows/google-storage-ecosystem-ci.yml"
       - "backend/requirements.txt"
@@ -22,7 +24,7 @@ permissions:
 
 jobs:
   test-google-storage:
-    name: Google Storage catalog tests and PHP syntax
+    name: Google Storage complete CI
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -41,7 +43,16 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt
-      - name: Run Google Storage backend CI entry point
+      - name: Run root Google Storage CI entry point independently
+        env:
+          PYTHON: python
+        run: php ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Run backend Google Storage CI entry point independently
         env:
           PYTHON: python
         run: php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Verify mirrored CI runners and README
+        run: |
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
