@@ -1,0 +1,97 @@
+name: GOOGLE STORAGE ECOSYSTEM VALIDATION
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'backend/storage/global_ecosystem/global_storage_ecosystem/**'
+      - 'backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**'
+      - '.github/workflows/test_google_storage_ecosystem.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'backend/storage/global_ecosystem/global_storage_ecosystem/**'
+      - 'backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**'
+      - '.github/workflows/test_google_storage_ecosystem.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  google-storage-validation:
+    name: Google STORAGE catalog, persistence boundary and ENGINE compatibility
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+
+      - name: Install offline test dependency
+        run: python -m pip install "pytest>=8.0,<9.0"
+
+      - name: Compile Google ENGINE and Google STORAGE packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+          storage_root="backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem"
+          python -m compileall -q "$engine_root" "$storage_root"
+
+      - name: Run Google STORAGE catalog, metadata and persistence tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest -q \
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/tests \
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/test.py \
+            backend/storage/global_ecosystem/global_storage_ecosystem/test_ecosystem.py \
+            backend/storage/global_ecosystem/global_storage_ecosystem/test_registry.py
+
+      - name: Validate Google STORAGE catalog JSON
+        shell: bash
+        run: |
+          set -euo pipefail
+          storage_root="backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem"
+          python -m json.tool "$storage_root/ecosystem_manifest.json" > /dev/null
+          python -m json.tool "$storage_root/category_index.json" > /dev/null
+          python -m json.tool "$storage_root/taxonomy/google_storage_taxonomy.json" > /dev/null
+
+      - name: Lint every Google STORAGE PHP file
+        shell: bash
+        run: |
+          set -euo pipefail
+          storage_root="backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem"
+          mapfile -d '' php_files < <(find "$storage_root" -type f -name '*.php' -print0 | sort -z)
+          if [[ "${#php_files[@]}" -eq 0 ]]; then
+            echo "No Google STORAGE PHP files found."
+            exit 1
+          fi
+          for file in "${php_files[@]}"; do
+            php -l "$file"
+          done
+
+      - name: Confirm catalog-only provider boundary
+        env:
+          PYTHONPATH: .
+        run: |
+          python - <<'PY'
+          from backend.storage.global_ecosystem.global_storage_ecosystem.google_storage_ecosystem import GoogleStorageEcosystem
+          health = GoogleStorageEcosystem().health()
+          assert health["success"] is True, health
+          assert health["external_connection_verified"] is False, health
+          description = GoogleStorageEcosystem().describe()
+          assert description["storage_operations_enabled"] is False, description
+          print("Google STORAGE catalog is valid; no external provider connection is claimed.")
+          PY
