@@ -58,3 +58,18 @@ Every direct product namespace contains `README.md`, `catalog_scope.json`, `mana
 - `PRODUCT_RETIRED_OR_MERGED`: official lifecycle evidence shows the standalone product has been retired or incorporated into a successor; do not claim an active legacy API.
 
 Current reconciled disposition: 135 with official technical evidence, 9 `NO_PUBLIC_API_DOCUMENTED`, 3 `PRODUCT_RETIRED_OR_MERGED`, 0 pending and 0 live integrations. Never infer OAuth authorization, API enablement, quota eligibility, remote execution or production readiness from package presence or offline tests.
+
+## Runtime adapter coverage
+
+- `product_engine_registry.py` provides the shared, catalog-backed execution boundary for all 147 indexed Google ENGINE product namespaces.
+- `documented_product_runtime_adapters.py` selects the 132 products whose mapping status is `DOCUMENTATION_ONLY_NO_RUNTIME_ADAPTER_CLAIMED`.
+- Each of those 132 product folders contains its own `runtime_adapter.py`, exposing `PRODUCT_ID`, `PACKAGE`, `create_engine()`, `health()` and `execute()`.
+- Each adapter resolves its product identity and capability allow-list from the product index and evidence matrix. Undeclared capabilities are rejected.
+- Provider transport is supplied only through an explicit host-injected handler. The adapter layer does not create credentials, OAuth grants, API clients, network requests, or provider-side effects by itself.
+- A handler-injected `READY` state means only that a handler was supplied. `live_connection_verified` remains `false` until a separate authenticated integration test verifies the provider connection.
+- The offline test suite imports all 132 adapters, checks their identity and health state, exercises one declared capability through a fake handler, and confirms undeclared capabilities are rejected.
+- CI entry points include `test_documented_product_runtime_adapters.py` in both mirrored Google ENGINE runners.
+
+## Integration completion boundary
+
+The 132 package adapters are **contract-complete scaffolding, not 132 live Google API integrations**. Completing live integrations requires a verified product-specific API surface, supported authentication and scopes, externally supplied credentials or OAuth authorization, a real transport implementation, and provider-backed tests. Products without a supported public API, products with retired APIs, and documentation-only namespaces must remain explicitly classified rather than receiving invented endpoints or false live status.
