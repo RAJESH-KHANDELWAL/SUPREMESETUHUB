@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/** Google STORAGE CI: offline Python regression tests and PHP syntax validation. */
+/** Google STORAGE CI: offline Python tests, PHP contract tests and syntax validation. */
 
 function fail(string $message, int $code = 2): void
 {
@@ -50,5 +50,12 @@ foreach ($phpFiles as $file) {
     if ($exitCode !== 0) fail('PHP syntax check failed: ' . $file, $exitCode);
 }
 echo 'PHP SYNTAX CHECK: ' . count($phpFiles) . " file(s) passed\n";
-echo "GOOGLE STORAGE CI RESULT: PASS\n";
+
+$phpTest = $scanRoot . '/tests/test_manager.php';
+if (!is_file($phpTest)) fail('Required PHP contract test is missing: ' . $phpTest);
+echo "GOOGLE STORAGE CI: PHP contract tests\n";
+$phpTestExit = runCommand([PHP_BINARY, $phpTest], $repoRoot);
+if ($phpTestExit !== 0) fail('PHP contract tests failed.', $phpTestExit);
+
+echo "GOOGLE STORAGE CI RESULT: PASS (Python tests + PHP syntax + PHP contract tests)\n";
 exit(0);
