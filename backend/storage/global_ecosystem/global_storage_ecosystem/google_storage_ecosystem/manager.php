@@ -17,8 +17,9 @@ final class GoogleStorageEcosystemManager
             'layer' => 'STORAGE',
             'ecosystem' => self::NAME,
             'root_path' => self::ROOT_PATH,
-            'adapter' => 'application-owned storage adapters',
-            'google_cloud_connection_verified' => false,
+            'adapter' => 'LocalJSONStore',
+            'provider_cloud_connection_verified' => false,
+            'official_catalog_snapshots' => 'AVAILABLE_LOCAL_METADATA_STORAGE',
         ];
     }
 
