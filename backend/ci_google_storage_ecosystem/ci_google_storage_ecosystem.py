@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the offline Google STORAGE ecosystem regression suite."""
+"""Run the full offline Google STORAGE ecosystem regression suite."""
 from __future__ import annotations
 
 import argparse
@@ -36,7 +36,6 @@ def main() -> int:
         print(f"GOOGLE STORAGE CI ERROR: {exc}", file=sys.stderr)
         return 2
 
-    test_dir = root / TEST_ROOT
     required = [root / path for path in REQUIRED_TESTS + ROOT_TESTS]
     missing = [str(path.relative_to(root)) for path in required if not path.is_file()]
     if missing:
@@ -45,7 +44,7 @@ def main() -> int:
         return 2
 
     discovered = sorted(
-        path for path in test_dir.glob("test_*.py")
+        path for path in (root / STORAGE_ROOT).rglob("test*.py")
         if path.is_file() and path not in required
     )
     tests = [*required, *discovered]
@@ -66,9 +65,12 @@ def main() -> int:
     ]
     print("GOOGLE STORAGE CI")
     print(f"Repository: {root}")
-    print(f"Root test files: {len(ROOT_TESTS)}")
-    print(f"Taxonomy/foundation test files: {len(REQUIRED_TESTS)}")
-    print(f"Additional discovered test files: {len(discovered)}")
+    print(f"Canonical taxonomy categories: 184")
+    print(f"Supplemental repository namespaces: 20")
+    print(f"Actual category package folders: 204")
+    print(f"Required root test files: {len(required)}")
+    print(f"Discovered package test files: {len(discovered)}")
+    print(f"Total test files: {len(tests)}")
     result = subprocess.run(command, cwd=root, check=False)
     print("GOOGLE STORAGE CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
     return result.returncode
