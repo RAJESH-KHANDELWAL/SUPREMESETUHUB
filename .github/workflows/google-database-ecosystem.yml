@@ -7,7 +7,7 @@ on:
       - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
       - "backend/test/test_database_core_ecosystem.py"
       - "backend/test/test_global_database_ecosystem_contracts.py"
-      - "backend/ci/google_ecosystem_ci.py"
+      - "backend/ci_google_ecosystem/google_ecosystem_ci.py"
       - ".github/workflows/google-database-ecosystem.yml"
   pull_request:
     branches: [main]
@@ -16,7 +16,7 @@ on:
       - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
       - "backend/test/test_database_core_ecosystem.py"
       - "backend/test/test_global_database_ecosystem_contracts.py"
-      - "backend/ci/google_ecosystem_ci.py"
+      - "backend/ci_google_ecosystem/google_ecosystem_ci.py"
       - ".github/workflows/google-database-ecosystem.yml"
   workflow_dispatch:
 permissions:
@@ -31,4 +31,4 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -r backend/requirements.txt
       - name: Run Google Database and provider registry contract tests
-        run: python backend/ci/google_ecosystem_ci.py database
+        run: python backend/ci_google_ecosystem/google_ecosystem_ci.py database
