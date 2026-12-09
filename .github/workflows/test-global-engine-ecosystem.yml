@@ -38,7 +38,7 @@ jobs:
       - name: Run master catalog regression tests
         run: python -m pytest backend/test/test_global_supreme_ecosystem_catalog.py -q
       - name: Run shared Google Engine backend regression suite
-        run: python backend/ci/google_ecosystem_ci.py engine
+        run: python backend/ci_google_ecosystem/google_ecosystem_ci.py engine
       - name: Run root Google Engine CI entry point
         env:
           PYTHON: python
