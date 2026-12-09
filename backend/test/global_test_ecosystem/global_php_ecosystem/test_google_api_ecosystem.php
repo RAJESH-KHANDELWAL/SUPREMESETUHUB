@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$assessmentPath = dirname(__DIR__, 4) . '/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_cloud_api_assessment.php';
+$assessmentPath = dirname(__DIR__, 4) . '/backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_cloud_api_assessment.php';
 $assessment = require $assessmentPath;
 
 if (!is_array($assessment)) {
