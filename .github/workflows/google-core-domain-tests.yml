@@ -5,9 +5,31 @@ on:
     branches:
       - main
       - google-core-audit-20261205
+    paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/api/global_ecosystem/**"
+      - "backend/test/**"
+      - "ci_google_core_ecosystem/**"
+      - "backend/ci_google_core_ecosystem/**"
+      - "ci_google_api_ecosystem/**"
+      - "backend/ci_google_api_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - ".github/workflows/google-core-domain-tests.yml"
   pull_request:
     branches:
       - main
+    paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/api/global_ecosystem/**"
+      - "backend/test/**"
+      - "ci_google_core_ecosystem/**"
+      - "backend/ci_google_core_ecosystem/**"
+      - "ci_google_api_ecosystem/**"
+      - "backend/ci_google_api_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - ".github/workflows/google-core-domain-tests.yml"
   workflow_dispatch:
 
 permissions:
@@ -37,6 +59,11 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+
+      - name: Run shared Google Ecosystem CI for CORE and API
+        run: |
+          python backend/ci_google_ecosystem/ci_google_ecosystem.py core
+          python backend/ci_google_ecosystem/ci_google_ecosystem.py api
 
       - name: Run root Google Core CI entry point
         env:
