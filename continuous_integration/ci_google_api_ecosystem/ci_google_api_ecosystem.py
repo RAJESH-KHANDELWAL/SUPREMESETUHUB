@@ -2,8 +2,8 @@
 """Run the standalone offline Google API Ecosystem regression suite.
 
 Mirrored in both API CI directories. Run from the repository root with either:
-    python ci_google_api_ecosystem/ci_google_api_ecosystem.py
-    python backend/ci_google_api_ecosystem/ci_google_api_ecosystem.py
+    python continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.py
+    python backend/continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.py
 """
 from __future__ import annotations
 
