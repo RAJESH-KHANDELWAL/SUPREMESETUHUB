@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem_id": "GOOGLE_STORAGE_ECOSYSTEM",
+  "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACES",
+  "canonical_taxonomy_index_count": 184,
+  "supplemental_folder_count": 20,
+  "note": "These folders are retained repository namespaces outside the canonical 184-category taxonomy index. Their presence does not establish an official Google product, API, entitlement, or live storage capability.",
+  "required_scaffold_files": [
+    "README.md",
+    "catalog_scope.json",
+    "manager.py",
+    "manager.php",
+    "test_manager.py"
+  ],
+  "folders": [
+    {
+      "category": "AD_MANAGER",
+      "folder": "google_ad_manager_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_ad_manager_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "ANDROID_ENTERPRISE",
+      "folder": "google_android_enterprise_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_android_enterprise_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "AUTHENTICATOR",
+      "folder": "google_authenticator_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_authenticator_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "BLOGGER",
+      "folder": "google_blogger_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_blogger_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "FAMILY_LINK",
+      "folder": "google_family_link_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_family_link_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "FIT",
+      "folder": "google_fit_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_fit_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "FITBIT",
+      "folder": "google_fitbit_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_fitbit_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "FLUTTER",
+      "folder": "google_flutter_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_flutter_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "FONTS",
+      "folder": "google_fonts_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_fonts_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "HOME",
+      "folder": "google_home_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_home_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "MAPS_PLATFORM",
+      "folder": "google_maps_platform_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_maps_platform_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "NEST",
+      "folder": "google_nest_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_nest_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "PLAY",
+      "folder": "google_play_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_play_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "SHOPPING",
+      "folder": "google_shopping_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_shopping_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "TENSORFLOW",
+      "folder": "google_tensorflow_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_tensorflow_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "TRANSLATE",
+      "folder": "google_translate_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_translate_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "TV",
+      "folder": "google_tv_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_tv_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "VOICE",
+      "folder": "google_voice_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_voice_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "WAZE",
+      "folder": "google_waze_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_waze_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    },
+    {
+      "category": "YOUTUBE_KIDS",
+      "folder": "google_youtube_kids_storage_ecosystem",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_youtube_kids_storage_ecosystem/",
+      "classification": "SUPPLEMENTAL_REPOSITORY_NAMESPACE",
+      "canonical_category": false,
+      "official_product_verified": false,
+      "technical_mapping_status": "REPOSITORY_CONTRACT_ONLY"
+    }
+  ]
+}
