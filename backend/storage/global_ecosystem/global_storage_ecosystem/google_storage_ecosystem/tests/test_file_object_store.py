@@ -33,10 +33,11 @@ def test_overwrite_and_delete_preserve_shared_blob_until_last_reference():
         assert store.get_bytes("second") == b"shared"
         assert store.delete("first") is True
         assert store.get_bytes("second") == b"shared"
+        assert Path(shared["path"]).exists()
+        assert not Path(replacement["path"]).exists()
         assert store.delete("second") is True
         assert store.delete("second") is False
         assert not Path(shared["path"]).exists()
-        assert Path(replacement["path"]).exists()
 
 
 @pytest.mark.parametrize("key", ["", "../escape", "a/b", "a\\b", ".", "..", ".hidden"])
