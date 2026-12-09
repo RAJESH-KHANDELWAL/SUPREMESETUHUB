@@ -30,7 +30,9 @@ These are repository-defined responsibilities, not Google's published internal a
 - `ecosystem_service.py` — taxonomy/index/schema validation, catalog description and health contract
 - `service.py` — public Google Storage catalog service
 - `api/`, `models/`, `schemas/`, `taxonomy/`, `object_store/`, `php/`, `tests/` — existing supporting packages and contracts
-- `local_store.py` — application-owned local JSON persistence
+- `local_store.py` — application-owned local JSON record persistence
+- `object_store/file_object_store.py` — atomic SHA-256 content-addressed local object storage
+- `manager.py` exposes local record and object operations; these are not Google-hosted provider operations
 
 The root catalog validator reconciles the 184 canonical indexed folders and the 20 supplemental folders against all 204 actual package directories, including required supplemental scaffold files. CI discovers and runs package-level test modules recursively.
 
