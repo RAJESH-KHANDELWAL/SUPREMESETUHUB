@@ -2,8 +2,8 @@
 """Run the repository offline Google Core regression suite.
 
 Mirrored in both CI directories. Run from repository root with either:
-    python ci_google_core_ecosystem/ci_google_core_ecosystem.py
-    python backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
+    python continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py
+    python backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py
 """
 from __future__ import annotations
 
