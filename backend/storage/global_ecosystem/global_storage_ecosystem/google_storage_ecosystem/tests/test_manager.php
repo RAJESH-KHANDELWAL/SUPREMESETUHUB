@@ -29,4 +29,11 @@ foreach (['', '../escape', 'folder/name', '.hidden'] as $invalid) {
     }
 }
 
+require_once __DIR__ . '/../google_official_data/manager.php';
+$officialData = google_storage___official_data_status();
+assertSameValue('STORAGE_CURATED_SOURCE_VIEW', $officialData['source_registry_scope'] ?? null, 'curated Storage source view');
+assertSameValue(6, $officialData['official_source_count'] ?? null, 'Storage official source count');
+assertSameValue(6, count($officialData['official_sources'] ?? []), 'Storage official source list');
+assertSameValue(false, $officialData['live_sync_performed'] ?? null, 'no live source sync');
+
 echo "GOOGLE STORAGE PHP CONTRACT TESTS: PASS\n";
