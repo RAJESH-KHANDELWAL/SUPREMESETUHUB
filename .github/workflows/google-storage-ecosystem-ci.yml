@@ -23,7 +23,6 @@ on:
       - "ci_google_ecosystem/**"
       - "backend/ci_google_storage_ecosystem/**"
       - "backend/ci_google_ecosystem/**"
-      - "backend/ci_google_ecosystem/**"
       - ".github/workflows/google-storage-ecosystem-ci.yml"
       - "backend/requirements.txt"
   workflow_dispatch:
