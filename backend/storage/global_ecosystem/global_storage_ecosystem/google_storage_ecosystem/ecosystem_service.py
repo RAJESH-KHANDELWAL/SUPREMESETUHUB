@@ -8,6 +8,7 @@ from .ecosystem_config import ECOSYSTEM_ID, get_config
 PACKAGE_DIR = Path(__file__).resolve().parent
 TAXONOMY_PATH = PACKAGE_DIR / "taxonomy" / "google_storage_taxonomy.json"
 INDEX_PATH = PACKAGE_DIR / "category_index.json"
+SUPPLEMENTAL_PATH = PACKAGE_DIR / "supplemental_storage_namespaces.json"
 MANIFEST_PATH = PACKAGE_DIR / "ecosystem_manifest.json"
 SCHEMA_PATH = PACKAGE_DIR / "schemas" / "manifest.schema.json"
 ROOT_PATH = "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/"
@@ -29,10 +30,11 @@ class EcosystemService:
         return value
 
     def validate_catalog(self) -> dict[str, Any]:
-        """Validate identity, category sets, group mapping, naming and paths."""
+        """Validate taxonomy, canonical folders, supplemental namespaces and scaffolds."""
         try:
             taxonomy = self._read_json(TAXONOMY_PATH)
             index = self._read_json(INDEX_PATH)
+            supplemental = self._read_json(SUPPLEMENTAL_PATH)
             manifest = self._read_json(MANIFEST_PATH)
             schema = self._read_json(SCHEMA_PATH)
 
@@ -42,15 +44,36 @@ class EcosystemService:
                 for category in group.get("categories", [])
             ]
             folders = index.get("folders", [])
+            supplemental_rows = supplemental.get("folders", [])
             taxonomy_categories = [row["category"] for row in taxonomy_rows]
             indexed_categories = [row.get("category") for row in folders]
             taxonomy_group_map = {row["category"]: row["group"] for row in taxonomy_rows}
             taxonomy_group_ids = [group.get("group") for group in taxonomy.get("groups", [])]
             folder_names = [row.get("folder") for row in folders]
+            supplemental_names = [row.get("folder") for row in supplemental_rows]
+            actual_folder_names = sorted(
+                path.name for path in PACKAGE_DIR.iterdir()
+                if path.is_dir()
+                and path.name.startswith("google_")
+                and path.name.endswith("_storage_ecosystem")
+            )
+            required_scaffold = supplemental.get("required_scaffold_files", [])
+            supplemental_scaffolds_complete = all(
+                (PACKAGE_DIR / str(row.get("folder", "")) / filename).is_file()
+                for row in supplemental_rows
+                for filename in required_scaffold
+            )
+            expected_folder_names = set(folder_names) | set(supplemental_names)
 
             checks = {
                 "taxonomy_identity": taxonomy.get("ecosystem_id") == ECOSYSTEM_ID,
                 "index_identity": index.get("ecosystem_id") == ECOSYSTEM_ID,
+                "supplemental_identity": supplemental.get("ecosystem_id") == ECOSYSTEM_ID,
+                "supplemental_classification_identity": supplemental.get("classification") == "SUPPLEMENTAL_REPOSITORY_NAMESPACES",
+                "supplemental_canonical_count_matches": supplemental.get("canonical_taxonomy_index_count") == len(folders),
+                "manifest_supplemental_index_matches": manifest.get("supplemental_index_file") == SUPPLEMENTAL_PATH.name,
+                "manifest_supplemental_count_matches": manifest.get("supplemental_folder_count") == len(supplemental_rows),
+                "manifest_actual_folder_count_matches": manifest.get("actual_package_folder_count") == len(actual_folder_names),
                 "manifest_identity": manifest.get("ecosystem_id") == ECOSYSTEM_ID,
                 "schema_identity": schema.get("properties", {}).get("ecosystem_id", {}).get("const") == ECOSYSTEM_ID,
                 "taxonomy_index_category_match": sorted(taxonomy_categories) == sorted(indexed_categories),
@@ -62,6 +85,23 @@ class EcosystemService:
                 "group_mapping_matches": all(taxonomy_group_map.get(row.get("category")) == row.get("group") for row in folders),
                 "folder_naming_matches": all(row.get("folder") == f"google_{str(row.get('category', '')).lower()}_storage_ecosystem" for row in folders),
                 "paths_match_folder_names": all(row.get("path") == ROOT_PATH + str(row.get("folder", "")) + "/" for row in folders),
+                "canonical_folders_exist": set(folder_names).issubset(set(actual_folder_names)),
+                "no_duplicate_supplemental_folders": len(set(supplemental_names)) == len(supplemental_names),
+                "supplemental_folders_disjoint": not (set(folder_names) & set(supplemental_names)),
+                "supplemental_classification_valid": all(
+                    row.get("classification") == "SUPPLEMENTAL_REPOSITORY_NAMESPACE"
+                    and row.get("canonical_category") is False
+                    and row.get("official_product_verified") is False
+                    and row.get("technical_mapping_status") == "REPOSITORY_CONTRACT_ONLY"
+                    for row in supplemental_rows
+                ),
+                "supplemental_paths_match_folder_names": all(
+                    row.get("path") == ROOT_PATH + str(row.get("folder", "")) + "/"
+                    for row in supplemental_rows
+                ),
+                "supplemental_count_matches": supplemental.get("supplemental_folder_count") == len(supplemental_rows),
+                "supplemental_scaffolds_complete": supplemental_scaffolds_complete,
+                "actual_folder_inventory_matches": set(actual_folder_names) == expected_folder_names,
                 "taxonomy_only": manifest.get("taxonomy_only") is True,
                 "storage_operations_disabled": manifest.get("storage_operations_enabled") is False,
                 "external_connection_unconfigured": manifest.get("external_connection_state") == "NOT_CONFIGURED",
@@ -73,6 +113,11 @@ class EcosystemService:
                 "taxonomy_category_count": len(taxonomy_categories),
                 "indexed_folder_count": len(folders),
                 "unique_folder_count": len(set(folder_names)),
+                "supplemental_folder_count": len(supplemental_rows),
+                "actual_folder_count": len(actual_folder_names),
+                "unique_actual_folder_count": len(set(actual_folder_names)),
+                "missing_indexed_folders": sorted(set(folder_names) - set(actual_folder_names)),
+                "unclassified_actual_folders": sorted(set(actual_folder_names) - expected_folder_names),
                 "duplicate_categories": sorted({x for x in indexed_categories if indexed_categories.count(x) > 1}),
                 "duplicate_folders": sorted({x for x in folder_names if folder_names.count(x) > 1}),
             }
@@ -85,6 +130,9 @@ class EcosystemService:
                 "taxonomy_category_count": 0,
                 "indexed_folder_count": 0,
                 "unique_folder_count": 0,
+                "supplemental_folder_count": 0,
+                "actual_folder_count": 0,
+                "unique_actual_folder_count": 0,
             }
 
     def describe(self) -> dict[str, Any]:
@@ -95,7 +143,10 @@ class EcosystemService:
             "package_type": "STORAGE_TAXONOMY_AND_METADATA_FOUNDATION",
             "category_count": validation["taxonomy_category_count"],
             "indexed_folder_count": validation["indexed_folder_count"],
+            "supplemental_folder_count": validation["supplemental_folder_count"],
+            "actual_folder_count": validation["actual_folder_count"],
             "unique_folder_count": validation["unique_folder_count"],
+            "unique_actual_folder_count": validation["unique_actual_folder_count"],
             "catalog_validation": "VALID" if validation["valid"] else "INVALID",
             "taxonomy_only": True,
             "implementation_state": "TAXONOMY_AND_CATALOG_FOUNDATION",

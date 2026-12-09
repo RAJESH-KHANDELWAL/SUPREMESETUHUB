@@ -1,0 +1,75 @@
+name: GOOGLE STORAGE ECOSYSTEM TESTS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
+      - "ci_google_storage_ecosystem/**"
+      - "backend/ci_google_storage_ecosystem/**"
+      - ".github/workflows/test_google_storage_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
+      - "ci_google_storage_ecosystem/**"
+      - "backend/ci_google_storage_ecosystem/**"
+      - ".github/workflows/test_google_storage_ecosystem.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  storage-regression:
+    name: Google Storage regression suite (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install backend test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt
+      - name: Run complete Google Storage Python regression suite
+        env:
+          PYTHONPATH: .
+        run: python ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+      - name: Compile Google Storage Python package
+        run: python -m compileall -q backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem
+
+  php-contract:
+    name: Google Storage PHP contract and syntax tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Run Google Storage PHP contract tests
+        run: php backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/tests/test_manager.php
+      - name: Lint all Google Storage PHP files
+        shell: bash
+        run: |
+          set -euo pipefail
+          storage_root="backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem"
+          mapfile -d '' php_files < <(find "$storage_root" -type f -name '*.php' -print0 | sort -z)
+          if [[ "${#php_files[@]}" -eq 0 ]]; then
+            echo "No Google Storage PHP files found."
+            exit 1
+          fi
+          for file in "${php_files[@]}"; do
+            php -l "$file"
+          done
