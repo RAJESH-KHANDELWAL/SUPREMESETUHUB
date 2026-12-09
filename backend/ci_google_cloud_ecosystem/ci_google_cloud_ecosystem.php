@@ -14,7 +14,7 @@ for ($candidate = __DIR__; ; $candidate = dirname($candidate)) {
     }
 }
 if ($repoRoot === null) {
-    fwrite(STDERR, "Google CLOUD CI: shared runner not found.\n");
+    fwrite(STDERR, "Google CLOUD CI: shared runner not found.\\n");
     exit(2);
 }
 $runner = $repoRoot . '/backend/ci_google_ecosystem/ci_google_ecosystem.py';
@@ -26,7 +26,7 @@ $process = proc_open(
     $repoRoot
 );
 if (!is_resource($process)) {
-    fwrite(STDERR, "Google CLOUD CI: unable to start shared runner.\n");
+    fwrite(STDERR, "Google CLOUD CI: unable to start shared runner.\\n");
     exit(2);
 }
 exit(proc_close($process));
