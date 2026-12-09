@@ -75,6 +75,22 @@ def get_documented_product_adapter(
     return get_product_engine(normalized, handler)
 
 
+
+def get_documented_product_adapter_for_package(
+    package_name: str,
+    handler: Handler | None = None,
+):
+    """Resolve a documentation-only product adapter by its package folder."""
+    if not isinstance(package_name, str) or not package_name.strip():
+        raise ValueError("GOOGLE_ENGINE_PACKAGE_NAME_REQUIRED")
+    matches = [
+        row for row in list_documented_product_adapters()
+        if row["folder"] == package_name.strip()
+    ]
+    if len(matches) != 1:
+        raise KeyError(f"GOOGLE_ENGINE_DOCUMENTED_PACKAGE_NOT_UNIQUE:{package_name}")
+    return get_documented_product_adapter(matches[0]["product_id"], handler)
+
 def health_all() -> list[dict[str, Any]]:
     """Return configuration health for all 132 adapters without network probes."""
     return [
