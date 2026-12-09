@@ -32,16 +32,9 @@ jobs:
         env:
           PYTHONPATH: .
         run: |
-          python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem
-      - name: Run Google CLOUD regression and structure tests
+          python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem continuous_integration/ci_google_cloud_ecosystem
+      - name: Run mirrored Google CLOUD CI
         env:
+          PYTHON: python
           PYTHONPATH: .
-        run: |
-          python -m pytest -q --import-mode=importlib backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/test.py \
-            backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/test_manager.py \
-            backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/test_product_catalog.py \
-            backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/test_structure.py \
-            backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/test_manager.py
-      - name: Lint Google CLOUD PHP managers
-        run: |
-          find backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem -type f -name '*.php' -print0 | xargs -0 -r -n1 php -l
+        run: php continuous_integration/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
