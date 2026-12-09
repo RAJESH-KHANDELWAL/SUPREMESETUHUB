@@ -1,4 +1,5 @@
 """Offline coverage for the 132 documentation-only Google product adapters."""
+import importlib
 import unittest
 
 from .documented_product_runtime_adapters import (
@@ -14,6 +15,20 @@ class DocumentedProductRuntimeAdaptersTests(unittest.TestCase):
         self.assertEqual(len(rows), 132)
         self.assertEqual(len({row["product_id"] for row in rows}), 132)
         self.assertTrue(all(row["implementation_status"] == "DOCUMENTATION_ONLY_NO_RUNTIME_ADAPTER_CLAIMED" for row in rows))
+
+    def test_every_product_has_an_importable_package_level_runtime_adapter(self):
+        rows = list_documented_product_adapters()
+        self.assertEqual(len(rows), 132)
+        for row in rows:
+            with self.subTest(product_id=row["product_id"], folder=row["folder"]):
+                module = importlib.import_module(
+                    f".{row['folder']}.runtime_adapter",
+                    package=__package__,
+                )
+                self.assertEqual(module.PRODUCT_ID, row["product_id"])
+                self.assertEqual(module.PACKAGE, row["folder"])
+                self.assertEqual(module.health()["status"], "NOT_CONFIGURED")
+                self.assertIs(module.health()["live_connection_verified"], False)
 
     def test_all_132_adapters_are_explicitly_not_live_configured(self):
         health = health_all()
