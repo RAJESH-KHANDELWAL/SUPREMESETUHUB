@@ -21,6 +21,11 @@ def test_taxonomy_index_full_integrity():
     assert result["taxonomy_category_count"] == 184
     assert result["indexed_folder_count"] == 184
     assert result["unique_folder_count"] == 184
+    assert result["supplemental_folder_count"] == 20
+    assert result["actual_folder_count"] == 204
+    assert result["unique_actual_folder_count"] == 204
+    assert result["missing_indexed_folders"] == []
+    assert result["unclassified_actual_folders"] == []
     assert all(result["checks"].values())
 
 
