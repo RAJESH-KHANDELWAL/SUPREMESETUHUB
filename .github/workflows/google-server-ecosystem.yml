@@ -5,14 +5,14 @@ on:
     paths:
       - "backend/server/**"
       - "backend/test/test_global_server_service_types.py"
-      - "backend/ci_google_ecosystem/google_ecosystem_ci.py"
+      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
       - ".github/workflows/google-server-ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/server/**"
       - "backend/test/test_global_server_service_types.py"
-      - "backend/ci_google_ecosystem/google_ecosystem_ci.py"
+      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
       - ".github/workflows/google-server-ecosystem.yml"
   workflow_dispatch:
 permissions:
@@ -27,4 +27,4 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -r backend/requirements.txt
       - name: Run Google Server regression tests
-        run: python backend/ci_google_ecosystem/google_ecosystem_ci.py server
+        run: python backend/ci_google_ecosystem/ci_google_ecosystem.py server
