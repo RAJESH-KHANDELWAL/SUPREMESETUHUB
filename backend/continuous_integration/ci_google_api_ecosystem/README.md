@@ -1,47 +1,24 @@
 # Google API CI
 
-Both directories contain identical standalone CI runners:
+The root and backend copies are byte-identical:
 
-- `ci_google_api_ecosystem/`
-- `backend/ci_google_api_ecosystem/`
+- `continuous_integration/ci_google_api_ecosystem/`
+- `backend/continuous_integration/ci_google_api_ecosystem/`
 
 ## Combined checks
 
-Run from the repository root:
-
 ```bash
-php ci_google_api_ecosystem/ci_google_api_ecosystem.php
-php backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+php continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+php backend/continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php
 ```
 
-Each entry point runs the Python regression suite, recursively checks PHP syntax under `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/`, and validates PHP/Python provider-manager metadata parity.
+Each entry point runs provider and catalog regression tests, recursively checks PHP syntax under `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/`, and validates PHP/Python manager metadata parity.
 
-## Python-only checks
+The suite includes the Google API package tests and the canonical regression test at `backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_api_ecosystem.py`. The Python runner also checks that the root and backend CI mirrors match.
 
-```bash
-python ci_google_api_ecosystem/ci_google_api_ecosystem.py
-python backend/ci_google_api_ecosystem/ci_google_api_ecosystem.py
-```
+GitHub Actions workflows:
 
-The Python runner executes two explicit test groups:
+- `.github/workflows/google-core-domain-tests.yml`
+- `.github/workflows/google-api-ecosystem.yml`
 
-1. Provider-level manager smoke tests.
-2. API hierarchy, 129-product Core catalog parity, 23 registered API families, product package structure, adapter imports, and shared transport safeguards.
-
-It also verifies that root and backend copies of the Python runner, PHP runner, and README are byte-identical.
-
-## Dependencies
-
-GitHub Actions installs `backend/requirements.txt` and pytest before running both entry points. If local dependencies are missing, use:
-
-```bash
-python ci_google_api_ecosystem/ci_google_api_ecosystem.py --install-deps
-```
-
-A non-zero exit code indicates a failed check. These are offline structural and regression checks: they do not authenticate with Google, make remote API requests, or prove live connectivity or project enablement.
-
-## Scope and safety
-
-- Google Core remains the canonical source for product identity; API product IDs must retain exact parity with Core.
-- Preserve extra API directories until their Core product mapping and purpose are verified.
-- Do not mark an API live or officially verified without current official documentation and a separate verification process.
+These are offline structural checks. They do not authenticate with Google, make remote API requests, or prove live connectivity or project enablement. Preserve unverified API statuses until official documentation and live verification support a change.
