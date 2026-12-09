@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 jobs:
-  google-core-api:
+  google-core:
     name: Google Core regression, PHP contract, mirrored CI
     runs-on: ubuntu-latest
     steps:
@@ -38,7 +38,7 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
-      - name: Run Core and API PHP regression contracts
+      - name: Run Google Core PHP regression contract
         run: |
           php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_core_ecosystem.php
       - name: Verify mirrored CI runners
