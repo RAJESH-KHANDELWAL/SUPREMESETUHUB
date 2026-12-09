@@ -5,8 +5,8 @@ This directory contains the repository-root entry points for the shared Google E
 Run from the repository root:
 
 ```bash
-python ci_google_ecosystem/google_ecosystem_ci.py all
-php ci_google_ecosystem/google_ecosystem_ci.php all
+python ci_google_ecosystem/ci_google_ecosystem.py all
+php ci_google_ecosystem/ci_google_ecosystem.php all
 ```
 
 Use `core`, `api`, `engine`, `storage`, `server`, `cloud`, or `database` instead of `all` to run one focused suite.
