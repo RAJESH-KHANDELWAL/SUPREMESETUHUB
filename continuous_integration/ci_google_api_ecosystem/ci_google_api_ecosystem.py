@@ -46,16 +46,16 @@ def main() -> int:
 
     mirror_pairs = (
         (
-            repo_root / "ci_google_api_ecosystem/ci_google_api_ecosystem.py",
-            repo_root / "backend/ci_google_api_ecosystem/ci_google_api_ecosystem.py",
+            repo_root / "continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.py",
+            repo_root / "backend/continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.py",
         ),
         (
-            repo_root / "ci_google_api_ecosystem/ci_google_api_ecosystem.php",
-            repo_root / "backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php",
+            repo_root / "continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php",
+            repo_root / "backend/continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php",
         ),
         (
-            repo_root / "ci_google_api_ecosystem/README.md",
-            repo_root / "backend/ci_google_api_ecosystem/README.md",
+            repo_root / "continuous_integration/ci_google_api_ecosystem/README.md",
+            repo_root / "backend/continuous_integration/ci_google_api_ecosystem/README.md",
         ),
     )
     for primary, mirror in mirror_pairs:
