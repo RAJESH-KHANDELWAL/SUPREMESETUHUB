@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-require_once dirname(__DIR__, 4) . '/engine/global_ecosystem/global_engine_ecosystem/catalog.php';
+require_once dirname(__DIR__, 4) . '/backend/engine/global_ecosystem/global_engine_ecosystem/catalog.php';
 
 if (!class_exists('GlobalSupremeEcosystemCatalog')) {
     throw new RuntimeException('Engine catalog bridge was not loaded.');
