@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Run the focused Google DATABASE ecosystem regression suite."""
+"""Run the focused Google DATABASE ecosystem suite through the shared CI runner."""
 from __future__ import annotations
 import subprocess
 import sys
 from pathlib import Path
 
 def main() -> int:
-    here = Path(__file__).resolve().parent
-    for root in (here, *here.parents):
-        runner = root / "backend" / "ci" / "google_ecosystem_ci.py"
+    for root in (Path(__file__).resolve().parent, *Path(__file__).resolve().parents):
+        runner = root / "backend" / "ci_google_ecosystem" / "ci_google_ecosystem.py"
         if runner.is_file():
             return subprocess.run(
                 [sys.executable, str(runner), "database"],
