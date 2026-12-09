@@ -17,7 +17,16 @@ class GoogleStorageManagerTest(unittest.TestCase):
     def test_status_does_not_claim_google_cloud_connection(self):
         with tempfile.TemporaryDirectory() as directory:
             result = GoogleStorageEcosystemManager(directory).status()
+            self.assertEqual(result["provider"], "Google")
+            self.assertEqual(result["layer"], "STORAGE")
+            self.assertEqual(result["ecosystem"], "GOOGLE STORAGE ECOSYSTEM")
+            self.assertEqual(result["root_path"], GoogleStorageEcosystemManager.ROOT_PATH)
+            self.assertEqual(result["adapter"], "LocalJSONStore")
             self.assertFalse(result["provider_cloud_connection_verified"])
+            self.assertEqual(
+                result["official_catalog_snapshots"],
+                "AVAILABLE_LOCAL_METADATA_STORAGE",
+            )
 
 
 if __name__ == "__main__":
