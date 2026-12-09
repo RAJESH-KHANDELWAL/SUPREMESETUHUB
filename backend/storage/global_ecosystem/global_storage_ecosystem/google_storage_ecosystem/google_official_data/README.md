@@ -20,5 +20,6 @@ This directory references the canonical registry; it does not create a competing
 
 ## Files
 - `catalog_scope.json`: scope and classification policy.
-- `manager.py` / `manager.php`: read-only view of canonical source registry.
+- `manager.py` / `manager.php`: read-only view of the canonical registry filtered to the six source IDs explicitly listed in `catalog_scope.json`.
+- The six-source count is this repository's curated STORAGE source view, not Google's total product count or the size of the global registry.
 - `test_manager.py`: registry and count-policy tests.
