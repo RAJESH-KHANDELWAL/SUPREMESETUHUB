@@ -9,18 +9,18 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
-      - "ci_google_storage_ecosystem/**"
-      - "backend/ci_google_storage_ecosystem/**"
-      - "backend/ci/google_ecosystem_ci.py"
+      - "ci_google_storage_ecosystem/**"\n      - "ci_google_ecosystem/**"
+      - "backend/ci_google_storage_ecosystem/**"\n      - "backend/ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
       - ".github/workflows/google-storage-ecosystem-ci.yml"
       - "backend/requirements.txt"
   pull_request:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
-      - "ci_google_storage_ecosystem/**"
-      - "backend/ci_google_storage_ecosystem/**"
-      - "backend/ci/google_ecosystem_ci.py"
+      - "ci_google_storage_ecosystem/**"\n      - "ci_google_ecosystem/**"
+      - "backend/ci_google_storage_ecosystem/**"\n      - "backend/ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
       - ".github/workflows/google-storage-ecosystem-ci.yml"
       - "backend/requirements.txt"
   workflow_dispatch:
@@ -50,7 +50,7 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt
       - name: Run shared Google Storage backend regression suite
-        run: python backend/ci/google_ecosystem_ci.py storage
+        run: python backend/ci_google_ecosystem/google_ecosystem_ci.py storage
       - name: Run root Google Storage CI entry point independently
         env:
           PYTHON: python
