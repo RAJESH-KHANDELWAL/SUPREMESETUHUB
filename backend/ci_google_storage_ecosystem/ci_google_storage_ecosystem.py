@@ -65,9 +65,19 @@ def main() -> int:
     ]
     print("GOOGLE STORAGE CI")
     print(f"Repository: {root}")
-    print(f"Canonical taxonomy categories: 184")
-    print(f"Supplemental repository namespaces: 20")
-    print(f"Actual category package folders: 204")
+    import json
+    package_root = root / STORAGE_ROOT
+    canonical_index = json.loads((package_root / "category_index.json").read_text(encoding="utf-8"))
+    supplemental_index = json.loads((package_root / "supplemental_storage_namespaces.json").read_text(encoding="utf-8"))
+    package_folders = [
+        path for path in package_root.iterdir()
+        if path.is_dir()
+        and path.name.startswith("google_")
+        and path.name.endswith("_storage_ecosystem")
+    ]
+    print(f"Canonical taxonomy categories: {canonical_index.get('category_folder_count', 0)}")
+    print(f"Supplemental repository namespaces: {len(supplemental_index.get('folders', []))}")
+    print(f"Actual category package folders discovered: {len(package_folders)}")
     print(f"Required root test files: {len(required)}")
     print(f"Discovered package test files: {len(discovered)}")
     print(f"Total test files: {len(tests)}")
