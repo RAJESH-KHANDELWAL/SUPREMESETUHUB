@@ -1,30 +1,65 @@
-name: GOOGLE SERVER ECOSYSTEM TESTS
+name: GOOGLE SERVER ECOSYSTEM COMPLETE CI
+
 on:
   push:
     branches: [main]
     paths:
-      - "backend/server/**"
+      - "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
       - "backend/test/test_global_server_service_types.py"
-      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "ci_google_server_ecosystem/**"
+      - "backend/ci_google_server_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/requirements.txt"
       - ".github/workflows/google-server-ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
-      - "backend/server/**"
+      - "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
       - "backend/test/test_global_server_service_types.py"
-      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "ci_google_server_ecosystem/**"
+      - "backend/ci_google_server_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/requirements.txt"
       - ".github/workflows/google-server-ecosystem.yml"
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   google-server:
+    name: Google SERVER Python/PHP regression and mirrored CI validation
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -r backend/requirements.txt
-      - name: Run Google Server regression tests
-        run: python backend/ci_google_ecosystem/ci_google_ecosystem.py server
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root SERVER CI entry point
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_server_ecosystem/ci_google_server_ecosystem.php
+      - name: Run backend SERVER CI entry point independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_server_ecosystem/ci_google_server_ecosystem.php
+      - name: Verify mirrored SERVER CI files
+        run: |
+          cmp ci_google_server_ecosystem/ci_google_server_ecosystem.py backend/ci_google_server_ecosystem/ci_google_server_ecosystem.py
+          cmp ci_google_server_ecosystem/ci_google_server_ecosystem.php backend/ci_google_server_ecosystem/ci_google_server_ecosystem.php
+          cmp ci_google_server_ecosystem/README.md backend/ci_google_server_ecosystem/README.md
