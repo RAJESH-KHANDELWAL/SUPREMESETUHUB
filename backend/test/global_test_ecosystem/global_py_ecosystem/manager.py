@@ -5,10 +5,10 @@ TEST_ROOT = Path(__file__).resolve().parents[2]
 
 
 def inventory() -> dict[str, object]:
-    """Return the legacy Python test files grouped under the global test ecosystem."""
+    """Return Python test files from both legacy root paths and language-specific nested suites."""
     files = sorted(
         path.relative_to(TEST_ROOT).as_posix()
-        for path in TEST_ROOT.glob("test_*.py")
+        for path in TEST_ROOT.rglob("test_*.py")
         if path.is_file()
     )
     return {"language": "python", "test_root": "backend/test", "test_count": len(files), "tests": files}
