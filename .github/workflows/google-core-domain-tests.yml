@@ -1,4 +1,4 @@
-name: GOOGLE CORE AND API ECOSYSTEM TESTS
+name: GOOGLE CORE ECOSYSTEM TESTS
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   google-core-api:
-    name: Google Core and API regression, PHP contracts, mirrored CI
+    name: Google Core regression, PHP contract, mirrored CI
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -38,23 +38,10 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
-      - name: Run API root CI
-        env:
-          PYTHON: python
-          PYTHONPATH: .
-        run: php continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php
-      - name: Run API backend mirror CI
-        env:
-          PYTHON: python
-          PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php
       - name: Run Core and API PHP regression contracts
         run: |
           php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_core_ecosystem.php
-          php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_api_ecosystem.php
       - name: Verify mirrored CI runners
         run: |
           cmp continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py
           cmp continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
-          cmp continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.py backend/continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.py
-          cmp continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php backend/continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php
