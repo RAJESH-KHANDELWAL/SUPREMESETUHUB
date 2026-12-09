@@ -1,34 +1,67 @@
-name: GOOGLE DATABASE ECOSYSTEM TESTS
+name: GOOGLE DATABASE ECOSYSTEM COMPLETE CI
+
 on:
   push:
     branches: [main]
     paths:
-      - "backend/core/global_ecosystem/global_core_ecosystem/global_database_core_ecosystem/**"
-      - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
       - "backend/test/test_database_core_ecosystem.py"
       - "backend/test/test_global_database_ecosystem_contracts.py"
-      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "backend/core/global_ecosystem/global_core_ecosystem/global_database_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
+      - "ci_google_database_ecosystem/**"
+      - "backend/ci_google_database_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/requirements.txt"
       - ".github/workflows/google-database-ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
-      - "backend/core/global_ecosystem/global_core_ecosystem/global_database_core_ecosystem/**"
-      - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
       - "backend/test/test_database_core_ecosystem.py"
       - "backend/test/test_global_database_ecosystem_contracts.py"
-      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "backend/core/global_ecosystem/global_core_ecosystem/global_database_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
+      - "ci_google_database_ecosystem/**"
+      - "backend/ci_google_database_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/requirements.txt"
       - ".github/workflows/google-database-ecosystem.yml"
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   google-database:
+    name: Google DATABASE Python/PHP regression and mirrored CI validation
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -r backend/requirements.txt
-      - name: Run Google Database and provider registry contract tests
-        run: python backend/ci_google_ecosystem/ci_google_ecosystem.py database
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root DATABASE CI entry point
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_database_ecosystem/ci_google_database_ecosystem.php
+      - name: Run backend DATABASE CI entry point independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_database_ecosystem/ci_google_database_ecosystem.php
+      - name: Verify mirrored DATABASE CI files
+        run: |
+          cmp ci_google_database_ecosystem/ci_google_database_ecosystem.py backend/ci_google_database_ecosystem/ci_google_database_ecosystem.py
+          cmp ci_google_database_ecosystem/ci_google_database_ecosystem.php backend/ci_google_database_ecosystem/ci_google_database_ecosystem.php
+          cmp ci_google_database_ecosystem/README.md backend/ci_google_database_ecosystem/README.md
