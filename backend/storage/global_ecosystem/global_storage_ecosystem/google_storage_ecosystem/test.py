@@ -17,8 +17,27 @@ class GoogleStorageManagerTest(unittest.TestCase):
     def test_status_does_not_claim_google_cloud_connection(self):
         with tempfile.TemporaryDirectory() as directory:
             result = GoogleStorageEcosystemManager(directory).status()
+            self.assertEqual(result["provider"], "Google")
+            self.assertEqual(result["layer"], "STORAGE")
+            self.assertEqual(result["ecosystem"], "GOOGLE STORAGE ECOSYSTEM")
+            self.assertEqual(result["root_path"], GoogleStorageEcosystemManager.ROOT_PATH)
+            self.assertEqual(result["adapter"], "LocalJSONStore")
             self.assertFalse(result["provider_cloud_connection_verified"])
+            self.assertEqual(
+                result["official_catalog_snapshots"],
+                "AVAILABLE_LOCAL_METADATA_STORAGE",
+            )
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_manager_object_store_round_trip_and_delete():
+    with tempfile.TemporaryDirectory() as directory:
+        manager = GoogleStorageEcosystemManager(directory)
+        manager.put_object("profile-photo", b"image-content")
+        assert manager.get_object("profile-photo") == b"image-content"
+        assert manager.list_object_keys() == ["profile-photo"]
+        assert manager.delete_object("profile-photo") is True
+        assert manager.get_object("profile-photo") is None
