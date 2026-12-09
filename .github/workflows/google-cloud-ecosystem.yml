@@ -1,36 +1,69 @@
-name: GOOGLE CLOUD ECOSYSTEM TESTS
+name: GOOGLE CLOUD ECOSYSTEM COMPLETE CI
+
 on:
   push:
     branches: [main]
     paths:
-      - "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/**"
-      - "backend/api/global_ecosystem/global_api_ecosystem/global_cloud_api_ecosystem/**"
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
       - "backend/test/test_google_cloud_connection.py"
       - "backend/test/test_global_cloud_package_contracts.py"
       - "backend/test/test_global_cloud_provider_packages.py"
-      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "ci_google_cloud_ecosystem/**"
+      - "backend/ci_google_cloud_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/requirements.txt"
       - ".github/workflows/google-cloud-ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
-      - "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/**"
-      - "backend/api/global_ecosystem/global_api_ecosystem/global_cloud_api_ecosystem/**"
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
       - "backend/test/test_google_cloud_connection.py"
       - "backend/test/test_global_cloud_package_contracts.py"
       - "backend/test/test_global_cloud_provider_packages.py"
-      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "ci_google_cloud_ecosystem/**"
+      - "backend/ci_google_cloud_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/requirements.txt"
       - ".github/workflows/google-cloud-ecosystem.yml"
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   google-cloud:
+    name: Google CLOUD Python/PHP regression and mirrored CI validation
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -r backend/requirements.txt
-      - name: Run Google Cloud regression and provider contract tests
-        run: python backend/ci_google_ecosystem/ci_google_ecosystem.py cloud
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root CLOUD CI entry point
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+      - name: Run backend CLOUD CI entry point independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+      - name: Verify mirrored CLOUD CI files
+        run: |
+          cmp ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.py backend/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.py
+          cmp ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php backend/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+          cmp ci_google_cloud_ecosystem/README.md backend/ci_google_cloud_ecosystem/README.md
