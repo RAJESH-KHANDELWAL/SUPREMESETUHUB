@@ -18,6 +18,7 @@ ROOT_TESTS = (
     ENGINE_ROOT / "test_orchestrator.py",
     ENGINE_ROOT / "test.py",
     Path("backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_engine_ecosystem.py"),
+    Path("backend/test/test_global_engine_ecosystem.py"),
 )
 
 
