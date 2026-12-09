@@ -1,20 +1,28 @@
 <?php
 declare(strict_types=1);
 
-require_once dirname(__DIR__, 4) . '/backend/engine/global_ecosystem/global_engine_ecosystem/catalog.php';
+$repoRoot = dirname(__DIR__, 7);
+require_once $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/manager.php';
 
-if (!class_exists('GlobalSupremeEcosystemCatalog')) {
-    throw new RuntimeException('Engine catalog bridge was not loaded.');
+if (!class_exists('GoogleEngineEcosystemManager')) {
+    throw new RuntimeException('Google Engine PHP manager was not loaded.');
 }
-if (GlobalSupremeEcosystemCatalog::TARGET_UNIQUE_ENTRIES !== 2468) {
-    throw new RuntimeException('Engine catalog target contract changed unexpectedly.');
+$status = GoogleEngineEcosystemManager::status();
+if (($status['provider'] ?? null) !== 'Google' || ($status['layer'] ?? null) !== 'ENGINE') {
+    throw new RuntimeException('Google Engine manager identity mismatch.');
 }
-$googleEngineManager = dirname(__DIR__, 4) . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/manager.py';
-if (!is_file($googleEngineManager)) {
-    throw new RuntimeException('Google Engine Python manager is missing from the expected ecosystem path.');
+if (($status['live_connection_verified'] ?? null) !== false || ($status['workloads_executed'] ?? null) !== 0) {
+    throw new RuntimeException('Google Engine must not claim live execution.');
 }
-if (!is_callable([GlobalSupremeEcosystemCatalog::class, 'load']) ||
-    !is_callable([GlobalSupremeEcosystemCatalog::class, 'summary'])) {
-    throw new RuntimeException('Engine catalog public contract is incomplete.');
+$children = GoogleEngineEcosystemManager::listChildEcosystems();
+if (($children['count'] ?? 0) < 1 || $children['count'] !== count($children['children'] ?? [])) {
+    throw new RuntimeException('Google Engine child catalog is empty or inconsistent.');
 }
-echo "GOOGLE ENGINE PHP TESTS: PASS (PHP catalog bridge contract)\n";
+$operation = GoogleEngineEcosystemManager::normalizeOperation([
+    'operation_id' => 'contract-check',
+    'operation_type' => 'PLAN',
+]);
+if (($operation['execution_enabled'] ?? null) !== false) {
+    throw new RuntimeException('Engine operation contract must remain non-executing.');
+}
+echo "GOOGLE ENGINE PHP TESTS: PASS\\n";
