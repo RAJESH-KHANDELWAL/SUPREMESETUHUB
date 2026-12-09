@@ -4,8 +4,8 @@ This directory provides a single entry point for offline regression checks acros
 
 ## Run all seven
 ```bash
-python backend/ci_google_ecosystem/google_ecosystem_ci.py all
-php backend/ci_google_ecosystem/google_ecosystem_ci.php all
+python backend/ci_google_ecosystem/ci_google_ecosystem.py all
+php backend/ci_google_ecosystem/ci_google_ecosystem.php all
 ```
 
 ## Run one ecosystem
