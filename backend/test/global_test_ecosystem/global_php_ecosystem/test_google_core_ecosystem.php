@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-require_once dirname(__DIR__, 4) . '/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/manager.php';
+require_once dirname(__DIR__, 4) . '/backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/manager.php';
 
 function expect(bool $condition, string $message): void {
     if (!$condition) { throw new RuntimeException($message); }
