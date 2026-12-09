@@ -5,12 +5,20 @@ on:
     branches: [main]
     paths:
       - "backend/**"
-      - "backend/ci/google_ecosystem_ci.py"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/ci_google_server_ecosystem/**"
+      - "ci_google_server_ecosystem/**"
+      - "workflow/google_server_ecosystem.yml"
+      - "backend/workflow/google_server_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/**"
-      - "backend/ci/google_ecosystem_ci.py"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/ci_google_server_ecosystem/**"
+      - "ci_google_server_ecosystem/**"
+      - "workflow/google_server_ecosystem.yml"
+      - "backend/workflow/google_server_ecosystem.yml"
 permissions:
   contents: read
 jobs:
@@ -21,6 +29,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -r backend/requirements.txt
-      - name: Run Google SERVER regression tests
-        run: python backend/ci/google_ecosystem_ci.py server
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run Google SERVER shared Python/PHP CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_server_ecosystem/ci_google_server_ecosystem.php
