@@ -18,6 +18,8 @@ def test_domain_scope_and_count_policy():
 
 def test_manager_reads_canonical_google_source_registry():
     status = MODULE.get_status()
+    assert status["source_registry_scope"] == "STORAGE_CURATED_SOURCE_VIEW"
     assert status["official_source_count"] == 6
+    assert status["official_source_count"] == len(status["official_sources"])
     assert all(source["url"].startswith("https://") for source in status["official_sources"])
     assert status["live_sync_performed"] is False
