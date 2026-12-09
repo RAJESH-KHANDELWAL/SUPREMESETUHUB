@@ -1,0 +1,36 @@
+name: GOOGLE CLOUD ECOSYSTEM TESTS
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/global_cloud_api_ecosystem/**"
+      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/test_global_cloud_package_contracts.py"
+      - "backend/test/test_global_cloud_provider_packages.py"
+      - "backend/ci/google_ecosystem_ci.py"
+      - ".github/workflows/google-cloud-ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/global_cloud_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/global_cloud_api_ecosystem/**"
+      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/test_global_cloud_package_contracts.py"
+      - "backend/test/test_global_cloud_provider_packages.py"
+      - "backend/ci/google_ecosystem_ci.py"
+      - ".github/workflows/google-cloud-ecosystem.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  google-cloud:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r backend/requirements.txt
+      - name: Run Google Cloud regression and provider contract tests
+        run: python backend/ci/google_ecosystem_ci.py cloud
