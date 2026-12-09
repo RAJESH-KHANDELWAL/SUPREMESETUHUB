@@ -21,6 +21,15 @@
 
 The inventory count is a repository taxonomy count, not an official Google product or API count. CORE/API identity alignment does not imply a product-specific execution engine exists or is implemented.
 
+
+## Shared product execution registry
+
+- `product_engine_registry.py` provides one catalog-backed execution boundary for all 147 indexed ENGINE namespaces.
+- `get_product_engine(product_id, handler=None)` resolves a product from the validated index/mapping pair; handlers are injected by the host.
+- Execution is limited to capabilities explicitly listed for that product in the evidence matrix. Products with no documented public API or retired status expose no executable capabilities.
+- Unconfigured handlers report `NOT_CONFIGURED`. The registry never infers credentials, remote connectivity, or live integration; `live_connection_verified` remains `false` until a separately authorized live verification is performed.
+- `test_product_engine_registry.py` covers 147-product inventory parity, capability gating, handler injection, and offline failure paths.
+
 ## Responsibility
 
 ENGINE defines local execution and processing contracts: operation dispatch, runtime lifecycle, job/task orchestration, dependency handling, execution planning, observability and adapter boundaries. Each product namespace is metadata-first until official technical evidence supports a specific capability.
