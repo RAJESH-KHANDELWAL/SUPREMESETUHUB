@@ -9,8 +9,9 @@ if (!is_file($runner)) {
 }
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 $ecosystem = $argv[1] ?? 'all';
-if (!in_array($ecosystem, ['core', 'api', 'engine', 'storage', 'server', 'cloud', 'all'], true)) {
-    fwrite(STDERR, "Usage: php google_ecosystem_ci.php [core|api|engine|storage|server|cloud|all]\n");
+$allowed = ['core', 'api', 'engine', 'storage', 'server', 'cloud', 'database', 'all'];
+if (!in_array($ecosystem, $allowed, true)) {
+    fwrite(STDERR, "Usage: php google_ecosystem_ci.php [core|api|engine|storage|server|cloud|database|all]\n");
     exit(2);
 }
 $command = [$python, $runner, $ecosystem];
