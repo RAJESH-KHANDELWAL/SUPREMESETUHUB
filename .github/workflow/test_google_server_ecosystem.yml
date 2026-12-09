@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   google-server:
-    name: Google SERVER Python/PHP, catalog and structure checks
+    name: Google SERVER Python/PHP regression and structure checks
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -28,13 +28,13 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
-      - name: Compile Google SERVER Python modules
+      - name: Compile Google SERVER Python modules and CI wrapper
         env:
           PYTHONPATH: .
         run: |
-          python -m compileall -q backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem backend/global_ecosystem/google_ecosystem/google_server_ecosystem continuous_integration/ci_google_server_ecosystem
-      - name: Run mirrored Google SERVER CI
+          python -m compileall -q backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem backend/global_ecosystem/google_ecosystem/google_server_ecosystem ci_google_server_ecosystem
+      - name: Run Google SERVER shared CI
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_server_ecosystem/ci_google_server_ecosystem.php
+        run: php ci_google_server_ecosystem/ci_google_server_ecosystem.php
