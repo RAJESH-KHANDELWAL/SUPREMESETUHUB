@@ -6285,7 +6285,7 @@
           "evidence_type": "API_TECHNICAL_DOCUMENTATION",
           "evidence_role": "SUPPORTING_TECHNICAL_REFERENCE",
           "source_domain": "docs.flutter.dev",
-          "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+          "source_domain_class": "GOOGLE_ECOSYSTEM_PROJECT_DOMAIN"
         }
       ],
       "live_integration_verified": false,

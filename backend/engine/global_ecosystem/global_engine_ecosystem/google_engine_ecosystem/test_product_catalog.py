@@ -231,7 +231,7 @@ class ProductCatalogTests(unittest.TestCase):
             "support.google.com", "developer.android.com", "developer.chrome.com",
             "developers.home.google.com", "source.android.com",
         }
-        google_ecosystem_project_hosts = {"api.flutter.dev", "www.tensorflow.org"}
+        google_ecosystem_project_hosts = {"api.flutter.dev", "docs.flutter.dev", "www.tensorflow.org"}
         official_rows = [
             row for row in matrix["packages"]
             if row["mapping_status"] == "OFFICIAL_TECHNICAL_EVIDENCE_FOUND"
