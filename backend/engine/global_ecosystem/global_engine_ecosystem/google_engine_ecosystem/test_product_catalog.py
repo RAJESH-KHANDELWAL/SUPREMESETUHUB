@@ -208,6 +208,7 @@ class ProductCatalogTests(unittest.TestCase):
         )
         allowed_types = {
             "REST_API_REFERENCE",
+            "REST_API_RESOURCE_REFERENCE",
             "API_TECHNICAL_DOCUMENTATION",
             "SDK_OR_PLATFORM_REFERENCE",
             "OFFICIAL_TECHNICAL_GUIDE",
