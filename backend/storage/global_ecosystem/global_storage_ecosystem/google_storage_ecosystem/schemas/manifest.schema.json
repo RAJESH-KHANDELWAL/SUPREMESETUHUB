@@ -19,7 +19,10 @@
     "requires_authorized_credentials",
     "requires_live_health_check",
     "requires_end_to_end_tests",
-    "storage_operations_enabled"
+    "storage_operations_enabled",
+    "supplemental_index_file",
+    "supplemental_folder_count",
+    "actual_package_folder_count"
   ],
   "properties": {
     "schema_version": {
@@ -72,6 +75,15 @@
     },
     "storage_operations_enabled": {
       "const": false
+    },
+    "supplemental_index_file": {
+      "const": "supplemental_storage_namespaces.json"
+    },
+    "supplemental_folder_count": {
+      "const": 20
+    },
+    "actual_package_folder_count": {
+      "const": 204
     }
   },
   "additionalProperties": true
