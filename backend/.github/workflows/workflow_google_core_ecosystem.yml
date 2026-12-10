@@ -2,12 +2,9 @@ name: GOOGLE CORE ECOSYSTEM CI
 
 on:
   push:
-    branches:
-      - main
-      - google-core-audit-20261205
+    branches: [main]
   pull_request:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -15,44 +12,42 @@ permissions:
 
 jobs:
   google-core-ci:
-    name: Google Core Python tests, PHP syntax validation, and parity
+    name: Google CORE Python and PHP regression checks
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Set up PHP
-        uses: shivammathur/setup-php@v2
+      - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
           coverage: none
           tools: none
-
-      - name: Install Python test dependencies
+      - name: Install test dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
-
-      - name: Run root Google Core CI entry point
+      - name: Run root Google CORE CI
         env:
           PYTHON: python
           PYTHONPATH: .
         run: php ci_google_core_ecosystem/ci_google_core_ecosystem.php
-
-      - name: Run backend Google Core CI entry point independently
+      - name: Run backend Google CORE CI
         env:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
-
-      - name: Verify mirrored runners and reference workflow copies
+      - name: Run Google CORE PHP regression contract
+        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_core_ecosystem.php
+      - name: Verify mirrored CI runners
         run: |
           cmp ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
           cmp ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
-          cmp ci_google_core_ecosystem/README.md backend/ci_google_core_ecosystem/README.md
-          cmp .github/workflow/test_google_core_ecosystem.yml workflow/test_google_core_ecosystem.yml
+      - name: Verify all six workflow copies
+        run: |
+          cmp .github/workflow/workflow_google_core_ecosystem.yml .github/workflows/workflow_google_core_ecosystem.yml
+          cmp .github/workflow/workflow_google_core_ecosystem.yml workflow/workflow_google_core_ecosystem.yml
+          cmp .github/workflow/workflow_google_core_ecosystem.yml backend/.github/workflow/workflow_google_core_ecosystem.yml
+          cmp .github/workflow/workflow_google_core_ecosystem.yml backend/.github/workflows/workflow_google_core_ecosystem.yml
+          cmp .github/workflow/workflow_google_core_ecosystem.yml backend/workflow/workflow_google_core_ecosystem.yml
