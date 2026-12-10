@@ -32,7 +32,7 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+        run: php continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
       - name: Run backend Google CORE CI
         env:
           PYTHON: python
