@@ -36,6 +36,12 @@ echo "GOOGLE ENGINE CI: Python regression suite\n";
 $pythonExit = runCommand([$python, $runner], $repoRoot);
 if ($pythonExit !== 0) fail('Python regression suite failed.', $pythonExit);
 
+$contractTest = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_engine_ecosystem.php';
+if (!is_file($contractTest)) fail('Google ENGINE PHP contract test is missing: ' . $contractTest);
+echo "GOOGLE ENGINE CI: PHP regression contract\\n";
+$contractExit = runCommand([PHP_BINARY, $contractTest], $repoRoot);
+if ($contractExit !== 0) fail('Google ENGINE PHP regression contract failed.', $contractExit);
+
 $scanRoot = $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem';
 if (!is_dir($scanRoot)) fail('ENGINE source directory is missing: ' . $scanRoot);
 $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($scanRoot, FilesystemIterator::SKIP_DOTS));
