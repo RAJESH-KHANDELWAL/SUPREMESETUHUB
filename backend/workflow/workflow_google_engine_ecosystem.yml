@@ -19,6 +19,8 @@ on:
       - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
       - "backend/test/test_global_engine_ecosystem.py"
       - "backend/test/test_global_engine_provider_hierarchy.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_engine_ecosystem.php"
       - "ci_google_engine_ecosystem/**"
       - "backend/ci_google_engine_ecosystem/**"
       - "backend/requirements.txt"
