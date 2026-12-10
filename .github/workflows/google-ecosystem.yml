@@ -5,23 +5,25 @@ on:
     branches: [main]
     paths:
       - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/test/test_google_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
       - ".github/workflows/google-ecosystem.yml"
-      - ".github/workflow/test_google_ecosystem.yml"
-      - "workflow/test_google_ecosystem.yml"
-      - "backend/workflow/test_google_ecosystem.yml"
+      - ".github/workflow/test_google_ecosystem/test_google_ecosystem.yml"
+      - "workflow/test_google_ecosystem/test_google_ecosystem.yml"
+      - "backend/workflow/test_google_ecosystem/test_google_ecosystem.yml"
       - "backend/requirements.txt"
   pull_request:
     branches: [main]
     paths:
       - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/test/test_google_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
       - ".github/workflows/google-ecosystem.yml"
-      - ".github/workflow/test_google_ecosystem.yml"
-      - "workflow/test_google_ecosystem.yml"
-      - "backend/workflow/test_google_ecosystem.yml"
+      - ".github/workflow/test_google_ecosystem/test_google_ecosystem.yml"
+      - "workflow/test_google_ecosystem/test_google_ecosystem.yml"
+      - "backend/workflow/test_google_ecosystem/test_google_ecosystem.yml"
       - "backend/requirements.txt"
   workflow_dispatch:
 
@@ -60,5 +62,5 @@ jobs:
         run: |
           cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py
           cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
-          cmp .github/workflow/test_google_ecosystem.yml workflow/test_google_ecosystem.yml
-          cmp workflow/test_google_ecosystem.yml backend/workflow/test_google_ecosystem.yml
+          cmp .github/workflow/test_google_ecosystem/test_google_ecosystem.yml workflow/test_google_ecosystem/test_google_ecosystem.yml
+          cmp workflow/test_google_ecosystem/test_google_ecosystem.yml backend/workflow/test_google_ecosystem/test_google_ecosystem.yml
