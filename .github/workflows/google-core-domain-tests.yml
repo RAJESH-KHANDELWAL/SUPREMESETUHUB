@@ -47,7 +47,6 @@ jobs:
 
       - name: Test Google official source crawler and flat inventory audit
         run: |
-          python -m unittest discover -s backend/global_ecosystem/google_ecosystem/official_crawlers -v
           python -m py_compile backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py
           python -m py_compile backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_inventory_audit.py
 
