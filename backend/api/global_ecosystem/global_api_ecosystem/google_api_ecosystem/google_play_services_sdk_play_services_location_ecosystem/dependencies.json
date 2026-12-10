@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-location:21.4.0",
+  "artifact_id": "play-services-location",
+  "listed_version": "21.4.0",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}

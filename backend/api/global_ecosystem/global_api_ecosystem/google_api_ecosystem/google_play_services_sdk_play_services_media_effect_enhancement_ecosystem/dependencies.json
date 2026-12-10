@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-media-effect-enhancement:16.0.0-beta10",
+  "artifact_id": "play-services-media-effect-enhancement",
+  "listed_version": "16.0.0-beta10",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}

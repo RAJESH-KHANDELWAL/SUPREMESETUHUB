@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-mlkit-subject-segmentation:16.0.0-beta1",
+  "artifact_id": "play-services-mlkit-subject-segmentation",
+  "listed_version": "16.0.0-beta1",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}
