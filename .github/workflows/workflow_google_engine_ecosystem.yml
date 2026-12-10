@@ -7,8 +7,9 @@ on:
       - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
       - "ci_google_engine_ecosystem/**"
       - "backend/ci_google_engine_ecosystem/**"
-      - "backend/test/**"
       - "backend/requirements.txt"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_google_engine_ecosystem.py"
   pull_request:
     branches: [main]
     paths:
