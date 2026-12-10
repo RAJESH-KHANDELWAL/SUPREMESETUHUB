@@ -1,12 +1,21 @@
 """Coordinates CORE, domain catalogues and persistence-backed discovery."""
 from __future__ import annotations
 from typing import Any
-from backend.core.global_ecosystem.global_core_ecosystem.global_vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_core_ecosystem.service import GlobalCulturalCore
+from backend.global_ecosystem.global_vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_ecosystem import CULTURAL_DOMAINS, search_knowledge
 from .discovery import normalize_query
 
+class _CulturalKnowledgeSource:
+    """ENGINE-owned adapter over the shared cultural knowledge catalogue."""
+    def domains(self) -> list[dict[str, Any]]:
+        return [{"id": key, "name": key.replace("_", " ").title()} for key in CULTURAL_DOMAINS]
+
+    def search_foundation(self, query: str) -> list[dict[str, Any]]:
+        return search_knowledge(query)
+
+
 class GlobalCulturalEngine:
-    def __init__(self, core: GlobalCulturalCore | None = None) -> None:
-        self.core = core or GlobalCulturalCore()
+    def __init__(self, core: Any | None = None) -> None:
+        self.core = core if core is not None else _CulturalKnowledgeSource()
 
     def search(self, query: str, domain: str | None = None) -> dict[str, Any]:
         needle = normalize_query(query)
@@ -19,7 +28,7 @@ class GlobalCulturalEngine:
         selected = [item for item in domains if domain is None or item["id"] == domain]
         matches = []
         for item in selected:
-            package = __import__("backend.global_ecosystem.global_vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_ecosystem", fromlist=["CULTURAL_DOMAINS"]).CULTURAL_DOMAINS[item["id"]]
+            package = CULTURAL_DOMAINS[item["id"]]
             search_fn = getattr(package, "search_knowledge", None)
             if callable(search_fn):
                 for record in search_fn(needle):
