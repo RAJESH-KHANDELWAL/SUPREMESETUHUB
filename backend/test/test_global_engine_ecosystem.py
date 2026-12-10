@@ -36,7 +36,9 @@ def test_engine_catalog_has_a_valid_discovered_parent_hierarchy():
     providers = get_provider_catalog()
     category_ids = {item["ecosystem_id"] for item in categories}
     assert providers == PROVIDER_ECOSYSTEMS
-    assert len({item["ecosystem_id"] for item in categories + providers}) == len(categories) + len(providers)
+    assert len({item["ecosystem_id"] for item in categories}) == len(categories)
+    assert len({item["ecosystem_id"] for item in providers}) == len(providers)
+    assert not ({item["ecosystem_id"] for item in categories} & {item["ecosystem_id"] for item in providers})
     assert all(item["ecosystem_type"] == "ENGINE_MODULE" for item in providers)
     assert all(item["parent_id"] in category_ids for item in providers)
     catalog = get_catalog()
