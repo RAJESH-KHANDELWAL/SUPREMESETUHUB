@@ -61,6 +61,13 @@ _PACKAGE_ROOT = Path(__file__).resolve().parent
 _MASTER_CATALOG_PATH = Path(__file__).resolve().parents[3] / "GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
 MASTER_CATALOG_TARGET_UNIQUE_ENTRIES = 2468
 
+CANONICAL_CATEGORIES = (
+    "companies", "platforms", "server", "ai", "software_ai", "cloud",
+    "security", "individual", "developer", "communication", "language",
+    "video", "payment", "storage", "system", "hosting", "intimacy",
+    "domain", "web", "social_media", "freelancer", "database",
+)
+
 
 def get_master_catalog() -> dict[str, Any]:
     """Load the Bharat-to-global master planning catalog from the backend root."""
@@ -216,13 +223,15 @@ def _discover() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Discover provider groups and executable engine modules owned by ENGINE."""
     categories: list[dict[str, Any]] = []
     providers: list[dict[str, Any]] = []
-    for directory in sorted(_PACKAGE_ROOT.iterdir(), key=lambda item: item.name):
-        if not directory.is_dir() or directory.name.startswith("_"):
-            continue
-        if not directory.name.endswith("_engine_ecosystem"):
+    for category in CANONICAL_CATEGORIES:
+        directory = _PACKAGE_ROOT / f"global_{category}_engine_ecosystem"
+        if not directory.is_dir():
             continue
         category_id = directory.name.removesuffix("_engine_ecosystem").upper().replace("_", "-")
-        modules = sorted(directory.rglob("engine.py"))
+        modules = sorted(
+            module for module in directory.rglob("engine.py")
+            if module.parent != directory
+        )
         categories.append({
             "ecosystem_id": f"{category_id}-ENGINE-ECOSYSTEM",
             "name": directory.name.replace("_", " ").upper(),
