@@ -3,8 +3,20 @@ name: GOOGLE ENGINE STATIC VALIDATION
 on:
   push:
     branches: [main]
+    paths:
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
+      - "ci_google_engine_ecosystem/**"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/test/**"
+      - "backend/requirements.txt"
   pull_request:
     branches: [main]
+    paths:
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
+      - "ci_google_engine_ecosystem/**"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/test/**"
+      - "backend/requirements.txt"
   workflow_dispatch:
 
 permissions:
