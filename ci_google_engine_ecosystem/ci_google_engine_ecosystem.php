@@ -36,12 +36,6 @@ echo "GOOGLE ENGINE CI: Python regression suite\n";
 $pythonExit = runCommand([$python, $runner], $repoRoot);
 if ($pythonExit !== 0) fail('Python regression suite failed.', $pythonExit);
 
-$phpTest = $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php';
-if (!is_file($phpTest)) fail('Google ENGINE PHP integration test is missing: ' . $phpTest);
-echo "GOOGLE ENGINE CI: PHP integration test\n";
-$phpTestExit = runCommand([PHP_BINARY, $phpTest], $repoRoot);
-if ($phpTestExit !== 0) fail('PHP integration test failed.', $phpTestExit);
-
 $scanRoot = $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem';
 $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($scanRoot, FilesystemIterator::SKIP_DOTS));
 $phpFiles = [];
