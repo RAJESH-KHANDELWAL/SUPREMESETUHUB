@@ -45,7 +45,7 @@ def test_engine_catalog_includes_full_provider_hierarchy():
     root = Path(engine_root.__file__).parent
     discovered_modules = {path.parent.relative_to(root).as_posix() for path in root.rglob("engine.py")}
     catalog_modules = {
-        item["module"].removeprefix("backend.engine.global_ecosystem.global_engine_ecosystem.")
+        item["module"].removeprefix("backend.engine.global_ecosystem.global_engine_ecosystem.").replace(".", "/")
         for item in provider_records
     }
     assert catalog_modules == discovered_modules
