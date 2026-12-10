@@ -61,6 +61,13 @@ _PACKAGE_ROOT = Path(__file__).resolve().parent
 _MASTER_CATALOG_PATH = Path(__file__).resolve().parents[3] / "GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
 MASTER_CATALOG_TARGET_UNIQUE_ENTRIES = 2468
 
+CANONICAL_CATEGORIES = (
+    "companies", "platforms", "server", "ai", "software_ai", "cloud",
+    "security", "individual", "developer", "communication", "language",
+    "video", "payment", "storage", "system", "hosting", "intimacy",
+    "domain", "web", "social_media", "freelancer", "database",
+)
+
 
 def get_master_catalog() -> dict[str, Any]:
     """Load the Bharat-to-global master planning catalog from the backend root."""
@@ -212,34 +219,87 @@ def get_master_catalog_summary() -> dict[str, Any]:
     """Return validated counts; reject stale metadata and duplicate catalog records."""
     return _summarize_master_catalog(get_master_catalog())
 
+_NAMESPACE_CATEGORY = {
+    "adult_relationships": "intimacy",
+    "app": "platforms",
+    "bada_business": "companies",
+    "cloudflare": "cloud",
+    "company_companies": "companies",
+    "core": "system",
+    "entity_relationships": "companies",
+    "infrastructure": "system",
+    "integrations": "platforms",
+    "kamasutra_relationship_intimacy_sex_chudai_porn_adult_health_wellness": "intimacy",
+    "organizations": "companies",
+    "people_life": "individual",
+    "programming_language": "developer",
+    "software": "software_ai",
+    "tools": "developer",
+    "vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture": "domain",
+    "vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_service_work_business": "companies",
+    "vps": "hosting",
+    "web": "web",
+    "website": "web",
+    "cultural_knowledge": "domain",
+}
+
+
+def _category_for_namespace(directory: Path) -> str:
+    name = directory.name.removesuffix("_engine_ecosystem")
+    if name.startswith("global_"):
+        name = name.removeprefix("global_")
+    if name in CANONICAL_CATEGORIES:
+        return name
+    return _NAMESPACE_CATEGORY.get(name, "platforms")
+
+
 def _discover() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """Discover provider groups and executable engine modules owned by ENGINE."""
-    categories: list[dict[str, Any]] = []
-    providers: list[dict[str, Any]] = []
+    """Discover the 22 canonical categories and every executable provider module."""
+    category_dirs = {
+        category: _PACKAGE_ROOT / f"global_{category}_engine_ecosystem"
+        for category in CANONICAL_CATEGORIES
+    }
+    missing = [name for name, path in category_dirs.items() if not path.is_dir()]
+    if missing:
+        raise FileNotFoundError("Missing canonical ENGINE category packages: " + ", ".join(missing))
+
+    categories = []
+    for name in CANONICAL_CATEGORIES:
+        directory = category_dirs[name]
+        module_count = sum(1 for module in directory.rglob("engine.py") if module.parent != directory)
+        category_id = name.upper().replace("_", "-")
+        categories.append({
+            "ecosystem_id": f"GLOBAL-{category_id}-ENGINE-ECOSYSTEM",
+            "name": f"GLOBAL {name.replace('_', ' ').upper()} ENGINE ECOSYSTEM",
+            "ecosystem_type": "ENGINE_CATEGORY",
+            "parent_id": ROOT_ID,
+            "module_count": module_count,
+            "status": "DISCOVERED" if module_count else "CATALOG_ONLY",
+            "capabilities": ["ENGINE_MODULE_DISCOVERY"],
+        })
+
+    providers = []
+    seen_ids: set[str] = set()
     for directory in sorted(_PACKAGE_ROOT.iterdir(), key=lambda item: item.name):
         if not directory.is_dir() or directory.name.startswith("_"):
             continue
         if not directory.name.endswith("_engine_ecosystem"):
             continue
-        category_id = directory.name.removesuffix("_engine_ecosystem").upper().replace("_", "-")
-        modules = sorted(directory.rglob("engine.py"))
-        categories.append({
-            "ecosystem_id": f"{category_id}-ENGINE-ECOSYSTEM",
-            "name": directory.name.replace("_", " ").upper(),
-            "ecosystem_type": "ENGINE_CATEGORY",
-            "parent_id": ROOT_ID,
-            "module_count": len(modules),
-            "status": "DISCOVERED" if modules else "CATALOG_ONLY",
-            "capabilities": ["ENGINE_MODULE_DISCOVERY"],
-        })
-        for module in modules:
+        category = _category_for_namespace(directory)
+        parent_id = f"GLOBAL-{category.upper().replace('_', '-')}-ENGINE-ECOSYSTEM"
+        for module in sorted(directory.rglob("engine.py"), key=lambda item: item.as_posix()):
+            if module.parent == directory and directory.name == f"global_{category}_engine_ecosystem":
+                continue
             relative = module.parent.relative_to(_PACKAGE_ROOT).as_posix()
             module_id = relative.upper().replace("/", "-").replace("_", "-")
+            if module_id in seen_ids:
+                raise ValueError(f"Duplicate ENGINE provider identity: {module_id}")
+            seen_ids.add(module_id)
             providers.append({
                 "ecosystem_id": module_id,
                 "name": relative.replace("/", " ").replace("_", " ").upper(),
                 "ecosystem_type": "ENGINE_MODULE",
-                "parent_id": f"{category_id}-ENGINE-ECOSYSTEM",
+                "parent_id": parent_id,
                 "module": f"{__package__}." + relative.replace("/", "."),
                 "entrypoint": "engine.py",
                 "status": "DISCOVERED",

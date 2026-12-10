@@ -32,19 +32,46 @@ def test_engine_packages_do_not_import_sibling_layers():
 
 
 def test_engine_catalog_includes_full_provider_hierarchy():
+    from pathlib import Path
+    import backend.engine.global_ecosystem.global_engine_ecosystem as engine_root
     from backend.engine.global_ecosystem.global_engine_ecosystem.manager import (
         CATEGORIES, PROVIDER_ECOSYSTEMS, get_provider_catalog, get_catalog,
     )
 
     assert len(CATEGORIES) == 22
-    assert len(PROVIDER_ECOSYSTEMS) == 3382
+    root = Path(engine_root.__file__).parent
+    canonical_category_roots = {
+        root / f"global_{name}_engine_ecosystem"
+        for name in (
+            "companies", "platforms", "server", "ai", "software_ai", "cloud",
+            "security", "individual", "developer", "communication", "language",
+            "video", "payment", "storage", "system", "hosting", "intimacy",
+            "domain", "web", "social_media", "freelancer", "database",
+        )
+    }
+    discovered_modules = {
+        path.parent.relative_to(root).as_posix()
+        for path in root.rglob("engine.py")
+        if path.parent not in canonical_category_roots
+    }
     provider_records = get_provider_catalog()
-    assert len(provider_records) == 3382
+    catalog_modules = {
+        item["module"].removeprefix("backend.engine.global_ecosystem.global_engine_ecosystem.").replace(".", "/")
+        for item in provider_records
+    }
+    assert catalog_modules == discovered_modules
+    assert len(PROVIDER_ECOSYSTEMS) == len(discovered_modules)
     assert all(item["ecosystem_type"] == "ENGINE_MODULE" for item in provider_records)
     assert len(get_catalog()) == 1 + len(CATEGORIES) + len(provider_records)
     category_ids = {item["ecosystem_id"] for item in CATEGORIES}
-    assert all(item["ecosystem_id"].endswith("-ENGINE-ECOSYSTEM") for item in provider_records)
+    module_prefix = "backend.engine.global_ecosystem.global_engine_ecosystem."
+    assert all(
+        item["ecosystem_id"] == item["module"].removeprefix(module_prefix)
+        .replace(".", "/").upper().replace("/", "-").replace("_", "-")
+        for item in provider_records
+    )
     assert all(item["parent_id"] in category_ids for item in provider_records)
+
 
 
 def test_all_engine_categories_have_independent_runtime_modules():
