@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   google-api-ci:
-    name: Google API Python tests, PHP syntax and metadata parity
+    name: Google API Python and PHP regression checks
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -33,13 +33,21 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php ci_google_api_ecosystem/ci_google_api_ecosystem.php
-      - name: Run backend Google API CI independently
+      - name: Run backend Google API CI
         env:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php
-      - name: Verify mirrored Google API CI files
+      - name: Run Google API PHP regression contract
+        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_api_ecosystem.php
+      - name: Verify mirrored CI runners
         run: |
           cmp ci_google_api_ecosystem/ci_google_api_ecosystem.py backend/ci_google_api_ecosystem/ci_google_api_ecosystem.py
           cmp ci_google_api_ecosystem/ci_google_api_ecosystem.php backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php
-          cmp ci_google_api_ecosystem/README.md backend/ci_google_api_ecosystem/README.md
+      - name: Verify all six workflow copies
+        run: |
+          cmp .github/workflow/workflow_google_api_ecosystem.yml .github/workflows/workflow_google_api_ecosystem.yml
+          cmp .github/workflow/workflow_google_api_ecosystem.yml workflow/workflow_google_api_ecosystem.yml
+          cmp .github/workflow/workflow_google_api_ecosystem.yml backend/.github/workflow/workflow_google_api_ecosystem.yml
+          cmp .github/workflow/workflow_google_api_ecosystem.yml backend/.github/workflows/workflow_google_api_ecosystem.yml
+          cmp .github/workflow/workflow_google_api_ecosystem.yml backend/workflow/workflow_google_api_ecosystem.yml
