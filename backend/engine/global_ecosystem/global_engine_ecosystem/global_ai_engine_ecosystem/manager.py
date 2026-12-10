@@ -44,6 +44,7 @@ CHILD_ECOSYSTEMS = [
     "NVIDIA AI",
     "ONLYFANS AI",
     "OPENAI AI",
+    "GOOGLE AI",
     "ORACLE AI",
     "PAXUM AI",
     "PORNHUB AI",

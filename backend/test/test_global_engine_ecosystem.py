@@ -32,13 +32,16 @@ def test_engine_packages_do_not_import_sibling_layers():
 
 
 def test_engine_catalog_includes_full_provider_hierarchy():
-    from pathlib import Path
-    import backend.engine.global_ecosystem.global_engine_ecosystem as engine_root
     from backend.engine.global_ecosystem.global_engine_ecosystem.manager import (
         CATEGORIES, PROVIDER_ECOSYSTEMS, get_provider_catalog, get_catalog,
     )
 
     assert len(CATEGORIES) == 22
+    provider_records = get_provider_catalog()
+    # The filesystem is the source of truth: every executable engine.py must
+    # appear exactly once, without a stale hard-coded provider count.
+    from pathlib import Path
+    import backend.engine.global_ecosystem.global_engine_ecosystem as engine_root
     root = Path(engine_root.__file__).parent
     canonical_category_roots = {
         root / f"global_{name}_engine_ecosystem"
@@ -54,7 +57,6 @@ def test_engine_catalog_includes_full_provider_hierarchy():
         for path in root.rglob("engine.py")
         if path.parent not in canonical_category_roots
     }
-    provider_records = get_provider_catalog()
     catalog_modules = {
         item["module"].removeprefix("backend.engine.global_ecosystem.global_engine_ecosystem.").replace(".", "/")
         for item in provider_records
@@ -71,7 +73,6 @@ def test_engine_catalog_includes_full_provider_hierarchy():
         for item in provider_records
     )
     assert all(item["parent_id"] in category_ids for item in provider_records)
-
 
 
 def test_all_engine_categories_have_independent_runtime_modules():
@@ -91,6 +92,31 @@ def test_all_engine_categories_have_independent_runtime_modules():
         assert required.issubset({item.name for item in package.iterdir()})
 
 
+def test_google_gemini_has_an_independent_engine_boundary_and_runtime_registration():
+    from pathlib import Path
+    from backend.engine.global_ecosystem.global_engine_ecosystem.global_ai_engine_ecosystem import (
+        EcosystemEngineManager,
+    )
+    from backend.engine.global_ecosystem.global_engine_ecosystem.global_ai_engine_ecosystem.google_ai_engine_ecosystem import (
+        PROVIDER_ID, ADAPTER_PROVIDER_ID, ProviderEngine,
+    )
+    import backend.engine.global_ecosystem.global_engine_ecosystem.global_ai_engine_ecosystem as ai_engine
+
+    assert PROVIDER_ID == "google"
+    assert ADAPTER_PROVIDER_ID == "google_gemini"
+    package = Path(ai_engine.__file__).parent / "google_ai_engine_ecosystem"
+    assert (package / "engine.py").is_file()
+    assert ProviderEngine().health()["status"] == "NOT_CONFIGURED"
+
+    manager = EcosystemEngineManager()
+    assert "google_gemini" in manager.registry.list_ids()
+    google_status = next(
+        item for item in manager.provider_status()
+        if item["provider_id"] == "google_gemini"
+    )
+    assert google_status["live_verified"] is False
+
+
 def test_provider_engine_packages_are_scaffolded_without_sibling_layer_imports():
     from pathlib import Path
     import backend.engine.global_ecosystem.global_engine_ecosystem as engine_root
@@ -104,3 +130,38 @@ def test_provider_engine_packages_are_scaffolded_without_sibling_layer_imports()
         assert "import backend.api." not in source
         assert "from backend.core." not in source
         assert "import backend.core." not in source
+
+
+def test_engine_root_exposes_independent_models_catalog_and_core_style_api():
+    from backend.engine.global_ecosystem.global_engine_ecosystem import (
+        ECOSYSTEM_ID, LAYER, EcosystemIdentity, get_catalog, get_category_catalog,
+        get_provider_catalog, list_modules, get_module, tree,
+    )
+    from backend.engine.global_ecosystem.global_engine_ecosystem.models import EcosystemIdentity as Model
+    from backend.engine.global_ecosystem.global_engine_ecosystem.catalog import ROOT_ID
+
+    assert LAYER == "ENGINE"
+    assert ECOSYSTEM_ID == ROOT_ID == "GLOBAL-ENGINE-ECOSYSTEM"
+    assert EcosystemIdentity is Model
+    assert len(get_catalog()) == 1 + len(get_category_catalog()) + len(get_provider_catalog())
+    assert list_modules()["success"] is True
+    assert get_module(ECOSYSTEM_ID)["success"] is True
+    hierarchy = tree()
+    assert hierarchy["success"] is True
+    assert hierarchy["id"] == ECOSYSTEM_ID
+
+
+def test_engine_identity_serialization_returns_detached_collections():
+    from backend.engine.global_ecosystem.global_engine_ecosystem.models import EcosystemIdentity
+
+    identity = EcosystemIdentity(
+        ecosystem_id="ENGINE-TEST",
+        name="ENGINE TEST",
+        capabilities=["EXECUTE"],
+        metadata={"owner": "ENGINE"},
+    )
+    serialized = identity.to_dict()
+    serialized["capabilities"].append("MUTATED")
+    serialized["metadata"]["owner"] = "MUTATED"
+    assert identity.capabilities == ["EXECUTE"]
+    assert identity.metadata == {"owner": "ENGINE"}
