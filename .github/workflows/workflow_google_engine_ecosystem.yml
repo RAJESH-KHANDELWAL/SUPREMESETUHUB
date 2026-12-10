@@ -9,7 +9,6 @@ on:
       - "backend/ci_google_engine_ecosystem/**"
       - "backend/requirements.txt"
       - "backend/test/test_global_engine_ecosystem.py"
-      - "backend/test/test_google_engine_ecosystem.py"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
       - ".github/workflows/workflow_google_engine_ecosystem.yml"
   pull_request:
@@ -20,6 +19,8 @@ on:
       - "backend/ci_google_engine_ecosystem/**"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
       - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"
+      - ".github/workflows/workflow_google_engine_ecosystem.yml"
       - "backend/requirements.txt"
   workflow_dispatch:
 
