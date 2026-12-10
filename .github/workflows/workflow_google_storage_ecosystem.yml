@@ -8,13 +8,18 @@ on:
       - 'ci_google_storage_ecosystem/**'
       - 'backend/ci_google_storage_ecosystem/**'
       - 'backend/requirements.txt'
+      - 'backend/storage/global_ecosystem/global_storage_ecosystem/test_registry.py'
+      - 'backend/storage/global_ecosystem/global_storage_ecosystem/test_ecosystem.py'
+      - '.github/workflows/workflow_google_storage_ecosystem.yml'
   pull_request:
     branches: [main]
     paths:
       - 'backend/storage/global_ecosystem/global_storage_ecosystem/**'
       - 'ci_google_storage_ecosystem/**'
       - 'backend/ci_google_storage_ecosystem/**'
-      - '.github/workflows/test_google_storage_ecosystem.yml'
+      - 'backend/storage/global_ecosystem/global_storage_ecosystem/test_registry.py'
+      - 'backend/storage/global_ecosystem/global_storage_ecosystem/test_ecosystem.py'
+      - '.github/workflows/workflow_google_storage_ecosystem.yml'
   workflow_dispatch:
 
 permissions:
