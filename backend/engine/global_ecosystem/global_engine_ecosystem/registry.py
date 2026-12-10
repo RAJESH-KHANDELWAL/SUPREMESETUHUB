@@ -2,7 +2,7 @@
 from __future__ import annotations
 from threading import RLock
 from typing import Any
-from .manager import EcosystemIdentity, utc_now
+from .models import EcosystemIdentity, utc_now
 
 class GlobalEcosystemRegistry:
     def __init__(self) -> None:

@@ -3,10 +3,24 @@ on:
   push:
     paths:
       - "backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem/**"
+      - "backend/engine/global_ecosystem/**"
+      - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
+      - "backend/test/test_global_engine_provider_hierarchy.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "ci_global_engine_ecosystem/**"
+      - "backend/ci_global_engine_ecosystem/**"
+      - ".github/workflows/test-global-engine-ecosystem.yml"
       - ".github/workflows/global-entity-relationships-api-tests.yml"
   pull_request:
     paths:
       - "backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem/**"
+      - "backend/engine/global_ecosystem/**"
+      - "backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
+      - "backend/test/test_global_engine_provider_hierarchy.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "ci_global_engine_ecosystem/**"
+      - "backend/ci_global_engine_ecosystem/**"
+      - ".github/workflows/test-global-engine-ecosystem.yml"
       - ".github/workflows/global-entity-relationships-api-tests.yml"
   workflow_dispatch:
 jobs:
@@ -31,3 +45,34 @@ jobs:
           php-version: "8.3"
       - name: Run named API ecosystem PHP test
         run: php backend/api/global_ecosystem/global_api_ecosystem/global_entity_relationships_api_ecosystem/test/test_global_entity_relationships_api_ecosystem.php
+
+  global-engine-regression:
+    name: GLOBAL ENGINE ECOSYSTEM regression
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install ENGINE test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run standalone ENGINE CI entry point
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_global_engine_ecosystem/ci_global_engine_ecosystem.php
+      - name: Verify mirrored ENGINE CI entry points
+        run: |
+          cmp ci_global_engine_ecosystem/ci_global_engine_ecosystem.py backend/ci_global_engine_ecosystem/ci_global_engine_ecosystem.py
+          cmp ci_global_engine_ecosystem/ci_global_engine_ecosystem.php backend/ci_global_engine_ecosystem/ci_global_engine_ecosystem.php
+          cmp ci_global_engine_ecosystem/README.md backend/ci_global_engine_ecosystem/README.md

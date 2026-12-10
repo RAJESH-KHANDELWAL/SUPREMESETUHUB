@@ -1,0 +1,56 @@
+<?php
+declare(strict_types=1);
+
+/** Mirrored standalone GLOBAL ENGINE CI entry point. */
+function fail(string $message, int $code = 2): void
+{
+    fwrite(STDERR, "GLOBAL ENGINE CI ERROR: {$message}\n");
+    exit($code);
+}
+function runCommand(array $command, string $cwd): int
+{
+    $process = proc_open($command, [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, $cwd);
+    if (!is_resource($process)) {
+        fail('Could not start command: ' . implode(' ', $command));
+    }
+    return proc_close($process);
+}
+
+$engineRelative = 'backend/engine/global_ecosystem/global_engine_ecosystem';
+$repoRoot = null;
+for ($candidate = __DIR__; ; $candidate = dirname($candidate)) {
+    if (is_file($candidate . DIRECTORY_SEPARATOR . $engineRelative . DIRECTORY_SEPARATOR . 'manager.py')) {
+        $repoRoot = $candidate;
+        break;
+    }
+    $parent = dirname($candidate);
+    if ($parent === $candidate) break;
+}
+if ($repoRoot === null) fail('Repository root not found (ENGINE root manager.py missing).');
+
+$pythonRunner = __DIR__ . DIRECTORY_SEPARATOR . 'ci_global_engine_ecosystem.py';
+if (!is_file($pythonRunner)) fail('Python CI runner is missing: ' . $pythonRunner);
+$python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
+
+echo "GLOBAL ENGINE CI: Python regression suite\n";
+$pythonExit = runCommand([$python, $pythonRunner], $repoRoot);
+if ($pythonExit !== 0) fail('Python regression suite failed.', $pythonExit);
+
+$scanRoot = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $engineRelative);
+$iterator = new RecursiveIteratorIterator(
+    new RecursiveDirectoryIterator($scanRoot, FilesystemIterator::SKIP_DOTS)
+);
+$phpFiles = [];
+foreach ($iterator as $fileInfo) {
+    if ($fileInfo->isFile() && strtolower($fileInfo->getExtension()) === 'php') {
+        $phpFiles[] = $fileInfo->getPathname();
+    }
+}
+sort($phpFiles, SORT_STRING);
+echo 'ENGINE PHP SYNTAX CHECK: ' . count($phpFiles) . " file(s)\n";
+foreach ($phpFiles as $file) {
+    $exitCode = runCommand([PHP_BINARY, '-l', $file], $repoRoot);
+    if ($exitCode !== 0) fail('PHP syntax check failed: ' . $file, $exitCode);
+}
+echo "GLOBAL ENGINE ECOSYSTEM CI RESULT: PASS (Python tests + compilation + PHP syntax)\n";
+exit(0);
