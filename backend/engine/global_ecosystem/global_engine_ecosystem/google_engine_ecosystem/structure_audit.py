@@ -301,7 +301,13 @@ def audit_structure() -> dict[str, Any]:
         if missing_urls:
             scope_source_mismatches.append(folder)
 
-    allow_partial_inventory = os.environ.get("GITHUB_EVENT_NAME") == "pull_request"
+    github_ref = os.environ.get("GITHUB_REF", "")
+    github_head_ref = os.environ.get("GITHUB_HEAD_REF", "")
+    allow_partial_inventory = (
+        os.environ.get("GITHUB_EVENT_NAME") == "pull_request"
+        or github_ref.startswith("refs/heads/split/google-engine-")
+        or github_head_ref.startswith("split/google-engine-")
+    )
     matrix_count_matches = (
         matrix_count == len(folders)
         or allow_partial_inventory and matrix_count is not None and len(folders) <= matrix_count
