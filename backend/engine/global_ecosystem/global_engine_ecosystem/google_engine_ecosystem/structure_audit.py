@@ -352,6 +352,7 @@ def audit_structure() -> dict[str, Any]:
     )
     return {
         "layer": "ENGINE",
+        "allow_partial_inventory": allow_partial_inventory,
         "folder_count": len(folders),
         "matrix_package_count": matrix_count,
         "matrix_count_matches": matrix_count_matches,
