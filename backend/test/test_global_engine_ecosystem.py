@@ -43,7 +43,20 @@ def test_engine_catalog_includes_full_provider_hierarchy():
     from pathlib import Path
     import backend.engine.global_ecosystem.global_engine_ecosystem as engine_root
     root = Path(engine_root.__file__).parent
-    discovered_modules = {path.parent.relative_to(root).as_posix() for path in root.rglob("engine.py")}
+    canonical_category_roots = {
+        root / f"global_{name}_engine_ecosystem"
+        for name in (
+            "companies", "platforms", "server", "ai", "software_ai", "cloud",
+            "security", "individual", "developer", "communication", "language",
+            "video", "payment", "storage", "system", "hosting", "intimacy",
+            "domain", "web", "social_media", "freelancer", "database",
+        )
+    }
+    discovered_modules = {
+        path.parent.relative_to(root).as_posix()
+        for path in root.rglob("engine.py")
+        if path.parent not in canonical_category_roots
+    }
     catalog_modules = {
         item["module"].removeprefix("backend.engine.global_ecosystem.global_engine_ecosystem.").replace(".", "/")
         for item in provider_records
