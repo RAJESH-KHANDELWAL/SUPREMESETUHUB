@@ -1,23 +1,58 @@
 {
   "schema_version": 1,
   "product": {
-    "name": "Business Profile",
+    "name": "Google Business Profile",
     "slug": "business_profile",
-    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+    "official_listing_status": "OFFICIAL_GOOGLE_DEVELOPER_API_DOCUMENTATION"
   },
   "ecosystem": [
-    "api"
+    "account_management",
+    "business_information",
+    "performance",
+    "notifications",
+    "legacy"
   ],
-  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "classification_note": "API surfaces are grouped from Google's official Business Profile API reference; this is not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "required_oauth_scope": "https://www.googleapis.com/auth/business.manage",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Business Profile APIs overview",
+      "url": "https://developers.google.com/my-business/ref_overview",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Documents the federated API family and separate service endpoints for account management, business information, performance, notifications and other capabilities."
+    },
+    {
+      "name": "Implement OAuth with Business Profile APIs",
+      "url": "https://developers.google.com/my-business/content/implement-oauth",
+      "source_owner": "Google",
+      "evidence": "Requires OAuth 2.0 authorization on Business Profile API requests and documents the business.manage OAuth scope."
+    },
+    {
+      "name": "Business Profile API prerequisites",
+      "url": "https://developers.google.com/my-business/content/prereqs",
+      "source_owner": "Google",
+      "evidence": "Requires project setup, organization account, API access request and approval before use."
+    },
+    {
+      "name": "Business Profile API basic setup",
+      "url": "https://developers.google.com/my-business/content/basic-setup",
+      "source_owner": "Google",
+      "evidence": "Documents enabling relevant APIs in Google Cloud and notes that Business Profile APIs do not provide a sandbox."
+    },
+    {
+      "name": "Account Management API accounts.list",
+      "url": "https://developers.google.com/my-business/reference/accountmanagement/rest/v1/accounts/list",
+      "source_owner": "Google",
+      "evidence": "Documents the account listing REST endpoint and OAuth authorization."
+    },
+    {
+      "name": "Business Information API accounts.locations.list",
+      "url": "https://developers.google.com/my-business/reference/businessinformation/rest",
+      "source_owner": "Google",
+      "evidence": "Documents location listing under an account and the required readMask query parameter."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; this package currently implements a limited subset of the documented API family."
 }

@@ -2,13 +2,21 @@
 
 Parent: **GOOGLE API ECOSYSTEM**
 
-Google Analytics Data and Admin API catalog.
+Google Analytics 4 Data API and Admin API adapter boundary.
 
-## Scope
-- Dedicated provider-owned catalog boundary for this Google API family.
-- Verify the official Google API, product availability, required OAuth scopes, quota and terms before implementing an adapter.
-- Store credentials only in environment variables or a managed secret store; never commit secrets or access tokens.
-- Do not claim an API is enabled or connected until a deployment-level authorization and integration test succeeds.
+## Implemented scope
+- Data API v1beta: property-scoped `runReport`.
+- Admin API v1beta: `accounts.list` and `properties.list`.
+- Read access uses OAuth scope `https://www.googleapis.com/auth/analytics.readonly`.
+- Optional Admin API management operations may require `https://www.googleapis.com/auth/analytics.edit`; they are not implemented by this adapter.
+- OAuth access tokens are supplied per request; credentials are not persisted by this package.
+
+## Prerequisites and limitations
+- Enable the Google Analytics Data API and Google Analytics Admin API in the relevant Google Cloud project.
+- The OAuth principal must have access to the Analytics account/property being queried.
+- A property ID is required for reporting; account discovery alone does not prove property access.
+- Quotas, data freshness, thresholding, sampling behavior, and metric/dimension compatibility are governed by Google.
+- Adapter tests use injected transports and do not make live API calls.
 
 ## Status
-Catalog scaffold only. No live connection is claimed.
+Official API contracts mapped; limited REST adapter implemented. No live connection is claimed.
