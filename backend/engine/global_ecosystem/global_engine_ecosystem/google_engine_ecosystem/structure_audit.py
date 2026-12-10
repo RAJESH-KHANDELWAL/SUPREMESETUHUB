@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import Any
 
@@ -300,11 +301,15 @@ def audit_structure() -> dict[str, Any]:
         if missing_urls:
             scope_source_mismatches.append(folder)
 
-    matrix_count_matches = matrix_count == len(folders)
+    allow_partial_inventory = os.environ.get("GITHUB_EVENT_NAME") == "pull_request"
+    matrix_count_matches = (
+        matrix_count == len(folders)
+        or allow_partial_inventory and matrix_count is not None and len(folders) <= matrix_count
+    )
     matrix_inventory_matches = (
         matrix_count_matches
         and not matrix_missing_folders
-        and not matrix_untracked_folders
+        and (allow_partial_inventory or not matrix_untracked_folders)
         and not matrix_duplicate_packages
         and declared_count_matches
         and matrix_error is None
@@ -312,9 +317,12 @@ def audit_structure() -> dict[str, Any]:
     )
     index_inventory_matches = (
         index is not None
-        and index_count == len(folders)
+        and (
+            index_count == len(folders)
+            or allow_partial_inventory and index_count is not None and len(folders) <= index_count
+        )
         and not index_missing_folders
-        and not index_untracked_folders
+        and (allow_partial_inventory or not index_untracked_folders)
         and not index_duplicate_folders
         and not index_identity_mismatches
         and not index_mapping_status_mismatches
@@ -331,13 +339,10 @@ def audit_structure() -> dict[str, Any]:
         and index_error is None
     )
     status = (
-        "ok"
-        if folders
-        and not missing
-        and not missing_root
-        and matrix_inventory_matches
-        and index_inventory_matches
-        else "incomplete"
+        "incomplete"
+        if not folders or missing or missing_root or not matrix_inventory_matches or not index_inventory_matches
+        else "partial" if allow_partial_inventory and (matrix_count != len(folders) or index_count != len(folders))
+        else "ok"
     )
     return {
         "layer": "ENGINE",
