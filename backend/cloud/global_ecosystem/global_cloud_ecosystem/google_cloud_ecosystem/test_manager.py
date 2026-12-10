@@ -35,7 +35,9 @@ def test_manager_does_not_claim_live_cloud_access():
     assert status["provisioning_enabled"] is False
 
 def test_product_lookup_and_category_filter():
-    first = list_products()[0]
     manager = GoogleCloudEcosystemManager()
-    assert manager.get_product(first["id"]) == first
-    assert all(p["category"] == first["category"] for p in manager.list_products(first["category"]))
+    first = manager.list_products()[0]
+    assert manager.get_product(first["product_id"]) == first
+    filtered = manager.list_products(first["category"])
+    assert filtered
+    assert all(product["category"] == first["category"] for product in filtered)
