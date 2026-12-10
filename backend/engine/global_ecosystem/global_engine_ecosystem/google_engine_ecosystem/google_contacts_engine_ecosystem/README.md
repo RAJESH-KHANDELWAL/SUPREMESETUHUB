@@ -1,7 +1,9 @@
 # Google Contacts — ENGINE ecosystem
 
-Product/API domain: **Google Contacts**. This repository folder records the ENGINE view only. Official source: https://developers.google.com/people
+Official technical reference: https://developers.google.com/people/api/rest
 
-**Evidence:** SOURCE_REVIEW_REQUIRED. The source identifies the public product/API domain; it does not disclose or prove Google's internal engine architecture. No remote workload is executed by this scaffold.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Files: `catalog_scope.json`, `engine.py`, `manager.py`, `manager.php`, `test_manager.py`.
+The People API is Google's current documented API surface for contacts, contact groups, other contacts, people and connections. The legacy Contacts API was shut down; do not implement against its retired endpoints. This folder does not claim a configured People API client or live connection.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.

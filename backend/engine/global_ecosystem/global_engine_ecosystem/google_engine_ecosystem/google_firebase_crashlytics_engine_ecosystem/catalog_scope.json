@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Firebase Crashlytics",
+    "slug": "firebase_crashlytics",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Firebase Crashlytics API REST reference",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest",
+      "source_owner": "Google",
+      "evidence": "The documented v1alpha API exposes issue/event/report resources, issue state updates, notes, alert policy generation and user crash-report deletion. API is alpha; do not infer full Crashlytics console parity."
+    },
+    {
+      "name": "Crashlytics issues resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.issues",
+      "source_owner": "Google",
+      "evidence": "Documents issue retrieval, listing and state changes."
+    },
+    {
+      "name": "Crashlytics events resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.events",
+      "source_owner": "Google",
+      "evidence": "Documents listing and batch retrieval of crash events."
+    },
+    {
+      "name": "Crashlytics issue notes resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.issues.notes",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing and deleting issue notes."
+    },
+    {
+      "name": "Crashlytics reports resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.reports",
+      "source_owner": "Google",
+      "evidence": "Documents listing and retrieving crash reports."
+    },
+    {
+      "name": "Crashlytics users resource",
+      "url": "https://firebase.google.com/docs/reference/crashlytics/rest/v1alpha/projects.apps.users",
+      "source_owner": "Google",
+      "evidence": "Documents requesting deletion of a user's crash reports."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. The documented API is alpha; no complete Crashlytics console parity, product-specific ENGINE adapter, credentials, or live connection is claimed."
+  }
+}

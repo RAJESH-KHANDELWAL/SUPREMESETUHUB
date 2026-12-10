@@ -1,5 +1,9 @@
 # Google Fonts — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/fonts/docs/developer_api
 
-This is the repository's engine view of **Google Fonts**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents a REST API for listing Google Fonts family metadata, including styles, subsets, variants, version, modification date, files and optional axes/tags. Requests require an API key.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
