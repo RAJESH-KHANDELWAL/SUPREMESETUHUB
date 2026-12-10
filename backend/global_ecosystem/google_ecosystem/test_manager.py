@@ -1,4 +1,5 @@
 """Contract tests for the top-level Google ecosystem package."""
+from pathlib import Path
 from backend.global_ecosystem.google_ecosystem.manager import get_manager
 
 
@@ -20,6 +21,9 @@ def test_google_ecosystem_manager_exposes_inventory_and_product_namespaces():
     assert len(namespaces) == manager.status()["existing_product_namespace_count"]
     assert namespaces
     assert all(name.startswith("google_") and name.endswith("_ecosystem") for name in namespaces)
+    package_root = Path(__file__).resolve().parent
+    assert all((package_root / name).is_dir() for name in namespaces)
+    assert len(namespaces) == len(set(namespaces))
 
 
 def test_google_ecosystem_does_not_claim_live_provider_access_by_default():
