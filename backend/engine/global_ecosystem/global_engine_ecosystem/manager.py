@@ -234,7 +234,7 @@ def _discover() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
         })
         for module in modules:
             relative = module.parent.relative_to(_PACKAGE_ROOT).as_posix()
-            module_id = relative.upper().replace("/", "-").replace("_", "-")
+            module_id = relative.upper().replace("/", "-").replace("_", "-") + "-MODULE"
             providers.append({
                 "ecosystem_id": module_id,
                 "name": relative.replace("/", " ").replace("_", " ").upper(),
