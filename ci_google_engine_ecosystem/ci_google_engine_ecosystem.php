@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/** Combined Google ENGINE CI entry point: Python regression tests + PHP lint. */
+/** GLOBAL ENGINE CI entry point: Python regression suite + recursive PHP syntax validation. */
 
 function fail(string $message, int $code = 2): void
 {
@@ -20,14 +20,14 @@ function runCommand(array $command, string $cwd): int
 
 $repoRoot = null;
 for ($candidate = __DIR__; ; $candidate = dirname($candidate)) {
-    if (is_file($candidate . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/manager.py')) {
+    if (is_file($candidate . '/backend/engine/global_ecosystem/global_engine_ecosystem/catalog.py')) {
         $repoRoot = $candidate;
         break;
     }
     $parent = dirname($candidate);
     if ($parent === $candidate) break;
 }
-if ($repoRoot === null) fail('Repository root or Google ENGINE package is missing.');
+if ($repoRoot === null) fail('Repository root or GLOBAL ENGINE catalog.py is missing.');
 
 $runner = __DIR__ . '/ci_google_engine_ecosystem.py';
 if (!is_file($runner)) fail('Python CI runner is missing: ' . $runner);
@@ -36,11 +36,14 @@ echo "GOOGLE ENGINE CI: Python regression suite\n";
 $pythonExit = runCommand([$python, $runner], $repoRoot);
 if ($pythonExit !== 0) fail('Python regression suite failed.', $pythonExit);
 
-$scanRoot = $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem';
+$scanRoot = $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem';
+if (!is_dir($scanRoot)) fail('ENGINE source directory is missing: ' . $scanRoot);
 $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($scanRoot, FilesystemIterator::SKIP_DOTS));
 $phpFiles = [];
 foreach ($iterator as $file) {
-    if ($file->isFile() && strtolower($file->getExtension()) === 'php') $phpFiles[] = $file->getPathname();
+    if ($file->isFile() && strtolower($file->getExtension()) === 'php') {
+        $phpFiles[] = $file->getPathname();
+    }
 }
 sort($phpFiles, SORT_STRING);
 foreach ($phpFiles as $file) {
