@@ -37,9 +37,19 @@ def test_engine_catalog_includes_full_provider_hierarchy():
     )
 
     assert len(CATEGORIES) == 22
-    assert len(PROVIDER_ECOSYSTEMS) == 3383
     provider_records = get_provider_catalog()
-    assert len(provider_records) == 3383
+    # The filesystem is the source of truth: every executable engine.py must
+    # appear exactly once, without a stale hard-coded provider count.
+    from pathlib import Path
+    import backend.engine.global_ecosystem.global_engine_ecosystem as engine_root
+    root = Path(engine_root.__file__).parent
+    discovered_modules = {path.parent.relative_to(root).as_posix() for path in root.rglob("engine.py")}
+    catalog_modules = {
+        item["module"].removeprefix("backend.engine.global_ecosystem.global_engine_ecosystem.")
+        for item in provider_records
+    }
+    assert catalog_modules == discovered_modules
+    assert len(PROVIDER_ECOSYSTEMS) == len(discovered_modules)
     assert all(item["ecosystem_type"] == "ENGINE_MODULE" for item in provider_records)
     assert len(get_catalog()) == 1 + len(CATEGORIES) + len(provider_records)
     category_ids = {item["ecosystem_id"] for item in CATEGORIES}
