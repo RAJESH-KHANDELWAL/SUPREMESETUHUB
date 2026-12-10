@@ -212,19 +212,35 @@ def get_master_catalog_summary() -> dict[str, Any]:
     """Return validated counts; reject stale metadata and duplicate catalog records."""
     return _summarize_master_catalog(get_master_catalog())
 
+ENGINE_CATEGORY_SLUGS = (
+    "companies", "platforms", "server", "ai", "software_ai", "cloud",
+    "security", "individual", "developer", "communication", "language",
+    "video", "payment", "storage", "system", "hosting", "intimacy",
+    "domain", "web", "social_media", "freelancer", "database",
+)
+
+
 def _discover() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """Discover provider groups and executable engine modules owned by ENGINE."""
+    """Discover the 22 canonical ENGINE categories and all executable modules.
+
+    Provider roots outside the canonical category packages remain discoverable;
+    they are attached to the broad PLATFORMS category and retain their exact
+    provider-root identity in metadata rather than being misreported as extra
+    categories.
+    """
+    category_dirs: dict[str, str] = {}
     categories: list[dict[str, Any]] = []
     providers: list[dict[str, Any]] = []
-    for directory in sorted(_PACKAGE_ROOT.iterdir(), key=lambda item: item.name):
-        if not directory.is_dir() or directory.name.startswith("_"):
+    for slug in ENGINE_CATEGORY_SLUGS:
+        directory = _PACKAGE_ROOT / f"global_{slug}_engine_ecosystem"
+        if not directory.is_dir():
             continue
-        if not directory.name.endswith("_engine_ecosystem"):
-            continue
-        category_id = directory.name.removesuffix("_engine_ecosystem").upper().replace("_", "-")
+        category_id = slug.upper().replace("_", "-")
+        ecosystem_id = f"{category_id}-ENGINE-ECOSYSTEM"
+        category_dirs[directory.name] = ecosystem_id
         modules = sorted(directory.rglob("engine.py"))
         categories.append({
-            "ecosystem_id": f"{category_id}-ENGINE-ECOSYSTEM",
+            "ecosystem_id": ecosystem_id,
             "name": directory.name.replace("_", " ").upper(),
             "ecosystem_type": "ENGINE_CATEGORY",
             "parent_id": ROOT_ID,
@@ -232,18 +248,27 @@ def _discover() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
             "status": "DISCOVERED" if modules else "CATALOG_ONLY",
             "capabilities": ["ENGINE_MODULE_DISCOVERY"],
         })
-        for module in modules:
+
+    fallback_parent = "PLATFORMS-ENGINE-ECOSYSTEM"
+    for directory in sorted(_PACKAGE_ROOT.iterdir(), key=lambda item: item.name):
+        if not directory.is_dir() or directory.name.startswith("_"):
+            continue
+        if not directory.name.endswith("_engine_ecosystem"):
+            continue
+        parent_id = category_dirs.get(directory.name, fallback_parent)
+        for module in sorted(directory.rglob("engine.py")):
             relative = module.parent.relative_to(_PACKAGE_ROOT).as_posix()
             module_id = relative.upper().replace("/", "-").replace("_", "-")
             providers.append({
                 "ecosystem_id": module_id,
                 "name": relative.replace("/", " ").replace("_", " ").upper(),
                 "ecosystem_type": "ENGINE_MODULE",
-                "parent_id": f"{category_id}-ENGINE-ECOSYSTEM",
+                "parent_id": parent_id,
                 "module": f"{__package__}." + relative.replace("/", "."),
                 "entrypoint": "engine.py",
                 "status": "DISCOVERED",
                 "capabilities": ["ENGINE_EXECUTION_MODULE"],
+                "metadata": {"provider_root": directory.name},
             })
     return categories, providers
 
