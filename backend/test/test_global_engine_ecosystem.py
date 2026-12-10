@@ -66,7 +66,12 @@ def test_engine_catalog_includes_full_provider_hierarchy():
     assert all(item["ecosystem_type"] == "ENGINE_MODULE" for item in provider_records)
     assert len(get_catalog()) == 1 + len(CATEGORIES) + len(provider_records)
     category_ids = {item["ecosystem_id"] for item in CATEGORIES}
-    assert all(item["ecosystem_id"].endswith("-ENGINE-ECOSYSTEM") for item in provider_records)
+    module_prefix = "backend.engine.global_ecosystem.global_engine_ecosystem."
+    assert all(
+        item["ecosystem_id"] == item["module"].removeprefix(module_prefix)
+        .replace(".", "/").upper().replace("/", "-").replace("_", "-")
+        for item in provider_records
+    )
     assert all(item["parent_id"] in category_ids for item in provider_records)
 
 
