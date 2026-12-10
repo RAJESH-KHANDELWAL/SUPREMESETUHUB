@@ -11,6 +11,7 @@ ENGINE_ROOT = Path("backend/engine/global_ecosystem/global_engine_ecosystem")
 TESTS = (
     Path("backend/test/test_global_engine_ecosystem.py"),
     Path("backend/test/test_global_engine_provider_hierarchy.py"),
+    Path("backend/test/test_global_supreme_ecosystem_catalog.py"),
 )
 
 
