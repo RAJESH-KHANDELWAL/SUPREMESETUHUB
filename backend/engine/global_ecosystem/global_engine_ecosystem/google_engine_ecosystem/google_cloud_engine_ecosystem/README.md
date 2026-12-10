@@ -1,9 +1,9 @@
-# Google Google Cloud — ENGINE ecosystem
+# Google Cloud control-plane API scope — ENGINE ecosystem
 
-Product: **Google Cloud**
+Official technical reference: https://docs.cloud.google.com/resource-manager/reference/rest
 
-This is an independent engine view for the Google product. The product listing is grounded in Google's official directory: https://about.google/products/
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-**Evidence status:** listed by Google; detailed engine mapping is not yet verified against product-specific technical documentation. Do not treat this folder name as Google's own taxonomy.
+This is a bounded Google Cloud control-plane scope using Resource Manager for organization/folder/project hierarchy and Service Usage for service enablement and quota visibility. It does not represent all Google Cloud product APIs.
 
-Files: `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py`.
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.

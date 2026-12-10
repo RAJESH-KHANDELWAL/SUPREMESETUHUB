@@ -50,10 +50,14 @@ class GoogleEngineRuntime:
         return {
             "provider": "GOOGLE",
             "layer": "ENGINE",
-            "status": "READY" if configured else "NOT_CONFIGURED",
+            # Registered local handlers enable dispatch; they do not prove a
+            # provider API session or remote connection is ready.
+            "status": "HANDLERS_REGISTERED" if configured else "NOT_CONFIGURED",
             "registered_operation_count": operation_count,
             "persistent_storage_configured": self._storage is not None,
             "execution_enabled": configured,
+            "handler_dispatch_configured": configured,
+            "live_connection_verified": False,
         }
 
     def execute(self, operation: str, payload: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -81,16 +85,25 @@ class GoogleEngineRuntime:
             output = handler(dict(payload or {}))
             record.update(status="SUCCEEDED", output=output)
         except Exception as exc:
+            # Provider/transport exceptions can contain bearer tokens, request
+            # details or remote response bodies. Persist only the exception
+            # class; never copy raw exception text into execution records.
             record.update(
                 status="FAILED",
-                error={"type": type(exc).__name__, "message": str(exc)},
+                error={"type": type(exc).__name__, "message": "HANDLER_EXECUTION_FAILED"},
             )
         record["finished_at"] = datetime.now(timezone.utc).isoformat()
 
         # Persistence errors are deliberately visible to the caller: returning
         # an apparently durable result when storage failed would be misleading.
         if self._storage is not None:
-            self._storage.put(self.COLLECTION, execution_id, record)
+            # Handler outputs may contain message bodies, file metadata, or
+            # credentials returned by an integration. Keep them in the
+            # immediate response only; persist execution metadata, not output.
+            persisted_record = {
+                key: value for key, value in record.items() if key != "output"
+            }
+            self._storage.put(self.COLLECTION, execution_id, persisted_record)
         return record
 
     def get_execution(self, execution_id: str) -> dict[str, Any] | None:

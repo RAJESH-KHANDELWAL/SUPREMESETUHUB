@@ -23,11 +23,25 @@ class EngineRegistry:
 
     def register(self, key: str, value: Any) -> Any:
         normalized = self._normalize_key(key)
-        with self._lock:
-            if normalized in self._items:
-                raise ValueError("ENGINE_ALREADY_REGISTERED: " + normalized)
-            self._items[normalized] = value
+        self.register_many({normalized: value})
         return value
+
+    def register_many(self, items: dict[str, Any]) -> dict[str, Any]:
+        """Atomically register a batch, rejecting conflicts before any mutation."""
+        if not isinstance(items, dict):
+            raise TypeError("ENGINE_REGISTRATION_BATCH_MUST_BE_A_DICTIONARY")
+        normalized: dict[str, Any] = {}
+        for key, value in items.items():
+            name = self._normalize_key(key)
+            if name in normalized:
+                raise ValueError("ENGINE_DUPLICATE_ID_IN_REGISTRATION_BATCH: " + name)
+            normalized[name] = value
+        with self._lock:
+            conflicts = [name for name in normalized if name in self._items]
+            if conflicts:
+                raise ValueError("ENGINE_ALREADY_REGISTERED: " + conflicts[0])
+            self._items.update(normalized)
+        return dict(normalized)
 
     def get(self, key: str) -> Any | None:
         normalized = self._normalize_key(key)

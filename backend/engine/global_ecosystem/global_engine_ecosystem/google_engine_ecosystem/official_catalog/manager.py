@@ -19,11 +19,14 @@ class GoogleOfficialCatalogEngine:
             if not isinstance(identity, str) or not identity.strip():
                 errors.append(f"MISSING_{key.upper()}:{index}")
                 continue
-            if identity in seen:
-                errors.append(f"DUPLICATE_{key.upper()}:{identity}")
+            normalized_identity = identity.strip()
+            if normalized_identity in seen:
+                errors.append(f"DUPLICATE_{key.upper()}:{normalized_identity}")
                 continue
-            seen.add(identity)
-            accepted.append(dict(record))
+            seen.add(normalized_identity)
+            normalized_record = dict(record)
+            normalized_record[key] = normalized_identity
+            accepted.append(normalized_record)
         return accepted, errors
 
     def prepare_batch(self, products: Iterable[dict[str, Any]], apis: Iterable[dict[str, Any]]) -> dict[str, Any]:

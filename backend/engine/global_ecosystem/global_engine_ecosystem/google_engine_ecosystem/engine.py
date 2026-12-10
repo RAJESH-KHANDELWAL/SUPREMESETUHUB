@@ -23,8 +23,12 @@ class ProviderEngine:
         return {
             "provider": self.provider,
             "layer": "ENGINE",
-            "status": "READY" if configured else "NOT_CONFIGURED",
+            # A configured local callback enables dispatch only; it does not
+            # establish an authenticated or live Google provider connection.
+            "status": "HANDLER_CONFIGURED" if configured else "NOT_CONFIGURED",
             "execution_enabled": configured,
+            "handler_dispatch_configured": configured,
+            "live_connection_verified": False,
         }
 
     def execute(

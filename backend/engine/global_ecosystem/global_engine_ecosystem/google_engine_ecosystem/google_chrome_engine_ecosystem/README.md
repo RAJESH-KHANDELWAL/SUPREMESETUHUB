@@ -1,9 +1,9 @@
-# Google Chrome — ENGINE ecosystem
+# Chrome Web Store / Chrome Management — ENGINE ecosystem
 
-Product: **Chrome**
+Official technical reference: https://developer.chrome.com/docs/webstore/api/reference/rest
 
-This is an independent engine view for the Google product. The product listing is grounded in Google's official directory: https://about.google/products/
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-**Evidence status:** listed by Google; detailed engine mapping is not yet verified against product-specific technical documentation. Do not treat this folder name as Google's own taxonomy.
+Documents Chrome Web Store v2 media and publisher item resources for extension metadata and release management. The API cannot create a first item; initial upload occurs in the Developer Dashboard. Chrome Management API is a separate administrator API for managed browsers.
 
-Files: `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py`.
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, OAuth authorization, live API connection, or production execution is verified.

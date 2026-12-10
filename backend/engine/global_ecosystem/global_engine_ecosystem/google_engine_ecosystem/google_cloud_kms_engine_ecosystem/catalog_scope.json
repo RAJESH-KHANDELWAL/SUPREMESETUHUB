@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud KMS",
+    "slug": "cloud_kms",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Cloud KMS API v1 REST reference",
+      "url": "https://cloud.google.com/kms/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents key rings, crypto keys, key versions, import jobs, EKM connections and cryptographic operations."
+    },
+    {
+      "name": "Cloud KMS CryptoKey REST resource",
+      "url": "https://docs.cloud.google.com/kms/docs/reference/rest/v1/projects.locations.keyRings.cryptoKeys",
+      "source_owner": "Google",
+      "evidence": "Documents CryptoKey creation, retrieval, listing, encryption/decryption, IAM policy and primary key-version update methods."
+    },
+    {
+      "name": "Cloud KMS CryptoKeyVersion REST resource",
+      "url": "https://docs.cloud.google.com/kms/docs/reference/rest/v1/projects.locations.keyRings.cryptoKeys.cryptoKeyVersions",
+      "source_owner": "Google",
+      "evidence": "Documents individual key versions and version-specific cryptographic operations, including signing and asymmetric decryption."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}
