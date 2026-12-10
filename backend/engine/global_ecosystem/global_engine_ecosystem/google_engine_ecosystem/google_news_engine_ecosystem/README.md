@@ -1,5 +1,9 @@
 # Google News — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+**Mapping status:** `NO_PUBLIC_API_DOCUMENTED`
 
-This is the repository's engine view of **Google News**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+Official product reference: https://developers.googleblog.com/en/retirement-of-certain-google-search-apis/
+
+Google News Search API was shut down on 2016-02-15. No current public Google News query API was found; RSS feeds are not treated as a supported REST API.
+
+This is an evidence-based audit classification, not a claim that no private/internal API exists. No public product-specific developer API was identified in the official documentation reviewed; no adapter or live connection should be invented.

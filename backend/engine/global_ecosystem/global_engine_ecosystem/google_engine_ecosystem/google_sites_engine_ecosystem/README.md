@@ -1,5 +1,9 @@
-# Google Sites — ENGINE ecosystem
+# Google Sites (classic Sites legacy API) — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/workspace/sites
 
-This is the repository's engine view of **Google Sites**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+The Sites Data API is deprecated and can access only classic Google Sites, not the rebuilt Sites product launched in 2016. Mapping is historical/legacy compatibility only; do not use as a new Sites integration.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.

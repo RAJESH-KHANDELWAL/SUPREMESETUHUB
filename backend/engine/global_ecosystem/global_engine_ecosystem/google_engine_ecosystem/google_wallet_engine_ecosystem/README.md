@@ -1,5 +1,9 @@
 # Google Wallet — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/wallet/reference/rest
 
-This is the repository's engine view of **Google Wallet**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents issuer and pass class/object resources for event tickets, flights, loyalty, transit, gift cards and generic passes, with get/insert/list/patch/update and message operations.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Issuer onboarding and service-account authorization remain prerequisites. No product-specific ENGINE adapter, live API connection, or production execution is verified.

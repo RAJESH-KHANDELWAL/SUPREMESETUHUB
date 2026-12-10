@@ -9,15 +9,26 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Workspace Admin SDK Reports API — Voice activity events",
+      "url": "https://developers.google.com/workspace/admin/reports/reference/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "The Reports API activities.list supports the `voice` applicationName for Google Voice log events. This is administrative audit/event retrieval only; it is not a public API for placing calls, managing Voice numbers or reading call content."
+    },
+    {
+      "name": "Admin SDK Reports API activities.list method reference — Voice",
+      "url": "https://developers.google.com/workspace/admin/reports/reference/rest/v1/activities/list",
+      "source_owner": "Google",
+      "evidence": "The activities.list method retrieves activity records by applicationName and explicitly lists `voice` as a supported application, enabling Workspace Voice administrative audit-event retrieval."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is limited to the documented Google Workspace Admin SDK Reports API Voice audit-event surface. It does not claim a general Google Voice API, an LTI workflow, call placement, Voice-number management, call-content access, an ENGINE adapter, or a live connection."
+  }
 }

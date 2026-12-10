@@ -9,15 +9,23 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Developers Blog — retirement of Google News Search API",
+      "url": "https://developers.googleblog.com/en/retirement-of-certain-google-search-apis/",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Google explicitly announced that the legacy Google News Search API ceased operations on 2016-02-15. RSS endpoints are not treated as a documented, supported REST API.",
+      "evidence_type": "API_RETIREMENT_NOTICE",
+      "evidence_role": "DISPOSITION_SUPPORT"
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "mapping_status_reason": "The legacy Google News Search API was explicitly shut down on 2016-02-15. No current public, documented Google News product API was identified; undocumented RSS endpoints are not treated as supported API contracts.",
+  "execution_boundary": {
+    "adapter_status": "NOT_APPLICABLE",
+    "live_connection_verified": false,
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Do not create a speculative adapter or treat consumer product web endpoints as supported APIs."
+  }
 }

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Workspace Migrate",
+    "slug": "google_workspace_migrate",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Workspace Migrate official service-account and API requirements",
+      "url": "https://support.google.com/workspacemigrate/answer/10839762?hl=en",
+      "source_owner": "Google",
+      "evidence": "Google Workspace Migrate is an installed migration platform, not a general-purpose public REST API. Official setup docs list the underlying Google APIs and required service-account/domain-wide delegation scopes, including the migrate.deployment.interop scope."
+    },
+    {
+      "name": "Google Workspace Migrate source and target connection requirements",
+      "url": "https://support.google.com/workspacemigrate/answer/10048241?hl=en",
+      "source_owner": "Google",
+      "evidence": "Describes service-account OAuth, domain-wide delegation and the set of Workspace APIs/scopes required to connect source and target domains."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Workspace super-admin access, service-account setup, partner eligibility, OAuth and domain-wide delegation remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}
