@@ -1,72 +1,25 @@
-"""GLOBAL ENGINE ECOSYSTEM catalog, discovery, and hierarchy manager.
+"""GLOBAL ENGINE ECOSYSTEM master-catalog validation and hierarchy manager.
 
-The ENGINE manager owns its catalog data and discovers ENGINE modules from this
-package only. It does not import sibling API, CORE, DATABASE, STORAGE, or SERVER
-implementations.
+Root catalog discovery is delegated to catalog.py; typed identities are
+owned by models.py. This manager does not import sibling API or CORE layers.
 """
 from __future__ import annotations
 
-from copy import deepcopy
 import json
-from dataclasses import dataclass, field
-from datetime import datetime, timezone
 from pathlib import Path
+from datetime import datetime, timezone
 from typing import Any
 
+from .models import EcosystemIdentity, utc_now
+from .catalog import (
+    ROOT_ID, ROOT, CATEGORIES, PROVIDER_ECOSYSTEMS,
+    get_catalog, get_category_catalog, get_provider_catalog,
+)
 
 
-def utc_now() -> str:
-    return datetime.now(timezone.utc).isoformat()
 
-
-@dataclass
-class EcosystemIdentity:
-    ecosystem_id: str
-    name: str
-    ecosystem_type: str = "GENERAL"
-    repository_ref: str | None = None
-    status: str = "REGISTERED"
-    enabled: bool = True
-    capabilities: list[str] = field(default_factory=list)
-    metadata: dict[str, Any] = field(default_factory=dict)
-    message: str | None = None
-    parent_id: str | None = None
-    created_at: str = field(default_factory=utc_now)
-    updated_at: str = field(default_factory=utc_now)
-
-    def to_dict(self) -> dict[str, Any]:
-        return {
-            "ecosystem_id": self.ecosystem_id, "name": self.name,
-            "ecosystem_type": self.ecosystem_type, "repository_ref": self.repository_ref,
-            "status": self.status, "enabled": self.enabled,
-            "capabilities": list(self.capabilities), "metadata": dict(self.metadata),
-            "message": self.message, "parent_id": self.parent_id,
-            "created_at": self.created_at, "updated_at": self.updated_at,
-        }
-
-
-ROOT_ID = "GLOBAL-ENGINE-ECOSYSTEM"
-ROOT: dict[str, Any] = {
-    "ecosystem_id": ROOT_ID,
-    "name": "GLOBAL ENGINE ECOSYSTEM",
-    "ecosystem_type": "ENGINE_LAYER",
-    "status": "REGISTERED",
-    "enabled": True,
-    "capabilities": ["EXECUTION", "PROCESSING", "ORCHESTRATION"],
-    "parent_id": None,
-    "metadata": {"owner_layer": "ENGINE"},
-}
-
-_PACKAGE_ROOT = Path(__file__).resolve().parent
 _MASTER_CATALOG_PATH = Path(__file__).resolve().parents[3] / "GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json"
 MASTER_CATALOG_TARGET_UNIQUE_ENTRIES = 2468
-
-CANONICAL_CATEGORIES = (
-    "companies", "platforms", "server", "ai", "software_ai", "cloud",
-    "security", "individual", "developer", "communication", "language",
-    "video", "payment", "storage", "system", "hosting", "intimacy",
-    "domain", "web", "social_media", "freelancer", "database",
-)
 
 
 def get_master_catalog() -> dict[str, Any]:
@@ -219,114 +172,6 @@ def get_master_catalog_summary() -> dict[str, Any]:
     """Return validated counts; reject stale metadata and duplicate catalog records."""
     return _summarize_master_catalog(get_master_catalog())
 
-_NAMESPACE_CATEGORY = {
-    "adult_relationships": "intimacy",
-    "app": "platforms",
-    "bada_business": "companies",
-    "cloudflare": "cloud",
-    "company_companies": "companies",
-    "core": "system",
-    "entity_relationships": "companies",
-    "infrastructure": "system",
-    "integrations": "platforms",
-    "kamasutra_relationship_intimacy_sex_chudai_porn_adult_health_wellness": "intimacy",
-    "organizations": "companies",
-    "people_life": "individual",
-    "programming_language": "developer",
-    "software": "software_ai",
-    "tools": "developer",
-    "vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture": "domain",
-    "vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_service_work_business": "companies",
-    "vps": "hosting",
-    "web": "web",
-    "website": "web",
-    "cultural_knowledge": "domain",
-}
-
-
-def _category_for_namespace(directory: Path) -> str:
-    name = directory.name.removesuffix("_engine_ecosystem")
-    if name.startswith("global_"):
-        name = name.removeprefix("global_")
-    if name in CANONICAL_CATEGORIES:
-        return name
-    return _NAMESPACE_CATEGORY.get(name, "platforms")
-
-
-def _discover() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
-    """Discover the 22 canonical categories and every executable provider module."""
-    category_dirs = {
-        category: _PACKAGE_ROOT / f"global_{category}_engine_ecosystem"
-        for category in CANONICAL_CATEGORIES
-    }
-    missing = [name for name, path in category_dirs.items() if not path.is_dir()]
-    if missing:
-        raise FileNotFoundError("Missing canonical ENGINE category packages: " + ", ".join(missing))
-
-    categories = []
-    for name in CANONICAL_CATEGORIES:
-        directory = category_dirs[name]
-        module_count = sum(1 for module in directory.rglob("engine.py") if module.parent != directory)
-        category_id = name.upper().replace("_", "-")
-        categories.append({
-            "ecosystem_id": f"GLOBAL-{category_id}-ENGINE-ECOSYSTEM",
-            "name": f"GLOBAL {name.replace('_', ' ').upper()} ENGINE ECOSYSTEM",
-            "ecosystem_type": "ENGINE_CATEGORY",
-            "parent_id": ROOT_ID,
-            "module_count": module_count,
-            "status": "DISCOVERED" if module_count else "CATALOG_ONLY",
-            "capabilities": ["ENGINE_MODULE_DISCOVERY"],
-        })
-
-    providers = []
-    seen_ids: set[str] = set()
-    for directory in sorted(_PACKAGE_ROOT.iterdir(), key=lambda item: item.name):
-        if not directory.is_dir() or directory.name.startswith("_"):
-            continue
-        if not directory.name.endswith("_engine_ecosystem"):
-            continue
-        category = _category_for_namespace(directory)
-        parent_id = f"GLOBAL-{category.upper().replace('_', '-')}-ENGINE-ECOSYSTEM"
-        for module in sorted(directory.rglob("engine.py"), key=lambda item: item.as_posix()):
-            if module.parent == directory and directory.name == f"global_{category}_engine_ecosystem":
-                continue
-            relative = module.parent.relative_to(_PACKAGE_ROOT).as_posix()
-            module_id = relative.upper().replace("/", "-").replace("_", "-")
-            if module_id in seen_ids:
-                raise ValueError(f"Duplicate ENGINE provider identity: {module_id}")
-            seen_ids.add(module_id)
-            providers.append({
-                "ecosystem_id": module_id,
-                "name": relative.replace("/", " ").replace("_", " ").upper(),
-                "ecosystem_type": "ENGINE_MODULE",
-                "parent_id": parent_id,
-                "module": f"{__package__}." + relative.replace("/", "."),
-                "entrypoint": "engine.py",
-                "status": "DISCOVERED",
-                "capabilities": ["ENGINE_EXECUTION_MODULE"],
-            })
-    return categories, providers
-
-
-def get_catalog() -> list[dict[str, Any]]:
-    """Return independent copies of the ENGINE root and discovered modules."""
-    categories, providers = _discover()
-    return [deepcopy(ROOT), *deepcopy(categories), *deepcopy(providers)]
-
-
-def get_category_catalog() -> list[dict[str, Any]]:
-    """Return the discovered ENGINE category catalog."""
-    categories, _ = _discover()
-    return deepcopy(categories)
-
-
-def get_provider_catalog() -> list[dict[str, Any]]:
-    """Return discovered executable ENGINE modules (not external providers)."""
-    _, providers = _discover()
-    return deepcopy(providers)
-
-
-CATEGORIES, PROVIDER_ECOSYSTEMS = _discover()
 
 
 class GlobalEcosystemManager:
