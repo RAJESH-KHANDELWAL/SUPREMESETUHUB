@@ -1,0 +1,20 @@
+{
+  "source_id": "google_play_services_android_dependencies",
+  "source_url": "https://developers.google.com/android/guides/setup",
+  "source_category": "Google Play services Gradle plugins",
+  "extraction_record": {
+    "canonical_candidate_id": "google-play-services-plugin:strict-version-matcher-plugin",
+    "official_name": "Strict version checking",
+    "entity_type": "gradle_plugin",
+    "source_category": "Google Play services Gradle plugins",
+    "maven_coordinate": "com.google.android.gms:strict-version-matcher-plugin:1.2.4",
+    "artifact_id": "strict-version-matcher-plugin",
+    "listed_version": "1.2.4",
+    "official_detail_url": "https://developers.google.com/android/guides/setup",
+    "source_id": "google_play_services_android_dependencies",
+    "verification_status": "OFFICIAL_DOCUMENTATION_GRADLE_PLUGIN_ENTRY",
+    "lifecycle_status": "NOT_INFERRED",
+    "layer_mapping_status": "NOT_INFERRED"
+  },
+  "evidence_note": "This package is listed in Google's official Android setup dependency table. Listing proves directory presence, not that every API contract, runtime capability, entitlement, or current lifecycle is verified."
+}

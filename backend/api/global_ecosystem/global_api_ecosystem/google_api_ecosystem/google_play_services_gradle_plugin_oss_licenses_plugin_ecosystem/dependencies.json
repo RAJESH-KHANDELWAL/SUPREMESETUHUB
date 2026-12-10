@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:oss-licenses-plugin:0.13.0",
+  "artifact_id": "oss-licenses-plugin",
+  "listed_version": "0.13.0",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}
