@@ -1,4 +1,4 @@
-name: GOOGLE ENGINE ECOSYSTEM TESTS
+name: GOOGLE ENGINE ECOSYSTEM CI
 
 on:
   push:
@@ -11,15 +11,18 @@ permissions:
   contents: read
 
 jobs:
-  google-engine:
-    name: Google Engine package, Python/PHP contracts and mirrored CI
+  test-global-engine:
+    name: Google ENGINE product contracts, Python compilation, and PHP syntax
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: shivammathur/setup-php@v2
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
           coverage: none
@@ -27,22 +30,46 @@ jobs:
       - name: Install backend test dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+          python -m pip install -r backend/requirements.txt
       - name: Run master catalog regression tests
         run: python -m pytest backend/test/test_global_supreme_ecosystem_catalog.py -q
-      - name: Run Engine root CI
+      - name: Run Google ENGINE Python ecosystem tests
+        env:
+          PYTHONPATH: .
+        run: python -m pytest backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.py -q
+      - name: Run every Google ENGINE package test
+        env:
+          PYTHONPATH: .
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+          package_count=$(find "$engine_root" -mindepth 1 -maxdepth 1 -type d -name 'google_*_engine_ecosystem' | wc -l)
+          mapfile -d '' package_tests < <(find "$engine_root" -mindepth 2 -maxdepth 2 -type f -path "$engine_root/google_*_engine_ecosystem/*" \( -name 'test_manager.py' -o -name 'test.py' \) -print0 | sort -z)
+          if [[ "$package_count" -ne 147 ]]; then
+            echo "Expected 147 Google ENGINE package directories; found $package_count."
+            exit 1
+          fi
+          if [[ "${#package_tests[@]}" -ne "$((package_count * 2))" ]]; then
+            echo "Expected 2 test files per package ($((package_count * 2))); found ${#package_tests[@]}."
+            exit 1
+          fi
+          python -m pytest --import-mode=importlib -q "${package_tests[@]}"
+
+      - name: Run Google ENGINE PHP ecosystem tests
+        run: php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
+      - name: Run root Google Engine CI entry point
         env:
           PYTHON: python
-          PYTHONPATH: .
-        run: php continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
-      - name: Run Engine backend mirror CI
+        run: php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Run backend Google Engine CI entry point independently
         env:
           PYTHON: python
-          PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
-      - name: Run Google Engine PHP regression contract
-        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_engine_ecosystem.php
+        run: php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
       - name: Verify mirrored Google Engine CI runners
         run: |
-          cmp continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
-          cmp continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
+          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+          cmp ci_google_engine_ecosystem/README.md backend/ci_google_engine_ecosystem/README.md
+          cmp .github/workflows/test-global-ecosystem.yml .github/workflow/test-global-ecosystem.yml
+          cmp .github/workflows/test-global-ecosystem.yml workflow/test-global-ecosystem.yml
