@@ -42,3 +42,15 @@ Google-owned product directories, Google Cloud commercial catalogues, Cloud docu
 ## Verification boundary
 
 The managers report repository metadata. They do not imply an authenticated Google account, live API access, deployed resources, billing configuration or infrastructure deployment.
+
+## Central CI and test ownership
+
+The provider-level Google ecosystem is validated by the central Google Ecosystem CI workflow rather than a standalone provider workflow.
+
+- Canonical GitHub Actions workflow: `.github/workflows/google-ecosystem.yml`
+- Mirrored workflow definitions: `.github/workflow/test_google_ecosystem.yml`, `workflow/test_google_ecosystem.yml`, and `backend/workflow/test_google_ecosystem.yml`
+- Root CI runner: `continuous_integration/ci_google_ecosystem/`
+- Backend mirror CI runner: `backend/continuous_integration/ci_google_ecosystem/`
+- Provider contract, official inventory and source-sync tests remain beside the provider package and are executed by the central runner.
+
+Both CI runners are kept byte-for-byte mirrored. The workflow runs the root and backend entrypoints and checks the mirror copies.
