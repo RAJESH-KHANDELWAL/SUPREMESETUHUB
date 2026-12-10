@@ -108,6 +108,14 @@ def _discover() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
         category = _category_for_namespace(directory)
         parent_id = _CATEGORY_IDS[category]
         for module in sorted(directory.rglob("engine.py"), key=lambda item: item.as_posix()):
+            # The canonical category's own engine.py is its category runtime,
+            # not a child provider. Registering it as a child would create a
+            # self-parent relationship in the hierarchy.
+            if (
+                module.parent == directory
+                and directory.name == f"global_{category}_engine_ecosystem"
+            ):
+                continue
             relative = module.parent.relative_to(_PACKAGE_ROOT).as_posix()
             module_id = relative.upper().replace("/", "-").replace("_", "-")
             if module_id in seen_ids:
