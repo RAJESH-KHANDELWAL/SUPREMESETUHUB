@@ -32,14 +32,14 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+        run: php continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
       - name: Run backend Google ENGINE CI independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+        run: php backend/continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
       - name: Verify mirrored Google ENGINE CI files
         run: |
-          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
-          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
-          cmp ci_google_engine_ecosystem/README.md backend/ci_google_engine_ecosystem/README.md
+          cmp continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
+          cmp continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+          cmp continuous_integration/ci_google_engine_ecosystem/README.md backend/continuous_integration/ci_google_engine_ecosystem/README.md
