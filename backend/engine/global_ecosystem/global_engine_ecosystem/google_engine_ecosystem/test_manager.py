@@ -83,6 +83,17 @@ def test_every_discovered_product_package_has_required_scaffold_files():
 
 def test_root_structure_audit_checks_both_catalogues_and_identity_parity():
     report = audit_structure()
+    assert report["allow_partial_inventory"] is True, report
+    scope_diagnostics = {
+        key: report[key]
+        for key in (
+            "scope_identity_mismatches", "scope_mapping_status_mismatches",
+            "scope_live_status_mismatches", "scope_schema_issues",
+            "scope_source_mismatches", "index_mapping_status_mismatches",
+            "index_live_status_mismatches", "matrix_evidence_issues",
+        ) if report.get(key)
+    }
+    assert not scope_diagnostics, scope_diagnostics
     assert report["status"] in {"ok", "partial"}, report
     assert report["matrix_count_matches"] is True
     assert report["matrix_inventory_matches"] is True
