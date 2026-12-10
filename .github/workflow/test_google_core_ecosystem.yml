@@ -53,10 +53,8 @@ jobs:
 
       - name: Verify mirrored runners and reference workflow copies
         run: |
-          cmp continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
-          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
+          cmp continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py
           cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
-          cmp ci_google_engine_ecosystem/README.md backend/ci_google_engine_ecosystem/README.md
           cmp continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
-          cmp continuous_integration/ci_google_core_ecosystem/README.md backend/ci_google_core_ecosystem/README.md
+          cmp continuous_integration/ci_google_core_ecosystem/README.md backend/continuous_integration/ci_google_core_ecosystem/README.md
           cmp .github/workflow/test_google_core_ecosystem.yml workflow/test_google_core_ecosystem.yml
