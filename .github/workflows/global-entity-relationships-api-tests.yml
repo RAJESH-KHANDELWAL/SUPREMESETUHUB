@@ -23,6 +23,10 @@ on:
       - ".github/workflows/test-global-engine-ecosystem.yml"
       - ".github/workflows/global-entity-relationships-api-tests.yml"
   workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
   api-contract:
     runs-on: ubuntu-latest
