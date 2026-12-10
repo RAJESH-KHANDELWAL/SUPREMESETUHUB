@@ -36,3 +36,4 @@ def test_google_core_catalog_mirrors_api_and_product_registry():
     result = manager.google_catalog_status()
     assert result["api_family_count"] == 23
     assert result["product_count"] == len(GOOGLE_PRODUCTS)
+    assert result["live_connection_verified"] is False
