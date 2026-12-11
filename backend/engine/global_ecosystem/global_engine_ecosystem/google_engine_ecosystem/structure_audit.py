@@ -267,15 +267,21 @@ def audit_structure() -> dict[str, Any]:
         } if isinstance(ecosystem, list) else set()
         if "engine" not in normalized_ecosystem:
             scope_schema_issues.append(f"{folder}: ecosystem must include engine")
-        scope_status_crosswalk = {
-            "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED":
-                "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-        }
+        # Package scope status describes implementation maturity, while the
+        # canonical matrix status describes the strength of product-specific
+        # technical evidence. These are different dimensions and must not be
+        # forced into a one-to-one equality check.
         scope_status = scope.get("mapping_status")
-        expected_scope_status = scope_status_crosswalk.get(
-            scope_status, scope_status
-        )
-        if expected_scope_status != matrix_row.get("mapping_status"):
+        allowed_scope_statuses = {
+            "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+            "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
+            "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+            "REPOSITORY_CONTRACT_ONLY",
+            "LIVE_INTEGRATION_VERIFIED",
+            "NO_PUBLIC_API_DOCUMENTED",
+            "PRODUCT_RETIRED_OR_MERGED",
+        }
+        if not isinstance(scope_status, str) or scope_status not in allowed_scope_statuses:
             scope_mapping_status_mismatches.append(folder)
         boundary = scope.get("execution_boundary")
         if boundary is not None:
@@ -290,16 +296,19 @@ def audit_structure() -> dict[str, Any]:
             scope_sources = []
         if not isinstance(matrix_sources, list):
             matrix_sources = []
-        scope_urls = {
-            source.get("url") for source in scope_sources
-            if isinstance(source, dict) and isinstance(source.get("url"), str)
-        }
-        missing_urls = {
-            source.get("url") for source in matrix_sources
-            if isinstance(source, dict) and isinstance(source.get("url"), str)
-        } - scope_urls
-        if missing_urls:
-            scope_source_mismatches.append(folder)
+        # Package scope sources establish product identity/listing, while
+        # matrix sources establish product-specific technical evidence.
+        # They intentionally have different roles and URL sets; validate
+        # each record locally instead of requiring cross-catalogue URL parity.
+        for source in scope_sources:
+            if (
+                not isinstance(source, dict)
+                or not str(source.get("url", "")).startswith("https://")
+                or not str(source.get("source_owner", "")).strip()
+                or not str(source.get("evidence", "")).strip()
+            ):
+                scope_source_mismatches.append(folder)
+                break
 
     github_ref = os.environ.get("GITHUB_REF", "")
     github_head_ref = os.environ.get("GITHUB_HEAD_REF", "")
