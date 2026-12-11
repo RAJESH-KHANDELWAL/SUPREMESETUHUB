@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-tasks:18.4.1",
+  "artifact_id": "play-services-tasks",
+  "listed_version": "18.4.1",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}
