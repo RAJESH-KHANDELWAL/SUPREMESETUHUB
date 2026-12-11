@@ -13,6 +13,14 @@ on:
       - ".github/workflows/workflow_google_engine_ecosystem.yml"
       - "workflow/**"
       - "backend/workflow/**"
+      - ".github/workflow/workflow_google_core_ecosystem.yml"
+      - ".github/workflow/workflow_google_api_ecosystem.yml"
+      - ".github/workflows/workflow_google_core_ecosystem.yml"
+      - ".github/workflows/workflow_google_api_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_core_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_api_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_core_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_api_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
@@ -26,6 +34,14 @@ on:
       - "backend/requirements.txt"
       - "workflow/**"
       - "backend/workflow/**"
+      - ".github/workflow/workflow_google_core_ecosystem.yml"
+      - ".github/workflow/workflow_google_api_ecosystem.yml"
+      - ".github/workflows/workflow_google_core_ecosystem.yml"
+      - ".github/workflows/workflow_google_api_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_core_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_api_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_core_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_api_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
@@ -66,6 +82,31 @@ jobs:
           fi
           for file in "${php_files[@]}"; do
             php -l "$file"
+          done
+
+
+      - name: Validate Google CORE and API workflow YAML and mirrors
+        shell: bash
+        run: |
+          set -euo pipefail
+          files=(
+            .github/workflows/workflow_google_core_ecosystem.yml
+            .github/workflows/workflow_google_api_ecosystem.yml
+            .github/workflow/workflow_google_core_ecosystem.yml
+            .github/workflow/workflow_google_api_ecosystem.yml
+            backend/.github/workflows/workflow_google_core_ecosystem.yml
+            backend/.github/workflows/workflow_google_api_ecosystem.yml
+            backend/.github/workflow/workflow_google_core_ecosystem.yml
+            backend/.github/workflow/workflow_google_api_ecosystem.yml
+            workflow/workflow_google_core_ecosystem.yml
+            workflow/workflow_google_api_ecosystem.yml
+            backend/workflow/workflow_google_core_ecosystem.yml
+            backend/workflow/workflow_google_api_ecosystem.yml
+          )
+          ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' "${files[@]}"
+          for copy in .github/workflow backend/.github/workflow backend/.github/workflows workflow backend/workflow; do
+            cmp .github/workflows/workflow_google_core_ecosystem.yml "$copy/workflow_google_core_ecosystem.yml"
+            cmp .github/workflows/workflow_google_api_ecosystem.yml "$copy/workflow_google_api_ecosystem.yml"
           done
 
       - name: Verify Google ENGINE workflow mirrors
