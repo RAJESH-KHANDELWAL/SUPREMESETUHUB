@@ -1,0 +1,65 @@
+name: GOOGLE ENGINE STATIC VALIDATION
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
+      - "ci_google_engine_ecosystem/**"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/requirements.txt"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - ".github/workflows/workflow_google_engine_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
+      - "ci_google_engine_ecosystem/**"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"
+      - ".github/workflows/workflow_google_engine_ecosystem.yml"
+      - "backend/requirements.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  google-engine-static-validation:
+    name: Google ENGINE Python compilation and PHP syntax
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Compile every Google ENGINE Python package
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+          python -m compileall -q "$engine_root"
+      - name: Lint every Google ENGINE PHP file
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+          mapfile -d '' php_files < <(find "$engine_root" -type f -name '*.php' -print0 | sort -z)
+          if [[ "${#php_files[@]}" -eq 0 ]]; then
+            echo "No Google ENGINE PHP files found."
+            exit 1
+          fi
+          for file in "${php_files[@]}"; do
+            php -l "$file"
+          done
