@@ -18,7 +18,7 @@
         "platform",
         "device_hardware"
       ],
-      "Google-wide consumer/business/developer product directory; filter views overlap. Captured 113 link occurrences and 109 unique exact display names on 2026-12-04; snapshot file records these, not a global total."
+      "Google-wide consumer/business/developer product directory; filter views overlap."
     ],
     [
       "google_cloud_commercial_catalog",
@@ -105,7 +105,7 @@
         "sdk",
         "service"
       ],
-      "Maps, Routes, Places, Navigation, geospatial and platform SDKs."
+      "29 official directory entries in dated snapshot; API/SDK/interface records, not standalone product count."
     ],
     [
       "google_maps_faq",
@@ -495,15 +495,53 @@
       "Terms and service relationship; not a product directory."
     ],
     [
-      "google_terms_service_list",
-      "Google services and service-specific terms",
-      "https://policies.google.com/terms/service-specific?hl=en-IN",
-      "official_service_policy_directory",
+      "google_developer_products",
+      "Google for Developers products",
+      "https://developers.google.com/products",
+      "developer_directory",
       [
-        "service",
-        "policy"
+        "platform",
+        "developer_tool",
+        "program",
+        "partner_initiative"
       ],
-      "Only services governed by general Google Terms; not all enterprise/API products."
+      "Build platforms, developer programs, community programs and partner initiatives; classify ownership separately."
+    ],
+    [
+      "google_developer_develop_directory",
+      "Google for Developers Develop directory",
+      "https://developers.google.com/products/develop/",
+      "developer_platform_framework_directory",
+      [
+        "platform",
+        "framework",
+        "service_integration"
+      ],
+      "Curated developer-facing platform/framework directory; overlaps other catalogues."
+    ],
+    [
+      "google_play_services_android_dependencies",
+      "Google Play services Android SDK dependencies and Gradle plugins",
+      "https://developers.google.com/android/guides/setup",
+      "official_android_sdk_dependency_directory",
+      [
+        "android_sdk",
+        "android_library",
+        "android_testing_library",
+        "gradle_plugin"
+      ],
+      "69 Android dependency entries and 2 Gradle plugin entries; source records are not a Google-wide product total."
+    ],
+    [
+      "google_play_services_package_index",
+      "Google Play services Package Index",
+      "https://developers.google.com/android/reference/packages",
+      "official_android_reference_package_index",
+      [
+        "java_package_namespace",
+        "api_namespace"
+      ],
+      "Package namespaces in Android reference; not products, SDK dependency count or independent API total."
     ]
   ],
   "entity_type_counts": "NOT_YET_COMPUTED",
@@ -515,12 +553,91 @@
     "Features, models, API versions, SKUs, plans, help articles and research papers use separate entity types.",
     "No layer folder generation until the canonical entity record has source evidence and a supported layer mapping."
   ],
-  "product_directory_snapshot": {
-    "path": "google_official_data/google_products_directory_snapshot_2026_12_04.json",
-    "link_occurrences": 113,
-    "unique_exact_display_names": 109,
-    "duplicate_occurrences": 4,
-    "capture_date": "2026-12-04",
-    "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH"
-  }
+  "product_directory_snapshots": [
+    {
+      "source_id": "google_cloud_documentation_catalog",
+      "path": "google_official_data/google_cloud_documentation_product_list_2026_12_04.json",
+      "entry_count": 182,
+      "unique_exact_names": 182,
+      "category_count": 14,
+      "source_last_updated": "2026-11-02",
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH"
+    },
+    {
+      "source_id": "google_workspace_developer_products",
+      "path": "google_official_data/google_workspace_developer_products_2026_12_04.json",
+      "entry_count": 70,
+      "unique_exact_names": 70,
+      "category_count": 4,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "entity_type_breakdown": {
+        "application_products": 17,
+        "development_platforms": 2,
+        "extension_frameworks": 2,
+        "api_or_sdk_entries": 49
+      }
+    },
+    {
+      "source_id": "google_developer_products",
+      "path": "google_official_data/google_developer_products_2026_12_04.json",
+      "entry_count": 13,
+      "unique_exact_names": 13,
+      "category_count": 2,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "entity_type_breakdown": {
+        "build_platforms_and_products": 7,
+        "engage_programs_and_communities": 5,
+        "partner_initiatives": 1
+      }
+    },
+    {
+      "source_id": "google_developer_develop_directory",
+      "path": "google_official_data/google_developer_develop_directory_2026_12_04.json",
+      "entry_count": 10,
+      "unique_exact_names": 10,
+      "category_count": 4,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH"
+    },
+    {
+      "source_id": "google_play_services_android_dependencies",
+      "path": "google_official_data/google_play_services_android_dependencies_2026_12_04.json",
+      "entry_count": 71,
+      "unique_exact_names": 71,
+      "category_count": 2,
+      "retrieved_date": "2026-12-04",
+      "source_last_updated": "2026-11-19",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "entity_type_breakdown": {
+        "android_dependency_entries": 69,
+        "gradle_plugin_entries": 2
+      }
+    },
+    {
+      "source_id": "firebase_products",
+      "path": "google_official_data/firebase_products_directory_2026_12_04.json",
+      "entry_count": 21,
+      "unique_exact_names": 21,
+      "category_count": 2,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_MANUAL_NEEDS_AUTOMATED_REFRESH",
+      "entity_type_breakdown": {
+        "build": 12,
+        "run": 9
+      }
+    }
+  ],
+  "reference_snapshots": [
+    {
+      "source_id": "google_play_services_package_index",
+      "path": "google_official_data/google_play_services_package_index_2026_12_04.json",
+      "record_count": 132,
+      "retrieved_date": "2026-12-04",
+      "status": "CAPTURED_VISIBLE_REFERENCE_NAMESPACE_ROWS_CRAWLER_ADDED_REFRESH_PENDING",
+      "count_semantics": "132 package namespace rows transcribed from visible official reference index sections; not an exhaustive product, API, SDK dependency, or Java class total."
+    }
+  ]
 }
