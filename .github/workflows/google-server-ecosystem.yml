@@ -22,6 +22,7 @@ on:
       - "continuous_integration/ci_google_server_ecosystem/**"
       - "backend/continuous_integration/ci_google_server_ecosystem/**"
       - "backend/test/test_google_server_ecosystem.py"
+      - ".github/workflows/google-server-ecosystem.yml"
   workflow_dispatch:
 
 permissions:
