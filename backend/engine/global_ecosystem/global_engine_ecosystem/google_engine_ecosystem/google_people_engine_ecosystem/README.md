@@ -1,7 +1,9 @@
 # Google People API — ENGINE ecosystem
 
-Product/API domain: **Google People API**. This repository folder records the ENGINE view only. Official source: https://developers.google.com/people
+Official technical reference: https://developers.google.com/people/api/rest
 
-**Evidence:** VERIFIED_OFFICIAL_DEVELOPER_DOCUMENTATION. The source identifies the public product/API domain; it does not disclose or prove Google's internal engine architecture. No remote workload is executed by this scaffold.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Files: `catalog_scope.json`, `engine.py`, `manager.py`, `manager.php`, `test_manager.py`.
+Documents profile, people connections, contacts, contact groups and directory people resources. Data access is constrained by user consent, OAuth scopes and Workspace directory permissions.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.

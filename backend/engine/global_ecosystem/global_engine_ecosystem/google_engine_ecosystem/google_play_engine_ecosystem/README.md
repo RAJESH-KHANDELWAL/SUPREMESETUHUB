@@ -1,5 +1,9 @@
-# Google Play — ENGINE ecosystem
+# Google Play Developer API — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/android-publisher/api-ref/rest
 
-This is the repository's engine view of **Google Play**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents Android Publisher v3 app edits, APK/AAB uploads, tracks, listings, purchases/subscriptions, orders and developer account users. Requires explicit Play Console account permissions and configured API access.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.

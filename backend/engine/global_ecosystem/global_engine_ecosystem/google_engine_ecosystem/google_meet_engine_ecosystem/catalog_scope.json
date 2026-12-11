@@ -8,16 +8,28 @@
   "ecosystem": [
     "engine"
   ],
-  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Meet API REST reference",
+      "url": "https://developers.google.com/workspace/meet/api/reference/rest/v2",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Documents Meet API v2 resources and methods for spaces, members, conference records, participants, sessions, recordings, transcripts and smart notes."
+    },
+    {
+      "name": "Google Meet conferenceRecords REST resource",
+      "url": "https://developers.google.com/workspace/meet/api/reference/rest/v2/conferenceRecords",
+      "source_owner": "Google",
+      "evidence": "Documents conference record retrieval and listing, participant/session resources, recordings, smart notes, transcripts and transcript entries."
+    },
+    {
+      "name": "Google Meet spaces REST resource",
+      "url": "https://developers.google.com/workspace/meet/api/reference/rest/v2/spaces",
+      "source_owner": "Google",
+      "evidence": "Documents creating, retrieving, updating meeting spaces and ending active conferences."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No ENGINE component count asserted; source documents API resources, not this repository's implementation inventory."
 }

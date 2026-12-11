@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Travel",
+    "slug": "google_travel",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Travel Partner API v3 REST reference (Hotel Center only)",
+      "url": "https://developers.google.com/hotels/hotel-prices/api-reference/rest",
+      "source_owner": "Google",
+      "evidence": "The Travel Partner API v3 provides REST resources for Hotel Center account links, brands, hotel views, listings and reports. Access is restricted to trusted hotel partners; this is not a consumer Google Travel booking/search API."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Workspace super-admin access, service-account setup, partner eligibility, OAuth and domain-wide delegation remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

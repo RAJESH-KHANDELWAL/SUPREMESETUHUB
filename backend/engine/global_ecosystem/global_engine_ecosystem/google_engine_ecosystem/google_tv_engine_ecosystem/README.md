@@ -1,5 +1,9 @@
-# Google TV — ENGINE ecosystem
+# Android TV Input Framework — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://source.android.com/docs/devices/tv
 
-This is the repository's engine view of **Google TV**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents the Android TV Input Framework API for device manufacturers and custom TV input modules. It is an Android platform framework, not a general API for controlling the Google TV consumer service.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.

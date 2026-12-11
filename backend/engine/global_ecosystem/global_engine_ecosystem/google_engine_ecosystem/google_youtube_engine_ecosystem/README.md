@@ -1,9 +1,9 @@
-# Google YouTube — ENGINE ecosystem
+# YouTube Data API v3 — ENGINE ecosystem
 
-Product: **YouTube**
+Official technical reference: https://developers.google.com/youtube/data/reference/rest
 
-This is an independent engine view for the Google product. The product listing is grounded in Google's official directory: https://about.google/products/
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-**Evidence status:** listed by Google; detailed engine mapping is not yet verified against product-specific technical documentation. Do not treat this folder name as Google's own taxonomy.
+Documents activities, channels, videos, playlists, comments, search, subscriptions, live broadcasts, live streams and related resources.
 
-Files: `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py`.
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.

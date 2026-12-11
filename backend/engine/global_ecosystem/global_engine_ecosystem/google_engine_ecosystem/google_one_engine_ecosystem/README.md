@@ -1,5 +1,9 @@
 # Google One — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+**Mapping status:** `NO_PUBLIC_API_DOCUMENTED`
 
-This is the repository's engine view of **Google One**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+Official product reference: https://one.google.com/about
+
+Official product documentation describes consumer storage, backup and membership features; no public developer API for managing Google One subscriptions or member benefits was found in Google's developer documentation.
+
+This is an evidence-based audit classification, not a claim that no private/internal API exists. No public product-specific developer API was identified in the official documentation reviewed; no adapter or live connection should be invented.

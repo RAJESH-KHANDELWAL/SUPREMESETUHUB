@@ -9,15 +9,26 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Maps Platform Navigation Connect API (Waze integration successor)",
+      "url": "https://developers.google.com/maps/documentation/navigation/connect",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Navigation Connect is the current preview API for creating trips, launching Google Maps or Waze navigation and receiving real-time trip data. The Waze Transport SDK ended support on November 1, 2026; Navigation Connect requires app verification and driver consent."
+    },
+    {
+      "name": "Set up the Navigation Connect API",
+      "url": "https://developers.google.com/maps/documentation/navigation/connect/setup-api",
+      "source_owner": "Google",
+      "evidence": "Documents Navigation Connect API enablement and mandatory app verification steps before an application can connect to Google Maps or Waze and receive trip data. This is the supported successor path; the Waze Transport SDK ended support on November 1, 2026."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official SDK/API evidence is mapped only. API keys/OAuth, billing, app verification, driver consent and product-specific permissions remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }

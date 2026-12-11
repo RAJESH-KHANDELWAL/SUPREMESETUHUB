@@ -1,9 +1,9 @@
-# Google Search — ENGINE ecosystem
+# Google Programmable Search Engine — ENGINE ecosystem
 
-Product: **Search**
+Official technical reference: https://developers.google.com/custom-search/v1/overview
 
-This is an independent engine view for the Google product. The product listing is grounded in Google's official directory: https://about.google/products/
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-**Evidence status:** listed by Google; detailed engine mapping is not yet verified against product-specific technical documentation. Do not treat this folder name as Google's own taxonomy.
+Documents a REST API for querying a configured Programmable Search Engine. The API is closed to new customers; existing customers must transition by January 1, 2027. This is not unrestricted Google Search access.
 
-Files: `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py`.
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.
