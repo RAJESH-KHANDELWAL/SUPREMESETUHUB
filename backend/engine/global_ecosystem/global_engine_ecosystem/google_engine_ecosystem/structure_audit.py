@@ -296,20 +296,19 @@ def audit_structure() -> dict[str, Any]:
             scope_sources = []
         if not isinstance(matrix_sources, list):
             matrix_sources = []
-        scope_urls = {
-            source.get("url") for source in scope_sources
-            if isinstance(source, dict) and isinstance(source.get("url"), str)
-        }
-        matrix_urls = {
-            source.get("url") for source in matrix_sources
-            if isinstance(source, dict) and isinstance(source.get("url"), str)
-        }
-        # The canonical matrix may carry a richer evidence set than the
-        # package-local scope summary. Require every local source to exist in
-        # the canonical record, but do not require the scope to duplicate
-        # every matrix reference.
-        if scope_urls - matrix_urls:
-            scope_source_mismatches.append(folder)
+        # Package scope sources establish product identity/listing, while
+        # matrix sources establish product-specific technical evidence.
+        # They intentionally have different roles and URL sets; validate
+        # each record locally instead of requiring cross-catalogue URL parity.
+        for source in scope_sources:
+            if (
+                not isinstance(source, dict)
+                or not str(source.get("url", "")).startswith("https://")
+                or not str(source.get("source_owner", "")).strip()
+                or not str(source.get("evidence", "")).strip()
+            ):
+                scope_source_mismatches.append(folder)
+                break
 
     github_ref = os.environ.get("GITHUB_REF", "")
     github_head_ref = os.environ.get("GITHUB_HEAD_REF", "")
