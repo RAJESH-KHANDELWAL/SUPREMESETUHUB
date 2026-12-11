@@ -1,67 +1,43 @@
-name: GOOGLE STORAGE ECOSYSTEM CI
+name: GOOGLE STORAGE ECOSYSTEM TESTS
 
 on:
   push:
     branches: [main]
     paths:
-      - 'backend/storage/global_ecosystem/global_storage_ecosystem/**'
-      - 'ci_google_storage_ecosystem/**'
-      - 'backend/ci_google_storage_ecosystem/**'
-      - 'backend/requirements.txt'
-      - 'backend/storage/global_ecosystem/global_storage_ecosystem/test_registry.py'
-      - 'backend/storage/global_ecosystem/global_storage_ecosystem/test_ecosystem.py'
-      - '.github/workflows/workflow_google_storage_ecosystem.yml'
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - "backend/requirements.txt"
+      - ".github/workflows/workflow_google_storage_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
-      - 'backend/storage/global_ecosystem/global_storage_ecosystem/**'
-      - 'ci_google_storage_ecosystem/**'
-      - 'backend/ci_google_storage_ecosystem/**'
-      - 'backend/storage/global_ecosystem/global_storage_ecosystem/test_registry.py'
-      - 'backend/storage/global_ecosystem/global_storage_ecosystem/test_ecosystem.py'
-      - '.github/workflows/workflow_google_storage_ecosystem.yml'
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - "backend/requirements.txt"
+      - ".github/workflows/workflow_google_storage_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  google-storage-ci:
-    name: Google STORAGE complete CI
+  google-storage-regression-tests:
+    name: Google STORAGE registry and ecosystem regression tests
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Set up PHP
-        uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.3"
-          coverage: none
-          tools: none
-
-      - name: Install offline test dependency
-        run: python -m pip install "pytest>=8.0,<9.0"
-
-      - name: Run root Google STORAGE CI entry point
-        env:
-          PYTHON: python
-          PYTHONPATH: .
-        run: php ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-
-      - name: Run backend Google STORAGE CI entry point independently
-        env:
-          PYTHON: python
-          PYTHONPATH: .
-        run: php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-
-      - name: Verify mirrored CI runners and README
+      - name: Install backend test dependencies
         run: |
-          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
-          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-          cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run Google STORAGE registry and ecosystem tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest -q \
+            backend/storage/global_ecosystem/global_storage_ecosystem/test_registry.py \
+            backend/storage/global_ecosystem/global_storage_ecosystem/test_ecosystem.py \
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/test.py
