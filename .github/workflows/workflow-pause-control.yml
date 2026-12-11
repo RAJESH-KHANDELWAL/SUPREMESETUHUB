@@ -31,7 +31,6 @@ jobs:
             const owner = context.repo.owner;
             const repo = context.repo.repo;
             const mode = context.payload.inputs.mode;
-            const enginePath = ".github/workflows/test-global-engine-ecosystem.yml";
             const controllerPath = ".github/workflows/workflow-pause-control.yml";
 
             const workflows = await github.paginate(
@@ -39,27 +38,53 @@ jobs:
               { owner, repo, per_page: 100 }
             );
 
-            const engine = workflows.find(w => w.path === enginePath);
+            const isEngine = w =>
+              /google[-_]engine/i.test(w.path || "") ||
+              /google engine/i.test(w.name || "");
+            const engineWorkflows = workflows.filter(isEngine);
             const controller = workflows.find(w => w.path === controllerPath);
-            if (!engine) {
-              core.setFailed(`Google Engine workflow not found at ${enginePath}; no changes made.`);
+
+            if (engineWorkflows.length === 0) {
+              core.setFailed("No Google Engine workflow was found; no changes made.");
               return;
             }
             if (!controller) {
-              core.setFailed(`Controller workflow not found at ${controllerPath}; no changes made.`);
+              core.setFailed("Controller workflow was not found; no changes made.");
               return;
             }
 
-            const protectedIds = new Set([engine.id, controller.id]);
+            const protectedIds = new Set([
+              ...engineWorkflows.map(w => w.id),
+              controller.id
+            ]);
             const targets = workflows.filter(w => !protectedIds.has(w.id));
             let changed = 0;
+            let failures = 0;
+
+            // Ensure every Google Engine workflow remains enabled.
+            for (const w of engineWorkflows) {
+              if (w.state !== "active") {
+                try {
+                  await github.rest.actions.enableWorkflow({ owner, repo, workflow_id: w.id });
+                  core.info(`Re-enabled protected Engine workflow: ${w.name} (${w.path})`);
+                } catch (error) {
+                  failures++;
+                  core.warning(`Could not enable protected Engine workflow ${w.name}: ${error.message}`);
+                }
+              }
+            }
 
             if (mode === "pause") {
               for (const w of targets) {
                 if (w.state === "active") {
-                  await github.rest.actions.disableWorkflow({ owner, repo, workflow_id: w.id });
-                  changed++;
-                  core.info(`Disabled: ${w.name} (${w.path})`);
+                  try {
+                    await github.rest.actions.disableWorkflow({ owner, repo, workflow_id: w.id });
+                    changed++;
+                    core.info(`Disabled: ${w.name} (${w.path})`);
+                  } catch (error) {
+                    failures++;
+                    core.warning(`Could not disable ${w.name} (${w.path}): ${error.message}`);
+                  }
                 }
               }
 
@@ -71,31 +96,36 @@ jobs:
                 for (const run of runs) {
                   if (protectedIds.has(run.workflow_id)) continue;
                   try {
-                    await github.rest.actions.cancelWorkflowRun({
-                      owner,
-                      repo,
-                      run_id: run.id
-                    });
+                    await github.rest.actions.cancelWorkflowRun({ owner, repo, run_id: run.id });
                     core.info(`Cancellation requested: run ${run.id} — ${run.name}`);
                   } catch (error) {
+                    failures++;
                     core.warning(`Could not cancel run ${run.id}: ${error.message}`);
                   }
                 }
               }
-              core.summary.addHeading("Workflow pause applied")
-                .addRaw(`Disabled ${changed} other workflows. Queued/in-progress non-Engine run cancellation was requested. Google Engine and this controller were kept enabled.`)
+
+              core.summary.addHeading("Workflow pause attempted")
+                .addRaw(`Disabled ${changed} other workflows. Cancellation was attempted for queued/in-progress non-Engine runs. Protected Google Engine workflows: ${engineWorkflows.length}. Errors: ${failures}. Review warnings for any exceptions.`)
                 .write();
             } else if (mode === "resume") {
               for (const w of targets) {
                 if (w.state !== "active") {
-                  await github.rest.actions.enableWorkflow({ owner, repo, workflow_id: w.id });
-                  changed++;
-                  core.info(`Enabled: ${w.name} (${w.path})`);
+                  try {
+                    await github.rest.actions.enableWorkflow({ owner, repo, workflow_id: w.id });
+                    changed++;
+                    core.info(`Enabled: ${w.name} (${w.path})`);
+                  } catch (error) {
+                    failures++;
+                    core.warning(`Could not enable ${w.name} (${w.path}): ${error.message}`);
+                  }
                 }
               }
-              core.summary.addHeading("Workflows resumed")
-                .addRaw(`Re-enabled ${changed} workflows. Google Engine and this controller were kept enabled.`)
+              core.summary.addHeading("Workflow resume attempted")
+                .addRaw(`Re-enabled ${changed} workflows. Protected Google Engine workflows: ${engineWorkflows.length}. Errors: ${failures}. Review warnings for any exceptions.`)
                 .write();
             } else {
               core.setFailed(`Unsupported mode: ${mode}`);
             }
+
+            if (failures > 0) core.warning(`Completed with ${failures} warning(s); not every operation succeeded.`);
