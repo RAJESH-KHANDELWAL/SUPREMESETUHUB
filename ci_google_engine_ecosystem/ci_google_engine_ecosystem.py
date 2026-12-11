@@ -17,6 +17,10 @@ ROOT_TESTS = (
     ENGINE_ROOT / "test_runtime.py",
     ENGINE_ROOT / "test_orchestrator.py",
     ENGINE_ROOT / "test.py",
+    ENGINE_ROOT / "test_google_engine_ecosystem.py",
+    ENGINE_ROOT / "test_operation_dispatcher.py",
+    ENGINE_ROOT / "test_product_engine_registry.py",
+    ENGINE_ROOT / "test_documented_product_runtime_adapters.py",
     ENGINE_ROOT / "official_catalog" / "test.py",
     ENGINE_ROOT / "google_official_data" / "test_manager.py",
 )
