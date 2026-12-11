@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import json
-import os
 from pathlib import Path
 from typing import Any
 
@@ -267,21 +266,15 @@ def audit_structure() -> dict[str, Any]:
         } if isinstance(ecosystem, list) else set()
         if "engine" not in normalized_ecosystem:
             scope_schema_issues.append(f"{folder}: ecosystem must include engine")
-        # Package scope status describes implementation maturity, while the
-        # canonical matrix status describes the strength of product-specific
-        # technical evidence. These are different dimensions and must not be
-        # forced into a one-to-one equality check.
-        scope_status = scope.get("mapping_status")
-        allowed_scope_statuses = {
-            "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-            "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
-            "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
-            "REPOSITORY_CONTRACT_ONLY",
-            "LIVE_INTEGRATION_VERIFIED",
-            "NO_PUBLIC_API_DOCUMENTED",
-            "PRODUCT_RETIRED_OR_MERGED",
+        scope_status_crosswalk = {
+            "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED":
+                "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
         }
-        if not isinstance(scope_status, str) or scope_status not in allowed_scope_statuses:
+        scope_status = scope.get("mapping_status")
+        expected_scope_status = scope_status_crosswalk.get(
+            scope_status, scope_status
+        )
+        if expected_scope_status != matrix_row.get("mapping_status"):
             scope_mapping_status_mismatches.append(folder)
         boundary = scope.get("execution_boundary")
         if boundary is not None:
@@ -296,38 +289,22 @@ def audit_structure() -> dict[str, Any]:
             scope_sources = []
         if not isinstance(matrix_sources, list):
             matrix_sources = []
-        # Package scope sources establish product identity/listing, while
-        # matrix sources establish product-specific technical evidence.
-        # They intentionally have different roles and URL sets; validate
-        # each record locally instead of requiring cross-catalogue URL parity.
-        for source in scope_sources:
-            if (
-                not isinstance(source, dict)
-                or not str(source.get("url", "")).startswith("https://")
-                or not str(source.get("source_owner", "")).strip()
-                or not (
-                    str(source.get("evidence", "")).strip()
-                    or str(source.get("evidence_status", "")).strip()
-                )
-            ):
-                scope_source_mismatches.append(folder)
-                break
+        scope_urls = {
+            source.get("url") for source in scope_sources
+            if isinstance(source, dict) and isinstance(source.get("url"), str)
+        }
+        missing_urls = {
+            source.get("url") for source in matrix_sources
+            if isinstance(source, dict) and isinstance(source.get("url"), str)
+        } - scope_urls
+        if missing_urls:
+            scope_source_mismatches.append(folder)
 
-    github_ref = os.environ.get("GITHUB_REF", "")
-    github_head_ref = os.environ.get("GITHUB_HEAD_REF", "")
-    allow_partial_inventory = (
-        os.environ.get("GITHUB_EVENT_NAME") == "pull_request"
-        or github_ref.startswith("refs/heads/split/google-engine-")
-        or github_head_ref.startswith("split/google-engine-")
-    )
-    matrix_count_matches = (
-        matrix_count == len(folders)
-        or allow_partial_inventory and matrix_count is not None and len(folders) <= matrix_count
-    )
+    matrix_count_matches = matrix_count == len(folders)
     matrix_inventory_matches = (
         matrix_count_matches
         and not matrix_missing_folders
-        and (allow_partial_inventory or not matrix_untracked_folders)
+        and not matrix_untracked_folders
         and not matrix_duplicate_packages
         and declared_count_matches
         and matrix_error is None
@@ -335,12 +312,9 @@ def audit_structure() -> dict[str, Any]:
     )
     index_inventory_matches = (
         index is not None
-        and (
-            index_count == len(folders)
-            or allow_partial_inventory and index_count is not None and len(folders) <= index_count
-        )
+        and index_count == len(folders)
         and not index_missing_folders
-        and (allow_partial_inventory or not index_untracked_folders)
+        and not index_untracked_folders
         and not index_duplicate_folders
         and not index_identity_mismatches
         and not index_mapping_status_mismatches
@@ -357,14 +331,16 @@ def audit_structure() -> dict[str, Any]:
         and index_error is None
     )
     status = (
-        "incomplete"
-        if not folders or missing or missing_root or not matrix_inventory_matches or not index_inventory_matches
-        else "partial" if allow_partial_inventory and (matrix_count != len(folders) or index_count != len(folders))
-        else "ok"
+        "ok"
+        if folders
+        and not missing
+        and not missing_root
+        and matrix_inventory_matches
+        and index_inventory_matches
+        else "incomplete"
     )
     return {
         "layer": "ENGINE",
-        "allow_partial_inventory": allow_partial_inventory,
         "folder_count": len(folders),
         "matrix_package_count": matrix_count,
         "matrix_count_matches": matrix_count_matches,

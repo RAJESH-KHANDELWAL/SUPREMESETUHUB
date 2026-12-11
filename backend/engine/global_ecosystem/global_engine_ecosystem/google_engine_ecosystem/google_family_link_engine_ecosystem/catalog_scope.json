@@ -9,15 +9,31 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Family Link official product documentation",
+      "url": "https://families.google/familylink/",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Describes consumer parental supervision features. No public Family Link API for reading or changing family supervision controls was identified.",
+      "evidence_type": "PRODUCT_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
+    },
+    {
+      "name": "Android Management API introduction (separate enterprise API)",
+      "url": "https://developers.google.com/android/management/introduction",
+      "source_owner": "Google",
+      "evidence": "Documents an enterprise mobility-management API for EMM providers managing organization device fleets. This is not a Family Link API and must not be used to claim consumer parental-control access.",
+      "evidence_type": "RELATED_API_SCOPE",
+      "evidence_role": "RELATED_API_NOT_EQUIVALENT"
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "mapping_status_reason": "No public Family Link API for consumer parental-control settings was identified. Android Management API is a separate enterprise EMM API and is not a substitute.",
+  "execution_boundary": {
+    "adapter_status": "NOT_APPLICABLE",
+    "live_connection_verified": false,
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Partner or consumer web interfaces are not treated as supported REST APIs."
+  }
 }

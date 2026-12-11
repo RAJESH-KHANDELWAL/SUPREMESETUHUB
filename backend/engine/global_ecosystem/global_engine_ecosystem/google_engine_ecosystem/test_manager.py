@@ -32,6 +32,7 @@ def test_mapping_matrix_snapshot_date_is_valid_and_matches_declared_inventory():
     )
     date.fromisoformat(matrix["snapshot_date"])
     assert matrix["repository_package_count"] == len(matrix["packages"])
+    assert len(matrix["packages"]) == len(CHILD_ECOSYSTEMS)
 
 def test_engine_manager_discovers_all_google_product_packages():
     status = GoogleEngineEcosystemManager().status()
@@ -81,32 +82,18 @@ def test_every_discovered_product_package_has_required_scaffold_files():
             assert (folder / filename).is_file(), f"{folder.name} missing {filename}"
 
 
-def test_root_structure_audit_checks_both_catalogues_and_identity_parity(monkeypatch):
-    # A push to main must enforce the complete inventory; partial inventory is
-    # permitted only for pull requests / split branches.
-    monkeypatch.setenv("GITHUB_EVENT_NAME", "push")
-    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
-    monkeypatch.setenv("GITHUB_HEAD_REF", "")
+def test_root_structure_audit_checks_both_catalogues_and_identity_parity():
     report = audit_structure()
-    assert report["allow_partial_inventory"] is False, report
-    scope_diagnostics = {
-        key: report[key]
-        for key in (
-            "scope_identity_mismatches", "scope_mapping_status_mismatches",
-            "scope_live_status_mismatches", "scope_schema_issues",
-            "scope_source_mismatches", "index_mapping_status_mismatches",
-            "index_live_status_mismatches", "matrix_evidence_issues",
-        ) if report.get(key)
-    }
-    assert not scope_diagnostics, scope_diagnostics
-    assert report["status"] in {"ok", "partial"}, report
+    assert report["status"] == "ok", report
     assert report["matrix_count_matches"] is True
     assert report["matrix_inventory_matches"] is True
     assert report["matrix_declared_count_matches"] is True
     assert report["matrix_missing_folders"] == []
+    assert report["matrix_untracked_folders"] == []
     assert report["matrix_duplicate_packages"] == []
     assert report["index_inventory_matches"] is True
     assert report["index_missing_folders"] == []
+    assert report["index_untracked_folders"] == []
     assert report["index_duplicate_folders"] == []
     assert report["index_identity_mismatches"] == []
     assert report["index_mapping_status_mismatches"] == []
@@ -121,15 +108,6 @@ def test_root_structure_audit_checks_both_catalogues_and_identity_parity(monkeyp
         else "PENDING"
     )
     assert report["folder_count"] == len(CHILD_ECOSYSTEMS)
-
-
-
-def test_root_structure_audit_allows_partial_inventory_for_engine_split_pull_request(monkeypatch):
-    monkeypatch.setenv("GITHUB_EVENT_NAME", "pull_request")
-    monkeypatch.setenv("GITHUB_REF", "refs/pull/123/merge")
-    monkeypatch.setenv("GITHUB_HEAD_REF", "split/google-engine-products-h-m-2026-12-10")
-    report = audit_structure()
-    assert report["allow_partial_inventory"] is True, report
 
 
 def test_python_and_php_provider_entry_points_exist():

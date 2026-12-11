@@ -9,15 +9,20 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Flights Search partner integration documentation",
+      "url": "https://developers.google.com/travel/flights",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Google Flights Search offers partner onboarding for airlines and online travel agencies, with detailed specifications shared only with selected partners under NDA. This is not a public consumer flight-search API and does not permit unrestricted flight-price queries."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Developer Knowledge API key/OAuth/ADC, or Google Flights partner onboarding and NDA eligibility, remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }

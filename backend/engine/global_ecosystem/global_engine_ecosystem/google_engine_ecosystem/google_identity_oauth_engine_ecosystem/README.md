@@ -1,7 +1,9 @@
-# Google Identity and OAuth — ENGINE ecosystem
+# Google Identity / OpenID Connect — ENGINE ecosystem
 
-Product/API domain: **Google Identity and OAuth**. This repository folder records the ENGINE view only. Official source: https://developers.google.com/identity
+Official technical reference: https://developers.google.com/identity/openid-connect/reference
 
-**Evidence:** VERIFIED_OFFICIAL_DEVELOPER_DOCUMENTATION. The source identifies the public product/API domain; it does not disclose or prove Google's internal engine architecture. No remote workload is executed by this scaffold.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Files: `catalog_scope.json`, `engine.py`, `manager.py`, `manager.php`, `test_manager.py`.
+Documents Google OpenID Connect authorization, token validation/discovery and the UserInfo endpoint. Scope is limited to identity protocol endpoints; it does not imply access to Google Authenticator or arbitrary account administration.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. OAuth client configuration and secure token validation remain implementation prerequisites. No product-specific ENGINE adapter, credentials, or live connection is verified.
