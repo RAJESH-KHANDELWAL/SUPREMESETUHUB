@@ -51,6 +51,10 @@ jobs:
           python -m pip install -r backend/requirements.txt
       - name: Run master catalog regression tests
         run: python -m pytest backend/test/test_global_supreme_ecosystem_catalog.py -q
+      - name: Run Google ENGINE global regression tests
+        env:
+          PYTHONPATH: .
+        run: python -m pytest backend/test/test_global_engine_ecosystem.py -q
       - name: Run Google ENGINE Python ecosystem tests
         env:
           PYTHONPATH: .
