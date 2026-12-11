@@ -11,6 +11,8 @@ on:
       - "backend/test/test_global_engine_ecosystem.py"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
       - ".github/workflows/workflow_google_engine_ecosystem.yml"
+      - "workflow/**"
+      - "backend/workflow/**"
   pull_request:
     branches: [main]
     paths:
@@ -22,6 +24,8 @@ on:
       - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"
       - ".github/workflows/workflow_google_engine_ecosystem.yml"
       - "backend/requirements.txt"
+      - "workflow/**"
+      - "backend/workflow/**"
   workflow_dispatch:
 
 permissions:
@@ -63,3 +67,8 @@ jobs:
           for file in "${php_files[@]}"; do
             php -l "$file"
           done
+
+      - name: Verify Google ENGINE workflow mirrors
+        run: |
+          cmp workflow/test_google_engine_ecosystem.yml backend/workflow/test_google_engine_ecosystem.yml
+          cmp workflow/google_engine_ecosystem.yml backend/workflow/google_engine_ecosystem.yml
