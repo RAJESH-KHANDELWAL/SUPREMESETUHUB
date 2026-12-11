@@ -1,5 +1,9 @@
 # Google Classroom — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/workspace/classroom/reference/rest
 
-This is the repository's engine view of **Google Classroom**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents courses, rosters, invitations, announcements, coursework, materials, student submissions, topics, registrations and user profiles. Preview/deprecated methods remain subject to the reference's availability notes.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Evidence supports only the documented API surface. No product-specific ENGINE adapter, OAuth authorization, live API connection, or production execution is verified.

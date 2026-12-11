@@ -9,15 +9,50 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Ad Manager API REST reference",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "The current REST API (Beta) documents networks, reports and report results, sites, roles, rich-media companies and forecast operations. Scope is limited to resources exposed by this REST reference; it does not imply parity with every legacy SOAP API feature."
+    },
+    {
+      "name": "Ad Manager networks resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks",
+      "source_owner": "Google",
+      "evidence": "Documents network get/list/patch and related network metadata."
+    },
+    {
+      "name": "Ad Manager sites resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.sites",
+      "source_owner": "Google",
+      "evidence": "Documents site creation, retrieval, listing, batch update and deactivation."
+    },
+    {
+      "name": "Ad Manager reports resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.reports",
+      "source_owner": "Google",
+      "evidence": "Documents report create/get/list/patch and asynchronous execution."
+    },
+    {
+      "name": "Ad Manager report results resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.reports.results",
+      "source_owner": "Google",
+      "evidence": "Documents fetching rows from completed reports."
+    },
+    {
+      "name": "Ad Manager roles resource",
+      "url": "https://developers.google.com/ad-manager/api/reference/rest/v1/networks.roles",
+      "source_owner": "Google",
+      "evidence": "Documents reading network roles."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped for this product. No product-specific ENGINE adapter, OAuth authorization, or live connection is claimed."
+  }
 }

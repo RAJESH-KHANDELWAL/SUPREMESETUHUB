@@ -9,15 +9,56 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Classroom API REST reference",
+      "url": "https://developers.google.com/workspace/classroom/reference/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Documents courses, rosters, invitations, announcements, coursework, materials, student submissions, topics, registrations and user profiles. Preview/deprecated methods remain subject to the reference's availability notes."
+    },
+    {
+      "name": "Classroom courses resource",
+      "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses",
+      "source_owner": "Google",
+      "evidence": "Documents course creation, retrieval, listing, updating and deletion."
+    },
+    {
+      "name": "Classroom students resource",
+      "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.students",
+      "source_owner": "Google",
+      "evidence": "Documents adding/removing students and listing course roster."
+    },
+    {
+      "name": "Classroom teachers resource",
+      "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.teachers",
+      "source_owner": "Google",
+      "evidence": "Documents adding/removing teachers and listing course teachers."
+    },
+    {
+      "name": "Classroom coursework resource",
+      "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.courseWork",
+      "source_owner": "Google",
+      "evidence": "Documents creating, reading, updating and deleting coursework."
+    },
+    {
+      "name": "Classroom student submissions resource",
+      "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/courses.courseWork.studentSubmissions",
+      "source_owner": "Google",
+      "evidence": "Documents reading, updating, returning, reclaiming and turning in student submissions."
+    },
+    {
+      "name": "Classroom registrations resource",
+      "url": "https://developers.google.com/workspace/classroom/reference/rest/v1/registrations",
+      "source_owner": "Google",
+      "evidence": "Documents creating/deleting push notification registrations."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped for this product. No product-specific ENGINE adapter, OAuth authorization, or live connection is claimed."
+  }
 }

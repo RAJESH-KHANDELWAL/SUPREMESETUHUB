@@ -9,15 +9,26 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Chrome Management API REST reference",
+      "url": "https://developers.google.com/chrome/management/reference/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Documents administrator-facing ChromeOS and Chrome Browser app, profile, telemetry, certificate provisioning, enrollment, connector and reporting resources. API version and admin privileges apply."
+    },
+    {
+      "name": "Chrome Management API overview",
+      "url": "https://developers.google.com/chrome/management",
+      "source_owner": "Google",
+      "evidence": "Defines the Chrome Management API suite for administrator programmatic management and insights, including Reports, App Details, Telemetry, Profiles, Certificate Provisioning, Security Insights, Connectors and Chrome Policy APIs; complements the REST resource reference."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. Developer dashboard onboarding, Chrome Enterprise admin privileges, OAuth scopes and supported API versions remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }

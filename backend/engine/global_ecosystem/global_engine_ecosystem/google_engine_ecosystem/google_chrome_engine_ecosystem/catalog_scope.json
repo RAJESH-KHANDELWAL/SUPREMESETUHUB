@@ -9,15 +9,26 @@
     "engine"
   ],
   "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Chrome Web Store API v2 REST reference",
+      "url": "https://developer.chrome.com/docs/webstore/api/reference/rest",
       "source_owner": "Google",
-      "evidence": "Product appears in Google's official products directory; this listing alone does not prove the internal technical architecture of this domain."
+      "evidence": "Documents Chrome Web Store v2 media and publisher item resources for extension metadata and release management. The API cannot create a first item; initial upload occurs in the Developer Dashboard. Chrome Management API is a separate administrator API for managed browsers."
+    },
+    {
+      "name": "Chrome Management API REST reference",
+      "url": "https://developers.google.com/chrome/management/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Separate enterprise administrator API for managed Chrome Browser and ChromeOS devices, profiles, telemetry, certificates and reports."
     }
   ],
   "inventory_count": null,
-  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation."
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. Developer dashboard onboarding, Chrome Enterprise admin privileges, OAuth scopes and supported API versions remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }

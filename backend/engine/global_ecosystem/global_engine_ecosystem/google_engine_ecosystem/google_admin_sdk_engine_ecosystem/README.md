@@ -1,7 +1,9 @@
-# Google Admin SDK — ENGINE ecosystem
+# Google Workspace Admin SDK Directory API — ENGINE ecosystem
 
-Product/API domain: **Google Admin SDK**. This repository folder records the ENGINE view only. Official source: https://developers.google.com/admin-sdk
+Official technical reference: https://developers.google.com/workspace/admin/directory/reference/rest
 
-**Evidence:** VERIFIED_OFFICIAL_DEVELOPER_DOCUMENTATION. The source identifies the public product/API domain; it does not disclose or prove Google's internal engine architecture. No remote workload is executed by this scaffold.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Files: `catalog_scope.json`, `engine.py`, `manager.py`, `manager.php`, `test_manager.py`.
+Documents users, groups, members, organizational units, devices, schemas, roles, resources and related directory operations.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.

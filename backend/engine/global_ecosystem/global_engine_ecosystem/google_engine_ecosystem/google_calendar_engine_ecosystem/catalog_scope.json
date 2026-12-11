@@ -9,15 +9,27 @@
     "engine"
   ],
   "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Calendar API overview",
+      "url": "https://developers.google.com/workspace/calendar/api/guides/overview",
       "source_owner": "Google",
-      "evidence": "Product appears in Google's official products directory; this listing alone does not prove the internal technical architecture of this domain."
+      "evidence": "Defines Calendar as a REST API with Calendar, Event, Calendar List, Setting and ACL resources."
+    },
+    {
+      "name": "Google Calendar API reference",
+      "url": "https://developers.google.com/workspace/calendar/api/v3/reference",
+      "source_owner": "Google",
+      "evidence": "Documents Calendar REST resources and methods, including Events, Calendars and Freebusy."
+    },
+    {
+      "name": "Google Calendar API OAuth scopes",
+      "url": "https://developers.google.com/workspace/calendar/api/auth",
+      "source_owner": "Google",
+      "evidence": "Documents supported OAuth scopes; this repository's adapter accepts a host-injected token provider."
     }
   ],
-  "inventory_count": null,
-  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation."
+  "inventory_count": 8,
+  "count_note": "Eight official API reference resource groups. The repository implements only a tested subset of Calendar operations; this count is not a count of engine components or live integrations."
 }

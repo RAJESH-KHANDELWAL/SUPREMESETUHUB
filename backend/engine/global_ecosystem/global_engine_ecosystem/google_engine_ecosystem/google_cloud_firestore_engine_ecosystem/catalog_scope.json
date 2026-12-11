@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Firestore",
+    "slug": "cloud_firestore",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Cloud Firestore REST reference",
+      "url": "https://cloud.google.com/firestore/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents databases, documents, transactions, queries, aggregation, import/export, indexes and operations."
+    },
+    {
+      "name": "Firestore documents REST resource",
+      "url": "https://docs.cloud.google.com/firestore/docs/reference/rest/v1/projects.databases.documents",
+      "source_owner": "Google",
+      "evidence": "Documents get/list/create/patch/delete, batchGet/batchWrite, transactions, runQuery, runAggregationQuery, listen and write operations."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

@@ -1,5 +1,9 @@
 # Google AdSense — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/adsense/management/reference/rest
 
-This is the repository's engine view of **Google AdSense**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Documents accounts, ad clients, ad units, channels, alerts, payments, policy issues, reports and sites.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.

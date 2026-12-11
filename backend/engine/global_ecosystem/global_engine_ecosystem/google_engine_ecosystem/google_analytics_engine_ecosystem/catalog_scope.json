@@ -8,16 +8,57 @@
   "ecosystem": [
     "engine"
   ],
-  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Analytics official REST API reference",
+      "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Official Google Analytics Admin API REST reference documents account, property, data stream, key event, custom dimension/metric, link and access-report resources. Alpha/beta availability is version-dependent."
+    },
+    {
+      "name": "Google Analytics Data API REST reference",
+      "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/rest",
+      "source_owner": "Google",
+      "evidence": "Documents runReport, batchRunReports, runPivotReport, batchRunPivotReports, runRealtimeReport and metadata methods for Analytics reporting data."
+    },
+    {
+      "name": "Google Analytics DataStreams REST resource",
+      "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties.dataStreams",
+      "source_owner": "Google",
+      "evidence": "Documents create, delete, get, list and patch operations for property data streams."
+    },
+    {
+      "name": "Google Analytics CustomDimensions REST resource",
+      "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties.customDimensions",
+      "source_owner": "Google",
+      "evidence": "Documents create, get, list, patch and archive operations for property custom dimensions."
+    },
+    {
+      "name": "Google Analytics CustomMetrics REST resource",
+      "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties.customMetrics",
+      "source_owner": "Google",
+      "evidence": "Documents create, get, list, patch and archive operations for property custom metrics."
+    },
+    {
+      "name": "Google Analytics KeyEvents REST resource",
+      "url": "https://developers.google.com/analytics/devguides/config/admin/v1/rest/v1beta/properties.keyEvents",
+      "source_owner": "Google",
+      "evidence": "Documents create, delete, get, list and patch operations for key events; legacy conversionEvents methods are deprecated in favor of KeyEvents."
+    },
+    {
+      "name": "Google Analytics Data API Properties REST resource",
+      "url": "https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/properties",
+      "source_owner": "Google",
+      "evidence": "Documents report, realtime report, pivot report, batch reporting, metadata and dimension/metric compatibility methods."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped for this product. No product-specific ENGINE adapter, OAuth authorization, or live connection is claimed."
+  }
 }
