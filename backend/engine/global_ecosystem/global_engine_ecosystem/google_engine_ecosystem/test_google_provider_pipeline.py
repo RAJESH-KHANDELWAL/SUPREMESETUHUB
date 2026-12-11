@@ -1,6 +1,35 @@
-from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.contracts import TenantContext
-from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.policy import GoogleCorePolicy
+"""ENGINE-only tests for the injected Google provider pipeline.
+
+The CORE policy and tenant contract are represented by test doubles here so
+this package never imports a sibling layer, including from its test files.
+"""
+from dataclasses import dataclass
+
 from backend.engine.global_ecosystem.global_engine_ecosystem.google_engine_ecosystem.pipeline import GoogleProviderPipeline
+
+
+@dataclass(frozen=True)
+class TenantContext:
+    tenant_id: str
+    actor_id: str
+
+
+class FakeCorePolicy:
+    @staticmethod
+    def require_tenant_context(tenant):
+        if not tenant.tenant_id or not tenant.actor_id:
+            raise ValueError("TENANT_CONTEXT_REQUIRED")
+
+    @staticmethod
+    def validate_capability(module, capability):
+        if not module.get("enabled") or capability not in module.get("capabilities", []):
+            raise PermissionError("GOOGLE_CAPABILITY_NOT_ALLOWED")
+
+    @staticmethod
+    def classify_capability(capability):
+        if capability in {"SEND_MESSAGES", "DELETE_FILES", "WRITE_FILES"}:
+            return "SENSITIVE_REQUIRES_EXPLICIT_AUTHORIZATION"
+        return "STANDARD"
 
 
 class MemoryExecutionStore:
@@ -22,7 +51,7 @@ def test_pipeline_executes_api_and_persists_tenant_scoped_lifecycle():
     pipeline = GoogleProviderPipeline(
         api_executor=lambda op, payload: calls.append((op, payload)) or {"items": 2},
         storage=store,
-        policy=GoogleCorePolicy,
+        policy=FakeCorePolicy,
     )
     result = pipeline.execute(
         tenant=TenantContext("tenant-a", "actor-a"),
@@ -41,7 +70,7 @@ def test_sensitive_operation_requires_explicit_authorization():
     pipeline = GoogleProviderPipeline(
         api_executor=lambda op, payload: {"ok": True},
         storage=MemoryExecutionStore(),
-        policy=GoogleCorePolicy,
+        policy=FakeCorePolicy,
     )
     try:
         pipeline.execute(
@@ -62,7 +91,7 @@ def test_api_failure_is_recorded_without_leaking_exception_message():
     def fail(op, payload):
         raise RuntimeError("private provider response body")
 
-    pipeline = GoogleProviderPipeline(api_executor=fail, storage=store, policy=GoogleCorePolicy)
+    pipeline = GoogleProviderPipeline(api_executor=fail, storage=store, policy=FakeCorePolicy)
     result = pipeline.execute(
         tenant=TenantContext("tenant-a", "actor-a"),
         module={"module_id": "drive", "enabled": True, "capabilities": ["READ_FILES"]},
