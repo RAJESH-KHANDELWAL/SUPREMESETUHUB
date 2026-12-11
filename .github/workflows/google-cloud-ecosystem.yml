@@ -3,8 +3,25 @@ name: GOOGLE CLOUD ECOSYSTEM TESTS
 on:
   push:
     branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
+      - "backend/ci_google_cloud_ecosystem/**"
+      - "ci_google_cloud_ecosystem/**"
+      - "continuous_integration/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/ci_google_cloud_ecosystem/**"
+      - "backend/test/test_google_cloud_ecosystem.py"
+      - ".github/workflows/google-cloud-ecosystem.yml"
   pull_request:
     branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
+      - "backend/ci_google_cloud_ecosystem/**"
+      - "ci_google_cloud_ecosystem/**"
+      - "continuous_integration/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/ci_google_cloud_ecosystem/**"
+      - "backend/test/test_google_cloud_ecosystem.py"
   workflow_dispatch:
 
 permissions:
