@@ -10,6 +10,8 @@ STORAGE_ROOT = Path("backend/storage/global_ecosystem/global_storage_ecosystem/g
 REGRESSION_TEST = Path("backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_storage_ecosystem.py")
 TEST_PATHS = (
     STORAGE_ROOT / "test.py",
+    STORAGE_ROOT / "test_google_cloud_storage_adapter.py",
+    STORAGE_ROOT / "test_runtime_store.py",
     STORAGE_ROOT / "official_catalog" / "test.py",
     REGRESSION_TEST,
     Path("backend/test/test_s3_storage_adapter.py"),
