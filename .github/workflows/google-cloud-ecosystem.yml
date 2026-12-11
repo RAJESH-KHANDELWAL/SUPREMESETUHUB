@@ -11,6 +11,7 @@ on:
       - "continuous_integration/ci_google_cloud_ecosystem/**"
       - "backend/continuous_integration/ci_google_cloud_ecosystem/**"
       - "backend/test/test_google_cloud_ecosystem.py"
+      - ".github/workflows/google-cloud-ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
