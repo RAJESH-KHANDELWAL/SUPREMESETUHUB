@@ -1,4 +1,8 @@
-name: GOOGLE STORAGE ECOSYSTEM CI
+name: GOOGLE STORAGE Ecosystem CI
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 on:
   push:
@@ -6,27 +10,34 @@ on:
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
       - "ci_google_storage_ecosystem/**"
+      - "ci_google_ecosystem/**"
       - "backend/ci_google_storage_ecosystem/**"
-      - "backend/requirements.txt"
-      - ".github/workflows/google-storage-ecosystem.yml"
+      - "backend/ci_google_ecosystem/**"
+      - ".github/workflows/google-storage-ecosystem-ci.yml"
+      - ".github/workflow/google_storage_ecosystem.yml"
+      - "backend/.github/workflows/google-storage-ecosystem-ci.yml"
+      - "backend/.github/workflow/google_storage_ecosystem.yml"
       - "workflow/google_storage_ecosystem.yml"
+      - "backend/workflow/google_storage_ecosystem.yml"
+      - "backend/requirements.txt"
   pull_request:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
       - "ci_google_storage_ecosystem/**"
+      - "ci_google_ecosystem/**"
       - "backend/ci_google_storage_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - ".github/workflows/google-storage-ecosystem-ci.yml"
       - "backend/requirements.txt"
-      - ".github/workflows/google-storage-ecosystem.yml"
-      - "workflow/google_storage_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  google-storage-ci:
-    name: Google STORAGE root and backend CI
+  test-google-storage:
+    name: Google Storage complete CI
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -41,21 +52,22 @@ jobs:
           php-version: "8.3"
           coverage: none
           tools: none
-      - name: Install test dependencies
+      - name: Install backend test dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
-      - name: Verify root/backend CI mirrors
+          python -m pip install -r backend/requirements.txt
+      - name: Run shared Google Storage backend regression suite
+        run: python backend/ci_google_ecosystem/ci_google_ecosystem.py storage
+      - name: Run root Google Storage CI entry point independently
+        env:
+          PYTHON: python
+        run: php ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Run backend Google Storage CI entry point independently
+        env:
+          PYTHON: python
+        run: php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Verify mirrored CI runners and README
         run: |
           cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
           cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-      - name: Run root Google STORAGE CI
-        env:
-          PYTHON: python
-          PYTHONPATH: .
-        run: php ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-      - name: Run backend Google STORAGE CI independently
-        env:
-          PYTHON: python
-          PYTHONPATH: .
-        run: php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
