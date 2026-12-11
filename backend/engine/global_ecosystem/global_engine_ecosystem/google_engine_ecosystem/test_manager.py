@@ -81,9 +81,14 @@ def test_every_discovered_product_package_has_required_scaffold_files():
             assert (folder / filename).is_file(), f"{folder.name} missing {filename}"
 
 
-def test_root_structure_audit_checks_both_catalogues_and_identity_parity():
+def test_root_structure_audit_checks_both_catalogues_and_identity_parity(monkeypatch):
+    # A push to main must enforce the complete inventory; partial inventory is
+    # permitted only for pull requests / split branches.
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "push")
+    monkeypatch.setenv("GITHUB_REF", "refs/heads/main")
+    monkeypatch.setenv("GITHUB_HEAD_REF", "")
     report = audit_structure()
-    assert report["allow_partial_inventory"] is True, report
+    assert report["allow_partial_inventory"] is False, report
     scope_diagnostics = {
         key: report[key]
         for key in (
@@ -116,6 +121,15 @@ def test_root_structure_audit_checks_both_catalogues_and_identity_parity():
         else "PENDING"
     )
     assert report["folder_count"] == len(CHILD_ECOSYSTEMS)
+
+
+
+def test_root_structure_audit_allows_partial_inventory_for_engine_split_pull_request(monkeypatch):
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "pull_request")
+    monkeypatch.setenv("GITHUB_REF", "refs/pull/123/merge")
+    monkeypatch.setenv("GITHUB_HEAD_REF", "split/google-engine-products-h-m-2026-12-10")
+    report = audit_structure()
+    assert report["allow_partial_inventory"] is True, report
 
 
 def test_python_and_php_provider_entry_points_exist():
