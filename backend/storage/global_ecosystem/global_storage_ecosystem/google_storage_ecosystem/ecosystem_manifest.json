@@ -50,5 +50,8 @@
     "CONSENT_WHERE_REQUIRED",
     "AGE_ACCESS_CONTROLS_WHERE_REQUIRED",
     "JURISDICTIONAL_COMPLIANCE"
-  ]
+  ],
+  "supplemental_index_file": "supplemental_storage_namespaces.json",
+  "supplemental_folder_count": 20,
+  "actual_package_folder_count": 204
 }
