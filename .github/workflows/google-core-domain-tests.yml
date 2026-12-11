@@ -1,47 +1,55 @@
-name: GOOGLE CORE ECOSYSTEM TESTS
+name: GOOGLE CORE DOMAIN TESTS
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   pull_request:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  google-core:
-    name: Google Core regression, PHP contract, mirrored CI
+  google-core-domains:
+    name: Google Core seven-group regression and official inventory
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.3"
-          coverage: none
-          tools: none
-      - name: Install test dependencies
+
+      - name: Install backend and test dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
-      - name: Run Core root CI
+
+      - name: Test Google Core domain packages
         env:
-          PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
-      - name: Run Core backend mirror CI
+        run: |
+          python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py -q
+          python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py -q
+          python -m pytest backend/test/test_google_core_ecosystem.py -q
+
+      - name: Test Google official catalog inventory and source synchronizer
         env:
-          PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
-      - name: Run Google Core PHP regression contract
         run: |
-          php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_core_ecosystem.php
-      - name: Verify mirrored CI runners
+          python -m pytest backend/global_ecosystem/google_ecosystem/test_official_inventory.py -q
+          python -m pytest backend/global_ecosystem/google_ecosystem/test_official_source_sync.py -q
+
+      - name: Test Google official source crawler and flat inventory audit
         run: |
-          cmp continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py
-          cmp continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+          python -m py_compile backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_source_crawler.py
+          python -m py_compile backend/global_ecosystem/google_ecosystem/official_crawlers/google_official_inventory_audit.py
+
+      - name: Audit Google Play services SDK and Gradle-plugin packages
+        run: |
+          python backend/global_ecosystem/google_ecosystem/official_crawlers/google_play_services_sdk_package_audit.py --run-tests

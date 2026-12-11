@@ -46,6 +46,8 @@ jobs:
           php backend/test/global_test_ecosystem/global_php_ecosystem/infrastructure_manager_test.php
           php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_global_affiliate_marketing_core_ecosystem.php
           php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_global_domain_core_ecosystem.php
+          php backend/test/global_test_ecosystem/global_php_ecosystem/global_entity_relationships_isic_rev4_test.php
+          php backend/test/global_test_ecosystem/global_php_ecosystem/global_entity_relationships_official_inventory_test.php
 
   python-quality:
     name: Python syntax checks
@@ -151,6 +153,47 @@ jobs:
         run: |
           python -m pip install -r backend/requirements.txt "starlette<1.0"
 
+      - name: Set up PHP for Google ENGINE integration tests
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+
+      - name: Run Google ENGINE CI entry points
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: |
+          php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+          php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+
+      - name: Run Google ENGINE Python and PHP ecosystem tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.py -q
+          php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
+
+      - name: Run every Google ENGINE package test
+        env:
+          PYTHONPATH: .
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+          package_count=$(find "$engine_root" -mindepth 1 -maxdepth 1 -type d -name 'google_*_engine_ecosystem' | wc -l)
+          mapfile -d '' package_tests < <(find "$engine_root" -mindepth 2 -maxdepth 2 -type f -path "$engine_root/google_*_engine_ecosystem/*" \( -name 'test_manager.py' -o -name 'test.py' \) -print0 | sort -z)
+          if [[ "$package_count" -ne 147 ]]; then
+            echo "Expected 147 Google ENGINE package directories; found $package_count."
+            exit 1
+          fi
+          if [[ "${#package_tests[@]}" -ne "$((package_count * 2))" ]]; then
+            echo "Expected 2 test files per package ($((package_count * 2))); found ${#package_tests[@]}."
+            exit 1
+          fi
+          python -m pytest --import-mode=importlib -q "${package_tests[@]}"
+
       - name: Run ALL backend/test Python Tests
         env:
           PYTHONPATH: .
@@ -165,14 +208,34 @@ jobs:
             -v
 
       - name: Run Google Core Ecosystem Tests
-        env:
-          PYTHONPATH: .
         run: |
           python -m pip install "pytest>=8.0,<9.0"
           python -m pytest backend/test/test_google_core_ecosystem.py -q
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py -q
+          python -m pytest backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/test_google_api_ecosystem.py -q
+          python -m pytest --import-mode=importlib -q \
+            backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_drive_api_ecosystem/test_manager.py \
+            backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_gmail_api_ecosystem/test_manager.py \
+            backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_calendar_api_ecosystem/test_manager.py
           python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py -q
-          python -m pytest backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_scaffold_google_official_products.py -q
+
+      - name: Run Google STORAGE CI entry points
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: |
+          php ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+
+      - name: Run Google STORAGE Python ecosystem tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest --import-mode=importlib -q \
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/tests \
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/test.py \
+            backend/storage/global_ecosystem/global_storage_ecosystem/test_ecosystem.py \
+            backend/storage/global_ecosystem/global_storage_ecosystem/test_registry.py
 
       - name: Run Culture Service Work Business Layer Tests
         run: python -m pytest backend/core/global_ecosystem/global_core_ecosystem/global_vasudhaiva_kutumbakam_sanatan_dharma_bharat_world_culture_core_ecosystem/test_cultural_core_domains.py -q
@@ -191,12 +254,10 @@ jobs:
             -v
 
       - name: Run Company and Platforms Runtime Tests
-        run: |
-          python -m unittest backend.test.test_company_platforms_runtime -v
+        run: python -m unittest backend.test.test_company_platforms_runtime -v
 
       - name: Run Kamasutra Dual Location Tests
-        run: |
-          python -m unittest backend.test.test_kamasutra_dual_location -v
+        run: python -m unittest backend.test.test_kamasutra_dual_location -v
 
       - name: Run DATABASE Ecosystem Tests
         run: |
