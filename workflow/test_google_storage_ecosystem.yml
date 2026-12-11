@@ -32,4 +32,6 @@ jobs:
           python -m pytest -q \
             backend/test/test_s3_storage_adapter.py \
             backend/test/test_storage_engine.py \
-            backend/test/test_storage_http_api.py
+            backend/test/test_storage_http_api.py \\
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/test_google_cloud_storage_adapter.py \\
+            backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/test_runtime_store.py
