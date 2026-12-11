@@ -1,5 +1,9 @@
-# Google Maps Platform — ENGINE ecosystem
+# Google Maps Platform (limited Places and Routes API scope) — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/maps/documentation/places/web-service/reference/rest
 
-This is the repository's engine view of **Google Maps Platform**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+This mapping is intentionally limited to Places API (New) search, autocomplete, place details and photos, paired with Routes API v2 route and route-matrix methods. It does not represent the full Google Maps Platform API catalogue; API key/OAuth, billing, field masks, regional terms and usage policies apply.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, OAuth/API key authorization, live API connection, or production execution is verified.

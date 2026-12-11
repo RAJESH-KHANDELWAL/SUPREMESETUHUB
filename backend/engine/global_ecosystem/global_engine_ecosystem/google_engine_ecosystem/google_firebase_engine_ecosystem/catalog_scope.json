@@ -9,15 +9,44 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Firebase Management API REST reference",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Documents programmatic setup and management of Firebase projects, project resources and Firebase apps, including Android/iOS/web apps and Analytics linking. This is project-management scope, not the full set of Firebase service APIs."
+    },
+    {
+      "name": "Firebase projects resource",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects",
+      "source_owner": "Google",
+      "evidence": "Documents listing/getting/updating Firebase projects, Analytics linking and Admin SDK configuration."
+    },
+    {
+      "name": "Firebase Android apps resource",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.androidApps",
+      "source_owner": "Google",
+      "evidence": "Documents create/list/get/update/remove and configuration retrieval for Android apps."
+    },
+    {
+      "name": "Firebase iOS apps resource",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.iosApps",
+      "source_owner": "Google",
+      "evidence": "Documents create/list/get/update/remove and configuration retrieval for iOS apps."
+    },
+    {
+      "name": "Firebase web apps resource",
+      "url": "https://firebase.google.com/docs/reference/firebase-management/rest/v1beta1/projects.webApps",
+      "source_owner": "Google",
+      "evidence": "Documents create/list/get/update/remove and configuration retrieval for web apps."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only and limited to the documented product surface. API keys/OAuth, billing, IAM permissions and model/service availability remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }
