@@ -3,8 +3,24 @@ name: GOOGLE SERVER ECOSYSTEM TESTS
 on:
   push:
     branches: [main]
+    paths:
+      - "backend/server/global_ecosystem/global_server_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
+      - "backend/ci_google_server_ecosystem/**"
+      - "ci_google_server_ecosystem/**"
+      - "continuous_integration/ci_google_server_ecosystem/**"
+      - "backend/continuous_integration/ci_google_server_ecosystem/**"
+      - "backend/test/test_google_server_ecosystem.py"
   pull_request:
     branches: [main]
+    paths:
+      - "backend/server/global_ecosystem/global_server_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
+      - "backend/ci_google_server_ecosystem/**"
+      - "ci_google_server_ecosystem/**"
+      - "continuous_integration/ci_google_server_ecosystem/**"
+      - "backend/continuous_integration/ci_google_server_ecosystem/**"
+      - "backend/test/test_google_server_ecosystem.py"
   workflow_dispatch:
 
 permissions:

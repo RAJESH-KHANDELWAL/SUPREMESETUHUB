@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parent
 class NamespaceCatalogTest(unittest.TestCase):
     def test_catalog_scope_has_product_and_evidence(self):
         data = json.loads((ROOT / "catalog_scope.json").read_text(encoding="utf-8"))
-        self.assertTrue(data.get("product", {}).get("name"))
-        self.assertIn("server", data.get("ecosystem", []))
+        self.assertTrue(data.get("domain", {}).get("name"))
+        self.assertIn("SERVER", data.get("ecosystem", []))
         self.assertTrue(data.get("official_sources"), "official source evidence must be recorded")
         self.assertTrue(data.get("mapping_status"), "technical mapping status must be explicit")
 
