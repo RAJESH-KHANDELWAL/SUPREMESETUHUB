@@ -34,11 +34,19 @@ def main() -> int:
         return 2
     cloud_root = root / CLOUD_ROOT
     missing = [str(p) for p in ROOT_TESTS if not (root / p).is_file()]
-    categories = sorted(p for p in (cloud_root / "categories").iterdir() if p.is_dir())
+    # compileall creates __pycache__ directories; they are not category packages.
+    categories = sorted(
+        p for p in (cloud_root / "categories").iterdir()
+        if p.is_dir() and not p.name.startswith("__")
+    )
     package_tests = []
     for category in categories:
         package_tests.append(category / "test.py")
-        package_tests.extend(product / "test.py" for product in sorted(category.iterdir()) if product.is_dir())
+        package_tests.extend(
+            product / "test.py"
+            for product in sorted(category.iterdir())
+            if product.is_dir() and not product.name.startswith("__")
+        )
     missing.extend(str(p.relative_to(root)) for p in package_tests if not p.is_file())
     if missing:
         print("GOOGLE CLOUD CI ERROR: Required tests are missing:", file=sys.stderr)
