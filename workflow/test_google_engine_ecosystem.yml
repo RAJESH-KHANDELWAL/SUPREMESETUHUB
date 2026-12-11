@@ -36,5 +36,5 @@ jobs:
             backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_runtime.py \
             backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_orchestrator.py \
             backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test.py \
-            backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_provider_pipeline.py \\
+            backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_provider_pipeline.py \
             backend/test/test_global_engine_ecosystem.py
