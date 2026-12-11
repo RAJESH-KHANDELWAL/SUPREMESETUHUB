@@ -10,6 +10,10 @@
   ],
   "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
   "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "execution_boundary": {
+    "live_connection_verified": false,
+    "note": "The package documents an API surface and repository adapter contract; no live Google mailbox connection is verified."
+  },
   "official_sources": [
     {
       "name": "Gmail API overview",
