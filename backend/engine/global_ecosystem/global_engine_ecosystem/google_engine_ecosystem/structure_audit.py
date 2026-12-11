@@ -300,11 +300,15 @@ def audit_structure() -> dict[str, Any]:
             source.get("url") for source in scope_sources
             if isinstance(source, dict) and isinstance(source.get("url"), str)
         }
-        missing_urls = {
+        matrix_urls = {
             source.get("url") for source in matrix_sources
             if isinstance(source, dict) and isinstance(source.get("url"), str)
-        } - scope_urls
-        if missing_urls:
+        }
+        # The canonical matrix may carry a richer evidence set than the
+        # package-local scope summary. Require every local source to exist in
+        # the canonical record, but do not require the scope to duplicate
+        # every matrix reference.
+        if scope_urls - matrix_urls:
             scope_source_mismatches.append(folder)
 
     github_ref = os.environ.get("GITHUB_REF", "")
