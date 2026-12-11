@@ -305,7 +305,10 @@ def audit_structure() -> dict[str, Any]:
                 not isinstance(source, dict)
                 or not str(source.get("url", "")).startswith("https://")
                 or not str(source.get("source_owner", "")).strip()
-                or not str(source.get("evidence", "")).strip()
+                or not (
+                    str(source.get("evidence", "")).strip()
+                    or str(source.get("evidence_status", "")).strip()
+                )
             ):
                 scope_source_mismatches.append(folder)
                 break
