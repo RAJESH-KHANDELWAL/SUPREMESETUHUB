@@ -29,9 +29,18 @@ final class StandardsManager
             ],
         ];
     }
+
     public static function status(): array
     {
         $data = self::catalog();
-        return ['success' => true, 'component' => 'standards', 'ecosystem_type' => 'API', 'read_only' => true, 'production_ready' => false, 'catalog_count' => count($data['standards'] ?? [])];
+
+        return [
+            'success' => true,
+            'component' => 'standards',
+            'ecosystem_type' => 'API',
+            'read_only' => true,
+            'production_ready' => false,
+            'catalog_count' => count($data['standards'] ?? []),
+        ];
     }
 }
