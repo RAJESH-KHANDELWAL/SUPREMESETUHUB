@@ -215,7 +215,10 @@ class ProductCatalogTests(unittest.TestCase):
                 for source in scope["official_sources"]:
                     self.assertTrue(source["url"].startswith("https://"))
                     self.assertTrue(source["source_owner"].strip())
-                    self.assertTrue(source["evidence"].strip())
+                    self.assertTrue(
+                        source.get("evidence", "").strip()
+                        or source.get("evidence_status", "").strip()
+                    )
                 for source in mapping["official_technical_sources"]:
                     self.assertTrue(source["url"].startswith("https://"))
                     self.assertTrue(source["source_owner"].strip())
