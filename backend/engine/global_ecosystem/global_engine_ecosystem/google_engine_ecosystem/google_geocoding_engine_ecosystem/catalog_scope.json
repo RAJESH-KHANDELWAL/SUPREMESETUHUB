@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Maps Geocoding API",
+    "slug": "geocoding",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Maps Geocoding API official REST API reference",
+      "url": "https://developers.google.com/maps/documentation/geocoding/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Official Geocoding API REST reference documents address-to-coordinate, coordinate-to-address and place-ID geocoding methods, including destination search methods."
+    },
+    {
+      "name": "Geocoding API reverse geocoding guide",
+      "url": "https://developers.google.com/maps/documentation/geocoding/reverse-geocoding",
+      "source_owner": "Google",
+      "evidence": "Documents coordinate-to-address reverse geocoding, including latitude/longitude request parameters and place/address results."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}
