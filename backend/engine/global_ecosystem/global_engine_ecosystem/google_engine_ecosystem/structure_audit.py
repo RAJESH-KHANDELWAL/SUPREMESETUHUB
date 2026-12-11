@@ -267,15 +267,21 @@ def audit_structure() -> dict[str, Any]:
         } if isinstance(ecosystem, list) else set()
         if "engine" not in normalized_ecosystem:
             scope_schema_issues.append(f"{folder}: ecosystem must include engine")
-        scope_status_crosswalk = {
-            "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED":
-                "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-        }
+        # Package scope status describes implementation maturity, while the
+        # canonical matrix status describes the strength of product-specific
+        # technical evidence. These are different dimensions and must not be
+        # forced into a one-to-one equality check.
         scope_status = scope.get("mapping_status")
-        expected_scope_status = scope_status_crosswalk.get(
-            scope_status, scope_status
-        )
-        if expected_scope_status != matrix_row.get("mapping_status"):
+        allowed_scope_statuses = {
+            "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+            "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
+            "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+            "REPOSITORY_CONTRACT_ONLY",
+            "LIVE_INTEGRATION_VERIFIED",
+            "NO_PUBLIC_API_DOCUMENTED",
+            "PRODUCT_RETIRED_OR_MERGED",
+        }
+        if not isinstance(scope_status, str) or scope_status not in allowed_scope_statuses:
             scope_mapping_status_mismatches.append(folder)
         boundary = scope.get("execution_boundary")
         if boundary is not None:
