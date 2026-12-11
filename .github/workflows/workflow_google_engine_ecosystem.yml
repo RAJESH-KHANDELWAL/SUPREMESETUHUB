@@ -34,6 +34,14 @@ on:
       - "backend/requirements.txt"
       - "workflow/**"
       - "backend/workflow/**"
+      - ".github/workflow/workflow_google_core_ecosystem.yml"
+      - ".github/workflow/workflow_google_api_ecosystem.yml"
+      - ".github/workflows/workflow_google_core_ecosystem.yml"
+      - ".github/workflows/workflow_google_api_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_core_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_api_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_core_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_api_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
