@@ -1,0 +1,101 @@
+name: WORKFLOW PAUSE CONTROL
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Pause other workflows or resume them"
+        required: true
+        type: choice
+        options:
+          - pause
+          - resume
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: workflow-pause-control
+  cancel-in-progress: false
+
+jobs:
+  control:
+    name: Pause or resume non-Engine workflows
+    runs-on: ubuntu-latest
+    steps:
+      - name: Apply workflow control
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const mode = context.payload.inputs.mode;
+            const enginePath = ".github/workflows/test-global-engine-ecosystem.yml";
+            const controllerPath = ".github/workflows/workflow-pause-control.yml";
+
+            const workflows = await github.paginate(
+              github.rest.actions.listRepoWorkflows,
+              { owner, repo, per_page: 100 }
+            );
+
+            const engine = workflows.find(w => w.path === enginePath);
+            const controller = workflows.find(w => w.path === controllerPath);
+            if (!engine) {
+              core.setFailed(`Google Engine workflow not found at ${enginePath}; no changes made.`);
+              return;
+            }
+            if (!controller) {
+              core.setFailed(`Controller workflow not found at ${controllerPath}; no changes made.`);
+              return;
+            }
+
+            const protectedIds = new Set([engine.id, controller.id]);
+            const targets = workflows.filter(w => !protectedIds.has(w.id));
+            let changed = 0;
+
+            if (mode === "pause") {
+              for (const w of targets) {
+                if (w.state === "active") {
+                  await github.rest.actions.disableWorkflow({ owner, repo, workflow_id: w.id });
+                  changed++;
+                  core.info(`Disabled: ${w.name} (${w.path})`);
+                }
+              }
+
+              for (const status of ["queued", "in_progress"]) {
+                const runs = await github.paginate(
+                  github.rest.actions.listWorkflowRunsForRepo,
+                  { owner, repo, status, per_page: 100 }
+                );
+                for (const run of runs) {
+                  if (protectedIds.has(run.workflow_id)) continue;
+                  try {
+                    await github.rest.actions.cancelWorkflowRun({
+                      owner,
+                      repo,
+                      run_id: run.id
+                    });
+                    core.info(`Cancellation requested: run ${run.id} — ${run.name}`);
+                  } catch (error) {
+                    core.warning(`Could not cancel run ${run.id}: ${error.message}`);
+                  }
+                }
+              }
+              core.summary.addHeading("Workflow pause applied")
+                .addRaw(`Disabled ${changed} other workflows. Queued/in-progress non-Engine run cancellation was requested. Google Engine and this controller were kept enabled.`)
+                .write();
+            } else if (mode === "resume") {
+              for (const w of targets) {
+                if (w.state !== "active") {
+                  await github.rest.actions.enableWorkflow({ owner, repo, workflow_id: w.id });
+                  changed++;
+                  core.info(`Enabled: ${w.name} (${w.path})`);
+                }
+              }
+              core.summary.addHeading("Workflows resumed")
+                .addRaw(`Re-enabled ${changed} workflows. Google Engine and this controller were kept enabled.`)
+                .write();
+            } else {
+              core.setFailed(`Unsupported mode: ${mode}`);
+            }
