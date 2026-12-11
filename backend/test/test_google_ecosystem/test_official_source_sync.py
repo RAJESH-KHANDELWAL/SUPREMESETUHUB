@@ -27,7 +27,7 @@ def test_sync_registry_contains_only_the_nine_explicitly_enabled_sources():
 
 
 def test_api_discovery_is_registered_but_not_enabled_for_sync():
-    registry_path = Path(__file__).with_name("official_source_registry.json")
+    registry_path = Path(__file__).resolve().parents[2] / "global_ecosystem/google_ecosystem/official_source_registry.json"
     registry = json.loads(registry_path.read_text(encoding="utf-8"))
     source = next(
         item for item in registry["sources"]

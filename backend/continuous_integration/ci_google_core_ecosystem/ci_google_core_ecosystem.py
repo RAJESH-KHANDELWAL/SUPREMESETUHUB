@@ -20,8 +20,8 @@ TEST_PATHS = (
     "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/tests/test_four_layer_runtime.py",
     "backend/test/test_google_core_ecosystem.py",
     "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_core_ecosystem.py",
-    "backend/global_ecosystem/google_ecosystem/test_official_inventory.py",
-    "backend/global_ecosystem/google_ecosystem/test_official_source_sync.py",
+    "backend/test/test_google_ecosystem/test_official_inventory.py",
+    "backend/test/test_google_ecosystem/test_official_source_sync.py",
 )
 
 
