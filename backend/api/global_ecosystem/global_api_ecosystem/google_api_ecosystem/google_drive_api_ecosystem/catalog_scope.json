@@ -3,21 +3,44 @@
   "product": {
     "name": "Google Drive",
     "slug": "drive",
-    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+    "official_listing_status": "OFFICIAL_GOOGLE_WORKSPACE_API"
   },
   "ecosystem": [
     "api"
   ],
   "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-  "official_sources": [
-    {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
-      "source_owner": "Google",
-      "evidence": "Product appears in Google's official products directory; this listing alone does not prove the internal technical architecture of this domain."
-    }
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_api": {
+    "name": "Google Drive API",
+    "version": "v3",
+    "service_endpoint": "https://www.googleapis.com/drive/v3",
+    "rest_reference": "https://developers.google.com/workspace/drive/api/reference/rest/v3",
+    "guides": "https://developers.google.com/workspace/drive/api",
+    "oauth_scopes": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth"
+  },
+  "documented_resources": [
+    "about",
+    "files",
+    "drives",
+    "permissions",
+    "comments",
+    "replies",
+    "revisions",
+    "changes",
+    "channels",
+    "apps",
+    "operations"
   ],
+  "implementation_status": "SHARED_REST_TRANSPORT_ADAPTER_AVAILABLE",
+  "implemented_capabilities": [
+    "Shared HTTPS REST transport",
+    "Bearer access-token request authentication",
+    "GET, POST, PUT, PATCH and DELETE request methods",
+    "JSON request/response handling",
+    "Host validation and sanitized transport errors"
+  ],
+  "execution_boundary": "Drive-specific OAuth consent/token lifecycle and product operation methods are not implemented by this adapter; caller must supply a valid access token for each request.",
+  "live_connection_verified": false,
   "inventory_count": null,
-  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation."
+  "count_note": "No product component count is asserted; documented resource families are listed without implying that every endpoint has a product-level implementation."
 }
