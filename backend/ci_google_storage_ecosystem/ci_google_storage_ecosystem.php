@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/** Combined Google STORAGE CI entry point: Python tests, catalog checks and PHP lint. */
+/** Combined Google STORAGE CI entry point: Python tests, PHP contracts and syntax lint. */
 
 function fail(string $message, int $code = 2): void
 {
@@ -33,8 +33,13 @@ echo "GOOGLE STORAGE CI: Python regression and catalog checks\n";
 $pythonExit = runCommand([$python, $runner], $repoRoot);
 if ($pythonExit !== 0) fail('Python regression and catalog checks failed.', $pythonExit);
 
-$scanRoot = $repoRoot . $storageRelative;
-$scanRoot = dirname($scanRoot);
+$scanRoot = dirname($repoRoot . $storageRelative);
+$phpTest = $scanRoot . '/tests/test_manager.php';
+if (!is_file($phpTest)) fail('Required PHP contract test is missing: ' . $phpTest);
+echo "GOOGLE STORAGE CI: PHP manager contract tests\n";
+$phpTestExit = runCommand([PHP_BINARY, $phpTest], $repoRoot);
+if ($phpTestExit !== 0) fail('PHP manager contract tests failed.', $phpTestExit);
+
 $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($scanRoot, FilesystemIterator::SKIP_DOTS));
 $phpFiles = [];
 foreach ($iterator as $file) {
