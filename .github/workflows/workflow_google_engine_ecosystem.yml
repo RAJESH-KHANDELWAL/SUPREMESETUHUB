@@ -24,6 +24,8 @@ on:
       - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"
       - ".github/workflows/workflow_google_engine_ecosystem.yml"
       - "backend/requirements.txt"
+      - "workflow/**"
+      - "backend/workflow/**"
   workflow_dispatch:
 
 permissions:
