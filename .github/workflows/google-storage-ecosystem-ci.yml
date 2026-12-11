@@ -14,6 +14,11 @@ on:
       - "backend/ci_google_storage_ecosystem/**"
       - "backend/ci_google_ecosystem/**"
       - ".github/workflows/google-storage-ecosystem-ci.yml"
+      - ".github/workflow/google_storage_ecosystem.yml"
+      - "backend/.github/workflows/google-storage-ecosystem-ci.yml"
+      - "backend/.github/workflow/google_storage_ecosystem.yml"
+      - "workflow/google_storage_ecosystem.yml"
+      - "backend/workflow/google_storage_ecosystem.yml"
       - "backend/requirements.txt"
   pull_request:
     branches: [main]
