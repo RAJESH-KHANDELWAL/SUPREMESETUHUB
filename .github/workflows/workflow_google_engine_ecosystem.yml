@@ -1,0 +1,88 @@
+name: GOOGLE ENGINE ECOSYSTEM CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_global_engine_provider_hierarchy.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_engine_ecosystem.php"
+      - "ci_google_engine_ecosystem/**"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/requirements.txt"
+      - ".github/workflows/workflow_google_engine_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_global_engine_provider_hierarchy.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_engine_ecosystem.php"
+      - "ci_google_engine_ecosystem/**"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/requirements.txt"
+      - ".github/workflows/workflow_google_engine_ecosystem.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  google-engine-ecosystem:
+    name: Google ENGINE tests, Python compilation and PHP validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run ENGINE catalog and provider hierarchy tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest -q \
+            backend/test/test_global_engine_ecosystem.py \
+            backend/test/test_global_engine_provider_hierarchy.py \
+            backend/test/test_global_supreme_ecosystem_catalog.py
+      - name: Compile every ENGINE Python module
+        run: python -m compileall -q backend/engine/global_ecosystem/global_engine_ecosystem
+      - name: Lint every ENGINE PHP file
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem"
+          mapfile -d '' php_files < <(find "$engine_root" -type f -name '*.php' -print0 | sort -z)
+          for file in "${php_files[@]}"; do
+            php -l "$file"
+          done
+      - name: Run root Google ENGINE CI entry point
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Run backend Google ENGINE CI entry point independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Verify mirrored Google ENGINE CI runners
+        run: |
+          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
+          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+          cmp ci_google_engine_ecosystem/README.md backend/ci_google_engine_ecosystem/README.md
