@@ -7,6 +7,8 @@ on:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
       - "ci_google_storage_ecosystem/**"
       - "backend/ci_google_storage_ecosystem/**"
+      - "ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "ci_google_ecosystem/ci_google_ecosystem.py"
       - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
       - "backend/requirements.txt"
@@ -77,6 +79,17 @@ jobs:
           cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
           cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
           cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
+      - name: Run canonical nested Google STORAGE CI entry points
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: |
+          php ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          php backend/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          php -l ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          php -l backend/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          python -m py_compile ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          python -m py_compile backend/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
       - name: Verify Storage workflow mirrors
         run: |
           cmp .github/workflows/google-storage-ecosystem-complete-ci.yml .github/workflow/workflow_google_storage_ecosystem_complete.yml
