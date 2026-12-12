@@ -171,8 +171,239 @@ jobs:
           grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
           grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
 
+  google-api-test-suite:
+    name: Google API Python tests, PHP syntax and metadata parity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root Google API CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_api_ecosystem/ci_google_api_ecosystem.php
+      - name: Run backend Google API CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+      - name: Verify mirrored Google API CI files
+        run: |
+          cmp ci_google_api_ecosystem/ci_google_api_ecosystem.py backend/ci_google_api_ecosystem/ci_google_api_ecosystem.py
+          cmp ci_google_api_ecosystem/ci_google_api_ecosystem.php backend/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+          cmp ci_google_api_ecosystem/README.md backend/ci_google_api_ecosystem/README.md
+
+  google-core-test-suite:
+    name: Google Core Python tests, PHP syntax validation, and parity
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+
+      - name: Install Python test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+
+      - name: Run root Google Core CI entry point
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_core_ecosystem/ci_google_core_ecosystem.php
+
+      - name: Run backend Google Core CI entry point independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+
+      - name: Verify mirrored runners and reference workflow copies
+        run: |
+          cmp ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/ci_google_core_ecosystem/ci_google_core_ecosystem.py
+          cmp ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+          cmp ci_google_core_ecosystem/README.md backend/ci_google_core_ecosystem/README.md
+          cmp .github/workflow/test_google_core_ecosystem.yml workflow/test_google_core_ecosystem.yml
+
+  google-engine-test-suite:
+    name: Google ENGINE Python regression and PHP syntax checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root Google ENGINE CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Run backend Google ENGINE CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Verify mirrored Google ENGINE CI files
+        run: |
+          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
+          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+          cmp ci_google_engine_ecosystem/README.md backend/ci_google_engine_ecosystem/README.md
+
+  google-provider-test-suite:
+    name: Google official provider source validation and mirror parity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Validate root Google Provider CI against official Google sources
+        env:
+          PYTHON: python
+        run: php ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+      - name: Validate backend Google Provider CI independently
+        env:
+          PYTHON: python
+        run: php backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+      - name: Verify root and backend provider entry points exist
+        run: |
+          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+
+  google-storage-test-suite:
+    name: Google STORAGE Python regression, PHP contract and syntax checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root Google STORAGE CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Run backend Google STORAGE CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Verify mirrored Google STORAGE CI files
+        run: |
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
+
+  google-cloud-test-suite:
+    name: Google CLOUD Python/PHP, catalog and structure checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Compile Google CLOUD Python modules
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem continuous_integration/ci_google_cloud_ecosystem
+      - name: Run mirrored Google CLOUD CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php continuous_integration/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+
+  google-server-test-suite:
+    name: Google SERVER Python regression, PHP validation and mirror checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root Google SERVER CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_server_ecosystem/ci_google_server_ecosystem.php
+      - name: Run backend Google SERVER CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_server_ecosystem/ci_google_server_ecosystem.php
+      - name: Verify mirrored Google SERVER CI files
+        run: |
+          cmp ci_google_server_ecosystem/ci_google_server_ecosystem.py backend/ci_google_server_ecosystem/ci_google_server_ecosystem.py
+          cmp ci_google_server_ecosystem/ci_google_server_ecosystem.php backend/ci_google_server_ecosystem/ci_google_server_ecosystem.php
+          cmp ci_google_server_ecosystem/README.md backend/ci_google_server_ecosystem/README.md
+
   google-ecosystem-regression-tests:
-    name: Google provider registry, Python tests and PHP contract
+    name: Google ecosystem backend regression tests and PHP contract
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -188,6 +419,11 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run Google ecosystem backend tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest backend/test/test_google_core_ecosystem.py backend/test/test_google_ecosystem -q
       - name: Run root Google Ecosystem CI
         env:
           PYTHON: python
@@ -198,8 +434,7 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
-      - name: Verify mirrored CI and workflow files
+      - name: Verify mirrored CI runners
         run: |
           cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py
           cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
-          cmp workflow/test_google_ecosystem/test_google_ecosystem.yml backend/workflow/test_google_ecosystem/test_google_ecosystem.yml
