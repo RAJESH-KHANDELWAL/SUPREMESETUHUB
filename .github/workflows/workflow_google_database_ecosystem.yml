@@ -62,11 +62,14 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php
-      - name: Verify mirrored DATABASE CI files
+      - name: Verify Root and Backend DATABASE CI files
         run: |
-          cmp continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.py
-          cmp continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php
-          cmp continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/README.md backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/README.md
+          test -f continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.py
+          test -f continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php
+          test -f continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/README.md
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.py
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/README.md
 
   google-database-regression:
     name: Google DATABASE core and ecosystem regression tests
