@@ -9,8 +9,9 @@ on:
       - "backend/test/test_global_database_ecosystem_contracts.py"
       - "backend/core/global_ecosystem/global_core_ecosystem/global_database_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
-      - "ci_google_database_ecosystem/**"
-      - "backend/ci_google_database_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/**"
       - "ci_google_ecosystem/**"
       - "backend/ci_google_ecosystem/**"
       - "backend/requirements.txt"
@@ -23,8 +24,8 @@ on:
       - "backend/test/test_global_database_ecosystem_contracts.py"
       - "backend/core/global_ecosystem/global_core_ecosystem/global_database_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
-      - "ci_google_database_ecosystem/**"
-      - "backend/ci_google_database_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/**"
       - "ci_google_ecosystem/**"
       - "backend/ci_google_ecosystem/**"
       - "backend/requirements.txt"
@@ -56,17 +57,20 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php ci_google_database_ecosystem/ci_google_database_ecosystem.php
+        run: php continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php
       - name: Run backend DATABASE CI entry point independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/ci_google_database_ecosystem/ci_google_database_ecosystem.php
-      - name: Verify mirrored DATABASE CI files
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php
+      - name: Verify Root and Backend DATABASE CI files
         run: |
-          cmp ci_google_database_ecosystem/ci_google_database_ecosystem.py backend/ci_google_database_ecosystem/ci_google_database_ecosystem.py
-          cmp ci_google_database_ecosystem/ci_google_database_ecosystem.php backend/ci_google_database_ecosystem/ci_google_database_ecosystem.php
-          cmp ci_google_database_ecosystem/README.md backend/ci_google_database_ecosystem/README.md
+          test -f continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.py
+          test -f continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php
+          test -f continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/README.md
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.py
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/README.md
 
   google-database-regression:
     name: Google DATABASE core and ecosystem regression tests

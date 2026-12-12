@@ -38,9 +38,9 @@ def main() -> int:
         print("\n".join(f"  - {path}" for path in missing), file=sys.stderr)
         return 2
     mirror_pairs = (
-        (root / "continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py", root / "backend/continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py"),
-        (root / "continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php", root / "backend/continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php"),
-        (root / "continuous_integration/ci_google_storage_ecosystem/README.md", root / "backend/continuous_integration/ci_google_storage_ecosystem/README.md"),
+        (root / "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py", root / "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py"),
+        (root / "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php", root / "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php"),
+        (root / "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md", root / "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md"),
     )
     for primary, mirror in mirror_pairs:
         if not primary.is_file() or not mirror.is_file() or primary.read_bytes() != mirror.read_bytes():

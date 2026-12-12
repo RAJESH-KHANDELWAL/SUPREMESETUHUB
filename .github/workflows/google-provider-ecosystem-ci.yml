@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - "ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
       - "backend/global_ecosystem/google_ecosystem/official_source_sync.py"
       - ".github/workflows/google-provider-ecosystem-ci.yml"
@@ -21,8 +21,8 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - "ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
       - "backend/global_ecosystem/google_ecosystem/official_source_sync.py"
       - ".github/workflows/google-provider-ecosystem-ci.yml"
@@ -47,14 +47,14 @@ jobs:
       - name: Validate root entry point against Google's live API Discovery directory
         env:
           PYTHON: python
-        run: php ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+        run: php continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
       - name: Validate backend entry point against Google's live API Discovery directory
         env:
           PYTHON: python
-        run: php backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
       - name: Verify root and backend provider entry points exist
         run: |
-          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
-          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
-          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
-          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
