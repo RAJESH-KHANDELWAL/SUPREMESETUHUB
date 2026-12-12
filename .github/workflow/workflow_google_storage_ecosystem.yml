@@ -83,17 +83,25 @@ jobs:
           cmp "${root}/ci_google_storage_ecosystem.py" "${backend}/ci_google_storage_ecosystem.py"
           cmp "${root}/ci_google_storage_ecosystem.php" "${backend}/ci_google_storage_ecosystem.php"
           cmp "${root}/README.md" "${backend}/README.md"
-      - name: Verify all six Google Storage workflow package mirrors
+      - name: Verify six top-level Google Storage workflow mirrors and package folders
         shell: bash
         run: |
           set -euo pipefail
           source=".github/workflows/workflow_google_storage_ecosystem.yml"
           for copy in \
-            .github/workflows/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
-            .github/workflow/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
-            workflow/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
-            backend/.github/workflows/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
-            backend/.github/workflow/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
-            backend/workflow/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml; do
+            .github/workflow/workflow_google_storage_ecosystem.yml \
+            workflow/workflow_google_storage_ecosystem.yml \
+            backend/.github/workflows/workflow_google_storage_ecosystem.yml \
+            backend/.github/workflow/workflow_google_storage_ecosystem.yml \
+            backend/workflow/workflow_google_storage_ecosystem.yml; do
+            test -f "${copy}"
             cmp "${source}" "${copy}"
+          done
+          for package in \
+            .github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem \
+            workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem \
+            backend/.github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem \
+            backend/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem; do
+            test -f "${package}/README.md"
+            test ! -f "${package}/workflow_google_storage_ecosystem.yml"
           done
