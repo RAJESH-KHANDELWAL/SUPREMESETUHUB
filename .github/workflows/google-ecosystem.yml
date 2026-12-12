@@ -22,6 +22,8 @@ on:
       - "backend/test/test_google_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
+      - "ci_google_provider_ecosystem/**"
+      - "backend/ci_google_provider_ecosystem/**"
       - ".github/workflows/google-ecosystem.yml"
       - ".github/workflow/test_google_ecosystem/test_google_ecosystem.yml"
       - "workflow/test_google_ecosystem/test_google_ecosystem.yml"
