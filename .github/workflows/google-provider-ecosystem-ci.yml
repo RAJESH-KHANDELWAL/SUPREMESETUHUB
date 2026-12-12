@@ -12,8 +12,8 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - "ci_google_provider_ecosystem/**"
-      - "backend/ci_google_provider_ecosystem/**"
+      - "ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/ci_google_ecosystem/ci_google_provider_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
       - "backend/global_ecosystem/google_ecosystem/official_source_sync.py"
       - ".github/workflows/google-provider-ecosystem-ci.yml"
