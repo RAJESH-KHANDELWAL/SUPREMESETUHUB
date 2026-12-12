@@ -11,6 +11,7 @@ on:
       - "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/**"
       - "ci_google_ecosystem/**"
       - "backend/ci_google_ecosystem/**"
       - "backend/requirements.txt"

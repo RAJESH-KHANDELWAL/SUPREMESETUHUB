@@ -3,8 +3,22 @@ name: GOOGLE ENGINE ECOSYSTEM TESTS
 on:
   push:
     branches: [main]
+    paths:
+      - "continuous_integration/ci_google_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/**"
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
   pull_request:
     branches: [main]
+    paths:
+      - "continuous_integration/ci_google_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/**"
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_global_supreme_ecosystem_catalog.py"
   workflow_dispatch:
 
 permissions:
