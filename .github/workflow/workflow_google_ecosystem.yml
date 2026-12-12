@@ -28,15 +28,25 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
-      - name: Run all eight Google ecosystem regression suites through root Python entry point
+      - name: Run Google backend tests from backend/test
+        env:
+          PYTHONPATH: .
+        run: python -m pytest backend/test/test_google_core_ecosystem.py backend/test/test_google_ecosystem -q
+      - name: Run all seven orchestrated Google ecosystem regression suites through root Python entry point
         env:
           PYTHONPATH: .
         run: python continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
-      - name: Run all eight Google ecosystem regression suites through root PHP entry point
+      - name: Run all seven orchestrated Google ecosystem regression suites through root PHP entry point
         env:
           PYTHON: python
           PYTHONPATH: .
         run: php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
+      - name: Run Google Provider CI independently at root and backend
+        env:
+          PYTHON: python
+        run: |
+          php ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+          php backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
       - name: Verify all eight root and backend CI package entry points
         shell: bash
         run: |

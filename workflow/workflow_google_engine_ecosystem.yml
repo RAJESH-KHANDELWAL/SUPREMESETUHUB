@@ -56,3 +56,13 @@ jobs:
 
       - name: Run Google ENGINE PHP ecosystem tests
         run: php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
+      - name: Run root Google ENGINE CI runner
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Run backend Google ENGINE CI runner independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php

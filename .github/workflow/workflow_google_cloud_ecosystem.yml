@@ -1,4 +1,4 @@
-name: GOOGLE CLOUD ECOSYSTEM TESTS
+name: GOOGLE CLOUD ECOSYSTEM WORKFLOW
 
 on:
   push:
@@ -33,8 +33,13 @@ jobs:
           PYTHONPATH: .
         run: |
           python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem continuous_integration/ci_google_cloud_ecosystem
-      - name: Run mirrored Google CLOUD CI
+      - name: Run root Google CLOUD CI
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+        run: php continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+      - name: Run backend Google CLOUD CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
