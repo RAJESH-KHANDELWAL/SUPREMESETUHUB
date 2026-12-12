@@ -1,7 +1,7 @@
-name: GOOGLE CLOUD ECOSYSTEM TESTS
+name: GOOGLE CLOUD ECOSYSTEM WORKFLOW
 
 on:
-  push:
+  google-cloud-workflow:
     branches: [main]
   pull_request:
     branches: [main]

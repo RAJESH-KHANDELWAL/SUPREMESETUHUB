@@ -14,12 +14,13 @@ on:
       - "backend/workflow/workflow_google_ecosystem.yml"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "backend/test/test_global_server_service_types.py"
+      - "backend/test/test_google_core_ecosystem.py"
+      - "backend/test/test_google_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
   pull_request:
     branches: [main]
-    paths:
   workflow_dispatch:
 
 permissions:
@@ -102,7 +103,6 @@ jobs:
           fi
           echo "GOOGLE ECOSYSTEM MASTER: PASS (all child workflows succeeded)"
 
-jobs:
   validate-google-master:
     name: YAML syntax, master mirrors and Storage runner parity
     runs-on: ubuntu-latest
@@ -127,6 +127,11 @@ jobs:
         run: |
           python continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
           php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
+      - name: Run Google backend tests from backend/test
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest backend/test/test_google_core_ecosystem.py backend/test/test_google_ecosystem -q
       - name: Validate YAML syntax for all Google ecosystem workflows
         run: |
           ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' \
@@ -165,3 +170,36 @@ jobs:
           grep -q "'provider'" backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
           grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
           grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
+
+  google-ecosystem-regression-tests:
+    name: Google provider registry, Python tests and PHP contract
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root Google Ecosystem CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+      - name: Run backend mirror Google Ecosystem CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+      - name: Verify mirrored CI and workflow files
+        run: |
+          cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py
+          cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+          cmp workflow/test_google_ecosystem/test_google_ecosystem.yml backend/workflow/test_google_ecosystem/test_google_ecosystem.yml
