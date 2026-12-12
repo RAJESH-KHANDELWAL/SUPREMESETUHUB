@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-"""Run focused offline regression tests for the Google CORE, API, ENGINE, STORAGE, SERVER, CLOUD and DATABASE ecosystems."""
+"""Run focused offline regression tests for all eight Google ecosystems."""
 from __future__ import annotations
-
 import argparse
 import subprocess
 import sys
@@ -35,29 +34,38 @@ TESTS = {
     ],
 }
 
-
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("ecosystem", choices=(*TESTS, "all"), nargs="?", default="all")
+    parser.add_argument("ecosystem", choices=(*TESTS, "provider", "all"), nargs="?", default="all")
     args = parser.parse_args()
-    selected = list(TESTS) if args.ecosystem == "all" else [args.ecosystem]
-    missing = [
-        path for name in selected for path in TESTS[name]
-        if not (ROOT / path).is_file()
-    ]
+    selected = list(TESTS) if args.ecosystem == "all" else ([] if args.ecosystem == "provider" else [args.ecosystem])
+    if args.ecosystem in ("all", "provider"):
+        selected_provider = True
+    else:
+        selected_provider = False
+    missing = [p for name in selected for p in TESTS[name] if not (ROOT / p).is_file()]
     if missing:
         print("GOOGLE ECOSYSTEM CI: required test files missing:", file=sys.stderr)
-        print("\n".join(f" - {path}" for path in missing), file=sys.stderr)
+        print("\n".join(f" - {p}" for p in missing), file=sys.stderr)
         return 2
-    command = [
-        sys.executable, "-m", "pytest", "-q", "--import-mode=importlib",
-        *(str(ROOT / path) for name in selected for path in TESTS[name]),
-    ]
-    print("Google ecosystems selected: " + ", ".join(selected), flush=True)
-    result = subprocess.run(command, cwd=ROOT, check=False)
-    print("GOOGLE ECOSYSTEM CI: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
-    return result.returncode
-
+    if selected:
+        command = [sys.executable, "-m", "pytest", "-q", "--import-mode=importlib",
+                   *(str(ROOT / p) for name in selected for p in TESTS[name])]
+        print("Google ecosystems selected: " + ", ".join(selected), flush=True)
+        result = subprocess.run(command, cwd=ROOT, check=False)
+        if result.returncode:
+            print(f"GOOGLE ECOSYSTEM CI: FAIL ({result.returncode})", file=sys.stderr)
+            return result.returncode
+    if selected_provider:
+        provider = ROOT / "backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py"
+        if not provider.is_file():
+            print(f"Google Provider CI runner missing: {provider}", file=sys.stderr)
+            return 2
+        result = subprocess.run([sys.executable, str(provider)], cwd=ROOT, check=False)
+        if result.returncode:
+            return result.returncode
+    print("GOOGLE ECOSYSTEM CI: PASS")
+    return 0
 
 if __name__ == "__main__":
     raise SystemExit(main())
