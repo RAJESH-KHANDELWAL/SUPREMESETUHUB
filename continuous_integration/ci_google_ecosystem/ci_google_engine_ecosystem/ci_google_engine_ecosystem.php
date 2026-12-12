@@ -48,5 +48,12 @@ foreach ($phpFiles as $file) {
     if ($exitCode !== 0) fail('PHP syntax check failed: ' . $file, $exitCode);
 }
 echo 'PHP SYNTAX CHECK: ' . count($phpFiles) . " file(s) passed\n";
-echo "GOOGLE ENGINE CI RESULT: PASS\n";
+
+$phpRegression = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_engine_ecosystem.php';
+if (!is_file($phpRegression)) fail('Google ENGINE PHP regression test is missing: ' . $phpRegression);
+echo "GOOGLE ENGINE CI: PHP ecosystem regression test\n";
+$phpTestExit = runCommand([PHP_BINARY, $phpRegression], $repoRoot);
+if ($phpTestExit !== 0) fail('Google ENGINE PHP regression test failed.', $phpTestExit);
+
+echo "GOOGLE ENGINE CI RESULT: PASS (Python regression + PHP regression + PHP syntax)\n";
 exit(0);
