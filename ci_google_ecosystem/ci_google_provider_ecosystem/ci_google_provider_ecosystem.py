@@ -4,8 +4,14 @@ from pathlib import Path
 import runpy
 import sys
 
-runner = Path(__file__).resolve().parents[2] / "backend" / "ci_google_provider_ecosystem" / "ci_google_provider_ecosystem.py"
+runner = (
+    Path(__file__).resolve().parents[2]
+    / "backend"
+    / "ci_google_ecosystem"
+    / "ci_google_provider_ecosystem"
+    / "ci_google_provider_ecosystem.py"
+)
 if not runner.is_file():
-    raise SystemExit("Backend Google Provider Ecosystem CI runner is missing.")
+    raise SystemExit(f"Backend Google Provider Ecosystem CI runner is missing: {runner}")
 sys.argv[0] = str(runner)
 runpy.run_path(str(runner), run_name="__main__")
