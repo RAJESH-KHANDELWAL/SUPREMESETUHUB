@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Repository-root PHP entry point for Google Provider Ecosystem CI. */
-$runner = dirname(__DIR__, 2) . '/backend/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php';
+$runner = dirname(__DIR__, 2) . '/backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php';
 if (!is_file($runner)) {
     fwrite(STDERR, "Backend Google Provider Ecosystem CI runner is missing.\n");
     exit(2);
