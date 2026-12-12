@@ -37,7 +37,7 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
-      - name: Verify all eight root and backend CI package mirrors
+      - name: Verify all eight root and backend CI package entry points
         shell: bash
         run: |
           set -euo pipefail
@@ -48,14 +48,23 @@ jobs:
             for file in "${folder}.py" "${folder}.php" README.md; do
               test -f "${root}/${file}"
               test -f "${backend}/${file}"
-              cmp "${root}/${file}" "${backend}/${file}"
             done
+            cmp "${root}/README.md" "${backend}/README.md"
             php -l "${root}/${folder}.php"
             php -l "${backend}/${folder}.php"
             python -m py_compile "${root}/${folder}.py" "${backend}/${folder}.py"
+            if [[ "${ecosystem}" == "provider" || "${ecosystem}" == "database" ]]; then
+              grep -Fq "backend/continuous_integration/ci_google_ecosystem/${folder}/${folder}.py" "${root}/${folder}.py"
+              grep -Fq "backend/continuous_integration/ci_google_ecosystem/${folder}/${folder}.php" "${root}/${folder}.php"
+            else
+              cmp "${root}/${folder}.py" "${backend}/${folder}.py"
+              cmp "${root}/${folder}.php" "${backend}/${folder}.php"
+            fi
           done
       - name: Verify workflow and test mirrors
+        shell: bash
         run: |
+          set -euo pipefail
           for copy in .github/workflow workflow backend/.github/workflow backend/.github/workflows backend/workflow; do
             cmp .github/workflows/workflow_google_ecosystem.yml "${copy}/workflow_google_ecosystem.yml"
             cmp .github/workflows/test_google_ecosystem.yml "${copy}/test_google_ecosystem.yml"
