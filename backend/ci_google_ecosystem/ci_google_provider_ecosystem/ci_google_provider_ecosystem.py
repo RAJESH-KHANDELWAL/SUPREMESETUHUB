@@ -20,7 +20,7 @@ SYNC_MODULE = ROOT / "backend/global_ecosystem/google_ecosystem/official_source_
 DISCOVERY_URL = "https://discovery.googleapis.com/discovery/v1/apis"
 OFFICIAL_SUFFIXES = (
     "google.com", "googleapis.com", "google.dev", "android.com",
-    "youtube.com", "google",
+    "youtube.com", "chrome.com", "google",
 )
 
 
