@@ -3,7 +3,10 @@ import pytest
 from backend.server.global_ecosystem.global_server_ecosystem import (
     EcosystemService, get_provider, get_service_type, list_providers, list_service_types,
 )
-EXPECTED_SERVICE_NAMES = {"VPN SERVER", "VPS SERVER", "CLOUD SERVER", "WEB SERVER", "CLOUD WEB SERVER"}
+EXPECTED_SERVICE_NAMES = {
+    "VPN SERVER", "VPS SERVER", "CLOUD SERVER", "WEB SERVER", "CLOUD WEB SERVER",
+    "DEDICATED SERVER", "EDGE SERVER", "APPLICATION SERVER", "DATABASE SERVER",
+}
 def test_service_type_catalog_contains_requested_server_types():
     service_types = list_service_types()
     assert {item["name"] for item in service_types} == EXPECTED_SERVICE_NAMES
