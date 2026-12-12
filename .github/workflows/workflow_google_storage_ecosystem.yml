@@ -24,7 +24,7 @@ on:
       - ".github/workflows/workflow_google_storage_ecosystem.yml"
       - ".github/workflow/workflow_google_storage_ecosystem.yml"
       - "workflow/workflow_google_storage_ecosystem.yml"
-      - "backend/.github/workflows/workflow_google_storage_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_storage_ecosystem.yml"
       - "backend/.github/workflow/workflow_google_storage_ecosystem.yml"
       - "backend/workflow/workflow_google_storage_ecosystem.yml"
   workflow_dispatch:
