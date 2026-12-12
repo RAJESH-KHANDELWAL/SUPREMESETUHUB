@@ -18,6 +18,7 @@ on:
       - "backend/workflow/workflow_google_ecosystem.yml"
       - "backend/workflow/test_google_ecosystem.yml"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/test/test_global_server_service_types.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
@@ -38,6 +39,7 @@ on:
       - "backend/workflow/workflow_google_ecosystem.yml"
       - "backend/workflow/test_google_ecosystem.yml"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/test/test_global_server_service_types.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
   workflow_dispatch:
 
@@ -67,8 +69,8 @@ jobs:
           PYTHONPATH: .
           PYTHON: python
         run: |
-          python continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py all
-          php continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php all
+          python continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+          php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
       - name: Validate YAML syntax for all Google ecosystem workflows
         run: |
           ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' \
@@ -106,5 +108,5 @@ jobs:
         run: |
           grep -q '"provider"' backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py
           grep -q "'provider'" backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
-          grep -q "backend/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py
-          grep -q "backend/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+          grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py
+          grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php

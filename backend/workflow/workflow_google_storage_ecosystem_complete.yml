@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - "backend/test/test_global_server_service_types.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
@@ -22,6 +23,7 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - "backend/test/test_global_server_service_types.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py"
@@ -63,7 +65,7 @@ jobs:
       - name: Run shared Google ecosystem STORAGE regression tests
         env:
           PYTHONPATH: .
-        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py storage
+        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py storage
       - name: Run root Google STORAGE CI independently
         env:
           PYTHON: python
