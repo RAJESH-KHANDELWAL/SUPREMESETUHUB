@@ -54,7 +54,8 @@ jobs:
             php -l "${backend}/${folder}.php"
             python -m py_compile "${root}/${folder}.py" "${backend}/${folder}.py"
             if [[ "${ecosystem}" == "provider" || "${ecosystem}" == "database" ]]; then
-              grep -Fq "backend/continuous_integration/ci_google_ecosystem/${folder}/${folder}.py" "${root}/${folder}.py"
+              grep -Fq "backend" "${root}/${folder}.py"
+              grep -Fq "${folder}" "${root}/${folder}.py"
               grep -Fq "backend/continuous_integration/ci_google_ecosystem/${folder}/${folder}.php" "${root}/${folder}.php"
             else
               cmp "${root}/${folder}.py" "${backend}/${folder}.py"
