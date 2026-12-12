@@ -18,6 +18,7 @@ on:
       - "backend/workflow/workflow_google_ecosystem.yml"
       - "backend/workflow/test_google_ecosystem.yml"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/test/test_global_server_service_types.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
@@ -38,6 +39,7 @@ on:
       - "backend/workflow/workflow_google_ecosystem.yml"
       - "backend/workflow/test_google_ecosystem.yml"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/test/test_global_server_service_types.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
   workflow_dispatch:
 
