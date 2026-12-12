@@ -1,0 +1,101 @@
+name: GOOGLE STORAGE ECOSYSTEM COMPLETE CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - "backend/test/test_global_server_service_types.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "backend/requirements.txt"
+      - ".github/workflows/google-storage-ecosystem-complete-ci.yml"
+      - ".github/workflow/workflow_google_storage_ecosystem_complete.yml"
+      - "workflow/workflow_google_storage_ecosystem_complete.yml"
+      - "backend/.github/workflow/workflow_google_storage_ecosystem_complete.yml"
+      - "backend/.github/workflows/workflow_google_storage_ecosystem_complete.yml"
+      - "backend/workflow/workflow_google_storage_ecosystem_complete.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - "backend/test/test_global_server_service_types.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py"
+      - "backend/requirements.txt"
+      - ".github/workflows/google-storage-ecosystem-complete-ci.yml"
+      - ".github/workflow/workflow_google_storage_ecosystem_complete.yml"
+      - "workflow/workflow_google_storage_ecosystem_complete.yml"
+      - "backend/.github/workflow/workflow_google_storage_ecosystem_complete.yml"
+      - "backend/.github/workflows/workflow_google_storage_ecosystem_complete.yml"
+      - "backend/workflow/workflow_google_storage_ecosystem_complete.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: google-storage-complete-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  google-storage-complete:
+    name: Google STORAGE Python, PHP, registry, catalog and mirror validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run shared Google ecosystem STORAGE regression tests
+        env:
+          PYTHONPATH: .
+        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py storage
+      - name: Run root Google STORAGE CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Run backend Google STORAGE CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Verify root/backend Python, PHP and README parity
+        run: |
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md
+      - name: Run canonical nested Google STORAGE CI entry points
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: |
+          php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          php -l continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          php -l backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          python -m py_compile continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          python -m py_compile backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+      - name: Verify Storage workflow mirrors
+        run: |
+          cmp .github/workflows/google-storage-ecosystem-complete-ci.yml .github/workflow/workflow_google_storage_ecosystem_complete.yml
+          cmp .github/workflows/google-storage-ecosystem-complete-ci.yml workflow/workflow_google_storage_ecosystem_complete.yml
+          cmp .github/workflows/google-storage-ecosystem-complete-ci.yml backend/.github/workflow/workflow_google_storage_ecosystem_complete.yml
+          cmp .github/workflows/google-storage-ecosystem-complete-ci.yml backend/.github/workflows/workflow_google_storage_ecosystem_complete.yml
+          cmp .github/workflows/google-storage-ecosystem-complete-ci.yml backend/workflow/workflow_google_storage_ecosystem_complete.yml

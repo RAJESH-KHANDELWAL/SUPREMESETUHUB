@@ -26,6 +26,7 @@ on:
       - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
       - "backend/global_ecosystem/google_ecosystem/official_source_sync.py"
       - ".github/workflows/google-provider-ecosystem-ci.yml"
+  workflow_dispatch:
 
 permissions:
   contents: read
