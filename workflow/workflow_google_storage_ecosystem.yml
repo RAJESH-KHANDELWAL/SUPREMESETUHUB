@@ -14,6 +14,12 @@ on:
       - "backend/.github/workflows/workflow_google_storage_ecosystem.yml"
       - "backend/.github/workflow/workflow_google_storage_ecosystem.yml"
       - "backend/workflow/workflow_google_storage_ecosystem.yml"
+      - ".github/workflows/workflow_google_storage_ecosystem/**"
+      - ".github/workflow/workflow_google_storage_ecosystem/**"
+      - "workflow/workflow_google_storage_ecosystem/**"
+      - "backend/.github/workflows/workflow_google_storage_ecosystem/**"
+      - "backend/.github/workflow/workflow_google_storage_ecosystem/**"
+      - "backend/workflow/workflow_google_storage_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -77,16 +83,17 @@ jobs:
           cmp "${root}/ci_google_storage_ecosystem.py" "${backend}/ci_google_storage_ecosystem.py"
           cmp "${root}/ci_google_storage_ecosystem.php" "${backend}/ci_google_storage_ecosystem.php"
           cmp "${root}/README.md" "${backend}/README.md"
-      - name: Verify all six Google Storage workflow mirrors
+      - name: Verify all six Google Storage workflow package mirrors
         shell: bash
         run: |
           set -euo pipefail
           source=".github/workflows/workflow_google_storage_ecosystem.yml"
           for copy in \
-            .github/workflow/workflow_google_storage_ecosystem.yml \
-            workflow/workflow_google_storage_ecosystem.yml \
-            backend/.github/workflows/workflow_google_storage_ecosystem.yml \
-            backend/.github/workflow/workflow_google_storage_ecosystem.yml \
-            backend/workflow/workflow_google_storage_ecosystem.yml; do
+            .github/workflows/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
+            .github/workflow/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
+            workflow/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
+            backend/.github/workflows/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
+            backend/.github/workflow/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
+            backend/workflow/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml; do
             cmp "${source}" "${copy}"
           done
