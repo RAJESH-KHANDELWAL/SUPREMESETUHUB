@@ -9,6 +9,15 @@ on:
       - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
       - "backend/global_ecosystem/google_ecosystem/official_source_sync.py"
       - ".github/workflows/google-provider-ecosystem-ci.yml"
+      - ".github/workflow/test_google_provider_ecosystem.yml"
+      - ".github/workflow/workflow_google_provider_ecosystem.yml"
+      - "workflow/test_google_provider_ecosystem.yml"
+      - "workflow/workflow_google_provider_ecosystem.yml"
+      - "backend/.github/workflow/test_google_provider_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_provider_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_provider_ecosystem.yml"
+      - "backend/workflow/test_google_provider_ecosystem.yml"
+      - "backend/workflow/workflow_google_provider_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
