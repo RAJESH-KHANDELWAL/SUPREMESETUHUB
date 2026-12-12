@@ -1,8 +1,7 @@
-# Google API Ecosystem Workflow
+# Google Workflow package
 
-This package contains the Google API ecosystem workflow mirror.
+This directory documents the Google ecosystem workflow package.
 
-- Canonical executable entrypoint: `.github/workflows/workflow_google_api_ecosystem.yml`.
-- Package YAML is synchronized across the six root/backend workflow locations.
-- GitHub Actions discovers the canonical flat entrypoint; nested package YAML is an organized mirror validated by the master workflow.
-- CI runners remain in the corresponding root and backend `continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/` directories.
+The executable GitHub Actions workflow is maintained as a flat YAML file in the repository workflow directories and mirrored in the backend workflow directories. Do not add a duplicate nested YAML file here.
+
+Package: Google ecosystem workflow.

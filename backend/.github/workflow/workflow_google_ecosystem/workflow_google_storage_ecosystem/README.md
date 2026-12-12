@@ -1,8 +1,5 @@
-# Google STORAGE Ecosystem Workflow
+# Google STORAGE Ecosystem Workflow Package
 
-This package contains the Google STORAGE ecosystem workflow mirror.
+This folder contains package documentation for the Google STORAGE ecosystem workflow.
 
-- Canonical executable entrypoint: `.github/workflows/workflow_google_storage_ecosystem.yml`.
-- Package YAML is synchronized across the six root/backend workflow locations.
-- GitHub Actions discovers the canonical flat entrypoint; nested package YAML is an organized mirror validated by the master workflow.
-- CI runners remain in the corresponding root and backend `continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/` directories.
+The executable workflow is maintained at `.github/workflows/workflow_google_storage_ecosystem.yml` and mirrored as a flat YAML file in the root and backend workflow locations. This package intentionally contains no duplicate YAML file.

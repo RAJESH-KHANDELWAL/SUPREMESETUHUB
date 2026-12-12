@@ -1,5 +1,7 @@
 # Google Ecosystem Workflow Packages
 
-This directory contains the eight ecosystem-specific workflow packages. Each package includes its synchronized workflow YAML and README.
+This directory contains the eight Google ecosystem workflow package folders.
 
-The executable GitHub Actions entrypoints remain the corresponding flat YAML files in the repository-root `.github/workflows/` directory. GitHub Actions does not discover workflow files in subdirectories. The master workflow validates all six mirrors.
+Each package folder contains its README only. The executable workflow YAML is maintained once in the root and backend `.github/workflows/` directories and mirrored as flat YAML files in the other workflow locations.
+
+GitHub Actions discovers executable workflow files only from `.github/workflows/`; nested package YAML copies are intentionally not stored. The master workflow validates package presence, mirror parity, and YAML syntax.
