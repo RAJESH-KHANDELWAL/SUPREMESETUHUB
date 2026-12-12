@@ -31,4 +31,4 @@ def test_service_facade_reports_catalogs_without_live_connection_claims():
     description = EcosystemService().describe()
     assert description["ecosystem"] == "GLOBAL_SERVER_ECOSYSTEM"
     assert {item["name"] for item in description["service_types"]} == EXPECTED_SERVICE_NAMES
-    assert description["live_connections_enabled"] is False
+    assert description["live_provider_connections_enabled"] is False
