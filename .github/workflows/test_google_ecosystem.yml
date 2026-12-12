@@ -1,0 +1,76 @@
+name: GOOGLE ECOSYSTEM MASTER WORKFLOW TESTS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/google-ecosystem-master.yml"
+      - ".github/workflows/test_google_ecosystem.yml"
+      - ".github/workflows/google-storage-ecosystem-complete-ci.yml"
+      - ".github/workflow/workflow_google_ecosystem.yml"
+      - ".github/workflow/test_google_ecosystem.yml"
+      - "workflow/workflow_google_ecosystem.yml"
+      - "workflow/test_google_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflow/test_google_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_ecosystem.yml"
+      - "backend/.github/workflows/test_google_ecosystem.yml"
+      - "backend/workflow/workflow_google_ecosystem.yml"
+      - "backend/workflow/test_google_ecosystem.yml"
+      - "backend/ci_google_storage_ecosystem/**"
+      - "ci_google_storage_ecosystem/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/workflows/google-ecosystem-master.yml"
+      - ".github/workflows/test_google_ecosystem.yml"
+      - ".github/workflows/google-storage-ecosystem-complete-ci.yml"
+      - ".github/workflow/workflow_google_ecosystem.yml"
+      - ".github/workflow/test_google_ecosystem.yml"
+      - "workflow/workflow_google_ecosystem.yml"
+      - "workflow/test_google_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflow/test_google_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_ecosystem.yml"
+      - "backend/.github/workflows/test_google_ecosystem.yml"
+      - "backend/workflow/workflow_google_ecosystem.yml"
+      - "backend/workflow/test_google_ecosystem.yml"
+      - "backend/ci_google_storage_ecosystem/**"
+      - "ci_google_storage_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-google-master:
+    name: YAML syntax, master mirrors and Storage runner parity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate YAML syntax for all Google ecosystem workflows
+        run: |
+          ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' \
+            .github/workflows/google-ecosystem-master.yml \
+            .github/workflows/test_google_ecosystem.yml \
+            .github/workflows/google-storage-ecosystem-complete-ci.yml \
+            .github/workflows/google-core-domain-tests.yml \
+            .github/workflows/google-api-ecosystem.yml \
+            .github/workflows/workflow_google_engine_ecosystem.yml \
+            .github/workflows/test-global-engine-ecosystem.yml \
+            .github/workflows/google-provider-ecosystem-ci.yml \
+            .github/workflows/workflow_google_provider_ecosystem.yml \
+            .github/workflows/google-server-ecosystem.yml \
+            .github/workflows/google-cloud-ecosystem.yml \
+            .github/workflows/workflow_google_database_ecosystem.yml
+      - name: Verify Master workflow mirrors
+        run: |
+          for copy in .github/workflow backend/.github/workflow backend/.github/workflows workflow backend/workflow; do
+            cmp .github/workflows/google-ecosystem-master.yml "$copy/workflow_google_ecosystem.yml"
+            cmp .github/workflows/test_google_ecosystem.yml "$copy/test_google_ecosystem.yml"
+          done
+      - name: Verify Storage runner mirrors
+        run: |
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
