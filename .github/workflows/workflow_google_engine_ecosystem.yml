@@ -6,7 +6,7 @@ on:
     paths:
       - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
       - "ci_google_engine_ecosystem/**"
-      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/continuous_integration/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
       - "backend/requirements.txt"
       - "backend/test/test_global_engine_ecosystem.py"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
@@ -26,7 +26,7 @@ on:
     paths:
       - "backend/engine/global_ecosystem/global_engine_ecosystem/**"
       - "ci_google_engine_ecosystem/**"
-      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/continuous_integration/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
       - "backend/test/test_global_supreme_ecosystem_catalog.py"
       - "backend/test/test_global_engine_ecosystem.py"
       - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"

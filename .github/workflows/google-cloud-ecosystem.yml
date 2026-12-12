@@ -8,8 +8,8 @@ on:
       - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
       - "backend/ci_google_cloud_ecosystem/**"
       - "ci_google_cloud_ecosystem/**"
-      - "continuous_integration/ci_google_cloud_ecosystem/**"
-      - "backend/continuous_integration/ci_google_cloud_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
       - "backend/test/test_google_cloud_ecosystem.py"
       - ".github/workflows/google-cloud-ecosystem.yml"
   pull_request:
@@ -19,8 +19,8 @@ on:
       - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
       - "backend/ci_google_cloud_ecosystem/**"
       - "ci_google_cloud_ecosystem/**"
-      - "continuous_integration/ci_google_cloud_ecosystem/**"
-      - "backend/continuous_integration/ci_google_cloud_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
       - "backend/test/test_google_cloud_ecosystem.py"
   workflow_dispatch:
 
@@ -54,4 +54,4 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+        run: php continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php

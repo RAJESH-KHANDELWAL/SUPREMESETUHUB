@@ -32,14 +32,14 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+        run: php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
       - name: Run Google Storage backend mirror CI
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
       - name: Verify mirrored Google Storage CI files
         run: |
-          cmp continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
-          cmp continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-          cmp continuous_integration/ci_google_storage_ecosystem/README.md backend/continuous_integration/ci_google_storage_ecosystem/README.md
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md

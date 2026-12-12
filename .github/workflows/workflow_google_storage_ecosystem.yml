@@ -37,9 +37,9 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+        run: php backend/continuous_integration/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
       - name: Verify root/backend CI mirrors
         run: |
-          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
-          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-          cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/continuous_integration/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/continuous_integration/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp ci_google_storage_ecosystem/README.md backend/continuous_integration/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md

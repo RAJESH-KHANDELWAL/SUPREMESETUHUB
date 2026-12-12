@@ -52,15 +52,15 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+        run: php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
       - name: Run backend mirror Google Ecosystem CI
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
       - name: Verify mirrored CI and workflow files
         run: |
-          cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py
-          cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+          cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
+          cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
           cmp .github/workflow/test_google_ecosystem/test_google_ecosystem.yml workflow/test_google_ecosystem/test_google_ecosystem.yml
           cmp workflow/test_google_ecosystem/test_google_ecosystem.yml backend/workflow/test_google_ecosystem/test_google_ecosystem.yml
