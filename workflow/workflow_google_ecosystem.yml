@@ -10,8 +10,10 @@ on:
       - "backend/.github/workflows/workflow_google_ecosystem.yml"
       - "backend/.github/workflow/workflow_google_ecosystem.yml"
       - "backend/workflow/workflow_google_ecosystem.yml"
+      - ".github/workflows/workflow_google_ecosystem/**"
       - ".github/workflow/workflow_google_ecosystem/**"
       - "workflow/workflow_google_ecosystem/**"
+      - "backend/.github/workflows/workflow_google_ecosystem/**"
       - "backend/.github/workflow/workflow_google_ecosystem/**"
       - "backend/workflow/workflow_google_ecosystem/**"
   pull_request:
@@ -38,8 +40,10 @@ jobs:
         run: |
           set -euo pipefail
           bases=(
+            ".github/workflows/workflow_google_ecosystem"
             ".github/workflow/workflow_google_ecosystem"
             "workflow/workflow_google_ecosystem"
+            "backend/.github/workflows/workflow_google_ecosystem"
             "backend/.github/workflow/workflow_google_ecosystem"
             "backend/workflow/workflow_google_ecosystem"
           )
