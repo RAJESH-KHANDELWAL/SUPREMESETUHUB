@@ -87,4 +87,5 @@ jobs:
         run: |
           grep -q '"provider"' backend/ci_google_ecosystem/ci_google_ecosystem.py
           grep -q "'provider'" backend/ci_google_ecosystem/ci_google_ecosystem.php
-          cmp ci_google_ecosystem/ci_google_ecosystem.py backend/ci_google_ecosystem/ci_google_ecosystem.py || true
+          grep -q "backend/ci_google_ecosystem" ci_google_ecosystem/ci_google_ecosystem.py
+          grep -q "backend/ci_google_ecosystem" ci_google_ecosystem/ci_google_ecosystem.php
