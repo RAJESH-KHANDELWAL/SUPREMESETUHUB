@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 REGISTRY = ROOT / "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
 SYNC_MODULE = ROOT / "backend/global_ecosystem/google_ecosystem/official_source_sync.py"
 DISCOVERY_URL = "https://discovery.googleapis.com/discovery/v1/apis"
