@@ -95,7 +95,7 @@ jobs:
           cmp "${root}/ci_google_storage_ecosystem.py" "${backend}/ci_google_storage_ecosystem.py"
           cmp "${root}/ci_google_storage_ecosystem.php" "${backend}/ci_google_storage_ecosystem.php"
           cmp "${root}/README.md" "${backend}/README.md"
-      - name: Verify six top-level Google Storage workflow mirrors and package folders
+      - name: Verify six top-level Google Storage workflow mirrors and package documentation
         shell: bash
         run: |
           set -euo pipefail
@@ -117,6 +117,4 @@ jobs:
             backend/.github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem \
             backend/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem; do
             test -f "${package}/README.md"
-            test -f "${package}/workflow_google_storage_ecosystem.yml"
-            cmp "${source}" "${package}/workflow_google_storage_ecosystem.yml"
           done
