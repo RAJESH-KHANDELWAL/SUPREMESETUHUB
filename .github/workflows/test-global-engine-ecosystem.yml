@@ -46,3 +46,36 @@ jobs:
         run: |
           cmp continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
           cmp continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/continuous_integration/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+
+  google-storage:
+    name: Google STORAGE Python/PHP, catalog, registry and mirrored CI
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run root Google STORAGE CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Run backend Google STORAGE CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Verify mirrored Google STORAGE CI files
+        run: |
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
