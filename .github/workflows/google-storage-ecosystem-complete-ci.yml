@@ -63,7 +63,7 @@ jobs:
       - name: Run shared Google ecosystem STORAGE regression tests
         env:
           PYTHONPATH: .
-        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.py storage
+        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py storage
       - name: Run root Google STORAGE CI independently
         env:
           PYTHON: python
