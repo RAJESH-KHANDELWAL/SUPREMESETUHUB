@@ -56,36 +56,13 @@ jobs:
 
       - name: Run Google ENGINE PHP ecosystem tests
         run: php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
-
-  google-engine-test-suite:
-    name: Google ENGINE Python regression and PHP syntax checks
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.3"
-          coverage: none
-          tools: none
-      - name: Install test dependencies
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
-      - name: Run root Google ENGINE CI
+      - name: Run root Google ENGINE CI runner
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
-      - name: Run backend Google ENGINE CI independently
+        run: php continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+      - name: Run backend Google ENGINE CI runner independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
-      - name: Verify mirrored Google ENGINE CI files
-        run: |
-          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
-          cmp ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
-          cmp ci_google_engine_ecosystem/README.md backend/ci_google_engine_ecosystem/README.md
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php

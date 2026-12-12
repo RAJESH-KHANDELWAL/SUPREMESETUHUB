@@ -1,7 +1,7 @@
 name: GOOGLE SERVER ECOSYSTEM WORKFLOW
 
 on:
-  google-server-workflow:
+  push:
     branches: [main]
   pull_request:
     branches: [main]
@@ -32,14 +32,14 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php ci_google_server_ecosystem/ci_google_server_ecosystem.php
+        run: php continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php
       - name: Run backend Google SERVER CI independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/ci_google_server_ecosystem/ci_google_server_ecosystem.php
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php
       - name: Verify mirrored Google SERVER CI files
         run: |
           cmp ci_google_server_ecosystem/ci_google_server_ecosystem.py backend/ci_google_server_ecosystem/ci_google_server_ecosystem.py
-          cmp ci_google_server_ecosystem/ci_google_server_ecosystem.php backend/ci_google_server_ecosystem/ci_google_server_ecosystem.php
+          cmp continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php
           cmp ci_google_server_ecosystem/README.md backend/ci_google_server_ecosystem/README.md
