@@ -107,6 +107,6 @@ jobs:
       - name: Verify shared orchestrator supports all eight ecosystems
         run: |
           grep -q '"provider"' backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
-          grep -q "'provider'" backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+          grep -q "'provider'" backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
           grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
-          grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem.php
+          grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
