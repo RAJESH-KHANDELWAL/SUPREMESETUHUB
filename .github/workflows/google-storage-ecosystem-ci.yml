@@ -21,7 +21,7 @@ on:
       - "backend/workflow/workflow_google_storage_ecosystem.yml"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "ci_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "backend/ci_google_ecosystem/**"
       - ".github/workflows/google-storage-ecosystem-ci.yml"
       - ".github/workflow/google_storage_ecosystem.yml"
@@ -46,7 +46,7 @@ on:
       - "backend/workflow/workflow_google_storage_ecosystem.yml"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "ci_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "backend/ci_google_ecosystem/**"
       - ".github/workflows/google-storage-ecosystem-ci.yml"
       - ".github/workflow/google_storage_ecosystem.yml"
@@ -90,9 +90,9 @@ jobs:
       - name: Run backend Google STORAGE CI entry point independently
         env:
           PYTHON: python
-        run: php backend/continuous_integration/ci_google_ecosystem/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
       - name: Verify mirrored CI runners and README
         run: |
-          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/continuous_integration/ci_google_ecosystem/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
-          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/continuous_integration/ci_google_ecosystem/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md backend/continuous_integration/ci_google_ecosystem/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md
