@@ -8,7 +8,17 @@ on:
   push:
     branches: [main]
     paths:
-      - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - ".github/workflow/test_google_storage_ecosystem.yml"
+      - ".github/workflow/workflow_google_storage_ecosystem.yml"
+      - "workflow/test_google_storage_ecosystem.yml"
+      - "workflow/workflow_google_storage_ecosystem.yml"
+      - "backend/.github/workflow/test_google_storage_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_storage_ecosystem.yml"
+      - "backend/.github/workflows/google-storage-ecosystem-ci.yml"
+      - "backend/.github/workflows/workflow_google_storage_ecosystem.yml"
+      - "backend/workflow/test_google_storage_ecosystem.yml"
+      - "backend/workflow/workflow_google_storage_ecosystem.yml"
       - "ci_google_storage_ecosystem/**"
       - "ci_google_ecosystem/**"
       - "backend/ci_google_storage_ecosystem/**"
@@ -23,7 +33,17 @@ on:
   pull_request:
     branches: [main]
     paths:
-      - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
+      - ".github/workflow/test_google_storage_ecosystem.yml"
+      - ".github/workflow/workflow_google_storage_ecosystem.yml"
+      - "workflow/test_google_storage_ecosystem.yml"
+      - "workflow/workflow_google_storage_ecosystem.yml"
+      - "backend/.github/workflow/test_google_storage_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_storage_ecosystem.yml"
+      - "backend/.github/workflows/google-storage-ecosystem-ci.yml"
+      - "backend/.github/workflows/workflow_google_storage_ecosystem.yml"
+      - "backend/workflow/test_google_storage_ecosystem.yml"
+      - "backend/workflow/workflow_google_storage_ecosystem.yml"
       - "ci_google_storage_ecosystem/**"
       - "ci_google_ecosystem/**"
       - "backend/ci_google_storage_ecosystem/**"
