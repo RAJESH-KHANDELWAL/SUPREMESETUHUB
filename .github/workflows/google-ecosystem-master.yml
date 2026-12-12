@@ -27,17 +27,11 @@ on:
       - "backend/test/test_global_database_ecosystem_contracts.py"
       - ".github/workflows/google-ecosystem-master.yml"
       - ".github/workflows/workflow_google_ecosystem.yml"
-      - ".github/workflows/test_google_ecosystem.yml"
       - ".github/workflow/workflow_google_ecosystem.yml"
-      - ".github/workflow/test_google_ecosystem.yml"
       - "workflow/workflow_google_ecosystem.yml"
-      - "workflow/test_google_ecosystem.yml"
       - "backend/.github/workflow/workflow_google_ecosystem.yml"
-      - "backend/.github/workflow/test_google_ecosystem.yml"
       - "backend/.github/workflows/workflow_google_ecosystem.yml"
-      - "backend/.github/workflows/test_google_ecosystem.yml"
       - "backend/workflow/workflow_google_ecosystem.yml"
-      - "backend/workflow/test_google_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
@@ -64,17 +58,11 @@ on:
       - "backend/test/test_global_database_ecosystem_contracts.py"
       - ".github/workflows/google-ecosystem-master.yml"
       - ".github/workflows/workflow_google_ecosystem.yml"
-      - ".github/workflows/test_google_ecosystem.yml"
       - ".github/workflow/workflow_google_ecosystem.yml"
-      - ".github/workflow/test_google_ecosystem.yml"
       - "workflow/workflow_google_ecosystem.yml"
-      - "workflow/test_google_ecosystem.yml"
       - "backend/.github/workflow/workflow_google_ecosystem.yml"
-      - "backend/.github/workflow/test_google_ecosystem.yml"
       - "backend/.github/workflows/workflow_google_ecosystem.yml"
-      - "backend/.github/workflows/test_google_ecosystem.yml"
       - "backend/workflow/workflow_google_ecosystem.yml"
-      - "backend/workflow/test_google_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
