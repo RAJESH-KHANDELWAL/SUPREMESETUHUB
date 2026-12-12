@@ -49,7 +49,6 @@ jobs:
               test -f "${root}/${file}"
               test -f "${backend}/${file}"
             done
-            cmp "${root}/README.md" "${backend}/README.md"
             php -l "${root}/${folder}.php"
             php -l "${backend}/${folder}.php"
             python -m py_compile "${root}/${folder}.py" "${backend}/${folder}.py"
@@ -58,6 +57,7 @@ jobs:
               grep -Fq "${folder}" "${root}/${folder}.py"
               grep -Fq "backend/continuous_integration/ci_google_ecosystem/${folder}/${folder}.php" "${root}/${folder}.php"
             else
+              cmp "${root}/README.md" "${backend}/README.md"
               cmp "${root}/${folder}.py" "${backend}/${folder}.py"
               cmp "${root}/${folder}.php" "${backend}/${folder}.php"
             fi
