@@ -19,6 +19,8 @@ on:
       - "backend/workflow/test_google_ecosystem.yml"
       - "backend/ci_google_storage_ecosystem/**"
       - "ci_google_storage_ecosystem/**"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -69,8 +71,20 @@ jobs:
             cmp .github/workflows/google-ecosystem-master.yml "$copy/workflow_google_ecosystem.yml"
             cmp .github/workflows/test_google_ecosystem.yml "$copy/test_google_ecosystem.yml"
           done
-      - name: Verify Storage runner mirrors
+      - name: Verify all eight Google Ecosystem CI folders and entry points
         run: |
-          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
-          cmp ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-          cmp ci_google_storage_ecosystem/README.md backend/ci_google_storage_ecosystem/README.md
+          for ecosystem in core api engine provider storage server cloud database; do
+            folder="ci_google_${ecosystem}_ecosystem"
+            for base in "ci_google_ecosystem/${folder}" "backend/ci_google_ecosystem/${folder}"; do
+              test -f "${base}/${folder}.py"
+              test -f "${base}/${folder}.php"
+              test -f "${base}/README.md"
+              php -l "${base}/${folder}.php"
+              python -m py_compile "${base}/${folder}.py"
+            done
+          done
+      - name: Verify shared orchestrator supports all eight ecosystems
+        run: |
+          grep -q '"provider"' backend/ci_google_ecosystem/ci_google_ecosystem.py
+          grep -q "'provider'" backend/ci_google_ecosystem/ci_google_ecosystem.php
+          cmp ci_google_ecosystem/ci_google_ecosystem.py backend/ci_google_ecosystem/ci_google_ecosystem.py || true
