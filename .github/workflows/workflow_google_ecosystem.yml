@@ -1,167 +1,79 @@
-name: GOOGLE ECOSYSTEM MASTER WORKFLOW
+name: GOOGLE ECOSYSTEM WORKFLOW
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/google-ecosystem-master.yml"
-      - ".github/workflows/workflow_google_ecosystem.yml"
-      - ".github/workflows/google-storage-ecosystem-complete-ci.yml"
-      - ".github/workflow/workflow_google_ecosystem.yml"
-      - "workflow/workflow_google_ecosystem.yml"
-      - "backend/.github/workflow/workflow_google_ecosystem.yml"
-      - "backend/.github/workflows/workflow_google_ecosystem.yml"
-      - "backend/workflow/workflow_google_ecosystem.yml"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "backend/test/test_global_server_service_types.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "continuous_integration/ci_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/**"
-  pull_request:
-    branches: [main]
-    paths:
-  workflow_dispatch:
+  workflow_call:
 
 permissions:
-  actions: write
   contents: read
 
-concurrency:
-  group: google-ecosystem-master-${{ github.ref }}
-  cancel-in-progress: false
-
 jobs:
-  dispatch-and-monitor:
-    name: Coordinate all Google ecosystem CI workflows
+  google-ecosystem:
+    name: Google CORE, API, ENGINE, PROVIDER, STORAGE, SERVER, CLOUD and DATABASE
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - name: Dispatch and wait for all ecosystem workflows
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          TARGET_REF: ${{ github.ref_name }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          workflows=(
-            "google-core-domain-tests.yml"
-            "google-api-ecosystem.yml"
-            "workflow_google_engine_ecosystem.yml"
-            "test-global-engine-ecosystem.yml"
-            "google-provider-ecosystem-ci.yml"
-            "workflow_google_provider_ecosystem.yml"
-            "google-storage-ecosystem-complete-ci.yml"
-            "google-server-ecosystem.yml"
-            "google-cloud-ecosystem.yml"
-            "workflow_google_database_ecosystem.yml"
-          )
-          declare -A previous_ids
-          declare -A run_ids
-          failed=0
-          echo "Target ref: ${TARGET_REF}"
-          for workflow in "${workflows[@]}"; do
-            previous_ids["$workflow"]="$(gh run list --repo "$GH_REPO" --workflow "$workflow" --branch "$TARGET_REF" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0')"
-          done
-          echo "Dispatching ${#workflows[@]} Google ecosystem workflows..."
-          for workflow in "${workflows[@]}"; do
-            echo "DISPATCH: $workflow"
-            gh workflow run "$workflow" --repo "$GH_REPO" --ref "$TARGET_REF"
-          done
-          echo "Waiting for every dispatched workflow to complete..."
-          for workflow in "${workflows[@]}"; do
-            completed=false
-            for attempt in $(seq 1 180); do
-              record="$(gh run list --repo "$GH_REPO" --workflow "$workflow" --branch "$TARGET_REF" --event workflow_dispatch --limit 1 --json databaseId,status,conclusion)"
-              run_id="$(jq -r '.[0].databaseId // 0' <<< "$record")"
-              status="$(jq -r '.[0].status // "missing"' <<< "$record")"
-              conclusion="$(jq -r '.[0].conclusion // ""' <<< "$record")"
-              if [[ "$run_id" != "0" && "$run_id" != "${previous_ids[$workflow]}" ]]; then
-                run_ids["$workflow"]="$run_id"
-                if [[ "$status" == "completed" ]]; then
-                  echo "$workflow => $conclusion (run $run_id)"
-                  if [[ "$conclusion" != "success" ]]; then failed=1; fi
-                  completed=true
-                  break
-                fi
-              fi
-              sleep 10
-            done
-            if [[ "$completed" != "true" ]]; then
-              echo "TIMEOUT: $workflow did not complete within 30 minutes."
-              failed=1
-            fi
-          done
-          echo "Google Ecosystem Master summary:"
-          for workflow in "${workflows[@]}"; do
-            echo "- $workflow: run ${run_ids[$workflow]:-not-confirmed}"
-          done
-          if [[ "$failed" -ne 0 ]]; then
-            echo "GOOGLE ECOSYSTEM MASTER: FAIL"
-            exit 1
-          fi
-          echo "GOOGLE ECOSYSTEM MASTER: PASS (all child workflows succeeded)"
-
-jobs:
-  validate-google-master:
-    name: YAML syntax, master mirrors and Storage runner parity
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: shivammathur/setup-php@v2
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
           coverage: none
           tools: none
-      - name: Install Google Ecosystem CI test dependencies
+      - name: Install test dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
-      - name: Execute all eight ecosystems through root Python and PHP entry points
+      - name: Run all eight Google ecosystem regression suites through root Python entry point
         env:
           PYTHONPATH: .
+        run: python continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+      - name: Run all eight Google ecosystem regression suites through root PHP entry point
+        env:
           PYTHON: python
+          PYTHONPATH: .
+        run: php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
+      - name: Verify all eight root and backend CI package entry points
+        shell: bash
         run: |
-          python continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
-          php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
-      - name: Validate YAML syntax for all Google ecosystem workflows
+          set -euo pipefail
+          for ecosystem in core api engine provider storage server cloud database; do
+            folder="ci_google_${ecosystem}_ecosystem"
+            root="continuous_integration/ci_google_ecosystem/${folder}"
+            backend="backend/continuous_integration/ci_google_ecosystem/${folder}"
+            for file in "${folder}.py" "${folder}.php" README.md; do
+              test -f "${root}/${file}"
+              test -f "${backend}/${file}"
+            done
+            php -l "${root}/${folder}.php"
+            php -l "${backend}/${folder}.php"
+            python -m py_compile "${root}/${folder}.py" "${backend}/${folder}.py"
+            if [[ "${ecosystem}" == "provider" || "${ecosystem}" == "database" ]]; then
+              grep -Fq "backend" "${root}/${folder}.py"
+              grep -Fq "${folder}" "${root}/${folder}.py"
+              grep -Fq "backend/continuous_integration/ci_google_ecosystem/${folder}/${folder}.php" "${root}/${folder}.php"
+            else
+              cmp "${root}/README.md" "${backend}/README.md"
+              cmp "${root}/${folder}.py" "${backend}/${folder}.py"
+              cmp "${root}/${folder}.php" "${backend}/${folder}.php"
+            fi
+          done
+      - name: Verify workflow mirrors
+        shell: bash
+        run: |
+          set -euo pipefail
+          for copy in .github/workflow workflow backend/.github/workflow backend/.github/workflows backend/workflow; do
+            cmp .github/workflows/workflow_google_ecosystem.yml "${copy}/workflow_google_ecosystem.yml"
+          done
+      - name: Validate Google ecosystem workflow YAML syntax
         run: |
           ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' \
             .github/workflows/google-ecosystem-master.yml \
             .github/workflows/workflow_google_ecosystem.yml \
             .github/workflows/google-storage-ecosystem-complete-ci.yml \
-            .github/workflows/google-core-domain-tests.yml \
-            .github/workflows/google-api-ecosystem.yml \
-            .github/workflows/workflow_google_engine_ecosystem.yml \
-            .github/workflows/test-global-engine-ecosystem.yml \
             .github/workflows/google-provider-ecosystem-ci.yml \
-            .github/workflows/workflow_google_provider_ecosystem.yml \
-            .github/workflows/google-server-ecosystem.yml \
-            .github/workflows/google-cloud-ecosystem.yml \
-            .github/workflows/workflow_google_database_ecosystem.yml
-      - name: Verify workflow mirrors
-        run: |
-          for copy in .github/workflow backend/.github/workflow backend/.github/workflows workflow backend/workflow; do
-            cmp .github/workflows/workflow_google_ecosystem.yml "$copy/workflow_google_ecosystem.yml"
-          done
-      - name: Verify all eight Google Ecosystem CI folders and entry points
-        run: |
-          for ecosystem in core api engine provider storage server cloud database; do
-            folder="ci_google_${ecosystem}_ecosystem"
-            for base in "continuous_integration/ci_google_ecosystem/${folder}" "backend/continuous_integration/ci_google_ecosystem/${folder}"; do
-              test -f "${base}/${folder}.py"
-              test -f "${base}/${folder}.php"
-              test -f "${base}/README.md"
-              php -l "${base}/${folder}.php"
-              python -m py_compile "${base}/${folder}.py"
-            done
-          done
-      - name: Verify shared orchestrator supports all eight ecosystems
-        run: |
-          grep -q '"provider"' backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
-          grep -q "'provider'" backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
-          grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
-          grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
+            .github/workflows/workflow_google_engine_ecosystem.yml

@@ -14,93 +14,67 @@ on:
       - "backend/global_ecosystem/google_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
-      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/test/test_google_core_ecosystem.py"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_s3_storage_adapter.py"
+      - "backend/test/test_storage_engine.py"
+      - "backend/test/test_storage_http_api.py"
+      - "backend/test/test_global_server_service_types.py"
+      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/test_global_cloud_package_contracts.py"
+      - "backend/test/test_global_cloud_provider_packages.py"
+      - "backend/test/test_database_core_ecosystem.py"
+      - "backend/test/test_global_database_ecosystem_contracts.py"
+      - ".github/workflows/google-ecosystem-master.yml"
+      - ".github/workflows/workflow_google_ecosystem.yml"
+      - ".github/workflow/workflow_google_ecosystem.yml"
+      - "workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_ecosystem.yml"
+      - "backend/workflow/workflow_google_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/api/global_ecosystem/**"
+      - "backend/engine/global_ecosystem/**"
+      - "backend/storage/global_ecosystem/**"
+      - "backend/server/global_ecosystem/**"
+      - "backend/cloud/global_ecosystem/**"
+      - "backend/database/global_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
+      - "backend/test/test_google_core_ecosystem.py"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_s3_storage_adapter.py"
+      - "backend/test/test_storage_engine.py"
+      - "backend/test/test_storage_http_api.py"
+      - "backend/test/test_global_server_service_types.py"
+      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/test_global_cloud_package_contracts.py"
+      - "backend/test/test_global_cloud_provider_packages.py"
+      - "backend/test/test_database_core_ecosystem.py"
+      - "backend/test/test_global_database_ecosystem_contracts.py"
       - ".github/workflows/google-ecosystem-master.yml"
-      - ".github/workflows/test_google_ecosystem.yml"
-      - ".github/workflows/google-storage-ecosystem-complete-ci.yml"
-      - ".github/workflows/google-provider-ecosystem-ci.yml"
-      - ".github/workflows/workflow_google_database_ecosystem.yml"
+      - ".github/workflows/workflow_google_ecosystem.yml"
+      - ".github/workflow/workflow_google_ecosystem.yml"
+      - "workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_ecosystem.yml"
+      - "backend/workflow/workflow_google_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
-  actions: write
   contents: read
 
 concurrency:
   group: google-ecosystem-master-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
-  dispatch-and-monitor:
-    name: Coordinate all Google ecosystem CI workflows
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - name: Dispatch and wait for all ecosystem workflows
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          TARGET_REF: ${{ github.ref_name }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          workflows=(
-            "google-core-domain-tests.yml"
-            "google-api-ecosystem.yml"
-            "workflow_google_engine_ecosystem.yml"
-            "test-global-engine-ecosystem.yml"
-            "google-provider-ecosystem-ci.yml"
-            "workflow_google_provider_ecosystem.yml"
-            "google-storage-ecosystem-complete-ci.yml"
-            "google-server-ecosystem.yml"
-            "google-cloud-ecosystem.yml"
-            "workflow_google_database_ecosystem.yml"
-          )
-          declare -A previous_ids
-          declare -A run_ids
-          failed=0
-          echo "Target ref: ${TARGET_REF}"
-          for workflow in "${workflows[@]}"; do
-            previous_ids["$workflow"]="$(gh run list --repo "$GH_REPO" --workflow "$workflow" --branch "$TARGET_REF" --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0')"
-          done
-          echo "Dispatching ${#workflows[@]} Google ecosystem workflows..."
-          for workflow in "${workflows[@]}"; do
-            echo "DISPATCH: $workflow"
-            gh workflow run "$workflow" --repo "$GH_REPO" --ref "$TARGET_REF"
-          done
-          echo "Waiting for every dispatched workflow to complete..."
-          for workflow in "${workflows[@]}"; do
-            completed=false
-            for attempt in $(seq 1 180); do
-              record="$(gh run list --repo "$GH_REPO" --workflow "$workflow" --branch "$TARGET_REF" --event workflow_dispatch --limit 1 --json databaseId,status,conclusion)"
-              run_id="$(jq -r '.[0].databaseId // 0' <<< "$record")"
-              status="$(jq -r '.[0].status // "missing"' <<< "$record")"
-              conclusion="$(jq -r '.[0].conclusion // ""' <<< "$record")"
-              if [[ "$run_id" != "0" && "$run_id" != "${previous_ids[$workflow]}" ]]; then
-                run_ids["$workflow"]="$run_id"
-                if [[ "$status" == "completed" ]]; then
-                  echo "$workflow => $conclusion (run $run_id)"
-                  if [[ "$conclusion" != "success" ]]; then failed=1; fi
-                  completed=true
-                  break
-                fi
-              fi
-              sleep 10
-            done
-            if [[ "$completed" != "true" ]]; then
-              echo "TIMEOUT: $workflow did not complete within 30 minutes."
-              failed=1
-            fi
-          done
-          echo "Google Ecosystem Master summary:"
-          for workflow in "${workflows[@]}"; do
-            echo "- $workflow: run ${run_ids[$workflow]:-not-confirmed}"
-          done
-          if [[ "$failed" -ne 0 ]]; then
-            echo "GOOGLE ECOSYSTEM MASTER: FAIL"
-            exit 1
-          fi
-          echo "GOOGLE ECOSYSTEM MASTER: PASS (all child workflows succeeded)"
+  google-ecosystem:
+    name: Run the canonical Google ecosystem workflow
+    uses: ./.github/workflows/workflow_google_ecosystem.yml
+    permissions:
+      contents: read
