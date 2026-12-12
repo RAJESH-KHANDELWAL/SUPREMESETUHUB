@@ -1,1 +1,4 @@
-"""Google product ecosystem namespace. Product logic belongs in its canonical CORE/API layers."""
+"""Cross-layer Google Cloud identity index; product catalogue lives in backend.cloud."""
+from .manager import GoogleCloudCrossLayerManager, get_catalog_scope
+
+__all__ = ["GoogleCloudCrossLayerManager", "get_catalog_scope"]

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "GLOBAL-COMMUNICATION-API-ECOSYSTEM",
+  "provider_id": "rocket_chat",
+  "provider_name": "Rocket.Chat",
+  "module_id": "clients",
+  "module_purpose": "Provider-specific clients metadata and implementation contract.",
+  "implementation_status": "NOT_CONFIGURED",
+  "verification_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "network_calls_enabled": false,
+  "live_integration_enabled": false,
+  "constraints": [
+    "Do not invent endpoints or scopes",
+    "Verify official product documentation before implementation",
+    "No credentials or live requests are configured"
+  ]
+}

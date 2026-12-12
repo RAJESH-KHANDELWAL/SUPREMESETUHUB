@@ -1,0 +1,55 @@
+name: GOOGLE ENGINE ECOSYSTEM WORKFLOW
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"
+      - "ci_google_engine_ecosystem/**"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/requirements.txt"
+      - "workflow/google_engine_ecosystem.yml"
+      - "backend/workflow/google_engine_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"
+      - "ci_google_engine_ecosystem/**"
+      - "backend/ci_google_engine_ecosystem/**"
+      - "backend/requirements.txt"
+      - "workflow/google_engine_ecosystem.yml"
+      - "backend/workflow/google_engine_ecosystem.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  google-engine-static:
+    name: Google ENGINE Python compilation and PHP syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Compile Google ENGINE Python package
+        run: python -m compileall -q backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem
+      - name: Lint Google ENGINE PHP files
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+          mapfile -d '' php_files < <(find "$engine_root" -type f -name '*.php' -print0 | sort -z)
+          if [[ "${#php_files[@]}" -eq 0 ]]; then
+            echo "No Google ENGINE PHP files found."
+            exit 1
+          fi
+          for file in "${php_files[@]}"; do
+            php -l "$file"
+          done

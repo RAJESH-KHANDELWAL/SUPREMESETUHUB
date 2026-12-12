@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Pixel",
+    "slug": "pixel",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
+  "official_sources": [
+    {
+      "name": "Google Pixel official product catalogue",
+      "url": "https://store.google.com/category/phones",
+      "source_owner": "Google",
+      "evidence": "Identifies Pixel as a consumer hardware product family. Android platform APIs and enterprise device-management APIs are separate surfaces, not a Pixel-specific public product API.",
+      "evidence_type": "PRODUCT_CATALOG",
+      "evidence_role": "DISPOSITION_SUPPORT"
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "mapping_status_reason": "Pixel is a hardware product family; Android platform and Camera APIs do not constitute a Pixel-specific public product API. No public Pixel device-management or retail API was found.",
+  "execution_boundary": {
+    "adapter_status": "NOT_APPLICABLE",
+    "live_connection_verified": false,
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Related general APIs or on-device SDKs do not imply access to this consumer product's private data or controls."
+  }
+}

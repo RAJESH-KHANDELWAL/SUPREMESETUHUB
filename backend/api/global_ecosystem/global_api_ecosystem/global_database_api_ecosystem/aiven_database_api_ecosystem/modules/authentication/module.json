@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "GLOBAL-DATABASE-API-ECOSYSTEM",
+  "provider_id": "aiven",
+  "provider_name": "Aiven",
+  "module_id": "authentication",
+  "module_purpose": "Provider-specific authentication API interface metadata and contract.",
+  "implementation_status": "NOT_CONFIGURED",
+  "documentation_status": "NOT_VERIFIED",
+  "network_calls_enabled": false,
+  "live_connection_enabled": false,
+  "constraints": [
+    "Do not infer REST API from database product existence",
+    "Distinguish control plane, data plane, native protocol and SDK",
+    "No credentials, endpoint calls or webhook receivers are configured"
+  ]
+}

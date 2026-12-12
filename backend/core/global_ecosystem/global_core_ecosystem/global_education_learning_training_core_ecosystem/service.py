@@ -1,0 +1,33 @@
+"""Read-only education taxonomy service."""
+from .domain_catalog import list_domains,get_domain
+from .subdomain_catalog import list_subdomains,get_subdomain
+from .taxonomy_service import search_taxonomy,get_taxonomy_summary
+from .catalog import get_catalog
+from .learning_stages import list_learning_stages
+from .delivery_modes import list_delivery_modes
+from .assessment_catalog import list_assessment_types
+from .qualification_catalog import list_qualification_types
+from .institution_catalog import list_institution_types
+from .competency_catalog import list_competencies
+from .standards_catalog import get_standards
+from .alphabetical_index import list_alphabetical_index
+from .region_catalog import list_regional_frameworks,get_regional_framework
+class EducationDomainService:
+    def list_domains(self): return list_domains()
+    def get_domain(self,domain_id): return get_domain(domain_id)
+    def list_subdomains(self,domain_id=None): return list_subdomains(domain_id)
+    def get_subdomain(self,subdomain_id): return get_subdomain(subdomain_id)
+    def search(self,keyword): return search_taxonomy(keyword)
+    def stages(self): return list_learning_stages()
+    def delivery_modes(self): return list_delivery_modes()
+    def assessments(self): return list_assessment_types()
+    def qualifications(self): return list_qualification_types()
+    def institutions(self): return list_institution_types()
+    def competencies(self): return list_competencies()
+    def standards(self): return get_standards()
+    def alphabetical_index(self): return list_alphabetical_index()
+    def regions(self): return list_regional_frameworks()
+    def region(self,region_id): return get_regional_framework(region_id)
+    def summary(self): return get_taxonomy_summary()
+    def catalog(self): return get_catalog()
+    def status(self): return {"status":"HEALTHY","mode":"READ_ONLY","ecosystem":"GLOBAL EDUCATION LEARNING TRAINING CORE ECOSYSTEM",**self.summary()}

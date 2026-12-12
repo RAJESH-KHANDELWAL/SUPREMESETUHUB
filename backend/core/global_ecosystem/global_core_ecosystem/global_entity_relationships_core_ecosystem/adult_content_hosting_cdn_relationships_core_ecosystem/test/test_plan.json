@@ -1,0 +1,12 @@
+{
+  "artifact_type": "CORE_CATEGORY_TEST_PLAN",
+  "required_checks": [
+    "schema_validation",
+    "stable_identifier_validation",
+    "duplicate_relationship_id_rejection",
+    "self_relationship_policy",
+    "verification_requires_evidence",
+    "provenance_validation"
+  ],
+  "test_status": "PLANNED_NOT_EXECUTED"
+}

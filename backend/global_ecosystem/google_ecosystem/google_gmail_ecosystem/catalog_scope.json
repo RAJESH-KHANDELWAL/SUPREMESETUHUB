@@ -1,0 +1,26 @@
+{
+  "ecosystem": "Google",
+  "product": "Google Gmail",
+  "slug": "google_gmail_ecosystem",
+  "description": "Email service; Gmail clients, mailbox features, Workspace integration, Gmail API, authentication/authorization, quotas, compliance and documented admin controls.",
+  "classification": "official_google_product_ecosystem",
+  "official_sources": {
+    "product_url": "https://www.google.com/gmail/about/",
+    "developer_documentation_url": "https://developers.google.com/gmail/api"
+  },
+  "layer_applicability": {
+    "CORE": "applicable",
+    "API": "applicable",
+    "ENGINE": "unknown",
+    "SERVER": "unknown",
+    "STORAGE": "applicable",
+    "DATABASE": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "source_seeded_not_fully_audited",
+  "notes": [
+    "Repository taxonomy is not Google's internal architecture.",
+    "Unknown means not verified from public documentation.",
+    "No live Google account or infrastructure access is implied."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "ecosystem": "Google",
+  "layer": "ENGINE",
+  "slug": "google_engine_ecosystem",
+  "description": "Documented execution and processing capabilities; never infer Google's private internal engines.",
+  "classification": "repository_defined_architecture_layer",
+  "evidence_policy": "Google-owned public documentation only; distinguish facts from repository taxonomy",
+  "applicability_values": [
+    "applicable",
+    "not_applicable",
+    "unknown"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "catalog_id": "GOOGLE_CORE_PRODUCT_PACKAGE_COVERAGE_AUDIT",
+  "snapshot_date": "2026-12-04",
+  "main_base_sha": "f824dfb0609ee5219ea22e50d2e7dcab74ce07f4",
+  "core_root": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem",
+  "counts": {
+    "existing_google_core_product_package_directories_before_expansion": 187,
+    "newly_added_official_directory_package_directories": 42,
+    "current_google_core_product_package_directories": 229,
+    "official_google_products_directory_snapshot_entries": 109,
+    "exact_package_folder_matches_after_expansion": 109,
+    "official_directory_entries_without_dedicated_exact_package_folder": 0
+  },
+  "matching_rule": "For each of the 109 official directory snapshot entries, expected package folder is google_<normalized source slug>_core_ecosystem (retaining a leading google_ already present in the slug). Current directory listing confirms all 109 expected package folders exist. Folder existence is not proof of product-specific research completeness or working integrations.",
+  "audit_conclusion": "All 109 official Google Products Directory snapshot entries now have a dedicated exact-name Core package folder. The Core root contains 229 *_core_ecosystem directories in total; the remaining 120 are additional product, service, domain, family, shared, or technical packages and are not to be counted as entries in the 109-item directory snapshot. Detailed product-specific official source verification and file-parity audit remain separate work.",
+  "required_next_steps": [
+    "Audit each of the 109 directory-listed package folders for README.md, product_manifest.json, manager.py, manager.php, tests, and product-specific official source URLs.",
+    "Replace generic pending profiles only after official product documentation has been reviewed and captured.",
+    "Reconcile the 188 Google Cloud documentation references by entity type and map to existing or new packages without treating every reference as a distinct product.",
+    "Capture and archive the live Google API Discovery directory payload; count API-version entries separately from unique API names.",
+    "Expand and verify the commercial Google Cloud catalogue against the official 150+ headline."
+  ],
+  "audit_updated_date": "2026-12-06",
+  "structural_verification": {
+    "official_directory_packages": 109,
+    "dedicated_package_folders_present": 109,
+    "packages_with_readme_python_manager_php_manager": 109,
+    "packages_with_at_least_one_supported_root_metadata_contract": 109,
+    "supported_metadata_contract_partition": {
+      "product_manifest_json_present": 47,
+      "no_product_manifest_but_ecosystem_manifest": 47,
+      "no_product_manifest_or_ecosystem_manifest_but_catalog_scope": 15
+    },
+    "direct_package_test_visibility": {
+      "with_test_file_or_tests_directory": 67,
+      "without_test_file_or_tests_directory": 42,
+      "caveat": "A visible test_manifest.py is structural metadata coverage, not proof of product-specific behavior."
+    }
+  },
+  "official_profile_verification": {
+    "pending_product_specific_official_source_verification": 109,
+    "verified_product_specific_profiles": 0,
+    "note": "Do not mark a profile verified based only on directory membership, package-folder existence, or a generic provider landing page."
+  },
+  "latest_ci_validation": {
+    "seven_group_runner": "PASS",
+    "root_entry_point_tests_passed": 36,
+    "backend_entry_point_tests_passed": 36,
+    "php_files_syntax_checked_per_entry_point": 345,
+    "php_syntax_checks_per_workflow_run": 690,
+    "push_run_id": 47602798242,
+    "pull_request_run_id": 47602802437,
+    "live_google_connections_verified": 0,
+    "api_calls_performed": 0,
+    "caveat": "The CI is offline regression and PHP syntax validation; it does not prove live provider connectivity or complete behavior across all 229 packages.",
+    "main_push_google_core_run_id": 47603274367,
+    "main_push_full_core_test_run_id": 47603274355,
+    "full_backend_test_steps_passed": 29,
+    "full_repository_php_8_3_8_5_status": "in_progress_at_merge; main push rerun started"
+  },
+  "workflow_cleanup": {
+    "permanent_google_core_domain_workflow_updated": true,
+    "permanent_workflow_run_status": "feature-branch-push-and-pull-request-pass; main-push-validation-in_progress",
+    "temporary_google_core_workflow_removed": true,
+    "reference_copies_preserved": [
+      ".github/workflow/test_google_core_ecosystem.yml",
+      "workflow/test_google_core_ecosystem.yml"
+    ],
+    "other_existing_workflows_preserved": [
+      ".github/workflows/google-core-domain-tests.yml",
+      ".github/workflows/test-global-ecosystem.yml"
+    ],
+    "separate_python_core_database_workflow_deletion_remains_as_previously_directed": true
+  },
+  "main_update": {
+    "merged": true,
+    "pull_request_number": 739,
+    "merge_commit_sha": "f824dfb0609ee5219ea22e50d2e7dcab74ce07f4",
+    "merged_at": "2026-12-06T03:26:36Z"
+  }
+}

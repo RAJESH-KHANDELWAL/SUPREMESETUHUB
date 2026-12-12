@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": {
+    "name": "Google Identity and OAuth",
+    "slug": "identity_oauth"
+  },
+  "ecosystem": [
+    "ENGINE"
+  ],
+  "classification_note": "ENGINE is a repository-defined technical view, not Google's published architecture taxonomy.",
+  "official_sources": [
+    {
+      "name": "Google OpenID Connect API reference",
+      "url": "https://developers.google.com/identity/openid-connect/reference",
+      "source_owner": "Google",
+      "evidence": "Documents Google OpenID Connect authorization, token validation/discovery and the UserInfo endpoint. Scope is limited to identity protocol endpoints; it does not imply access to Google Authenticator or arbitrary account administration."
+    },
+    {
+      "name": "Using OAuth 2.0 to Access Google APIs",
+      "url": "https://developers.google.com/identity/protocols/oauth2/",
+      "source_owner": "Google",
+      "evidence": "Documents Google OAuth 2.0 application flows, credential types, authorization scopes, access-token issuance, API bearer-token use, refresh tokens and consent. It is protocol guidance, not evidence of a configured ENGINE OAuth client or live token lifecycle."
+    }
+  ],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Protocol documentation is mapped only. No OAuth client configuration, token validation implementation, credentials, or live identity connection is claimed."
+  }
+}

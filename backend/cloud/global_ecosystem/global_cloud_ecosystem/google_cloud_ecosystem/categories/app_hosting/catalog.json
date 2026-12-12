@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "provider": "Google Cloud",
+  "category_id": "app_hosting",
+  "category_name": "App hosting",
+  "source_url": "https://docs.cloud.google.com/docs/product-list",
+  "source_owner": "Google Cloud",
+  "source_page_last_updated": "2026-11-02",
+  "retrieval_date": "2026-12-04",
+  "product_count": 6,
+  "products": [
+    {
+      "id": "app_engine",
+      "name": "App Engine",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "blockchain_node_engine",
+      "name": "Blockchain Node Engine",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "buildpacks",
+      "name": "Buildpacks",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "cloud_run",
+      "name": "Cloud Run",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "google_kubernetes_engine",
+      "name": "Google Kubernetes Engine",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "blockchain_rpc",
+      "name": "Blockchain RPC",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    }
+  ]
+}

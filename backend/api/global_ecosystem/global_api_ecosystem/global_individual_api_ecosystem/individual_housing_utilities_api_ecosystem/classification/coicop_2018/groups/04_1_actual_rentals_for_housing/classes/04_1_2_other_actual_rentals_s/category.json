@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "04.1.2",
+  "title": "Other actual rentals (S)",
+  "level": "class",
+  "parent_code": "04.1",
+  "children": [
+    {
+      "code": "04.1.2.1",
+      "title": "Actual rentals paid by tenants for secondary residences (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "04.1.2.2",
+      "title": "Garage rentals and other rentals paid by tenants (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

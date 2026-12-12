@@ -1,20 +1,36 @@
-# GOOGLE CLOUD SERVER ECOSYSTEM
+# GOOGLE SERVER ECOSYSTEM
 
-Canonical provider namespace for Google Cloud within SUPREMESETUHUB GLOBAL SERVER.
+**Canonical SERVER provider namespace:** `backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/`
 
-- Provider identity: `google`
-- Existing adapter compatibility package: `../google_server/`
-- Service-family namespaces are catalog/contract boundaries, not proof of provider support or live connectivity.
-- Provider-specific handlers must be explicitly configured and validate provider capabilities, credentials, authorization, and operation payloads.
+## Product index
 
-## Service-family namespaces
+- `product_ecosystem_index.json` — normalized index of the 66 actual SERVER product namespace folders.
+- `product_catalog.py` — read-only product lookup and listing.
+- `official_catalog/README.md` — official-source and evidence rules.
+- `manager.py` / `manager.php` — local inventory interfaces.
+- `test_product_catalog.py`, `test_manager.py`, `test.py` — offline checks.
 
-- `google_vpn_server_ecosystem/` — VPN SERVER (vpn-server)
-- `google_vps_server_ecosystem/` — VPS SERVER (vps-server)
-- `google_cloud_server_ecosystem/` — CLOUD SERVER (cloud-server)
-- `google_web_server_ecosystem/` — WEB SERVER (web-server)
-- `google_cloud_web_server_ecosystem/` — CLOUD WEB SERVER (cloud-web-server)
-- `google_dedicated_server_ecosystem/` — DEDICATED SERVER (dedicated-server)
-- `google_edge_server_ecosystem/` — EDGE SERVER (edge-server)
-- `google_application_server_ecosystem/` — APPLICATION SERVER (application-server)
-- `google_database_server_ecosystem/` — DATABASE SERVER (database-server)
+The index compares product names against Google's public product directory (76 names in the CORE snapshot). A directory match confirms product identity only, not a SERVER-specific technical mapping. The current index marks all SERVER technical mappings as `NOT_YET_VERIFIED`.
+
+## Scope and classification
+
+This is a repository-defined SERVER view, not a Google-published taxonomy. The presence of a folder does not establish that Google sells a dedicated server product for each app, or prove a live server, deployment, endpoint, cloud resource or provider connection.
+
+## Server responsibilities
+
+Hosting/runtime infrastructure, deployment boundaries, network exposure, load balancing, edge delivery, server operations, observability, access control, backups and recovery. Map a Google Cloud service into this layer only where Google documents the relevant capability.
+
+## Relationship to Google Cloud
+
+The dedicated provider catalogue is maintained under `backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/`. This SERVER layer references only the hosting/deployment/operations view; it does not replace the full Google Cloud product catalogue.
+
+## Namespace validation contract
+
+Each direct `google_*_server_ecosystem` folder includes an offline `test.py` that checks its local `catalog_scope.json` evidence and explicit mapping status. These tests do not contact Google services or claim a live server deployment.
+
+Run the structural audit from this directory:
+
+```bash
+python structure_audit.py
+python -m unittest test_structure.py
+```

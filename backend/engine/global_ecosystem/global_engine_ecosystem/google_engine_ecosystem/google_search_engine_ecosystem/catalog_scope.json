@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Search",
+    "slug": "search",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Custom Search JSON API / Programmable Search Engine reference",
+      "url": "https://developers.google.com/custom-search/v1/overview",
+      "source_owner": "Google",
+      "evidence": "Documents a REST API for querying a configured Programmable Search Engine. The API is closed to new customers; existing customers must transition by January 1, 2027. This is not unrestricted Google Search access."
+    },
+    {
+      "name": "Custom Search JSON API cse.list method reference",
+      "url": "https://developers.google.com/custom-search/v1/reference/rest/v1/cse/list",
+      "source_owner": "Google",
+      "evidence": "The cse.list method performs a GET request to retrieve search metadata and results for a configured Programmable Search Engine using cx and q parameters. Existing-customer/availability restrictions remain applicable."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. Customer admin privileges, enrollment permissions, OAuth scopes and API eligibility remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

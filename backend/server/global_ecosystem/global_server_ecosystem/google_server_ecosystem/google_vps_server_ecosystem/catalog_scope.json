@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "domain": {
+    "name": "Virtual private server domain",
+    "slug": "vps"
+  },
+  "ecosystem": [
+    "server"
+  ],
+  "classification_note": "Repository-defined server-domain mapping. The product field identifies the relevant Google Cloud capability area; it does not claim that Google sells a separate product with this exact domain name. Technical mapping remains unverified unless supported by product-specific official evidence.",
+  "official_sources": [
+    {
+      "name": "Google Cloud products at a glance",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "source_owner": "Google Cloud",
+      "evidence_status": "GENERAL_CLOUD_CATALOG_CONTEXT_ONLY"
+    }
+  ],
+  "mapping_status": "REPOSITORY_DEFINED_SERVER_DOMAIN_TECHNICAL_MAPPING_NOT_VERIFIED",
+  "live_connection_verified": false,
+  "product": {
+    "name": "Google Cloud server-side capabilities — virtual private server domain mapping"
+  }
+}

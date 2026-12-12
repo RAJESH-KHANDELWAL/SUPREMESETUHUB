@@ -1,0 +1,8 @@
+"""Category configuration for Founder Director Management Relationships."""
+CATEGORY_KEY = "founder_director_management_relationships"
+CATEGORY_NAME = "Founder Director Management Relationships"
+ECOSYSTEM_ID = "FOUNDER-DIRECTOR-MANAGEMENT-RELATIONSHIPS-CORE-ECOSYSTEM"
+PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
+IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
+PERSISTENCE_ENABLED = False
+LIVE_INTEGRATION_VERIFIED = False

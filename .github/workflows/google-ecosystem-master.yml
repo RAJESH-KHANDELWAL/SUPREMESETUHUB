@@ -1,0 +1,80 @@
+name: GOOGLE ECOSYSTEM MASTER WORKFLOW
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/api/global_ecosystem/**"
+      - "backend/engine/global_ecosystem/**"
+      - "backend/storage/global_ecosystem/**"
+      - "backend/server/global_ecosystem/**"
+      - "backend/cloud/global_ecosystem/**"
+      - "backend/database/global_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/**"
+      - "backend/test/test_google_core_ecosystem.py"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_s3_storage_adapter.py"
+      - "backend/test/test_storage_engine.py"
+      - "backend/test/test_storage_http_api.py"
+      - "backend/test/test_global_server_service_types.py"
+      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/test_global_cloud_package_contracts.py"
+      - "backend/test/test_global_cloud_provider_packages.py"
+      - "backend/test/test_database_core_ecosystem.py"
+      - "backend/test/test_global_database_ecosystem_contracts.py"
+      - ".github/workflows/google-ecosystem-master.yml"
+      - ".github/workflows/workflow_google_ecosystem.yml"
+      - ".github/workflow/workflow_google_ecosystem.yml"
+      - "workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_ecosystem.yml"
+      - "backend/workflow/workflow_google_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/api/global_ecosystem/**"
+      - "backend/engine/global_ecosystem/**"
+      - "backend/storage/global_ecosystem/**"
+      - "backend/server/global_ecosystem/**"
+      - "backend/cloud/global_ecosystem/**"
+      - "backend/database/global_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/**"
+      - "backend/test/test_google_core_ecosystem.py"
+      - "backend/test/test_global_engine_ecosystem.py"
+      - "backend/test/test_s3_storage_adapter.py"
+      - "backend/test/test_storage_engine.py"
+      - "backend/test/test_storage_http_api.py"
+      - "backend/test/test_global_server_service_types.py"
+      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/test_global_cloud_package_contracts.py"
+      - "backend/test/test_global_cloud_provider_packages.py"
+      - "backend/test/test_database_core_ecosystem.py"
+      - "backend/test/test_global_database_ecosystem_contracts.py"
+      - ".github/workflows/google-ecosystem-master.yml"
+      - ".github/workflows/workflow_google_ecosystem.yml"
+      - ".github/workflow/workflow_google_ecosystem.yml"
+      - "workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_ecosystem.yml"
+      - "backend/workflow/workflow_google_ecosystem.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: google-ecosystem-master-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  google-ecosystem:
+    name: Run the canonical Google ecosystem workflow
+    uses: ./.github/workflows/workflow_google_ecosystem.yml
+    permissions:
+      contents: read

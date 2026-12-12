@@ -1,0 +1,23 @@
+{
+  "provider_id": "salesforce",
+  "provider_name": "Salesforce",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "enterprise_crm",
+  "application_examples": "CRM, Sales Cloud, Service Cloud",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

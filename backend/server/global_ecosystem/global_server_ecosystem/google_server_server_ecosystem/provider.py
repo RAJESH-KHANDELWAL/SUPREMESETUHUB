@@ -1,7 +1,7 @@
 """Google Cloud provider adapter binding for GLOBAL SERVER.
 
 This namespace mirrors sibling layer package naming and reuses the
-existing provider adapter. It does not claim live connectivity.
+existing injectable provider adapter. It does not claim live connectivity.
 """
 from ..google_server_ecosystem import GoogleServerEcosystem
 

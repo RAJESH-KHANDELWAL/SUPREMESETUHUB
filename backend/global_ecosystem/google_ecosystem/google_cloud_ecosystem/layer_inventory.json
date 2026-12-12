@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "provider": "Google Cloud",
+  "role": "CROSS_LAYER_INDEX",
+  "inventory_date": "2026-12-04",
+  "official_documentation_reference_snapshot": {
+    "entry_count": 188,
+    "category_count": 14,
+    "canonical_catalog_path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/catalog.json"
+  },
+  "commercial_catalog_headline": {
+    "text": "150+ products",
+    "source": "https://cloud.google.com/products",
+    "count_semantics": "Rounded marketing headline; not an exact itemized count."
+  },
+  "technical_views": {
+    "cloud": {
+      "path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem",
+      "status": "canonical_provider_catalogue"
+    },
+    "engine": {
+      "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem",
+      "status": "repository_defined_execution_and_processing_view"
+    },
+    "server": {
+      "path": "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem",
+      "status": "repository_defined_hosting_and_operations_view"
+    }
+  },
+  "mapping_policy": "The Cloud catalogue is the source-backed product/service inventory. ENGINE and SERVER are independent technical views; do not copy every Cloud entry into those layers automatically.",
+  "live_connection_verified": false,
+  "resources_provisioned": false
+}

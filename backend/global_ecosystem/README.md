@@ -83,7 +83,7 @@ The following additional domains are defined in `domain_taxonomy.py` as scope re
 
 ## Vendor ecosystems
 
-Adobe, Anthropic, Apple, Atlassian, AWS, Cohere, DeepSeek, DigitalOcean, GitHub, Google, Hugging Face, IBM, Meta, Microsoft, Mistral, NSF infrastructure, NVIDIA, OpenAI, Oracle, PayPal, Salesforce, Shopify, Slack, Stripe and Twilio are maintained as separate vendor namespaces.
+Adobe, Anthropic, Apple, Atlassian, AWS, Cohere, DeepSeek, DigitalOcean, GitHub, Google, Hugging Face, IBM, Meta, Microsoft, Mistral, NSF infrastructure, NVIDIA, OpenAI, Oracle, PayPal, Salesforce, Shopify, Slack, Stripe and Twilio are maintained as separate vendor namespaces. The canonical Google provider package is `google_ecosystem/`.
 
 ## Dedicated adult, intimacy and sexual-wellness domain
 
@@ -118,3 +118,13 @@ A directory, name, README or roadmap entry alone is not evidence of implementati
 ## Integration principles
 
 India-first localization with global interoperability; modular and provider-neutral contracts; evidence-based capability claims; least privilege; privacy by design; accessibility; human oversight for consequential actions; legal compliance; and reproducible tests with explicit operational-readiness criteria.
+
+## Google provider integration
+
+- Canonical provider root: `backend/global_ecosystem/google_ecosystem/`.
+- Google product/service namespace inventory, official-source registry, dated source snapshots and provider-level metadata managers are owned by that package.
+- The provider package links to the seven repository-defined technical layers: CORE, API, DATABASE, STORAGE, ENGINE, SERVER and CLOUD. Their canonical implementation roots remain under the corresponding `backend/<layer>/global_ecosystem/` directories; the provider package must not duplicate those implementations.
+- Google product counts, API/version records, Google Cloud documentation references and commercial catalogue headlines are separate source scopes. Do not combine them into one invented official total.
+- Layer applicability requires product-specific evidence. A folder or metadata wrapper does not establish a live integration, Google account connection or deployed resource.
+
+See `google_ecosystem/README.md` for the complete cross-layer path map and verification boundaries.

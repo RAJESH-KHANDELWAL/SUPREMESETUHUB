@@ -1,0 +1,23 @@
+{
+  "provider_id": "google",
+  "provider_name": "Google",
+  "category": "platform_vendor",
+  "origin": "global",
+  "ecosystem_kind": "consumer_enterprise",
+  "application_examples": "Android, Gmail, Maps, Drive, Photos, Workspace, Play Store",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

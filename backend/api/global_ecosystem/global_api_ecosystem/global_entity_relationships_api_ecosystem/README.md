@@ -1,46 +1,53 @@
 # GLOBAL ENTITY RELATIONSHIPS API ECOSYSTEM
 
-A shared, source-aware relationship registry connecting entities across India and global ecosystems without duplicating canonical identities.
+A shared, read-only API surface for source-aware directed relationships between canonical entities. API transport delegates relationship semantics to the canonical CORE policy.
 
-## Existing relationship types
-`owns`, `operates`, `publishes`, `distributes`, `parent_of`, `subsidiary_of`, `brand_of`, `founded_by`, `partner_of`, `resells`.
+## Package layout
 
-## Extended developer and adult-industry relationship types
-- `provides_api_to` — provider supplies an authorized API to a platform
-- `hosts_content_for` — hosting provider hosts a platform's lawful content
-- `licenses_content_to` — rights-holder licenses content to a platform
-- `age_verifies_for` — age-assurance provider verifies eligibility for a service
-- `verifies_consent_for` — consent/rights workflow provider supports a platform
-- `moderates_for` — trust-and-safety provider moderates a platform
-- `processes_payments_for` — authorized payment provider processes payments
-- `handles_payouts_for` — authorized payout provider handles creator/business payouts
-- `provides_safety_support_to` — safety/reporting provider supports a platform
-- `supplies_technology_to` — technology vendor supplies software/services
-- `affiliated_with` — documented affiliation, not an ownership claim
+- `manager.py` / `manager.php`: root package entry points.
+- `routes.py`: HTTP route declarations, including CORE-backed validation.
+- `service.py`: read-only local relationship registry.
+- `integration/core_adapter.py`: in-process adapter to the canonical CORE manager and policy.
+- `integration/contract.json`: shared API-to-CORE contract.
+- `category_inventory.json` and `category_loader.py`: 38 implemented category package entries.
+- `official_global_inventory/global_relationships_master_inventory.json`: project-curated master inventory covering 49 relationship domains and cross-cutting classification requirements.
+- `coverage_areas/`: area-specific relationship and query contracts for all 301 master-inventory coverage areas.
+- `schema/`: JSON Schema contracts.
+- `data/`: local relationship records, standards references and capability registry.
+- `test/`: API contract tests.
+- Each category package has API-specific modules and entry points.
 
-## Entity domains covered
-- India and international companies, corporate groups, brands and digital platforms.
-- Developer/API providers, cloud/AI/data vendors, payment providers and identity vendors.
-- Dating and relationship services for adults.
-- Sexual-wellness education providers.
-- Lawful 18+ platform directories and adult-creator business service providers.
-- Age-assurance, consent, moderation, reporting and safety vendors.
+## Folder-count status — corrected
 
-## Capability tiers
-- **Normal:** basic entity records and relationship lookup.
-- **Standard:** source links, provider classifications and status metadata.
-- **Advanced:** cross-platform relationship mapping and verification workflows.
-- **Enterprise:** audit history, role-based review, regional policy and governance.
-- **Supreme:** provenance tracking, change history, multi-region policy controls and high-availability registry design.
+The previous documentation counted recursive directories (including nested folders under `coverage_matrix/`) and incorrectly described that recursive count as satisfying the direct-child-folder requirement.
 
-## India and global compliance
-Store the jurisdiction(s) where an entity operates and the applicable legal review status. Do not assume a provider is available in India or globally without checking its official terms and local law. Adult-related services must be lawful, restricted to adults aged 18+, and based on consent. Exclude minors, non-consensual intimate imagery, exploitation, trafficking and illegal sexual content.
+At audited `main` revision `83cc7e79be8915f71092de0d0c4e9f443c80668c`:
+- **49 direct child directories** are visible immediately inside this API ecosystem root.
+- **36** are named `*_ecosystem` category packages.
+- This is **not** the requested minimum of 2,468 direct relationship-package folders.
+- The earlier recursive snapshot is historical and is not proof of the direct-folder target.
 
-## Data integrity
-Each edge requires a stable relationship ID, source and target entity IDs, relationship type and verification status. Verified edges require source URLs. Never infer ownership, affiliation, consent, licensing or API access from a name or directory listing. The registry remains read-only and starts empty; no relationship is asserted until evidence is supplied and reviewed.
+The 49-domain master inventory and 301 coverage areas are project-curated taxonomy inputs, not a universal official taxonomy. New direct packages must have distinct, documented relationship scopes; numbered or duplicate placeholder folders do not count as valid domain coverage.
 
-## Endpoints
-- `GET /api/v1/global-api-ecosystem/global/entity-relationships/status`
-- `GET /api/v1/global-api-ecosystem/global/entity-relationships?entity_id=...&relationship_type=...`
+## Runtime API-to-CORE integration
 
-This registry catalogs relationships; it does not itself host adult content, verify age, process payments, or connect external APIs. Those functions require separate authorized integrations and tests.
+The API adapter imports the canonical CORE manager and delegates relationship validation to CORE policy. The API does not maintain a second authoritative predicate policy.
+
+- `GET /api/v1/global-api-ecosystem/global/entity-relationships/integration-status` reports in-process CORE availability.
+- `POST /api/v1/global-api-ecosystem/global/entity-relationships/validate` validates one submitted relationship record through CORE. It does not persist the record.
+- CORE import failures are surfaced as HTTP 503; policy rejection is surfaced as HTTP 422.
+
+This is in-process package integration only. It does not establish external provider connectivity, authentication, persistence, identity verification, consent verification or independent verification of real-world claims.
+
+## Existing endpoints
+
+- GET /api/v1/global-api-ecosystem/global/entity-relationships/status
+- GET /api/v1/global-api-ecosystem/global/entity-relationships?entity_id=...
+- GET /api/v1/global-api-ecosystem/global/entity-relationships?relationship_type=...
+- GET /api/v1/global-api-ecosystem/global/entity-relationships/categories
+- GET /api/v1/global-api-ecosystem/global/entity-relationships/official-sources
+- GET /api/v1/global-api-ecosystem/global/entity-relationships/official-sources/{source_id}
+
+## Safety
+
+Do not infer ownership, affiliation, consent, licensing or API access from names or directory listings. Record source, jurisdiction, effective dates and review status. Sensitive personal data requires lawful purpose, minimization, access controls and applicable consent. Adult-related domains must remain lawful, age-restricted to adults and consent-based.

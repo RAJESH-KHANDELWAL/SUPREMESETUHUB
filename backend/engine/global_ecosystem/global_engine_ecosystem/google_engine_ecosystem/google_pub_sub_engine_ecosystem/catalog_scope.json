@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Pub/Sub",
+    "slug": "pub_sub",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Cloud Pub/Sub API v1 REST reference",
+      "url": "https://cloud.google.com/pubsub/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents topics, subscriptions, schemas and snapshots, including publish, pull and resource lifecycle methods."
+    },
+    {
+      "name": "Pub/Sub topics resource",
+      "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics",
+      "source_owner": "Google",
+      "evidence": "Documents topic create/get/list/patch/delete and publish operations."
+    },
+    {
+      "name": "Pub/Sub subscriptions resource",
+      "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.subscriptions",
+      "source_owner": "Google",
+      "evidence": "Documents subscription lifecycle, pull, acknowledge, seek and push configuration methods."
+    },
+    {
+      "name": "Pub/Sub schemas resource",
+      "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas",
+      "source_owner": "Google",
+      "evidence": "Documents schema create/get/list/validate/commit and revision operations."
+    },
+    {
+      "name": "Pub/Sub snapshots resource",
+      "url": "https://docs.cloud.google.com/pubsub/docs/reference/rest/v1/projects.snapshots",
+      "source_owner": "Google",
+      "evidence": "Documents snapshot create/get/list/patch/delete and IAM methods."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "module_id": "clients",
+  "domain_id": "EDUCATION_AND_LEARNING_AI",
+  "domain_name": "Education and Learning AI",
+  "layer": "API",
+  "module_name": "Clients",
+  "purpose": "Provider client contracts; transport remains disabled until implemented and tested.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "client_implementations": [],
+  "transport_implemented": false,
+  "network_requests_enabled": false
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "YouTube Data API v3",
+    "slug": "youtube",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "YouTube Data API v3 REST reference",
+      "url": "https://developers.google.com/youtube/data/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents activities, channels, videos, playlists, comments, search, subscriptions, live broadcasts, live streams and related resources."
+    },
+    {
+      "name": "YouTube channels resource",
+      "url": "https://developers.google.com/youtube/v3/docs/channels",
+      "source_owner": "Google",
+      "evidence": "Documents channel resource list and update operations."
+    },
+    {
+      "name": "YouTube videos resource",
+      "url": "https://developers.google.com/youtube/v3/docs/videos",
+      "source_owner": "Google",
+      "evidence": "Documents video resource list/insert/update/delete methods subject to authorization and quota."
+    },
+    {
+      "name": "YouTube playlistItems resource",
+      "url": "https://developers.google.com/youtube/v3/docs/playlistItems",
+      "source_owner": "Google",
+      "evidence": "Documents playlist item list/insert/update/delete operations."
+    },
+    {
+      "name": "YouTube commentThreads resource",
+      "url": "https://developers.google.com/youtube/v3/docs/commentThreads",
+      "source_owner": "Google",
+      "evidence": "Documents comment thread list/insert operations."
+    },
+    {
+      "name": "YouTube liveBroadcasts resource",
+      "url": "https://developers.google.com/youtube/v3/docs/liveBroadcasts",
+      "source_owner": "Google",
+      "evidence": "Documents live broadcast lifecycle methods."
+    },
+    {
+      "name": "YouTube liveStreams resource",
+      "url": "https://developers.google.com/youtube/v3/docs/liveStreams",
+      "source_owner": "Google",
+      "evidence": "Documents live stream resource methods."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components."
+}

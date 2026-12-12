@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "CORE_CATEGORY_CONTRACT",
+  "category_identity": "INFERRED_FROM_PARENT_DIRECTORY_NAME",
+  "parent_ecosystem": "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM",
+  "responsibility": "Canonical entity identity references, relationship semantics, directionality, provenance, validation and lifecycle governance.",
+  "api_layer_boundary": "Transport, endpoints, authentication and provider adapters are owned by the matching API ecosystem.",
+  "defaults": {
+    "verification_status": "UNVERIFIED",
+    "live_integration_verified": false
+  },
+  "standards": [
+    "https://www.w3.org/TR/rdf11-concepts/",
+    "https://www.w3.org/TR/json-ld11/",
+    "https://www.w3.org/TR/prov-o/",
+    "https://www.w3.org/TR/shacl/"
+  ],
+  "safety": {
+    "no_sensitive_personal_attribute_inference": true,
+    "adult_industry_scope": "lawful business metadata only",
+    "age_and_consent_safeguards_required": true
+  }
+}

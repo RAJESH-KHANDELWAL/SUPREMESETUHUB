@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Books",
+    "slug": "google_books",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Books API v1 reference",
+      "url": "https://developers.google.com/books/docs/v1/reference",
+      "source_owner": "Google",
+      "evidence": "Documents REST resources for volume search/retrieval and public bookshelf listing/retrieval. Private library methods and broader account access are not implied."
+    },
+    {
+      "name": "Google Books Volume REST resource",
+      "url": "https://developers.google.com/books/docs/v1/reference/volumes",
+      "source_owner": "Google",
+      "evidence": "Documents the Volume resource and books.volumes.list/get methods, including the distinction between public volume data and authenticated private bookshelf data."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only and deliberately limited to the referenced API surfaces. No product-specific ENGINE adapter, credentials, billing configuration, or live connection is claimed."
+  }
+}

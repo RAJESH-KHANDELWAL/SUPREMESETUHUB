@@ -5,6 +5,7 @@ from typing import Any
 
 from .catalog import get_google_core_catalog
 from .orchestrator import GoogleCoreOrchestrator
+from .product_catalog import list_google_offerings
 
 
 class GoogleCoreEcosystemService:
@@ -26,6 +27,7 @@ class GoogleCoreEcosystemService:
             "status": catalog["status"],
             "registry_status": registry["registered"],
             "module_count": len(children),
+            "product_count": len(list_google_offerings()),
             "domain_count": health["domain_count"],
             "runtime_offering_count": health["runtime_offering_count"],
             "connected_modules": sum(1 for child in children if child.get("connected") is True),

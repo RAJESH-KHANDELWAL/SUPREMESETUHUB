@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ibm_cloud",
+  "name": "IBM Cloud",
+  "origin": "global",
+  "capabilities": [
+    "enterprise_compute",
+    "storage",
+    "ai",
+    "hybrid_cloud"
+  ],
+  "canonical_source": "backend/global_ecosystem/global_cloud_ecosystem/catalog.py",
+  "package_layer": "CORE",
+  "package_status": "STRUCTURAL_METADATA_ONLY",
+  "core_status": "CATALOG_ONLY",
+  "api_status": "NOT_CONFIGURED",
+  "official_documentation_url": "https://cloud.ibm.com/docs",
+  "api_documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "access_status": "NOT_ASSESSED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "credentials_configured": false,
+  "network_calls_enabled": false,
+  "modules": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ],
+  "verification_note": "Official documentation reference recorded; not proof of product API availability, access, entitlement or live connectivity."
+}

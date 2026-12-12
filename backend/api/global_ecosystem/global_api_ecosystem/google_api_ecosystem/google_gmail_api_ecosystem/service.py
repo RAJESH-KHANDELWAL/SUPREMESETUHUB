@@ -5,8 +5,10 @@ Tokens are stored outside the repository. Never commit OAuth credentials or toke
 from __future__ import annotations
 
 import base64
+import hmac
 import json
 import os
+import tempfile
 from email.message import EmailMessage
 from pathlib import Path
 from typing import Any
@@ -24,6 +26,8 @@ class GmailNotConnectedError(RuntimeError):
 
 class GmailAPIService:
     """Gmail send adapter for one explicitly authorized Google mailbox."""
+
+    API_ROOT = "https://gmail.googleapis.com/gmail/v1"
 
     def __init__(self, token_path: str | None = None) -> None:
         self.client_id = os.getenv("GOOGLE_CLIENT_ID", "").strip()
@@ -69,20 +73,47 @@ class GmailAPIService:
         return {"authorization_url": url, "state": state}
 
     def complete_authorization(self, code: str, state: str, expected_state: str) -> dict[str, Any]:
-        if not state or not expected_state or state != expected_state:
+        if (
+            not isinstance(state, str)
+            or not isinstance(expected_state, str)
+            or not state
+            or not expected_state
+            or not hmac.compare_digest(state, expected_state)
+        ):
             raise GmailConfigurationError("OAuth state validation failed")
         flow = self._flow(state=state)
         flow.fetch_token(code=code)
         credentials = flow.credentials
-        self.token_path.parent.mkdir(parents=True, exist_ok=True)
-        temporary = self.token_path.with_suffix(self.token_path.suffix + ".tmp")
-        temporary.write_text(credentials.to_json(), encoding="utf-8")
-        try:
-            os.chmod(temporary, 0o600)
-        except OSError:
-            pass
-        temporary.replace(self.token_path)
+        self._persist_credentials(credentials)
         return {"connected": True, "scopes": list(credentials.scopes or SCOPES)}
+
+    def _persist_credentials(self, credentials: Any) -> None:
+        """Atomically persist OAuth credentials with owner-only file permissions."""
+        self.token_path.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+        descriptor, temporary_name = tempfile.mkstemp(
+            prefix=f".{self.token_path.name}.",
+            suffix=".tmp",
+            dir=str(self.token_path.parent),
+        )
+        try:
+            with os.fdopen(descriptor, "w", encoding="utf-8") as temporary:
+                temporary.write(credentials.to_json())
+                temporary.flush()
+                os.fsync(temporary.fileno())
+            try:
+                os.chmod(temporary_name, 0o600)
+            except OSError:
+                pass
+            os.replace(temporary_name, self.token_path)
+            try:
+                os.chmod(self.token_path, 0o600)
+            except OSError:
+                pass
+        finally:
+            try:
+                os.unlink(temporary_name)
+            except FileNotFoundError:
+                pass
 
     def _credentials(self):
         self._require_config()
@@ -93,14 +124,20 @@ class GmailAPIService:
             from google.auth.transport.requests import Request
         except ImportError as exc:
             raise GmailConfigurationError("Google authentication libraries are not installed") from exc
-        credentials = Credentials.from_authorized_user_file(str(self.token_path), SCOPES)
+        try:
+            credentials = Credentials.from_authorized_user_file(str(self.token_path), SCOPES)
+        except (OSError, ValueError):
+            raise GmailNotConnectedError(
+                "Gmail authorization record is unreadable; reconnect the mailbox"
+            ) from None
         if credentials.expired and credentials.refresh_token:
-            credentials.refresh(Request())
-            self.token_path.write_text(credentials.to_json(), encoding="utf-8")
             try:
-                os.chmod(self.token_path, 0o600)
-            except OSError:
-                pass
+                credentials.refresh(Request())
+                self._persist_credentials(credentials)
+            except Exception:
+                raise GmailNotConnectedError(
+                    "Gmail token refresh failed; reconnect the mailbox"
+                ) from None
         if not credentials.valid:
             raise GmailNotConnectedError("Gmail authorization expired; reconnect the mailbox")
         return credentials
@@ -109,7 +146,10 @@ class GmailAPIService:
         return {
             "provider": "Google Gmail API",
             "configured": bool(self.client_id and self.client_secret and self.redirect_uri),
-            "connected": self.token_path.is_file(),
+            "connected": False,
+            "authorization_record_present": self.token_path.is_file(),
+            "connection_verified": False,
+            "connection_note": "Token-file presence is not proof of a valid or refreshed session.",
             "scopes": SCOPES,
             "token_storage": "external_file_not_in_repository",
         }
@@ -131,3 +171,6 @@ class GmailAPIService:
         service = build("gmail", "v1", credentials=self._credentials(), cache_discovery=False)
         result = service.users().messages().send(userId="me", body={"raw": raw}).execute()
         return {"message_id": str(result.get("id", "")), "thread_id": str(result.get("threadId", ""))}
+
+
+APIService = GmailAPIService

@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "provider": "Google and Alphabet",
+  "catalog_id": "GOOGLE_OFFICIAL_CATALOGUE_MASTER_INDEX",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Reconcile distinct official Google catalogue sources without adding overlapping counts or conflating products, services, APIs, features, and documentation references.",
+  "source_register": [
+    {
+      "source_id": "google_products_directory",
+      "title": "Google products and services",
+      "url": "https://about.google/products/",
+      "scope": "Consumer, business, and developer-facing Google product directory",
+      "snapshot_file": "google_products_directory.json",
+      "observed_unique_exact_display_names": 109,
+      "filters": [
+        "For all",
+        "For business",
+        "For developers"
+      ],
+      "status": "CHECKED_IN_SNAPSHOT",
+      "count_semantics": "Exact display-name deduplication across overlapping filters; dated directory snapshot, not a complete lifetime or universal product count."
+    },
+    {
+      "source_id": "google_cloud_commercial_catalog",
+      "title": "Google Cloud Products and Services",
+      "url": "https://cloud.google.com/products",
+      "scope": "Commercial Google Cloud product catalogue",
+      "snapshot_file": "google_cloud_commercial_catalog.json",
+      "official_marketing_headline": "150+ products",
+      "visible_names_in_repository_extract": 79,
+      "exact_total": null,
+      "status": "PARTIAL_SOURCE_PAGE_EXTRACT",
+      "count_semantics": "79 names are only the repository's partial visible-page extract; do not represent as the full catalogue."
+    },
+    {
+      "source_id": "google_cloud_documentation_product_list",
+      "title": "Google Cloud products at a glance",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "scope": "Google Cloud documentation quick-reference entries",
+      "snapshot_file": "google_cloud_documentation_product_list.json",
+      "documentation_references": 188,
+      "categories": 14,
+      "status": "OFFICIAL_DOCUMENTATION_REFERENCE_SNAPSHOT",
+      "count_semantics": "Documentation references, not necessarily unique commercial products, separately billable SKUs, or product packages."
+    },
+    {
+      "source_id": "google_api_discovery",
+      "title": "Google API Discovery Service",
+      "url": "https://developers.google.com/discovery",
+      "endpoint": "https://discovery.googleapis.com/discovery/v1/apis",
+      "scope": "Machine-readable Google API directory and per-API discovery documents",
+      "snapshot_file": "google_api_discovery_directory.json",
+      "api_version_entry_count": null,
+      "status": "OFFICIAL_ENDPOINT_AND_COUNTING_SEMANTICS_VERIFIED_PAYLOAD_NOT_ARCHIVED",
+      "count_semantics": "Count API-version entries only after capturing and archiving the official endpoint payload; one API may have multiple versions.",
+      "entry_semantics": "Each directory entry is an API name/version pair. One API may appear more than once when multiple versions are supported.",
+      "official_list_method": "GET https://discovery.googleapis.com/discovery/v1/apis",
+      "official_reference_urls": [
+        "https://developers.google.com/discovery/v1/reference/apis/list",
+        "https://developers.google.com/discovery/v1/getting_started"
+      ]
+    }
+  ],
+  "google_cloud_documentation_categories": [
+    {
+      "id": "cross_product_tools",
+      "name": "Cross-product tools",
+      "references": 15
+    },
+    {
+      "id": "ai_and_ml",
+      "name": "AI and ML",
+      "references": 19
+    },
+    {
+      "id": "application_development",
+      "name": "App development",
+      "references": 23
+    },
+    {
+      "id": "app_hosting",
+      "name": "App hosting",
+      "references": 6
+    },
+    {
+      "id": "compute",
+      "name": "Compute",
+      "references": 12
+    },
+    {
+      "id": "data_analytics_and_pipelines",
+      "name": "Data analytics and pipelines",
+      "references": 20
+    },
+    {
+      "id": "databases",
+      "name": "Databases",
+      "references": 12
+    },
+    {
+      "id": "distributed_hybrid_multicloud",
+      "name": "Distributed, hybrid, and multicloud",
+      "references": 6
+    },
+    {
+      "id": "industry_solutions",
+      "name": "Industry solutions",
+      "references": 6
+    },
+    {
+      "id": "migration",
+      "name": "Migration",
+      "references": 7
+    },
+    {
+      "id": "networking",
+      "name": "Networking",
+      "references": 24
+    },
+    {
+      "id": "observability_and_monitoring",
+      "name": "Observability and monitoring",
+      "references": 6
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "references": 27
+    },
+    {
+      "id": "storage",
+      "name": "Storage",
+      "references": 5
+    }
+  ],
+  "reconciliation": {
+    "combined_google_total": null,
+    "reason": "The source catalogues overlap and use different counting units. The official Google Products Directory, Google Cloud commercial catalogue, Cloud documentation references, and API version directory must remain separate until entity-level reconciliation is completed.",
+    "do_not_sum_source_counts": true,
+    "required_entity_types": [
+      "product",
+      "product_family",
+      "platform",
+      "cloud_service",
+      "api",
+      "api_version",
+      "feature",
+      "device",
+      "documentation_reference",
+      "retired_or_legacy_product"
+    ],
+    "deduplication_rule": "Use canonical entity IDs and official source URLs; exact display-name matching alone is insufficient.",
+    "geography_rule": "Record country or regional availability separately; a directory entry does not prove global availability.",
+    "lifecycle_rule": "Track active, preview, limited availability, deprecated, retired, and unknown as distinct states.",
+    "next_steps": [
+      "Audit the 109 product package folders for consistent README, manifest, manager, PHP parity and tests; preserve richer existing implementations.",
+      "Complete product-specific official source research and capability inventories; do not infer features from the directory listing.",
+      "Reconcile the 188 Google Cloud documentation references by entity type and map them to existing packages or create distinct packages only where justified.",
+      "Capture and archive the live Google API Discovery directory payload; count API-version entries separately from unique API names.",
+      "Expand and verify the Google Cloud commercial catalogue against its official 150+ headline."
+    ]
+  },
+  "next_audit_actions": [
+    "Capture and archive the live Google API Discovery directory payload and normalize API/version records.",
+    "Reconcile the 109 Google Products Directory entries against existing Google Core package folders using canonical product aliases, not naive slug equality.",
+    "Expand the partial Google Cloud commercial extract from the official catalogue and preserve the 150+ headline as a rounded marketing claim.",
+    "Map the 188 Cloud documentation references to service, tool, feature, and product-family entity types before creating independent Core packages.",
+    "Generate a coverage ledger showing official source, canonical name, entity type, package path, evidence status, and verification date."
+  ],
+  "core_package_coverage": {
+    "core_root": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/",
+    "official_directory_snapshot_entries": 109,
+    "dedicated_exact_name_package_folders": 109,
+    "current_core_package_directories": 229,
+    "new_package_directories_added_in_pr_723": 42,
+    "new_package_baseline_files_per_directory": [
+      "README.md",
+      "product_manifest.json",
+      "manager.py",
+      "manager.php"
+    ],
+    "pre_existing_exact_match_packages_preserved": 67,
+    "detailed_product_specific_source_review": "PENDING_PACKAGE_BY_PACKAGE",
+    "note": "Folder and baseline-file presence do not prove complete product documentation, working integrations, API entitlement, or live connectivity."
+  }
+}

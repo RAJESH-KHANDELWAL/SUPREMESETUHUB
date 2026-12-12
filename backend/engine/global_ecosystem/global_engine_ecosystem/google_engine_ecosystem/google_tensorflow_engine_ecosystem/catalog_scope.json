@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "TensorFlow",
+    "slug": "tensorflow",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "TensorFlow official API documentation",
+      "url": "https://www.tensorflow.org/api_docs",
+      "source_owner": "Google",
+      "evidence": "Documents TensorFlow framework APIs across Python, JavaScript, C++ and Java. Python is the most complete and stable surface; other language API stability guarantees differ. This is framework SDK evidence, not a hosted Google REST service."
+    },
+    {
+      "name": "TensorFlow Serving RESTful API",
+      "url": "https://www.tensorflow.org/tfx/serving/api_rest",
+      "source_owner": "Google",
+      "evidence": "Documents TensorFlow ModelServer REST endpoints for model status, metadata, classification, regression and prediction, with JSON request/response formats. This is a separately deployed TensorFlow Serving surface, not a Google-hosted SaaS API."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official SDK documentation is mapped only. SDK version, runtime, platform compatibility and app implementation requirements remain prerequisites; no ENGINE adapter or live server connection is claimed."
+  }
+}

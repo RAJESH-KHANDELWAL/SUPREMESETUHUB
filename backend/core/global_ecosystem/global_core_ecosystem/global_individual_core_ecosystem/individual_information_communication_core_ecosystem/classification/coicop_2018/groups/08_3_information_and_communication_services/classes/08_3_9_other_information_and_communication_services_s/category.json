@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "08.3.9",
+  "title": "Other information and communication services (S)",
+  "level": "class",
+  "parent_code": "08.3",
+  "children": [
+    {
+      "code": "08.3.9.1",
+      "title": "TV and radio licences and fees (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "08.3.9.2",
+      "title": "Subscription to audio-visual content, streaming services and rentals of audio-visual content (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "08.3.9.9",
+      "title": "Other information and communication services (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "CORE",
+  "status": "taxonomy_scaffold_only",
+  "contract": "Canonical classification and provider-neutral domain metadata; no live execution is implied."
+}

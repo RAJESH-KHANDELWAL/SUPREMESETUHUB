@@ -1,0 +1,23 @@
+{
+  "provider_id": "rapido",
+  "provider_name": "Rapido",
+  "category": "indian_app_provider",
+  "origin": "india",
+  "ecosystem_kind": "mobility",
+  "application_examples": "Ride-hailing and mobility",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

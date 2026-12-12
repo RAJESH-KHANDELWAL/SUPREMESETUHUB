@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "STORAGE",
+  "classification": "repository_defined_technical_view",
+  "official_google_taxonomy": false,
+  "canonical_implementation_path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/",
+  "provider_layer_path": "backend/global_ecosystem/google_ecosystem/google_storage_ecosystem/",
+  "direct_child_directory_count_in_canonical_package": 214,
+  "count_semantics": "Raw direct-child directory count observed in the repository; includes support namespaces and must not be interpreted as official Google product count.",
+  "purpose": "Documented object, file and application storage, retention, backup, restore, replication, encryption, transfer and data lifecycle capabilities. Keep storage products distinct from storage-related APIs.",
+  "implementation_status": "METADATA_INDEX_ONLY; PRODUCT_BY_PRODUCT_EVIDENCE_AUDIT_PENDING",
+  "live_google_connection_verified": false,
+  "private_google_internal_details_claimed": false
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "module_id": "tests",
+  "provider_id": "netlify",
+  "layer": "CORE",
+  "status": "CATALOG_ONLY",
+  "responsibility": "Offline package-contract fixtures; no live provider tests.",
+  "network_calls_enabled": false,
+  "live_connection_verified": false,
+  "source_of_truth": "provider.json"
+}

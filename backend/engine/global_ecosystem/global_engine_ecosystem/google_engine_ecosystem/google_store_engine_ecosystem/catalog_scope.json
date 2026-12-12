@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Store",
+    "slug": "google_store",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
+  "official_sources": [
+    {
+      "name": "Google Store official product website",
+      "url": "https://store.google.com/",
+      "source_owner": "Google",
+      "evidence": "Describes the consumer retail storefront and account-facing shopping/order services. It is not a public developer API reference; no public storefront, checkout or consumer-order API was identified.",
+      "evidence_type": "PRODUCT_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_APPLICABLE",
+    "live_connection_verified": false,
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Partner or consumer web interfaces are not treated as supported REST APIs."
+  },
+  "mapping_status_reason": "Google Store is a consumer retail storefront. No public developer API for consumer browsing, checkout or order management was found in Google's developer documentation."
+}

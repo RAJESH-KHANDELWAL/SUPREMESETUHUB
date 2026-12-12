@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": {
+    "name": "Google Contacts",
+    "slug": "contacts"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "official_sources": [
+    {
+      "name": "Google People API REST reference",
+      "url": "https://developers.google.com/people/api/rest",
+      "source_owner": "Google",
+      "evidence": "Documents the current People API resources for contacts, contact groups, other contacts, people and connections; Google identifies People API as the supported contacts API surface."
+    },
+    {
+      "name": "Google People API people.connections REST resource",
+      "url": "https://developers.google.com/people/api/rest/v1/people.connections",
+      "source_owner": "Google",
+      "evidence": "Documents listing a user's contacts and supported fields/page-token pagination."
+    },
+    {
+      "name": "Google People API contactGroups REST resource",
+      "url": "https://developers.google.com/people/api/rest/v1/contactGroups",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing, retrieving, updating and deleting contact groups."
+    },
+    {
+      "name": "Google People API people REST resource",
+      "url": "https://developers.google.com/people/api/rest/v1/people",
+      "source_owner": "Google",
+      "evidence": "Documents create/update/get/batch-get/search operations for contact and profile person resources."
+    }
+  ],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "note": "The People API is the documented Google contacts/people API surface; do not infer a separate current Contacts API product.",
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; source documents API resources, not this repository's implementation inventory."
+}

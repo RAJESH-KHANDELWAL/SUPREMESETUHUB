@@ -1,0 +1,11 @@
+{
+  "module": "lifecycle",
+  "provider_id": "acquia",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

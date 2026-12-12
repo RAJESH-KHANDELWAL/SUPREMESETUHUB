@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Nest",
+    "slug": "nest",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Smart Device Management API REST reference",
+      "url": "https://developers.google.com/nest/device-access/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents device, structure and room resources plus device command execution. Access is limited to registered Device Access projects and eligible users/partners; commercial offerings require qualification and certification."
+    },
+    {
+      "name": "Device Access program getting started",
+      "url": "https://developers.google.com/nest/device-access/get-started",
+      "source_owner": "Google",
+      "evidence": "Documents Device Access registration, supported Nest-device activation, Google Cloud project setup, Smart Device Management API enablement and OAuth 2.0 client-ID prerequisites. Access remains gated by supported devices and program eligibility."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. Account permissions, API eligibility, partner approval and any required certification remain external prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

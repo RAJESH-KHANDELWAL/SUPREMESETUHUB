@@ -3,24 +3,25 @@
 **Parent:** GLOBAL CORE ECOSYSTEM  
 **Root:** `backend/core/global_ecosystem/global_core_ecosystem/digitalocean_core_ecosystem/`
 
-## Mission
+## Official product directory
 
-DigitalOcean Core is the provider-level control plane and canonical capability inventory for Cloud, Hosting, Server, Storage and VPS. It coordinates provider identity, capability registration, tenant context, policy boundaries, discovery, dependency mapping and readiness.
+The canonical product inventory is maintained in `product_catalog.py` and exposed through `manager.py`. It is transcribed from the official DigitalOcean Product Home, which groups its documentation into AI-Native Cloud, Compute, Data Services, Storage, Managed Databases, Containers and Images, Networking, and Management.
 
-## Structure
+- Official source: https://docs.digitalocean.com/products/
+- Inventory snapshot: 2026-12-01
+- Product entries: 49 documentation-index entries, including separately listed database engines, preview entries, and partner/separate-platform entries.
+- Classification values distinguish documented products, public/private preview, Marketplace/partner entries, and separate platforms. A docs listing is not proof of account entitlement or regional availability.
 
-- `manager.py`: canonical Python entry point for status, capability discovery, validation and dependency metadata.
-- `manager.php`: thin PHP interoperability facade over the shared result contract.
+## Core structure
+
+- `manager.py`: provider status, capability discovery, product listing and lookup.
+- `manager.php`: PHP interoperability facade.
 - `catalog.py`: provider identity and five capability registrations.
-- `contracts.py`: tenant context, opaque secret references, readiness and result contracts.
-- `policy.py`: tenant/capability guardrails and public metadata sanitization.
-- `service.py`: capability-specific request validation; no provider transport.
-- `orchestrator.py`: discovery, health and dependency metadata.
-- `digitalocean_php_core_ecosystem/DigitalOceanCoreContract.php`: PHP result-contract validation and sanitization.
-- `digitalocean_*_core_ecosystem/`: five capability-specific Core packages.
-- `digitalocean_shared_*_core_ecosystem/`: eleven shared responsibility packages.
-- `tests/`: provider-level behavior tests.
-- `ecosystem_manifest.json` and `product_ecosystem_index.json`: machine-readable registry metadata.
+- `product_catalog.py`: official product directory and classifications.
+- `contracts.py`, `policy.py`, `service.py`, `orchestrator.py`: request contracts, guardrails and metadata orchestration.
+- `digitalocean_*_core_ecosystem/`: existing capability packages.
+- `digitalocean_shared_*_core_ecosystem/`: existing shared responsibility packages.
+- `tests/`: structural and contract tests.
 
 ## Capability inventory
 
@@ -32,24 +33,4 @@ DigitalOcean Core is the provider-level control plane and canonical capability i
 | Storage | `digitalocean_storage_core_ecosystem` |
 | VPS | `digitalocean_vps_core_ecosystem` |
 
-## Layer ownership
-
-| Layer | Owns |
-|---|---|
-| DigitalOcean Core | Provider identity, capability metadata, contracts, policy, lifecycle and readiness |
-| DigitalOcean API Ecosystem | HTTP transport, API versioning, response normalization and provider adapters |
-| DigitalOcean Engine | SDK execution, retries, timeouts, queues and scheduling |
-| Database / Storage | Durable records, tenant isolation, retention and artifacts |
-| Application/UI | Authenticated user context, consent and user-facing workflows |
-
-Core validates metadata and request shape only. It must not resolve credentials, make network requests, retry, persist data or execute provider operations.
-
-## Security and readiness rules
-
-1. Tenant and actor identity must come from the authenticated application layer.
-2. Registered capabilities do not prove authorization, entitlement, API availability or live connectivity.
-3. Never commit access tokens, refresh tokens, API keys, client secrets or private keys.
-4. Destructive, administrative and billing operations require explicit authorization and audit in the appropriate layer.
-5. Report a live connection only after deployment authentication and provider smoke tests succeed.
-
-**Current state:** interface and request-contract validation only. Live provider calls are disabled and no live connection is verified.
+Core remains metadata and request-contract only. It does not resolve credentials, make network requests, retry, persist data or execute provider operations. Registered/documented products do not prove authorization, entitlement, availability or live connectivity.

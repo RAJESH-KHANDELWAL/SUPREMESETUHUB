@@ -1,0 +1,20 @@
+{
+  "module_id": "individual_adult_content_distribution_licensing",
+  "api_module_id": "individual_adult_content_distribution_licensing_api_ecosystem",
+  "core_module_id": "individual_adult_content_distribution_licensing_core_ecosystem",
+  "standard": "google-product-core-pattern",
+  "status": "scaffold",
+  "external_integrations_enabled": false,
+  "components": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

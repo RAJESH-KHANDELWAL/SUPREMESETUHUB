@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": "Google Photos",
+  "product_id": "photos",
+  "source_class": "official_google_photos_and_developer_documentation",
+  "official_sources": [
+    {
+      "title": "Google Photos product overview",
+      "url": "https://www.google.com/photos/about/"
+    },
+    {
+      "title": "Google Photos Help",
+      "url": "https://support.google.com/photos"
+    },
+    {
+      "title": "About the Google Photos APIs",
+      "url": "https://developers.google.com/photos/overview/about"
+    },
+    {
+      "title": "Google Photos Picker API reference",
+      "url": "https://developers.google.com/photos/picker/reference/rest"
+    }
+  ],
+  "official_api_products": [
+    "Google Photos Picker API",
+    "Google Photos Library API"
+  ],
+  "api_resources": {
+    "picker_api": [
+      "sessions",
+      "mediaItems"
+    ],
+    "library_api": [
+      "app-created media items",
+      "app-created albums"
+    ]
+  },
+  "user_facing_capability_domains": [
+    "photo_and_video_backup",
+    "library_browsing_and_search",
+    "albums_and_collections",
+    "sharing_and_partner_sharing",
+    "photo_and_video_editing",
+    "memories_and_creations",
+    "archive_and_locked_folder",
+    "storage_management",
+    "metadata_and_location_controls",
+    "cross_product_import_export_and_transfer",
+    "ai_assisted_search_and_editing"
+  ],
+  "authorization_constraints": [
+    "Photos APIs use OAuth 2.0.",
+    "Service accounts are not supported; users must sign in to a valid Google Account.",
+    "Picker API allows users to select media from their Photos library.",
+    "Library API manages content created by the integrating app; do not assume unrestricted access to a user's entire library."
+  ],
+  "notes": [
+    "Product help features and developer API capabilities are separate inventories and must not be conflated.",
+    "API scope and policy restrictions must be checked before implementation."
+  ]
+}

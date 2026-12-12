@@ -3,7 +3,10 @@ import pytest
 from backend.server.global_ecosystem.global_server_ecosystem import (
     EcosystemService, get_provider, get_service_type, list_providers, list_service_types,
 )
-EXPECTED_SERVICE_NAMES = {"VPN SERVER", "VPS SERVER", "CLOUD SERVER", "WEB SERVER", "CLOUD WEB SERVER"}
+EXPECTED_SERVICE_NAMES = {
+    "VPN SERVER", "VPS SERVER", "CLOUD SERVER", "WEB SERVER", "CLOUD WEB SERVER",
+    "DEDICATED SERVER", "EDGE SERVER", "APPLICATION SERVER", "DATABASE SERVER",
+}
 def test_service_type_catalog_contains_requested_server_types():
     service_types = list_service_types()
     assert {item["name"] for item in service_types} == EXPECTED_SERVICE_NAMES
@@ -28,4 +31,4 @@ def test_service_facade_reports_catalogs_without_live_connection_claims():
     description = EcosystemService().describe()
     assert description["ecosystem"] == "GLOBAL_SERVER_ECOSYSTEM"
     assert {item["name"] for item in description["service_types"]} == EXPECTED_SERVICE_NAMES
-    assert description["live_connections_enabled"] is False
+    assert description["live_provider_connections_enabled"] is False

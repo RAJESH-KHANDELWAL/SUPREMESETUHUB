@@ -1,0 +1,355 @@
+"""Structural and behavior tests for Google's API ecosystem registry."""
+from __future__ import annotations
+
+from pathlib import Path
+
+from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.product_catalog import GOOGLE_API_PRODUCTS
+
+from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem import (
+    GOOGLE_API_ECOSYSTEM,
+    get_manager,
+)
+
+
+
+
+def test_google_api_hierarchy_has_provider_work_and_api_ecosystem():
+    hierarchy = get_manager().hierarchy()
+    assert hierarchy["provider"] == "Google"
+    assert hierarchy["provider_api_work"].startswith("Google APIs")
+    assert hierarchy["api_ecosystem"] == "GOOGLE API ECOSYSTEM"
+    assert hierarchy["api_path"].endswith("/google_api_ecosystem")
+    assert len(hierarchy["service_groups"]) == 5
+
+
+def test_every_registered_api_has_one_existing_package_directory():
+    children = GOOGLE_API_ECOSYSTEM["children"]
+    ids = [item["id"] for item in children]
+    folders = [item["folder"] for item in children]
+
+    assert len(children) == 23
+    assert len(ids) == len(set(ids))
+    assert len(folders) == len(set(folders))
+
+    api_root = Path(__file__).resolve().parent
+    for folder in folders:
+        package = api_root / folder
+        assert package.is_dir(), f"Missing registered API package: {folder}"
+        assert (package / "service.py").is_file(), f"Missing API service implementation: {folder}"
+
+
+def test_api_groups_cover_every_registered_api_exactly_once():
+    groups = GOOGLE_API_ECOSYSTEM["api_service_groups"]
+    grouped_ids = [api_id for api_ids in groups.values() for api_id in api_ids]
+    registered_ids = [item["id"] for item in GOOGLE_API_ECOSYSTEM["children"]]
+
+    assert len(grouped_ids) == len(set(grouped_ids))
+    assert set(grouped_ids) == set(registered_ids)
+
+
+def test_api_manager_does_not_claim_live_connectivity():
+    manager = get_manager()
+    status = manager.status()
+    assert status["api_count"] == 129
+    assert status["product_count"] == 129
+    assert status["api_family_count"] == 23
+    assert manager.list_products()["count"] == 129
+    assert status["live_connection_verified"] is False
+    assert manager.get_api("gmail")["folder"] == "google_gmail_api_ecosystem"
+    assert manager.get_api("unknown-google-api") is None
+
+
+
+def test_every_registered_api_exports_a_product_adapter():
+    import importlib
+
+    package_root = (
+        "backend.api.global_ecosystem.global_api_ecosystem."
+        "google_api_ecosystem"
+    )
+    for item in GOOGLE_API_ECOSYSTEM["children"]:
+        module = importlib.import_module(
+            f"{package_root}.{item['folder']}.service"
+        )
+        adapter = getattr(module, "APIService")
+        assert adapter.API_ROOT.startswith("https://"), item["id"]
+        assert callable(adapter), item["id"]
+
+
+def test_api_catalog_uses_the_canonical_root_path():
+    groups = get_manager().list_groups()
+    expected = (
+        "backend/api/global_ecosystem/global_api_ecosystem/"
+        "google_api_ecosystem"
+    )
+    assert groups["api_path"] == expected
+
+
+def test_shared_transport_rejects_absolute_and_traversal_paths():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    adapter = GoogleRESTAPIService()
+    adapter.API_ROOT = "https://example.googleapis.com/v1"
+    with pytest.raises(ValueError, match="API_PATH_MUST_BE_RELATIVE"):
+        adapter.build_url("../other")
+    with pytest.raises(ValueError, match="API_PATH_MUST_BE_RELATIVE"):
+        adapter.build_url("https://attacker.example/path")
+
+
+
+def test_canonical_api_product_catalog_matches_core_and_existing_packages():
+    import json
+
+    api_root = Path(__file__).resolve().parent
+    repository_root = api_root.parents[4]
+    core_index_path = (
+        repository_root
+        / "backend/core/global_ecosystem/global_core_ecosystem/"
+        "google_core_ecosystem/product_ecosystem_index.json"
+    )
+    assert core_index_path.is_file(), "Canonical Google Core product index is missing"
+    core_index = json.loads(core_index_path.read_text(encoding="utf-8"))
+    core_ids = {item["product_id"] for item in core_index["product_ecosystems"]}
+
+    product_ids = [item["product_id"] for item in GOOGLE_API_PRODUCTS]
+    api_folders = [item["api_folder"] for item in GOOGLE_API_PRODUCTS]
+
+    assert len(GOOGLE_API_PRODUCTS) == 129
+    assert len(product_ids) == len(set(product_ids)) == 129
+    assert len(api_folders) == len(set(api_folders)) == 129
+    assert set(product_ids) == core_ids
+
+    for folder in api_folders:
+        package = api_root / folder
+        assert package.is_dir(), f"Missing canonical API package: {folder}"
+        assert (package / "manager.py").is_file(), f"Missing Python manager: {folder}"
+        assert (package / "manager.php").is_file(), f"Missing PHP manager: {folder}"
+
+
+def test_api_catalog_never_claims_unverified_live_connectivity():
+    for product in GOOGLE_API_PRODUCTS:
+        assert product["live_connection_verified"] is False
+        assert product["api_status"] in {
+            "NOT_VERIFIED",
+            "NO_OFFICIAL_API_RECORDED",
+        }
+
+
+def test_official_api_assessment_imports_and_reports_pending_without_payload():
+    from .official_api_assessment_catalog import get_api_assessment
+
+    result = get_api_assessment()
+    assert result["provider"] == "Google"
+    assert result["api_status"] == "NOT_ASSESSED"
+    assert result["products"] == []
+    assert result["count"] == 0
+    assert result["network_fetch_performed"] is False
+    assert result["live_connection_verified"] is False
+
+
+def test_official_api_assessment_uses_supplied_discovery_payload():
+    from .official_api_assessment_catalog import get_api_assessment
+
+    result = get_api_assessment({
+        "items": [{
+            "id": "drive:v3",
+            "name": "drive",
+            "version": "v3",
+            "title": "Drive API",
+            "discoveryRestUrl": "https://www.googleapis.com/discovery/rest?version=v3",
+            "documentationLink": "https://developers.google.com/drive/api",
+            "preferred": True,
+        }]
+    })
+    assert result["api_status"] == "OFFICIAL_DIRECTORY_PAYLOAD_PROVIDED"
+    assert result["count"] == 1
+    assert result["products"][0]["api_id"] == "drive:v3"
+    assert result["products"][0]["verification_status"] == "OFFICIAL_DIRECTORY_ENTRY"
+    assert result["live_connection_verified"] is False
+
+
+def test_official_api_assessment_rejects_invalid_discovery_payload():
+    import pytest
+    from .official_api_assessment_catalog import get_api_assessment
+
+    with pytest.raises(TypeError, match="DISCOVERY_DOCUMENT_MUST_BE_AN_OBJECT"):
+        get_api_assessment([])
+
+
+def test_shared_transport_injects_credentials_and_returns_structured_response():
+    from .transport import GoogleRESTAPIService
+
+    captured = {}
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body, timeout=timeout)
+        return {"status_code": 200, "headers": {"Content-Type": "application/json"}, "body": {"ok": True}}
+
+    service = GoogleRESTAPIService(transport=fake_transport, timeout_seconds=7)
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    result = service.request_response(
+        "GET", "files", access_token="test-token", query={"pageSize": 10}
+    )
+    assert result["status_code"] == 200
+    assert result["body"] == {"ok": True}
+    assert captured["url"] == "https://drive.googleapis.com/drive/v3/files?pageSize=10"
+    assert captured["headers"]["Authorization"] == "Bearer test-token"
+    assert captured["timeout"] == 7
+
+
+def test_shared_transport_rejects_header_injection_and_reserved_headers():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {})
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    with pytest.raises(ValueError, match="INVALID_OR_RESERVED_HTTP_HEADER"):
+        service.request("GET", "files", access_token="token", headers={"X-Test": "ok\nInjected: yes"})
+    with pytest.raises(ValueError, match="INVALID_OR_RESERVED_HTTP_HEADER"):
+        service.request("GET", "files", access_token="token", headers={"Authorization": "Bearer attacker"})
+
+
+def test_shared_transport_maps_http_errors_to_sanitized_exception():
+    import pytest
+    from .transport import GoogleAPIRequestError, GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(
+        transport=lambda *args: {"status_code": 403, "headers": {}, "body": {"private": "provider detail"}}
+    )
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    with pytest.raises(GoogleAPIRequestError, match="GOOGLE_API_HTTP_ERROR:403") as caught:
+        service.request("GET", "files", access_token="token")
+    assert caught.value.status_code == 403
+    assert "provider detail" not in str(caught.value)
+
+
+def test_compatibility_client_delegates_to_shared_transport():
+    from .client import GoogleAPIClient
+
+    captured = {}
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body, timeout=timeout)
+        return {"status_code": 200, "headers": {}, "body": {"delegated": True}}
+
+    client = GoogleAPIClient(lambda: "client-token", transport=fake_transport)
+    result = client.request(
+        "GET",
+        "https://www.googleapis.com/drive/v3/files?corpora=user",
+        params={"pageSize": 5},
+    )
+    assert result["body"] == {"delegated": True}
+    assert captured["url"] == "https://www.googleapis.com/drive/v3/files?corpora=user&pageSize=5"
+    assert captured["headers"]["Authorization"] == "Bearer client-token"
+
+
+def test_compatibility_client_rejects_non_google_hosts_and_nonstandard_ports():
+    import pytest
+    from .client import GoogleAPIClient
+
+    client = GoogleAPIClient(lambda: "token", transport=lambda *args: {})
+    with pytest.raises(ValueError, match="GOOGLE_API_URL_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
+        client.request("GET", "https://googleapis.com.attacker.example/v1/test")
+    with pytest.raises(ValueError, match="GOOGLE_API_URL_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
+        client.request("GET", "https://www.googleapis.com:8443/v1/test")
+
+
+def test_shared_transport_rejects_malformed_bearer_tokens():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {})
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    with pytest.raises(ValueError, match="GOOGLE_OAUTH_ACCESS_TOKEN_REQUIRED"):
+        service.request("GET", "files", access_token="token\nInjected: yes")
+
+
+def test_shared_transport_rejects_non_google_api_hosts_and_ports():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {})
+    service.API_ROOT = "https://attacker.example/v1"
+    with pytest.raises(ValueError, match="GOOGLE_API_ROOT_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
+        service.build_url("items")
+    service.API_ROOT = "https://drive.googleapis.com:8443/drive/v3"
+    with pytest.raises(ValueError, match="GOOGLE_API_ROOT_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST"):
+        service.build_url("files")
+
+def test_bearer_token_provider_rejects_control_characters_and_bad_providers():
+    import pytest
+    from .authentication.token_provider import bearer_headers
+
+    assert bearer_headers(lambda: "valid-token") == {
+        "Authorization": "Bearer valid-token",
+        "Accept": "application/json",
+    }
+    for token in ("", " token", "token ", "token\\nInjected: yes", "token\\x7f"):
+        with pytest.raises(ValueError, match="GOOGLE_ACCESS_TOKEN_REQUIRED"):
+            bearer_headers(lambda value=token: value)
+    with pytest.raises(TypeError, match="GOOGLE_ACCESS_TOKEN_PROVIDER_MUST_BE_CALLABLE"):
+        bearer_headers(None)
+
+def test_gmail_credentials_are_persisted_atomically_with_restricted_permissions(tmp_path):
+    import json
+    import os
+    import stat
+    from types import SimpleNamespace
+    from .google_gmail_api_ecosystem.service import GmailAPIService
+
+    service = GmailAPIService(token_path=str(tmp_path / "private" / "token.json"))
+    credentials = SimpleNamespace(to_json=lambda: json.dumps({"refresh_token": "test-secret"}))
+    service._persist_credentials(credentials)
+
+    assert json.loads(service.token_path.read_text(encoding="utf-8")) == {
+        "refresh_token": "test-secret"
+    }
+    assert stat.S_IMODE(os.stat(service.token_path).st_mode) == 0o600
+    assert list(service.token_path.parent.glob("*.tmp")) == []
+
+
+def test_gmail_status_does_not_misrepresent_token_file_as_verified_connection(tmp_path):
+    from .google_gmail_api_ecosystem.service import GmailAPIService
+
+    token_path = tmp_path / "token.json"
+    token_path.write_text("{}", encoding="utf-8")
+    service = GmailAPIService(token_path=str(token_path))
+    status = service.status()
+
+    assert status["authorization_record_present"] is True
+    assert status["connected"] is False
+    assert status["connection_verified"] is False
+
+def test_registered_rest_api_families_share_the_canonical_transport():
+    import importlib
+
+    package_root = (
+        "backend.api.global_ecosystem.global_api_ecosystem."
+        "google_api_ecosystem"
+    )
+    # Import the base class through the same canonical package namespace used
+    # to load adapters below. Mixing the legacy top-level namespace with the
+    # backend-qualified namespace creates two distinct Python class objects.
+    GoogleRESTAPIService = importlib.import_module(
+        f"{package_root}.transport"
+    ).GoogleRESTAPIService
+    sdk_adapters = {"gmail", "gemini"}
+    for item in GOOGLE_API_ECOSYSTEM["children"]:
+        if item["id"] in sdk_adapters:
+            continue
+        module = importlib.import_module(f"{package_root}.{item['folder']}.service")
+        adapter = module.APIService
+        assert issubclass(adapter, GoogleRESTAPIService), item["id"]
+        instance = adapter(transport=lambda *args: {
+            "status_code": 200, "headers": {}, "body": {}
+        })
+        assert instance.build_url("health").startswith(adapter.API_ROOT.rstrip("/") + "/")
+        assert instance.status()["live_connection_verified"] is False
+
+def test_gmail_oauth_rejects_mismatched_state_before_token_exchange():
+    import pytest
+    from .google_gmail_api_ecosystem.service import GmailAPIService, GmailConfigurationError
+
+    service = GmailAPIService()
+    with pytest.raises(GmailConfigurationError, match="OAuth state validation failed"):
+        service.complete_authorization("authorization-code", "attacker-state", "session-state")
+

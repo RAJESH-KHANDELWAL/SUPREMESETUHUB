@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "STORAGE",
+  "classification": "official_public_source_register_for_repository_mapping",
+  "source_policy": "Use Google-owned public sources. Source listings support public capability mapping only; they do not prove private Google internals or live connectivity.",
+  "sources": [
+    {
+      "name": "Google Cloud Storage Documentation",
+      "url": "https://cloud.google.com/storage/docs",
+      "owner": "Google",
+      "purpose": "Object storage concepts, buckets, objects, lifecycle and security."
+    },
+    {
+      "name": "Google Drive API",
+      "url": "https://developers.google.com/drive/api",
+      "owner": "Google",
+      "purpose": "Drive files, metadata, permissions and API operations."
+    },
+    {
+      "name": "Firebase Storage Documentation",
+      "url": "https://firebase.google.com/docs/storage",
+      "owner": "Google",
+      "purpose": "Application file storage and Firebase integration."
+    }
+  ],
+  "evidence_rules": [
+    "Keep official source facts separate from repository-defined architecture labels.",
+    "Do not treat APIs, SDKs, methods, features or versions as separate products.",
+    "Record product-specific applicability as applicable, not_applicable or pending_verification.",
+    "Do not claim a live integration unless authentication and a real request have been verified."
+  ]
+}
