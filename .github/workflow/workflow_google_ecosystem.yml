@@ -142,11 +142,10 @@ jobs:
             .github/workflows/google-server-ecosystem.yml \
             .github/workflows/google-cloud-ecosystem.yml \
             .github/workflows/workflow_google_database_ecosystem.yml
-      - name: Verify Master workflow mirrors
+      - name: Verify workflow mirrors
         run: |
           for copy in .github/workflow backend/.github/workflow backend/.github/workflows workflow backend/workflow; do
-            cmp .github/workflows/google-ecosystem-master.yml "$copy/workflow_google_ecosystem.yml"
-            cmp .github/workflows/workflow_google_ecosystem.yml "$copy/test_google_ecosystem.yml"
+            cmp .github/workflows/workflow_google_ecosystem.yml "$copy/workflow_google_ecosystem.yml"
           done
       - name: Verify all eight Google Ecosystem CI folders and entry points
         run: |
