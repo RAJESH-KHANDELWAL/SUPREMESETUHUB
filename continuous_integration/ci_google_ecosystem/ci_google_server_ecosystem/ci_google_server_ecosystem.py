@@ -47,8 +47,8 @@ def main() -> int:
         ("README.md",),
     )
     for (name,) in mirrors:
-        a = root / "continuous_integration/ci_google_server_ecosystem" / name
-        b = root / "backend/continuous_integration/ci_google_server_ecosystem" / name
+        a = root / "continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem" / name
+        b = root / "backend/continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem" / name
         if not a.is_file() or not b.is_file() or a.read_bytes() != b.read_bytes():
             print(f"GOOGLE SERVER CI ERROR: CI mirror missing or differs: {a} / {b}", file=sys.stderr)
             return 2

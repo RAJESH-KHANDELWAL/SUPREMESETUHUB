@@ -45,8 +45,8 @@ def main() -> int:
         print("\n".join(f"  - {p}" for p in missing), file=sys.stderr)
         return 2
     for name in ("ci_google_cloud_ecosystem.py", "ci_google_cloud_ecosystem.php", "README.md"):
-        a = root / "continuous_integration/ci_google_cloud_ecosystem" / name
-        b = root / "backend/continuous_integration/ci_google_cloud_ecosystem" / name
+        a = root / "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem" / name
+        b = root / "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem" / name
         if not a.is_file() or not b.is_file() or a.read_bytes() != b.read_bytes():
             print(f"GOOGLE CLOUD CI ERROR: CI mirror missing or differs: {a} / {b}", file=sys.stderr)
             return 2

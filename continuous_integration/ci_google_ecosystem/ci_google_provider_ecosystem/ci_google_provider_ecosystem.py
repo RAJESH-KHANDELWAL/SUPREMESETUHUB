@@ -7,7 +7,7 @@ import sys
 runner = (
     Path(__file__).resolve().parents[3]
     / "backend"
-    / "ci_google_ecosystem"
+    / "continuous_integration" / "ci_google_ecosystem"
     / "ci_google_provider_ecosystem"
     / "ci_google_provider_ecosystem.py"
 )
