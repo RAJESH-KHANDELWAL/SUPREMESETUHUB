@@ -14,12 +14,24 @@ on:
       - "backend/.github/workflows/workflow_google_storage_ecosystem.yml"
       - "backend/.github/workflow/workflow_google_storage_ecosystem.yml"
       - "backend/workflow/workflow_google_storage_ecosystem.yml"
+      - ".github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - ".github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "backend/.github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "backend/.github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "backend/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
       - ".github/workflows/workflow_google_storage_ecosystem/**"
       - ".github/workflow/workflow_google_storage_ecosystem/**"
       - "workflow/workflow_google_storage_ecosystem/**"
       - "backend/.github/workflows/workflow_google_storage_ecosystem/**"
       - "backend/.github/workflow/workflow_google_storage_ecosystem/**"
       - "backend/workflow/workflow_google_storage_ecosystem/**"
+      - ".github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - ".github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "backend/.github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "backend/.github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "backend/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -105,5 +117,6 @@ jobs:
             backend/.github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem \
             backend/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem; do
             test -f "${package}/README.md"
-            test ! -f "${package}/workflow_google_storage_ecosystem.yml"
+            test -f "${package}/workflow_google_storage_ecosystem.yml"
+            cmp "${source}" "${package}/workflow_google_storage_ecosystem.yml"
           done
