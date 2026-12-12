@@ -35,7 +35,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Verify eight ecosystem README packages and no duplicate YAML files
+      - name: Verify eight ecosystem workflow package files and mirrors
         shell: bash
         run: |
           set -euo pipefail
@@ -57,7 +57,8 @@ jobs:
             for base in "${bases[@]}"; do
               package="${base}/${filename%.yml}"
               test -f "${package}/README.md"
-              test ! -f "${package}/${filename}"
+              test -f "${package}/${filename}"
+              cmp "${source}" "${package}/${filename}"
             done
             for copy in \
               ".github/workflow/${filename}" \
