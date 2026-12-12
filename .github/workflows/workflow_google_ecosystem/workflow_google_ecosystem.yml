@@ -1,105 +1,79 @@
-name: GOOGLE ECOSYSTEM MASTER WORKFLOW
+name: GOOGLE ECOSYSTEM WORKFLOW STRUCTURE
 
 on:
   push:
     branches: [main]
     paths:
-      - ".github/workflows/google-ecosystem-master.yml"
       - ".github/workflows/workflow_google_ecosystem.yml"
-      - ".github/workflows/google-storage-ecosystem-complete-ci.yml"
       - ".github/workflow/workflow_google_ecosystem.yml"
       - "workflow/workflow_google_ecosystem.yml"
-      - "backend/.github/workflow/workflow_google_ecosystem.yml"
       - "backend/.github/workflows/workflow_google_ecosystem.yml"
+      - "backend/.github/workflow/workflow_google_ecosystem.yml"
       - "backend/workflow/workflow_google_ecosystem.yml"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "backend/test/test_global_server_service_types.py"
-      - "backend/test/test_google_core_ecosystem.py"
-      - "backend/test/test_google_ecosystem/**"
-      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "continuous_integration/ci_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/**"
+      - ".github/workflows/workflow_google_ecosystem/**"
+      - ".github/workflow/workflow_google_ecosystem/**"
+      - "workflow/workflow_google_ecosystem/**"
+      - "backend/.github/workflows/workflow_google_ecosystem/**"
+      - "backend/.github/workflow/workflow_google_ecosystem/**"
+      - "backend/workflow/workflow_google_ecosystem/**"
   pull_request:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  actions: write
   contents: read
 
 concurrency:
-  group: google-ecosystem-master-${{ github.ref }}
-  cancel-in-progress: false
+  group: google-ecosystem-workflow-structure-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
-  validate-google-master:
-    name: YAML syntax, master mirrors and Storage runner parity
+  verify-google-workflow-structure:
+    name: Verify all Google ecosystem workflow packages and mirrors
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.3"
-          coverage: none
-          tools: none
-      - name: Install Google Ecosystem CI test dependencies
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Verify all eight ecosystem workflow packages in six locations
+        shell: bash
         run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
-      - name: Execute seven orchestrated Google ecosystems through root Python and PHP entry points
-        env:
-          PYTHONPATH: .
-          PYTHON: python
-        run: |
-          python continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
-          php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
-      - name: Run Google Provider CI at root and backend
-        env:
-          PYTHON: python
-        run: |
-          php ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
-          php backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
-      - name: Run Google backend tests from backend/test
-        env:
-          PYTHONPATH: .
-        run: |
-          python -m pytest backend/test/test_google_core_ecosystem.py backend/test/test_google_ecosystem -q
-      - name: Validate YAML syntax for all Google ecosystem workflows
-        run: |
-          ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' \
-            .github/workflows/google-ecosystem-master.yml \
-            .github/workflows/workflow_google_ecosystem.yml \
-            .github/workflows/google-storage-ecosystem-complete-ci.yml \
-            .github/workflows/google-core-domain-tests.yml \
-            .github/workflows/google-api-ecosystem.yml \
-            .github/workflows/workflow_google_engine_ecosystem.yml \
-            .github/workflows/test-global-engine-ecosystem.yml \
-            .github/workflows/google-provider-ecosystem-ci.yml \
-            .github/workflows/workflow_google_provider_ecosystem.yml \
-            .github/workflows/google-server-ecosystem.yml \
-            .github/workflows/google-cloud-ecosystem.yml \
-            .github/workflows/workflow_google_database_ecosystem.yml
-      - name: Verify workflow mirrors
-        run: |
-          for copy in .github/workflow backend/.github/workflow backend/.github/workflows workflow backend/workflow; do
-            cmp .github/workflows/workflow_google_ecosystem.yml "$copy/workflow_google_ecosystem.yml"
-          done
-      - name: Verify all eight Google Ecosystem CI folders and entry points
-        run: |
+          set -euo pipefail
+          bases=(
+            ".github/workflows/workflow_google_ecosystem"
+            ".github/workflow/workflow_google_ecosystem"
+            "workflow/workflow_google_ecosystem"
+            "backend/.github/workflows/workflow_google_ecosystem"
+            "backend/.github/workflow/workflow_google_ecosystem"
+            "backend/workflow/workflow_google_ecosystem"
+          )
           for ecosystem in core api engine provider storage server cloud database; do
-            folder="ci_google_${ecosystem}_ecosystem"
-            for base in "continuous_integration/ci_google_ecosystem/${folder}" "backend/continuous_integration/ci_google_ecosystem/${folder}"; do
-              test -f "${base}/${folder}.py"
-              test -f "${base}/${folder}.php"
-              test -f "${base}/README.md"
-              php -l "${base}/${folder}.php"
-              python -m py_compile "${base}/${folder}.py"
+            filename="workflow_google_${ecosystem}_ecosystem.yml"
+            source=".github/workflows/${filename}"
+            test -f "${source}"
+            for base in "${bases[@]}"; do
+              package="${base}/${filename%.yml}"
+              test -f "${package}/${filename}"
+              test -f "${package}/README.md"
+              cmp "${source}" "${package}/${filename}"
             done
           done
-      - name: Verify shared orchestrator backend mirror paths
+      - name: Verify master workflow mirrors and YAML syntax
+        shell: bash
         run: |
-          grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
-          grep -q "backend/continuous_integration/ci_google_ecosystem" continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
+          set -euo pipefail
+          source=".github/workflows/workflow_google_ecosystem.yml"
+          copies=(
+            ".github/workflow/workflow_google_ecosystem.yml"
+            "workflow/workflow_google_ecosystem.yml"
+            "backend/.github/workflows/workflow_google_ecosystem.yml"
+            "backend/.github/workflow/workflow_google_ecosystem.yml"
+            "backend/workflow/workflow_google_ecosystem.yml"
+            ".github/workflows/workflow_google_ecosystem/workflow_google_ecosystem.yml"
+            ".github/workflow/workflow_google_ecosystem/workflow_google_ecosystem.yml"
+            "workflow/workflow_google_ecosystem/workflow_google_ecosystem.yml"
+            "backend/.github/workflows/workflow_google_ecosystem/workflow_google_ecosystem.yml"
+            "backend/.github/workflow/workflow_google_ecosystem/workflow_google_ecosystem.yml"
+            "backend/workflow/workflow_google_ecosystem/workflow_google_ecosystem.yml"
+          )
+          for copy in "${copies[@]}"; do cmp "${source}" "${copy}"; done
+          ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }'             "${source}" "${copies[@]}"             .github/workflows/workflow_google_core_ecosystem.yml             .github/workflows/workflow_google_api_ecosystem.yml             .github/workflows/workflow_google_engine_ecosystem.yml             .github/workflows/workflow_google_provider_ecosystem.yml             .github/workflows/workflow_google_storage_ecosystem.yml             .github/workflows/workflow_google_server_ecosystem.yml             .github/workflows/workflow_google_cloud_ecosystem.yml             .github/workflows/workflow_google_database_ecosystem.yml
