@@ -11,6 +11,21 @@
   "supplemental_index_file": "supplemental_storage_namespaces.json",
   "supplemental_folder_count": 20,
   "actual_package_folder_count": 204,
+  "actual_top_level_directory_count": 215,
+  "root_support_directory_count": 11,
+  "root_support_directories": [
+    "api",
+    "database",
+    "google_official_data",
+    "google_provider_storage_ecosystem",
+    "models",
+    "object_store",
+    "official_catalog",
+    "php",
+    "schemas",
+    "taxonomy",
+    "tests"
+  ],
   "interfaces": [
     "PYTHON",
     "PHP_JSON_INTEROPERABILITY"
