@@ -41,6 +41,8 @@ TESTS = {
         "backend/test/test_google_cloud_connection.py",
         "backend/test/test_global_cloud_package_contracts.py",
         "backend/test/test_global_cloud_provider_packages.py",
+        "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/test_manager.py",
+        "backend/test/test_google_cloud_structure_audit.py",
     ],
     "database": [
         "backend/test/test_database_core_ecosystem.py",
