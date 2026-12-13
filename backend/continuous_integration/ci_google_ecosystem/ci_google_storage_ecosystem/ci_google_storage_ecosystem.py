@@ -15,6 +15,7 @@ TEST_PATHS = (
     STORAGE_ROOT / "test_google_cloud_storage_adapter.py",
     STORAGE_ROOT / "test_runtime_store.py",
     STORAGE_ROOT / "official_catalog" / "test.py",
+    STORAGE_ROOT / "google_provider_storage_ecosystem" / "test_provider_storage.py",
     REGRESSION_TEST,
     Path("backend/test/test_s3_storage_adapter.py"),
     Path("backend/test/test_storage_engine.py"),
