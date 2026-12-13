@@ -66,15 +66,16 @@ jobs:
             let changed = 0;
             let failures = 0;
 
-            // Keep Google Engine and Google Storage workflows enabled.
-            for (const w of protectedWorkflows) {
+            // Keep Google Engine enabled. Google Storage is excluded from
+            // pause/resume targets and is intentionally never modified here.
+            for (const w of engineWorkflows) {
               if (w.state !== "active") {
                 try {
                   await github.rest.actions.enableWorkflow({ owner, repo, workflow_id: w.id });
-                  core.info(`Re-enabled protected workflow: ${w.name} (${w.path})`);
+                  core.info(`Re-enabled protected Engine workflow: ${w.name} (${w.path})`);
                 } catch (error) {
                   failures++;
-                  core.warning(`Could not enable protected workflow ${w.name}: ${error.message}`);
+                  core.warning(`Could not enable protected Engine workflow ${w.name}: ${error.message}`);
                 }
               }
             }
