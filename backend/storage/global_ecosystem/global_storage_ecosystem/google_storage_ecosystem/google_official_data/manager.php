@@ -1,23 +1,15 @@
 <?php
-/** Read-only STORAGE view of the canonical Google official source registry. */
+declare(strict_types=1);
+require_once dirname(__DIR__) . '/google_provider_storage_ecosystem/manager.php';
+
+/** Read-only STORAGE view of the dedicated Google Provider STORAGE register. */
 function google_storage___official_data_status(): array
 {
-    $directory = __DIR__;
-    $registryPath = null;
-    while ($directory !== dirname($directory)) {
-        $candidate = $directory . '/global_ecosystem/google_ecosystem/official_source_registry.json';
-        if (is_file($candidate)) { $registryPath = $candidate; break; }
-        $directory = dirname($directory);
-    }
-    if ($registryPath === null) {
-        throw new RuntimeException('Canonical Google official source registry not found');
-    }
-    $registry = json_decode((string) file_get_contents($registryPath), true, 512, JSON_THROW_ON_ERROR);
-    $sources = $registry['sources'] ?? [];
-    return [
-        'provider' => 'Google', 'domain' => 'storage',
-        'official_source_count' => count($sources), 'official_sources' => $sources,
-        'classification_is_repository_defined' => true, 'global_google_product_total' => null,
-        'live_sync_performed' => false, 'read_only' => true,
-    ];
+    $status = google_provider_storage_official_data_status();
+    $status['domain'] = 'storage';
+    $status['domain_label'] = 'STORAGE';
+    $status['classification_is_repository_defined'] = true;
+    $status['global_google_product_total'] = null;
+    $status['live_sync_performed'] = false;
+    return $status;
 }
