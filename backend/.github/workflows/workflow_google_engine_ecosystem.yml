@@ -60,9 +60,9 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+        run: php continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
       - name: Run backend Google ENGINE CI runner independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
