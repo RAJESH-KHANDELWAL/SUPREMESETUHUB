@@ -26,6 +26,21 @@ def test_taxonomy_index_full_integrity():
     assert all(result["checks"].values())
 
 
+def test_category_package_initializers_are_complete():
+    import json
+    import backend.storage.global_ecosystem.global_storage_ecosystem.google_storage_ecosystem.ecosystem_service as module
+
+    index = json.loads(module.INDEX_PATH.read_text(encoding="utf-8"))
+    required = ("api/__init__.py", "models/__init__.py", "tests/__init__.py")
+    missing = [
+        f"{row['folder']}/{relative_path}"
+        for row in index["folders"]
+        for relative_path in required
+        if not (module.PACKAGE_DIR / row["folder"] / relative_path).is_file()
+    ]
+    assert missing == []
+
+
 def test_missing_category_directory_is_reported(tmp_path, monkeypatch):
     import backend.storage.global_ecosystem.global_storage_ecosystem.google_storage_ecosystem.ecosystem_service as module
 
