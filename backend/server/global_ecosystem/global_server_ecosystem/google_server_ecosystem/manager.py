@@ -21,12 +21,17 @@ class GoogleServerEcosystemManager:
     def status(self) -> dict[str, Any]:
         inventory = self.list_families()
         index = load_index()
+        products = index.get("product_ecosystems", [])
+        verified_count = sum(
+            1 for product in products
+            if product.get("technical_mapping_status") == "VERIFIED"
+        )
         return {"provider":self.PROVIDER,"layer":"SERVER","ecosystem":self.NAME,"root_path":str(ROOT_PATH),
             "status":"LOCAL_NAMESPACE_INDEX","product_server_ecosystem_count":inventory["count"],
             "family_count":inventory["count"],"expected_family_count":inventory["expected_count"],
             "product_index_count":index["layer_package_count"],
             "official_directory_match_count":index["official_directory_match_count"],
-            "technical_mapping_verified_count":0,"live_connection_verified":False,
+            "technical_mapping_verified_count":verified_count,"live_connection_verified":False,
             "cloud_resources_created":0,"deployments_performed":0}
 
 def get_manager() -> GoogleServerEcosystemManager:
