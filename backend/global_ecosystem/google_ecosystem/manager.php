@@ -65,7 +65,6 @@ final class GoogleEcosystemManager
             'google_core_ecosystem',
             'google_api_ecosystem',
             'google_engine_ecosystem',
-            'google_cloud_ecosystem',
             'google_database_ecosystem',
             'google_storage_ecosystem',
             'google_server_ecosystem',
