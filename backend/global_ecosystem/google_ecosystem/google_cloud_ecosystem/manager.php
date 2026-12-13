@@ -19,7 +19,7 @@ $result = [
     'official_documentation_reference_entries' => $inventory['official_documentation_reference_snapshot']['entry_count'] ?? null,
     'official_documentation_categories' => $inventory['official_documentation_reference_snapshot']['category_count'] ?? null,
     'commercial_catalog_headline' => $inventory['commercial_catalog_headline']['text'] ?? null,
-    'layer_paths' => $paths,
+    'layers' => $paths,
     'all_layer_paths_present' => count($paths) > 0 && count(array_filter($paths, fn($v) => $v['exists'])) === count($paths),
     'live_connection_verified' => false,
     'resources_provisioned' => false
