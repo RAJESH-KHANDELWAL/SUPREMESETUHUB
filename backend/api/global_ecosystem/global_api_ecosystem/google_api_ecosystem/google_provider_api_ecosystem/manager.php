@@ -77,6 +77,10 @@ final class GoogleProviderAPIManager
         if ($body === false) {
             throw new RuntimeException('GOOGLE_DISCOVERY_DIRECTORY_FETCH_FAILED');
         }
+        $statusLine = $http_response_header[0] ?? '';
+        if (!preg_match('/\\s2[0-9]{2}\\s/', $statusLine)) {
+            throw new RuntimeException('GOOGLE_DISCOVERY_DIRECTORY_HTTP_ERROR');
+        }
         if (strlen($body) > 10485760) {
             throw new RuntimeException('GOOGLE_DISCOVERY_DIRECTORY_RESPONSE_TOO_LARGE');
         }
