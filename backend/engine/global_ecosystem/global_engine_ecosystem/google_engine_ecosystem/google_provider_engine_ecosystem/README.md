@@ -14,6 +14,7 @@ This package is a read-only, source-attributed view of **Google-owned public tec
 ## Files
 
 - `official_sources.json`: curated Google-owned source register.
+- `official_engine_services.json`: eight Google service-reference records, each linked to Google-owned technical documentation; this is a curated subset, not a complete Google product census.
 - `manager.py` / `manager.php`: offline read-only access and validation.
 - `test_provider_engine.py` / `test_provider_engine.php`: contract tests.
 
