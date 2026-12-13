@@ -23,3 +23,8 @@ Google Storage package manager, local JSON persistence, Cloud Storage adapter co
 ## Scope
 
 This is offline contract validation. It does not claim a live Google Drive or Google Cloud Storage connection, upload, download or synchronization.
+
+ 
+## Google Provider STORAGE official-data contracts
+
+The canonical Python regression suite includes the Google Provider STORAGE official-source contract. The combined PHP runner executes its PHP contract test and recursively lints the provider manager. The provider data register is restricted to Google-owned official storage documentation/API references; GitHub, CI, runner, workflow and local-system metadata are not provider data.
