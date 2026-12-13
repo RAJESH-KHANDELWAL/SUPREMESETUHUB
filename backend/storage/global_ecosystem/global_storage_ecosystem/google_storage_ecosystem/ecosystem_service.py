@@ -48,7 +48,7 @@ class EcosystemService:
             taxonomy_group_ids = [group.get("group") for group in taxonomy.get("groups", [])]
             folder_names = [row.get("folder") for row in folders]
             missing_category_directories = sorted(
-                folder for folder in folder_names
+                str(folder) for folder in folder_names
                 if not isinstance(folder, str) or not (PACKAGE_DIR / folder).is_dir()
             )
 
