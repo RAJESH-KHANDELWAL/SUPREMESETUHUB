@@ -76,7 +76,7 @@ class EcosystemService:
                     isinstance(name, str)
                     and name not in {"", ".", ".."}
                     and "/" not in name
-                    and "\\\\" not in name
+                    and chr(92) not in name
                     for name in root_support_directories_raw
                 )
                 and len(set(root_support_directories_raw)) == len(root_support_directories_raw)
