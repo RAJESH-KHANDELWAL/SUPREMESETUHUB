@@ -16,7 +16,7 @@ $pythonExitCode = proc_close($process);
 if ($pythonExitCode !== 0) { exit($pythonExitCode); }
 
 if ($ecosystem === 'all' || $ecosystem === 'core') {
-    $phpTests = dirname(__DIR__, 2) . '/test/test_google_ecosystem/php/test_google_ecosystem_php.php';
+    $phpTests = dirname(__DIR__) . '/test/test_google_ecosystem/php/test_google_ecosystem_php.php';
     if (!is_file($phpTests)) {
         fwrite(STDERR, "Google Ecosystem PHP tests are missing.\n");
         exit(2);
