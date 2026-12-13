@@ -15,7 +15,9 @@ TEST_PATHS = (
     STORAGE_ROOT / "test_google_cloud_storage_adapter.py",
     STORAGE_ROOT / "test_runtime_store.py",
     STORAGE_ROOT / "official_catalog" / "test.py",
-    STORAGE_ROOT / "tests" / "test_foundation.py",
+    STORAGE_ROOT / "tests",
+    STORAGE_ROOT / "google_official_data" / "test_manager.py",
+    STORAGE_ROOT / "google_provider_storage_ecosystem" / "test_provider_storage.py",
     REGRESSION_TEST,
     Path("backend/test/test_s3_storage_adapter.py"),
     Path("backend/test/test_storage_engine.py"),
@@ -44,7 +46,7 @@ def main() -> int:
     except (FileNotFoundError, RuntimeError) as exc:
         print(f"GOOGLE STORAGE CI ERROR: {exc}", file=sys.stderr)
         return 2
-    missing = [str(path) for path in TEST_PATHS if not (root / path).is_file()]
+    missing = [str(path) for path in TEST_PATHS if not (root / path).exists()]
     if missing:
         print("GOOGLE STORAGE CI ERROR: Required tests are missing:", file=sys.stderr)
         print("\n".join(f"  - {path}" for path in missing), file=sys.stderr)
