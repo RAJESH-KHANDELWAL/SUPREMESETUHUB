@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run focused offline regression tests for all eight Google ecosystems."""
+"""Run focused offline regression tests for all Google ecosystems."""
 from __future__ import annotations
 import argparse
 import subprocess
@@ -7,7 +7,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+TEST_ROOT = ROOT / "backend/test/test_google_ecosystem/py"
 TESTS = {
+    "google": [str(path.relative_to(ROOT)) for path in sorted(TEST_ROOT.glob("test_*.py"))],
     "core": ["backend/test/test_google_core_ecosystem.py"],
     "api": [
         "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/test_google_api_ecosystem.py",
@@ -39,18 +41,17 @@ def main() -> int:
     parser.add_argument("ecosystem", choices=(*TESTS, "provider", "all"), nargs="?", default="all")
     args = parser.parse_args()
     selected = list(TESTS) if args.ecosystem == "all" else ([] if args.ecosystem == "provider" else [args.ecosystem])
-    if args.ecosystem in ("all", "provider"):
-        selected_provider = True
-    else:
-        selected_provider = False
-    missing = [p for name in selected for p in TESTS[name] if not (ROOT / p).is_file()]
+    selected_provider = args.ecosystem in ("all", "provider")
+    missing = [path for name in selected for path in TESTS[name] if not (ROOT / path).is_file()]
+    if args.ecosystem == "google" and not TESTS["google"]:
+        missing.append("backend/test/test_google_ecosystem/py/test_*.py (no tests discovered)")
     if missing:
         print("GOOGLE ECOSYSTEM CI: required test files missing:", file=sys.stderr)
-        print("\n".join(f" - {p}" for p in missing), file=sys.stderr)
+        print("\n".join(f" - {path}" for path in missing), file=sys.stderr)
         return 2
     if selected:
         command = [sys.executable, "-m", "pytest", "-q", "--import-mode=importlib",
-                   *(str(ROOT / p) for name in selected for p in TESTS[name])]
+                   *(str(ROOT / path) for name in selected for path in TESTS[name])]
         print("Google ecosystems selected: " + ", ".join(selected), flush=True)
         result = subprocess.run(command, cwd=ROOT, check=False)
         if result.returncode:
