@@ -61,7 +61,19 @@ final class GoogleEcosystemManager
             ],
         ];
 
-        $productNamespaces = glob(__DIR__ . '/google_*_ecosystem', GLOB_ONLYDIR) ?: [];
+        $layerNamespaces = [
+            'google_core_ecosystem',
+            'google_api_ecosystem',
+            'google_engine_ecosystem',
+            'google_cloud_ecosystem',
+            'google_database_ecosystem',
+            'google_storage_ecosystem',
+            'google_server_ecosystem',
+        ];
+        $productNamespaces = array_values(array_filter(
+            glob(__DIR__ . '/google_*_ecosystem', GLOB_ONLYDIR) ?: [],
+            static fn(string $path): bool => !in_array(basename($path), $layerNamespaces, true)
+        ));
 
         return [
             'success' => true,
