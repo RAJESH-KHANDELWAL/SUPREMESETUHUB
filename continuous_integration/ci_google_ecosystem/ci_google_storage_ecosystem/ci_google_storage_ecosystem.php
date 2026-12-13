@@ -36,5 +36,11 @@ $phpRegression = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosyst
 if (!is_file($phpRegression)) fail('Google Storage PHP regression test is missing.');
 $testExit = runCommand([PHP_BINARY, $phpRegression], $repoRoot);
 if ($testExit !== 0) fail('Google Storage PHP regression test failed.', $testExit);
+
+$providerStorageTest = $packageRoot . '/google_provider_storage_ecosystem/test_provider_storage.php';
+if (!is_file($providerStorageTest)) fail('Google Provider STORAGE PHP contract test is missing.');
+echo "GOOGLE PROVIDER STORAGE CI: official-data PHP contract\n";
+$providerStorageExit = runCommand([PHP_BINARY, $providerStorageTest], $repoRoot);
+if ($providerStorageExit !== 0) fail('Google Provider STORAGE PHP contract failed.', $providerStorageExit);
 echo "GOOGLE STORAGE CI RESULT: PASS (Python tests + PHP syntax + PHP contract)\n";
 exit(0);
