@@ -83,11 +83,6 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-      - name: Run backend Google STORAGE CI independently
-        env:
-          PYTHON: python
-          PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
       - name: Verify mirrored Google STORAGE CI files
         run: |
           cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
