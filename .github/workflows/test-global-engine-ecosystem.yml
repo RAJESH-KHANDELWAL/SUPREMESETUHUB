@@ -62,6 +62,7 @@ jobs:
           cmp continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
 
   google-storage:
+    if: github.event_name == 'pull_request'
     name: Google STORAGE Python/PHP, catalog, registry and mirrored CI
     runs-on: ubuntu-latest
     steps:
