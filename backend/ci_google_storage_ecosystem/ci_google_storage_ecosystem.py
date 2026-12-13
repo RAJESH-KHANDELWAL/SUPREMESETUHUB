@@ -13,6 +13,8 @@ GOOGLE_STORAGE_ROOT = STORAGE_ROOT / "google_storage_ecosystem"
 TESTS = (
     GOOGLE_STORAGE_ROOT / "tests",
     GOOGLE_STORAGE_ROOT / "test.py",
+    GOOGLE_STORAGE_ROOT / "google_official_data" / "test_manager.py",
+    GOOGLE_STORAGE_ROOT / "google_provider_storage_ecosystem" / "test_provider_storage.py",
     STORAGE_ROOT / "test_ecosystem.py",
     STORAGE_ROOT / "test_registry.py",
 )

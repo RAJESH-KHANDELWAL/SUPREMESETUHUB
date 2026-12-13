@@ -52,5 +52,10 @@ foreach ($phpFiles as $file) {
     if ($exitCode !== 0) fail('PHP syntax check failed: ' . $file, $exitCode);
 }
 echo 'PHP SYNTAX CHECK: ' . count($phpFiles) . " file(s) passed\n";
-echo "GOOGLE STORAGE CI RESULT: PASS\n";
+$providerStorageTest = $scanRoot . '/google_provider_storage_ecosystem/test_provider_storage.php';
+if (!is_file($providerStorageTest)) fail('Google Provider STORAGE PHP contract test is missing: ' . $providerStorageTest);
+echo "GOOGLE PROVIDER STORAGE CI: official-source PHP contract\n";
+$providerExit = runCommand([PHP_BINARY, $providerStorageTest], $repoRoot);
+if ($providerExit !== 0) fail('Google Provider STORAGE PHP contract test failed.', $providerExit);
+echo "GOOGLE STORAGE CI RESULT: PASS (Python + PHP syntax + Storage contracts)\n";
 exit(0);
