@@ -24,7 +24,10 @@ TESTS = {
         "backend/test/test_storage_engine.py",
         "backend/test/test_storage_http_api.py",
     ],
-    "server": ["backend/test/test_global_server_service_types.py"],
+    "server": [
+        "backend/test/test_global_server_service_types.py",
+        "backend/server/global_ecosystem/global_server_ecosystem/test_provider_ecosystems.py",
+    ],
     "cloud": [
         "backend/test/test_google_cloud_connection.py",
         "backend/test/test_global_cloud_package_contracts.py",
