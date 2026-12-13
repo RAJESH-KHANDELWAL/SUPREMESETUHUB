@@ -65,7 +65,10 @@ foreach (['success', 'provider', 'ecosystem', 'root_path', 'existing_product_nam
 $pythonSourceIds = array_column($pythonStatus['catalogs'] ?? [], 'source_id');
 $phpSourceIds = array_column($status['catalogs'] ?? [], 'source_id');
 check($phpSourceIds === $pythonSourceIds, 'Root Python/PHP manager official source IDs must match.');
-check($status['existing_product_namespace_count'] === count(glob($root . '/backend/global_ecosystem/google_ecosystem/google_*_ecosystem', GLOB_ONLYDIR) ?: []), 'Root PHP namespace count must match on-disk inventory.');
+$allNamespaces = glob($root . '/backend/global_ecosystem/google_ecosystem/google_*_ecosystem', GLOB_ONLYDIR) ?: [];
+$layerNamespaceNames = ['google_core_ecosystem', 'google_api_ecosystem', 'google_engine_ecosystem', 'google_cloud_ecosystem', 'google_database_ecosystem', 'google_storage_ecosystem', 'google_server_ecosystem'];
+$productNamespaceCount = count(array_filter($allNamespaces, static fn(string $path): bool => !in_array(basename($path), $layerNamespaceNames, true)));
+check($status['existing_product_namespace_count'] === $productNamespaceCount, 'Root PHP namespace count must exclude layer index packages.');
 
 $layerNames = [
     'google_core_ecosystem',
