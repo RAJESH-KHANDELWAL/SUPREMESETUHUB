@@ -17,3 +17,8 @@ The Python runner checks the Google Engine root suite, the canonical Google Engi
 GitHub Actions workflow: `.github/workflows/test-global-engine-ecosystem.yml`.
 
 These tests validate local contracts and metadata only. They do not execute remote Google workloads or claim live Google connectivity.
+
+ 
+## Google Provider ENGINE official-data contracts
+
+The Python regression suite includes `google_provider_engine_ecosystem/test_provider_engine.py`. The PHP runner executes its PHP contract test and recursively lints the package. Only Google-owned official documentation/API references belong in the provider source register; repository, GitHub, CI, workflow, runner and system metadata are excluded.
