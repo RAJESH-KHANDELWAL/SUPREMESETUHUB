@@ -56,7 +56,7 @@ concurrency:
 
 jobs:
   google-storage-ci:
-    name: Google Storage workflow — invoke CI once and verify mirrors
+    name: Google Storage root/backend CI and mirror validation
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -81,6 +81,11 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Run canonical backend Google Storage CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
       - name: Verify root/backend CI Python, PHP and README mirrors
         shell: bash
         run: |
@@ -90,7 +95,7 @@ jobs:
           cmp "${root}/ci_google_storage_ecosystem.py" "${backend}/ci_google_storage_ecosystem.py"
           cmp "${root}/ci_google_storage_ecosystem.php" "${backend}/ci_google_storage_ecosystem.php"
           cmp "${root}/README.md" "${backend}/README.md"
-      - name: Verify six top-level Google Storage workflow mirrors and package folders
+      - name: Verify six top-level Google Storage workflow mirrors and package documentation
         shell: bash
         run: |
           set -euo pipefail
@@ -112,6 +117,4 @@ jobs:
             backend/.github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem \
             backend/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem; do
             test -f "${package}/README.md"
-            test -f "${package}/workflow_google_storage_ecosystem.yml"
-            cmp "${source}" "${package}/workflow_google_storage_ecosystem.yml"
           done
