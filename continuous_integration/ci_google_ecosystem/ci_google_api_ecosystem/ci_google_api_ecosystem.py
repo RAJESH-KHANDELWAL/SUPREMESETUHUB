@@ -17,6 +17,7 @@ TEST_PATHS = (
     f"{API_ROOT}/test.py",
     f"{API_ROOT}/test_google_api_ecosystem.py",
     f"{API_ROOT}/official_catalog/test.py",
+    f"{API_ROOT}/google_provider_api_ecosystem/test_provider_api.py",
     "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_api_ecosystem.py",
 )
 
@@ -108,7 +109,7 @@ def main() -> int:
     command = [sys.executable, "-m", "pytest", "-q", *TEST_PATHS]
     print("GOOGLE API ECOSYSTEM CI")
     print(f"Repository: {repo_root}")
-    print("Test groups: 3 (provider smoke tests + API registry/catalog/adapter tests + official Discovery catalog tests)")
+    print("Test groups: 4 (provider smoke tests + API registry/catalog/adapter tests + official Discovery catalog tests + Google Provider API contracts)")
     print("Coverage: 129-product Core parity, 23 API families, adapter imports, transport safeguards")
     print("Command:", " ".join(command))
     result = subprocess.run(command, cwd=repo_root, check=False)
