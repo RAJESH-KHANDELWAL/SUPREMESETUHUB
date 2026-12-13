@@ -1,6 +1,6 @@
 """Focused contract tests for the Google SERVER provider adapter package."""
 
-from google_server_server_ecosystem import (
+from backend.server.global_ecosystem.global_server_ecosystem.google_server_server_ecosystem import (
     ADAPTER_CLASS,
     DISPLAY_NAME,
     LAYER,
