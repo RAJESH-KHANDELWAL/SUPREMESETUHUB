@@ -1,23 +1,11 @@
-"""Read-only STORAGE official Google catalog view."""
+"""Read-only STORAGE view of the dedicated Google Provider STORAGE register."""
 from __future__ import annotations
-import json
-from pathlib import Path
 from typing import Any
+from ..google_provider_storage_ecosystem.manager import get_official_sources
 
 DOMAIN = "storage"
 DOMAIN_LABEL = "STORAGE"
-SCOPE = "Google official storage, object/file/block storage and data-retention references where source evidence supports storage capability. Do not classify every Google service as storage."
-
-def _canonical_registry_path() -> Path:
-    for ancestor in Path(__file__).resolve().parents:
-        candidate = ancestor / "global_ecosystem" / "google_ecosystem" / "official_source_registry.json"
-        if candidate.is_file():
-            return candidate
-    raise FileNotFoundError("Canonical Google official source registry not found")
-
-def get_official_sources() -> list[dict[str, Any]]:
-    registry = json.loads(_canonical_registry_path().read_text(encoding="utf-8"))
-    return list(registry.get("sources", []))
+SCOPE = "Google-owned official storage documentation and API references only."
 
 def get_status() -> dict[str, Any]:
     sources = get_official_sources()
@@ -25,7 +13,8 @@ def get_status() -> dict[str, Any]:
         "provider": "Google", "domain": DOMAIN, "domain_label": DOMAIN_LABEL,
         "scope": SCOPE, "official_source_count": len(sources),
         "official_sources": sources, "classification_is_repository_defined": True,
-        "global_google_product_total": None, "live_sync_performed": False, "read_only": True,
+        "global_google_product_total": None, "live_sync_performed": False,
+        "repository_or_ci_data_included": False, "read_only": True,
     }
 
 def get_manager():
