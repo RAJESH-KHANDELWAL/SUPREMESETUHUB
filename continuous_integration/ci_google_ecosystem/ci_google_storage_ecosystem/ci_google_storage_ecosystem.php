@@ -16,7 +16,8 @@ if ($repoRoot === null) fail('Repository root or Google Storage manager is missi
 $canonicalCi = $repoRoot . '/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem';
 $backendCi = $repoRoot . '/backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem';
 foreach (['ci_google_storage_ecosystem.py', 'ci_google_storage_ecosystem.php', 'README.md'] as $name) {
-    $primary, $mirror = $canonicalCi . '/' . $name, $backendCi . '/' . $name;
+    $primary = $canonicalCi . '/' . $name;
+    $mirror = $backendCi . '/' . $name;
     if (!is_file($primary) || !is_file($mirror)) fail("CI mirror is missing: {$primary} / {$mirror}");
     if (!hash_equals(hash_file('sha256', $primary), hash_file('sha256', $mirror))) fail("CI mirror differs: {$primary} / {$mirror}");
 }
