@@ -8,7 +8,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 TESTS = {
-    "core": ["backend/test/test_google_core_ecosystem.py"],
+    "core": [
+        "backend/test/test_google_core_ecosystem.py",
+        "backend/test/test_google_ecosystem/py/test_google_ecosystem_py.py",
+    ],
     "api": [
         "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/test_google_api_ecosystem.py",
         "backend/test/test_google_gemini_api_ecosystem.py",
@@ -39,18 +42,17 @@ def main() -> int:
     parser.add_argument("ecosystem", choices=(*TESTS, "provider", "all"), nargs="?", default="all")
     args = parser.parse_args()
     selected = list(TESTS) if args.ecosystem == "all" else ([] if args.ecosystem == "provider" else [args.ecosystem])
-    if args.ecosystem in ("all", "provider"):
-        selected_provider = True
-    else:
-        selected_provider = False
+    selected_provider = args.ecosystem in ("all", "provider")
     missing = [p for name in selected for p in TESTS[name] if not (ROOT / p).is_file()]
     if missing:
         print("GOOGLE ECOSYSTEM CI: required test files missing:", file=sys.stderr)
         print("\n".join(f" - {p}" for p in missing), file=sys.stderr)
         return 2
     if selected:
-        command = [sys.executable, "-m", "pytest", "-q", "--import-mode=importlib",
-                   *(str(ROOT / p) for name in selected for p in TESTS[name])]
+        command = [
+            sys.executable, "-m", "pytest", "-q", "--import-mode=importlib",
+            *(str(ROOT / p) for name in selected for p in TESTS[name]),
+        ]
         print("Google ecosystems selected: " + ", ".join(selected), flush=True)
         result = subprocess.run(command, cwd=ROOT, check=False)
         if result.returncode:
