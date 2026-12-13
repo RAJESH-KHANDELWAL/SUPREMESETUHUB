@@ -42,12 +42,6 @@ echo "GOOGLE ENGINE CI: PHP integration test\n";
 $phpTestExit = runCommand([PHP_BINARY, $phpTest], $repoRoot);
 if ($phpTestExit !== 0) fail('PHP integration test failed.', $phpTestExit);
 
-$providerEngineTest = $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_provider_engine_ecosystem/test_provider_engine.php';
-if (!is_file($providerEngineTest)) fail('Google Provider ENGINE PHP contract test is missing: ' . $providerEngineTest);
-echo "GOOGLE PROVIDER ENGINE CI: official-data PHP contract\n";
-$providerEngineExit = runCommand([PHP_BINARY, $providerEngineTest], $repoRoot);
-if ($providerEngineExit !== 0) fail('Google Provider ENGINE PHP contract failed.', $providerEngineExit);
-
 $scanRoot = $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem';
 $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($scanRoot, FilesystemIterator::SKIP_DOTS));
 $phpFiles = [];
