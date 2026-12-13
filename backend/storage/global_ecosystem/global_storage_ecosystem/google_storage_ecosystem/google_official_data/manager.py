@@ -1,7 +1,7 @@
 """Read-only STORAGE view of the dedicated Google Provider STORAGE register."""
 from __future__ import annotations
 from typing import Any
-from ..google_provider_storage_ecosystem.manager import get_official_sources
+from backend.storage.global_ecosystem.global_storage_ecosystem.google_storage_ecosystem.google_provider_storage_ecosystem.manager import get_official_sources
 
 DOMAIN = "storage"
 DOMAIN_LABEL = "STORAGE"
