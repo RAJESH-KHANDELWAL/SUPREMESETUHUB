@@ -6,6 +6,7 @@ on:
     paths:
       - "backend/server/global_ecosystem/global_server_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
+      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
       - "backend/ci_google_server_ecosystem/**"
       - "ci_google_server_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/**"
@@ -17,6 +18,7 @@ on:
     paths:
       - "backend/server/global_ecosystem/global_server_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
+      - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
       - "backend/ci_google_server_ecosystem/**"
       - "ci_google_server_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/**"
