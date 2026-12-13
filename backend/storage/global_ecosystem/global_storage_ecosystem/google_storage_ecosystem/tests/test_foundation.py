@@ -36,6 +36,43 @@ def test_missing_category_directory_is_reported(tmp_path, monkeypatch):
     assert len(result["missing_category_directories"]) == 184
 
 
+def test_supplemental_inventory_and_scaffolds_are_complete():
+    result = EcosystemService().validate_catalog()
+    assert result["supplemental_folder_count"] == 20
+    assert result["actual_folder_count"] == 204
+    assert result["missing_supplemental_folders"] == []
+    assert result["missing_supplemental_scaffolds"] == []
+    assert result["unclassified_actual_folders"] == []
+    assert result["checks"]["actual_folder_inventory_matches"] is True
+    assert result["checks"]["supplemental_scaffolds_complete"] is True
+
+
+def test_missing_supplemental_scaffold_is_reported(tmp_path, monkeypatch):
+    import json
+    import backend.storage.global_ecosystem.global_storage_ecosystem.google_storage_ecosystem.ecosystem_service as module
+
+    index = json.loads(module.INDEX_PATH.read_text(encoding="utf-8"))
+    supplemental = json.loads(module.SUPPLEMENTAL_PATH.read_text(encoding="utf-8"))
+    for row in index["folders"]:
+        (tmp_path / row["folder"]).mkdir()
+    missing_file = None
+    for row in supplemental["folders"]:
+        directory = tmp_path / row["folder"]
+        directory.mkdir()
+        for filename in supplemental["required_scaffold_files"]:
+            if missing_file is None and filename == "test_manager.py":
+                missing_file = directory / filename
+                continue
+            (directory / filename).write_text("# scaffold test\\n", encoding="utf-8")
+
+    monkeypatch.setattr(module, "PACKAGE_DIR", tmp_path)
+    result = EcosystemService().validate_catalog()
+    assert result["valid"] is False
+    assert result["checks"]["supplemental_scaffolds_complete"] is False
+    assert missing_file is not None
+    assert str(missing_file.relative_to(tmp_path)) in result["missing_supplemental_scaffolds"]
+
+
 def test_health_reports_catalog_consistency_not_provider_connection():
     result = EcosystemService().health()
     assert result["success"] is True
