@@ -107,11 +107,14 @@ final class GoogleStorageEcosystemManager
         sort($missingCanonical, SORT_STRING);
         sort($missingSupplemental, SORT_STRING);
         sort($missingScaffolds, SORT_STRING);
+        $duplicateCanonical = count($canonicalNames) !== count(array_unique($canonicalNames));
         $duplicateSupplemental = count($supplementalNames) !== count(array_unique($supplementalNames));
         $disjoint = count(array_intersect($canonicalNames, $supplementalNames)) === 0;
 
         $checks = [
             'index_identity' => ($index['ecosystem_id'] ?? null) === 'GOOGLE_STORAGE_ECOSYSTEM',
+            'manifest_identity' => ($manifest['ecosystem_id'] ?? null) === 'GOOGLE_STORAGE_ECOSYSTEM',
+            'no_duplicate_canonical_folders' => !$duplicateCanonical,
             'supplemental_identity' => ($supplemental['ecosystem_id'] ?? null) === 'GOOGLE_STORAGE_ECOSYSTEM',
             'supplemental_classification_identity' => ($supplemental['classification'] ?? null) === 'SUPPLEMENTAL_REPOSITORY_NAMESPACES',
             'canonical_folder_count_matches' => count($folders) === ($index['category_folder_count'] ?? null),
