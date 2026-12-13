@@ -53,3 +53,8 @@ A non-zero exit code indicates a failed validation step.
 
 
 Final inventory disposition (snapshot 2026-12-08): 135 with official technical evidence; 9 `NO_PUBLIC_API_DOCUMENTED`; 3 `PRODUCT_RETIRED_OR_MERGED`; 0 pending; 0 verified live integrations. Each no-API/retired row has a product-specific reason and official source evidence in the matrix and package scope. These categories are not counted as implemented integrations.
+
+ 
+## Google Provider ENGINE official-data contract
+
+The regression suite includes `google_provider_engine_ecosystem/test_provider_engine.py` and the PHP contract `test_provider_engine.php`. The package's source register is restricted to Google-owned official documentation; repository and CI metadata remain outside provider data.
