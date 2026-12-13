@@ -13,14 +13,15 @@ foreach (($scope['layer_paths'] ?? []) as $name => $path) {
     $paths[$name] = ['path' => $path, 'exists' => is_dir($repoRoot . '/' . $path)];
 }
 $result = [
-    'ecosystem' => 'Google Cloud',
+    'provider' => 'Google Cloud',
     'role' => 'CROSS_LAYER_INDEX',
     'status' => 'metadata_index_ready',
     'official_documentation_reference_entries' => $inventory['official_documentation_reference_snapshot']['entry_count'] ?? null,
     'official_documentation_categories' => $inventory['official_documentation_reference_snapshot']['category_count'] ?? null,
     'commercial_catalog_headline' => $inventory['commercial_catalog_headline']['text'] ?? null,
-    'layer_paths' => $paths,
+    'layers' => $paths,
     'all_layer_paths_present' => count($paths) > 0 && count(array_filter($paths, fn($v) => $v['exists'])) === count($paths),
+    'official_source_count' => count($sources['sources'] ?? $sources),
     'live_connection_verified' => false,
     'resources_provisioned' => false
 ];
