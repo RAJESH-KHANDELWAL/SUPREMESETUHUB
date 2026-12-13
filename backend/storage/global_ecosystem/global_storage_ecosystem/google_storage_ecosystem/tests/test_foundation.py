@@ -21,7 +21,19 @@ def test_taxonomy_index_full_integrity():
     assert result["taxonomy_category_count"] == 184
     assert result["indexed_folder_count"] == 184
     assert result["unique_folder_count"] == 184
+    assert result["missing_category_directories"] == []
+    assert result["checks"]["category_directories_exist"] is True
     assert all(result["checks"].values())
+
+
+def test_missing_category_directory_is_reported(tmp_path, monkeypatch):
+    import backend.storage.global_ecosystem.global_storage_ecosystem.google_storage_ecosystem.ecosystem_service as module
+
+    monkeypatch.setattr(module, "PACKAGE_DIR", tmp_path)
+    result = EcosystemService().validate_catalog()
+    assert result["valid"] is False
+    assert result["checks"]["category_directories_exist"] is False
+    assert len(result["missing_category_directories"]) == 184
 
 
 def test_health_reports_catalog_consistency_not_provider_connection():
