@@ -1,0 +1,142 @@
+name: GOOGLE ECOSYSTEM PYTHON PHP MAIN CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/**"
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
+      - "backend/test/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_ecosystem/**"
+      - ".github/workflows/google-ecosystem-tests.yml"
+      - ".github/workflow/google-ecosystem-tests.yml"
+      - "workflow/google-ecosystem-tests.yml"
+      - "backend/.github/workflows/google-ecosystem-tests.yml"
+      - "backend/.github/workflow/google-ecosystem-tests.yml"
+      - "backend/workflow/google-ecosystem-tests.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/**"
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/**"
+      - "backend/test/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/**"
+      - "continuous_integration/ci_google_ecosystem/ci_google_ecosystem/**"
+      - ".github/workflows/google-ecosystem-tests.yml"
+      - ".github/workflow/google-ecosystem-tests.yml"
+      - "workflow/google-ecosystem-tests.yml"
+      - "backend/.github/workflows/google-ecosystem-tests.yml"
+      - "backend/.github/workflow/google-ecosystem-tests.yml"
+      - "backend/workflow/google-ecosystem-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: google-ecosystem-tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  google-ecosystem-python:
+    name: Google Ecosystem PY tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run Google Ecosystem Python CI
+        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+
+  google-ecosystem-php:
+    name: Google Ecosystem PHP tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Run Google Ecosystem PHP CI
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem_php.php all
+
+  google-ecosystem-main:
+    name: Google Ecosystem Main CI integration
+    needs: [google-ecosystem-python, google-ecosystem-php]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Validate canonical runners, root entry points and test inventory
+        shell: bash
+        run: |
+          set -euo pipefail
+          ci="backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem"
+          root_ci="continuous_integration/ci_google_ecosystem/ci_google_ecosystem"
+          test -f "${ci}/ci_google_ecosystem.py"
+          test -f "${ci}/ci_google_ecosystem_php.php"
+          test -f "${ci}/ci_google_ecosystem.php"
+          test -f "${root_ci}/ci_google_ecosystem.py"
+          test -f "${root_ci}/ci_google_ecosystem_php.php"
+          test -f "${root_ci}/ci_google_ecosystem.php"
+          python -m py_compile "${ci}/ci_google_ecosystem.py" "${root_ci}/ci_google_ecosystem.py"
+          php -l "${ci}/ci_google_ecosystem_php.php"
+          php -l "${ci}/ci_google_ecosystem.php"
+          php -l "${root_ci}/ci_google_ecosystem_php.php"
+          php -l "${root_ci}/ci_google_ecosystem.php"
+          py_root="backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem"
+          php_root="backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem"
+          for ecosystem in api cloud core engine server storage; do
+            test -f "${py_root}/test_google_${ecosystem}_ecosystem.py"
+            test -f "${php_root}/test_google_${ecosystem}_ecosystem.php"
+          done
+      - name: Verify six workflow copies are identical
+        shell: bash
+        run: |
+          set -euo pipefail
+          source=".github/workflows/google-ecosystem-tests.yml"
+          for copy in \
+            .github/workflow/google-ecosystem-tests.yml \
+            workflow/google-ecosystem-tests.yml \
+            backend/.github/workflows/google-ecosystem-tests.yml \
+            backend/.github/workflow/google-ecosystem-tests.yml \
+            backend/workflow/google-ecosystem-tests.yml; do
+            test -f "${copy}"
+            cmp "${source}" "${copy}"
+          done
+          ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' \
+            "${source}" \
+            .github/workflow/google-ecosystem-tests.yml \
+            workflow/google-ecosystem-tests.yml \
+            backend/.github/workflows/google-ecosystem-tests.yml \
+            backend/.github/workflow/google-ecosystem-tests.yml \
+            backend/workflow/google-ecosystem-tests.yml
