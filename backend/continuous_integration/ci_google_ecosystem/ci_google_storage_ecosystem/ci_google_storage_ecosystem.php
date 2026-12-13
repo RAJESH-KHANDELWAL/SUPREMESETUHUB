@@ -32,6 +32,10 @@ foreach ($iterator as $file) if ($file->isFile() && strtolower($file->getExtensi
 sort($phpFiles, SORT_STRING);
 foreach ($phpFiles as $file) { $exitCode = runCommand([PHP_BINARY, '-l', $file], $repoRoot); if ($exitCode !== 0) fail('PHP syntax check failed: ' . $file, $exitCode); }
 echo 'PHP SYNTAX CHECK: ' . count($phpFiles) . " file(s) passed\n";
+$managerContract = $packageRoot . '/tests/test_manager.php';
+if (!is_file($managerContract)) fail('Google Storage PHP manager contract test is missing.');
+$managerExit = runCommand([PHP_BINARY, $managerContract], $repoRoot);
+if ($managerExit !== 0) fail('Google Storage PHP manager contract test failed.', $managerExit);
 $phpRegression = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_storage_ecosystem.php';
 if (!is_file($phpRegression)) fail('Google Storage PHP regression test is missing.');
 $testExit = runCommand([PHP_BINARY, $phpRegression], $repoRoot);
