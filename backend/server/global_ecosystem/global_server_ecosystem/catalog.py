@@ -15,7 +15,7 @@ _PROVIDERS = (
     ProviderDescriptor("aws", "Amazon Web Services", "aws_server_server_ecosystem"),
     ProviderDescriptor("cloudflare", "Cloudflare", "cloudflare_server_server_ecosystem"),
     ProviderDescriptor("digitalocean", "DigitalOcean", "digitalocean_server_server_ecosystem"),
-    ProviderDescriptor("google", "Google Cloud", "google_server_server_ecosystem"),
+    ProviderDescriptor("google", "Google Cloud", "google_server_ecosystem"),
     ProviderDescriptor("microsoft", "Microsoft Azure", "microsoft_server_server_ecosystem"),
     ProviderDescriptor("vicetemple", "ViceTemple", "vicetemple_server_server_ecosystem"),
     ProviderDescriptor("azure", "Microsoft Azure (additional integration)", "azure_server_server_ecosystem", "ADDITIONAL"),
