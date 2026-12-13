@@ -12,4 +12,17 @@ if (!in_array($ecosystem, $allowed, true)) {
 }
 $process = proc_open([$python, $runner, $ecosystem], [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, dirname(__DIR__));
 if (!is_resource($process)) { fwrite(STDERR, "Unable to start Python regression runner.\n"); exit(2); }
-exit(proc_close($process));
+$pythonExitCode = proc_close($process);
+if ($pythonExitCode !== 0) { exit($pythonExitCode); }
+
+if ($ecosystem === 'all' || $ecosystem === 'core') {
+    $phpTests = dirname(__DIR__, 2) . '/test/test_google_ecosystem/php/test_google_ecosystem_php.php';
+    if (!is_file($phpTests)) {
+        fwrite(STDERR, "Google Ecosystem PHP tests are missing.\n");
+        exit(2);
+    }
+    $phpProcess = proc_open([PHP_BINARY, $phpTests], [0 => STDIN, 1 => STDOUT, 2 => STDERR], $phpPipes, dirname(__DIR__, 2));
+    if (!is_resource($phpProcess)) { fwrite(STDERR, "Unable to start Google Ecosystem PHP tests.\n"); exit(2); }
+    exit(proc_close($phpProcess));
+}
+exit(0);
