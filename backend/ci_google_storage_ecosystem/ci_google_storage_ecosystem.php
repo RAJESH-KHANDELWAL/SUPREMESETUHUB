@@ -40,6 +40,12 @@ echo "GOOGLE STORAGE CI: PHP manager contract tests\n";
 $phpTestExit = runCommand([PHP_BINARY, $phpTest], $repoRoot);
 if ($phpTestExit !== 0) fail('PHP manager contract tests failed.', $phpTestExit);
 
+$providerStorageTest = $scanRoot . '/google_provider_storage_ecosystem/test_provider_storage.php';
+if (!is_file($providerStorageTest)) fail('Google Provider STORAGE PHP contract test is missing: ' . $providerStorageTest);
+echo "GOOGLE PROVIDER STORAGE CI: official-data PHP contract\n";
+$providerStorageExit = runCommand([PHP_BINARY, $providerStorageTest], $repoRoot);
+if ($providerStorageExit !== 0) fail('Google Provider STORAGE PHP contract failed.', $providerStorageExit);
+
 $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($scanRoot, FilesystemIterator::SKIP_DOTS));
 $phpFiles = [];
 foreach ($iterator as $file) {
