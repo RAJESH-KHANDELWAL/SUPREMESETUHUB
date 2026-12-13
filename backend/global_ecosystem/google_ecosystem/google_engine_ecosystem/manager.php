@@ -23,6 +23,7 @@ $result = [
     'official_google_taxonomy' => $inventory['official_google_taxonomy'] ?? false,
     'repository_directory_count' => $inventory['direct_child_directory_count_in_canonical_package'] ?? $inventory['repository_package_count'] ?? null,
     'official_source_count' => count($rows),
+    'official_source_ids' => array_values(array_map(static fn($row) => $row['id'] ?? $row['source_id'] ?? null, array_filter($rows, 'is_array'))),
     'required_files' => $files,
     'live_google_connection_verified' => false,
     'private_google_internal_details_claimed' => false
