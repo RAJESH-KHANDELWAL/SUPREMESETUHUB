@@ -1,30 +1,25 @@
 # Google Storage CI
 
-Root and backend CI directories contain byte-identical runners:
+## Canonical layout
 
-- `continuous_integration/ci_google_storage_ecosystem/`
-- `backend/continuous_integration/ci_google_storage_ecosystem/`
+- Canonical runner: `continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/`
+- Backend mirror: `backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/`
+- Python, PHP and README files in both folders must remain byte-identical.
+- GitHub Actions executes the canonical root runner once. The backend mirror is checked for parity and is not executed a second time.
 
-## Combined CI
-
-Run from the repository root:
-
-```bash
-php continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-php backend/continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-```
-
-Each PHP entry point runs the Python Google Storage regression suite, recursively validates PHP syntax in the Google Storage package, and executes the PHP manager contract test.
-
-## Python tests
+## Local execution
 
 ```bash
-python continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
-python backend/continuous_integration/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
+php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+python continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
 ```
 
-The suite covers the Google Storage manager, local JSON persistence, safe namespace/key validation, official catalog snapshot storage, and SHA-256 integrity checks.
+The combined PHP entry point runs the Python suite once, checks PHP syntax recursively in the Google Storage package, and executes the central PHP contract test.
+
+## Coverage
+
+Google Storage package manager, local JSON persistence, Cloud Storage adapter contract, runtime-store lifecycle, official catalog snapshot integrity, shared storage regression contracts, central Python/PHP tests, and root/backend CI mirror parity.
 
 ## Scope
 
-This ecosystem currently uses the application-owned `LocalJSONStore`. CI verifies local storage behavior only. It does not claim a live Google Drive or Google Cloud Storage connection, upload, download, or synchronization.
+This is offline contract validation. It does not claim a live Google Drive or Google Cloud Storage connection, upload, download or synchronization.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run Google Storage ecosystem offline tests from any repository location."""
+"""Canonical offline regression runner for the Google Storage ecosystem."""
 from __future__ import annotations
 import argparse
 import subprocess
@@ -8,8 +8,12 @@ from pathlib import Path
 
 STORAGE_ROOT = Path("backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem")
 REGRESSION_TEST = Path("backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_storage_ecosystem.py")
+CI_ROOT = Path("continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem")
+BACKEND_CI_ROOT = Path("backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem")
 TEST_PATHS = (
     STORAGE_ROOT / "test.py",
+    STORAGE_ROOT / "test_google_cloud_storage_adapter.py",
+    STORAGE_ROOT / "test_runtime_store.py",
     STORAGE_ROOT / "official_catalog" / "test.py",
     REGRESSION_TEST,
     Path("backend/test/test_s3_storage_adapter.py"),
@@ -23,13 +27,20 @@ def find_repository_root(start: Path) -> Path:
             return candidate
     raise FileNotFoundError("Repository root not found: Google Storage manager.py is missing")
 
+def verify_ci_mirrors(root: Path) -> None:
+    for name in ("ci_google_storage_ecosystem.py", "ci_google_storage_ecosystem.php", "README.md"):
+        primary, mirror = root / CI_ROOT / name, root / BACKEND_CI_ROOT / name
+        if not primary.is_file() or not mirror.is_file() or primary.read_bytes() != mirror.read_bytes():
+            raise RuntimeError(f"Google Storage CI mirror is missing or differs: {primary} / {mirror}")
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--install-deps", action="store_true")
     args = parser.parse_args()
     try:
         root = find_repository_root(Path(__file__).resolve().parent)
-    except FileNotFoundError as exc:
+        verify_ci_mirrors(root)
+    except (FileNotFoundError, RuntimeError) as exc:
         print(f"GOOGLE STORAGE CI ERROR: {exc}", file=sys.stderr)
         return 2
     missing = [str(path) for path in TEST_PATHS if not (root / path).is_file()]
@@ -37,24 +48,12 @@ def main() -> int:
         print("GOOGLE STORAGE CI ERROR: Required tests are missing:", file=sys.stderr)
         print("\n".join(f"  - {path}" for path in missing), file=sys.stderr)
         return 2
-    mirror_pairs = (
-        (root / "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py", root / "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py"),
-        (root / "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php", root / "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php"),
-        (root / "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md", root / "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md"),
-    )
-    for primary, mirror in mirror_pairs:
-        if not primary.is_file() or not mirror.is_file() or primary.read_bytes() != mirror.read_bytes():
-            print(f"GOOGLE STORAGE CI ERROR: CI mirror is missing or differs: {primary} / {mirror}", file=sys.stderr)
-            return 2
     if args.install_deps:
-        requirements = root / "backend" / "requirements.txt"
-        result = subprocess.run([sys.executable, "-m", "pip", "install", "-r", str(requirements), "pytest>=8.0,<9.0"], cwd=root, check=False)
+        result = subprocess.run([sys.executable, "-m", "pip", "install", "-r", str(root / "backend/requirements.txt"), "pytest>=8.0,<9.0"], cwd=root, check=False)
         if result.returncode:
             return result.returncode
     command = [sys.executable, "-m", "pytest", "-q", "--import-mode=importlib", *(str(path) for path in TEST_PATHS)]
-    print("GOOGLE STORAGE CI")
-    print(f"Repository: {root}")
-    print("Coverage: Google Storage manager, local JSON persistence, safe paths, catalog snapshot integrity")
+    print("GOOGLE STORAGE CI: one canonical Python execution; backend mirror is parity-checked, not run twice")
     result = subprocess.run(command, cwd=root, check=False)
     print("GOOGLE STORAGE CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
     return result.returncode
