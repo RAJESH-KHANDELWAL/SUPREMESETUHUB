@@ -34,8 +34,3 @@ Install the test dependency when needed with `--install-deps`.
 This CI validates repository code and offline contracts. It does not authenticate to Google Drive or Google Cloud Storage, create cloud resources, or prove live provider connectivity. Provider adapters remain unconfigured unless implemented and independently verified. Never put credentials or tokens in source files, catalogs, tests, or CI logs.
 
 A non-zero exit code indicates a failed validation step.
-
- 
-## Google Provider STORAGE official-data contract
-
-The Python regression runner includes `google_provider_storage_ecosystem/test_provider_storage.py`. The PHP runner executes `google_provider_storage_ecosystem/test_provider_storage.php` and recursively lints its PHP manager. The provider source register contains only Google-owned official storage documentation and API references; GitHub, CI, runner, workflow and local-system metadata are excluded from provider data.
