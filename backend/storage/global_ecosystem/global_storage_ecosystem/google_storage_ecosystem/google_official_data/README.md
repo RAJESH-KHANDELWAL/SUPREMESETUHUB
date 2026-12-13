@@ -1,24 +1,17 @@
 # Google Official Data — STORAGE
 
-This directory is the STORAGE view of Google's official-source inventory.
+This directory is the STORAGE-specific view of Google official source records.
 
-## Scope
-Google official storage, object/file/block storage and data-retention references where source evidence supports storage capability. Do not classify every Google service as storage.
+## Canonical STORAGE source register
+`../google_provider_storage_ecosystem/official_sources.json`
 
-## Canonical source of truth
-`backend/global_ecosystem/google_ecosystem/official_source_registry.json`
+The shared Google-wide registry is not copied wholesale into STORAGE. Only sources whose official documentation directly supports a storage capability are exposed here.
 
-This directory references the canonical registry; it does not create a competing Google-wide product list.
+## Boundary
+- Google-owned official documentation/API references only.
+- No GitHub, repository, CI, workflow, runner, local-system or deployment data.
+- STORAGE is a repository-defined classification, not a Google-published taxonomy.
+- Source count is not a Google product/API count.
+- No live synchronization, account access, or storage connection is claimed.
 
-## Rules
-- Keep Google's published product/API identity separate from this repository's STORAGE classification.
-- Do not invent products, APIs, versions, official categories or counts.
-- API Discovery records are API/version records, not product counts.
-- Do not sum overlapping Google catalogs or claim a Google-wide grand total.
-- Map records here only when official Google documentation supports the capability.
-- Live source synchronization remains centralized in `backend/global_ecosystem/google_ecosystem/official_source_sync.py`.
-
-## Files
-- `catalog_scope.json`: scope and classification policy.
-- `manager.py` / `manager.php`: read-only view of canonical source registry.
-- `test_manager.py`: registry and count-policy tests.
+The manager remains a read-only view of the dedicated provider STORAGE register.
