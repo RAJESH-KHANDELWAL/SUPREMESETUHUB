@@ -32,6 +32,11 @@ assertStorageContract(($catalog['missing_supplemental_folders'] ?? null) === [],
 assertStorageContract(($catalog['missing_supplemental_scaffolds'] ?? null) === [], 'all supplemental scaffold files must exist');
 assertStorageContract(($catalog['unclassified_actual_folders'] ?? null) === [], 'all package folders must be classified');
 
+$phpMetadata = require dirname(__DIR__) . '/php/google_storage_ecosystem.php';
+assertStorageContract(($phpMetadata['supplemental_index_file'] ?? null) === 'supplemental_storage_namespaces.json', 'PHP metadata must name the supplemental index');
+assertStorageContract(($phpMetadata['supplemental_folder_count'] ?? 0) === 20, 'PHP metadata must report 20 supplemental namespaces');
+assertStorageContract(($phpMetadata['actual_package_folder_count'] ?? 0) === 204, 'PHP metadata must report 204 package folders');
+
 assertStorageContract(
     GoogleStorageEcosystemManager::validateRecordKey('catalog-item_01.v1') === 'catalog-item_01.v1',
     'valid record keys must be preserved'
