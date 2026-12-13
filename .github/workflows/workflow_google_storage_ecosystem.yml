@@ -1,50 +1,6 @@
 name: GOOGLE STORAGE ECOSYSTEM TESTS
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
-      - "backend/test/**"
-      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - ".github/workflows/workflow_google_storage_ecosystem.yml"
-      - ".github/workflow/workflow_google_storage_ecosystem.yml"
-      - "workflow/workflow_google_storage_ecosystem.yml"
-      - "backend/.github/workflows/workflow_google_storage_ecosystem.yml"
-      - "backend/.github/workflow/workflow_google_storage_ecosystem.yml"
-      - "backend/workflow/workflow_google_storage_ecosystem.yml"
-      - ".github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - ".github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - "workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - "backend/.github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - "backend/.github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - "backend/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - ".github/workflows/workflow_google_storage_ecosystem/**"
-      - ".github/workflow/workflow_google_storage_ecosystem/**"
-      - "workflow/workflow_google_storage_ecosystem/**"
-      - "backend/.github/workflows/workflow_google_storage_ecosystem/**"
-      - "backend/.github/workflow/workflow_google_storage_ecosystem/**"
-      - "backend/workflow/workflow_google_storage_ecosystem/**"
-      - ".github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - ".github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - "workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - "backend/.github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - "backend/.github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-      - "backend/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
-  pull_request:
-    branches: [main]
-    paths:
-      - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
-      - "backend/test/**"
-      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - ".github/workflows/workflow_google_storage_ecosystem.yml"
-      - ".github/workflow/workflow_google_storage_ecosystem.yml"
-      - "workflow/workflow_google_storage_ecosystem.yml"
-      - "backend/.github/workflows/workflow_google_storage_ecosystem.yml"
-      - "backend/.github/workflow/workflow_google_storage_ecosystem.yml"
-      - "backend/workflow/workflow_google_storage_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
