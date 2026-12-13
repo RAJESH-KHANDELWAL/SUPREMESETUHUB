@@ -34,7 +34,7 @@ def main() -> int:
         return 2
     cloud_root = root / CLOUD_ROOT
     missing = [str(p) for p in ROOT_TESTS if not (root / p).is_file()]
-        # Ignore Python cache and other internal directories created during CI discovery.
+    # Ignore Python cache and other internal directories created during CI discovery.
     categories = sorted(
         p for p in (cloud_root / "categories").iterdir()
         if p.is_dir() and not p.name.startswith("__")
@@ -42,7 +42,7 @@ def main() -> int:
     package_tests = []
     for category in categories:
         package_tests.append(category / "test.py")
-                package_tests.extend(
+        package_tests.extend(
             product / "test.py"
             for product in sorted(category.iterdir())
             if product.is_dir() and not product.name.startswith("__")
