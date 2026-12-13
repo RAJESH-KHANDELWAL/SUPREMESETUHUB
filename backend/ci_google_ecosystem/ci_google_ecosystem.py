@@ -8,6 +8,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 TEST_ROOT = ROOT / "backend/test/test_google_ecosystem/py"
+SERVER_PACKAGE = ROOT / "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem"
+SERVER_ADAPTER_PACKAGE = ROOT / "backend/server/global_ecosystem/global_server_ecosystem/google_server_server_ecosystem"
+SERVER_PACKAGE_TESTS = sorted({
+    path for package in (SERVER_PACKAGE, SERVER_ADAPTER_PACKAGE)
+    if package.is_dir()
+    for path in package.rglob("test*.py")
+    if "__pycache__" not in path.parts
+})
 TESTS = {
     "google": [str(path.relative_to(ROOT)) for path in sorted(TEST_ROOT.glob("test_*.py"))],
     "core": ["backend/test/test_google_core_ecosystem.py"],
@@ -27,6 +35,7 @@ TESTS = {
     "server": [
         "backend/test/test_global_server_service_types.py",
         "backend/server/global_ecosystem/global_server_ecosystem/test_provider_ecosystems.py",
+        *[str(path.relative_to(ROOT)) for path in SERVER_PACKAGE_TESTS],
     ],
     "cloud": [
         "backend/test/test_google_cloud_connection.py",
@@ -48,6 +57,8 @@ def main() -> int:
     missing = [path for name in selected for path in TESTS[name] if not (ROOT / path).is_file()]
     if args.ecosystem == "google" and not TESTS["google"]:
         missing.append("backend/test/test_google_ecosystem/py/test_*.py (no tests discovered)")
+    if args.ecosystem == "server" and not SERVER_PACKAGE_TESTS:
+        missing.append("Google SERVER package test*.py files (no tests discovered)")
     if missing:
         print("GOOGLE ECOSYSTEM CI: required test files missing:", file=sys.stderr)
         print("\n".join(f" - {path}" for path in missing), file=sys.stderr)
