@@ -66,8 +66,21 @@ class EcosystemService:
                 and path.name.endswith("_storage_ecosystem")
                 and path.name != "google_provider_storage_ecosystem"
             )
+            # Ignore transient Python/tool caches created by CI and local test runs.
+            # They are runtime artifacts, not part of the committed package inventory.
+            ignored_runtime_directories = {
+                "__pycache__",
+                ".pytest_cache",
+                ".mypy_cache",
+                ".ruff_cache",
+            }
             actual_top_level_directories = sorted(
-                path.name for path in PACKAGE_DIR.iterdir() if path.is_dir()
+                path.name for path in PACKAGE_DIR.iterdir()
+                if path.is_dir() and path.name not in ignored_runtime_directories
+            )
+            runtime_artifact_directories = sorted(
+                path.name for path in PACKAGE_DIR.iterdir()
+                if path.is_dir() and path.name in ignored_runtime_directories
             )
             root_support_directories_raw = manifest.get("root_support_directories", [])
             root_support_directory_list_valid = (
