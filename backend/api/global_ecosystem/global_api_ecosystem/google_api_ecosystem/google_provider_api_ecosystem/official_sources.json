@@ -18,13 +18,6 @@
       "scope": "Official reference for fields returned by the Discovery API, including API identity, documentation links, versions and Discovery document URLs."
     }
   ],
-  "excluded_data": [
-    "GitHub repository metadata",
-    "Pull requests and commits",
-    "CI and workflow runs",
-    "Runner and deployment metadata",
-    "Internal application or system metadata"
-  ],
   "evidence_rules": [
     "Only Google-owned public sources substantiate provider facts.",
     "Preserve the API IDs, names, versions and URLs returned by Google.",
