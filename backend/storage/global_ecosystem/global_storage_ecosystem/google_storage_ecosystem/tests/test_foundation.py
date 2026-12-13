@@ -47,6 +47,18 @@ def test_supplemental_inventory_and_scaffolds_are_complete():
     assert result["checks"]["supplemental_scaffolds_complete"] is True
 
 
+def test_root_support_directory_inventory_is_complete():
+    result = EcosystemService().validate_catalog()
+    assert result["actual_folder_count"] == 204
+    assert result["actual_top_level_directory_count"] == 215
+    assert result["root_support_directory_count"] == 11
+    assert result["missing_root_support_directories"] == []
+    assert result["unclassified_top_level_directories"] == []
+    assert result["checks"]["root_top_level_directory_inventory_matches"] is True
+    assert result["checks"]["manifest_top_level_directory_count_matches"] is True
+    assert result["checks"]["manifest_root_support_directory_count_matches"] is True
+
+
 def test_missing_supplemental_scaffold_is_reported(tmp_path, monkeypatch):
     import json
     import backend.storage.global_ecosystem.global_storage_ecosystem.google_storage_ecosystem.ecosystem_service as module

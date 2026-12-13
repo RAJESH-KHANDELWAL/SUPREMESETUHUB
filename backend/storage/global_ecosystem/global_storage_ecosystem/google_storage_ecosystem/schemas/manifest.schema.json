@@ -22,7 +22,10 @@
     "storage_operations_enabled",
     "supplemental_index_file",
     "supplemental_folder_count",
-    "actual_package_folder_count"
+    "actual_package_folder_count",
+    "actual_top_level_directory_count",
+    "root_support_directory_count",
+    "root_support_directories"
   ],
   "properties": {
     "schema_version": {
@@ -84,6 +87,27 @@
     },
     "actual_package_folder_count": {
       "const": 204
+    },
+    "actual_top_level_directory_count": {
+      "const": 215
+    },
+    "root_support_directory_count": {
+      "const": 11
+    },
+    "root_support_directories": {
+      "const": [
+        "api",
+        "database",
+        "google_official_data",
+        "google_provider_storage_ecosystem",
+        "models",
+        "object_store",
+        "official_catalog",
+        "php",
+        "schemas",
+        "taxonomy",
+        "tests"
+      ]
     }
   },
   "additionalProperties": true

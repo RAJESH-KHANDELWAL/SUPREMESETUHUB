@@ -7,7 +7,9 @@
 - **State:** Root catalog foundation; external connection is not configured.
 - **Canonical taxonomy:** 18 groups and 184 indexed categories.
 - **Supplemental namespaces:** 20 additional preserved repository package folders, separately classified and excluded from the canonical taxonomy count.
-- **Actual package folders:** 204 (184 canonical + 20 supplemental). These are repository inventory counts, not counts of official Google products.
+- **Catalog namespace folders:** 204 (184 canonical + 20 supplemental). These are repository inventory counts, not counts of official Google products.
+- **Physical root layout:** 215 direct child directories = 204 catalog namespace folders + 11 root support directories.
+- **Root support directories:** `api/`, `database/`, `google_official_data/`, `google_provider_storage_ecosystem/`, `models/`, `object_store/`, `official_catalog/`, `php/`, `schemas/`, `taxonomy/`, and `tests/`.
 
 ## Seven-layer responsibility map
 1. **CORE** — canonical product identity, taxonomy, contracts and policy.
@@ -23,18 +25,18 @@ These are repository-defined responsibilities, not Google's published internal a
 ## Existing root package structure
 - `__init__.py` — public package export
 - `ecosystem_config.py` — runtime configuration; no embedded secrets
-- `ecosystem_manifest.json` — canonical root identity and readiness state
+- `ecosystem_manifest.json` — canonical root identity, readiness state and reconciled root directory inventory
 - `supplemental_storage_namespaces.json` — explicit inventory of 20 preserved namespaces outside the canonical 184-category taxonomy
 - `ecosystem_models.py` — typed category metadata model
 - `ecosystem_registry.py` — thread-safe in-memory metadata registry for development/tests
-- `ecosystem_service.py` — taxonomy/index/schema validation, catalog description and health contract
+- `ecosystem_service.py` — taxonomy/index/schema and complete root-directory inventory validation
 - `service.py` — public Google Storage catalog service
-- `api/`, `models/`, `schemas/`, `taxonomy/`, `object_store/`, `php/`, `tests/` — existing supporting packages and contracts
+- `api/`, `database/`, `models/`, `schemas/`, `taxonomy/`, `object_store/`, `official_catalog/`, `php/`, `tests/` — supporting packages and contracts
 - `local_store.py` — application-owned local JSON record persistence
 - `object_store/file_object_store.py` — atomic SHA-256 content-addressed local object storage
 - `manager.py` exposes local record and object operations; these are not Google-hosted provider operations
 
-The root catalog validator reconciles the 184 canonical indexed folders and the 20 supplemental folders against all 204 actual package directories, including required supplemental scaffold files. CI discovers and runs package-level test modules recursively.
+The root catalog validator reconciles the 184 canonical indexed folders and the 20 supplemental folders against all 204 catalog namespace directories, including all required supplemental scaffold files. It separately reconciles the 11 root support directories, for 215 direct child directories in total. CI discovers and runs package-level test modules recursively.
 
 The exact package layout is layer-specific. Do not impose API, CORE or ENGINE files on STORAGE solely to make directory trees look identical.
 
