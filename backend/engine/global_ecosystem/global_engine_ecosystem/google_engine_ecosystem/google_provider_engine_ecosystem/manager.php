@@ -1,16 +1,14 @@
 <?php
 declare(strict_types=1);
 
-/** Offline, read-only Google Provider ENGINE official-data contract. */
+/** Offline, read-only access to Google-owned official ENGINE data. */
 function google_provider_engine_official_data_status(): array
 {
     $base = __DIR__;
     $data = json_decode((string) file_get_contents($base . '/official_sources.json'), true, 512, JSON_THROW_ON_ERROR);
     $serviceData = json_decode((string) file_get_contents($base . '/official_engine_services.json'), true, 512, JSON_THROW_ON_ERROR);
     $allowedHosts = ['docs.cloud.google.com', 'cloud.google.com'];
-    if (($data['provider'] ?? null) !== 'Google' || ($data['repository_layer'] ?? null) !== 'ENGINE' || ($data['official_google_taxonomy'] ?? null) !== false) {
-        throw new RuntimeException('GOOGLE_PROVIDER_ENGINE_SCOPE_INVALID');
-    }
+    if (($data['provider'] ?? null) !== 'Google' || ($data['repository_layer'] ?? null) !== 'ENGINE' || ($data['official_google_taxonomy'] ?? null) !== false) throw new RuntimeException('GOOGLE_PROVIDER_ENGINE_SCOPE_INVALID');
     $sources = $data['sources'] ?? [];
     $sourceIds = [];
     foreach ($sources as $index => $source) {
@@ -36,11 +34,10 @@ function google_provider_engine_official_data_status(): array
     }
     if ($sources === [] || $services === []) throw new RuntimeException('GOOGLE_OFFICIAL_ENGINE_DATA_REQUIRED');
     return [
-        'provider' => 'Google', 'repository_layer' => 'ENGINE',
-        'official_source_count' => count($sources), 'official_sources' => $sources,
-        'official_engine_service_count' => count($services), 'official_engine_services' => $services,
-        'official_google_taxonomy' => false, 'repository_or_ci_data_included' => false,
-        'network_access_performed' => false, 'live_engine_connection_verified' => false,
-        'read_only' => true,
+        'provider' => 'Google',
+        'official_source_count' => count($sources),
+        'official_sources' => $sources,
+        'official_engine_service_count' => count($services),
+        'official_engine_services' => $services,
     ];
 }
