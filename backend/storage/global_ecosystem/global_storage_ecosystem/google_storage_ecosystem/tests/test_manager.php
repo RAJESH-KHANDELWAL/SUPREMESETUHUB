@@ -26,6 +26,11 @@ $catalog = $status['catalog_validation'] ?? [];
 assertStorageContract(($catalog['valid'] ?? false) === true, 'PHP catalog validation must pass');
 assertStorageContract(($catalog['indexed_folder_count'] ?? 0) === 184, 'all 184 indexed category folders must be present');
 assertStorageContract(($catalog['missing_category_directories'] ?? null) === [], 'no indexed category folder may be missing');
+assertStorageContract(($catalog['supplemental_folder_count'] ?? 0) === 20, 'all 20 supplemental namespaces must be indexed');
+assertStorageContract(($catalog['actual_folder_count'] ?? 0) === 204, 'all 204 canonical and supplemental folders must exist');
+assertStorageContract(($catalog['missing_supplemental_folders'] ?? null) === [], 'no supplemental folder may be missing');
+assertStorageContract(($catalog['missing_supplemental_scaffolds'] ?? null) === [], 'all supplemental scaffold files must exist');
+assertStorageContract(($catalog['unclassified_actual_folders'] ?? null) === [], 'all package folders must be classified');
 
 assertStorageContract(
     GoogleStorageEcosystemManager::validateRecordKey('catalog-item_01.v1') === 'catalog-item_01.v1',
