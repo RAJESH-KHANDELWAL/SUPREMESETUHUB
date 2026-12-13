@@ -66,6 +66,24 @@ class EcosystemService:
                 and path.name.endswith("_storage_ecosystem")
                 and path.name != "google_provider_storage_ecosystem"
             )
+            actual_top_level_directories = sorted(
+                path.name for path in PACKAGE_DIR.iterdir() if path.is_dir()
+            )
+            root_support_directories_raw = manifest.get("root_support_directories", [])
+            root_support_directory_list_valid = (
+                isinstance(root_support_directories_raw, list)
+                and all(
+                    isinstance(name, str)
+                    and name not in {"", ".", ".."}
+                    and "/" not in name
+                    and "\\\\" not in name
+                    for name in root_support_directories_raw
+                )
+                and len(set(root_support_directories_raw)) == len(root_support_directories_raw)
+            )
+            root_support_directories = (
+                root_support_directories_raw if root_support_directory_list_valid else []
+            )
             required_scaffold = supplemental.get("required_scaffold_files", [])
             missing_supplemental_folders = sorted(
                 str(name) for name in supplemental_names
@@ -90,6 +108,11 @@ class EcosystemService:
             else:
                 missing_supplemental_scaffolds.append("[invalid-required-scaffold-list]")
             expected_folder_names = set(folder_names) | set(supplemental_names)
+            expected_top_level_directories = expected_folder_names | set(root_support_directories)
+            missing_root_support_directories = sorted(
+                name for name in root_support_directories
+                if not (PACKAGE_DIR / name).is_dir()
+            )
 
             checks = {
                 "taxonomy_identity": taxonomy.get("ecosystem_id") == ECOSYSTEM_ID,
@@ -112,6 +135,12 @@ class EcosystemService:
                 "manifest_supplemental_index_matches": manifest.get("supplemental_index_file") == SUPPLEMENTAL_PATH.name,
                 "manifest_supplemental_count_matches": manifest.get("supplemental_folder_count") == len(supplemental_rows),
                 "manifest_actual_folder_count_matches": manifest.get("actual_package_folder_count") == len(actual_folder_names),
+                "manifest_top_level_directory_count_matches": manifest.get("actual_top_level_directory_count") == len(actual_top_level_directories),
+                "manifest_root_support_directory_count_matches": manifest.get("root_support_directory_count") == len(root_support_directories),
+                "root_support_directory_list_valid": root_support_directory_list_valid,
+                "root_support_directories_exist": not missing_root_support_directories,
+                "root_support_directories_disjoint_from_namespaces": not (set(root_support_directories) & expected_folder_names),
+                "root_top_level_directory_inventory_matches": set(actual_top_level_directories) == expected_top_level_directories,
                 "canonical_folders_exist": set(folder_names).issubset(set(actual_folder_names)),
                 "no_duplicate_supplemental_folders": len(set(supplemental_names)) == len(supplemental_names),
                 "supplemental_folders_disjoint": not (set(folder_names) & set(supplemental_names)),
@@ -147,6 +176,10 @@ class EcosystemService:
                 "supplemental_folder_count": len(supplemental_rows),
                 "actual_folder_count": len(actual_folder_names),
                 "unique_actual_folder_count": len(set(actual_folder_names)),
+                "actual_top_level_directory_count": len(actual_top_level_directories),
+                "root_support_directory_count": len(root_support_directories),
+                "missing_root_support_directories": missing_root_support_directories,
+                "unclassified_top_level_directories": sorted(set(actual_top_level_directories) - expected_top_level_directories),
                 "missing_supplemental_folders": missing_supplemental_folders,
                 "missing_supplemental_scaffolds": missing_supplemental_scaffolds,
                 "unclassified_actual_folders": sorted(set(actual_folder_names) - expected_folder_names),
@@ -166,6 +199,10 @@ class EcosystemService:
                 "supplemental_folder_count": 0,
                 "actual_folder_count": 0,
                 "unique_actual_folder_count": 0,
+                "actual_top_level_directory_count": 0,
+                "root_support_directory_count": 0,
+                "missing_root_support_directories": [],
+                "unclassified_top_level_directories": [],
                 "missing_supplemental_folders": [],
                 "missing_supplemental_scaffolds": [],
                 "unclassified_actual_folders": [],
@@ -182,6 +219,8 @@ class EcosystemService:
             "supplemental_folder_count": validation["supplemental_folder_count"],
             "actual_folder_count": validation["actual_folder_count"],
             "unique_actual_folder_count": validation["unique_actual_folder_count"],
+            "actual_top_level_directory_count": validation["actual_top_level_directory_count"],
+            "root_support_directory_count": validation["root_support_directory_count"],
             "unique_folder_count": validation["unique_folder_count"],
             "catalog_validation": "VALID" if validation["valid"] else "INVALID",
             "taxonomy_only": True,
