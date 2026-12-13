@@ -1,17 +1,18 @@
-"""Google Cloud provider adapter and SERVER ecosystem inventory interface."""
+"""Canonical Google Cloud SERVER provider and product inventory package."""
 from ..provider_base import ServerProviderAdapter
+from .manager import GoogleServerEcosystemManager, get_manager
 
 
 class GoogleServerEcosystem(ServerProviderAdapter):
-    """Offline Google provider adapter; remote execution requires injection."""
+    """Offline Google Cloud SERVER adapter; remote execution requires injection."""
 
     provider_id = "google"
     display_name = "Google Cloud"
     capabilities = ("cloud-server-management", "server-lifecycle")
 
 
-PROVIDER_ID = "google"
-DISPLAY_NAME = "Google Cloud"
+PROVIDER_ID = GoogleServerEcosystem.provider_id
+DISPLAY_NAME = GoogleServerEcosystem.display_name
 OWNING_DOMAIN = "SERVER"
 ADAPTER_CLASS = GoogleServerEcosystem
 LAYER = "SERVER"
@@ -32,6 +33,14 @@ def describe_server_provider():
 
 
 __all__ = [
-    "GoogleServerEcosystem", "PROVIDER_ID", "DISPLAY_NAME", "OWNING_DOMAIN",
-    "ADAPTER_CLASS", "LAYER", "PACKAGE_KIND", "describe_server_provider",
+    "GoogleServerEcosystem",
+    "GoogleServerEcosystemManager",
+    "get_manager",
+    "PROVIDER_ID",
+    "DISPLAY_NAME",
+    "OWNING_DOMAIN",
+    "ADAPTER_CLASS",
+    "LAYER",
+    "PACKAGE_KIND",
+    "describe_server_provider",
 ]
