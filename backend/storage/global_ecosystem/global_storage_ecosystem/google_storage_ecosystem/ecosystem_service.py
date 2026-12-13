@@ -29,7 +29,7 @@ class EcosystemService:
         return value
 
     def validate_catalog(self) -> dict[str, Any]:
-        """Validate identity, category sets, group mapping, naming and paths."""
+        """Validate catalog metadata and ensure every indexed package exists on disk."""
         try:
             taxonomy = self._read_json(TAXONOMY_PATH)
             index = self._read_json(INDEX_PATH)
@@ -47,6 +47,10 @@ class EcosystemService:
             taxonomy_group_map = {row["category"]: row["group"] for row in taxonomy_rows}
             taxonomy_group_ids = [group.get("group") for group in taxonomy.get("groups", [])]
             folder_names = [row.get("folder") for row in folders]
+            missing_category_directories = sorted(
+                str(folder) for folder in folder_names
+                if not isinstance(folder, str) or not (PACKAGE_DIR / folder).is_dir()
+            )
 
             checks = {
                 "taxonomy_identity": taxonomy.get("ecosystem_id") == ECOSYSTEM_ID,
@@ -62,6 +66,7 @@ class EcosystemService:
                 "group_mapping_matches": all(taxonomy_group_map.get(row.get("category")) == row.get("group") for row in folders),
                 "folder_naming_matches": all(row.get("folder") == f"google_{str(row.get('category', '')).lower()}_storage_ecosystem" for row in folders),
                 "paths_match_folder_names": all(row.get("path") == ROOT_PATH + str(row.get("folder", "")) + "/" for row in folders),
+                "category_directories_exist": not missing_category_directories,
                 "taxonomy_only": manifest.get("taxonomy_only") is True,
                 "storage_operations_disabled": manifest.get("storage_operations_enabled") is False,
                 "external_connection_unconfigured": manifest.get("external_connection_state") == "NOT_CONFIGURED",
@@ -73,6 +78,7 @@ class EcosystemService:
                 "taxonomy_category_count": len(taxonomy_categories),
                 "indexed_folder_count": len(folders),
                 "unique_folder_count": len(set(folder_names)),
+                "missing_category_directories": missing_category_directories,
                 "duplicate_categories": sorted({x for x in indexed_categories if indexed_categories.count(x) > 1}),
                 "duplicate_folders": sorted({x for x in folder_names if folder_names.count(x) > 1}),
             }
@@ -85,6 +91,7 @@ class EcosystemService:
                 "taxonomy_category_count": 0,
                 "indexed_folder_count": 0,
                 "unique_folder_count": 0,
+                "missing_category_directories": [],
             }
 
     def describe(self) -> dict[str, Any]:

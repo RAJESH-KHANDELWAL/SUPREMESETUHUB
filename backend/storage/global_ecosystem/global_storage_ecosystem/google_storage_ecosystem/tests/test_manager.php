@@ -22,6 +22,10 @@ assertStorageContract(($status['layer'] ?? null) === 'STORAGE', 'layer must be S
 assertStorageContract(($status['ecosystem'] ?? null) === GoogleStorageEcosystemManager::NAME, 'ecosystem name must match manager');
 assertStorageContract(($status['root_path'] ?? null) === GoogleStorageEcosystemManager::ROOT_PATH, 'root path must match manager');
 assertStorageContract(($status['google_cloud_connection_verified'] ?? null) === false, 'must not claim a live Google Cloud connection');
+$catalog = $status['catalog_validation'] ?? [];
+assertStorageContract(($catalog['valid'] ?? false) === true, 'PHP catalog validation must pass');
+assertStorageContract(($catalog['indexed_folder_count'] ?? 0) === 184, 'all 184 indexed category folders must be present');
+assertStorageContract(($catalog['missing_category_directories'] ?? null) === [], 'no indexed category folder may be missing');
 
 assertStorageContract(
     GoogleStorageEcosystemManager::validateRecordKey('catalog-item_01.v1') === 'catalog-item_01.v1',
