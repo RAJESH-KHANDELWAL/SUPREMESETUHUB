@@ -46,7 +46,7 @@ def main() -> int:
     except (FileNotFoundError, RuntimeError) as exc:
         print(f"GOOGLE STORAGE CI ERROR: {exc}", file=sys.stderr)
         return 2
-    missing = [str(path) for path in TEST_PATHS if not (root / path).is_file()]
+    missing = [str(path) for path in TEST_PATHS if not (root / path).exists()]
     if missing:
         print("GOOGLE STORAGE CI ERROR: Required tests are missing:", file=sys.stderr)
         print("\n".join(f"  - {path}" for path in missing), file=sys.stderr)
