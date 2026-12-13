@@ -1,7 +1,9 @@
-# Google Gemini — ENGINE ecosystem
+# Gemini API — ENGINE ecosystem
 
-Product/API domain: **Google Gemini**. This repository folder records the ENGINE view only. Official source: https://ai.google.dev/gemini-api/docs
+Official technical reference: https://ai.google.dev/gemini-api/docs
 
-**Evidence:** VERIFIED_OFFICIAL_DEVELOPER_DOCUMENTATION. The source identifies the public product/API domain; it does not disclose or prove Google's internal engine architecture. No remote workload is executed by this scaffold.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-Files: `catalog_scope.json`, `engine.py`, `manager.py`, `manager.php`, `test_manager.py`.
+Google's current default API is the Interactions API (GA, June 2026), a stateful REST interface for Gemini models and agents. GenerateContent remains supported but is treated as legacy for new projects.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.

@@ -1,9 +1,9 @@
-# Google Google Maps — ENGINE ecosystem
+# Google Maps Platform API extensions — ENGINE ecosystem
 
-Product: **Google Maps**
+Official technical reference: https://developers.google.com/maps/documentation/places/web-service/reference/rest
 
-This is an independent engine view for the Google product. The product listing is grounded in Google's official directory: https://about.google/products/
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
 
-**Evidence status:** listed by Google; detailed engine mapping is not yet verified against product-specific technical documentation. Do not treat this folder name as Google's own taxonomy.
+Maps extension scope is limited to documented Places API New, Routes API v2, Maps Static API, Street View Static/Publish APIs and Navigation Connect. It does not claim coverage of every Maps Platform SDK or service.
 
-Files: `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py`.
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. No product-specific ENGINE adapter, authorization, live API connection, or production execution is verified.

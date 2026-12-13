@@ -1,5 +1,9 @@
 # Google Forms — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+Official technical reference: https://developers.google.com/workspace/forms/api/reference/rest
 
-This is the repository's engine view of **Google Forms**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+**Mapping status:** `OFFICIAL_TECHNICAL_EVIDENCE_FOUND`
+
+Official Forms API v1 reference documents form, response and watch resources. Documentation-backed capability mapping only; no live connection is claimed.
+
+This is a repository-defined technical view, not Google's internal architecture or taxonomy. Official documentation supports the listed API surface only. No live API connection, authentication, or production execution is verified.

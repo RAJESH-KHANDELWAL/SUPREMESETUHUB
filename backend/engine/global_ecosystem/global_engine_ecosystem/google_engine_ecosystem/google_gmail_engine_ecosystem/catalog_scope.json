@@ -53,5 +53,10 @@
     }
   ],
   "inventory_count": null,
-  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation."
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "INJECTED_SEND_OPERATION_ADAPTER_IMPLEMENTED",
+    "live_connection_verified": false,
+    "implementation_note": "The ENGINE layer exposes a limited send-operation adapter through an explicitly injected Gmail API service; it does not create OAuth credentials or establish a live mailbox connection."
+  }
 }

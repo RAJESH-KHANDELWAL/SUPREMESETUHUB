@@ -9,15 +9,26 @@
     "engine"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Fit REST API (legacy/deprecation notice)",
+      "url": "https://developers.google.com/fit/rest",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Google Fit APIs are deprecated in 2026, new developers have been unable to sign up since May 1, 2024, and support ends at the end of 2026. Existing integrations only; migrate cloud integrations to Google Health API or mobile step tracking to Health Connect."
+    },
+    {
+      "name": "Google Fit migration guide",
+      "url": "https://developer.android.com/health-and-fitness/health-connect/migration/fit",
+      "source_owner": "Google",
+      "evidence": "Documents the end-of-2026 Google Fit API support window and migration paths to Health Connect for mobile-centric use cases or Google Health API for cloud integrations. This is lifecycle/migration evidence, not a new Fit API."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Access eligibility, API key/OAuth, billing, alpha invitation or migration requirements remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
 }

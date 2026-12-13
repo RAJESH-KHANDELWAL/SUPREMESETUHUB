@@ -16,12 +16,10 @@ The seven repository-defined layers are CORE, API, DATABASE, STORAGE, ENGINE, SE
 - `catalog_scope.json` — machine-readable scope, boundaries, source policy, counts and verification status.
 - `manager.py` — Python metadata manager and explicit source-sync entrypoint.
 - `manager.php` — PHP read-only status manager.
-- `test_manager.py` — root manager contract tests.
 - `official_source_registry.json` — Google-owned public source registry.
 - `official_catalog_manifest.json` — source-specific count semantics and current snapshot notes.
 - `official_source_sync.py` — explicit, opt-in snapshot synchronizer.
 - `official_inventory.py` — source inventory reader.
-- `test_official_inventory.py`, `test_official_source_sync.py` — inventory and synchronizer tests.
 
 ## Canonical backend implementation paths
 
@@ -42,3 +40,15 @@ Google-owned product directories, Google Cloud commercial catalogues, Cloud docu
 ## Verification boundary
 
 The managers report repository metadata. They do not imply an authenticated Google account, live API access, deployed resources, billing configuration or infrastructure deployment.
+
+## Central CI and test ownership
+
+The provider-level Google ecosystem is validated by the central Google Ecosystem CI workflow rather than a standalone provider workflow.
+
+- Canonical GitHub Actions workflow: `.github/workflows/google-ecosystem.yml`
+- Mirrored workflow definitions: `.github/workflow/test_google_ecosystem/test_google_ecosystem.yml`, `workflow/test_google_ecosystem/test_google_ecosystem.yml`, and `backend/workflow/test_google_ecosystem/test_google_ecosystem.yml`
+- Root CI runner: `continuous_integration/ci_google_ecosystem/`
+- Backend mirror CI runner: `backend/continuous_integration/ci_google_ecosystem/`
+- All provider, inventory, source-sync, runtime-service and subsystem tests live only in `backend/test/test_google_ecosystem/`.
+
+Both CI runners are kept byte-for-byte mirrored. The workflow runs the root and backend entrypoints and checks the mirror copies.

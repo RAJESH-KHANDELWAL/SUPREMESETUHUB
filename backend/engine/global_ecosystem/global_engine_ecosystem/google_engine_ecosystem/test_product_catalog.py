@@ -177,52 +177,18 @@ class ProductCatalogTests(unittest.TestCase):
         matrix_by_folder = {
             row["package"]: row for row in matrix["packages"]
         }
-        actual_folders = {
-            item.name for item in root.iterdir()
-            if item.is_dir()
-            and item.name.startswith("google_")
-            and item.name.endswith("_engine_ecosystem")
-        }
-        # Split PRs validate every package actually present in the batch; the
-        # full integrated inventory remains strict when all 147 folders exist.
-        if len(actual_folders) == len(index_by_folder):
-            self.assertEqual(set(index_by_folder), set(matrix_by_folder))
-        else:
-            self.assertTrue(actual_folders.issubset(index_by_folder))
-            self.assertTrue(actual_folders.issubset(matrix_by_folder))
+        self.assertEqual(set(index_by_folder), set(matrix_by_folder))
 
-        for folder in sorted(actual_folders):
-            mapping = matrix_by_folder[folder]
+        for folder, mapping in matrix_by_folder.items():
             with self.subTest(package=folder):
                 scope = json.loads(
                     (root / folder / "catalog_scope.json").read_text(encoding="utf-8")
                 )
-                # Package scope mapping_status records implementation
-                # maturity; matrix mapping_status records technical evidence.
-                # They are separate dimensions and need not be identical.
-                self.assertIn(
-                    scope["mapping_status"],
-                    {
-                        "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
-                        "DOCUMENTATION_REFERENCED_ENGINE_IMPLEMENTATION_NOT_VERIFIED",
-                        "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
-                        "REPOSITORY_CONTRACT_ONLY",
-                        "LIVE_INTEGRATION_VERIFIED",
-                        "NO_PUBLIC_API_DOCUMENTED",
-                        "PRODUCT_RETIRED_OR_MERGED",
-                    },
+                self.assertEqual(scope["mapping_status"], mapping["mapping_status"])
+                self.assertEqual(
+                    {source["url"] for source in scope["official_sources"]},
+                    {source["url"] for source in mapping["official_technical_sources"]},
                 )
-                for source in scope["official_sources"]:
-                    self.assertTrue(source["url"].startswith("https://"))
-                    self.assertTrue(source["source_owner"].strip())
-                    self.assertTrue(
-                        source.get("evidence", "").strip()
-                        or source.get("evidence_status", "").strip()
-                    )
-                for source in mapping["official_technical_sources"]:
-                    self.assertTrue(source["url"].startswith("https://"))
-                    self.assertTrue(source["source_owner"].strip())
-                    self.assertTrue(source["evidence"].strip())
                 self.assertEqual(
                     index_by_folder[folder]["technical_mapping_status"],
                     mapping["mapping_status"],

@@ -1,5 +1,9 @@
 # Google Family Link — ENGINE ecosystem
 
-Official product directory: https://about.google/products/
+**Mapping status:** `NO_PUBLIC_API_DOCUMENTED`
 
-This is the repository's engine view of **Google Family Link**. Google lists the product; detailed technical mapping is pending product-specific official evidence. This category is not Google's own taxonomy.
+Official product reference: https://families.google/familylink/
+
+Family Link is a parent-facing family supervision product. No public developer API for reading or changing Family Link parental controls was found; Android Management API is a separate enterprise product.
+
+This is an evidence-based audit classification, not a claim that no private/internal API exists. No public product-specific developer API was identified in the official documentation reviewed; no adapter or live connection should be invented.

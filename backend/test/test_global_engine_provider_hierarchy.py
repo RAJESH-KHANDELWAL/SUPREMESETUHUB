@@ -1,74 +1,79 @@
-"""Structural regression checks for the mirrored, independent ENGINE ecosystem."""
+"""Structural regression checks for the independent ENGINE provider hierarchy."""
 from pathlib import Path
 import re
 
+
 BACKEND = Path(__file__).resolve().parents[1]
-API_ROOT = BACKEND / "api" / "global_ecosystem" / "global_api_ecosystem"
 ENGINE_ROOT = BACKEND / "engine" / "global_ecosystem" / "global_engine_ecosystem"
 
-KAMASUTRA_API_ROOT = (
-    "global_kamasutra_intimacy_relationship_sex_chudai_porn_adult_health_wellness_api_ecosystem"
+CANONICAL_CATEGORIES = (
+    "companies", "platforms", "server", "ai", "software_ai", "cloud",
+    "security", "individual", "developer", "communication", "language",
+    "video", "payment", "storage", "system", "hosting", "intimacy",
+    "domain", "web", "social_media", "freelancer", "database",
 )
+CATEGORY_ROOTS = {
+    ENGINE_ROOT / f"global_{name}_engine_ecosystem"
+    for name in CANONICAL_CATEGORIES
+}
+
 KAMASUTRA_ENGINE_ROOT = (
     "global_kamasutra_relationship_intimacy_sex_chudai_porn_adult_health_wellness_engine_ecosystem"
 )
 
 
-def _engine_relative(api_relative: Path) -> Path:
-    parts = []
-    for part in api_relative.parts:
-        if part == KAMASUTRA_API_ROOT:
-            parts.append(KAMASUTRA_ENGINE_ROOT)
-        elif part.endswith("_api_ecosystem"):
-            parts.append(part[:-len("_api_ecosystem")] + "_engine_ecosystem")
-        else:
-            parts.append(part)
-    return Path(*parts)
+def _module_path(record: dict) -> str:
+    prefix = "backend.engine.global_ecosystem.global_engine_ecosystem."
+    return record["module"].removeprefix(prefix).replace(".", "/")
 
 
-def test_engine_mirrors_every_api_provider_directory_without_importing_it():
-    api_dirs = sorted(path.relative_to(API_ROOT) for path in API_ROOT.rglob("*") if path.is_dir())
-    assert api_dirs, "API provider tree must not be empty"
-    for relative in api_dirs:
-        engine_dir = ENGINE_ROOT / _engine_relative(relative)
-        if relative.name == "tests":
-            # API test directories are represented by one ENGINE-side test.py file.
-            engine_test = engine_dir.parent / "test.py"
-            assert engine_test.is_file(), f"Missing ENGINE test file: {engine_test}"
-            continue
-        assert engine_dir.is_dir(), f"Missing ENGINE directory: {engine_dir}"
-        assert (engine_dir / "__init__.py").is_file(), f"Missing package initializer: {engine_dir}"
+def test_engine_catalog_covers_every_executable_provider_module_once():
+    from backend.engine.global_ecosystem.global_engine_ecosystem.catalog import (
+        CATEGORIES, PROVIDER_ECOSYSTEMS, get_catalog, get_provider_catalog,
+    )
+
+    assert len(CATEGORIES) == len(CANONICAL_CATEGORIES) == 22
+    discovered = {
+        path.parent.relative_to(ENGINE_ROOT).as_posix()
+        for path in ENGINE_ROOT.rglob("engine.py")
+        if path.parent not in CATEGORY_ROOTS
+    }
+    records = get_provider_catalog()
+    catalogued = {_module_path(record) for record in records}
+
+    assert discovered, "ENGINE must expose executable provider modules"
+    assert catalogued == discovered, "ENGINE catalog must exactly match discovered provider modules"
+    assert len(records) == len(discovered)
+    assert len(PROVIDER_ECOSYSTEMS) == len(discovered)
+    assert len(get_catalog()) == 1 + len(CATEGORIES) + len(records)
+    assert all(record["ecosystem_type"] == "ENGINE_MODULE" for record in records)
+    category_ids = {record["ecosystem_id"] for record in CATEGORIES}
+    assert all(record["parent_id"] in category_ids for record in records)
 
 
-def test_every_provider_leaf_has_an_engine_execution_boundary():
-    api_dirs = [path for path in API_ROOT.rglob("*") if path.is_dir()]
-    api_dir_set = set(api_dirs)
-    leaves = [
-        path for path in api_dirs
-        if path.name not in {"shared", "tests"}
-        and not any(child.parent == path for child in api_dir_set)
+def test_every_provider_module_has_importable_package_initializers():
+    provider_modules = [
+        path.parent for path in ENGINE_ROOT.rglob("engine.py")
+        if path.parent not in CATEGORY_ROOTS
     ]
-    assert leaves, "API provider tree must contain leaf providers"
-    for leaf in leaves:
-        relative = leaf.relative_to(API_ROOT)
-        engine_leaf = ENGINE_ROOT / _engine_relative(relative)
-        assert (engine_leaf / "engine.py").is_file(), f"Missing provider engine: {engine_leaf}"
+    assert provider_modules, "ENGINE provider module inventory must not be empty"
+    for module_dir in provider_modules:
+        current = module_dir
+        while current != ENGINE_ROOT:
+            assert (current / "__init__.py").is_file(), (
+                f"Missing package initializer for ENGINE module: {current}"
+            )
+            current = current.parent
 
 
-def test_all_provider_roots_have_independent_engine_modules():
-    roots = [path for path in API_ROOT.iterdir() if path.is_dir()]
-    assert roots, "API provider tree must contain provider roots"
-    required = ("__init__.py", "models.py", "registry.py", "engine.py")
-    for root in roots:
-        engine_root = ENGINE_ROOT / _engine_relative(root.relative_to(API_ROOT))
-        root_required = required if root.name == "global_infrastructure_api_ecosystem" else (*required, "manager.py")
-        for filename in root_required:
-            assert (engine_root / filename).is_file(), f"Missing {filename}: {engine_root}"
-        if root.name == KAMASUTRA_API_ROOT:
-            manager_source = (engine_root / "manager.py").read_text(encoding="utf-8")
-            assert "CATALOG =" in manager_source, "Consolidated catalog must remain in manager.py"
-        else:
-            assert (engine_root / "catalog.py").is_file(), f"Missing catalog.py: {engine_root}"
+def test_all_canonical_engine_categories_have_independent_runtime_modules():
+    required = {"__init__.py", "models.py", "catalog.py", "registry.py", "manager.py", "engine.py"}
+    for category_root in sorted(CATEGORY_ROOTS):
+        assert category_root.is_dir(), f"Missing canonical ENGINE category: {category_root}"
+        present = {item.name for item in category_root.iterdir() if item.is_file()}
+        assert required.issubset(present), (
+            f"Canonical ENGINE category is missing files: {category_root}: {sorted(required - present)}"
+        )
 
 
 def test_kamasutra_manager_loads_and_registers_all_62_existing_child_engines():
@@ -105,7 +110,7 @@ def test_kamasutra_manager_configures_and_executes_a_registered_child_engine():
 
 
 def test_engine_ecosystem_source_has_no_api_or_core_imports():
-    pattern = re.compile(r"^\\s*(?:from|import)\\s+backend\\.(?:api|core)(?:\\.|\\s|$)", re.MULTILINE)
+    pattern = re.compile(r"^\s*(?:from|import)\s+backend\.(?:api|core)(?:\.|\s|$)", re.MULTILINE)
     for source in (BACKEND / "engine" / "global_ecosystem").rglob("*.py"):
         if pattern.search(source.read_text(encoding="utf-8")):
             raise AssertionError(f"Cross-layer import found in {source}")
