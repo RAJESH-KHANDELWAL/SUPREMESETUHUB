@@ -1,4 +1,4 @@
-"""Offline, read-only Google Provider ENGINE official-source registry."""
+"""Offline, read-only Google Provider ENGINE official-data access."""
 from __future__ import annotations
 import json
 from pathlib import Path
@@ -10,9 +10,7 @@ SERVICES_PATH = Path(__file__).with_name("official_engine_services.json")
 ALLOWED_HOSTS = {"docs.cloud.google.com", "cloud.google.com"}
 
 def _validate_sources(data: Any) -> list[dict[str, Any]]:
-    if not isinstance(data, dict) or data.get("provider") != "Google":
-        raise ValueError("GOOGLE_PROVIDER_ENGINE_DATA_REQUIRED")
-    if data.get("repository_layer") != "ENGINE" or data.get("official_google_taxonomy") is not False:
+    if not isinstance(data, dict) or data.get("provider") != "Google" or data.get("repository_layer") != "ENGINE" or data.get("official_google_taxonomy") is not False:
         raise ValueError("GOOGLE_PROVIDER_ENGINE_SCOPE_INVALID")
     rows = data.get("sources")
     if not isinstance(rows, list) or not rows:
@@ -63,10 +61,9 @@ def get_status() -> dict[str, Any]:
     sources = get_official_sources()
     services = get_official_engine_services()
     return {
-        "provider": "Google", "repository_layer": "ENGINE",
-        "official_source_count": len(sources), "official_sources": sources,
-        "official_engine_service_count": len(services), "official_engine_services": services,
-        "official_google_taxonomy": False, "repository_or_ci_data_included": False,
-        "network_access_performed": False, "live_engine_connection_verified": False,
-        "read_only": True,
+        "provider": "Google",
+        "official_source_count": len(sources),
+        "official_sources": sources,
+        "official_engine_service_count": len(services),
+        "official_engine_services": services,
     }
