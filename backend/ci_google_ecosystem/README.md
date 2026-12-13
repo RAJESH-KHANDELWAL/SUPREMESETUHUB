@@ -1,15 +1,25 @@
 # Google Ecosystem CI
 
-This directory contains the canonical Python/PHP orchestrator and eight dedicated CI folders: CORE, API, ENGINE, PROVIDER, STORAGE, SERVER, CLOUD and DATABASE.
+This directory provides the backend Python/PHP orchestrator for Google Ecosystem CI.
 
-Run all eight:
+Run the top-level Python suite:
 ```bash
-python backend/ci_google_ecosystem/ci_google_ecosystem.py all
+python backend/ci_google_ecosystem/ci_google_ecosystem.py google
+```
+
+Run the PHP contract suite:
+```bash
+php backend/ci_google_ecosystem/ci_google_ecosystem.php php
+```
+
+Run both top-level suites:
+```bash
+php backend/ci_google_ecosystem/ci_google_ecosystem.php google
+```
+
+Run all eight Google ecosystem suites:
+```bash
 php backend/ci_google_ecosystem/ci_google_ecosystem.php all
 ```
 
-Run one focused suite by replacing `all` with `core`, `api`, `engine`, `provider`, `storage`, `server`, `cloud` or `database`.
-
-Each child folder has its own Python runner, PHP entry point and README. Provider CI validates Google-owned official source provenance and Discovery API parser contracts. Storage CI runs its dedicated catalog, registry, PHP and offline contract checks. Other ecosystem runners delegate to the shared focused regression suite.
-
-These checks validate repository code and offline contracts; they do not claim live Google account, API credential, or cloud-service connectivity.
+Python tests live in `backend/test/test_google_ecosystem/py/`; PHP tests live in `backend/test/test_google_ecosystem/php/`. The suites validate offline repository contracts and do not claim live Google account or API connectivity.
