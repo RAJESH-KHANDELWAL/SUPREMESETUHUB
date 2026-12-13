@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 require_once __DIR__ . '/manager.php';
+require_once dirname(__DIR__) . '/google_official_data/manager.php';
 $status = google_provider_storage_official_data_status();
 if (($status['provider'] ?? null) !== 'Google' || ($status['repository_layer'] ?? null) !== 'STORAGE'
     || ($status['official_source_count'] ?? 0) !== 4
