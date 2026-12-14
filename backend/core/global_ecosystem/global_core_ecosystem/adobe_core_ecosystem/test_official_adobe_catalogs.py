@@ -9,7 +9,7 @@ sys.path.insert(0, str(CORE_PACKAGE_ROOT))
 sys.path.insert(0, str(API_ROOT))
 
 from global_core_ecosystem.adobe_core_ecosystem.official_product_catalog import PRODUCT_NAMES, get_catalog as get_product_catalog
-from global_core_ecosystem.adobe_core_ecosystem.official_api_reference_catalog import API_NAMES, get_catalog as get_api_catalog
+from official_api_reference_catalog import API_NAMES, get_catalog as get_api_catalog
 from global_core_ecosystem.adobe_core_ecosystem.domain_catalog import list_adobe_domain_inventory
 from global_core_ecosystem.adobe_core_ecosystem.domain_runtime import AdobeCoreDomainManager
 
