@@ -1,31 +1,28 @@
 <?php
 declare(strict_types=1);
-/** Focused Global Foundation Ecosystem PHP checks for SUPREMESETUHUB. */
+/** Focused Global Foundation Ecosystem PHP contract and syntax checks. */
 $root = dirname(__DIR__, 4);
-$tests = ["backend/test/test_backend_global_foundation_ecosystem.php"];
-$lintDirectories = [];
-foreach ($tests as $relative) {
-    $file = $root . '/' . $relative;
+$managerFile = $root . '/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php';
+$parentManagerFile = $root . '/backend/foundation/global_ecosystem/manager.php';
+$testFile = $root . '/backend/test/test_backend_global_foundation_ecosystem.php';
+foreach ([$managerFile, $parentManagerFile, $testFile] as $file) {
     if (!is_file($file)) {
-        fwrite(STDERR, "GLOBAL FOUNDATION ECOSYSTEM PHP CI test missing: {$relative}\n");
+        fwrite(STDERR, "Global Foundation PHP CI file missing: {$file}\n");
         exit(2);
     }
     $status = 0;
-    passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($file), $status);
+    passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($file), $status);
     if ($status !== 0) exit($status);
 }
-foreach ($lintDirectories as $relative) {
-    $directory = $root . '/' . $relative;
-    if (!is_dir($directory)) {
-        fwrite(STDERR, "GLOBAL FOUNDATION ECOSYSTEM PHP CI directory missing: {$relative}\n");
-        exit(2);
-    }
-    $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($directory, FilesystemIterator::SKIP_DOTS));
-    foreach ($iterator as $entry) {
-        if (!$entry->isFile() || strtolower($entry->getExtension()) !== 'php') continue;
-        $status = 0;
-        passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($entry->getPathname()), $status);
-        if ($status !== 0) exit($status);
-    }
+require_once $managerFile;
+$manager = new BackendGlobalFoundationEcosystemManager();
+$report = $manager->health();
+if (($report['healthy'] ?? false) !== true
+    || ($report['expected_domain_count'] ?? 0) !== 12
+    || ($report['present_domain_count'] ?? 0) !== 12
+    || ($report['provider_operations_enabled'] ?? true) !== false
+    || ($report['implementation_status'] ?? '') !== 'STRUCTURE_SCAFFOLD_ONLY') {
+    fwrite(STDERR, "Global Foundation Ecosystem PHP contract failed.\n");
+    exit(1);
 }
 echo "GLOBAL FOUNDATION ECOSYSTEM PHP CI: PASS\n";
