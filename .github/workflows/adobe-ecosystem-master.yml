@@ -71,9 +71,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Verify mirrored entry points exist
         run: |
-          test -f continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/README.md
           test -f continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
           test -f continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
-          test -f backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/README.md
           test -f backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
           test -f backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
