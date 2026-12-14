@@ -2,8 +2,8 @@
 declare(strict_types=1);
 
 /** Repository-root compatibility entry point for the canonical backend Google STORAGE CI runner. */
-if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true') {
-    echo "GOOGLE STORAGE CI: root compatibility entry point skipped; workflow runs the backend canonical runner once.\n";
+if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true' && getenv('GITHUB_EVENT_NAME') !== 'workflow_dispatch') {
+    echo "GOOGLE STORAGE CI: automatic suite run is owned by the master workflow; skipping duplicate.\n";
     exit(0);
 }
 $repoRoot = dirname(__DIR__, 3);
