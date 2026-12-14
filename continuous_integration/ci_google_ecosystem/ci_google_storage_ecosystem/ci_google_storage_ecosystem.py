@@ -5,8 +5,8 @@ import os
 import runpy
 import sys
 
-if os.environ.get("GITHUB_ACTIONS", "").lower() == "true":
-    print("GOOGLE STORAGE CI: root compatibility entry point skipped; workflow runs the backend canonical runner once.")
+if os.environ.get("GITHUB_ACTIONS", "").lower() == "true" and os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch":
+    print("GOOGLE STORAGE CI: automatic suite run is owned by the master workflow; skipping duplicate.")
     raise SystemExit(0)
 
 repo_root = Path(__file__).resolve().parents[3]
