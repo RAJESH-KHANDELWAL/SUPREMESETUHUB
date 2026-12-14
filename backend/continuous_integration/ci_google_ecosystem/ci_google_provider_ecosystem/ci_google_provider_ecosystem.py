@@ -10,6 +10,8 @@ from __future__ import annotations
 import argparse
 import importlib.util
 import json
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -18,6 +20,8 @@ ROOT = Path(__file__).resolve().parents[4]
 REGISTRY = ROOT / "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
 SYNC_MODULE = ROOT / "backend/global_ecosystem/google_ecosystem/official_source_sync.py"
 DISCOVERY_URL = "https://discovery.googleapis.com/discovery/v1/apis"
+PROVIDER_CORE_PACKAGE = ROOT / "backend/global_ecosystem/google_ecosystem/google_core_ecosystem/google_provider_core_ecosystem"
+PROVIDER_CORE_TEST_MODULE = "backend.global_ecosystem.google_ecosystem.google_core_ecosystem.google_provider_core_ecosystem.test_provider_core"
 OFFICIAL_SUFFIXES = (
     "google.com", "googleapis.com", "google.dev", "android.com",
     "youtube.com", "chrome.com", "google",
@@ -93,6 +97,42 @@ def validate_discovery_parser(module) -> None:
         raise AssertionError("API/version count semantics must not be presented as product counts")
 
 
+
+def validate_provider_core_package() -> None:
+    """Run the dedicated Google Provider CORE Python and PHP contracts."""
+    required = (
+        PROVIDER_CORE_PACKAGE / "official_sources.json",
+        PROVIDER_CORE_PACKAGE / "provider_catalog.json",
+        PROVIDER_CORE_PACKAGE / "manager.py",
+        PROVIDER_CORE_PACKAGE / "manager.php",
+        PROVIDER_CORE_PACKAGE / "test_provider_core.py",
+        PROVIDER_CORE_PACKAGE / "test_provider_core.php",
+    )
+    missing = [str(path.relative_to(ROOT)) for path in required if not path.is_file()]
+    if missing:
+        raise FileNotFoundError("Google Provider CORE package files missing: " + ", ".join(missing))
+
+    python_result = subprocess.run(
+        [sys.executable, "-m", "unittest", PROVIDER_CORE_TEST_MODULE],
+        cwd=ROOT,
+        check=False,
+    )
+    if python_result.returncode:
+        raise RuntimeError(f"Google Provider CORE Python tests failed: {python_result.returncode}")
+
+    php = shutil.which("php")
+    if not php:
+        raise FileNotFoundError("PHP CLI is required for Google Provider CORE contract tests")
+    php_result = subprocess.run(
+        [php, str(PROVIDER_CORE_PACKAGE / "test_provider_core.php")],
+        cwd=ROOT,
+        check=False,
+    )
+    if php_result.returncode:
+        raise RuntimeError(f"Google Provider CORE PHP tests failed: {php_result.returncode}")
+    print("GOOGLE PROVIDER CORE CI: Python and PHP contracts PASS")
+
+
 def fetch_live_discovery() -> dict:
     request = Request(
         DISCOVERY_URL,
@@ -122,6 +162,7 @@ def main() -> int:
         registry = load_registry()
         sync = load_sync_module()
         validate_discovery_parser(sync)
+        validate_provider_core_package()
         print(f"GOOGLE PROVIDER CI: registry PASS ({len(registry['sources'])} official source records)")
         print("GOOGLE PROVIDER CI: provenance PASS (Google-owned HTTPS domains only)")
         print("GOOGLE PROVIDER CI: Discovery parser PASS (API/version identity preserved)")
