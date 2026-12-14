@@ -9,6 +9,11 @@ sys.path.insert(0, str(CORE_PACKAGE_ROOT))
 sys.path.insert(0, str(API_ROOT))
 
 from global_core_ecosystem.adobe_core_ecosystem.official_product_catalog import PRODUCT_NAMES, get_catalog as get_product_catalog
+from global_core_ecosystem.adobe_core_ecosystem.official_source_registry import (
+    is_allowed_official_url,
+    load_registry,
+    validate_source_registry,
+)
 from official_api_reference_catalog import API_NAMES, get_catalog as get_api_catalog
 from global_core_ecosystem.adobe_core_ecosystem.domain_catalog import list_adobe_domain_inventory
 from global_core_ecosystem.adobe_core_ecosystem.domain_runtime import AdobeCoreDomainManager
@@ -25,6 +30,31 @@ def test_experience_platform_api_reference_catalog_is_unique():
     assert len(set(API_NAMES)) == len(API_NAMES)
     assert all(item["api_status"] == "OFFICIAL_REFERENCE_LISTED" for item in get_api_catalog())
     assert all(item["live_connection_verified"] is False for item in get_api_catalog())
+
+
+def test_official_source_registry_is_valid_and_first_party_only():
+    registry = load_registry()
+    assert registry["authority_policy"] == "ADOBE_FIRST_PARTY_ONLY"
+    assert validate_source_registry(registry) == []
+    assert all(is_allowed_official_url(source["url"], registry) for source in registry["sources"])
+    assert is_allowed_official_url("https://business.adobe.com/products", registry)
+
+
+def test_official_source_registry_rejects_non_adobe_and_unsafe_urls():
+    registry = load_registry()
+    assert not is_allowed_official_url("https://example.com/adobe/products", registry)
+    assert not is_allowed_official_url("https://www.adobe.com.example.org/products", registry)
+    assert not is_allowed_official_url("http://www.adobe.com/products/catalog.html", registry)
+    assert not is_allowed_official_url("https://user:password@www.adobe.com/products/catalog.html", registry)
+
+
+def test_official_source_registry_rejects_duplicate_ids_and_missing_provenance():
+    registry = load_registry()
+    registry["sources"].append(dict(registry["sources"][0]))
+    registry["provenance_required"] = ["source_id", "source_url"]
+    errors = validate_source_registry(registry)
+    assert any("duplicate source id" in error for error in errors)
+    assert any("provenance_required" in error for error in errors)
 
 
 def test_each_registered_core_domain_uses_shared_runtime_contract():
