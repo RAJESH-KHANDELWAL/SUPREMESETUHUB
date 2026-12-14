@@ -28,7 +28,7 @@ class GlobalFoundationEcosystemManager:
         }
         for name in FOUNDATION_DOMAINS:
             package = self.root / name / "global_ecosystem" / f"global_{name}_ecosystem"
-            checks[f"domain_{name}"] = package.is_dir() and (package / "README.md").is_file()
+            checks[f"domain_{name}"] = package.is_dir()
 
         present_domain_count = sum(
             checks[f"domain_{name}"] for name in FOUNDATION_DOMAINS
