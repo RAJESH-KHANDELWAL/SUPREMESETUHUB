@@ -54,7 +54,7 @@ def test_every_discovered_engine_category_has_a_matching_package():
     root = Path(engine_root.__file__).parent
     for category in CATEGORIES:
         slug = category["ecosystem_id"].removesuffix("-ENGINE-ECOSYSTEM").lower().replace("-", "_")
-        package = root / f"{slug}_engine_ecosystem"
+        package = root / f"global_{slug}_engine_ecosystem"
         assert package.is_dir(), f"Missing ENGINE category package: {package}"
         if category["module_count"]:
             assert any(package.rglob("engine.py")), f"No engine.py discovered in {package}"
@@ -67,3 +67,21 @@ def test_google_and_aws_provider_engine_packages_are_scaffolded():
     root = Path(engine_root.__file__).parent
     assert (root / "global_ai_engine_ecosystem" / "openai_ai_engine_ecosystem" / "engine.py").is_file()
     assert (root / "aws_engine_ecosystem" / "aws_lambda_engine_ecosystem" / "engine.py").is_file()
+
+
+def test_engine_category_taxonomy_keeps_provider_roots_under_platforms():
+    from backend.engine.global_ecosystem.global_engine_ecosystem.manager import (
+        CATEGORIES, PROVIDER_ECOSYSTEMS,
+    )
+
+    category_ids = {item["ecosystem_id"] for item in CATEGORIES}
+    provider_ids = {item["ecosystem_id"] for item in PROVIDER_ECOSYSTEMS}
+
+    # Provider-specific roots are modules under the canonical platform category,
+    # not additional top-level ENGINE categories.
+    if "PLATFORMS-ENGINE-ECOSYSTEM" in category_ids:
+        assert "AWS-ENGINE-ECOSYSTEM" not in category_ids
+        aws_modules = [item for item in PROVIDER_ECOSYSTEMS if "AWS-ENGINE-ECOSYSTEM" in item["ecosystem_id"]]
+        assert all(item["parent_id"] == "PLATFORMS-ENGINE-ECOSYSTEM" for item in aws_modules)
+    assert category_ids.isdisjoint(provider_ids)
+    assert all(item["parent_id"] in category_ids for item in PROVIDER_ECOSYSTEMS)
