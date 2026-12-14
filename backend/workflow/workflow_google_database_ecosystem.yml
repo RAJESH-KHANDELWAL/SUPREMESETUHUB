@@ -88,4 +88,4 @@ jobs:
         env:
           PYTHONPATH: .
         run: |
-          python -m unittest backend.test.test_database_core_ecosystem backend.test.test_global_database_ecosystem_contracts -v
+          python -m unittest backend.test.test_database_core_ecosystem backend.test.test_global_database_ecosystem_contracts backend.database.global_ecosystem.global_database_ecosystem.google_database_ecosystem.official_catalog.test -v
