@@ -4,15 +4,14 @@ Language-specific test suites are grouped under this directory.
 
 - PHP tests: `global_php_ecosystem/`
 - Python tests: `global_py_ecosystem/`
-
-The existing Python tests at `backend/test/test_*.py` remain in place for compatibility with established CI workflows. New Google Core, API, Engine and Storage regression tests are grouped in both language-specific suites.
+- Hardware and OS ecosystem regression tests remain at the established `backend/test/test_*.py` paths so existing CI discovery continues to include them.
 
 The Python inventory manager recursively includes root-level and nested `test_*.py` files.
 
 Run the Google Python tests from the repository root:
 
 ```bash
-python -m pytest -q backend/test/global_test_ecosystem/global_py_ecosystem/test_google_*.py
+python -m pytest -q backend/test/global_test_ecosystem/global_py_ecosystem/test_google_*.py backend/test/test_google_*.py backend/test/test_global_hardware_ecosystem.py
 ```
 
 Run the Google PHP tests from the repository root:
