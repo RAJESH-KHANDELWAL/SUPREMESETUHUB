@@ -10,6 +10,6 @@ class ContractTests(unittest.TestCase):
         data=json.loads((Path(__file__).parents[1]/"ecosystem_manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(data["product_id"],PRODUCT_ID)
         self.assertEqual(data["product_name"],PRODUCT_NAME)
-        self.assertFalse(data["live_connection"])
+        self.assertFalse(data["live_connection_verified"])
     def test_not_live_by_default(self): self.assertFalse(LIVE_CONNECTION_ENABLED)
 if __name__ == "__main__": unittest.main()

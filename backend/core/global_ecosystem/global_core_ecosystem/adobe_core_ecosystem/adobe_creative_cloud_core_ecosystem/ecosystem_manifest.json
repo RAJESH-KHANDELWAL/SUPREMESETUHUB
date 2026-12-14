@@ -35,5 +35,7 @@
   },
   "live_connection_verified": false,
   "credentials_configured": false,
-  "source_of_truth": "Adobe official product catalog; per-product verification required"
+  "source_of_truth": "Adobe official product catalog; per-product verification required",
+  "product_id": "creative_cloud",
+  "product_name": "Adobe Creative Cloud"
 }

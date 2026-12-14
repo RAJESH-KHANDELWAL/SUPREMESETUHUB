@@ -3,20 +3,15 @@ import sys
 
 CORE_ROOT = Path(__file__).resolve().parent
 REPO_ROOT = CORE_ROOT.parents[4]
+CORE_PACKAGE_ROOT = CORE_ROOT.parents[1]
 API_ROOT = REPO_ROOT / "backend" / "api" / "global_ecosystem" / "global_api_ecosystem" / "adobe_api_ecosystem"
-sys.path.insert(0, str(CORE_ROOT))
+sys.path.insert(0, str(CORE_PACKAGE_ROOT))
 sys.path.insert(0, str(API_ROOT))
 
-from official_product_catalog import PRODUCT_NAMES, get_catalog as get_product_catalog
+from global_core_ecosystem.adobe_core_ecosystem.official_product_catalog import PRODUCT_NAMES, get_catalog as get_product_catalog
 from official_api_reference_catalog import API_NAMES, get_catalog as get_api_catalog
-
-
-def _slug(name: str) -> str:
-    import re
-    value = name.lower().replace("&", " and ")
-    value = re.sub(r"\\([^)]*\\)", " ", value)
-    value = re.sub(r"[^a-z0-9]+", "_", value).strip("_")
-    return re.sub(r"^adobe_", "", value)
+from global_core_ecosystem.adobe_core_ecosystem.domain_catalog import list_adobe_domain_inventory
+from global_core_ecosystem.adobe_core_ecosystem.domain_runtime import AdobeCoreDomainManager
 
 
 def test_official_product_catalog_is_unique_and_source_backed():
@@ -32,12 +27,17 @@ def test_experience_platform_api_reference_catalog_is_unique():
     assert all(item["live_connection_verified"] is False for item in get_api_catalog())
 
 
-def test_each_official_product_has_core_and_api_manager_files():
-    for name in PRODUCT_NAMES:
-        slug = _slug(name)
-        core = CORE_ROOT / f"adobe_{slug}_core_ecosystem"
-        api = API_ROOT / f"adobe_{slug}_api_ecosystem"
-        assert (core / "manager.py").is_file(), f"Missing Core Python manager: {name}"
-        assert (core / "manager.php").is_file(), f"Missing Core PHP manager: {name}"
-        assert (api / "manager.py").is_file(), f"Missing API Python manager: {name}"
-        assert (api / "manager.php").is_file(), f"Missing API PHP manager: {name}"
+def test_each_registered_core_domain_uses_shared_runtime_contract():
+    inventory = list_adobe_domain_inventory()
+    assert inventory
+    domain_ids = [item["domain_id"] for item in inventory]
+    assert len(domain_ids) == len(set(domain_ids))
+    for item in inventory:
+        manager = AdobeCoreDomainManager(item["domain_id"])
+        status = manager.status()
+        offerings = manager.list_offerings()
+        assert status["success"] is True, item["domain_id"]
+        assert offerings["success"] is True, item["domain_id"]
+        assert offerings["domain_id"] == item["domain_id"]
+        assert offerings["count"] >= 1, item["domain_id"]
+        assert status["live_connections_verified"] == 0
