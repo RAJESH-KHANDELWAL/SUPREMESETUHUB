@@ -8,6 +8,7 @@ on:
       - "backend/test/test_google_api_ecosystem.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/**"
+      - ".github/workflows/google-api-ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
@@ -15,6 +16,7 @@ on:
       - "backend/test/test_google_api_ecosystem.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/**"
+      - ".github/workflows/google-api-ecosystem.yml"
   workflow_dispatch:
 
 permissions:
