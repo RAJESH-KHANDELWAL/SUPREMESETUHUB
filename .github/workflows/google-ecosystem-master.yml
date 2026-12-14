@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/**"
       - "backend/core/global_ecosystem/**"
       - "backend/api/global_ecosystem/**"
       - "backend/engine/global_ecosystem/**"
@@ -29,6 +30,7 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - "backend/global_ecosystem/google_ecosystem/**"
       - "backend/core/global_ecosystem/**"
       - "backend/api/global_ecosystem/**"
       - "backend/engine/global_ecosystem/**"
