@@ -24,7 +24,9 @@ class GoogleIntegrationEcosystemTests(unittest.TestCase):
             result = GoogleIntegrationEcosystem().readiness()
         self.assertEqual(result["status"], "CONFIGURED_NOT_VERIFIED")
         self.assertFalse(result["live_connection_verified"])
-        self.assertNotIn("secret", repr(result))
+        self.assertFalse(result["secret_values_exposed"])
+        self.assertNotIn(values["GOOGLE_CLIENT_SECRET"], repr(result))
+        self.assertNotIn(values["GOOGLE_CLIENT_ID"], repr(result))
 
 
 if __name__ == "__main__":
