@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "backend/global_ecosystem/google_ecosystem/**"
       - "backend/core/global_ecosystem/**"
       - "backend/api/global_ecosystem/**"
       - "backend/engine/global_ecosystem/**"
@@ -129,4 +130,4 @@ jobs:
               test -f "${base}/${folder}/README.md"
             done
           done
-          cmp backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
+          cmp continuous_integration/ci_google_ecosystem/ci_google_ecosystem/README.md backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/README.md
