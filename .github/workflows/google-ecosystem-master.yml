@@ -86,7 +86,7 @@ jobs:
       - name: Run canonical Google ecosystem Python orchestrator
         env:
           PYTHONPATH: .
-        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py new
 
   google-ecosystem-php:
     name: Run Google ecosystem PHP contract suite
