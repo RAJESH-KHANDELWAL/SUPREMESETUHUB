@@ -41,8 +41,9 @@ class GoogleOfficialCatalogDatabaseManager:
                 continue
             if not isinstance(source, str):
                 continue
-            parsed = urlparse(source)
-            if parsed.scheme != "https" or not parsed.netloc:
+            parsed = urlparse(source.strip())
+            allowed_hosts = {urlparse(url).hostname for url in GOOGLE_OFFICIAL_SOURCES.values()}
+            if parsed.scheme != "https" or parsed.hostname not in allowed_hosts or parsed.username or parsed.password:
                 continue
             key = identity.strip()
             if key in seen:
@@ -53,7 +54,7 @@ class GoogleOfficialCatalogDatabaseManager:
                 identity_key: key,
                 "provider": "GOOGLE",
                 "record_type": record_type,
-                "source_url": source,
+                "source_url": source.strip(),
                 "verification_status": row.get(
                     "verification_status", "SOURCE_ATTRIBUTED_NOT_LIVE_VERIFIED"
                 ),
