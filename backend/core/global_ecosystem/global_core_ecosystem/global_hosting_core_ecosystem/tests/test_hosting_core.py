@@ -28,7 +28,7 @@ def test_all_provider_and_domain_packages_have_contract_files():
   if folder.is_dir() and folder.name.endswith("_hosting_core_ecosystem"):
    for name in ("manager.py","manager.php","__init__.py","README.md"):assert (folder/name).is_file(),f"{folder.name}/{name}"
    module=importlib.import_module(f"{PACKAGE}.{folder.name}.manager")
-   assert module.get_manager().status()["live_connection_verified"] is False
+   assert module.ecosystem_status()["live_connection_verified"] is False
 def test_policy_requires_tenant_context():
  from backend.core.global_ecosystem.global_core_ecosystem.global_hosting_core_ecosystem.contracts import TenantContext
  from backend.core.global_ecosystem.global_core_ecosystem.global_hosting_core_ecosystem.policy import HostingCorePolicy,HostingCorePolicyError
