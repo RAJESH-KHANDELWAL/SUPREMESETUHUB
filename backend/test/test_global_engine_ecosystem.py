@@ -54,7 +54,7 @@ def test_every_discovered_engine_category_has_a_matching_package():
     root = Path(engine_root.__file__).parent
     for category in CATEGORIES:
         slug = category["ecosystem_id"].removesuffix("-ENGINE-ECOSYSTEM").lower().replace("-", "_")
-        package = root / f"{slug}_engine_ecosystem"
+        package = root / f"global_{slug}_engine_ecosystem"
         assert package.is_dir(), f"Missing ENGINE category package: {package}"
         if category["module_count"]:
             assert any(package.rglob("engine.py")), f"No engine.py discovered in {package}"
