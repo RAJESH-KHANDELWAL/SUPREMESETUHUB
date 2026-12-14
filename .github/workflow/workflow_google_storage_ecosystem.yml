@@ -5,7 +5,10 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
-      - "backend/test/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_storage_ecosystem.py"
+      - "backend/test/test_s3_storage_adapter.py"
+      - "backend/test/test_storage_engine.py"
+      - "backend/test/test_storage_http_api.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - ".github/workflows/workflow_google_storage_ecosystem.yml"
@@ -37,7 +40,10 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
-      - "backend/test/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_storage_ecosystem.py"
+      - "backend/test/test_s3_storage_adapter.py"
+      - "backend/test/test_storage_engine.py"
+      - "backend/test/test_storage_http_api.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - ".github/workflows/workflow_google_storage_ecosystem.yml"

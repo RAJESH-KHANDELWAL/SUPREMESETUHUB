@@ -6,9 +6,9 @@ $pythonRunner = __DIR__ . '/ci_google_ecosystem.py';
 $phpTests = $root . '/backend/test/test_google_ecosystem/php/test_google_ecosystem.php';
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 $ecosystem = $argv[1] ?? 'all';
-$allowed = ['core','api','engine','provider','storage','server','cloud','database','google','php','all'];
+$allowed = ['core','api','engine','provider','storage','server','cloud','database','config','integration','dns','monitoring','model','new','google','php','all'];
 if (!in_array($ecosystem, $allowed, true)) {
-    fwrite(STDERR, "Usage: php ci_google_ecosystem.php [core|api|engine|provider|storage|server|cloud|database|google|php|all]\n");
+    fwrite(STDERR, "Usage: php ci_google_ecosystem.php [" . implode('|', $allowed) . "]\n");
     exit(2);
 }
 if (!is_file($pythonRunner) || !is_file($phpTests)) {
@@ -22,9 +22,7 @@ if (in_array($ecosystem, ['google', 'php', 'all'], true)) {
         exit(2);
     }
     $status = proc_close($process);
-    if ($status !== 0) {
-        exit($status);
-    }
+    if ($status !== 0) exit($status);
 }
 if ($ecosystem === 'php') {
     echo "GOOGLE ECOSYSTEM PHP CI: PASS\n";

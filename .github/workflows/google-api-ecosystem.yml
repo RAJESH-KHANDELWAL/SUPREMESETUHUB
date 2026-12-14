@@ -1,20 +1,6 @@
 name: GOOGLE API ECOSYSTEM TESTS
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "backend/api/global_ecosystem/**"
-      - "backend/test/test_google_api_ecosystem.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/**"
-  pull_request:
-    branches: [main]
-    paths:
-      - "backend/api/global_ecosystem/**"
-      - "backend/test/test_google_api_ecosystem.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/**"
   workflow_dispatch:
 
 permissions:

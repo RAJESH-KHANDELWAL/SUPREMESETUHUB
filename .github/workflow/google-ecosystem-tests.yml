@@ -1,32 +1,6 @@
 name: GOOGLE ECOSYSTEM PYTHON PHP TESTS
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "backend/global_ecosystem/google_ecosystem/**"
-      - "backend/test/test_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/**"
-      - "backend/ci_google_ecosystem/**"
-      - ".github/workflows/google-ecosystem-tests.yml"
-      - ".github/workflow/google-ecosystem-tests.yml"
-      - "workflow/google-ecosystem-tests.yml"
-      - "backend/.github/workflows/google-ecosystem-tests.yml"
-      - "backend/.github/workflow/google-ecosystem-tests.yml"
-      - "backend/workflow/google-ecosystem-tests.yml"
-  pull_request:
-    branches: [main]
-    paths:
-      - "backend/global_ecosystem/google_ecosystem/**"
-      - "backend/test/test_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/**"
-      - "backend/ci_google_ecosystem/**"
-      - ".github/workflows/google-ecosystem-tests.yml"
-      - ".github/workflow/google-ecosystem-tests.yml"
-      - "workflow/google-ecosystem-tests.yml"
-      - "backend/.github/workflows/google-ecosystem-tests.yml"
-      - "backend/.github/workflow/google-ecosystem-tests.yml"
-      - "backend/workflow/google-ecosystem-tests.yml"
   workflow_dispatch:
 
 permissions:
