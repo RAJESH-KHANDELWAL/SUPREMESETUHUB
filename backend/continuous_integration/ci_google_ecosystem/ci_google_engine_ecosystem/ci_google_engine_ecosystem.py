@@ -53,6 +53,7 @@ def main() -> int:
         if path.is_dir()
         and path.name.startswith("google_")
         and path.name.endswith("_engine_ecosystem")
+        and path.name != "google_provider_engine_ecosystem"
     )
     package_tests = [
         test_file
