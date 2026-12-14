@@ -54,6 +54,15 @@ Both runners execute the Python regression suite, verify mirrored runner parity,
 - `transport.py` — shared HTTP transport safeguards.
 - Product folders — product-specific API status and verified adapter boundaries.
 
+## Google Provider API Ecosystem
+- `google_provider_api_ecosystem/` is the provider-level official-data boundary.
+- Its only provider facts come from Google's public API Discovery Directory and official Discovery documentation.
+- It exposes matching Python and PHP interfaces for normalizing API IDs, names, versions, titles, descriptions, Discovery URLs, documentation URLs and preferred-version flags.
+- The Python interface reuses the canonical `official_catalog` parser; it does not maintain a second independent Python parser.
+- Directory fetch is explicit and opt-in. Status and import operations are offline.
+- Directory presence does not prove API enablement, OAuth authorization, project entitlement or live product API access.
+- The Discovery Directory is limited to APIs supported by that service; it is not a complete census of every Google API surface.
+
 ## Official references
 - [Google Workspace API Explorer](https://workspace-api-explorer.withgoogle.com/)
 - [Google Workspace APIs and enablement](https://developers.google.com/workspace/guides/enable-apis)

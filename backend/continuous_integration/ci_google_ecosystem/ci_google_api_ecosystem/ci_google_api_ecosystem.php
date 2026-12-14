@@ -63,6 +63,16 @@ foreach ($iterator as $fileInfo) {
 sort($phpFiles, SORT_STRING);
 
 echo 'PHP SYNTAX CHECK: ' . count($phpFiles) . " file(s)\n";
+
+$providerContract = $apiRoot . DIRECTORY_SEPARATOR . 'google_provider_api_ecosystem' . DIRECTORY_SEPARATOR . 'test_provider_api.php';
+if (!is_file($providerContract)) {
+    fail('Google Provider API PHP contract test is missing: ' . $providerContract);
+}
+$providerContractExit = runCommand([PHP_BINARY, $providerContract], $repoRoot);
+if ($providerContractExit !== 0) {
+    fail('Google Provider API PHP contract test failed.', $providerContractExit);
+}
+echo "GOOGLE PROVIDER API PHP CONTRACT: PASS\n";
 foreach ($phpFiles as $file) {
     $exitCode = runCommand([PHP_BINARY, '-l', $file], $repoRoot);
     if ($exitCode !== 0) {
