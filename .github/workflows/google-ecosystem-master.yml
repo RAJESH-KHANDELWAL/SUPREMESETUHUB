@@ -5,7 +5,6 @@ on:
     branches: [main]
     paths:
       - "backend/global_ecosystem/google_ecosystem/**"
-      - "backend/global_ecosystem/google_ecosystem/**"
       - "backend/config/global_ecosystem/**"
       - "backend/integration/global_ecosystem/**"
       - "backend/dns/global_ecosystem/**"
@@ -55,7 +54,7 @@ jobs:
       contents: read
 
   google-ecosystem-python:
-    name: Run all available Google ecosystem Python suites
+    name: Run baseline and newer Google ecosystem Python suites
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
