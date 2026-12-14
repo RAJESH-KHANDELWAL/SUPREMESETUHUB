@@ -44,16 +44,17 @@ class GlobalInfrastructureCoreService:
 
     def validate_resource(self, record) -> dict:
         if not isinstance(record, Mapping):
-            return {"success": False, "errors": ["resource must be a mapping"], "provider_operations_enabled": False}
+            return {"success": False, "errors": ["resource must be a mapping"], "validated_by": "GLOBAL_INFRASTRUCTURE_CORE", "provider_operations_enabled": False}
         errors = validate_resource_record(record)
         if errors:
-            return {"success": False, "errors": errors, "provider_operations_enabled": False}
+            return {"success": False, "errors": errors, "validated_by": "GLOBAL_INFRASTRUCTURE_CORE", "provider_operations_enabled": False}
         resource = _redact(deepcopy(dict(record)))
         return {
             "success": True,
             "resource": resource,
             "errors": [],
             "validated_only": True,
+            "validated_by": "GLOBAL_INFRASTRUCTURE_CORE",
             "provider_operations_enabled": False,
         }
 
