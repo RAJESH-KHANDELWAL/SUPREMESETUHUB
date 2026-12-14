@@ -57,7 +57,17 @@ class RebackupService:
         if source["storage_id"] and source["storage_id"] == target_storage_id:
             raise ValueError("Target storage must differ from the source backup storage")
 
-        existing = self.database.fetchone(
+        rebackup_id = f"RBK-{uuid4().hex[:12].upper()}"
+        created_at = datetime.now(timezone.utc).isoformat()
+        self.database.execute(
+            """
+            INSERT OR IGNORE INTO rebackups (
+                rebackup_id, source_backup_id, target_storage_id, status, created_at
+            ) VALUES (?, ?, ?, 'PLANNED', ?)
+            """,
+            (rebackup_id, source_backup_id, target_storage_id, created_at),
+        )
+        planned = self.database.fetchone(
             """
             SELECT rebackup_id, source_backup_id, target_storage_id, status, created_at
             FROM rebackups
@@ -65,26 +75,9 @@ class RebackupService:
             """,
             (source_backup_id, target_storage_id),
         )
-        if existing is not None:
-            return RebackupInfo(**dict(existing))
-
-        rebackup_id = f"RBK-{uuid4().hex[:12].upper()}"
-        created_at = datetime.now(timezone.utc).isoformat()
-        self.database.execute(
-            """
-            INSERT INTO rebackups (
-                rebackup_id, source_backup_id, target_storage_id, status, created_at
-            ) VALUES (?, ?, ?, 'PLANNED', ?)
-            """,
-            (rebackup_id, source_backup_id, target_storage_id, created_at),
-        )
-        return RebackupInfo(
-            rebackup_id=rebackup_id,
-            source_backup_id=source_backup_id,
-            target_storage_id=target_storage_id,
-            status="PLANNED",
-            created_at=created_at,
-        )
+        if planned is None:
+            raise RuntimeError("Rebackup plan could not be persisted")
+        return RebackupInfo(**dict(planned))
 
     def get(self, rebackup_id: str) -> RebackupInfo | None:
         row = self.database.fetchone(
