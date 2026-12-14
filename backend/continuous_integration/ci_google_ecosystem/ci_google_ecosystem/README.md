@@ -6,6 +6,7 @@ This directory contains the single backend execution authority for Google Ecosys
 Core, API, Engine, Provider, Storage, Server, Cloud, Database, Config, Integration, DNS, Monitoring and Model.
 
 ## Run
+    python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py new
     python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
     python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py config
     python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py integration
@@ -14,4 +15,4 @@ Core, API, Engine, Provider, Storage, Server, Cloud, Database, Config, Integrati
     python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py model
     php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
 
-The all command executes suites whose test files exist on the current Git ref and reports absent suites as skipped. Explicit suite selection is strict and exits non-zero if its required test file is missing. Tests are offline by default; no result claims live Google API connectivity.
+The new command executes only Config, Integration, DNS, Monitoring and Model suites, which are orchestrated by the master workflow. The all command executes suites whose test files exist on the current Git ref and reports absent suites as skipped. Explicit suite selection is strict and exits non-zero if its required test file is missing. Tests are offline by default; no result claims live Google API connectivity.
