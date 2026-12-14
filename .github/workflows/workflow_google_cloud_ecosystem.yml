@@ -3,8 +3,30 @@ name: GOOGLE CLOUD ECOSYSTEM WORKFLOW
 on:
   push:
     branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
+      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/test_global_cloud_package_contracts.py"
+      - "backend/test/test_global_cloud_provider_packages.py"
+      - "backend/test/test_google_cloud_structure_audit.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/ci_google_cloud_ecosystem/**"
+      - "ci_google_cloud_ecosystem/**"
   pull_request:
     branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
+      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/test_global_cloud_package_contracts.py"
+      - "backend/test/test_global_cloud_provider_packages.py"
+      - "backend/test/test_google_cloud_structure_audit.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/ci_google_cloud_ecosystem/**"
+      - "ci_google_cloud_ecosystem/**"
   workflow_dispatch:
 
 permissions:

@@ -16,8 +16,6 @@ on:
       - "backend/.github/workflows/workflow_google_ecosystem/**"
       - "backend/.github/workflow/workflow_google_ecosystem/**"
       - "backend/workflow/workflow_google_ecosystem/**"
-  pull_request:
-    branches: [main]
   workflow_dispatch:
   workflow_call:
 

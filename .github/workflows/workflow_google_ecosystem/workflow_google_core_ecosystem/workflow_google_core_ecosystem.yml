@@ -3,8 +3,22 @@ name: GOOGLE CORE ECOSYSTEM CI
 on:
   push:
     branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/test/test_google_core_ecosystem.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "ci_google_ecosystem/ci_google_core_ecosystem/**"
   pull_request:
     branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/test/test_google_core_ecosystem.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "ci_google_ecosystem/ci_google_core_ecosystem/**"
   workflow_dispatch:
 
 permissions:
