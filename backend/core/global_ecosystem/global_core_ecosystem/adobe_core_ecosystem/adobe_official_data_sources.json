@@ -7,7 +7,8 @@
     "developer.adobe.com",
     "helpx.adobe.com",
     "www.adobe.com",
-    "wwwimages2.adobe.com"
+    "wwwimages2.adobe.com",
+    "business.adobe.com"
   ],
   "sources": [
     {
@@ -85,6 +86,28 @@
         "product-profile permissions"
       ],
       "access": "public documentation; organization admin access required for changes"
+    },
+    {
+      "id": "adobe_global_product_catalog",
+      "name": "Adobe Global Product Catalog",
+      "url": "https://www.adobe.com/products/catalog.html",
+      "scope": [
+        "publicly listed Adobe products",
+        "product descriptions",
+        "device availability as displayed"
+      ],
+      "access": "public"
+    },
+    {
+      "id": "adobe_for_business_product_catalog",
+      "name": "Adobe for Business Product Catalog",
+      "url": "https://business.adobe.com/products",
+      "scope": [
+        "business and enterprise product listings",
+        "business product descriptions",
+        "business product categories"
+      ],
+      "access": "public"
     }
   ],
   "provenance_required": [
