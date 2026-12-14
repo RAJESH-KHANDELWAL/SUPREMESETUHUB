@@ -1,4 +1,3 @@
-from fastapi import FastAPI
 from backend.core.global_ecosystem.global_core_ecosystem.global_infrastructure_core_ecosystem import GlobalInfrastructureCoreService
 from backend.engine.global_ecosystem.global_engine_ecosystem.global_infrastructure_engine_ecosystem import get_infrastructure_engine
 from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem import GlobalInfrastructureEcosystemService
@@ -30,13 +29,15 @@ def test_core_owns_resource_contract_validation():
     assert result["success"] is True
     assert result["validated_by"] == "GLOBAL_INFRASTRUCTURE_CORE"
 
-def test_engine_delegates_validation_to_core_only_when_running():
+def test_engine_owns_lifecycle_metadata_without_duplicating_core_validation():
     engine = get_infrastructure_engine()
     engine.start()
     try:
-        result = engine.validate_resource({"resource_id": "srv-002", "resource_type": "server", "category": "compute"})
-        assert result["success"] is True
-        assert engine.status()["provider_operations_enabled"] is False
+        status = engine.status()
+        assert status["state"] == "RUNNING"
+        assert status["layer"] == "ENGINE"
+        assert status["provider_operations_enabled"] is False
+        assert not hasattr(engine, "validate_resource")
     finally:
         engine.stop()
 
