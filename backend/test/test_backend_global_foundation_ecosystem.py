@@ -20,6 +20,8 @@ class BackendGlobalFoundationEcosystemTests(unittest.TestCase):
         self.assertEqual(report["name"], "BACKEND GLOBAL FOUNDATION ECOSYSTEM")
         self.assertEqual(report["expected_domain_count"], 12)
         self.assertEqual(report["present_domain_count"], 12)
+        self.assertEqual(report["implementation_status"], "STRUCTURE_SCAFFOLD_ONLY")
+        self.assertFalse(report["provider_operations_enabled"])
 
     def test_global_foundation_php_bridge_exists(self):
         package = (
