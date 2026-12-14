@@ -1,25 +1,17 @@
-# Google Ecosystem CI — Root Entry Points
+# Google Ecosystem CI — Canonical Runner
 
-This directory mirrors all eight dedicated Google Ecosystem CI entry points: CORE, API, ENGINE, PROVIDER, STORAGE, SERVER, CLOUD and DATABASE.
+This directory contains the single backend execution authority for Google Ecosystem regression tests. The repository-root Python/PHP entry points delegate here; root and backend CI folder copies must remain byte-for-byte identical for mirrored files.
 
-Run the top-level Google Ecosystem Python suite:
-```bash
-python continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py google
-```
+## Supported suites
+Core, API, Engine, Provider, Storage, Server, Cloud, Database, Config, Integration, DNS, Monitoring and Model.
 
-Run the top-level PHP contract suite:
-```bash
-php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
-```
+## Run
+    python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+    python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py config
+    python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py integration
+    python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py dns
+    python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py monitoring
+    python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py model
+    php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
 
-Run both top-level Google Ecosystem suites:
-```bash
-php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php google
-```
-
-Run all eight Google ecosystem suites:
-```bash
-php continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
-```
-
-The top-level Python tests live in `backend/test/test_google_ecosystem/py/`; PHP contract tests live in `backend/test/test_google_ecosystem/php/`. Root entry points delegate to the backend implementation. Validation is offline by default and does not imply live Google service connectivity.
+The all command executes suites whose test files exist on the current Git ref and reports absent suites as skipped. Explicit suite selection is strict and exits non-zero if its required test file is missing. Tests are offline by default; no result claims live Google API connectivity.
