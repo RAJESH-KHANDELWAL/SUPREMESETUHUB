@@ -1,7 +1,11 @@
 <?php
 declare(strict_types=1);
 
-/** Repository-root compatibility wrapper; backend owns the canonical Google API CI runner. */
+/** Repository-root compatibility entry point for the canonical backend Google API CI runner. */
+if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true') {
+    echo "GOOGLE API CI: root compatibility entry point skipped; workflow runs the backend canonical runner once.\n";
+    exit(0);
+}
 $repoRoot = dirname(__DIR__, 3);
 $runner = $repoRoot . '/backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php';
 if (!is_file($runner)) {
