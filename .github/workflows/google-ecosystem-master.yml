@@ -4,6 +4,23 @@ on:
   push:
     branches: [main]
     paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/api/global_ecosystem/**"
+      - "backend/engine/global_ecosystem/**"
+      - "backend/provider/global_ecosystem/**"
+      - "backend/storage/global_ecosystem/**"
+      - "backend/server/global_ecosystem/**"
+      - "backend/cloud/global_ecosystem/**"
+      - "backend/database/global_ecosystem/**"
+      - "backend/test/test_google_*.py"
+      - "backend/test/test_global_engine_*.py"
+      - "backend/test/test_s3_storage_adapter.py"
+      - "backend/test/test_storage_engine.py"
+      - "backend/test/test_storage_http_api.py"
+      - "backend/test/test_global_server_service_types.py"
+      - "backend/test/test_global_cloud_*.py"
+      - "backend/test/test_database_core_ecosystem.py"
+      - "backend/test/test_global_database_ecosystem_contracts.py"
       - "backend/global_ecosystem/google_ecosystem/**"
       - "backend/config/global_ecosystem/**"
       - "backend/integration/global_ecosystem/**"
@@ -22,6 +39,23 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - "backend/core/global_ecosystem/**"
+      - "backend/api/global_ecosystem/**"
+      - "backend/engine/global_ecosystem/**"
+      - "backend/provider/global_ecosystem/**"
+      - "backend/storage/global_ecosystem/**"
+      - "backend/server/global_ecosystem/**"
+      - "backend/cloud/global_ecosystem/**"
+      - "backend/database/global_ecosystem/**"
+      - "backend/test/test_google_*.py"
+      - "backend/test/test_global_engine_*.py"
+      - "backend/test/test_s3_storage_adapter.py"
+      - "backend/test/test_storage_engine.py"
+      - "backend/test/test_storage_http_api.py"
+      - "backend/test/test_global_server_service_types.py"
+      - "backend/test/test_global_cloud_*.py"
+      - "backend/test/test_database_core_ecosystem.py"
+      - "backend/test/test_global_database_ecosystem_contracts.py"
       - "backend/global_ecosystem/google_ecosystem/**"
       - "backend/config/global_ecosystem/**"
       - "backend/integration/global_ecosystem/**"
@@ -71,7 +105,7 @@ jobs:
       - name: Run canonical Google ecosystem Python orchestrator
         env:
           PYTHONPATH: .
-        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py new
+        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
 
   google-ecosystem-php:
     name: Run Google ecosystem PHP contract suite
