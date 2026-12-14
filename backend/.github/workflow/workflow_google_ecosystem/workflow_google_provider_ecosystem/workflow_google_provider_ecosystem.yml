@@ -3,8 +3,22 @@ name: GOOGLE PROVIDER ECOSYSTEM TESTS
 on:
   push:
     branches: [main]
+    paths:
+      - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/test/test_google_provider_ecosystem.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "ci_google_ecosystem/ci_google_provider_ecosystem/**"
   pull_request:
     branches: [main]
+    paths:
+      - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/test/test_google_provider_ecosystem.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "ci_google_ecosystem/ci_google_provider_ecosystem/**"
   workflow_dispatch:
 
 permissions:
