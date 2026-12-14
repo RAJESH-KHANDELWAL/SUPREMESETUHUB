@@ -53,7 +53,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install test runner
-        run: python -m pip install "pytest>=8,<9"
+        run: python -m pip install -r backend/requirements.txt
       - name: Run Infrastructure Ecosystem CI
         run: python backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py
 
