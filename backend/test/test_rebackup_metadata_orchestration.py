@@ -9,12 +9,16 @@ from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.sto
 
 def test_rebackup_plan_requires_existing_source_and_target(monkeypatch, tmp_path):
     monkeypatch.setenv("SUPREME_DB_PATH", str(tmp_path / "rebackup-validation.db"))
+    backup = BackupService()
+    storage = StorageService()
     rebackup = RebackupService()
     try:
         with pytest.raises(ValueError, match="Source backup not found"):
             rebackup.create_plan("missing-backup", "missing-storage")
     finally:
         rebackup.database.service.close()
+        storage.database.service.close()
+        backup.database.service.close()
 
 
 def test_rebackup_plan_is_idempotent_and_does_not_claim_execution(monkeypatch, tmp_path):
