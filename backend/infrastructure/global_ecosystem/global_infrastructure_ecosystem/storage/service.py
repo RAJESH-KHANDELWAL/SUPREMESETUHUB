@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import datetime, timezone
+from uuid import uuid4
 
 from backend.database.controller import DatabaseController
 
@@ -49,15 +50,8 @@ class StorageService:
 
         timestamp = datetime.now(timezone.utc).isoformat()
 
-        row = self.database.fetchone(
-            """
-            SELECT COUNT(*) AS total
-            FROM storage
-            """
-        )
-
-        number = int(row["total"]) + 1 if row else 1
-        storage_id = f"STG-{number:06d}"
+        # Random identifiers avoid collisions after deletion and under concurrent creates.
+        storage_id = f"STG-{uuid4().hex[:12].upper()}"
 
         self.database.execute(
             """
