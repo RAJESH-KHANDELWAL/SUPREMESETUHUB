@@ -9,6 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[4]
 TEST_ROOT = ROOT / "backend/test/test_google_ecosystem/py"
 PROVIDER_RUNNER = ROOT / "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py"
+NEW_ECOSYSTEMS = ("config", "integration", "dns", "monitoring", "model")
+
 TESTS = {
     "google": [str(path.relative_to(ROOT)) for path in sorted(TEST_ROOT.glob("test_*.py"))],
     "core": ["backend/test/test_google_core_ecosystem.py"],
@@ -28,12 +30,16 @@ TESTS = {
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("ecosystem", choices=(*TESTS, "all"), nargs="?", default="all")
+    parser.add_argument("ecosystem", choices=(*TESTS, "new", "all"), nargs="?", default="all")
     args = parser.parse_args()
     if args.ecosystem == "all":
         selected = [name for name, paths in TESTS.items() if name != "provider" and paths and all((ROOT / path).is_file() for path in paths)]
         skipped = [name for name, paths in TESTS.items() if name != "provider" and paths and not all((ROOT / path).is_file() for path in paths)]
         run_provider = True
+    elif args.ecosystem == "new":
+        selected = [name for name in NEW_ECOSYSTEMS if all((ROOT / path).is_file() for path in TESTS[name])]
+        skipped = [name for name in NEW_ECOSYSTEMS if not all((ROOT / path).is_file() for path in TESTS[name])]
+        run_provider = False
     else:
         selected = [] if args.ecosystem == "provider" else [args.ecosystem]
         skipped = []
