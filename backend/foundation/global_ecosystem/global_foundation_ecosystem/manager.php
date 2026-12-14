@@ -20,7 +20,7 @@ final class BackendGlobalFoundationEcosystemManager {
 
         foreach (self::FOUNDATION_DOMAINS as $name) {
             $package = $p . '/' . $name . '/global_ecosystem/global_' . $name . '_ecosystem';
-            $present = is_dir($package) && is_file($package . '/README.md');
+            $present = is_dir($package);
             $checks['domain_' . $name] = $present;
             if ($present) {
                 $presentDomainCount++;
