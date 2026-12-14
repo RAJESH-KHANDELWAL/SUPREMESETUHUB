@@ -17,7 +17,7 @@ class GoogleIntegrationEcosystemTests(unittest.TestCase):
     def test_readiness_does_not_claim_live_connection(self):
         values = {
             "GOOGLE_CLIENT_ID": "client",
-            "GOOGLE_CLIENT_SECRET": "secret",
+            "GOOGLE_CLIENT_SECRET": "S3CR3T_VALUE_123",
             "GOOGLE_REDIRECT_URI": "https://example.test/callback",
         }
         with patch.dict(os.environ, values, clear=False):
