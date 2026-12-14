@@ -9,15 +9,45 @@
     "api"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Search Console API reference",
+      "url": "https://developers.google.com/webmaster-tools/v1/api_reference_index",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Documents Search Analytics, Sitemaps, Sites and URL Inspection REST resources and their HTTP methods."
+    },
+    {
+      "name": "Search Console API authorization",
+      "url": "https://developers.google.com/webmaster-tools/v1/how-tos/authorizing",
+      "source_owner": "Google",
+      "evidence": "Requires OAuth 2.0 for private Search Console account data and documents webmasters.readonly and webmasters scopes."
+    },
+    {
+      "name": "Search Analytics query",
+      "url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+      "source_owner": "Google",
+      "evidence": "Documents POST searchAnalytics.query, required date range, rowLimit maximum 25000 and startRow pagination."
+    },
+    {
+      "name": "Sites list",
+      "url": "https://developers.google.com/webmaster-tools/v1/sites/list",
+      "source_owner": "Google",
+      "evidence": "Documents GET sites and returns properties accessible to the authorized user."
+    },
+    {
+      "name": "Sitemaps list",
+      "url": "https://developers.google.com/webmaster-tools/v1/sitemaps/list",
+      "source_owner": "Google",
+      "evidence": "Documents GET sitemaps and optional sitemapIndex filtering."
+    },
+    {
+      "name": "URL Inspection index.inspect",
+      "url": "https://developers.google.com/webmaster-tools/v1/urlInspection.index/inspect",
+      "source_owner": "Google",
+      "evidence": "Documents POST to searchconsole.googleapis.com/v1/urlInspection/index:inspect; response describes the indexed version, not a live-page test."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; official sources establish documented API capabilities, not a product component inventory."
 }

@@ -9,15 +9,27 @@
     "api"
   ],
   "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
-  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
   "official_sources": [
     {
-      "name": "Google products and services",
-      "url": "https://about.google/products/",
+      "name": "Google Ads API authorization and HTTP headers",
+      "url": "https://developers.google.com/google-ads/api/rest/auth",
       "source_owner": "Google",
-      "evidence": "Product is listed in Google's official product directory; this listing does not establish the technical internals of this ecosystem."
+      "evidence": "Documents OAuth 2.0 bearer authentication, developer-token sunset on 2026-09-09, and optional login-customer-id for manager-account access."
+    },
+    {
+      "name": "Google Ads API call structure",
+      "url": "https://developers.google.com/google-ads/api/docs/concepts/call-structure",
+      "source_owner": "Google",
+      "evidence": "Documents REST resource paths, operating customer IDs, OAuth authorization and account-context headers."
+    },
+    {
+      "name": "Google Ads developer token migration",
+      "url": "https://developers.google.com/google-ads/api/docs/api-policy/developer-token",
+      "source_owner": "Google",
+      "evidence": "Confirms developer tokens were sunset on 2026-09-09; existing tokens are optional and ignored, while API access levels are associated with the Google Cloud project used for OAuth credentials."
     }
   ],
   "inventory_count": null,
-  "count_note": "No component count asserted; populate only from product-specific official technical documentation."
+  "count_note": "No component count asserted; official sources establish API and authentication contracts, not a component inventory."
 }

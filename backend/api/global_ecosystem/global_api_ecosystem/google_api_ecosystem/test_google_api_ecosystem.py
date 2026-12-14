@@ -353,3 +353,666 @@ def test_gmail_oauth_rejects_mismatched_state_before_token_exchange():
     with pytest.raises(GmailConfigurationError, match="OAuth state validation failed"):
         service.complete_authorization("authorization-code", "attacker-state", "session-state")
 
+
+
+def test_shared_transport_rejects_oversized_or_non_json_request_bodies():
+    import pytest
+    from .transport import GoogleRESTAPIService, MAX_REQUEST_BODY_BYTES
+
+    service = GoogleRESTAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+    with pytest.raises(ValueError, match="GOOGLE_API_REQUEST_BODY_TOO_LARGE"):
+        service.request(
+            "POST", "files", access_token="token",
+            body={"data": "x" * MAX_REQUEST_BODY_BYTES},
+        )
+    with pytest.raises(ValueError, match="GOOGLE_API_REQUEST_BODY_MUST_BE_JSON_SERIALIZABLE"):
+        service.request("POST", "files", access_token="token", body={"bad": object()})
+
+
+def test_urllib_transport_bounds_success_response_body(monkeypatch):
+    import pytest
+    from types import SimpleNamespace
+    from . import transport
+
+    class OversizedResponse:
+        status = 200
+        headers = {}
+        def __enter__(self):
+            return self
+        def __exit__(self, *args):
+            return False
+        def read(self, limit):
+            assert limit == transport.MAX_RESPONSE_BODY_BYTES + 1
+            return b"x" * limit
+
+    monkeypatch.setattr(transport, "urlopen", lambda *args, **kwargs: OversizedResponse())
+    with pytest.raises(transport.GoogleAPIRequestError, match="GOOGLE_API_RESPONSE_TOO_LARGE"):
+        transport._urllib_transport("GET", "https://www.googleapis.com/test", {}, None, 1)
+
+
+
+def test_shared_transport_rejects_non_object_query_and_header_inputs():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+
+    with pytest.raises(ValueError, match="GOOGLE_API_QUERY_PARAMETERS_MUST_BE_AN_OBJECT"):
+        service.build_url("files", query=[("pageSize", "10")])
+    with pytest.raises(ValueError, match="GOOGLE_API_QUERY_PARAMETERS_MUST_BE_AN_OBJECT"):
+        service.request("GET", "files", access_token="token", query="pageSize=10")
+    with pytest.raises(ValueError, match="GOOGLE_API_HEADERS_MUST_BE_AN_OBJECT"):
+        service.request("GET", "files", access_token="token", headers=[("X-Test", "value")])
+
+
+
+def test_shared_transport_rejects_encoded_path_traversal_and_query_injection():
+    import pytest
+    from .transport import GoogleRESTAPIService
+
+    service = GoogleRESTAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+    service.API_ROOT = "https://drive.googleapis.com/drive/v3"
+
+    for path in (
+        "%2e%2e/files",
+        "files/%2E%2E/other",
+        "files%2f..%2fother",
+        "files?alt=media",
+        "files%23fragment",
+        "files%5c..%5cother",
+    ):
+        with pytest.raises(ValueError, match="API_PATH_MUST_BE_RELATIVE"):
+            service.build_url(path)
+
+
+def test_google_oauth_authorization_code_exchange_uses_form_encoded_token_contract():
+    from urllib.parse import parse_qs
+    from .google_identity_oauth_api_ecosystem.service import GoogleIdentityOAuthAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body, timeout=timeout)
+        return {
+            "status_code": 200,
+            "headers": {"Content-Type": "application/json"},
+            "body": {"access_token": "test-access-token", "expires_in": 3600},
+        }
+
+    service = GoogleIdentityOAuthAPIService(transport=fake_transport)
+    result = service.exchange_authorization_code(
+        code="authorization-code",
+        client_id="client-id",
+        client_secret="client-secret",
+        redirect_uri="https://example.com/oauth/callback",
+    )
+
+    assert result["body"]["access_token"] == "test-access-token"
+    assert captured["method"] == "POST"
+    assert captured["url"] == "https://oauth2.googleapis.com/token"
+    assert captured["headers"]["Content-Type"] == "application/x-www-form-urlencoded"
+    assert "Authorization" not in captured["headers"]
+    assert parse_qs(captured["body"].decode("utf-8")) == {
+        "code": ["authorization-code"],
+        "client_id": ["client-id"],
+        "client_secret": ["client-secret"],
+        "redirect_uri": ["https://example.com/oauth/callback"],
+        "grant_type": ["authorization_code"],
+    }
+
+
+def test_google_oauth_authorization_code_exchange_validates_inputs_and_sanitizes_errors():
+    import pytest
+    from .transport import GoogleAPIRequestError
+    from .google_identity_oauth_api_ecosystem.service import GoogleIdentityOAuthAPIService
+
+    service = GoogleIdentityOAuthAPIService(
+        transport=lambda *args: {
+            "status_code": 400,
+            "headers": {},
+            "body": {"error": "invalid_grant", "private": "sensitive provider detail"},
+        }
+    )
+    with pytest.raises(ValueError, match="GOOGLE_OAUTH_CODE_REQUIRED_OR_INVALID"):
+        service.exchange_authorization_code(
+            code="",
+            client_id="client-id",
+            redirect_uri="https://example.com/callback",
+        )
+    with pytest.raises(GoogleAPIRequestError, match="GOOGLE_OAUTH_TOKEN_ENDPOINT_HTTP_ERROR:400") as caught:
+        service.exchange_authorization_code(
+            code="authorization-code",
+            client_id="client-id",
+            redirect_uri="https://example.com/callback",
+        )
+    assert "sensitive provider detail" not in str(caught.value)
+
+
+def test_google_oauth_authorization_code_exchange_rejects_invalid_token_payload():
+    import pytest
+    from .transport import GoogleAPIRequestError
+    from .google_identity_oauth_api_ecosystem.service import GoogleIdentityOAuthAPIService
+
+    service = GoogleIdentityOAuthAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {"expires_in": 3600}}
+    )
+    with pytest.raises(GoogleAPIRequestError, match="GOOGLE_OAUTH_INVALID_TOKEN_RESPONSE"):
+        service.exchange_authorization_code(
+            code="authorization-code",
+            client_id="client-id",
+            redirect_uri="https://example.com/callback",
+        )
+
+
+def test_google_maps_api_key_request_uses_dedicated_query_parameter_without_bearer_header():
+    from urllib.parse import parse_qs, urlsplit
+    from .google_maps_platform_api_ecosystem.service import GoogleMapsPlatformAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body, timeout=timeout)
+        return {
+            "status_code": 200,
+            "headers": {"Content-Type": "application/json"},
+            "body": {"status": "OK", "results": []},
+        }
+
+    service = GoogleMapsPlatformAPIService(transport=fake_transport)
+    result = service.request_response_with_api_key(
+        "GET",
+        "geocode/json",
+        api_key="restricted-test-key",
+        query={"address": "Jaipur"},
+    )
+
+    assert result["body"]["status"] == "OK"
+    assert captured["method"] == "GET"
+    assert urlsplit(captured["url"]).scheme == "https"
+    assert urlsplit(captured["url"]).netloc == "maps.googleapis.com"
+    assert urlsplit(captured["url"]).path == "/maps/api/geocode/json"
+    assert parse_qs(urlsplit(captured["url"]).query) == {
+        "address": ["Jaipur"],
+        "key": ["restricted-test-key"],
+    }
+    assert "Authorization" not in captured["headers"]
+    assert captured["body"] is None
+
+
+def test_google_maps_api_key_request_validates_key_and_rejects_duplicate_key_parameter():
+    import pytest
+    from .google_maps_platform_api_ecosystem.service import GoogleMapsPlatformAPIService
+
+    service = GoogleMapsPlatformAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+    with pytest.raises(ValueError, match="GOOGLE_MAPS_API_KEY_REQUIRED_OR_INVALID"):
+        service.request_with_api_key("GET", "geocode/json", api_key=" ")
+    with pytest.raises(ValueError, match="GOOGLE_MAPS_API_KEY_MUST_USE_DEDICATED_ARGUMENT"):
+        service.request_with_api_key(
+            "GET",
+            "geocode/json",
+            api_key="restricted-test-key",
+            query={"key": "attacker-controlled-key"},
+        )
+
+
+def test_google_maps_api_key_request_sanitizes_http_errors():
+    import pytest
+    from .transport import GoogleAPIRequestError
+    from .google_maps_platform_api_ecosystem.service import GoogleMapsPlatformAPIService
+
+    service = GoogleMapsPlatformAPIService(
+        transport=lambda *args: {
+            "status_code": 403,
+            "headers": {},
+            "body": {"error_message": "private provider detail"},
+        }
+    )
+    with pytest.raises(GoogleAPIRequestError, match="GOOGLE_MAPS_API_HTTP_ERROR:403") as caught:
+        service.request_with_api_key(
+            "GET", "geocode/json", api_key="restricted-test-key"
+        )
+    assert "private provider detail" not in str(caught.value)
+
+
+def test_google_ads_customer_request_uses_v26_oauth_and_optional_manager_header():
+    from urllib.parse import urlsplit
+    from .google_ads_api_ecosystem.service import GoogleAdsAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"results": []}}
+
+    service = GoogleAdsAPIService(transport=fake_transport)
+    result = service.request_for_customer(
+        "POST",
+        "123-456-7890",
+        "googleAds:search",
+        access_token="oauth-access-token",
+        login_customer_id="987-654-3210",
+        body={"query": "SELECT customer.id FROM customer"},
+    )
+
+    assert result == {"results": []}
+    assert urlsplit(captured["url"]).netloc == "googleads.googleapis.com"
+    assert urlsplit(captured["url"]).path == (
+        "/v26/customers/1234567890/googleAds:search"
+    )
+    assert captured["headers"]["Authorization"] == "Bearer oauth-access-token"
+    assert captured["headers"]["login-customer-id"] == "9876543210"
+    assert "developer-token" not in {
+        name.casefold() for name in captured["headers"]
+    }
+
+
+def test_google_ads_customer_request_omits_manager_header_for_direct_access():
+    from .google_ads_api_ecosystem.service import GoogleAdsAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(url=url, headers=headers)
+        return {"status_code": 200, "headers": {}, "body": {"ok": True}}
+
+    service = GoogleAdsAPIService(transport=fake_transport)
+    service.request_for_customer(
+        "GET",
+        "1234567890",
+        "campaigns",
+        access_token="oauth-access-token",
+    )
+
+    assert captured["url"].endswith("/v26/customers/1234567890/campaigns")
+    assert "login-customer-id" not in captured["headers"]
+
+
+def test_google_ads_customer_request_validates_account_context():
+    import pytest
+    from .google_ads_api_ecosystem.service import GoogleAdsAPIService
+
+    service = GoogleAdsAPIService(transport=lambda *args: {
+        "status_code": 200, "headers": {}, "body": {}
+    })
+
+    with pytest.raises(ValueError, match="GOOGLE_ADS_CUSTOMER_ID_MUST_BE_10_DIGITS"):
+        service.request_for_customer(
+            "GET", "12345", "campaigns", access_token="oauth-access-token"
+        )
+    with pytest.raises(ValueError, match="GOOGLE_ADS_LOGIN_CUSTOMER_ID_MUST_BE_10_DIGITS"):
+        service.request_for_customer(
+            "GET",
+            "1234567890",
+            "campaigns",
+            access_token="oauth-access-token",
+            login_customer_id="manager-id",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_ADS_METHOD_PATH_REQUIRED"):
+        service.request_for_customer(
+            "GET", "1234567890", " ", access_token="oauth-access-token"
+        )
+    with pytest.raises(ValueError, match="GOOGLE_ADS_CUSTOMER_PATH_MUST_NOT_DUPLICATE_CUSTOMER_ID"):
+        service.request_for_customer(
+            "GET", "1234567890", "customers/9999999999/campaigns",
+            access_token="oauth-access-token"
+        )
+
+
+def test_google_business_profile_uses_business_manage_scope_and_allowlisted_hosts():
+    from .google_business_profile_api_ecosystem.service import (
+        API_ROOTS,
+        BUSINESS_PROFILE_OAUTH_SCOPE,
+        GoogleBusinessProfileAPIService,
+    )
+
+    assert BUSINESS_PROFILE_OAUTH_SCOPE == "https://www.googleapis.com/auth/business.manage"
+    assert set(API_ROOTS) == {
+        "business_information", "account_management", "performance",
+        "notifications", "legacy",
+    }
+    assert all(root.startswith("https://") for root in API_ROOTS.values())
+    service = GoogleBusinessProfileAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    assert service.status()["live_connection_verified"] is False
+
+
+def test_google_business_profile_routes_account_list_with_oauth_bearer():
+    from .google_business_profile_api_ecosystem.service import GoogleBusinessProfileAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"accounts": []}}
+
+    service = GoogleBusinessProfileAPIService(transport=fake_transport)
+    result = service.list_accounts(access_token="business-profile-token", page_size=20)
+
+    assert result == {"accounts": []}
+    assert captured["method"] == "GET"
+    assert captured["url"] == (
+        "https://mybusinessaccountmanagement.googleapis.com/v1/accounts?pageSize=20"
+    )
+    assert captured["headers"]["Authorization"] == "Bearer business-profile-token"
+
+
+def test_google_business_profile_lists_locations_with_read_mask():
+    from urllib.parse import parse_qs, urlsplit
+    from .google_business_profile_api_ecosystem.service import GoogleBusinessProfileAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(url=url, headers=headers)
+        return {"status_code": 200, "headers": {}, "body": {"locations": []}}
+
+    service = GoogleBusinessProfileAPIService(transport=fake_transport)
+    service.list_locations(
+        "123456789",
+        access_token="business-profile-token",
+        read_mask="name,title",
+        page_size=20,
+    )
+
+    parsed = urlsplit(captured["url"])
+    assert parsed.netloc == "mybusinessbusinessinformation.googleapis.com"
+    assert parsed.path == "/v1/accounts/123456789/locations"
+    assert parse_qs(parsed.query) == {"readMask": ["name,title"], "pageSize": ["20"]}
+    assert captured["headers"]["Authorization"] == "Bearer business-profile-token"
+
+
+def test_google_business_profile_rejects_unknown_hosts_and_invalid_account_inputs():
+    import pytest
+    from .google_business_profile_api_ecosystem.service import GoogleBusinessProfileAPIService
+
+    service = GoogleBusinessProfileAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_API_SURFACE_NOT_SUPPORTED"):
+        service.request_for_api(
+            "attacker", "GET", "accounts", access_token="token"
+        )
+    with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_ACCOUNT_ID_INVALID"):
+        service.list_locations("../attacker", access_token="token")
+    with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_READ_MASK_REQUIRED"):
+        service.list_locations("123", access_token="token", read_mask=" ")
+    with pytest.raises(ValueError, match="GOOGLE_BUSINESS_PROFILE_PAGE_SIZE_OUT_OF_RANGE"):
+        service.list_accounts(access_token="token", page_size=0)
+
+
+def test_google_analytics_run_report_uses_ga4_data_api_and_readonly_oauth():
+    from .google_analytics_api_ecosystem.service import (
+        ANALYTICS_READONLY_SCOPE,
+        GoogleAnalyticsAPIService,
+    )
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"rowCount": 0, "rows": []}}
+
+    service = GoogleAnalyticsAPIService(transport=fake_transport)
+    result = service.run_report(
+        "123456789",
+        {
+            "dateRanges": [{"startDate": "7daysAgo", "endDate": "yesterday"}],
+            "metrics": [{"name": "activeUsers"}],
+        },
+        access_token="analytics-read-token",
+    )
+
+    assert ANALYTICS_READONLY_SCOPE == "https://www.googleapis.com/auth/analytics.readonly"
+    assert result == {"rowCount": 0, "rows": []}
+    assert captured["method"] == "POST"
+    assert captured["url"] == (
+        "https://analyticsdata.googleapis.com/v1beta/properties/123456789:runReport"
+    )
+    assert captured["headers"]["Authorization"] == "Bearer analytics-read-token"
+    assert b"activeUsers" in captured["body"]
+
+
+def test_google_analytics_admin_lists_accounts_and_properties():
+    from urllib.parse import parse_qs, urlsplit
+    from .google_analytics_api_ecosystem.service import GoogleAnalyticsAPIService
+
+    captured = []
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.append((method, url, headers, body))
+        return {"status_code": 200, "headers": {}, "body": {"accounts": [], "properties": []}}
+
+    service = GoogleAnalyticsAPIService(transport=fake_transport)
+    service.list_accounts(
+        access_token="analytics-token", page_size=200, show_deleted=True
+    )
+    service.list_properties(
+        "123456",
+        access_token="analytics-token",
+        page_size=50,
+        page_token="next-page",
+        show_deleted=True,
+    )
+
+    assert captured[0][0] == "GET"
+    assert captured[0][1] == (
+        "https://analyticsadmin.googleapis.com/v1beta/accounts?pageSize=200&showDeleted=true"
+    )
+    assert captured[0][2]["Authorization"] == "Bearer analytics-token"
+    parsed = urlsplit(captured[1][1])
+    assert parsed.netloc == "analyticsadmin.googleapis.com"
+    assert parsed.path == "/v1beta/properties"
+    assert parse_qs(parsed.query) == {
+        "filter": ["parent:accounts/123456"],
+        "pageSize": ["50"],
+        "pageToken": ["next-page"],
+        "showDeleted": ["true"],
+    }
+
+
+def test_google_analytics_rejects_invalid_property_account_and_pagination_inputs():
+    import pytest
+    from .google_analytics_api_ecosystem.service import GoogleAnalyticsAPIService
+
+    service = GoogleAnalyticsAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_PROPERTY_ID_INVALID"):
+        service.run_report(
+            "properties/123", {"metrics": [{"name": "activeUsers"}]},
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_REPORT_REQUEST_MUST_BE_NONEMPTY_OBJECT"):
+        service.run_report("123", {}, access_token="token")
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_ACCOUNT_ID_INVALID"):
+        service.list_properties("../123", access_token="token")
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_PAGE_SIZE_OUT_OF_RANGE"):
+        service.list_accounts(access_token="token", page_size=201)
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_PAGE_TOKEN_INVALID"):
+        service.list_accounts(access_token="token", page_token=" ")
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_SHOW_DELETED_MUST_BE_BOOLEAN"):
+        service.list_accounts(access_token="token", show_deleted="true")
+
+
+def test_google_analytics_api_surface_and_live_status_are_not_overclaimed():
+    import pytest
+    from .google_analytics_api_ecosystem.manager import get_manager
+    from .google_analytics_api_ecosystem.service import (
+        API_ROOTS,
+        GoogleAnalyticsAPIService,
+    )
+
+    assert API_ROOTS["data"] == "https://analyticsdata.googleapis.com/v1beta"
+    assert API_ROOTS["admin"] == "https://analyticsadmin.googleapis.com/v1beta"
+    status = get_manager().status()
+    assert status["api_status"] == "VERIFIED_OFFICIAL_API"
+    assert status["live_connection_verified"] is False
+    service = GoogleAnalyticsAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    with pytest.raises(ValueError, match="GOOGLE_ANALYTICS_API_SURFACE_NOT_SUPPORTED"):
+        service._request_surface(
+            "unknown", "GET", "accounts", access_token="token"
+        )
+    assert service.status()["live_connection_verified"] is False
+
+def test_google_search_console_lists_sites_with_readonly_oauth():
+    from .google_search_console_api_ecosystem.service import (
+        SEARCH_CONSOLE_READONLY_SCOPE,
+        GoogleSearchConsoleAPIService,
+    )
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"siteEntry": []}}
+
+    service = GoogleSearchConsoleAPIService(transport=fake_transport)
+    result = service.list_sites(access_token="search-console-token")
+
+    assert SEARCH_CONSOLE_READONLY_SCOPE == "https://www.googleapis.com/auth/webmasters.readonly"
+    assert result == {"siteEntry": []}
+    assert captured["method"] == "GET"
+    assert captured["url"] == "https://www.googleapis.com/webmasters/v3/sites"
+    assert captured["headers"]["Authorization"] == "Bearer search-console-token"
+
+
+def test_google_search_console_queries_analytics_with_encoded_site_and_bounded_rows():
+    import json
+    from .google_search_console_api_ecosystem.service import GoogleSearchConsoleAPIService
+
+    captured = {}
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.update(method=method, url=url, headers=headers, body=body)
+        return {"status_code": 200, "headers": {}, "body": {"rows": []}}
+
+    service = GoogleSearchConsoleAPIService(transport=fake_transport)
+    request = {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-30",
+        "dimensions": ["query", "page"],
+        "rowLimit": 25000,
+        "startRow": 25000,
+    }
+    result = service.query_search_analytics(
+        "https://example.com/",
+        request,
+        access_token="search-console-token",
+    )
+
+    assert result == {"rows": []}
+    assert captured["method"] == "POST"
+    assert captured["url"] == (
+        "https://www.googleapis.com/webmasters/v3/sites/"
+        "https%3A%2F%2Fexample.com%2F/searchAnalytics/query"
+    )
+    assert captured["headers"]["Authorization"] == "Bearer search-console-token"
+    assert json.loads(captured["body"].decode("utf-8")) == request
+
+
+def test_google_search_console_lists_sitemaps_and_inspects_indexed_url():
+    import json
+    from urllib.parse import parse_qs, urlsplit
+    from .google_search_console_api_ecosystem.service import GoogleSearchConsoleAPIService
+
+    captured = []
+
+    def fake_transport(method, url, headers, body, timeout):
+        captured.append((method, url, headers, body))
+        return {"status_code": 200, "headers": {}, "body": {"sitemap": []}}
+
+    service = GoogleSearchConsoleAPIService(transport=fake_transport)
+    service.list_sitemaps(
+        "sc-domain:example.com",
+        access_token="search-console-token",
+        sitemap_index="https://example.com/sitemap_index.xml",
+    )
+    service.inspect_url(
+        "https://example.com/page",
+        "sc-domain:example.com",
+        access_token="search-console-token",
+    )
+
+    sitemap = urlsplit(captured[0][1])
+    assert captured[0][0] == "GET"
+    assert sitemap.netloc == "www.googleapis.com"
+    assert sitemap.path == (
+        "/webmasters/v3/sites/sc-domain%3Aexample.com/sitemaps"
+    )
+    assert parse_qs(sitemap.query) == {
+        "sitemapIndex": ["https://example.com/sitemap_index.xml"]
+    }
+    assert captured[1][0] == "POST"
+    assert captured[1][1] == (
+        "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect"
+    )
+    assert captured[1][2]["Authorization"] == "Bearer search-console-token"
+    assert json.loads(captured[1][3].decode("utf-8")) == {
+        "inspectionUrl": "https://example.com/page",
+        "siteUrl": "sc-domain:example.com",
+        "languageCode": "en-US",
+    }
+
+
+def test_google_search_console_rejects_invalid_inputs_and_unknown_surfaces():
+    import pytest
+    from .google_search_console_api_ecosystem.service import GoogleSearchConsoleAPIService
+
+    service = GoogleSearchConsoleAPIService(
+        transport=lambda *args: {"status_code": 200, "headers": {}, "body": {}}
+    )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_SITE_URL_INVALID"):
+        service.get_site("../attacker", access_token="token")
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_DATE_RANGE_INVALID"):
+        service.query_search_analytics(
+            "sc-domain:example.com",
+            {"startDate": "2026-12-02", "endDate": "2026-12-01"},
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_DATE_RANGE_INVALID"):
+        service.query_search_analytics(
+            "sc-domain:example.com",
+            {"startDate": "20261201", "endDate": "2026-12-02"},
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_INSPECTION_URL_OUTSIDE_PROPERTY"):
+        service.inspect_url(
+            "https://attacker.example/page",
+            "sc-domain:example.com",
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_ROW_LIMIT_OUT_OF_RANGE"):
+        service.query_search_analytics(
+            "sc-domain:example.com",
+            {"startDate": "2026-12-01", "endDate": "2026-12-02", "rowLimit": 25001},
+            access_token="token",
+        )
+    with pytest.raises(ValueError, match="GOOGLE_SEARCH_CONSOLE_API_SURFACE_NOT_SUPPORTED"):
+        service._request_surface(
+            "attacker", "GET", "sites", access_token="token"
+        )
+
+def test_google_search_console_manager_separates_official_api_from_live_status():
+    from .google_search_console_api_ecosystem.manager import get_manager
+
+    status = get_manager().status()
+    assert status["api_status"] == "VERIFIED_OFFICIAL_API"
+    assert status["implementation_status"] == "READ_ONLY_REST_ADAPTER_IMPLEMENTED"
+    assert status["required_oauth_scope"] == (
+        "https://www.googleapis.com/auth/webmasters.readonly"
+    )
+    assert status["live_connection_verified"] is False
+

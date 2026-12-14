@@ -5,7 +5,7 @@ import json
 import socket
 from typing import Any, Callable
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import unquote, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 
@@ -15,6 +15,10 @@ class GoogleAPIRequestError(RuntimeError):
     def __init__(self, message: str, status_code: int = 0) -> None:
         super().__init__(message)
         self.status_code = status_code
+
+
+MAX_REQUEST_BODY_BYTES = 10 * 1024 * 1024
+MAX_RESPONSE_BODY_BYTES = 10 * 1024 * 1024
 
 
 HTTPTransport = Callable[
@@ -33,7 +37,9 @@ def _urllib_transport(
     request = Request(url, data=body, headers=headers, method=method)
     try:
         with urlopen(request, timeout=timeout) as response:
-            raw = response.read()
+            raw = response.read(MAX_RESPONSE_BODY_BYTES + 1)
+            if len(raw) > MAX_RESPONSE_BODY_BYTES:
+                raise GoogleAPIRequestError("GOOGLE_API_RESPONSE_TOO_LARGE")
             text = raw.decode("utf-8") if raw else ""
             try:
                 payload: Any = json.loads(text) if text else None
@@ -45,7 +51,9 @@ def _urllib_transport(
                 "body": payload,
             }
     except HTTPError as exc:
-        raw = exc.read()
+        raw = exc.read(MAX_RESPONSE_BODY_BYTES + 1)
+        if len(raw) > MAX_RESPONSE_BODY_BYTES:
+            raise GoogleAPIRequestError("GOOGLE_API_RESPONSE_TOO_LARGE") from None
         text = raw.decode("utf-8", errors="replace") if raw else ""
         try:
             payload = json.loads(text) if text else None
@@ -89,15 +97,23 @@ class GoogleRESTAPIService:
         }
 
     def build_url(self, path: str, query: dict[str, Any] | None = None) -> str:
+        if query is not None and not isinstance(query, dict):
+            raise ValueError("GOOGLE_API_QUERY_PARAMETERS_MUST_BE_AN_OBJECT")
         if not isinstance(self.API_ROOT, str) or not self.API_ROOT.startswith("https://"):
             raise ValueError("HTTPS_API_ROOT_REQUIRED")
         if not isinstance(path, str) or not path.strip():
             raise ValueError("API_PATH_REQUIRED")
         relative = path.lstrip("/")
+        decoded_relative = unquote(relative)
         if (
             relative.startswith(("http:", "https:"))
-            or any(part == ".." for part in relative.split("/"))
-            or "\\" in relative
+            or any(part in {".", ".."} for part in decoded_relative.split("/"))
+            or "\\" in decoded_relative
+            or "?" in relative
+            or "#" in relative
+            or any(ord(char) < 32 or ord(char) == 127 for char in decoded_relative)
+            or "?" in decoded_relative
+            or "#" in decoded_relative
         ):
             raise ValueError("API_PATH_MUST_BE_RELATIVE")
         root = self.API_ROOT.rstrip("/")
@@ -140,6 +156,9 @@ class GoogleRESTAPIService:
         ):
             raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN_REQUIRED")
 
+        if headers is not None and not isinstance(headers, dict):
+            raise ValueError("GOOGLE_API_HEADERS_MUST_BE_AN_OBJECT")
+
         request_headers = {
             "Authorization": f"Bearer {access_token}",
             "Accept": "application/json",
@@ -158,12 +177,18 @@ class GoogleRESTAPIService:
         payload = None
         if body is not None:
             request_headers["Content-Type"] = "application/json"
-            payload = json.dumps(body, separators=(",", ":")).encode("utf-8")
+            try:
+                payload = json.dumps(body, separators=(",", ":")).encode("utf-8")
+            except (TypeError, ValueError):
+                raise ValueError("GOOGLE_API_REQUEST_BODY_MUST_BE_JSON_SERIALIZABLE") from None
+            if len(payload) > MAX_REQUEST_BODY_BYTES:
+                raise ValueError("GOOGLE_API_REQUEST_BODY_TOO_LARGE")
 
+        request_url = self.build_url(path, query)
         try:
             result = self._transport(
                 verb,
-                self.build_url(path, query),
+                request_url,
                 request_headers,
                 payload,
                 self._timeout_seconds,
