@@ -10,6 +10,7 @@ class GoogleOfficialCatalogDatabaseManagerTests(unittest.TestCase):
             [
                 {"product_name": "Drive", "source_url": "https://about.google/products/"},
                 {"product_name": "Fake", "source_url": "http://example.com"},
+                {"product_name": "Spoofed", "source_url": "https://attacker.example/catalog"},
                 {"product_name": "Drive", "source_url": "https://about.google/products/"},
             ],
             record_type="product",
