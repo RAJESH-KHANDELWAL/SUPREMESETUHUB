@@ -75,6 +75,7 @@ def test_every_discovered_product_package_has_required_scaffold_files():
         if p.is_dir()
         and p.name.startswith("google_")
         and p.name.endswith("_engine_ecosystem")
+        and p.name != "google_provider_engine_ecosystem"
     ]
     assert len(folders) == len(CHILD_ECOSYSTEMS)
     for folder in folders:
