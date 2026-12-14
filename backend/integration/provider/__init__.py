@@ -1,8 +1,5 @@
-"""Singular provider package for external integrations.
-
-Provider-specific modules implement the shared IntegrationProvider contract.
-Canonical Bada Business resource facts remain in backend.global_ecosystem.global_bada_business_ecosystem.
-"""
+"""Provider-specific adapters for external integrations."""
 from .bada_business import BadaBusinessProvider
+from .google import GoogleProvider
 
-__all__ = ["BadaBusinessProvider"]
+__all__ = ["BadaBusinessProvider", "GoogleProvider"]
