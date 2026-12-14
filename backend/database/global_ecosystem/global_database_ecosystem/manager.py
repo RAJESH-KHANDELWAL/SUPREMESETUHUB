@@ -115,5 +115,9 @@ class GlobalDatabaseEcosystemManager:
         from .registry import GlobalDatabaseEcosystemRegistry as ProviderRegistry
         return ProviderRegistry.get_provider(provider_id)
 
+    def google_official_catalog_status(self) -> dict[str, Any]:
+        from .google_database_ecosystem.official_catalog import GoogleOfficialCatalogDatabaseManager
+        return GoogleOfficialCatalogDatabaseManager().status()
+
 
 EcosystemManager = GlobalDatabaseEcosystemManager
