@@ -6,7 +6,7 @@ $pythonRunner = __DIR__ . '/ci_google_ecosystem.py';
 $phpTests = $root . '/backend/test/test_google_ecosystem/php/test_google_ecosystem.php';
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 $ecosystem = $argv[1] ?? 'all';
-$allowed = ['core','api','engine','provider','storage','server','cloud','database','config','integration','dns','monitoring','model','google','php','all'];
+$allowed = ['core','api','engine','provider','storage','server','cloud','database','config','integration','dns','monitoring','model','new','google','php','all'];
 if (!in_array($ecosystem, $allowed, true)) {
     fwrite(STDERR, "Usage: php ci_google_ecosystem.php [" . implode('|', $allowed) . "]\n");
     exit(2);
