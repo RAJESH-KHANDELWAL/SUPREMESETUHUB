@@ -29,3 +29,14 @@ PHP validation lints Adobe PHP files and runs the existing Adobe Core PHP contra
 ## Scope
 
 This is the first CI foundation. Additional Adobe domains (Engine, Provider, Server, Cloud, Config, Integration, DNS, Monitoring, Model, Database) must be added only after their canonical backend implementation and tests exist. Root CI entry points delegate to this backend implementation.
+
+## Adobe official-data authority
+
+Adobe facts must be sourced from first-party Adobe documentation and Adobe Developer Console surfaces only. The canonical source allowlist and provenance requirements are maintained at:
+
+- `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/adobe_official_data_sources.json`
+- `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/official_source_registry.py`
+
+GitHub is used only for source-code hosting, reviews and CI. GitHub repositories, mirrors, third-party catalogs, and unverified local folder names are not authoritative evidence for Adobe products, APIs, SDKs, entitlements, status, or capabilities.
+
+Every future ingested record must retain its Adobe source ID and URL, UTC retrieval time, available source version/update time, verification status, and applicable access/license requirement. Organization-specific Developer Console projects, credentials and entitlements remain unverified until access is explicitly authorized and an Adobe-owned source confirms them. No live Adobe connectivity is claimed by this offline registry.
