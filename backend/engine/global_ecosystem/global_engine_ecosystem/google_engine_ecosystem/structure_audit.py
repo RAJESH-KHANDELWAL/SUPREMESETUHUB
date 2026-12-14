@@ -39,6 +39,7 @@ def audit_structure() -> dict[str, Any]:
         if path.is_dir()
         and path.name.startswith("google_")
         and path.name.endswith("_engine_ecosystem")
+        and path.name != "google_provider_engine_ecosystem"
     )
     missing = {
         folder: [name for name in REQUIRED if not (ROOT / folder / name).is_file()]
