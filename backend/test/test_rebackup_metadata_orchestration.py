@@ -58,3 +58,14 @@ def test_rebackup_rejects_same_source_and_target_storage(monkeypatch, tmp_path):
         rebackup.database.service.close()
         storage.database.service.close()
         backup.database.service.close()
+
+def test_rebackup_ecosystem_manager_reports_metadata_only_capability():
+    from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.rebackup.global_ecosystem.global_rebackup_ecosystem.manager import (
+        get_manager,
+    )
+
+    report = get_manager().health()
+    assert report["healthy"], report
+    assert report["implementation_status"] == "METADATA_ORCHESTRATION_ONLY"
+    assert report["provider_operations_enabled"] is False
+    assert report["execution_enabled"] is False
