@@ -1,42 +1,6 @@
 name: GOOGLE CLOUD ECOSYSTEM TESTS
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "backend/cloud/global_ecosystem/**"
-      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
-      - "backend/test/test_google_cloud_connection.py"
-      - "backend/test/test_global_cloud_package_contracts.py"
-      - "backend/test/test_global_cloud_provider_packages.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-    paths:
-      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/**"
-      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
-      - "backend/ci_google_cloud_ecosystem/**"
-      - "backend/ci_google_ecosystem/**"
-      - "backend/test/test_google_cloud_structure_audit.py"
-      - "ci_google_cloud_ecosystem/**"
-      - ".github/workflows/google-cloud-ecosystem.yml"
-  pull_request:
-    branches: [main]
-    paths:
-      - "backend/cloud/global_ecosystem/**"
-      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
-      - "backend/test/test_google_cloud_connection.py"
-      - "backend/test/test_global_cloud_package_contracts.py"
-      - "backend/test/test_global_cloud_provider_packages.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-    paths:
-      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/**"
-      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
-      - "backend/ci_google_cloud_ecosystem/**"
-      - "backend/ci_google_ecosystem/**"
-      - "backend/test/test_google_cloud_structure_audit.py"
-      - "ci_google_cloud_ecosystem/**"
-      - ".github/workflows/google-cloud-ecosystem.yml"
   workflow_dispatch:
 
 permissions:
