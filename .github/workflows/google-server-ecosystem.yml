@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
     paths:
+      - "backend/server/global_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
+      - "backend/test/test_google_server_ecosystem.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/**"
+    paths:
       - "backend/server/global_ecosystem/global_server_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
       - "backend/ci_google_ecosystem/ci_google_ecosystem.py"
@@ -15,6 +21,12 @@ on:
       - ".github/workflows/google-server-ecosystem.yml"
   pull_request:
     branches: [main]
+    paths:
+      - "backend/server/global_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
+      - "backend/test/test_google_server_ecosystem.py"
+      - "continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_server_ecosystem/**"
     paths:
       - "backend/server/global_ecosystem/global_server_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
