@@ -28,12 +28,12 @@ concurrency:
 
 jobs:
   verify-google-workflow-structure:
-    name: Verify Google ecosystem workflow folders and mirrors
+    name: Verify Google ecosystem workflow packages and mirrors
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Verify eight ecosystem workflow folders and canonical workflow mirrors
+      - name: Verify eight suite packages and six-location mirrors
         shell: bash
         run: |
           set -euo pipefail
@@ -54,14 +54,8 @@ jobs:
             cmp "${source}" "${backend_source}"
             for base in "${bases[@]}"; do
               package="${base}/${filename%.yml}"
-              test -f "${package}/README.md"
-              if [[ "${ecosystem}" == "storage" ]]; then
-                # Storage package folders keep documentation; executable workflow YAML lives only in the top-level mirror.
-                test ! -e "${package}/${filename}"
-              else
-                test -f "${package}/${filename}"
-                cmp "${source}" "${package}/${filename}"
-              fi
+              test -f "${package}/${filename}"
+              cmp "${source}" "${package}/${filename}"
             done
             for copy in \
               ".github/workflow/${filename}" \
