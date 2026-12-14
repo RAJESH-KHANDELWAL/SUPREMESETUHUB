@@ -3,6 +3,7 @@
 Language-specific test suites are grouped under this directory.
 
 - PHP tests: `global_php_ecosystem/`
+- Global and Google Network tests: `test_global_network_ecosystem.py`, `test_google_network_ecosystem.py`
 - Python tests: `global_py_ecosystem/`
 - Hardware and OS ecosystem regression tests remain at the established `backend/test/test_*.py` paths so existing CI discovery continues to include them.
 
