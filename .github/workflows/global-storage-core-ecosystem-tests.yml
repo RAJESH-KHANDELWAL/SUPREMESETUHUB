@@ -3,11 +3,13 @@ on:
   push:
     paths:
       - 'backend/core/global_ecosystem/global_core_ecosystem/global_storage_core_ecosystem/**'
+      - 'backend/storage/global_ecosystem/global_storage_ecosystem/**'
       - 'backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json'
       - '.github/workflows/global-storage-core-ecosystem-tests.yml'
   pull_request:
     paths:
       - 'backend/core/global_ecosystem/global_core_ecosystem/global_storage_core_ecosystem/**'
+      - 'backend/storage/global_ecosystem/global_storage_ecosystem/**'
       - 'backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json'
       - '.github/workflows/global-storage-core-ecosystem-tests.yml'
 jobs:
@@ -28,5 +30,11 @@ jobs:
         run: python -m pytest -q backend/core/global_ecosystem/global_core_ecosystem/global_storage_core_ecosystem/test_storage_core_domains.py
       - name: Validate JSON
         run: python -m json.tool backend/GLOBAL_SUPREME_ECOSYSTEM_CATALOG.json > /dev/null && python -m json.tool backend/core/global_ecosystem/global_core_ecosystem/global_storage_core_ecosystem/ecosystem_manifest.json > /dev/null && python -m json.tool backend/core/global_ecosystem/global_core_ecosystem/global_storage_core_ecosystem/product_ecosystem_index.json > /dev/null
+      - name: Run Global Storage ecosystem manager tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m unittest backend.storage.global_ecosystem.global_storage_ecosystem.test_ecosystem -v
+          python -m unittest backend.storage.global_ecosystem.global_storage_ecosystem.test_registry -v
       - name: PHP syntax
         run: php -l backend/core/global_ecosystem/global_core_ecosystem/global_storage_core_ecosystem/manager.php
