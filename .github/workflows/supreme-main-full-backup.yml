@@ -71,6 +71,13 @@ jobs:
               json.dump(manifest, f, indent=2)
           PY
           (cd backup-output && sha256sum * > SHA256SUMS)
+          (cd backup-output && sha256sum -c SHA256SUMS)
+          tar -tzf "backup-output/SUPREMESETUHUB-source-${timestamp}.tar.gz" >/dev/null
+          git clone --mirror "backup-output/SUPREMESETUHUB-${timestamp}.bundle" /tmp/supremesetuhub-restore-check.git
+          restored_main="$(git --git-dir=/tmp/supremesetuhub-restore-check.git rev-parse refs/remotes/origin/main)"
+          expected_main="$(git rev-parse origin/main)"
+          test "$restored_main" = "$expected_main"
+          git --git-dir=/tmp/supremesetuhub-restore-check.git fsck --full
 
       - name: Upload verified backup artifact
         uses: actions/upload-artifact@v4
