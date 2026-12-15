@@ -61,6 +61,16 @@ The target design requires at least:
 
 Use versioning/object-lock or equivalent retention protection where available. Do not configure the secondary destination until its account, bucket/path, encryption, retention, and access permissions are explicitly verified. Never print credentials in logs or commit them to Git.
 
+## 5A. Existing backend implementation status
+
+The repository also contains infrastructure-domain metadata services under `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/`:
+- `backup/BackupService` records backup metadata in the application database; it does not itself capture repository files, database dumps, or remote objects.
+- `rebackup/RebackupService` creates a secondary-copy plan and explicitly does not copy files or contact a provider.
+- `storage/StorageService` manages storage metadata; it is not proof of an operational remote object store.
+- Recovery, rerecovery, restorage, and redatabase ecosystem managers currently report structural/scaffold readiness, not provider restore capability.
+
+The GitHub Actions workflow is the actual repository snapshot mechanism. Do not confuse metadata records or structural health checks with completed backups.
+
 ## 6. Verification gates
 
 For every recovery point:
