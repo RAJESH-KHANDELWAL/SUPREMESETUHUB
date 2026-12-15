@@ -1,0 +1,11 @@
+{
+  "ecosystem": "Google Engine Ecosystem",
+  "layer": "ENGINE",
+  "status": "REPOSITORY_DEFINED",
+  "official_google_taxonomy": false,
+  "scope": "Documented engineering execution, product adapters, APIs/SDKs, orchestration and runtime behavior.",
+  "evidence_policy": "Google-owned primary sources only for official claims; retain URL, title, retrieval date, lifecycle status and evidence note.",
+  "boundary": "No claims about Google's private internal engines.",
+  "default_mode": "offline",
+  "live_mutations": false
+}

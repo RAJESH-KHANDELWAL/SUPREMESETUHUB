@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "scope": "Household individual-consumption divisions 01–13",
+  "division": {
+    "code": "11",
+    "title": "RESTAURANTS AND ACCOMMODATION SERVICES"
+  },
+  "counts": {
+    "groups": 2,
+    "classes": 3,
+    "subclasses": 8
+  },
+  "levels": [
+    "division",
+    "group",
+    "class",
+    "subclass"
+  ],
+  "categories": [
+    {
+      "code": "11.1",
+      "title": "FOOD AND BEVERAGE SERVING SERVICES",
+      "level": "group",
+      "parent_code": "11",
+      "relative_path": "groups/11_1_food_and_beverage_serving_services"
+    },
+    {
+      "code": "11.1.1",
+      "title": "Restaurants, cafés and the like (S)",
+      "level": "class",
+      "parent_code": "11.1",
+      "relative_path": "groups/11_1_food_and_beverage_serving_services/classes/11_1_1_restaurants_cafes_and_the_like_s"
+    },
+    {
+      "code": "11.1.1.1",
+      "title": "Restaurants, cafés and the like – with full service (S)",
+      "level": "subclass",
+      "parent_code": "11.1.1",
+      "relative_path": "groups/11_1_food_and_beverage_serving_services/classes/11_1_1_restaurants_cafes_and_the_like_s/subclasses/11_1_1_1_restaurants_cafes_and_the_like_with_full_service_s"
+    },
+    {
+      "code": "11.1.1.2",
+      "title": "Restaurants, cafés and the like – with limited service (S)",
+      "level": "subclass",
+      "parent_code": "11.1.1",
+      "relative_path": "groups/11_1_food_and_beverage_serving_services/classes/11_1_1_restaurants_cafes_and_the_like_s/subclasses/11_1_1_2_restaurants_cafes_and_the_like_with_limited_service_s"
+    },
+    {
+      "code": "11.1.2",
+      "title": "Canteens, cafeterias and refectories (S)",
+      "level": "class",
+      "parent_code": "11.1",
+      "relative_path": "groups/11_1_food_and_beverage_serving_services/classes/11_1_2_canteens_cafeterias_and_refectories_s"
+    },
+    {
+      "code": "11.1.2.1",
+      "title": "Canteens, cafeterias of universities, schools, and kindergartens (S)",
+      "level": "subclass",
+      "parent_code": "11.1.2",
+      "relative_path": "groups/11_1_food_and_beverage_serving_services/classes/11_1_2_canteens_cafeterias_and_refectories_s/subclasses/11_1_2_1_canteens_cafeterias_of_universities_schools_and_kindergartens_s"
+    },
+    {
+      "code": "11.1.2.9",
+      "title": "Other canteens, cafeterias and refectories (S)",
+      "level": "subclass",
+      "parent_code": "11.1.2",
+      "relative_path": "groups/11_1_food_and_beverage_serving_services/classes/11_1_2_canteens_cafeterias_and_refectories_s/subclasses/11_1_2_9_other_canteens_cafeterias_and_refectories_s"
+    },
+    {
+      "code": "11.2",
+      "title": "ACCOMMODATION SERVICES",
+      "level": "group",
+      "parent_code": "11",
+      "relative_path": "groups/11_2_accommodation_services"
+    },
+    {
+      "code": "11.2.0",
+      "title": "Accommodation services (S)",
+      "level": "class",
+      "parent_code": "11.2",
+      "relative_path": "groups/11_2_accommodation_services/classes/11_2_0_accommodation_services_s"
+    },
+    {
+      "code": "11.2.0.1",
+      "title": "Hotels, motels, inns and similar accommodation services (S)",
+      "level": "subclass",
+      "parent_code": "11.2.0",
+      "relative_path": "groups/11_2_accommodation_services/classes/11_2_0_accommodation_services_s/subclasses/11_2_0_1_hotels_motels_inns_and_similar_accommodation_services_s"
+    },
+    {
+      "code": "11.2.0.2",
+      "title": "Holiday centres, camping sites, youth hostels and similar accommodation services (S)",
+      "level": "subclass",
+      "parent_code": "11.2.0",
+      "relative_path": "groups/11_2_accommodation_services/classes/11_2_0_accommodation_services_s/subclasses/11_2_0_2_holiday_centres_camping_sites_youth_hostels_and_similar_accommoda"
+    },
+    {
+      "code": "11.2.0.3",
+      "title": "Accommodation services of boarding schools, universities and other educational establishments (S)",
+      "level": "subclass",
+      "parent_code": "11.2.0",
+      "relative_path": "groups/11_2_accommodation_services/classes/11_2_0_accommodation_services_s/subclasses/11_2_0_3_accommodation_services_of_boarding_schools_universities_and_other"
+    },
+    {
+      "code": "11.2.0.9",
+      "title": "Other accommodation services (S)",
+      "level": "subclass",
+      "parent_code": "11.2.0",
+      "relative_path": "groups/11_2_accommodation_services/classes/11_2_0_accommodation_services_s/subclasses/11_2_0_9_other_accommodation_services_s"
+    }
+  ],
+  "source": {
+    "publisher": "United Nations Statistics Division",
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+    "manual": "https://digitallibrary.un.org/record/4005292/files/COICOP_2018.pdf"
+  },
+  "status": "taxonomy_scaffold_only",
+  "layer": "API"
+}

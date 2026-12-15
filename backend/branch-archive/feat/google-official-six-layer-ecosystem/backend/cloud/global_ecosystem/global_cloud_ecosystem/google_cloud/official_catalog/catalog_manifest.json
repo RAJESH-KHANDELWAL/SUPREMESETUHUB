@@ -1,0 +1,11 @@
+{
+  "provider": "GOOGLE_CLOUD",
+  "catalog_id": "google_cloud_official_documentation_product_list",
+  "source_url": "https://docs.cloud.google.com/docs/product-list",
+  "marketing_catalog_url": "https://cloud.google.com/products",
+  "source_last_updated": "2026-11-02",
+  "repository_snapshot_date": "2026-12-04",
+  "documented_entry_count": 182,
+  "marketing_catalog_claim": "150+",
+  "is_complete_commercial_catalog": false
+}

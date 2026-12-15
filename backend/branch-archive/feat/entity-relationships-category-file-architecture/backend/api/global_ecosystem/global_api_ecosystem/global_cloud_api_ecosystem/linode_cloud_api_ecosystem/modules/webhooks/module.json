@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "module_id": "webhooks",
+  "provider_id": "linode",
+  "layer": "API",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "Webhook contract metadata only; no receiver or delivery is configured.",
+  "network_calls_enabled": false,
+  "live_connection_verified": false,
+  "source_of_truth": "provider.json"
+}

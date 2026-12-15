@@ -1,0 +1,23 @@
+{
+  "provider_id": "netflix",
+  "provider_name": "Netflix",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "streaming",
+  "application_examples": "Video streaming",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

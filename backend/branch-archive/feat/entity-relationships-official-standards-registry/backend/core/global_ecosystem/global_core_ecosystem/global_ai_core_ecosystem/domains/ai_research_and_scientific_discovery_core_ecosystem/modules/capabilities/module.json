@@ -1,0 +1,19 @@
+{
+  "module_id": "capabilities",
+  "domain_id": "AI_RESEARCH_AND_SCIENTIFIC_DISCOVERY",
+  "domain_name": "AI Research and Scientific Discovery",
+  "layer": "CORE",
+  "module_name": "Capabilities",
+  "purpose": "Capability definitions, inputs, outputs and maturity.",
+  "status": "CATALOG_DEFINED",
+  "scope": "Domain-specific contract catalogue; extend only with reviewed, non-duplicate entries.",
+  "catalog_version": "1.0.0",
+  "capabilities": [],
+  "capability_maturity_levels": [
+    "DISCOVERY",
+    "DEFINED",
+    "VALIDATED",
+    "PRODUCTION_READY"
+  ],
+  "review_required": true
+}

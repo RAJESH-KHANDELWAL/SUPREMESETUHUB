@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Dataflow API",
+    "slug": "google_dataflow",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Dataflow REST API reference",
+      "url": "https://docs.cloud.google.com/dataflow/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents project jobs, job messages, regional jobs, stages, classic templates and Flex Templates, including create/get/list/update/snapshot/launch operations."
+    },
+    {
+      "name": "Dataflow v1b3 projects.jobs REST resource",
+      "url": "https://docs.cloud.google.com/dataflow/docs/reference/rest/v1b3/projects.jobs",
+      "source_owner": "Google",
+      "evidence": "Documents job create/get/list/aggregated/getMetrics/snapshot/update methods and job state/resource fields."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resources are not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

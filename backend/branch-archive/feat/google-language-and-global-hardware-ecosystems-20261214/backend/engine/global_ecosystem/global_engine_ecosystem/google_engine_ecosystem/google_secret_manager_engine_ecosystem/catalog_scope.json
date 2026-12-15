@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Secret Manager",
+    "slug": "secret_manager",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Secret Manager API v1 REST reference",
+      "url": "https://cloud.google.com/secret-manager/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents secrets, secret versions, access, lifecycle and IAM policy methods."
+    },
+    {
+      "name": "Secret Manager projects.secrets REST resource",
+      "url": "https://cloud.google.com/secret-manager/docs/reference/rest/v1/projects.secrets",
+      "source_owner": "Google",
+      "evidence": "Documents the v1 projects.secrets resource and methods for creating, listing, getting, patching and deleting secrets."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "provider_id": "datadog",
+  "name": "Datadog",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "observability_and_monitoring",
+  "documentation_url": "https://docs.datadoghq.com/",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false
+}

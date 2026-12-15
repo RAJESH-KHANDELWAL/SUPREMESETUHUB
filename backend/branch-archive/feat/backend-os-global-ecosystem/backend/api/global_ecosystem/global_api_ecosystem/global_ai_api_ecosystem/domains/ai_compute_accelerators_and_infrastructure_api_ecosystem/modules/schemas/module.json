@@ -1,0 +1,17 @@
+{
+  "module_id": "schemas",
+  "domain_id": "AI_COMPUTE_ACCELERATORS_AND_INFRASTRUCTURE",
+  "domain_name": "AI Compute Accelerators and Infrastructure",
+  "layer": "API",
+  "module_name": "Schemas",
+  "purpose": "Request, response, error, pagination and streaming data contracts.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "request_schemas": [],
+  "response_schemas": [],
+  "error_schemas": [],
+  "pagination_contracts": [],
+  "schema_version": "1.0.0"
+}

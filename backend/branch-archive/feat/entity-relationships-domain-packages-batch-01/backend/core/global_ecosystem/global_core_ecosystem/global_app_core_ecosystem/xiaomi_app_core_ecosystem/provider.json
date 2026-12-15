@@ -1,0 +1,23 @@
+{
+  "provider_id": "xiaomi",
+  "provider_name": "Xiaomi",
+  "category": "global_vendor",
+  "origin": "china",
+  "ecosystem_kind": "device_app_ecosystem",
+  "application_examples": "GetApps, Mi Home, system apps",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

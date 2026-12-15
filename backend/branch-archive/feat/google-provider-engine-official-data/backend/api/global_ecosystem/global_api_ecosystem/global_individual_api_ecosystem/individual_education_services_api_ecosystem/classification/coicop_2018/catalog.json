@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "scope": "Household individual-consumption divisions 01–13",
+  "division": {
+    "code": "10",
+    "title": "EDUCATION SERVICES"
+  },
+  "counts": {
+    "groups": 5,
+    "classes": 5,
+    "subclasses": 7
+  },
+  "levels": [
+    "division",
+    "group",
+    "class",
+    "subclass"
+  ],
+  "categories": [
+    {
+      "code": "10.1",
+      "title": "EARLY CHILDHOOD AND PRIMARY EDUCATION",
+      "level": "group",
+      "parent_code": "10",
+      "relative_path": "groups/10_1_early_childhood_and_primary_education"
+    },
+    {
+      "code": "10.1.0",
+      "title": "Early childhood and primary education (S)",
+      "level": "class",
+      "parent_code": "10.1",
+      "relative_path": "groups/10_1_early_childhood_and_primary_education/classes/10_1_0_early_childhood_and_primary_education_s"
+    },
+    {
+      "code": "10.1.0.1",
+      "title": "Early childhood education (S)",
+      "level": "subclass",
+      "parent_code": "10.1.0",
+      "relative_path": "groups/10_1_early_childhood_and_primary_education/classes/10_1_0_early_childhood_and_primary_education_s/subclasses/10_1_0_1_early_childhood_education_s"
+    },
+    {
+      "code": "10.1.0.2",
+      "title": "Primary education (S)",
+      "level": "subclass",
+      "parent_code": "10.1.0",
+      "relative_path": "groups/10_1_early_childhood_and_primary_education/classes/10_1_0_early_childhood_and_primary_education_s/subclasses/10_1_0_2_primary_education_s"
+    },
+    {
+      "code": "10.2",
+      "title": "SECONDARY EDUCATION",
+      "level": "group",
+      "parent_code": "10",
+      "relative_path": "groups/10_2_secondary_education"
+    },
+    {
+      "code": "10.2.0",
+      "title": "Secondary education (S)",
+      "level": "class",
+      "parent_code": "10.2",
+      "relative_path": "groups/10_2_secondary_education/classes/10_2_0_secondary_education_s"
+    },
+    {
+      "code": "10.2.0.0",
+      "title": "Secondary education (S)",
+      "level": "subclass",
+      "parent_code": "10.2.0",
+      "relative_path": "groups/10_2_secondary_education/classes/10_2_0_secondary_education_s/subclasses/10_2_0_0_secondary_education_s"
+    },
+    {
+      "code": "10.3",
+      "title": "POST-SECONDARY NON-TERTIARY EDUCATION",
+      "level": "group",
+      "parent_code": "10",
+      "relative_path": "groups/10_3_post_secondary_non_tertiary_education"
+    },
+    {
+      "code": "10.3.0",
+      "title": "Post-secondary non-tertiary education (S)",
+      "level": "class",
+      "parent_code": "10.3",
+      "relative_path": "groups/10_3_post_secondary_non_tertiary_education/classes/10_3_0_post_secondary_non_tertiary_education_s"
+    },
+    {
+      "code": "10.3.0.0",
+      "title": "Post-secondary non-tertiary education (S)",
+      "level": "subclass",
+      "parent_code": "10.3.0",
+      "relative_path": "groups/10_3_post_secondary_non_tertiary_education/classes/10_3_0_post_secondary_non_tertiary_education_s/subclasses/10_3_0_0_post_secondary_non_tertiary_education_s"
+    },
+    {
+      "code": "10.4",
+      "title": "TERTIARY EDUCATION",
+      "level": "group",
+      "parent_code": "10",
+      "relative_path": "groups/10_4_tertiary_education"
+    },
+    {
+      "code": "10.4.0",
+      "title": "Tertiary education (S)",
+      "level": "class",
+      "parent_code": "10.4",
+      "relative_path": "groups/10_4_tertiary_education/classes/10_4_0_tertiary_education_s"
+    },
+    {
+      "code": "10.4.0.0",
+      "title": "Tertiary education (S)",
+      "level": "subclass",
+      "parent_code": "10.4.0",
+      "relative_path": "groups/10_4_tertiary_education/classes/10_4_0_tertiary_education_s/subclasses/10_4_0_0_tertiary_education_s"
+    },
+    {
+      "code": "10.5",
+      "title": "EDUCATION NOT DEFINED BY LEVEL",
+      "level": "group",
+      "parent_code": "10",
+      "relative_path": "groups/10_5_education_not_defined_by_level"
+    },
+    {
+      "code": "10.5.0",
+      "title": "Education not defined by level (S)",
+      "level": "class",
+      "parent_code": "10.5",
+      "relative_path": "groups/10_5_education_not_defined_by_level/classes/10_5_0_education_not_defined_by_level_s"
+    },
+    {
+      "code": "10.5.0.1",
+      "title": "Tutoring (S)",
+      "level": "subclass",
+      "parent_code": "10.5.0",
+      "relative_path": "groups/10_5_education_not_defined_by_level/classes/10_5_0_education_not_defined_by_level_s/subclasses/10_5_0_1_tutoring_s"
+    },
+    {
+      "code": "10.5.0.9",
+      "title": "Other education not defined by level (S)",
+      "level": "subclass",
+      "parent_code": "10.5.0",
+      "relative_path": "groups/10_5_education_not_defined_by_level/classes/10_5_0_education_not_defined_by_level_s/subclasses/10_5_0_9_other_education_not_defined_by_level_s"
+    }
+  ],
+  "source": {
+    "publisher": "United Nations Statistics Division",
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+    "manual": "https://digitallibrary.un.org/record/4005292/files/COICOP_2018.pdf"
+  },
+  "status": "taxonomy_scaffold_only",
+  "layer": "API"
+}

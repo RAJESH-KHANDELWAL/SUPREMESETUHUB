@@ -1,0 +1,11 @@
+{
+  "module": "services",
+  "provider_id": "global_developer_static",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

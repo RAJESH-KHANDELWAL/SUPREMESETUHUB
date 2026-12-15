@@ -1,0 +1,67 @@
+name: GOOGLE CLOUD ECOSYSTEM TESTS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
+      - "backend/ci_google_cloud_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/test/test_google_cloud_structure_audit.py"
+      - "ci_google_cloud_ecosystem/**"
+      - ".github/workflows/google-cloud-ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/**"
+      - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
+      - "backend/ci_google_cloud_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "backend/test/test_google_cloud_structure_audit.py"
+      - "ci_google_cloud_ecosystem/**"
+      - ".github/workflows/google-cloud-ecosystem.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  google-cloud:
+    name: Google CLOUD Python/PHP, catalog and structure checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Compile Google CLOUD Python modules and CI runners
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem
+          python -m compileall -q backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem
+          python -m compileall -q backend/ci_google_ecosystem backend/ci_google_cloud_ecosystem ci_google_cloud_ecosystem
+      - name: Run root Google CLOUD CI
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+      - name: Run backend Google CLOUD CI independently
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+      - name: Verify mirrored Google CLOUD CI files
+        run: |
+          cmp ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.py backend/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.py
+          cmp ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php backend/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php

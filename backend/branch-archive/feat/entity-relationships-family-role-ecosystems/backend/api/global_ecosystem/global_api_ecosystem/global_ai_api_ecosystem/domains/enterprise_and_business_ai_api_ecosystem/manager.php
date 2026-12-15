@@ -1,0 +1,8 @@
+<?php
+declare(strict_types=1);
+/** Read-only API domain metadata facade. */
+final class DomainManager {
+ public const DOMAIN_ID='ENTERPRISE_AND_BUSINESS_AI'; public const DOMAIN_NAME='Enterprise and Business AI'; public const LAYER='API';
+ public static function status(): array { return ['success'=>true,'layer'=>self::LAYER,'domain_id'=>self::DOMAIN_ID,'metadata_only'=>true]; }
+ public static function metadata(): array { return ['id'=>self::DOMAIN_ID,'name'=>self::DOMAIN_NAME,'description'=>"Enterprise knowledge, business workflows and productivity.",'layer'=>self::LAYER]; }
+}

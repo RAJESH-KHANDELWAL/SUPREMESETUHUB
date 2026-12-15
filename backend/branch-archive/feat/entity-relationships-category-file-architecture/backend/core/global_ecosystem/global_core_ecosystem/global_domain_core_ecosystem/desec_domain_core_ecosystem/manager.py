@@ -1,0 +1,6 @@
+"""Offline CORE facade: deSEC."""
+PROVIDER_ID="desec"
+PROVIDER_NAME="deSEC"
+CATEGORY="managed_dns"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

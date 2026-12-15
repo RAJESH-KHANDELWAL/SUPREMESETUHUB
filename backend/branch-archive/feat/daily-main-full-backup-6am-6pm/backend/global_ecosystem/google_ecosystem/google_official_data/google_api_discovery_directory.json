@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "catalog_id": "GOOGLE_API_DISCOVERY_DIRECTORY",
+  "source_url": "https://discovery.googleapis.com/discovery/v1/apis",
+  "documentation_url": "https://developers.google.com/discovery",
+  "list_method": "GET",
+  "source_resource": "discovery.apis.list",
+  "retrieved_date": "2026-12-04",
+  "snapshot_status": "LIVE_ENDPOINT_REGISTERED_PAYLOAD_NOT_CAPTURED",
+  "items": [],
+  "item_schema": {
+    "id": "string",
+    "name": "string",
+    "version": "string",
+    "title": "string",
+    "description": "string",
+    "discoveryRestUrl": "uri",
+    "documentationLink": "uri",
+    "preferred": "boolean"
+  },
+  "count": null,
+  "count_semantics": "The endpoint returns API-version entries; one API may have multiple versions. No item count is asserted until the official endpoint payload is captured.",
+  "next_action": "Fetch the official endpoint payload, archive the raw response, then normalize each API/version record.",
+  "live_fetch_performed": false
+}

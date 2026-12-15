@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "DATABASE",
+  "classification": "official_public_source_register_for_repository_mapping",
+  "source_policy": "Use Google-owned public sources. Source listings support public capability mapping only; they do not prove private Google internals or live connectivity.",
+  "sources": [
+    {
+      "name": "Google Cloud Databases",
+      "url": "https://cloud.google.com/products/databases",
+      "owner": "Google",
+      "purpose": "Official database product family and service descriptions."
+    },
+    {
+      "name": "Cloud SQL Documentation",
+      "url": "https://cloud.google.com/sql/docs",
+      "owner": "Google",
+      "purpose": "Managed relational database capabilities and operations."
+    },
+    {
+      "name": "Spanner Documentation",
+      "url": "https://cloud.google.com/spanner/docs",
+      "owner": "Google",
+      "purpose": "Distributed relational database capabilities."
+    },
+    {
+      "name": "Firestore Documentation",
+      "url": "https://cloud.google.com/firestore/docs",
+      "owner": "Google",
+      "purpose": "Document database capabilities and data model."
+    }
+  ],
+  "evidence_rules": [
+    "Keep official source facts separate from repository-defined architecture labels.",
+    "Do not treat APIs, SDKs, methods, features or versions as separate products.",
+    "Record product-specific applicability as applicable, not_applicable or pending_verification.",
+    "Do not claim a live integration unless authentication and a real request have been verified."
+  ]
+}

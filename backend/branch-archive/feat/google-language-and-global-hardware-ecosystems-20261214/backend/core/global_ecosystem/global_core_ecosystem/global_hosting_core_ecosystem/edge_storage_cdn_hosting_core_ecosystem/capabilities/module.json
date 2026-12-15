@@ -1,0 +1,11 @@
+{
+  "module": "capabilities",
+  "provider_id": "edge_storage_cdn",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

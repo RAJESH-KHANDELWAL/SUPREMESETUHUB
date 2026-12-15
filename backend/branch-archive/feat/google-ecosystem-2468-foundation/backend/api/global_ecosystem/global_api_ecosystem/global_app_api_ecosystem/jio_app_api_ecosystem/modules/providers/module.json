@@ -1,0 +1,13 @@
+{
+  "provider_id": "jio",
+  "provider_name": "Jio",
+  "layer": "API",
+  "module_id": "providers",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "API provider identity and documentation evidence.",
+  "official_documentation_url": "https://docs.jiopay.in/",
+  "api_documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "live_connection_verified": false,
+  "network_calls_enabled": false,
+  "credentials_configured": false
+}

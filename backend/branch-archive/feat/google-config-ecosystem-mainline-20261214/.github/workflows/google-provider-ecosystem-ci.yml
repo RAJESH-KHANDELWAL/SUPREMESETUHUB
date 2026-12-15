@@ -1,0 +1,36 @@
+name: GOOGLE PROVIDER ECOSYSTEM CI
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  google-provider:
+    name: Google official provider sources, Python/PHP and mirror parity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Validate root entry point against Google's live API Discovery directory
+        env:
+          PYTHON: python
+        run: php continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+      - name: Validate backend entry point against Google's live API Discovery directory
+        env:
+          PYTHON: python
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+      - name: Verify root and backend provider entry points exist
+        run: |
+          test -f continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php

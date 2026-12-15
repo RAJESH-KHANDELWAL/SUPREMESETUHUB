@@ -1,0 +1,13 @@
+{
+  "provider_id": "trello",
+  "provider_name": "Trello",
+  "layer": "API",
+  "module_id": "schemas",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "Provider-neutral contracts; no undocumented payloads.",
+  "official_documentation_url": "https://developer.atlassian.com/cloud/trello/",
+  "api_documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "live_connection_verified": false,
+  "network_calls_enabled": false,
+  "credentials_configured": false
+}

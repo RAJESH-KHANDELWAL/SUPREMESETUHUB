@@ -1,0 +1,869 @@
+{
+  "ecosystem_id": "GLOBAL-APP-CORE-ECOSYSTEM",
+  "canonical_source": "backend/global_ecosystem/global_app_ecosystem/providers.py",
+  "provider_count": 85,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ],
+  "providers": [
+    {
+      "id": "google",
+      "name": "Google",
+      "category": "platform_vendor",
+      "origin": "global",
+      "ecosystem_kind": "consumer_enterprise",
+      "application_examples": "Android, Gmail, Maps, Drive, Photos, Workspace, Play Store",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "category": "platform_vendor",
+      "origin": "global",
+      "ecosystem_kind": "operating_system_store",
+      "application_examples": "iOS, macOS, App Store, iCloud, Apple services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "category": "platform_vendor",
+      "origin": "global",
+      "ecosystem_kind": "operating_system_enterprise",
+      "application_examples": "Windows, Microsoft 365, Teams, Store, Xbox",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "category": "platform_vendor",
+      "origin": "global",
+      "ecosystem_kind": "social_messaging",
+      "application_examples": "Facebook, Instagram, WhatsApp, Messenger, Threads",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "category": "platform_vendor",
+      "origin": "global",
+      "ecosystem_kind": "commerce_cloud",
+      "application_examples": "Amazon Shopping, Kindle, Prime Video, Alexa",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe",
+      "category": "platform_vendor",
+      "origin": "global",
+      "ecosystem_kind": "creative_enterprise",
+      "application_examples": "Creative Cloud, Acrobat, Express, Lightroom",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung",
+      "category": "global_vendor",
+      "origin": "global",
+      "ecosystem_kind": "device_app_ecosystem",
+      "application_examples": "Galaxy Store, Samsung Health, SmartThings",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "huawei",
+      "name": "Huawei",
+      "category": "regional_vendor",
+      "origin": "china",
+      "ecosystem_kind": "device_app_store",
+      "application_examples": "AppGallery, Petal Maps, Huawei Mobile Services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba",
+      "category": "regional_vendor",
+      "origin": "china",
+      "ecosystem_kind": "commerce_enterprise",
+      "application_examples": "Taobao, Tmall, Alipay ecosystem",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "tencent",
+      "name": "Tencent",
+      "category": "regional_vendor",
+      "origin": "china",
+      "ecosystem_kind": "social_entertainment",
+      "application_examples": "WeChat, QQ, Tencent Video",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "bytedance",
+      "name": "ByteDance",
+      "category": "global_vendor",
+      "origin": "china",
+      "ecosystem_kind": "social_media_creation",
+      "application_examples": "TikTok, CapCut, Lemon8",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "baidu",
+      "name": "Baidu",
+      "category": "regional_vendor",
+      "origin": "china",
+      "ecosystem_kind": "search_maps_ai_apps",
+      "application_examples": "Baidu App, Maps, Netdisk",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi",
+      "category": "global_vendor",
+      "origin": "china",
+      "ecosystem_kind": "device_app_ecosystem",
+      "application_examples": "GetApps, Mi Home, system apps",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "huawei_appgallery",
+      "name": "Huawei AppGallery",
+      "category": "app_store",
+      "origin": "china",
+      "ecosystem_kind": "app_distribution",
+      "application_examples": "Android app distribution",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "google_play",
+      "name": "Google Play",
+      "category": "app_store",
+      "origin": "global",
+      "ecosystem_kind": "app_distribution",
+      "application_examples": "Android app distribution and billing",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "apple_app_store",
+      "name": "Apple App Store",
+      "category": "app_store",
+      "origin": "global",
+      "ecosystem_kind": "app_distribution",
+      "application_examples": "iOS and iPadOS app distribution",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "microsoft_store",
+      "name": "Microsoft Store",
+      "category": "app_store",
+      "origin": "global",
+      "ecosystem_kind": "app_distribution",
+      "application_examples": "Windows apps and games",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "f_droid",
+      "name": "F-Droid",
+      "category": "app_store",
+      "origin": "global",
+      "ecosystem_kind": "open_source_distribution",
+      "application_examples": "Free and open-source Android apps",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "samsung_galaxy_store",
+      "name": "Galaxy Store",
+      "category": "app_store",
+      "origin": "global",
+      "ecosystem_kind": "device_app_distribution",
+      "application_examples": "Samsung device apps and games",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "ai_productivity",
+      "application_examples": "ChatGPT app and developer tools",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "productivity",
+      "application_examples": "Docs, wiki, projects, knowledge",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "communication",
+      "application_examples": "Team messaging and workflows",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "communication_community",
+      "application_examples": "Communities, voice and chat",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "communication",
+      "application_examples": "Messaging, channels, bots",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "communication_privacy",
+      "application_examples": "Private messaging and calls",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "communication",
+      "application_examples": "Meetings, phone and collaboration",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "enterprise_crm",
+      "application_examples": "CRM, Sales Cloud, Service Cloud",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "commerce",
+      "application_examples": "Online stores and commerce tools",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "payments",
+      "application_examples": "Payment and financial infrastructure apps",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "payments",
+      "application_examples": "Wallet and merchant apps",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "design_collaboration",
+      "application_examples": "Design, FigJam, Dev Mode",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "design_content",
+      "application_examples": "Design, presentations, video, documents",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "cloud_storage",
+      "application_examples": "File sync, sharing and backup",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "enterprise_content",
+      "application_examples": "Content management and collaboration",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "productivity_database",
+      "application_examples": "App building and work management",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "project_management",
+      "application_examples": "Project and work management",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "monday",
+      "name": "monday.com",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "work_management",
+      "application_examples": "Work OS and CRM",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "trello",
+      "name": "Trello",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "project_management",
+      "application_examples": "Boards and task management",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "developer_enterprise",
+      "application_examples": "Jira, Confluence, Bitbucket",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "developer_platform",
+      "application_examples": "Code hosting, Actions, Codespaces",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "developer_platform",
+      "application_examples": "DevSecOps and source control",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "developer_productivity",
+      "application_examples": "Issue and product management",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "writing_productivity",
+      "application_examples": "Writing and communication assistance",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "professional_network",
+      "application_examples": "Professional networking and recruiting",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "community",
+      "application_examples": "Communities and discussions",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "discovery_content",
+      "application_examples": "Visual discovery and inspiration",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "social_media",
+      "application_examples": "Short-form video platform",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "streaming",
+      "application_examples": "Video streaming",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "streaming_audio",
+      "application_examples": "Music and podcasts",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "wix",
+      "name": "Wix",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "website_builder",
+      "application_examples": "Website and business apps",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "squarespace",
+      "name": "Squarespace",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "website_commerce",
+      "application_examples": "Websites and commerce",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "category": "app_platform",
+      "origin": "global",
+      "ecosystem_kind": "publishing_cms",
+      "application_examples": "Open-source CMS and publishing",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "crm_marketing",
+      "application_examples": "CRM, marketing and service",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "zendesk",
+      "name": "Zendesk",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "customer_support",
+      "application_examples": "Customer service and support",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "category": "app_provider",
+      "origin": "global",
+      "ecosystem_kind": "collaboration",
+      "application_examples": "Visual collaboration",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "zoho",
+      "name": "Zoho",
+      "category": "indian_global_vendor",
+      "origin": "india",
+      "ecosystem_kind": "business_saas",
+      "application_examples": "CRM, Books, Mail, Workplace, Creator",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "phonepe",
+      "name": "PhonePe",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "payments_finance",
+      "application_examples": "UPI, payments and financial services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "paytm",
+      "name": "Paytm",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "payments_finance",
+      "application_examples": "Payments, wallet and merchant services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "bhim",
+      "name": "BHIM",
+      "category": "indian_public_app",
+      "origin": "india",
+      "ecosystem_kind": "upi_payments",
+      "application_examples": "UPI application",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "npci",
+      "name": "NPCI",
+      "category": "indian_infrastructure",
+      "origin": "india",
+      "ecosystem_kind": "payment_network",
+      "application_examples": "UPI and retail payment ecosystem",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "digilocker",
+      "name": "DigiLocker",
+      "category": "indian_public_app",
+      "origin": "india",
+      "ecosystem_kind": "digital_government",
+      "application_examples": "Digital documents and credentials",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "umang",
+      "name": "UMANG",
+      "category": "indian_public_app",
+      "origin": "india",
+      "ecosystem_kind": "digital_government",
+      "application_examples": "Government service access",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "aadhaar",
+      "name": "Aadhaar",
+      "category": "indian_identity_ecosystem",
+      "origin": "india",
+      "ecosystem_kind": "digital_identity",
+      "application_examples": "Identity ecosystem and related services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "irctc",
+      "name": "IRCTC",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "travel_booking",
+      "application_examples": "Rail booking and travel services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "ola",
+      "name": "Ola",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "mobility",
+      "application_examples": "Mobility and transport apps",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "rapido",
+      "name": "Rapido",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "mobility",
+      "application_examples": "Ride-hailing and mobility",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "swiggy",
+      "name": "Swiggy",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "food_delivery",
+      "application_examples": "Food and quick commerce",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "zomato",
+      "name": "Zomato",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "food_delivery",
+      "application_examples": "Food discovery and delivery",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "flipkart",
+      "name": "Flipkart",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "commerce",
+      "application_examples": "Ecommerce marketplace",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "meesho",
+      "name": "Meesho",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "commerce",
+      "application_examples": "Ecommerce and social commerce",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "jio",
+      "name": "Jio",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "telecom_entertainment",
+      "application_examples": "Jio apps and digital services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "tataneu",
+      "name": "Tata Neu",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "commerce_lifestyle",
+      "application_examples": "Tata consumer services super-app",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "ondc",
+      "name": "ONDC",
+      "category": "indian_digital_network",
+      "origin": "india",
+      "ecosystem_kind": "open_commerce",
+      "application_examples": "Open digital commerce network and buyer/seller apps",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "bharatpe",
+      "name": "BharatPe",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "merchant_finance",
+      "application_examples": "Merchant payments and financial services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "razorpay",
+      "name": "Razorpay",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "payments_business",
+      "application_examples": "Business payments and commerce tools",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "khatabook",
+      "name": "Khatabook",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "business_finance",
+      "application_examples": "Digital ledger and MSME tools",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "cred",
+      "name": "CRED",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "finance_lifestyle",
+      "application_examples": "Credit-card and financial services app",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "inshorts",
+      "name": "Inshorts",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "news_media",
+      "application_examples": "News discovery",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "sharechat",
+      "name": "ShareChat",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "social_media",
+      "application_examples": "Indic-language social platform",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "moj",
+      "name": "Moj",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "social_media",
+      "application_examples": "Short-video platform",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "josh",
+      "name": "Josh",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "social_media",
+      "application_examples": "Short-video platform",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "truecaller",
+      "name": "Truecaller",
+      "category": "global_app_provider",
+      "origin": "sweden",
+      "ecosystem_kind": "communication_identity",
+      "application_examples": "Caller identification and communication",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "krutrim",
+      "name": "Krutrim",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "ai_apps",
+      "application_examples": "Indian AI products and applications",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "sarvam",
+      "name": "Sarvam AI",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "ai_apps",
+      "application_examples": "Indic AI applications and services",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "id": "bharatgpt",
+      "name": "BharatGPT",
+      "category": "indian_app_provider",
+      "origin": "india",
+      "ecosystem_kind": "ai_apps",
+      "application_examples": "Indian AI application ecosystem",
+      "package_status": "CATALOG_ONLY",
+      "live_connection_verified": false
+    }
+  ]
+}

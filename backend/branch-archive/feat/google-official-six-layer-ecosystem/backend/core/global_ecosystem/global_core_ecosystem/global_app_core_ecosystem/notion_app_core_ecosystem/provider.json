@@ -1,0 +1,23 @@
+{
+  "provider_id": "notion",
+  "provider_name": "Notion",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "productivity",
+  "application_examples": "Docs, wiki, projects, knowledge",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "01.3.0.0",
+  "title": "Services for processing primary goods for food and non-alcoholic beverages (S)",
+  "level": "subclass",
+  "parent_code": "01.3.0",
+  "children": [],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

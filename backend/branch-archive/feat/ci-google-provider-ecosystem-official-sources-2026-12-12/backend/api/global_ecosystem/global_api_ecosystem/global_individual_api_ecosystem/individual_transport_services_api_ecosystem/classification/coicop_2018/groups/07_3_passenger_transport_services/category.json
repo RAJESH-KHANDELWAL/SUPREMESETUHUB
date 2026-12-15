@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "07.3",
+  "title": "PASSENGER TRANSPORT SERVICES",
+  "level": "group",
+  "parent_code": "07",
+  "children": [
+    {
+      "code": "07.3.1",
+      "title": "Passenger transport by railway (S)",
+      "level": "class"
+    },
+    {
+      "code": "07.3.2",
+      "title": "Passenger transport by road (S)",
+      "level": "class"
+    },
+    {
+      "code": "07.3.3",
+      "title": "Passenger transport by air (S)",
+      "level": "class"
+    },
+    {
+      "code": "07.3.4",
+      "title": "Passenger transport by sea and inland waterway (S)",
+      "level": "class"
+    },
+    {
+      "code": "07.3.5",
+      "title": "Combined passenger transport (S)",
+      "level": "class"
+    },
+    {
+      "code": "07.3.6",
+      "title": "Other purchased transport services (S)",
+      "level": "class"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

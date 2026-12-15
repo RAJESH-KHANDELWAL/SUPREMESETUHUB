@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Pay",
+    "slug": "pay",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Pay API Android and Web developer references",
+      "url": "https://developers.google.com/pay/api",
+      "source_owner": "Google",
+      "evidence": "Documents client SDK integration for Android and Web, readiness checks, payment-sheet presentation and payment authorization callbacks. Payment processing remains with the merchant's payment processor; Google Pay API is not a general-purpose server-side payment processor."
+    },
+    {
+      "name": "Set up Google Pay API for Android",
+      "url": "https://developers.google.com/pay/api/android/guides/setup",
+      "source_owner": "Google",
+      "evidence": "Documents Android app distribution and SDK prerequisites, Google Wallet readiness, policy requirements, Gradle dependency and manifest configuration, and publication steps for the Google Pay Android client integration."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Access eligibility, API key/OAuth, billing, alpha invitation or migration requirements remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

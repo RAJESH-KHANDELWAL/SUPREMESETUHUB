@@ -1,0 +1,34 @@
+{
+  "contract_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-CORE-INTEGRATION",
+  "version": "1.0.0",
+  "owner": "GLOBAL_ENTITY_RELATIONSHIPS_CORE_ECOSYSTEM",
+  "authority": "CORE_OWNS_PREDICATE_AND_POLICY_SEMANTICS",
+  "api_role": "READ_ONLY_QUERY_AND_TRANSPORT",
+  "policy": {
+    "required_fields": [
+      "relationship_id",
+      "source_entity_id",
+      "target_entity_id",
+      "relationship_type"
+    ],
+    "reject_self_edges": true,
+    "allowed_verification_states": [
+      "UNVERIFIED",
+      "PENDING_REVIEW",
+      "VERIFIED",
+      "REJECTED",
+      "EXPIRED"
+    ],
+    "verified_requires_evidence": true,
+    "evidence_url_schemes": [
+      "http",
+      "https"
+    ],
+    "metadata_must_be_object": true
+  },
+  "provenance": {
+    "source_urls_required_for_verified": true,
+    "claims_are_not_independently_verified": true
+  },
+  "runtime_status": "CONTRACT_ONLY_LIVE_WIRING_NOT_ASSERTED"
+}

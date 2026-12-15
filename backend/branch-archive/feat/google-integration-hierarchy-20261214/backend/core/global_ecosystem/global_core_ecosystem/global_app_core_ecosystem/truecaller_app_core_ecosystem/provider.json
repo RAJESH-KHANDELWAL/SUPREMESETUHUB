@@ -1,0 +1,23 @@
+{
+  "provider_id": "truecaller",
+  "provider_name": "Truecaller",
+  "category": "global_app_provider",
+  "origin": "sweden",
+  "ecosystem_kind": "communication_identity",
+  "application_examples": "Caller identification and communication",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

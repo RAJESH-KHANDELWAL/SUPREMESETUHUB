@@ -1,0 +1,16 @@
+{
+  "module_id": "authentication",
+  "domain_id": "ENTERPRISE_AND_BUSINESS_AI",
+  "domain_name": "Enterprise and Business AI",
+  "layer": "API",
+  "module_name": "Authentication",
+  "purpose": "Authentication schemes and opaque secret references; no secret material.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "auth_schemes": [],
+  "configured": false,
+  "secret_material_stored": false,
+  "opaque_secret_reference_only": true
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Forms",
+    "slug": "forms",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Forms official REST API reference",
+      "url": "https://developers.google.com/workspace/forms/api/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Official Google Forms API v1 REST reference documents forms, responses and watches resources, including create, get, batchUpdate, response listing and watch lifecycle operations."
+    },
+    {
+      "name": "Google Forms setPublishSettings method",
+      "url": "https://developers.google.com/workspace/forms/api/reference/rest/v1/forms/setPublishSettings",
+      "source_owner": "Google",
+      "evidence": "Documents the forms.setPublishSettings REST method for publishing and unpublishing supported forms and setting response acceptance state."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components."
+}

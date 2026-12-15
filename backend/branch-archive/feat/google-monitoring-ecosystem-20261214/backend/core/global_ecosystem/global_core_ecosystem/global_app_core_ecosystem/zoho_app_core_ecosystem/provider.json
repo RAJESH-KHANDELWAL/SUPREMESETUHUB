@@ -1,0 +1,23 @@
+{
+  "provider_id": "zoho",
+  "provider_name": "Zoho",
+  "category": "indian_global_vendor",
+  "origin": "india",
+  "ecosystem_kind": "business_saas",
+  "application_examples": "CRM, Books, Mail, Workplace, Creator",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

@@ -1,0 +1,1 @@
+"""Weaviate DigitalOcean CORE package."""

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "05.6.1",
+  "title": "Non-durable household goods (ND)",
+  "level": "class",
+  "parent_code": "05.6",
+  "children": [
+    {
+      "code": "05.6.1.1",
+      "title": "Household cleaning and maintenance products (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "05.6.1.9",
+      "title": "Other non-durable household goods (ND)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

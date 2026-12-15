@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "provider": "Google Cloud",
+  "category_id": "distributed_hybrid_multicloud",
+  "category_name": "Distributed, hybrid, and multicloud",
+  "source_url": "https://docs.cloud.google.com/docs/product-list",
+  "source_owner": "Google Cloud",
+  "source_page_last_updated": "2026-11-02",
+  "retrieval_date": "2026-12-04",
+  "product_count": 6,
+  "products": [
+    {
+      "id": "cloud_location_finder",
+      "name": "Cloud Location Finder",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "config_controller",
+      "name": "Config Controller",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "config_sync",
+      "name": "Config Sync",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "gke_multi_cloud",
+      "name": "GKE Multi-Cloud",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "policy_controller",
+      "name": "Policy Controller",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "service_directory",
+      "name": "Service Directory",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    }
+  ]
+}

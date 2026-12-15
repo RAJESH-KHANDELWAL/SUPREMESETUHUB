@@ -1,0 +1,712 @@
+{
+  "ecosystem_id": "GLOBAL-DATABASE-CORE-ECOSYSTEM",
+  "api_catalog_ref": "backend/api/global_ecosystem/global_api_ecosystem/global_database_api_ecosystem/official_api_registry.json",
+  "provider_count": 76,
+  "category_count": 16,
+  "providers": [
+    {
+      "provider_id": "aws",
+      "provider_name": "Amazon Web Services",
+      "provider_type": "cloud_database_provider",
+      "package": "aws_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "google_cloud",
+      "provider_name": "Google Cloud",
+      "provider_type": "cloud_database_provider",
+      "package": "google_cloud_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "microsoft_azure",
+      "provider_name": "Microsoft Azure",
+      "provider_type": "cloud_database_provider",
+      "package": "microsoft_azure_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "oracle",
+      "provider_name": "Oracle",
+      "provider_type": "database_vendor",
+      "package": "oracle_database_core_ecosystem",
+      "technology_family": "relational_and_multimodel",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "ibm",
+      "provider_name": "IBM",
+      "provider_type": "cloud_database_provider",
+      "package": "ibm_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "alibaba_cloud",
+      "provider_name": "Alibaba Cloud",
+      "provider_type": "cloud_database_provider",
+      "package": "alibaba_cloud_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "tencent_cloud",
+      "provider_name": "Tencent Cloud",
+      "provider_type": "cloud_database_provider",
+      "package": "tencent_cloud_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "huawei_cloud",
+      "provider_name": "Huawei Cloud",
+      "provider_type": "cloud_database_provider",
+      "package": "huawei_cloud_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "digitalocean",
+      "provider_name": "DigitalOcean",
+      "provider_type": "managed_database_provider",
+      "package": "digitalocean_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "ovhcloud",
+      "provider_name": "OVHcloud",
+      "provider_type": "managed_database_provider",
+      "package": "ovhcloud_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "vultr",
+      "provider_name": "Vultr",
+      "provider_type": "managed_database_provider",
+      "package": "vultr_database_core_ecosystem",
+      "technology_family": "relational_and_key_value",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "hetzner",
+      "provider_name": "Hetzner",
+      "provider_type": "cloud_infrastructure_provider",
+      "package": "hetzner_database_core_ecosystem",
+      "technology_family": "database_hosting",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "aiven",
+      "provider_name": "Aiven",
+      "provider_type": "managed_database_provider",
+      "package": "aiven_database_core_ecosystem",
+      "technology_family": "multi_model",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "mongodb",
+      "provider_name": "MongoDB",
+      "provider_type": "database_vendor",
+      "package": "mongodb_database_core_ecosystem",
+      "technology_family": "document_and_vector",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "postgresql",
+      "provider_name": "PostgreSQL Global Development Group",
+      "provider_type": "database_project",
+      "package": "postgresql_database_core_ecosystem",
+      "technology_family": "relational_sql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "mysql",
+      "provider_name": "Oracle MySQL",
+      "provider_type": "database_project",
+      "package": "mysql_database_core_ecosystem",
+      "technology_family": "relational_sql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "mariadb",
+      "provider_name": "MariaDB Foundation and Corporation",
+      "provider_type": "database_project",
+      "package": "mariadb_database_core_ecosystem",
+      "technology_family": "relational_sql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "sqlite",
+      "provider_name": "SQLite Consortium",
+      "provider_type": "database_project",
+      "package": "sqlite_database_core_ecosystem",
+      "technology_family": "embedded_relational",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "redis",
+      "provider_name": "Redis",
+      "provider_type": "database_project",
+      "package": "redis_database_core_ecosystem",
+      "technology_family": "key_value_cache",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "valkey",
+      "provider_name": "Valkey Project",
+      "provider_type": "database_project",
+      "package": "valkey_database_core_ecosystem",
+      "technology_family": "key_value_cache",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "apache_cassandra",
+      "provider_name": "Apache Software Foundation",
+      "provider_type": "database_project",
+      "package": "apache_cassandra_database_core_ecosystem",
+      "technology_family": "wide_column",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "scylladb",
+      "provider_name": "ScyllaDB",
+      "provider_type": "database_vendor",
+      "package": "scylladb_database_core_ecosystem",
+      "technology_family": "wide_column",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "couchbase",
+      "provider_name": "Couchbase",
+      "provider_type": "database_vendor",
+      "package": "couchbase_database_core_ecosystem",
+      "technology_family": "document_key_value",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "couchdb",
+      "provider_name": "Apache CouchDB",
+      "provider_type": "database_project",
+      "package": "couchdb_database_core_ecosystem",
+      "technology_family": "document",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "arangodb",
+      "provider_name": "ArangoDB",
+      "provider_type": "database_vendor",
+      "package": "arangodb_database_core_ecosystem",
+      "technology_family": "multi_model_graph_document",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "neo4j",
+      "provider_name": "Neo4j",
+      "provider_type": "database_vendor",
+      "package": "neo4j_database_core_ecosystem",
+      "technology_family": "graph",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "cockroachdb",
+      "provider_name": "Cockroach Labs",
+      "provider_type": "database_vendor",
+      "package": "cockroachdb_database_core_ecosystem",
+      "technology_family": "distributed_sql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "yugabytedb",
+      "provider_name": "Yugabyte",
+      "provider_type": "database_vendor",
+      "package": "yugabytedb_database_core_ecosystem",
+      "technology_family": "distributed_sql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "tidb",
+      "provider_name": "PingCAP",
+      "provider_type": "database_vendor",
+      "package": "tidb_database_core_ecosystem",
+      "technology_family": "distributed_sql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "oceanbase",
+      "provider_name": "OceanBase",
+      "provider_type": "database_vendor",
+      "package": "oceanbase_database_core_ecosystem",
+      "technology_family": "distributed_sql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "singlestore",
+      "provider_name": "SingleStore",
+      "provider_type": "database_vendor",
+      "package": "singlestore_database_core_ecosystem",
+      "technology_family": "distributed_sql_analytics",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "clickhouse",
+      "provider_name": "ClickHouse",
+      "provider_type": "database_vendor",
+      "package": "clickhouse_database_core_ecosystem",
+      "technology_family": "columnar_analytics",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "provider_type": "cloud_data_platform",
+      "package": "snowflake_database_core_ecosystem",
+      "technology_family": "warehouse_lakehouse",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "databricks",
+      "provider_name": "Databricks",
+      "provider_type": "lakehouse_platform",
+      "package": "databricks_database_core_ecosystem",
+      "technology_family": "lakehouse_analytics",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "duckdb",
+      "provider_name": "DuckDB Foundation",
+      "provider_type": "database_project",
+      "package": "duckdb_database_core_ecosystem",
+      "technology_family": "embedded_analytics",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "motherduck",
+      "provider_name": "MotherDuck",
+      "provider_type": "managed_database_platform",
+      "package": "motherduck_database_core_ecosystem",
+      "technology_family": "serverless_analytics",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "elasticsearch",
+      "provider_name": "Elastic",
+      "provider_type": "database_vendor",
+      "package": "elasticsearch_database_core_ecosystem",
+      "technology_family": "search_analytics",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "opensearch",
+      "provider_name": "OpenSearch Project",
+      "provider_type": "database_project",
+      "package": "opensearch_database_core_ecosystem",
+      "technology_family": "search_analytics",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "meilisearch",
+      "provider_name": "Meilisearch",
+      "provider_type": "database_vendor",
+      "package": "meilisearch_database_core_ecosystem",
+      "technology_family": "search",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "typesense",
+      "provider_name": "Typesense",
+      "provider_type": "database_vendor",
+      "package": "typesense_database_core_ecosystem",
+      "technology_family": "search",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "influxdb",
+      "provider_name": "InfluxData",
+      "provider_type": "database_vendor",
+      "package": "influxdb_database_core_ecosystem",
+      "technology_family": "time_series",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "timescaledb",
+      "provider_name": "Timescale",
+      "provider_type": "database_vendor",
+      "package": "timescaledb_database_core_ecosystem",
+      "technology_family": "time_series_relational",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "questdb",
+      "provider_name": "QuestDB",
+      "provider_type": "database_vendor",
+      "package": "questdb_database_core_ecosystem",
+      "technology_family": "time_series",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "milvus",
+      "provider_name": "LF AI & Data Foundation",
+      "provider_type": "database_project",
+      "package": "milvus_database_core_ecosystem",
+      "technology_family": "vector",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "zilliz",
+      "provider_name": "Zilliz",
+      "provider_type": "managed_vector_database_provider",
+      "package": "zilliz_database_core_ecosystem",
+      "technology_family": "vector",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "pinecone",
+      "provider_name": "Pinecone Systems",
+      "provider_type": "managed_vector_database_provider",
+      "package": "pinecone_database_core_ecosystem",
+      "technology_family": "vector",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "weaviate",
+      "provider_name": "Weaviate",
+      "provider_type": "database_vendor",
+      "package": "weaviate_database_core_ecosystem",
+      "technology_family": "vector",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "qdrant",
+      "provider_name": "Qdrant",
+      "provider_type": "database_vendor",
+      "package": "qdrant_database_core_ecosystem",
+      "technology_family": "vector",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "chroma",
+      "provider_name": "Chroma",
+      "provider_type": "database_project",
+      "package": "chroma_database_core_ecosystem",
+      "technology_family": "vector",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "supabase",
+      "provider_name": "Supabase",
+      "provider_type": "backend_as_a_service",
+      "package": "supabase_database_core_ecosystem",
+      "technology_family": "postgresql_platform",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "neon",
+      "provider_name": "Neon",
+      "provider_type": "managed_database_platform",
+      "package": "neon_database_core_ecosystem",
+      "technology_family": "serverless_postgresql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "planetscale",
+      "provider_name": "PlanetScale",
+      "provider_type": "managed_database_platform",
+      "package": "planetscale_database_core_ecosystem",
+      "technology_family": "serverless_mysql_postgresql",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "convex",
+      "provider_name": "Convex",
+      "provider_type": "backend_as_a_service",
+      "package": "convex_database_core_ecosystem",
+      "technology_family": "document_reactive_database",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "appwrite",
+      "provider_name": "Appwrite",
+      "provider_type": "backend_as_a_service",
+      "package": "appwrite_database_core_ecosystem",
+      "technology_family": "document_database",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "xata",
+      "provider_name": "Xata",
+      "provider_type": "managed_database_platform",
+      "package": "xata_database_core_ecosystem",
+      "technology_family": "postgresql_search",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "firebolt",
+      "provider_name": "Firebolt",
+      "provider_type": "cloud_data_warehouse",
+      "package": "firebolt_database_core_ecosystem",
+      "technology_family": "analytics_warehouse",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "starrocks",
+      "provider_name": "StarRocks",
+      "provider_type": "database_project",
+      "package": "starrocks_database_core_ecosystem",
+      "technology_family": "analytics_warehouse",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "apache_doris",
+      "provider_name": "Apache Software Foundation",
+      "provider_type": "database_project",
+      "package": "apache_doris_database_core_ecosystem",
+      "technology_family": "analytics_warehouse",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "aerospike",
+      "provider_name": "Aerospike",
+      "provider_type": "database_vendor",
+      "package": "aerospike_database_core_ecosystem",
+      "technology_family": "key_value_wide_column",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "dragonfly",
+      "provider_name": "DragonflyDB",
+      "provider_type": "database_vendor",
+      "package": "dragonfly_database_core_ecosystem",
+      "technology_family": "key_value_cache",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "keydb",
+      "provider_name": "KeyDB",
+      "provider_type": "database_project",
+      "package": "keydb_database_core_ecosystem",
+      "technology_family": "key_value_cache",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "crunchy_data",
+      "provider_name": "Crunchy Data",
+      "provider_type": "database_vendor",
+      "package": "crunchy_data_database_core_ecosystem",
+      "technology_family": "postgresql_platform",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "faunadb",
+      "provider_name": "Fauna",
+      "provider_type": "database_vendor",
+      "package": "faunadb_database_core_ecosystem",
+      "technology_family": "document_distributed",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "firebase",
+      "provider_name": "Google Firebase",
+      "provider_type": "backend_as_a_service",
+      "package": "firebase_database_core_ecosystem",
+      "technology_family": "document_realtime",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "provider_type": "cloud_database_provider",
+      "package": "cloudflare_database_core_ecosystem",
+      "technology_family": "sqlite_edge",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "percona",
+      "provider_name": "Percona",
+      "provider_type": "database_vendor",
+      "package": "percona_database_core_ecosystem",
+      "technology_family": "database_distribution",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "datastax",
+      "provider_name": "DataStax",
+      "provider_type": "database_vendor",
+      "package": "datastax_database_core_ecosystem",
+      "technology_family": "wide_column_vector",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "apache_hbase",
+      "provider_name": "Apache Software Foundation",
+      "provider_type": "database_project",
+      "package": "apache_hbase_database_core_ecosystem",
+      "technology_family": "wide_column",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "apache_ignite",
+      "provider_name": "Apache Software Foundation",
+      "provider_type": "database_project",
+      "package": "apache_ignite_database_core_ecosystem",
+      "technology_family": "distributed_sql_key_value",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "apache_iceberg",
+      "provider_name": "Apache Software Foundation",
+      "provider_type": "table_format_project",
+      "package": "apache_iceberg_database_core_ecosystem",
+      "technology_family": "lakehouse_table_format",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "delta_lake",
+      "provider_name": "Linux Foundation Delta Lake",
+      "provider_type": "table_format_project",
+      "package": "delta_lake_database_core_ecosystem",
+      "technology_family": "lakehouse_table_format",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "apache_pinot",
+      "provider_name": "Apache Software Foundation",
+      "provider_type": "database_project",
+      "package": "apache_pinot_database_core_ecosystem",
+      "technology_family": "real_time_analytics",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "apache_trino",
+      "provider_name": "Trino Software Foundation",
+      "provider_type": "database_project",
+      "package": "apache_trino_database_core_ecosystem",
+      "technology_family": "distributed_sql_query",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "janusgraph",
+      "provider_name": "JanusGraph",
+      "provider_type": "database_project",
+      "package": "janusgraph_database_core_ecosystem",
+      "technology_family": "graph",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "memgraph",
+      "provider_name": "Memgraph",
+      "provider_type": "database_vendor",
+      "package": "memgraph_database_core_ecosystem",
+      "technology_family": "graph",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    },
+    {
+      "provider_id": "dgraph",
+      "provider_name": "Dgraph Labs",
+      "provider_type": "database_vendor",
+      "package": "dgraph_database_core_ecosystem",
+      "technology_family": "graph",
+      "implementation_status": "METADATA_ONLY",
+      "live_connection_verified": false
+    }
+  ],
+  "domain_categories": [
+    "relational",
+    "distributed_sql",
+    "document",
+    "key_value_cache",
+    "wide_column",
+    "graph",
+    "time_series",
+    "vector",
+    "search_analytics",
+    "warehouse_lakehouse",
+    "embedded_edge",
+    "cloud_database_platform",
+    "backend_as_a_service",
+    "lakehouse_table_format",
+    "distributed_query_engine",
+    "data_api_platform"
+  ],
+  "legacy_directories_are_active_providers": false,
+  "notes": "Canonical curated provider and database technology inventory. Legacy directories are preserved separately and are not automatically active providers."
+}

@@ -1,0 +1,23 @@
+{
+  "provider_id": "huawei_appgallery",
+  "provider_name": "Huawei AppGallery",
+  "category": "app_store",
+  "origin": "china",
+  "ecosystem_kind": "app_distribution",
+  "application_examples": "Android app distribution",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

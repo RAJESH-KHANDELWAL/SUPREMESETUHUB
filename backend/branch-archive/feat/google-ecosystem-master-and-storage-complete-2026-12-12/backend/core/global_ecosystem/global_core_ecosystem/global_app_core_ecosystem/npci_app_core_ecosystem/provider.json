@@ -1,0 +1,23 @@
+{
+  "provider_id": "npci",
+  "provider_name": "NPCI",
+  "category": "indian_infrastructure",
+  "origin": "india",
+  "ecosystem_kind": "payment_network",
+  "application_examples": "UPI and retail payment ecosystem",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

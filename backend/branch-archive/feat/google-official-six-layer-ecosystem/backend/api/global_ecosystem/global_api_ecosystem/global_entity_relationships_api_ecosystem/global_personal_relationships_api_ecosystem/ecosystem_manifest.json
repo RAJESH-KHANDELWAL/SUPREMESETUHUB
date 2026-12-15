@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "ENTITY_RELATIONSHIP_API_CATEGORY_MANIFEST",
+  "ecosystem_id": "GLOBAL-PERSONAL-RELATIONSHIPS-API-ECOSYSTEM",
+  "category_key": "personal_relationships",
+  "category_name": "Personal Relationships",
+  "parent_ecosystem_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM",
+  "core_package": "GLOBAL_PERSONAL_RELATIONSHIPS_CORE_ECOSYSTEM",
+  "package_directory": "GLOBAL_PERSONAL_RELATIONSHIPS_API_ECOSYSTEM",
+  "modules": [
+    "auth",
+    "endpoints",
+    "event",
+    "model",
+    "schema",
+    "service",
+    "test"
+  ],
+  "implemented_operations": [
+    "CATEGORY_STATUS_METADATA",
+    "READ_ONLY_DOMAIN_CATALOG"
+  ],
+  "relationship_read_write": "READ_ONLY_SHARED_REGISTRY",
+  "write_api_enabled": false,
+  "authentication_middleware_connected": false,
+  "external_provider_adapter_configured": false,
+  "live_external_integration_verified": false,
+  "default_verification_status": "UNVERIFIED",
+  "relationship_taxonomy_file": "relationship_taxonomy.json",
+  "taxonomy_scope": "LIFECYCLE_BIRTH_TO_END_OF_LIFE",
+  "taxonomy_authority": "PROJECT_CURATED_NOT_UNIVERSAL_OFFICIAL_STANDARD",
+  "master_inventory_file": "../official_global_inventory/global_relationships_master_inventory.json",
+  "master_inventory_domain_count": 49
+}

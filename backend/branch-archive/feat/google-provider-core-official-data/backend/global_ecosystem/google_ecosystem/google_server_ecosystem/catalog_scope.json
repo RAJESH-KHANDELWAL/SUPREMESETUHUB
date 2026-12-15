@@ -1,0 +1,13 @@
+{
+  "ecosystem": "Google",
+  "layer": "SERVER",
+  "slug": "google_server_ecosystem",
+  "description": "Documented hosting, service endpoints, deployment and network-facing components; no claims about private server topology.",
+  "classification": "repository_defined_architecture_layer",
+  "evidence_policy": "Google-owned public documentation only; distinguish facts from repository taxonomy",
+  "applicability_values": [
+    "applicable",
+    "not_applicable",
+    "unknown"
+  ]
+}

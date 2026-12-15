@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "scope": "Household individual-consumption divisions 01–13",
+  "division": {
+    "code": "02",
+    "title": "ALCOHOLIC BEVERAGES, TOBACCO AND NARCOTICS"
+  },
+  "counts": {
+    "groups": 4,
+    "classes": 7,
+    "subclasses": 10
+  },
+  "levels": [
+    "division",
+    "group",
+    "class",
+    "subclass"
+  ],
+  "categories": [
+    {
+      "code": "02.1",
+      "title": "ALCOHOLIC BEVERAGES",
+      "level": "group",
+      "parent_code": "02",
+      "relative_path": "groups/02_1_alcoholic_beverages"
+    },
+    {
+      "code": "02.1.1",
+      "title": "Spirits and liquors (ND)",
+      "level": "class",
+      "parent_code": "02.1",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_1_spirits_and_liquors_nd"
+    },
+    {
+      "code": "02.1.1.0",
+      "title": "Spirits and liquors (ND)",
+      "level": "subclass",
+      "parent_code": "02.1.1",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_1_spirits_and_liquors_nd/subclasses/02_1_1_0_spirits_and_liquors_nd"
+    },
+    {
+      "code": "02.1.2",
+      "title": "Wine (ND)",
+      "level": "class",
+      "parent_code": "02.1",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_2_wine_nd"
+    },
+    {
+      "code": "02.1.2.1",
+      "title": "Wine from grapes (ND)",
+      "level": "subclass",
+      "parent_code": "02.1.2",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_2_wine_nd/subclasses/02_1_2_1_wine_from_grapes_nd"
+    },
+    {
+      "code": "02.1.2.2",
+      "title": "Wine from other sources (ND)",
+      "level": "subclass",
+      "parent_code": "02.1.2",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_2_wine_nd/subclasses/02_1_2_2_wine_from_other_sources_nd"
+    },
+    {
+      "code": "02.1.3",
+      "title": "Beer (ND)",
+      "level": "class",
+      "parent_code": "02.1",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_3_beer_nd"
+    },
+    {
+      "code": "02.1.3.0",
+      "title": "Beer (ND)",
+      "level": "subclass",
+      "parent_code": "02.1.3",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_3_beer_nd/subclasses/02_1_3_0_beer_nd"
+    },
+    {
+      "code": "02.1.9",
+      "title": "Other alcoholic beverages (ND)",
+      "level": "class",
+      "parent_code": "02.1",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_9_other_alcoholic_beverages_nd"
+    },
+    {
+      "code": "02.1.9.0",
+      "title": "Other alcoholic beverages (ND)",
+      "level": "subclass",
+      "parent_code": "02.1.9",
+      "relative_path": "groups/02_1_alcoholic_beverages/classes/02_1_9_other_alcoholic_beverages_nd/subclasses/02_1_9_0_other_alcoholic_beverages_nd"
+    },
+    {
+      "code": "02.2",
+      "title": "ALCOHOL PRODUCTION SERVICES",
+      "level": "group",
+      "parent_code": "02",
+      "relative_path": "groups/02_2_alcohol_production_services"
+    },
+    {
+      "code": "02.2.0",
+      "title": "Alcohol production services (S)",
+      "level": "class",
+      "parent_code": "02.2",
+      "relative_path": "groups/02_2_alcohol_production_services/classes/02_2_0_alcohol_production_services_s"
+    },
+    {
+      "code": "02.2.0.0",
+      "title": "Alcohol production services (S)",
+      "level": "subclass",
+      "parent_code": "02.2.0",
+      "relative_path": "groups/02_2_alcohol_production_services/classes/02_2_0_alcohol_production_services_s/subclasses/02_2_0_0_alcohol_production_services_s"
+    },
+    {
+      "code": "02.3",
+      "title": "TOBACCO",
+      "level": "group",
+      "parent_code": "02",
+      "relative_path": "groups/02_3_tobacco"
+    },
+    {
+      "code": "02.3.0",
+      "title": "Tobacco (ND)",
+      "level": "class",
+      "parent_code": "02.3",
+      "relative_path": "groups/02_3_tobacco/classes/02_3_0_tobacco_nd"
+    },
+    {
+      "code": "02.3.0.1",
+      "title": "Cigarettes (ND)",
+      "level": "subclass",
+      "parent_code": "02.3.0",
+      "relative_path": "groups/02_3_tobacco/classes/02_3_0_tobacco_nd/subclasses/02_3_0_1_cigarettes_nd"
+    },
+    {
+      "code": "02.3.0.2",
+      "title": "Cigars (ND)",
+      "level": "subclass",
+      "parent_code": "02.3.0",
+      "relative_path": "groups/02_3_tobacco/classes/02_3_0_tobacco_nd/subclasses/02_3_0_2_cigars_nd"
+    },
+    {
+      "code": "02.3.0.9",
+      "title": "Other tobacco products (ND)",
+      "level": "subclass",
+      "parent_code": "02.3.0",
+      "relative_path": "groups/02_3_tobacco/classes/02_3_0_tobacco_nd/subclasses/02_3_0_9_other_tobacco_products_nd"
+    },
+    {
+      "code": "02.4",
+      "title": "NARCOTICS",
+      "level": "group",
+      "parent_code": "02",
+      "relative_path": "groups/02_4_narcotics"
+    },
+    {
+      "code": "02.4.0",
+      "title": "Narcotics (ND)",
+      "level": "class",
+      "parent_code": "02.4",
+      "relative_path": "groups/02_4_narcotics/classes/02_4_0_narcotics_nd"
+    },
+    {
+      "code": "02.4.0.0",
+      "title": "Narcotics (ND)",
+      "level": "subclass",
+      "parent_code": "02.4.0",
+      "relative_path": "groups/02_4_narcotics/classes/02_4_0_narcotics_nd/subclasses/02_4_0_0_narcotics_nd"
+    }
+  ],
+  "source": {
+    "publisher": "United Nations Statistics Division",
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+    "manual": "https://digitallibrary.un.org/record/4005292/files/COICOP_2018.pdf"
+  },
+  "status": "taxonomy_scaffold_only",
+  "layer": "CORE"
+}

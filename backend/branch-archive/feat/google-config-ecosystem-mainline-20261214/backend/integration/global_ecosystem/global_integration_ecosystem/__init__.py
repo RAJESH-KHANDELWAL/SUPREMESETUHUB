@@ -1,0 +1,1 @@
+"""Global integration ecosystem namespace."""

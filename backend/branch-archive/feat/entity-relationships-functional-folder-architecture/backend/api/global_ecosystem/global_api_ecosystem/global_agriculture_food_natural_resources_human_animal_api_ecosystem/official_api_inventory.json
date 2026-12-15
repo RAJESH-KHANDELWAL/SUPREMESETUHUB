@@ -1,0 +1,55 @@
+{
+  "ecosystem_id": "GLOBAL-AGRICULTURE-FOOD-NATURAL-RESOURCES-HUMAN-ANIMAL-API-ECOSYSTEM",
+  "provider_count": 14,
+  "providers": [
+    {
+      "slug": "usda_nass_quick_stats",
+      "name": "USDA NASS Quick Stats API",
+      "package": "usda_nass_quick_stats_api_ecosystem",
+      "official_docs": "https://www.nass.usda.gov/Quick_Stats/",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "slug": "usda_fooddata_central",
+      "name": "USDA FoodData Central API",
+      "package": "usda_fooddata_central_api_ecosystem",
+      "official_docs": "https://fdc.nal.usda.gov/api-guide/",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "slug": "noaa_ncei_climate",
+      "name": "NOAA NCEI Climate Data Online API",
+      "package": "noaa_ncei_climate_api_ecosystem",
+      "official_docs": "https://www.ncei.noaa.gov/support/access-data-service-api-user-documentation",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "slug": "eurostat_sdmx",
+      "name": "Eurostat Data and SDMX APIs",
+      "package": "eurostat_sdmx_api_ecosystem",
+      "official_docs": "https://ec.europa.eu/eurostat/en/web/user-guides/data-browser/api-data-access/api-introduction",
+      "status": "DOCUMENTED_NOT_RUNTIME_VERIFIED"
+    }
+  ],
+  "existing_provider_slugs": [
+    "faostat",
+    "wapor",
+    "nasa_power",
+    "world_bank_indicators",
+    "usgs_water_data",
+    "copernicus_sentinel_hub",
+    "who_gho",
+    "gbif",
+    "un_comtrade",
+    "oecd_sdmx"
+  ],
+  "package_contract": [
+    "__init__.py",
+    "README.md",
+    "manager.py",
+    "manager.php",
+    "service.py"
+  ],
+  "credentials_stored": false,
+  "live_requests_enabled": false
+}

@@ -1,0 +1,9 @@
+"""API category configuration for Payments Finance Relationships."""
+CATEGORY_KEY = "payments_finance_relationships"
+CATEGORY_NAME = "Payments Finance Relationships"
+ECOSYSTEM_ID = "PAYMENTS-FINANCE-RELATIONSHIPS-API-ECOSYSTEM"
+PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM"
+CORE_PACKAGE = "payments_finance_relationships_core_ecosystem"
+IMPLEMENTED_OPERATIONS = ["CATEGORY_STATUS_METADATA"]
+WRITE_OPERATIONS_ENABLED = False
+LIVE_EXTERNAL_INTEGRATION_VERIFIED = False

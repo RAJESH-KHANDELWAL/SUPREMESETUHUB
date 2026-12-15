@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": {
+    "name": "Google Gemini",
+    "slug": "gemini"
+  },
+  "ecosystem": [
+    "ENGINE"
+  ],
+  "classification_note": "ENGINE is a repository-defined technical view, not Google's published architecture taxonomy.",
+  "official_sources": [
+    {
+      "name": "Gemini API documentation (Interactions API)",
+      "url": "https://ai.google.dev/gemini-api/docs",
+      "source_owner": "Google",
+      "evidence": "Google's current default API is the Interactions API (GA, June 2026), a stateful REST interface for Gemini models and agents. GenerateContent remains supported but is treated as legacy for new projects."
+    },
+    {
+      "name": "Gemini Interactions API capabilities",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/interactions",
+      "source_owner": "Google",
+      "evidence": "Documents stateful model and agent interactions, background execution, previous interaction IDs, and observable execution steps."
+    }
+  ],
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "note": "Official documentation identifies the product/API domain; this folder does not prove Google's internal engine implementation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only and limited to the documented product surface. API keys/OAuth, billing, IAM permissions and model/service availability remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

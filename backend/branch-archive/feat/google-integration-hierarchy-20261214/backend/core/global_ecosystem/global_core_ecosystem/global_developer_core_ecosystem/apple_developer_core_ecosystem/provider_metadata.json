@@ -1,0 +1,10 @@
+{
+  "provider_id": "apple",
+  "name": "Apple Developer",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "mobile_platforms",
+  "documentation_url": "https://developer.apple.com/documentation/",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false
+}

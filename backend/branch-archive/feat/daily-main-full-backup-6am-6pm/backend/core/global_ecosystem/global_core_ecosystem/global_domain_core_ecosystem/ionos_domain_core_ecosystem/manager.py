@@ -1,0 +1,6 @@
+"""Offline CORE facade: IONOS."""
+PROVIDER_ID="ionos"
+PROVIDER_NAME="IONOS"
+CATEGORY="registrar_managed_dns"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

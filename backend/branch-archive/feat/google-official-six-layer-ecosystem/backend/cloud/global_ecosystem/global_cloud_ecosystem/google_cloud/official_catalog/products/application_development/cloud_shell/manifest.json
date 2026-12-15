@@ -1,0 +1,25 @@
+{
+  "provider": "GOOGLE_CLOUD",
+  "product_id": "google-cloud:cloud_shell",
+  "product_name": "Cloud Shell",
+  "official_category": "application_development",
+  "source_catalog_id": "google_cloud_official_documentation_product_list",
+  "official_source_url": "https://docs.cloud.google.com/docs/product-list",
+  "official_product_page_url": "https://cloud.google.com/products",
+  "source_last_updated": "2026-11-02",
+  "catalog_status": "OFFICIAL_DOCUMENTATION_ENTRY",
+  "layer_applicability": {
+    "CORE": "CATALOG_IDENTITY",
+    "API": "NOT_ASSESSED",
+    "ENGINE": "NOT_ASSESSED",
+    "STORAGE": "NOT_ASSESSED",
+    "DATABASE": "NOT_ASSESSED",
+    "CLOUD": "OFFICIAL_CLOUD_PRODUCT",
+    "SERVER": "NOT_ASSESSED"
+  },
+  "verification_notes": "Verify each layer against product-specific Google documentation before implementing adapters.",
+  "live_connection_verified": false,
+  "project_enablement_verified": false,
+  "regional_availability": "NOT_ASSESSED",
+  "lifecycle_status": "NOT_ASSESSED"
+}

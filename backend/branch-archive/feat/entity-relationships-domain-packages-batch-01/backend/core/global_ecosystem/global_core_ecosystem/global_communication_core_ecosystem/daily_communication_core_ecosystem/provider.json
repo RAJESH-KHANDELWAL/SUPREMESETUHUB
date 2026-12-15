@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "package_type": "communication_provider_core_package",
+  "provider_id": "daily",
+  "provider_name": "Daily",
+  "service_family": "realtime_comms_sdk",
+  "geographic_scope": "GLOBAL",
+  "products": "Video and audio APIs",
+  "record_type": "provider_platform_reference",
+  "catalog_status": "REFERENCE_ONLY",
+  "lifecycle_status": "NOT_ASSESSED",
+  "regional_availability_status": "NOT_ASSESSED",
+  "governance_status": "METADATA_ONLY",
+  "live_connection_verified": false,
+  "notes": "Canonical provider/platform reference. Package metadata does not assert API availability, service entitlement or live connectivity."
+}

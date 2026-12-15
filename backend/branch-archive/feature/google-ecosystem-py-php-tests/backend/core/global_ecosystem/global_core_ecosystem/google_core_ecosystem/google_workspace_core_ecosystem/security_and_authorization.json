@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": "Google Workspace",
+  "official_sources": [
+    "https://developers.google.com/workspace/guides/get-started",
+    "https://developers.google.com/workspace/guides/enable-apis",
+    "https://developers.google.com/workspace/guides/mcp-server-tools"
+  ],
+  "controls": [
+    {
+      "control": "cloud_project",
+      "requirement": "Create or select a Google Cloud project for the integration and enable each required API."
+    },
+    {
+      "control": "oauth_consent",
+      "requirement": "Configure OAuth consent and request only the scopes required by the selected product and operation."
+    },
+    {
+      "control": "user_and_admin_approval",
+      "requirement": "Respect user consent, administrator app-access controls and per-tool approval requirements."
+    },
+    {
+      "control": "least_privilege",
+      "requirement": "Do not assume domain-wide delegation or broad scopes; record scope requirements per API method."
+    },
+    {
+      "control": "credential_separation",
+      "requirement": "Keep OAuth client secrets, refresh tokens, service-account keys and customer data out of Core metadata and source control."
+    },
+    {
+      "control": "api_enablement",
+      "requirement": "API availability must be checked per project; directory membership does not mean enabled."
+    },
+    {
+      "control": "mcp_policy",
+      "requirement": "For Workspace MCP, distinguish GA servers from Developer Preview and validate scopes and administrator/user approval policies."
+    },
+    {
+      "control": "data_handling",
+      "requirement": "Do not access mailbox, files, calendar, directory, or Vault content from Core managers."
+    }
+  ],
+  "runtime_boundary": {
+    "core": "Identity, capability, policy, lifecycle and evidence metadata only",
+    "api": "OAuth scopes, API contracts, transport and endpoint adapters",
+    "engine": "Execution and orchestration",
+    "database": "Structured records and query boundaries",
+    "storage": "Files, snapshots, backups and durable objects",
+    "server": "Deployment and observability",
+    "cloud": "Google Cloud project and service catalogue"
+  },
+  "status": "policy_baseline_documented_method_level_oauth_scope_matrix_pending"
+}

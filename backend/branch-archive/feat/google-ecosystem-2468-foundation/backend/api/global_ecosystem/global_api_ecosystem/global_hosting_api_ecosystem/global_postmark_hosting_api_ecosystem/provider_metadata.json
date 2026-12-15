@@ -1,0 +1,18 @@
+{
+  "provider_id": "global_postmark",
+  "provider_name": "POSTMARK",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "integration_status": "STRUCTURE_READY",
+  "live_connection_verified": false,
+  "modules": [
+    "adapters",
+    "authentication",
+    "clients",
+    "endpoints",
+    "providers",
+    "rate_limits",
+    "schemas",
+    "webhooks"
+  ]
+}

@@ -1,0 +1,11 @@
+# StarRocks — Database API package
+
+- Provider ID: `starrocks`
+- Provider type: `database_project`
+- Technology family: `analytics_warehouse`
+- Products / technologies: StarRocks;Shared-data architecture
+- Interface classification: `MYSQL_WIRE_AND_HTTP_INTERFACES`
+- Official documentation evidence: `NOT_VERIFIED`
+- Runtime status: `NOT_CONFIGURED`
+
+This package distinguishes management REST APIs, data APIs, native wire protocols and client SDKs. An API documentation reference does not mean every product surface is a public REST API.

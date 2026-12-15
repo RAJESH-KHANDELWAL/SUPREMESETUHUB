@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "09.4.2",
+  "title": "Hire, maintenance and repair of major durables for recreation (S)",
+  "level": "class",
+  "parent_code": "09.4",
+  "children": [
+    {
+      "code": "09.4.2.1",
+      "title": "Hire, maintenance and repair of camper vans and caravans (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "09.4.2.2",
+      "title": "Hire, maintenance and repair of other major durables for recreation (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

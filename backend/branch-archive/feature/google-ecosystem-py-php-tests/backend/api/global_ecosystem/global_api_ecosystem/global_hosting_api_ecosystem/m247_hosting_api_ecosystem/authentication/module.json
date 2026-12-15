@@ -1,0 +1,11 @@
+{
+  "module": "authentication",
+  "provider_id": "m247",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Firebase Authentication / Identity Toolkit",
+    "slug": "firebase_authentication",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Identity Platform REST guide",
+      "url": "https://cloud.google.com/identity-platform/docs/use-rest-api",
+      "source_owner": "Google",
+      "evidence": "Documents user sign-in operations and token exchange endpoints over HTTPS; API key and project configuration are required."
+    },
+    {
+      "name": "Firebase Auth REST API reference",
+      "url": "https://firebase.google.com/docs/reference/rest/auth/",
+      "source_owner": "Google",
+      "evidence": "Documents Firebase Authentication REST endpoints for account creation, sign-in, token exchange, provider assertions, account updates and related authentication operations; requests require HTTPS and a project API key."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

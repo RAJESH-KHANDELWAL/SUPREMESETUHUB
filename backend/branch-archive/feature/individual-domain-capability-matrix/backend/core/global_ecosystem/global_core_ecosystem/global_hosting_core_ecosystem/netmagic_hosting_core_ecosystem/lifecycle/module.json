@@ -1,0 +1,11 @@
+{
+  "module": "lifecycle",
+  "provider_id": "netmagic",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

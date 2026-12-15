@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "module_id": "endpoints",
+  "provider_id": "render",
+  "layer": "API",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "Official endpoint references only; no guessed routes or operations.",
+  "network_calls_enabled": false,
+  "live_connection_verified": false,
+  "source_of_truth": "provider.json"
+}

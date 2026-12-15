@@ -1,0 +1,23 @@
+{
+  "provider": "Google",
+  "repository_domain": "storage",
+  "domain_label": "STORAGE",
+  "scope": "Official Google documentation for storage, object/file storage and storage APIs where directly supported.",
+  "classification_source": "repository-defined; not a Google-published category",
+  "canonical_registry": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/google_provider_storage_ecosystem/official_sources.json",
+  "official_source_ids": [
+    "google_cloud_storage_docs",
+    "google_cloud_storage_json_api",
+    "google_drive_api_docs",
+    "firebase_storage_docs"
+  ],
+  "mapping_status": "SOURCE_REGISTERED",
+  "global_google_product_total": null,
+  "policy": [
+    "Expose only official Google-owned storage documentation and API references.",
+    "Do not expose the full Google-wide source registry as STORAGE data.",
+    "Do not infer an official product from a folder name.",
+    "Do not count source records as unique Google products.",
+    "Do not claim live connection or synchronization from documentation evidence."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "provider_id": "miro",
+  "provider_name": "Miro",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "collaboration",
+  "application_examples": "Visual collaboration",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

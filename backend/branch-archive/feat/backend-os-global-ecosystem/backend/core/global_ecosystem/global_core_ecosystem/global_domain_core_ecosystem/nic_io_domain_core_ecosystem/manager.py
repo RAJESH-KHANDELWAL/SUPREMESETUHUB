@@ -1,0 +1,6 @@
+"""Offline CORE facade: NIC.IO."""
+PROVIDER_ID="nic_io"
+PROVIDER_NAME="NIC.IO"
+CATEGORY="registry_operator"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False
