@@ -125,6 +125,8 @@ Record:
 
 ## 10. Current implementation boundary
 
-The repository currently has a scheduled Git full-backup workflow that creates a Git bundle, source archive, manifest, SHA-256 checksums, and a GitHub Actions artifact with 90-day retention.
+The repository currently has a scheduled Git full-backup workflow that creates a Git bundle, source archive, manifest, SHA-256 checksums, validates the archive and bundle through an isolated clone check, and uploads a GitHub Actions artifact with 90-day retention.
 
-That workflow does not by itself prove independent off-site storage, WordPress database recovery, Hostinger uploads/media recovery, LFS/submodule payload recovery, or a successful end-to-end restore. Those are separate implementation and verification work items. Until completed, describe this as repository backup configured—not complete disaster recovery.
+The existing infrastructure-domain `BackupService` is a metadata registry, `RebackupService` creates plans only, and the recovery/rerecovery/restorage/redatabase managers are structural scaffolds. They do not yet perform provider copy, database dump, media export, or production restore operations.
+
+The workflow does not by itself prove independent off-site storage, WordPress database recovery, Hostinger uploads/media recovery, LFS/submodule payload recovery, or a successful end-to-end restore. Those are separate implementation and verification work items. Until completed, describe this as repository backup configured—not complete disaster recovery.
