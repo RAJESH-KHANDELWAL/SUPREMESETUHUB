@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "cloudflare",
+  "source": "https://developers.cloudflare.com/",
+  "inventory_type": "official_documentation_product_directory_baseline",
+  "count": 42,
+  "as_of": "2026-12-02",
+  "products": [
+    {
+      "id": "workers",
+      "domain": "Compute",
+      "description": "Serverless JavaScript/TypeScript and application runtime",
+      "docs_url": "https://developers.cloudflare.com/workers/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "containers",
+      "domain": "Compute",
+      "description": "Container workloads",
+      "docs_url": "https://developers.cloudflare.com/containers/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "durable_objects",
+      "domain": "Compute and state",
+      "description": "Stateful coordination primitives",
+      "docs_url": "https://developers.cloudflare.com/durable-objects/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "queues",
+      "domain": "Messaging",
+      "description": "Asynchronous message queues",
+      "docs_url": "https://developers.cloudflare.com/queues/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "workflows",
+      "domain": "Orchestration",
+      "description": "Durable multi-step workflows",
+      "docs_url": "https://developers.cloudflare.com/workflows/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "pages",
+      "domain": "Application hosting",
+      "description": "Frontend application builds and deployments",
+      "docs_url": "https://developers.cloudflare.com/pages/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "workers_ai",
+      "domain": "AI",
+      "description": "Hosted inference on Workers",
+      "docs_url": "https://developers.cloudflare.com/workers-ai/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "ai_gateway",
+      "domain": "AI",
+      "description": "AI request routing, observability and controls",
+      "docs_url": "https://developers.cloudflare.com/ai-gateway/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "agents",
+      "domain": "AI",
+      "description": "Agent building primitives",
+      "docs_url": "https://developers.cloudflare.com/agents/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "vectorize",
+      "domain": "AI data",
+      "description": "Vector database",
+      "docs_url": "https://developers.cloudflare.com/vectorize/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "ai_search",
+      "domain": "AI data",
+      "description": "Search over connected data",
+      "docs_url": "https://developers.cloudflare.com/ai-search/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "r2",
+      "domain": "Object storage",
+      "description": "S3-compatible object storage",
+      "docs_url": "https://developers.cloudflare.com/r2/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "d1",
+      "domain": "Database",
+      "description": "Serverless SQL database",
+      "docs_url": "https://developers.cloudflare.com/d1/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "kv",
+      "domain": "Database and storage",
+      "description": "Global key-value storage",
+      "docs_url": "https://developers.cloudflare.com/kv/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "hyperdrive",
+      "domain": "Database connectivity",
+      "description": "Connection pooling and acceleration for existing databases",
+      "docs_url": "https://developers.cloudflare.com/hyperdrive/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "images",
+      "domain": "Media",
+      "description": "Image storage, transformation and delivery",
+      "docs_url": "https://developers.cloudflare.com/images/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "stream",
+      "domain": "Media",
+      "description": "Video storage, encoding and delivery",
+      "docs_url": "https://developers.cloudflare.com/stream/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "realtime",
+      "domain": "Media and communications",
+      "description": "Realtime media capabilities",
+      "docs_url": "https://developers.cloudflare.com/realtime/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "dns",
+      "domain": "Domains and DNS",
+      "description": "Authoritative DNS and DNS management",
+      "docs_url": "https://developers.cloudflare.com/dns/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "registrar",
+      "domain": "Domains",
+      "description": "Domain registration and management",
+      "docs_url": "https://developers.cloudflare.com/registrar/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "email_routing",
+      "domain": "Email",
+      "description": "Email routing",
+      "docs_url": "https://developers.cloudflare.com/email-routing/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "waf",
+      "domain": "Application security",
+      "description": "Web application firewall",
+      "docs_url": "https://developers.cloudflare.com/waf/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "ddos_protection",
+      "domain": "Application security",
+      "description": "DDoS mitigation",
+      "docs_url": "https://developers.cloudflare.com/ddos-protection/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "ssl_tls",
+      "domain": "Application security",
+      "description": "TLS and certificate management",
+      "docs_url": "https://developers.cloudflare.com/ssl/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "api_shield",
+      "domain": "API security",
+      "description": "API discovery and protection",
+      "docs_url": "https://developers.cloudflare.com/api-shield/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "turnstile",
+      "domain": "Bot management",
+      "description": "CAPTCHA alternative and challenge verification",
+      "docs_url": "https://developers.cloudflare.com/turnstile/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "cloudflare_access",
+      "domain": "Zero Trust",
+      "description": "Identity-aware access to applications",
+      "docs_url": "https://developers.cloudflare.com/cloudflare-one/applications/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "gateway",
+      "domain": "Zero Trust",
+      "description": "Secure web gateway and traffic policies",
+      "docs_url": "https://developers.cloudflare.com/cloudflare-one/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "warp",
+      "domain": "Zero Trust client",
+      "description": "Cloudflare One Client and device connectivity",
+      "docs_url": "https://developers.cloudflare.com/cloudflare-one/connections/connect-devices/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "tunnel",
+      "domain": "Networking",
+      "description": "Outbound-only private connectivity",
+      "docs_url": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "magic_transit",
+      "domain": "Networking",
+      "description": "Network-layer DDoS protection and connectivity",
+      "docs_url": "https://developers.cloudflare.com/magic-transit/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "magic_wan",
+      "domain": "Networking",
+      "description": "WAN connectivity and policy",
+      "docs_url": "https://developers.cloudflare.com/magic-wan/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "spectrum",
+      "domain": "Networking",
+      "description": "TCP/UDP application proxy",
+      "docs_url": "https://developers.cloudflare.com/spectrum/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "load_balancing",
+      "domain": "Traffic management",
+      "description": "Global load balancing and health checks",
+      "docs_url": "https://developers.cloudflare.com/load-balancing/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "cache",
+      "domain": "Performance",
+      "description": "CDN caching and cache rules",
+      "docs_url": "https://developers.cloudflare.com/cache/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "argo_smart_routing",
+      "domain": "Performance",
+      "description": "Intelligent network routing",
+      "docs_url": "https://developers.cloudflare.com/argo-smart-routing/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "zaraz",
+      "domain": "Performance and privacy",
+      "description": "Third-party tool loading and management",
+      "docs_url": "https://developers.cloudflare.com/zaraz/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "analytics",
+      "domain": "Observability",
+      "description": "Account and zone analytics",
+      "docs_url": "https://developers.cloudflare.com/analytics/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "logs",
+      "domain": "Observability",
+      "description": "Logpush and log delivery",
+      "docs_url": "https://developers.cloudflare.com/logs/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "web_analytics",
+      "domain": "Observability",
+      "description": "Privacy-oriented web analytics",
+      "docs_url": "https://developers.cloudflare.com/web-analytics/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "waiting_room",
+      "domain": "Traffic management",
+      "description": "Virtual waiting room",
+      "docs_url": "https://developers.cloudflare.com/waiting-room/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    },
+    {
+      "id": "browser_run",
+      "domain": "Browser automation",
+      "description": "Managed browser automation",
+      "docs_url": "https://developers.cloudflare.com/browser-run/",
+      "documentation_status": "OFFICIAL_PRODUCT_DOC_REFERENCE",
+      "api_support_status": "VERIFY_PER_PRODUCT_API_REFERENCE",
+      "availability": "PLAN_AND_ACCOUNT_DEPENDENT"
+    }
+  ],
+  "limitations": [
+    "Product documentation presence does not prove that every product exposes a public REST API.",
+    "Availability, entitlement, region and account plan can vary.",
+    "This inventory is a curated directory baseline, not a claim that every Cloudflare offering is listed."
+  ]
+}
