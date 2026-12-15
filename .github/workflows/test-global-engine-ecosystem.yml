@@ -56,10 +56,15 @@ jobs:
         run: php backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
       - name: Run Google Engine PHP regression contract
         run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_engine_ecosystem.php
-      - name: Verify mirrored Google Engine CI runners
+      - name: Verify Google Engine root compatibility wrappers
+        shell: bash
         run: |
-          cmp continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py
-          cmp continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+          set -euo pipefail
+          python_wrapper="continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py"
+          php_wrapper="continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php"
+          grep -q 'backend.*ci_google_engine_ecosystem' "$python_wrapper"
+          grep -q 'runpy.run_path(str(runner)' "$python_wrapper"
+          grep -q '/backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/' "$php_wrapper"
 
   google-storage:
     name: Google STORAGE Python/PHP, catalog, registry and mirrored CI
@@ -88,8 +93,12 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-      - name: Verify mirrored Google STORAGE CI files
+      - name: Verify Google STORAGE root compatibility wrappers
+        shell: bash
         run: |
-          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py
-          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-          cmp continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/README.md
+          set -euo pipefail
+          root="continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem"
+          backend="backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem"
+          cmp "${root}/README.md" "${backend}/README.md"
+          grep -q 'backend.*ci_google_storage_ecosystem' "${root}/ci_google_storage_ecosystem.py"
+          grep -q '/backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/' "${root}/ci_google_storage_ecosystem.php"

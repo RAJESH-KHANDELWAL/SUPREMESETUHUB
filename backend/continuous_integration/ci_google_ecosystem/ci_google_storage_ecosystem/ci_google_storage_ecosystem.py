@@ -31,10 +31,16 @@ def find_repository_root(start: Path) -> Path:
     raise FileNotFoundError("Repository root not found: Google Storage manager.py is missing")
 
 def verify_ci_mirrors(root: Path) -> None:
-    for name in ("ci_google_storage_ecosystem.py", "ci_google_storage_ecosystem.php", "README.md"):
-        primary, mirror = root / CI_ROOT / name, root / BACKEND_CI_ROOT / name
-        if not primary.is_file() or not mirror.is_file() or primary.read_bytes() != mirror.read_bytes():
-            raise RuntimeError(f"Google Storage CI mirror is missing or differs: {primary} / {mirror}")
+    root_readme = root / CI_ROOT / "README.md"
+    backend_readme = root / BACKEND_CI_ROOT / "README.md"
+    root_python = root / CI_ROOT / "ci_google_storage_ecosystem.py"
+    root_php = root / CI_ROOT / "ci_google_storage_ecosystem.php"
+    if not root_readme.is_file() or not backend_readme.is_file() or root_readme.read_bytes() != backend_readme.read_bytes():
+        raise RuntimeError(f"Google Storage CI README mirror is missing or differs: {root_readme} / {backend_readme}")
+    if not root_python.is_file() or "backend" not in root_python.read_text(encoding="utf-8") or "runpy.run_path(str(runner)" not in root_python.read_text(encoding="utf-8"):
+        raise RuntimeError(f"Google Storage Python compatibility wrapper does not delegate to backend runner: {root_python}")
+    if not root_php.is_file() or "/backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/" not in root_php.read_text(encoding="utf-8"):
+        raise RuntimeError(f"Google Storage PHP compatibility wrapper does not delegate to backend runner: {root_php}")
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
@@ -56,7 +62,7 @@ def main() -> int:
         if result.returncode:
             return result.returncode
     command = [sys.executable, "-m", "pytest", "-q", "--import-mode=importlib", *(str(path) for path in TEST_PATHS)]
-    print("GOOGLE STORAGE CI: one canonical Python execution; backend mirror is parity-checked, not run twice")
+    print("GOOGLE STORAGE CI: one canonical Python execution; backend runner is canonical; root entry point delegates to it")
     result = subprocess.run(command, cwd=root, check=False)
     print("GOOGLE STORAGE CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
     return result.returncode

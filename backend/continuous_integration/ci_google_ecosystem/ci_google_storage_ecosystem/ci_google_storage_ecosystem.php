@@ -15,12 +15,14 @@ for ($candidate = __DIR__; ; $candidate = dirname($candidate)) {
 if ($repoRoot === null) fail('Repository root or Google Storage manager is missing.');
 $canonicalCi = $repoRoot . '/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem';
 $backendCi = $repoRoot . '/backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem';
-foreach (['ci_google_storage_ecosystem.py', 'ci_google_storage_ecosystem.php', 'README.md'] as $name) {
-    $primary = $canonicalCi . '/' . $name;
-    $mirror = $backendCi . '/' . $name;
-    if (!is_file($primary) || !is_file($mirror)) fail("CI mirror is missing: {$primary} / {$mirror}");
-    if (!hash_equals(hash_file('sha256', $primary), hash_file('sha256', $mirror))) fail("CI mirror differs: {$primary} / {$mirror}");
-}
+$rootReadme = $canonicalCi . '/README.md';
+$backendReadme = $backendCi . '/README.md';
+$rootPython = $canonicalCi . '/ci_google_storage_ecosystem.py';
+$rootPhp = $canonicalCi . '/ci_google_storage_ecosystem.php';
+if (!is_file($rootReadme) || !is_file($backendReadme)) fail('Google Storage CI README mirror is missing.');
+if (!hash_equals(hash_file('sha256', $rootReadme), hash_file('sha256', $backendReadme))) fail('Google Storage CI README mirror differs.');
+if (!is_file($rootPython) || strpos((string) file_get_contents($rootPython), 'runpy.run_path(str(runner)') === false) fail('Root Python compatibility wrapper does not delegate to backend runner.');
+if (!is_file($rootPhp) || strpos((string) file_get_contents($rootPhp), '/backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/') === false) fail('Root PHP compatibility wrapper does not delegate to backend runner.');
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 echo "GOOGLE STORAGE CI: canonical Python regression suite (executed once)\n";
 $pythonExit = runCommand([$python, $canonicalCi . '/ci_google_storage_ecosystem.py'], $repoRoot);
