@@ -2,10 +2,11 @@
 
 ## Canonical layout
 
-- Canonical runner: `continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/`
-- Backend mirror: `backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/`
-- Python, PHP and README files in both folders must remain byte-identical.
-- GitHub Actions executes the canonical root runner once. The backend mirror is checked for parity and is not executed a second time.
+- Canonical Python and PHP runners: `backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/`
+- Repository-root compatibility entry points: `continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/`
+- The root Python and PHP files intentionally delegate to the backend runners; they are wrappers and are not byte-identical copies.
+- The README files in both locations must remain byte-identical.
+- GitHub Actions invokes the root compatibility entry point, which delegates to the backend runner once.
 
 ## Local execution
 
@@ -18,7 +19,7 @@ The combined PHP entry point runs the Python suite once, checks PHP syntax recur
 
 ## Coverage
 
-Google Storage package manager, local JSON persistence, Cloud Storage adapter contract, runtime-store lifecycle, official catalog snapshot integrity, shared storage regression contracts, central Python/PHP tests, and root/backend CI mirror parity.
+Google Storage package manager, local JSON persistence, Cloud Storage adapter contract, runtime-store lifecycle, official catalog snapshot integrity, shared storage regression contracts, central Python/PHP tests, and root/backend CI entry-point validation.
 
 ## Scope
 

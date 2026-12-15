@@ -81,15 +81,15 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
-      - name: Verify root/backend CI Python, PHP and README mirrors
+      - name: Verify root compatibility wrappers and backend README mirror
         shell: bash
         run: |
           set -euo pipefail
           root="continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem"
           backend="backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem"
-          cmp "${root}/ci_google_storage_ecosystem.py" "${backend}/ci_google_storage_ecosystem.py"
-          cmp "${root}/ci_google_storage_ecosystem.php" "${backend}/ci_google_storage_ecosystem.php"
           cmp "${root}/README.md" "${backend}/README.md"
+          grep -q 'backend.*ci_google_storage_ecosystem' "${root}/ci_google_storage_ecosystem.py"
+          grep -q 'backend.*ci_google_storage_ecosystem' "${root}/ci_google_storage_ecosystem.php"
       - name: Verify six workflow mirrors and all eight package folders
         shell: bash
         run: |
