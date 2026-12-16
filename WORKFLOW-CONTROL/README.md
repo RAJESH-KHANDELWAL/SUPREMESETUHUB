@@ -3,26 +3,29 @@
 Central temporary control for GitHub Actions in SUPREMESETUHUB.
 
 ## Location
+
 This folder is at the repository root so it is visible near the top of the repository.
 
-## Pause all workflows except Google Engine
+## Pause other workflows and prioritize Google CI
+
 1. Open **Actions** in GitHub.
 2. Select **WORKFLOW PAUSE CONTROL**.
 3. Select **Run workflow**.
 4. Choose `pause` and run it.
 
-The controller disables every currently enabled repository workflow except:
-- `GOOGLE ENGINE ECOSYSTEM TESTS` (`.github/workflows/test-global-engine-ecosystem.yml`)
-- `WORKFLOW PAUSE CONTROL` (this controller)
+The controller keeps every workflow whose name or file path contains `Google` enabled. This includes Google Engine, Storage, Master, Database, Cloud, API, Core, Provider, and other Google CI workflows. The controller itself also remains enabled.
 
-It also attempts to cancel queued and in-progress runs belonging to the other workflows.
+It disables other enabled repository workflows and requests cancellation of queued and in-progress runs belonging to non-Google workflows.
 
-## Resume workflows
-Run the same controller with `resume`. This re-enables all workflows other than the Google Engine workflow and this controller, which remain enabled.
+## Resume other workflows
+
+Run the same controller with `resume`. This re-enables non-Google workflows. Google workflows and this controller remain enabled.
 
 ## Important behavior
+
 - This is a temporary repository-wide Actions pause, not a code-level conditional in every workflow.
-- GitHub may take a short time to apply disable/cancel requests.
-- Resume re-enables all other workflows, including any that may have been intentionally disabled before the pause. Check the Actions workflow list before using this on a repository with intentionally disabled workflows.
-- The controller needs the repository Actions write permission on its `GITHUB_TOKEN`.
-- Google Engine workflows remain enabled. Their own queued runs may still wait for available GitHub-hosted runners.
+- The pause action requests cancellation; GitHub may take time to stop jobs, and a cancellation request can fail. Check the run results and controller warnings.
+- A running GitHub-hosted runner cannot be reassigned mid-job. The controller stops eligible non-Google runs so available capacity can be allocated to Google CI jobs next.
+- Resume re-enables all non-Google workflows, including any that may have been intentionally disabled before the pause. Check the Actions workflow list before using resume if some workflows were intentionally disabled.
+- The controller needs repository Actions write permission on its `GITHUB_TOKEN`.
+- Protecting a Google workflow from pause does not guarantee an immediate runner; GitHub-hosted runner availability and queue limits still apply.
