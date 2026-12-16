@@ -1,3 +1,9 @@
-# Ecosystem scaffold
+# Global Re-Recovery Ecosystem
 
-This directory is a structural scaffold only. Add implementation after mapping existing code, imports, workflows, and tests. Do not duplicate or remove existing functionality during scaffolding. Use `manager.py` as the primary Python manager when implementation is added. Preserve compatibility until dependent imports and tests are migrated.
+## Responsibility
+Own recovery retry and recovery-of-recovery procedures when an initial restore is incomplete or fails: retry plans, checkpoints, rollback coordination, and safe continuation.
+
+## Boundaries
+- Operate on recovery incidents and checkpoints.
+- Validate before repeating destructive restore steps.
+- Do not replace the standard recovery workflow.

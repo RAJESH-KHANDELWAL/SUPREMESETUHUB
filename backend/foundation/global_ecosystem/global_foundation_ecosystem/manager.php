@@ -2,11 +2,11 @@
 /** Backend Global Foundation Ecosystem PHP manager */
 final class BackendGlobalFoundationEcosystemManager {
     public const NAME = 'BACKEND GLOBAL FOUNDATION ECOSYSTEM';
-    public const VERSION = '1.2.0';
+    public const VERSION = '1.3.0';
     private const FOUNDATION_DOMAINS = [
-        'backup', 'rebackup', 'recovery', 'rerecovery', 'database',
-        'redatabase', 'history', 'rehistory', 'storage', 'restorage',
-        'sync', 'resync',
+        'android', 'os', 'backup', 'rebackup', 'recovery', 'rerecovery',
+        'database', 'redatabase', 'history', 'rehistory', 'storage',
+        'restorage', 'sync', 'resync',
     ];
 
     public function health(): array {

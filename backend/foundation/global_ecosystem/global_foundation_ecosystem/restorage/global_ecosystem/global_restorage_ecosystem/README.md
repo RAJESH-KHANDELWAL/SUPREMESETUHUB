@@ -1,3 +1,9 @@
-# Ecosystem scaffold
+# Global Re-Storage Ecosystem
 
-This directory is a structural scaffold only. Add implementation after mapping existing code, imports, workflows, and tests. Do not duplicate or remove existing functionality during scaffolding. Use `manager.py` as the primary Python manager when implementation is added. Preserve compatibility until dependent imports and tests are migrated.
+## Responsibility
+Own storage repair and rehydration: restore unavailable objects, rebuild storage indexes/metadata, reconcile replicas, and validate recovered content.
+
+## Boundaries
+- Coordinate with storage and recovery contracts.
+- Verify integrity before marking repaired content available.
+- Do not replace normal storage read/write operations.

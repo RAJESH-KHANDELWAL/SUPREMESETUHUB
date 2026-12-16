@@ -1,3 +1,9 @@
-# Ecosystem scaffold
+# Global Storage Ecosystem
 
-This directory is a structural scaffold only. Add implementation after mapping existing code, imports, workflows, and tests. Do not duplicate or remove existing functionality during scaffolding. Use `manager.py` as the primary Python manager when implementation is added. Preserve compatibility until dependent imports and tests are migrated.
+## Responsibility
+Own general-purpose data/object storage abstractions: storage interfaces, object/file operations, metadata, lifecycle policies, and storage health contracts.
+
+## Boundaries
+- Provide storage capabilities through defined interfaces.
+- Backup archives and database responsibilities remain in their dedicated domains.
+- Do not place provider-specific credentials or unrelated platform code here.

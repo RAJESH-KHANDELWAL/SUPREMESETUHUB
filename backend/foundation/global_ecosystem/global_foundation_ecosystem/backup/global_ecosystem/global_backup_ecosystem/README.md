@@ -1,3 +1,10 @@
-# Ecosystem scaffold
+# Global Backup Ecosystem
 
-This directory is a structural scaffold only. Add implementation after mapping existing code, imports, workflows, and tests. Do not duplicate or remove existing functionality during scaffolding. Use `manager.py` as the primary Python manager when implementation is added. Preserve compatibility until dependent imports and tests are migrated.
+## Responsibility
+Own primary backup lifecycle: backup planning, creation, scheduling contracts, integrity checks, retention policy, and backup manifests.
+
+## Boundaries
+- Create and verify primary backup sets.
+- Secondary copies belong to rebackup.
+- Restore operations belong to recovery.
+- Do not claim scheduled backups are active until workflows and tests exist.

@@ -5,6 +5,6 @@ Own operating-system-neutral contracts and integrations shared across supported 
 
 ## Boundaries
 - Keep platform-neutral OS abstractions here.
-- Android- and other platform-specific implementations remain in their respective platform folders.
+- Android-specific implementations remain in android.
 - Do not treat this folder as Apple iOS-only; OS means operating systems generally.
-- This folder defines scope; it does not claim that OS operations are implemented.
+- This document defines scope; it does not claim OS operations are implemented.

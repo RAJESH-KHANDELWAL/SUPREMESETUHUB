@@ -1,3 +1,3 @@
-# Backend Foundation Global iOS Ecosystem
+# Backend Foundation Global OS Ecosystem
 
-iOS-specific modules supporting backend Foundation capabilities. Reuse established Foundation managers and contracts.
+Shared operating-system abstractions and platform-neutral integration contracts. Platform-specific implementations remain in their respective platform folders.

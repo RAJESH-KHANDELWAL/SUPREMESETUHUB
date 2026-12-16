@@ -1,3 +1,3 @@
-# Foundation iOS
+# Foundation OS
 
-iOS-specific Foundation contracts and platform support belong in this subtree. Follow the existing Android Foundation layout and reuse shared Foundation contracts instead of duplicating them.
+Operating-system-neutral Foundation contracts and shared platform abstractions belong in this subtree. Android-specific implementations stay in the Android subtree. The OS layer must not duplicate platform-specific code.

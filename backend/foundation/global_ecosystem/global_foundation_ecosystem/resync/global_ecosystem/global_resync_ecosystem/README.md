@@ -1,3 +1,9 @@
-# Ecosystem scaffold
+# Global Re-Sync Ecosystem
 
-This directory is a structural scaffold only. Add implementation after mapping existing code, imports, workflows, and tests. Do not duplicate or remove existing functionality during scaffolding. Use `manager.py` as the primary Python manager when implementation is added. Preserve compatibility until dependent imports and tests are migrated.
+## Responsibility
+Own synchronization repair and re-baselining: resume interrupted sync jobs, reconcile drift, rebuild checkpoints, and validate convergence after failures.
+
+## Boundaries
+- Operate on sync state and checkpoints.
+- Validate conflicts and integrity before corrective changes.
+- Do not replace the normal sync engine.

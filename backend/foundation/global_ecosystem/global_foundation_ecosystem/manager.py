@@ -2,15 +2,15 @@
 from pathlib import Path
 
 FOUNDATION_DOMAINS = (
-    "backup", "rebackup", "recovery", "rerecovery", "database",
-    "redatabase", "history", "rehistory", "storage", "restorage",
-    "sync", "resync",
+    "android", "os", "backup", "rebackup", "recovery", "rerecovery",
+    "database", "redatabase", "history", "rehistory", "storage",
+    "restorage", "sync", "resync",
 )
 
 
 class GlobalFoundationEcosystemManager:
     NAME = "BACKEND GLOBAL FOUNDATION ECOSYSTEM"
-    VERSION = "1.2.0"
+    VERSION = "1.3.0"
     IMPLEMENTATION_STATUS = "STRUCTURE_SCAFFOLD_ONLY"
 
     def __init__(self):

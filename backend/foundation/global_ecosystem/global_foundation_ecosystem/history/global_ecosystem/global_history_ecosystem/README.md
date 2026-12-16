@@ -1,3 +1,9 @@
-# Ecosystem scaffold
+# Global History Ecosystem
 
-This directory is a structural scaffold only. Add implementation after mapping existing code, imports, workflows, and tests. Do not duplicate or remove existing functionality during scaffolding. Use `manager.py` as the primary Python manager when implementation is added. Preserve compatibility until dependent imports and tests are migrated.
+## Responsibility
+Own append-oriented operational history and audit records: event history, change provenance, timestamps, actor/context metadata, and searchable history interfaces.
+
+## Boundaries
+- Preserve traceability and event ordering.
+- Treat audit history as distinct from application logs and backup archives.
+- Do not silently rewrite historical records.

@@ -1,3 +1,9 @@
-# Ecosystem scaffold
+# Global Sync Ecosystem
 
-This directory is a structural scaffold only. Add implementation after mapping existing code, imports, workflows, and tests. Do not duplicate or remove existing functionality during scaffolding. Use `manager.py` as the primary Python manager when implementation is added. Preserve compatibility until dependent imports and tests are migrated.
+## Responsibility
+Own normal data synchronization: sync contracts, change detection, conflict handling, checkpoints, and cross-system synchronization status.
+
+## Boundaries
+- Define source/target direction and conflict policy explicitly.
+- Database-specific replica repair belongs in redatabase.
+- Do not confuse synchronization with backup or archive retention.

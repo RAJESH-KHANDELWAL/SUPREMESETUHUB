@@ -1,3 +1,9 @@
-# Ecosystem scaffold
+# Global Re-Database Ecosystem
 
-This directory is a structural scaffold only. Add implementation after mapping existing code, imports, workflows, and tests. Do not duplicate or remove existing functionality during scaffolding. Use `manager.py` as the primary Python manager when implementation is added. Preserve compatibility until dependent imports and tests are migrated.
+## Responsibility
+Own database replication repair: replica rebuild coordination, database re-seeding, consistency comparison, and controlled re-synchronization after database faults.
+
+## Boundaries
+- Coordinate with database and sync contracts.
+- Validate consistency before promoting or replacing a replica.
+- Do not duplicate the primary database access layer.
