@@ -66,6 +66,16 @@ jobs:
               cmp "${source}" "${copy}"
             done
           done
+      - name: Enforce only the two canonical Google CI roots
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -d continuous_integration/ci_google_ecosystem
+          test -d backend/continuous_integration/ci_google_ecosystem
+          test -f continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py
+          test ! -e ci_google_ecosystem
+          test ! -e backend/ci_google_ecosystem
       - name: Verify master workflow mirrors and YAML syntax
         shell: bash
         run: |
