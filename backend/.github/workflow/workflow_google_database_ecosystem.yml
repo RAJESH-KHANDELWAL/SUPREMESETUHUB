@@ -13,7 +13,6 @@ on:
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/**"
       - "continuous_integration/ci_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/**"
       - "backend/requirements.txt"
       - ".github/workflows/workflow_google_database_ecosystem.yml"
   pull_request:

@@ -8,8 +8,6 @@ on:
       - "backend/test/test_global_engine_ecosystem.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -17,8 +15,6 @@ on:
       - "backend/test/test_global_engine_ecosystem.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
   workflow_dispatch:
 
 permissions:
