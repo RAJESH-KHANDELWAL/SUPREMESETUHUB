@@ -38,22 +38,38 @@ jobs:
               { owner, repo, per_page: 100 }
             );
 
-            // Protect the complete Google Ecosystem CI workflow family:
-            // master, structure validator, and each Google ecosystem suite.
-            const isGoogleEcosystemCI = w => {
-              const identity = `${w.name || ""} ${w.path || ""}`.toLowerCase();
-              return identity.includes("google") && identity.includes("ecosystem");
-            };
+            // Explicit allowlist prevents broad name matching from protecting
+            // unrelated workflows or silently missing a renamed Google CI workflow.
+            const expectedGooglePaths = [
+              ".github/workflows/google-ecosystem-master.yml",
+              ".github/workflows/workflow_google_api_ecosystem.yml",
+              ".github/workflows/workflow_google_cloud_ecosystem.yml",
+              ".github/workflows/workflow_google_core_ecosystem.yml",
+              ".github/workflows/workflow_google_database_ecosystem.yml",
+              ".github/workflows/workflow_google_ecosystem.yml",
+              ".github/workflows/workflow_google_engine_ecosystem.yml",
+              ".github/workflows/workflow_google_provider_ecosystem.yml",
+              ".github/workflows/workflow_google_server_ecosystem.yml",
+              ".github/workflows/workflow_google_storage_ecosystem.yml"
+            ];
 
-            const googleWorkflows = workflows.filter(isGoogleEcosystemCI);
-            const controller = workflows.find(w => w.path === controllerPath);
+            const byPath = new Map(workflows.map(w => [w.path, w]));
+            const missingGooglePaths = expectedGooglePaths.filter(path => !byPath.has(path));
+            const googleWorkflows = expectedGooglePaths.map(path => byPath.get(path)).filter(Boolean);
+            const controller = byPath.get(controllerPath);
 
-            if (googleWorkflows.length === 0) {
-              core.setFailed("No Google Ecosystem CI workflows were found; no changes made.");
+            // Fail closed before changing anything if the expected Google CI family
+            // or this controller is not present in the registered workflow list.
+            if (missingGooglePaths.length > 0) {
+              core.setFailed("Google CI allowlist validation failed; no changes made. Missing: " + missingGooglePaths.join(", "));
               return;
             }
             if (!controller) {
               core.setFailed("Workflow Pause Control was not found; no changes made.");
+              return;
+            }
+            if (!["pause", "resume"].includes(mode)) {
+              core.setFailed("Unsupported mode: " + mode);
               return;
             }
 
@@ -67,6 +83,7 @@ jobs:
             let cancelled = 0;
             let failures = 0;
 
+            // Only the 10 explicitly allowlisted Google CI workflows are protected.
             // Google CI must remain enabled in both modes.
             for (const w of googleWorkflows) {
               if (w.state !== "active") {
@@ -116,7 +133,7 @@ jobs:
               }
 
               core.summary.addHeading("Google CI priority pause attempted")
-                .addRaw(`Google CI workflows protected: ${googleWorkflows.length}. Non-Google workflows disabled: ${disabled}. Non-Google queued/in-progress runs sent cancellation requests: ${cancelled}. Errors: ${failures}. Review warnings and Actions run states; cancellation is not proof that every runner has stopped.`)
+                .addRaw(`Google CI workflows protected: ${googleWorkflows.length}/${expectedGooglePaths.length}. Non-Google workflows disabled: ${disabled}. Non-Google queued/in-progress runs sent cancellation requests: ${cancelled}. Errors: ${failures}. Review warnings and Actions run states; cancellation is not proof that every runner has stopped.`)
                 .write();
             } else if (mode === "resume") {
               for (const w of targets) {
