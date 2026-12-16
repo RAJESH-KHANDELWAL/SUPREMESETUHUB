@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Pause other workflows or resume them"
+        description: "Pause non-Google workflows or resume them"
         required: true
         type: choice
         options:
@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   control:
-    name: Pause or resume non-protected workflows
+    name: Prioritise Google Ecosystem CI
     runs-on: ubuntu-latest
     steps:
       - name: Apply workflow control
@@ -38,62 +38,65 @@ jobs:
               { owner, repo, per_page: 100 }
             );
 
-            const isEngine = w =>
-              /google[-_]engine/i.test(w.path || "") ||
-              /google engine/i.test(w.name || "");
-            const isGoogleStorage = w =>
-              /google[-_]storage/i.test(w.path || "") ||
-              /google storage/i.test(w.name || "");
-            const engineWorkflows = workflows.filter(isEngine);
-            const storageWorkflows = workflows.filter(isGoogleStorage);
-            const protectedWorkflows = [...engineWorkflows, ...storageWorkflows];
+            // Protect the complete Google Ecosystem CI workflow family:
+            // master, structure validator, and each Google ecosystem suite.
+            const isGoogleEcosystemCI = w => {
+              const identity = `${w.name || ""} ${w.path || ""}`.toLowerCase();
+              return identity.includes("google") && identity.includes("ecosystem");
+            };
+
+            const googleWorkflows = workflows.filter(isGoogleEcosystemCI);
             const controller = workflows.find(w => w.path === controllerPath);
 
-            if (engineWorkflows.length === 0) {
-              core.setFailed("No Google Engine workflow was found; no changes made.");
+            if (googleWorkflows.length === 0) {
+              core.setFailed("No Google Ecosystem CI workflows were found; no changes made.");
               return;
             }
             if (!controller) {
-              core.setFailed("Controller workflow was not found; no changes made.");
+              core.setFailed("Workflow Pause Control was not found; no changes made.");
               return;
             }
 
             const protectedIds = new Set([
-              ...protectedWorkflows.map(w => w.id),
+              ...googleWorkflows.map(w => w.id),
               controller.id
             ]);
             const targets = workflows.filter(w => !protectedIds.has(w.id));
-            let changed = 0;
+            let disabled = 0;
+            let enabled = 0;
+            let cancelled = 0;
             let failures = 0;
 
-            // Keep Google Engine enabled. Google Storage is excluded from
-            // pause/resume targets and is intentionally never modified here.
-            for (const w of engineWorkflows) {
+            // Google CI must remain enabled in both modes.
+            for (const w of googleWorkflows) {
               if (w.state !== "active") {
                 try {
                   await github.rest.actions.enableWorkflow({ owner, repo, workflow_id: w.id });
-                  core.info(`Re-enabled protected Engine workflow: ${w.name} (${w.path})`);
+                  enabled++;
+                  core.info(`Enabled protected Google CI: ${w.name} (${w.path})`);
                 } catch (error) {
                   failures++;
-                  core.warning(`Could not enable protected Engine workflow ${w.name}: ${error.message}`);
+                  core.warning(`Could not enable Google CI ${w.name}: ${error.message}`);
                 }
               }
             }
 
             if (mode === "pause") {
+              // Disable all non-Google workflows to stop new runs from starting.
               for (const w of targets) {
                 if (w.state === "active") {
                   try {
                     await github.rest.actions.disableWorkflow({ owner, repo, workflow_id: w.id });
-                    changed++;
-                    core.info(`Disabled: ${w.name} (${w.path})`);
+                    disabled++;
+                    core.info(`Paused: ${w.name} (${w.path})`);
                   } catch (error) {
                     failures++;
-                    core.warning(`Could not disable ${w.name} (${w.path}): ${error.message}`);
+                    core.warning(`Could not pause ${w.name} (${w.path}): ${error.message}`);
                   }
                 }
               }
 
+              // Cancel queued and running non-Google jobs to release hosted runners.
               for (const status of ["queued", "in_progress"]) {
                 const runs = await github.paginate(
                   github.rest.actions.listWorkflowRunsForRepo,
@@ -103,6 +106,7 @@ jobs:
                   if (protectedIds.has(run.workflow_id)) continue;
                   try {
                     await github.rest.actions.cancelWorkflowRun({ owner, repo, run_id: run.id });
+                    cancelled++;
                     core.info(`Cancellation requested: run ${run.id} — ${run.name}`);
                   } catch (error) {
                     failures++;
@@ -111,27 +115,30 @@ jobs:
                 }
               }
 
-              core.summary.addHeading("Workflow pause attempted")
-                .addRaw(`Disabled ${changed} non-protected workflows. Cancellation was attempted for queued/in-progress non-protected runs. Protected Google Engine workflows: ${engineWorkflows.length}; protected Google Storage workflows: ${storageWorkflows.length}. Errors: ${failures}. Review warnings for any exceptions.`)
+              core.summary.addHeading("Google CI priority pause attempted")
+                .addRaw(`Google CI workflows protected: ${googleWorkflows.length}. Non-Google workflows disabled: ${disabled}. Non-Google queued/in-progress runs sent cancellation requests: ${cancelled}. Errors: ${failures}. Review warnings and Actions run states; cancellation is not proof that every runner has stopped.`)
                 .write();
             } else if (mode === "resume") {
               for (const w of targets) {
                 if (w.state !== "active") {
                   try {
                     await github.rest.actions.enableWorkflow({ owner, repo, workflow_id: w.id });
-                    changed++;
-                    core.info(`Enabled: ${w.name} (${w.path})`);
+                    enabled++;
+                    core.info(`Resumed: ${w.name} (${w.path})`);
                   } catch (error) {
                     failures++;
-                    core.warning(`Could not enable ${w.name} (${w.path}): ${error.message}`);
+                    core.warning(`Could not resume ${w.name} (${w.path}): ${error.message}`);
                   }
                 }
               }
+
               core.summary.addHeading("Workflow resume attempted")
-                .addRaw(`Re-enabled ${changed} non-protected workflows. Protected Google Engine workflows: ${engineWorkflows.length}; protected Google Storage workflows: ${storageWorkflows.length}. Errors: ${failures}. Review warnings for any exceptions.`)
+                .addRaw(`Google CI workflows kept enabled: ${googleWorkflows.length}. Non-Google workflows re-enabled: ${enabled}. Errors: ${failures}. Note: resume enables all non-Google workflows, including workflows that may have been disabled manually before the pause.`)
                 .write();
             } else {
               core.setFailed(`Unsupported mode: ${mode}`);
             }
 
-            if (failures > 0) core.warning(`Completed with ${failures} warning(s); not every operation succeeded.`);
+            if (failures > 0) {
+              core.warning(`Completed with ${failures} warning(s); inspect the run log for incomplete operations.`);
+            }
