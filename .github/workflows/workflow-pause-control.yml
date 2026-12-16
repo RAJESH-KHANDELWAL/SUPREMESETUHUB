@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   control:
-    name: Pause or resume non-protected workflows
+    name: Pause or resume non-Google workflows
     runs-on: ubuntu-latest
     steps:
       - name: Apply workflow control
@@ -38,19 +38,15 @@ jobs:
               { owner, repo, per_page: 100 }
             );
 
-            const isEngine = w =>
-              /google[-_]engine/i.test(w.path || "") ||
-              /google engine/i.test(w.name || "");
-            const isGoogleStorage = w =>
-              /google[-_]storage/i.test(w.path || "") ||
-              /google storage/i.test(w.name || "");
-            const engineWorkflows = workflows.filter(isEngine);
-            const storageWorkflows = workflows.filter(isGoogleStorage);
-            const protectedWorkflows = [...engineWorkflows, ...storageWorkflows];
+            // Protect every Google-named workflow (Engine, Storage, Master,
+            // Database, Cloud, API, Core, Provider, and other Google CI suites).
+            const isGoogleWorkflow = w =>
+              /google/i.test(w.name || "") || /google/i.test(w.path || "");
+            const googleWorkflows = workflows.filter(isGoogleWorkflow);
             const controller = workflows.find(w => w.path === controllerPath);
 
-            if (engineWorkflows.length === 0) {
-              core.setFailed("No Google Engine workflow was found; no changes made.");
+            if (googleWorkflows.length === 0) {
+              core.setFailed("No Google workflow was found; no changes made.");
               return;
             }
             if (!controller) {
@@ -59,23 +55,23 @@ jobs:
             }
 
             const protectedIds = new Set([
-              ...protectedWorkflows.map(w => w.id),
+              ...googleWorkflows.map(w => w.id),
               controller.id
             ]);
             const targets = workflows.filter(w => !protectedIds.has(w.id));
             let changed = 0;
             let failures = 0;
 
-            // Keep Google Engine enabled. Google Storage is excluded from
-            // pause/resume targets and is intentionally never modified here.
-            for (const w of engineWorkflows) {
+            // Google CI stays enabled in both pause and resume modes.
+            for (const w of googleWorkflows) {
               if (w.state !== "active") {
                 try {
                   await github.rest.actions.enableWorkflow({ owner, repo, workflow_id: w.id });
-                  core.info(`Re-enabled protected Engine workflow: ${w.name} (${w.path})`);
+                  changed++;
+                  core.info(`Re-enabled protected Google workflow: ${w.name} (${w.path})`);
                 } catch (error) {
                   failures++;
-                  core.warning(`Could not enable protected Engine workflow ${w.name}: ${error.message}`);
+                  core.warning(`Could not enable protected Google workflow ${w.name}: ${error.message}`);
                 }
               }
             }
@@ -86,7 +82,7 @@ jobs:
                   try {
                     await github.rest.actions.disableWorkflow({ owner, repo, workflow_id: w.id });
                     changed++;
-                    core.info(`Disabled: ${w.name} (${w.path})`);
+                    core.info(`Disabled non-Google workflow: ${w.name} (${w.path})`);
                   } catch (error) {
                     failures++;
                     core.warning(`Could not disable ${w.name} (${w.path}): ${error.message}`);
@@ -112,7 +108,7 @@ jobs:
               }
 
               core.summary.addHeading("Workflow pause attempted")
-                .addRaw(`Disabled ${changed} non-protected workflows. Cancellation was attempted for queued/in-progress non-protected runs. Protected Google Engine workflows: ${engineWorkflows.length}; protected Google Storage workflows: ${storageWorkflows.length}. Errors: ${failures}. Review warnings for any exceptions.`)
+                .addRaw(`Changed ${changed} workflow states. Cancellation was attempted for queued/in-progress non-Google runs. Protected Google workflows: ${googleWorkflows.length}; controller protected. Errors: ${failures}. Review warnings and Actions status for exceptions.`)
                 .write();
             } else if (mode === "resume") {
               for (const w of targets) {
@@ -128,7 +124,7 @@ jobs:
                 }
               }
               core.summary.addHeading("Workflow resume attempted")
-                .addRaw(`Re-enabled ${changed} non-protected workflows. Protected Google Engine workflows: ${engineWorkflows.length}; protected Google Storage workflows: ${storageWorkflows.length}. Errors: ${failures}. Review warnings for any exceptions.`)
+                .addRaw(`Re-enabled ${changed} non-Google workflows. Protected Google workflows: ${googleWorkflows.length}; controller protected. Errors: ${failures}. Review warnings for any exceptions.`)
                 .write();
             } else {
               core.setFailed(`Unsupported mode: ${mode}`);
