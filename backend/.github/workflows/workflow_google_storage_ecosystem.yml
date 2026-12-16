@@ -80,7 +80,7 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
       - name: Verify root compatibility wrappers and backend README mirror
         shell: bash
         run: |
