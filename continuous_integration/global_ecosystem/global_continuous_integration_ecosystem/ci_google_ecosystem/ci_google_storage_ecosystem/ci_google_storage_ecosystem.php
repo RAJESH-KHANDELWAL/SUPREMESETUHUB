@@ -6,7 +6,7 @@ if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true' && getenv('GITHUB_E
     echo "GOOGLE STORAGE CI: automatic suite run is owned by the master workflow; skipping duplicate.\n";
     exit(0);
 }
-$repoRoot = dirname(__DIR__, 3);
+$repoRoot = dirname(__DIR__, 5);
 $runner = $repoRoot . '/backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php';
 if (!is_file($runner)) {
     fwrite(STDERR, "Backend Google STORAGE CI runner is missing.\n");
