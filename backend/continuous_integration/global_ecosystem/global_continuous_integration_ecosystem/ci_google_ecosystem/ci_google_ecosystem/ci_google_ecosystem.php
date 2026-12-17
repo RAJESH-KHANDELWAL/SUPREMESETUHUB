@@ -1,9 +1,9 @@
 <?php
 declare(strict_types=1);
 /** PHP entry point for Google Ecosystem Python and PHP regression suites. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 6);
 $pythonRunner = __DIR__ . '/ci_google_ecosystem.py';
-$phpTests = $root . '/backend/test/test_google_ecosystem/php/test_google_ecosystem.php';
+$phpTests = $root . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_ecosystem.php';
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 $ecosystem = $argv[1] ?? 'all';
 $allowed = ['core','api','engine','provider','storage','server','cloud','database','config','integration','dns','monitoring','model','new','google','php','all'];

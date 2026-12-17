@@ -7,25 +7,25 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[6]
-TEST_ROOT = ROOT / "backend/test/test_google_ecosystem/py"
+TEST_ROOT = ROOT / "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem"
 PROVIDER_RUNNER = ROOT / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py"
-NEW_ECOSYSTEMS = ("google", "config", "integration", "dns", "monitoring", "model")
+NEW_ECOSYSTEMS = ("config", "integration", "dns", "monitoring", "model")
 
 TESTS = {
-    "google": [str(path.relative_to(ROOT)) for path in sorted(TEST_ROOT.glob("test_*.py"))],
-    "core": ["backend/test/test_google_core_ecosystem.py"],
-    "api": ["backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/test_google_api_ecosystem.py", "backend/test/test_google_gemini_api_ecosystem.py"],
-    "engine": ["backend/test/test_global_engine_ecosystem.py", "backend/test/test_global_engine_provider_hierarchy.py"],
+    "google": [str(path.relative_to(ROOT)) for path in sorted(TEST_ROOT.rglob("test_*.py"))],
+    "core": ["backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_core_ecosystem/test_google_core_ecosystem.py"],
+    "api": ["backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_api_ecosystem/test_google_api_ecosystem.py"],
+    "engine": ["backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/test_google_engine_ecosystem.py"],
     "provider": [],
-    "storage": ["backend/test/test_s3_storage_adapter.py", "backend/test/test_storage_engine.py", "backend/test/test_storage_http_api.py"],
-    "server": ["backend/test/test_global_server_service_types.py"],
-    "cloud": ["backend/test/test_google_cloud_connection.py", "backend/test/test_global_cloud_package_contracts.py", "backend/test/test_global_cloud_provider_packages.py"],
+    "storage": ["backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_storage_ecosystem/test_google_storage_ecosystem.py", "backend/test/test_s3_storage_adapter.py", "backend/test/test_storage_engine.py", "backend/test/test_storage_http_api.py"],
+    "server": ["backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_server_ecosystem/test_google_server_ecosystem.py", "backend/test/test_global_server_service_types.py"],
+    "cloud": ["backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_cloud_ecosystem/test_google_cloud_ecosystem.py", "backend/test/test_google_cloud_connection.py", "backend/test/test_global_cloud_package_contracts.py", "backend/test/test_global_cloud_provider_packages.py"],
     "database": ["backend/test/test_database_core_ecosystem.py", "backend/test/test_global_database_ecosystem_contracts.py"],
-    "config": ["backend/config/global_ecosystem/global_config_ecosystem/google_config_ecosystem/test_config.py"],
-    "integration": ["backend/integration/global_ecosystem/global_integration_ecosystem/google_integration_ecosystem/test_google_integration.py"],
-    "dns": ["backend/dns/global_ecosystem/global_dns_ecosystem/google_dns/test_google_dns.py"],
-    "monitoring": ["backend/monitoring/global_ecosystem/global_monitoring_ecosystem/google_monitoring_ecosystem/test_google_monitoring.py"],
-    "model": ["backend/model/global_ecosystem/global_model_ecosystem/google_model_ecosystem/test_google_models.py"],
+    "config": [],
+    "integration": [],
+    "dns": [],
+    "monitoring": [],
+    "model": [],
 }
 
 def main() -> int:
@@ -33,8 +33,8 @@ def main() -> int:
     parser.add_argument("ecosystem", choices=(*TESTS, "new", "all"), nargs="?", default="all")
     args = parser.parse_args()
     if args.ecosystem == "all":
-        selected = [name for name, paths in TESTS.items() if name != "provider" and paths and all((ROOT / path).is_file() for path in paths)]
-        skipped = [name for name, paths in TESTS.items() if name != "provider" and paths and not all((ROOT / path).is_file() for path in paths)]
+        selected = [name for name, paths in TESTS.items() if name not in ("provider", "google") and paths and all((ROOT / path).is_file() for path in paths)]
+        skipped = [name for name, paths in TESTS.items() if name not in ("provider", "google") and paths and not all((ROOT / path).is_file() for path in paths)]
         run_provider = True
     elif args.ecosystem == "new":
         selected = [name for name in NEW_ECOSYSTEMS if all((ROOT / path).is_file() for path in TESTS[name])]

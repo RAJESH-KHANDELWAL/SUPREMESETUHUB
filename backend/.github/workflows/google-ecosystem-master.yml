@@ -12,7 +12,8 @@ on:
       - "backend/server/global_ecosystem/**"
       - "backend/cloud/global_ecosystem/**"
       - "backend/database/global_ecosystem/**"
-      - "backend/test/test_google_*.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
       - "backend/test/test_global_engine_*.py"
       - "backend/test/test_s3_storage_adapter.py"
       - "backend/test/test_storage_engine.py"
@@ -27,8 +28,9 @@ on:
       - "backend/dns/global_ecosystem/**"
       - "backend/monitoring/global_ecosystem/**"
       - "backend/model/global_ecosystem/**"
-      - "backend/test/test_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
       - ".github/workflows/google-ecosystem-master.yml"
       - ".github/workflows/workflow_google_ecosystem.yml"
@@ -63,7 +65,7 @@ on:
       - "backend/monitoring/global_ecosystem/**"
       - "backend/model/global_ecosystem/**"
       - "backend/test/test_google_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
       - ".github/workflows/google-ecosystem-master.yml"
       - ".github/workflows/workflow_google_ecosystem.yml"
@@ -105,7 +107,7 @@ jobs:
       - name: Run canonical Google ecosystem Python orchestrator
         env:
           PYTHONPATH: .
-        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
 
   google-ecosystem-php:
     name: Run Google ecosystem PHP contract suite
@@ -124,9 +126,9 @@ jobs:
         run: |
           php -l backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
           php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
-          php -l backend/test/test_google_ecosystem/php/test_google_ecosystem.php
+          php -l backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_ecosystem.php
       - name: Run canonical PHP contract suite
-        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
 
   google-ecosystem-ci-layout:
     name: Verify root and backend Google CI entry points

@@ -5,11 +5,12 @@ on:
     branches: [main]
     paths:
       - "backend/engine/global_ecosystem/**"
-      - "backend/test/test_global_engine_ecosystem.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_engine_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -48,7 +49,7 @@ jobs:
       - name: Run Google ENGINE Python ecosystem tests
         env:
           PYTHONPATH: .
-        run: python -m pytest backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.py -q
+        run: python -m pytest backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/test_google_engine_ecosystem.py -q
       - name: Run every Google ENGINE package test
         env:
           PYTHONPATH: .
@@ -69,14 +70,14 @@ jobs:
           python -m pytest --import-mode=importlib -q "${package_tests[@]}"
 
       - name: Run Google ENGINE PHP ecosystem tests
-        run: php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
+        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_engine_ecosystem/test_google_engine_ecosystem.php
       - name: Run root Google ENGINE CI runner
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
       - name: Run backend Google ENGINE CI runner independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
