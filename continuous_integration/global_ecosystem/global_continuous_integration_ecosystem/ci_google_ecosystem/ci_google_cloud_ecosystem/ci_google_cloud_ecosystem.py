@@ -9,7 +9,7 @@ if os.environ.get("GITHUB_ACTIONS", "").lower() == "true":
     print("GOOGLE CLOUD CI: root compatibility entry point skipped; workflow runs the backend canonical runner once.")
     raise SystemExit(0)
 
-repo_root = Path(__file__).resolve().parents[3]
+repo_root = Path(__file__).resolve().parents[5]
 runner = repo_root / "backend" / "continuous_integration" / "ci_google_ecosystem" / "ci_google_cloud_ecosystem" / "ci_google_cloud_ecosystem.py"
 if not runner.is_file():
     raise SystemExit(f"Backend Google CLOUD CI runner is missing: {runner}")
