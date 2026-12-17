@@ -1,0 +1,3 @@
+"""ELT-1930: Intergenerational knowledge exchange."""
+from .learning_area import LEARNING_AREA
+__all__ = ["LEARNING_AREA"]

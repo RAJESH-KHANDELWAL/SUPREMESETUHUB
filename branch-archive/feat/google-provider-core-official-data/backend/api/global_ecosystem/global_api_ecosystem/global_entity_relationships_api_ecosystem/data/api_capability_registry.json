@@ -1,0 +1,37 @@
+{
+  "registry_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-CAPABILITIES",
+  "version": "1.0.0",
+  "mode": "LOCAL_READ_ONLY",
+  "capabilities": [
+    {
+      "name": "relationship_lookup",
+      "status": "IMPLEMENTED",
+      "details": "Reads and validates local relationship records."
+    },
+    {
+      "name": "category_inventory",
+      "status": "IMPLEMENTED",
+      "details": "Discovers the 36 category packages from the local inventory."
+    },
+    {
+      "name": "relationship_write_api",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "name": "authentication_middleware",
+      "status": "NOT_CONNECTED"
+    },
+    {
+      "name": "external_provider_integrations",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "name": "live_relationship_verification",
+      "status": "NOT_IMPLEMENTED"
+    },
+    {
+      "name": "persistent_database",
+      "status": "NOT_IMPLEMENTED"
+    }
+  ]
+}

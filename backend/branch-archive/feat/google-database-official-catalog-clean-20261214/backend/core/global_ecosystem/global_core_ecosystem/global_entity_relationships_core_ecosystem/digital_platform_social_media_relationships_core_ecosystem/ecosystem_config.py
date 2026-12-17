@@ -1,8 +1,0 @@
-"""Category configuration for Digital Platform Social Media Relationships."""
-CATEGORY_KEY = "digital_platform_social_media_relationships"
-CATEGORY_NAME = "Digital Platform Social Media Relationships"
-ECOSYSTEM_ID = "DIGITAL-PLATFORM-SOCIAL-MEDIA-RELATIONSHIPS-CORE-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
-IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
-PERSISTENCE_ENABLED = False
-LIVE_INTEGRATION_VERIFIED = False

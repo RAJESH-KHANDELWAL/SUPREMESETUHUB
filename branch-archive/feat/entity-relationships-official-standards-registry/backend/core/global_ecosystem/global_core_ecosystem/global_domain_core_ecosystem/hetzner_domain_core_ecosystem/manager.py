@@ -1,0 +1,6 @@
+"""Offline CORE facade: Hetzner DNS."""
+PROVIDER_ID="hetzner"
+PROVIDER_NAME="Hetzner DNS"
+CATEGORY="cloud_dns"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

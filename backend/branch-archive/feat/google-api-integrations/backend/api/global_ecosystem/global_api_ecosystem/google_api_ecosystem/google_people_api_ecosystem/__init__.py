@@ -1,1 +1,0 @@
-"""PEOPLE API ecosystem package."""

@@ -1,0 +1,9 @@
+"""Read-only API domain metadata facade: Video Intelligence and Generation."""
+DOMAIN_ID="VIDEO_INTELLIGENCE_AND_GENERATION"
+DOMAIN_NAME="Video Intelligence and Generation"
+DOMAIN_DESCRIPTION="Video understanding, generation and editing."
+class DomainManager:
+    def status(self): return {"success":True,"layer":"API","domain_id":DOMAIN_ID,"metadata_only":True}
+    def get_metadata(self): return {"id":DOMAIN_ID,"name":DOMAIN_NAME,"description":DOMAIN_DESCRIPTION,"layer":"API"}
+def get_manager(): return DomainManager()
+__all__=["DomainManager","get_manager","DOMAIN_ID"]

@@ -1,0 +1,4 @@
+"""providers metadata manager for Render Developer API."""
+import json
+MODULE=json.loads("{\"schema_version\":\"1.0.0\",\"ecosystem_id\":\"GLOBAL-DEVELOPER-RENDER-PROVIDERS-API\",\"provider_id\":\"render\",\"module_id\":\"providers\",\"layer\":\"API\",\"responsibility\":\"providers integration contract metadata for Render; provider-specific endpoints and schemas require verification.\",\"implementation_status\":\"METADATA_ONLY\",\"integration_status\":\"NOT_CONFIGURED\",\"network_calls_enabled\":false}")
+def get_module_metadata(): return dict(MODULE)

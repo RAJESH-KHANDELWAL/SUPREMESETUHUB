@@ -1,1 +1,0 @@
-"""Insights DigitalOcean CORE package."""

@@ -1,0 +1,11 @@
+{
+  "module": "providers",
+  "provider_id": "global_hostnet",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

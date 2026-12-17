@@ -1,0 +1,754 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "GLOBAL_ENTITY_RELATIONSHIPS_MASTER_DOMAIN_INVENTORY",
+  "inventory_status": "PROJECT_CURATED_BASELINE_EXPANSION",
+  "authority_notice": "This is a curated project inventory, not a single official universal list. Legal meanings, role names and customary relations vary by jurisdiction and culture.",
+  "domain_count": 49,
+  "domains": [
+    {
+      "sequence": 1,
+      "domain_id": "birth_origin_prenatal",
+      "label": "Birth, origin and prenatal",
+      "coverage_areas": [
+        "conception and birth records",
+        "birth parentage",
+        "surrogacy and gestational roles",
+        "donor-conception links",
+        "birth order and multiple births",
+        "birth attendants"
+      ]
+    },
+    {
+      "sequence": 2,
+      "domain_id": "identity_and_personhood",
+      "label": "Identity and personhood",
+      "coverage_areas": [
+        "person identity",
+        "names and identity references",
+        "age and life-stage descriptors",
+        "gender descriptors where lawfully supplied",
+        "citizenship and residency roles",
+        "identity representation"
+      ]
+    },
+    {
+      "sequence": 3,
+      "domain_id": "parent_child_family",
+      "label": "Parent-child and immediate family",
+      "coverage_areas": [
+        "mother and father",
+        "son and daughter",
+        "legal and social parents",
+        "adoptive and foster family",
+        "step-family",
+        "co-parenting",
+        "guardianship"
+      ]
+    },
+    {
+      "sequence": 4,
+      "domain_id": "siblings_and_siblinghood",
+      "label": "Sibling relationships",
+      "coverage_areas": [
+        "brother and sister",
+        "full and half siblings",
+        "step and adoptive siblings",
+        "older and younger siblings",
+        "multiple-birth siblings"
+      ]
+    },
+    {
+      "sequence": 5,
+      "domain_id": "grandparental_lineage",
+      "label": "Grandparents and lineage",
+      "coverage_areas": [
+        "paternal grandparents",
+        "maternal grandparents",
+        "great-grandparents",
+        "grandchildren",
+        "lineage and descent"
+      ]
+    },
+    {
+      "sequence": 6,
+      "domain_id": "extended_kinship",
+      "label": "Extended kinship and relatives",
+      "coverage_areas": [
+        "uncle and aunt",
+        "niece and nephew",
+        "cousins and cousin degrees",
+        "in-laws and affinity",
+        "clan and lineage relationships",
+        "maternal and paternal branches"
+      ]
+    },
+    {
+      "sequence": 7,
+      "domain_id": "indian_kinship_terms",
+      "label": "Indian and South Asian kinship vocabulary",
+      "coverage_areas": [
+        "dada and dadi",
+        "nana and nani",
+        "tau and tai",
+        "chacha and chachi",
+        "mama and mami",
+        "mausa and mausi",
+        "bua and fufa",
+        "jija and saali",
+        "devar and bhabhi",
+        "regional and language variants"
+      ]
+    },
+    {
+      "sequence": 8,
+      "domain_id": "caregiving_guardianship",
+      "label": "Caregiving and guardianship",
+      "coverage_areas": [
+        "parental care",
+        "legal guardians",
+        "foster care",
+        "kinship care",
+        "adult caregiving",
+        "dependent relationships",
+        "care recipient and caregiver"
+      ]
+    },
+    {
+      "sequence": 9,
+      "domain_id": "early_childhood_peer",
+      "label": "Early childhood and play relationships",
+      "coverage_areas": [
+        "playmates",
+        "childhood friends",
+        "caregivers",
+        "early educators",
+        "peer groups"
+      ]
+    },
+    {
+      "sequence": 10,
+      "domain_id": "school_education",
+      "label": "School education",
+      "coverage_areas": [
+        "student and teacher",
+        "sir and madam honorific roles",
+        "class teacher",
+        "subject teacher",
+        "principal and head teacher",
+        "classmates",
+        "school friends",
+        "school counsellor",
+        "coach and tutor",
+        "school staff"
+      ]
+    },
+    {
+      "sequence": 11,
+      "domain_id": "higher_education",
+      "label": "College and higher education",
+      "coverage_areas": [
+        "student and professor",
+        "lecturer and faculty",
+        "dean and head of department",
+        "classmates and batchmates",
+        "senior and junior students",
+        "research supervisor",
+        "roommate",
+        "alumni"
+      ]
+    },
+    {
+      "sequence": 12,
+      "domain_id": "vocational_apprenticeship",
+      "label": "Vocational learning and apprenticeship",
+      "coverage_areas": [
+        "trainee and instructor",
+        "apprentice and master craftsperson",
+        "trainer and assessor",
+        "placement officer",
+        "batchmate"
+      ]
+    },
+    {
+      "sequence": 13,
+      "domain_id": "friendship",
+      "label": "Friendship and companionship",
+      "coverage_areas": [
+        "friend",
+        "best friend",
+        "close friend",
+        "childhood friend",
+        "school friend",
+        "college friend",
+        "work friend",
+        "mutual friend",
+        "online friend",
+        "confidant",
+        "former friend"
+      ]
+    },
+    {
+      "sequence": 14,
+      "domain_id": "peer_social_network",
+      "label": "Peer groups and social networks",
+      "coverage_areas": [
+        "peer",
+        "acquaintance",
+        "social contact",
+        "group member",
+        "community connection",
+        "support network"
+      ]
+    },
+    {
+      "sequence": 15,
+      "domain_id": "neighbourhood",
+      "label": "Neighbourhood and local community",
+      "coverage_areas": [
+        "neighbour",
+        "resident",
+        "landlord and tenant",
+        "housing association member",
+        "local service contact"
+      ]
+    },
+    {
+      "sequence": 16,
+      "domain_id": "community_civic",
+      "label": "Community, civic and public life",
+      "coverage_areas": [
+        "community member",
+        "volunteer",
+        "organizer",
+        "association member",
+        "elected representative",
+        "public official",
+        "civic participant"
+      ]
+    },
+    {
+      "sequence": 17,
+      "domain_id": "faith_cultural",
+      "label": "Faith, cultural and customary relations",
+      "coverage_areas": [
+        "faith community member",
+        "religious leader and congregant",
+        "cultural association member",
+        "customary roles",
+        "ceremonial relationships"
+      ]
+    },
+    {
+      "sequence": 18,
+      "domain_id": "clubs_sports_hobbies",
+      "label": "Clubs, sports and hobbies",
+      "coverage_areas": [
+        "coach and athlete",
+        "captain and teammate",
+        "club member",
+        "trainer",
+        "referee and official",
+        "hobby group member"
+      ]
+    },
+    {
+      "sequence": 19,
+      "domain_id": "dating_romance",
+      "label": "Dating and romantic relationships",
+      "coverage_areas": [
+        "dating partner",
+        "boyfriend and girlfriend",
+        "romantic partner",
+        "fiance and fiancee",
+        "former partner",
+        "relationship boundaries"
+      ]
+    },
+    {
+      "sequence": 20,
+      "domain_id": "marriage_partnership",
+      "label": "Marriage and committed partnership",
+      "coverage_areas": [
+        "husband and wife",
+        "spouse",
+        "civil partner",
+        "domestic partner",
+        "former spouse",
+        "separated partners"
+      ]
+    },
+    {
+      "sequence": 21,
+      "domain_id": "in_laws_affinity",
+      "label": "In-laws and relationships by marriage",
+      "coverage_areas": [
+        "mother-in-law and father-in-law",
+        "brother-in-law and sister-in-law",
+        "son-in-law and daughter-in-law",
+        "co-siblings-in-law",
+        "extended affinity relations"
+      ]
+    },
+    {
+      "sequence": 22,
+      "domain_id": "parenthood_reproductive",
+      "label": "Parenthood and reproductive family roles",
+      "coverage_areas": [
+        "motherhood and fatherhood",
+        "co-parent",
+        "birth parent",
+        "adoptive parent",
+        "foster parent",
+        "donor-conceived family relationships",
+        "surrogacy-related roles"
+      ]
+    },
+    {
+      "sequence": 23,
+      "domain_id": "employment_recruitment",
+      "label": "Recruitment and employment",
+      "coverage_areas": [
+        "job applicant",
+        "recruiter",
+        "interviewer",
+        "employee and employer",
+        "manager and report",
+        "supervisor",
+        "mentor",
+        "HR representative"
+      ]
+    },
+    {
+      "sequence": 24,
+      "domain_id": "workplace_team",
+      "label": "Workplace and team relations",
+      "coverage_areas": [
+        "boss",
+        "manager",
+        "team leader",
+        "colleague and coworker",
+        "direct report",
+        "project teammate",
+        "workplace mentor",
+        "union representative"
+      ]
+    },
+    {
+      "sequence": 25,
+      "domain_id": "profession_client_service",
+      "label": "Professional services and client relations",
+      "coverage_areas": [
+        "professional and client",
+        "consultant and customer",
+        "advisor and advisee",
+        "lawyer and client",
+        "accountant and client",
+        "architect and client",
+        "service provider and recipient"
+      ]
+    },
+    {
+      "sequence": 26,
+      "domain_id": "entrepreneurship_founders",
+      "label": "Entrepreneurship and founders",
+      "coverage_areas": [
+        "founder and co-founder",
+        "CEO and director",
+        "business owner",
+        "startup team",
+        "advisor and mentor",
+        "incubator and founder"
+      ]
+    },
+    {
+      "sequence": 27,
+      "domain_id": "business_commercial",
+      "label": "Business and commercial relations",
+      "coverage_areas": [
+        "business partner",
+        "supplier and buyer",
+        "vendor and customer",
+        "distributor and retailer",
+        "franchisor and franchisee",
+        "licensor and licensee",
+        "competitor",
+        "strategic alliance"
+      ]
+    },
+    {
+      "sequence": 28,
+      "domain_id": "corporate_governance",
+      "label": "Corporate governance and ownership",
+      "coverage_areas": [
+        "shareholder",
+        "beneficial owner",
+        "director",
+        "board member",
+        "officer",
+        "parent and subsidiary entity",
+        "joint venture participant"
+      ]
+    },
+    {
+      "sequence": 29,
+      "domain_id": "investment_finance",
+      "label": "Investment and financial relations",
+      "coverage_areas": [
+        "investor and investee",
+        "lender and borrower",
+        "creditor and debtor",
+        "bank and account holder",
+        "broker and client",
+        "financial advisor and client",
+        "beneficiary and trustee"
+      ]
+    },
+    {
+      "sequence": 30,
+      "domain_id": "commerce_marketplace",
+      "label": "Commerce and marketplace interactions",
+      "coverage_areas": [
+        "seller and buyer",
+        "merchant and marketplace",
+        "platform and user",
+        "affiliate and referral partner",
+        "subscriber and provider",
+        "marketplace operator"
+      ]
+    },
+    {
+      "sequence": 31,
+      "domain_id": "healthcare_patient",
+      "label": "Healthcare and clinical relationships",
+      "coverage_areas": [
+        "patient and doctor",
+        "nurse and patient",
+        "clinician and care team",
+        "therapist and client",
+        "pharmacist and patient",
+        "care coordinator",
+        "healthcare proxy"
+      ]
+    },
+    {
+      "sequence": 32,
+      "domain_id": "mental_wellbeing_support",
+      "label": "Mental wellbeing and support relationships",
+      "coverage_areas": [
+        "counsellor and client",
+        "psychologist and patient",
+        "peer supporter",
+        "support group member",
+        "crisis support worker"
+      ]
+    },
+    {
+      "sequence": 33,
+      "domain_id": "legal_court",
+      "label": "Legal, justice and court relationships",
+      "coverage_areas": [
+        "lawyer and client",
+        "judge and litigant",
+        "prosecutor and defendant",
+        "witness and counsel",
+        "mediator and parties",
+        "legal guardian and ward"
+      ]
+    },
+    {
+      "sequence": 34,
+      "domain_id": "public_administration",
+      "label": "Government and public administration",
+      "coverage_areas": [
+        "citizen and public agency",
+        "applicant and case officer",
+        "resident and local authority",
+        "elected official and constituent",
+        "regulator and regulated entity"
+      ]
+    },
+    {
+      "sequence": 35,
+      "domain_id": "digital_online",
+      "label": "Digital and online relationships",
+      "coverage_areas": [
+        "account holder and platform",
+        "follower and followed account",
+        "creator and subscriber",
+        "moderator and member",
+        "administrator and user",
+        "online friend",
+        "digital collaborator"
+      ]
+    },
+    {
+      "sequence": 36,
+      "domain_id": "media_communication",
+      "label": "Media, publishing and communication",
+      "coverage_areas": [
+        "journalist and source",
+        "publisher and author",
+        "editor and contributor",
+        "broadcaster and audience",
+        "producer and participant"
+      ]
+    },
+    {
+      "sequence": 37,
+      "domain_id": "technology_developer_api",
+      "label": "Technology and developer ecosystem",
+      "coverage_areas": [
+        "developer and API provider",
+        "platform and integrator",
+        "maintainer and contributor",
+        "open-source sponsor and maintainer",
+        "vendor and enterprise customer"
+      ]
+    },
+    {
+      "sequence": 38,
+      "domain_id": "travel_hospitality",
+      "label": "Travel, tourism and hospitality",
+      "coverage_areas": [
+        "guest and host",
+        "traveller and guide",
+        "tour operator and customer",
+        "hotel and guest",
+        "transport provider and passenger"
+      ]
+    },
+    {
+      "sequence": 39,
+      "domain_id": "property_housing",
+      "label": "Property, housing and real estate",
+      "coverage_areas": [
+        "owner and tenant",
+        "landlord and renter",
+        "buyer and seller",
+        "broker and client",
+        "agent and principal",
+        "property manager and resident"
+      ]
+    },
+    {
+      "sequence": 40,
+      "domain_id": "sexual_health_wellness_adult",
+      "label": "Adult sexual health, wellness and consent",
+      "coverage_areas": [
+        "adult consenting partners",
+        "sexual health professional and adult patient",
+        "educator and adult learner",
+        "performer and production entity",
+        "rights holder and licensee",
+        "age assurance and consent roles"
+      ]
+    },
+    {
+      "sequence": 41,
+      "domain_id": "safety_trust_disputes",
+      "label": "Trust, safety, complaints and disputes",
+      "coverage_areas": [
+        "complainant and respondent",
+        "reporter and moderator",
+        "victim support and advocate",
+        "mediator and disputing parties",
+        "trust and safety reviewer"
+      ]
+    },
+    {
+      "sequence": 42,
+      "domain_id": "international_cross_border",
+      "label": "International and cross-border relations",
+      "coverage_areas": [
+        "cross-border family ties",
+        "international business partners",
+        "diplomatic and consular roles",
+        "migration sponsor and applicant",
+        "international organization and member"
+      ]
+    },
+    {
+      "sequence": 43,
+      "domain_id": "life_transition_bereavement",
+      "label": "Life transitions, end-of-life and bereavement",
+      "coverage_areas": [
+        "retiree and organization",
+        "elder and caregiver",
+        "palliative care provider and patient",
+        "surviving family",
+        "executor and beneficiary",
+        "memorial organizer"
+      ]
+    },
+    {
+      "sequence": 44,
+      "domain_id": "pets_animals_human",
+      "label": "Human-animal and companion animal relationships",
+      "coverage_areas": [
+        "pet owner and animal",
+        "handler and service animal",
+        "veterinarian and animal guardian",
+        "breeder and adopter",
+        "rescue organization and foster home"
+      ]
+    },
+    {
+      "sequence": 45,
+      "domain_id": "research_academic",
+      "label": "Research and academic collaboration",
+      "coverage_areas": [
+        "researcher and participant",
+        "principal investigator and team",
+        "co-author",
+        "supervisor and student researcher",
+        "ethics committee and investigator"
+      ]
+    },
+    {
+      "sequence": 46,
+      "domain_id": "volunteering_nonprofit",
+      "label": "Nonprofit and volunteering",
+      "coverage_areas": [
+        "volunteer and organization",
+        "donor and nonprofit",
+        "beneficiary and service organization",
+        "board trustee and charity"
+      ]
+    },
+    {
+      "sequence": 47,
+      "domain_id": "security_emergency",
+      "label": "Security, emergency and response",
+      "coverage_areas": [
+        "first responder and caller",
+        "emergency worker and patient",
+        "security officer and visitor",
+        "investigator and reporting party"
+      ]
+    },
+    {
+      "sequence": 48,
+      "domain_id": "membership_subscription",
+      "label": "Membership and subscription",
+      "coverage_areas": [
+        "member and association",
+        "subscriber and service",
+        "license holder and issuer",
+        "account holder and provider"
+      ]
+    },
+    {
+      "sequence": 49,
+      "domain_id": "identity_verification_provenance",
+      "label": "Identity verification and relationship evidence",
+      "coverage_areas": [
+        "claimant and verifier",
+        "issuer and credential holder",
+        "data source and relying party",
+        "attester and subject",
+        "reviewer and evidence record"
+      ]
+    }
+  ],
+  "classification_axes": {
+    "basis": [
+      "biological",
+      "genetic",
+      "gestational",
+      "adoptive",
+      "foster",
+      "step",
+      "marital",
+      "legal",
+      "social",
+      "professional",
+      "educational",
+      "commercial",
+      "digital",
+      "community",
+      "caregiving",
+      "contractual",
+      "self_declared"
+    ],
+    "status": [
+      "proposed",
+      "active",
+      "paused",
+      "ended",
+      "disputed",
+      "unverified",
+      "verified",
+      "historical",
+      "revoked"
+    ],
+    "temporality": [
+      "current",
+      "former",
+      "temporary",
+      "permanent",
+      "recurring",
+      "time_bounded",
+      "unknown"
+    ],
+    "direction": [
+      "directed",
+      "reciprocal",
+      "mutual",
+      "one_way",
+      "unknown"
+    ],
+    "lineage": [
+      "maternal",
+      "paternal",
+      "both",
+      "non_kin",
+      "not_applicable"
+    ],
+    "generation": [
+      "same_generation",
+      "one_generation_up",
+      "one_generation_down",
+      "multiple_generations_up",
+      "multiple_generations_down",
+      "not_applicable"
+    ],
+    "evidence": [
+      "self_attested",
+      "documented",
+      "third_party_attested",
+      "registry_verified",
+      "contractual_evidence",
+      "unverified",
+      "disputed"
+    ],
+    "jurisdiction": [
+      "global",
+      "country",
+      "state_or_province",
+      "local",
+      "community_custom",
+      "cross_border",
+      "not_applicable"
+    ]
+  },
+  "cross_cutting_requirements": [
+    "Use stable language-neutral identifiers and localized English, Hindi and regional labels.",
+    "Keep person/entity identity separate from roles, attributes, life stage and relationship edges.",
+    "Represent each relationship as a typed edge with subject, predicate, object, direction, basis, status, valid time, source and jurisdiction where applicable.",
+    "Support multiple concurrent roles and relationships; do not impose a universal life sequence.",
+    "Separate kinship terms from gender and age descriptors.",
+    "Preserve cultural distinctions such as paternal versus maternal lineage and region-specific Indian kinship vocabulary.",
+    "Distinguish legal, biological, genetic, gestational, adoptive, foster, step, social and self-declared ties.",
+    "Record provenance and verification state; never claim a real-world relationship solely from a category or name.",
+    "Apply privacy, lawful-purpose, minimization, access-control and consent requirements to personal data.",
+    "Adult intimacy and sexual-health areas apply only to adults and require consent, safety and applicable legal compliance.",
+    "Treat synonyms and translations as labels or aliases, not duplicate domain entities or duplicate folders.",
+    "Extend through reviewed taxonomy changes; do not create placeholder files merely to inflate counts."
+  ],
+  "implementation_guidance": {
+    "api": "Expose validated read-only discovery and lookup contracts; write operations require a separately reviewed security and persistence design.",
+    "core": "Own canonical semantics, identifiers, validation rules, lifecycle definitions and provenance requirements.",
+    "api_core_alignment": "Both packages reference this same master inventory version; their code and package layouts remain implementation-specific.",
+    "count_policy": "Report folders, files, domains, subdomains and role identifiers as separate measured counts. Never combine or estimate them as one total."
+  }
+}

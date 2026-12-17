@@ -1,23 +1,25 @@
-# Google Ecosystem CI — Root Entry Points
+# Google Ecosystem CI
 
-Run the top-level Google Ecosystem Python suite:
+This directory provides the backend Python/PHP orchestrator for Google Ecosystem CI.
+
+Run the top-level Python suite:
 ```bash
-python ci_google_ecosystem/ci_google_ecosystem.py google
+python backend/ci_google_ecosystem/ci_google_ecosystem.py google
 ```
 
 Run the PHP contract suite:
 ```bash
-php ci_google_ecosystem/ci_google_ecosystem.php php
+php backend/ci_google_ecosystem/ci_google_ecosystem.php php
 ```
 
 Run both top-level suites:
 ```bash
-php ci_google_ecosystem/ci_google_ecosystem.php google
+php backend/ci_google_ecosystem/ci_google_ecosystem.php google
 ```
 
 Run all eight Google ecosystem suites:
 ```bash
-php ci_google_ecosystem/ci_google_ecosystem.php all
+php backend/ci_google_ecosystem/ci_google_ecosystem.php all
 ```
 
-The Python and PHP test sources are organized under `backend/test/test_google_ecosystem/py/` and `backend/test/test_google_ecosystem/php/`. Root entry points delegate to `backend/ci_google_ecosystem/`. Tests are offline by default and do not imply live Google service connectivity.
+Python tests live in `backend/test/test_google_ecosystem/py/`; PHP tests live in `backend/test/test_google_ecosystem/php/`. The suites validate offline repository contracts and do not claim live Google account or API connectivity.

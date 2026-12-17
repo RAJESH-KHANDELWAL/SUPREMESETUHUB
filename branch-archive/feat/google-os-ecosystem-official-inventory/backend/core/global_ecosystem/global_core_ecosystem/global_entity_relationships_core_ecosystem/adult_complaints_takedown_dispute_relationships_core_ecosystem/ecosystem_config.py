@@ -1,0 +1,8 @@
+"""Category configuration for Adult Complaints Takedown Dispute Relationships."""
+CATEGORY_KEY = "adult_complaints_takedown_dispute_relationships"
+CATEGORY_NAME = "Adult Complaints Takedown Dispute Relationships"
+ECOSYSTEM_ID = "ADULT-COMPLAINTS-TAKEDOWN-DISPUTE-RELATIONSHIPS-CORE-ECOSYSTEM"
+PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
+IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
+PERSISTENCE_ENABLED = False
+LIVE_INTEGRATION_VERIFIED = False

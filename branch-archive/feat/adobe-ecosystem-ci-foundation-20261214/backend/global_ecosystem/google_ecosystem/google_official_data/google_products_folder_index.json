@@ -1,0 +1,775 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "catalog_id": "GOOGLE_PRODUCTS_DIRECTORY_FOLDER_INDEX",
+  "source_url": "https://about.google/products/",
+  "source_snapshot": "google_products_directory.json",
+  "retrieved_date": "2026-12-04",
+  "count_semantics": "109 exact display names deduplicated across overlapping official directory filters; snapshot count, not a complete lifetime or all-products total.",
+  "folder_count": 109,
+  "products": [
+    {
+      "display_name": "Android",
+      "folder": "android",
+      "path": "products/android/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Android Auto",
+      "folder": "android_auto",
+      "path": "products/android_auto/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Android TV",
+      "folder": "android_tv",
+      "path": "products/android_tv/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Cars with Google built-in",
+      "folder": "cars_with_google_built_in",
+      "path": "products/cars_with_google_built_in/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Chrome",
+      "folder": "chrome",
+      "path": "products/chrome/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Chromebook and ChromeOS",
+      "folder": "chromebook_and_chromeos",
+      "path": "products/chromebook_and_chromeos/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Contacts",
+      "folder": "contacts",
+      "path": "products/contacts/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Digital Wellbeing",
+      "folder": "digital_wellbeing",
+      "path": "products/digital_wellbeing/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Files",
+      "folder": "files",
+      "path": "products/files/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Finance",
+      "folder": "finance",
+      "path": "products/finance/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Find Hub",
+      "folder": "find_hub",
+      "path": "products/find_hub/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Fitbit",
+      "folder": "fitbit",
+      "path": "products/fitbit/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Flights",
+      "folder": "flights",
+      "path": "products/flights/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Gboard",
+      "folder": "gboard",
+      "path": "products/gboard/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Gemini",
+      "folder": "gemini",
+      "path": "products/gemini/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Gmail",
+      "folder": "gmail",
+      "path": "products/gmail/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Arts & Culture",
+      "folder": "google_arts_and_culture",
+      "path": "products/google_arts_and_culture/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Assistant",
+      "folder": "google_assistant",
+      "path": "products/google_assistant/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Authenticator",
+      "folder": "google_authenticator",
+      "path": "products/google_authenticator/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Beam",
+      "folder": "google_beam",
+      "path": "products/google_beam/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Googlebook",
+      "folder": "googlebook",
+      "path": "products/googlebook/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Calendar",
+      "folder": "google_calendar",
+      "path": "products/google_calendar/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Cast",
+      "folder": "google_cast",
+      "path": "products/google_cast/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Chat",
+      "folder": "google_chat",
+      "path": "products/google_chat/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Classroom",
+      "folder": "google_classroom",
+      "path": "products/google_classroom/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Docs",
+      "folder": "google_docs",
+      "path": "products/google_docs/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Drive",
+      "folder": "google_drive",
+      "path": "products/google_drive/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Earth",
+      "folder": "google_earth",
+      "path": "products/google_earth/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Family Link",
+      "folder": "google_family_link",
+      "path": "products/google_family_link/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Fi Wireless",
+      "folder": "google_fi_wireless",
+      "path": "products/google_fi_wireless/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Fit",
+      "folder": "google_fit",
+      "path": "products/google_fit/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Fonts",
+      "folder": "google_fonts",
+      "path": "products/google_fonts/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Forms",
+      "folder": "google_forms",
+      "path": "products/google_forms/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Home",
+      "folder": "google_home",
+      "path": "products/google_home/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Keep",
+      "folder": "google_keep",
+      "path": "products/google_keep/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Maps",
+      "folder": "google_maps",
+      "path": "products/google_maps/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Meet",
+      "folder": "google_meet",
+      "path": "products/google_meet/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Messages",
+      "folder": "google_messages",
+      "path": "products/google_messages/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Nest",
+      "folder": "google_nest",
+      "path": "products/google_nest/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google News",
+      "folder": "google_news",
+      "path": "products/google_news/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google One",
+      "folder": "google_one",
+      "path": "products/google_one/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Pay",
+      "folder": "google_pay",
+      "path": "products/google_pay/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Photos",
+      "folder": "google_photos",
+      "path": "products/google_photos/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Play",
+      "folder": "google_play",
+      "path": "products/google_play/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Play Books",
+      "folder": "google_play_books",
+      "path": "products/google_play_books/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Play Games",
+      "folder": "google_play_games",
+      "path": "products/google_play_games/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Play Pass",
+      "folder": "google_play_pass",
+      "path": "products/google_play_pass/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Play Protect",
+      "folder": "google_play_protect",
+      "path": "products/google_play_protect/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Sheets",
+      "folder": "google_sheets",
+      "path": "products/google_sheets/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Sites",
+      "folder": "google_sites",
+      "path": "products/google_sites/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Slides",
+      "folder": "google_slides",
+      "path": "products/google_slides/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Tasks",
+      "folder": "google_tasks",
+      "path": "products/google_tasks/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Translate",
+      "folder": "google_translate",
+      "path": "products/google_translate/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Trends",
+      "folder": "google_trends",
+      "path": "products/google_trends/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google TV",
+      "folder": "google_tv",
+      "path": "products/google_tv/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google TV Streamer",
+      "folder": "google_tv_streamer",
+      "path": "products/google_tv_streamer/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Voice",
+      "folder": "google_voice",
+      "path": "products/google_voice/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Wallet",
+      "folder": "google_wallet",
+      "path": "products/google_wallet/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Workspace",
+      "folder": "google_workspace",
+      "path": "products/google_workspace/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Lens",
+      "folder": "lens",
+      "path": "products/lens/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Gemini Notebook",
+      "folder": "gemini_notebook",
+      "path": "products/gemini_notebook/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Pixel",
+      "folder": "pixel",
+      "path": "products/pixel/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Pixel Buds",
+      "folder": "pixel_buds",
+      "path": "products/pixel_buds/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Pixel Tablet",
+      "folder": "pixel_tablet",
+      "path": "products/pixel_tablet/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Pixel Watch",
+      "folder": "pixel_watch",
+      "path": "products/pixel_watch/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Scholar",
+      "folder": "scholar",
+      "path": "products/scholar/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Search",
+      "folder": "search",
+      "path": "products/search/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Shopping",
+      "folder": "shopping",
+      "path": "products/shopping/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Street View",
+      "folder": "street_view",
+      "path": "products/street_view/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Travel",
+      "folder": "travel",
+      "path": "products/travel/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Waze",
+      "folder": "waze",
+      "path": "products/waze/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Wear OS by Google",
+      "folder": "wear_os_by_google",
+      "path": "products/wear_os_by_google/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "YouTube",
+      "folder": "youtube",
+      "path": "products/youtube/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "YouTube Kids",
+      "folder": "youtube_kids",
+      "path": "products/youtube_kids/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "YouTube Music",
+      "folder": "youtube_music",
+      "path": "products/youtube_music/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "YouTube TV",
+      "folder": "youtube_tv",
+      "path": "products/youtube_tv/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Android Enterprise",
+      "folder": "android_enterprise",
+      "path": "products/android_enterprise/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Blogger",
+      "folder": "blogger",
+      "path": "products/blogger/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Business Profile",
+      "folder": "business_profile",
+      "path": "products/business_profile/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Chrome Enterprise",
+      "folder": "chrome_enterprise",
+      "path": "products/chrome_enterprise/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "ChromeOS",
+      "folder": "chromeos",
+      "path": "products/chromeos/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Demand Gen",
+      "folder": "demand_gen",
+      "path": "products/demand_gen/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Ads",
+      "folder": "google_ads",
+      "path": "products/google_ads/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google AdMob",
+      "folder": "google_admob",
+      "path": "products/google_admob/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google AdSense",
+      "folder": "google_adsense",
+      "path": "products/google_adsense/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Ad Manager",
+      "folder": "google_ad_manager",
+      "path": "products/google_ad_manager/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Analytics",
+      "folder": "google_analytics",
+      "path": "products/google_analytics/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Cloud",
+      "folder": "google_cloud",
+      "path": "products/google_cloud/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Maps Platform",
+      "folder": "google_maps_platform",
+      "path": "products/google_maps_platform/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Marketing Platform",
+      "folder": "google_marketing_platform",
+      "path": "products/google_marketing_platform/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Search Console",
+      "folder": "google_search_console",
+      "path": "products/google_search_console/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Local Services Ads",
+      "folder": "local_services_ads",
+      "path": "products/local_services_ads/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Manufacturer Center",
+      "folder": "manufacturer_center",
+      "path": "products/manufacturer_center/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Merchant Center",
+      "folder": "merchant_center",
+      "path": "products/merchant_center/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Performance Max",
+      "folder": "performance_max",
+      "path": "products/performance_max/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Pixel for Business",
+      "folder": "pixel_for_business",
+      "path": "products/pixel_for_business/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Search Ads",
+      "folder": "search_ads",
+      "path": "products/search_ads/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Shopping Ads",
+      "folder": "shopping_ads",
+      "path": "products/shopping_ads/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Tag Manager",
+      "folder": "tag_manager",
+      "path": "products/tag_manager/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "YouTube Ads",
+      "folder": "youtube_ads",
+      "path": "products/youtube_ads/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "AI for Developers",
+      "folder": "ai_for_developers",
+      "path": "products/ai_for_developers/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Cloud Computing",
+      "folder": "cloud_computing",
+      "path": "products/cloud_computing/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Firebase",
+      "folder": "firebase",
+      "path": "products/firebase/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Flutter",
+      "folder": "flutter",
+      "path": "products/flutter/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google for Developers",
+      "folder": "google_for_developers",
+      "path": "products/google_for_developers/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Google Identity Platform",
+      "folder": "google_identity_platform",
+      "path": "products/google_identity_platform/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Interactive Media Ads",
+      "folder": "interactive_media_ads",
+      "path": "products/interactive_media_ads/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "TensorFlow",
+      "folder": "tensorflow",
+      "path": "products/tensorflow/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    },
+    {
+      "display_name": "Web",
+      "folder": "web",
+      "path": "products/web/README.md",
+      "directory_membership": "verified_in_snapshot",
+      "detailed_profile_status": "pending_product_specific_official_source_verification"
+    }
+  ]
+}

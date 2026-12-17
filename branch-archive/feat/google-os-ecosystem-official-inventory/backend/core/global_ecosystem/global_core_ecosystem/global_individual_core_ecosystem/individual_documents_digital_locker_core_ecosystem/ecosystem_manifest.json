@@ -1,0 +1,20 @@
+{
+  "module_id": "individual_documents_digital_locker",
+  "api_module_id": "individual_documents_digital_locker_api_ecosystem",
+  "core_module_id": "individual_documents_digital_locker_core_ecosystem",
+  "standard": "google-product-core-pattern",
+  "status": "scaffold",
+  "external_integrations_enabled": false,
+  "components": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

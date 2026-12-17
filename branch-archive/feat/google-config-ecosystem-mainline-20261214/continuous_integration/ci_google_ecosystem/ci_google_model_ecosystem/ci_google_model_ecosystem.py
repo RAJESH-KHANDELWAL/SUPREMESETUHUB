@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""Repository-root entry point for Google model ecosystem CI."""
+from pathlib import Path
+import subprocess
+import sys
+root = Path(__file__).resolve().parents[3]
+runner = root / "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py"
+if not runner.is_file(): raise SystemExit("Canonical backend Google CI runner is missing.")
+raise SystemExit(subprocess.run([sys.executable, str(runner), "model"], cwd=root, check=False).returncode)

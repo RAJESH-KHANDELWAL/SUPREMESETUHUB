@@ -1,0 +1,6 @@
+"""Offline CORE facade: OpenSRS."""
+PROVIDER_ID="opensrs"
+PROVIDER_NAME="OpenSRS"
+CATEGORY="registrar_reseller"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

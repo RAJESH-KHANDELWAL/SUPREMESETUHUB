@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Maps",
+    "slug": "maps",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Maps Platform API references (limited extension scope)",
+      "url": "https://developers.google.com/maps/documentation/places/web-service/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Maps extension scope is limited to documented Places API New, Routes API v2, Maps Static API, Street View Static/Publish APIs and Navigation Connect. It does not claim coverage of every Maps Platform SDK or service."
+    },
+    {
+      "name": "Routes API v2 REST reference",
+      "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents route computation and route matrices."
+    },
+    {
+      "name": "Maps Static API reference",
+      "url": "https://developers.google.com/maps/documentation/maps-static/reference",
+      "source_owner": "Google",
+      "evidence": "Documents static map image requests and map metadata."
+    },
+    {
+      "name": "Street View Publish API reference",
+      "url": "https://developers.google.com/streetview/publish/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents 360-degree photo and photo-sequence publishing operations."
+    },
+    {
+      "name": "Navigation Connect API REST reference",
+      "url": "https://developers.google.com/maps/documentation/navigation/connect/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents creation and retrieval of server-tracked trips, trip authorization tokens, trip state and execution data; Navigation Connect is a limited-availability preview API requiring OAuth/service-account authorization and app verification."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official SDK/API evidence is mapped only. API keys/OAuth, billing, app verification, driver consent and product-specific permissions remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

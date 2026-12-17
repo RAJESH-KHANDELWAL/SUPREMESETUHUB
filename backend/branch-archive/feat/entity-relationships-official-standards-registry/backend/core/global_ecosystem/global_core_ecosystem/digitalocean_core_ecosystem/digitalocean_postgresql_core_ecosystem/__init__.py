@@ -1,1 +1,0 @@
-"""PostgreSQL DigitalOcean CORE package."""

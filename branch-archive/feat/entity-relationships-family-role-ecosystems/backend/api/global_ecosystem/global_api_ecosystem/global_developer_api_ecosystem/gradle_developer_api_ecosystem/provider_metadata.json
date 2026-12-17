@@ -1,0 +1,13 @@
+{
+  "provider_id": "gradle",
+  "name": "Gradle",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "build_and_package_tooling",
+  "documentation_url": "https://docs.gradle.org/current/userguide/userguide.html",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false,
+  "api_integration_status": "NOT_CONFIGURED",
+  "api_surface_verification": "NOT_VERIFIED_PER_PRODUCT_AND_EDITION",
+  "network_calls_enabled": false
+}

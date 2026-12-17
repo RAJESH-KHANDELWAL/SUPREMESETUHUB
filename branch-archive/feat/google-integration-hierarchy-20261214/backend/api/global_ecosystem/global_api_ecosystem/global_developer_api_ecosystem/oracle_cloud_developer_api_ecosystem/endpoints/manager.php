@@ -1,0 +1,3 @@
+<?php
+/** endpoints metadata for Oracle Cloud Infrastructure Developer API. */
+function get_oracle_cloud_developer_api_endpoints_metadata(): array { return ['schema_version' => '1.0.0', 'ecosystem_id' => 'GLOBAL-DEVELOPER-ORACLE_CLOUD-ENDPOINTS-API', 'provider_id' => 'oracle_cloud', 'module_id' => 'endpoints', 'layer' => 'API', 'responsibility' => 'endpoints integration contract metadata for Oracle Cloud Infrastructure; provider-specific endpoints and schemas require verification.', 'implementation_status' => 'METADATA_ONLY', 'integration_status' => 'NOT_CONFIGURED', 'network_calls_enabled' => false]; }

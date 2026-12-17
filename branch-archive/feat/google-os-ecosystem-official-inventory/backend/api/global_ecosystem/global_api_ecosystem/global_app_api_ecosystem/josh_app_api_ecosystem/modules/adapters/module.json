@@ -1,0 +1,13 @@
+{
+  "provider_id": "josh",
+  "provider_name": "Josh",
+  "layer": "API",
+  "module_id": "adapters",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "Adapter contracts; no live adapters.",
+  "official_documentation_url": null,
+  "api_documentation_status": "NOT_VERIFIED",
+  "live_connection_verified": false,
+  "network_calls_enabled": false,
+  "credentials_configured": false
+}

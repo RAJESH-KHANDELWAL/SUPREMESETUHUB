@@ -1,0 +1,15 @@
+{
+  "provider": "GOOGLE",
+  "layer": "API",
+  "package": "official_catalog",
+  "purpose": "Official API discovery, API versions, methods, resources, schemas, endpoints, OAuth scopes, quotas and error metadata.",
+  "official_sources": [
+    "https://www.googleapis.com/discovery/v1/apis",
+    "https://developers.google.com/discovery/v1/getting_started",
+    "https://developers.google.com/discovery/v1/using"
+  ],
+  "source_snapshot_only": true,
+  "live_fetch_performed": false,
+  "live_connection_verified": false,
+  "credential_storage": false
+}

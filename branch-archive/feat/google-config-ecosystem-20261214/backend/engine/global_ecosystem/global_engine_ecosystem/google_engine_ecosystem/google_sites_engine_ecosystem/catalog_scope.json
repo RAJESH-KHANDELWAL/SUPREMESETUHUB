@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Sites",
+    "slug": "sites",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Sites Data API (classic Sites only; deprecated)",
+      "url": "https://developers.google.com/workspace/sites",
+      "source_owner": "Google",
+      "evidence": "The Sites Data API is deprecated and can access only classic Google Sites, not the rebuilt Sites product launched in 2016. Mapping is historical/legacy compatibility only; do not use as a new Sites integration."
+    },
+    {
+      "name": "Google Sites Data API developer guide (classic Sites)",
+      "url": "https://developers.google.com/workspace/sites/docs/developers_guide",
+      "source_owner": "Google",
+      "evidence": "Describes the single supported classic Sites Data API version and its Java, Python and HTTP/XML documentation paths. This is legacy documentation only; it does not provide access to rebuilt Google Sites."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Legacy/deprecated API versions must not be used for new work; product permissions, billing, OAuth and supported-version requirements remain external prerequisites."
+  }
+}

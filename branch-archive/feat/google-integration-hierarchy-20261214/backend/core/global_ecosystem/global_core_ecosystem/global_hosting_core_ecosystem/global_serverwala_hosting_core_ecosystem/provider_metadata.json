@@ -1,0 +1,20 @@
+{
+  "provider_id": "global_serverwala",
+  "provider_name": "SERVERWALA",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "live_connection_verified": false,
+  "modules": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

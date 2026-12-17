@@ -1,0 +1,59 @@
+{
+  "generated_by": "generated_by: build_global_entity_relationship_coverage.py",
+  "schema_version": "1.0.0",
+  "artifact_type": "API_QUERY_CONTRACT",
+  "coverage_id": "caregiving_guardianship.legal_guardians",
+  "domain_id": "caregiving_guardianship",
+  "coverage_area": "legal guardians",
+  "route": "/api/v1/global-entity-relationships/caregiving_guardianship/legal_guardians",
+  "method": "GET",
+  "query_parameters": [
+    {
+      "name": "subject_entity_id",
+      "type": "string",
+      "required": false
+    },
+    {
+      "name": "predicate_id",
+      "type": "string",
+      "required": false
+    },
+    {
+      "name": "object_entity_id",
+      "type": "string",
+      "required": false
+    },
+    {
+      "name": "relationship_basis",
+      "type": "string",
+      "required": false
+    },
+    {
+      "name": "relationship_status",
+      "type": "string",
+      "required": false
+    },
+    {
+      "name": "jurisdiction",
+      "type": "string",
+      "required": false
+    },
+    {
+      "name": "valid_at",
+      "type": "date-time",
+      "required": false
+    }
+  ],
+  "pagination": {
+    "cursor": "opaque",
+    "limit_default": 50,
+    "limit_max": 200
+  },
+  "response_envelope": [
+    "items",
+    "next_cursor",
+    "provenance"
+  ],
+  "authorization": "must_follow_parent_api_policy",
+  "implementation_status": "CONTRACT_ONLY_NO_LIVE_ROUTE_CLAIM"
+}

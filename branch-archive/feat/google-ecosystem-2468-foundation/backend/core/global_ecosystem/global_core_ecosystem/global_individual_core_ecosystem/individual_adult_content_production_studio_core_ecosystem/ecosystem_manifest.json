@@ -1,0 +1,20 @@
+{
+  "module_id": "individual_adult_content_production_studio",
+  "api_module_id": "individual_adult_content_production_studio_api_ecosystem",
+  "core_module_id": "individual_adult_content_production_studio_core_ecosystem",
+  "standard": "google-product-core-pattern",
+  "status": "scaffold",
+  "external_integrations_enabled": false,
+  "components": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

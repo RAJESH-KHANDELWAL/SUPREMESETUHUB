@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Shopping",
+    "slug": "shopping",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Merchant API REST reference (merchant-side Shopping integration)",
+      "url": "https://developers.google.com/merchant/api/reference/rest",
+      "source_owner": "Google",
+      "evidence": "The Merchant API is the supported merchant-side interface for product, inventory, promotion and reporting data used across Google shopping surfaces. This does not provide an API to browse or automate the consumer Google Shopping UI."
+    },
+    {
+      "name": "Overview of Merchant API",
+      "url": "https://developers.google.com/merchant/api/overview",
+      "source_owner": "Google",
+      "evidence": "Describes Merchant API sub-APIs and merchant-side automation for accounts, products, inventories, data sources, promotions, reports and notifications, including OAuth/service-account authentication and project/account linking prerequisites."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API/SDK evidence is mapped only and intentionally bounded to the documented scope. IAM permissions, billing, platform support and service-specific authorization remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "module": "services",
+  "provider_id": "hostitsmart",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "generated_by": "generated_by: build_global_entity_relationship_coverage.py",
+  "schema_version": "1.0.0",
+  "artifact_type": "API_RELATIONSHIP_COVERAGE_CONTRACT",
+  "coverage_id": "peer_social_network.group_member",
+  "domain_id": "peer_social_network",
+  "domain_label": "Peer groups and social networks",
+  "coverage_area": "group member",
+  "resource": "relationship_edges",
+  "http_method": "GET",
+  "access_mode": "read_only",
+  "request_identity": [
+    "subject_entity_id",
+    "predicate_id",
+    "object_entity_id"
+  ],
+  "optional_context": [
+    "relationship_basis",
+    "relationship_status",
+    "valid_at",
+    "jurisdiction",
+    "source_ref"
+  ],
+  "response_provenance": [
+    "source_type",
+    "source_ref",
+    "observed_at",
+    "effective_from",
+    "effective_to",
+    "jurisdiction",
+    "verification_status"
+  ],
+  "safety_constraints": [
+    "data_minimization",
+    "lawful_purpose",
+    "consent_when_required",
+    "no_sensitive_inference",
+    "no_claim_of_real_world_verification"
+  ],
+  "implementation_status": "CONTRACT_ONLY_NO_LIVE_ENDPOINT_CLAIM"
+}

@@ -1,0 +1,1 @@
+"""Agriculture ecosystem contract tests."""

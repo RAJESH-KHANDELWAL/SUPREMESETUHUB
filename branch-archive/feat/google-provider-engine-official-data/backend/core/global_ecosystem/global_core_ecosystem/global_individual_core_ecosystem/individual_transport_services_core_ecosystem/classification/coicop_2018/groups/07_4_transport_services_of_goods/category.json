@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "07.4",
+  "title": "TRANSPORT SERVICES OF GOODS",
+  "level": "group",
+  "parent_code": "07",
+  "children": [
+    {
+      "code": "07.4.1",
+      "title": "Postal and courier services (S)",
+      "level": "class"
+    },
+    {
+      "code": "07.4.9",
+      "title": "Other transport of goods (S)",
+      "level": "class"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "CORE",
+  "status": "taxonomy_scaffold_only",
+  "contract": "Canonical classification and provider-neutral domain metadata; no live execution is implied."
+}

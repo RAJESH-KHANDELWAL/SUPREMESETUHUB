@@ -1,0 +1,10 @@
+{
+  "provider_id": "pypi",
+  "name": "Python Package Index",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "artifact_and_package_management",
+  "documentation_url": "https://warehouse.pypa.io/api-reference/",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false
+}

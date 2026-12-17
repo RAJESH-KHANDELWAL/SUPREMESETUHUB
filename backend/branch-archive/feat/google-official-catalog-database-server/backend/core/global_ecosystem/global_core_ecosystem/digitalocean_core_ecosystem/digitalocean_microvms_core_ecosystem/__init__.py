@@ -1,1 +1,0 @@
-"""MicroVMs DigitalOcean CORE package."""

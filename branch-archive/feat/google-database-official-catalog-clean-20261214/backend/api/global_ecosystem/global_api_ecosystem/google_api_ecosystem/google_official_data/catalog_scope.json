@@ -1,0 +1,24 @@
+{
+  "provider": "Google",
+  "repository_domain": "api",
+  "domain_label": "API",
+  "scope": "Google APIs, API Discovery API/version records, API documentation and official developer API references. Do not treat a product directory entry as proof that a public API exists.",
+  "classification_source": "repository-defined; not a Google-published category",
+  "canonical_registry": "backend/global_ecosystem/google_ecosystem/official_source_registry.json",
+  "official_source_ids": [
+    "about_google_products",
+    "google_cloud_products",
+    "google_cloud_product_reference",
+    "google_developer_products",
+    "google_workspace_developer_products",
+    "google_api_discovery"
+  ],
+  "mapping_status": "NOT_MAPPED",
+  "global_google_product_total": null,
+  "policy": [
+    "Do not infer an official product from a folder name.",
+    "Preserve source URL, retrieval timestamp, source-specific count semantics and API version.",
+    "Map a record into this domain only when official Google documentation supports the capability.",
+    "Do not count overlapping directories as unique Google products."
+  ]
+}

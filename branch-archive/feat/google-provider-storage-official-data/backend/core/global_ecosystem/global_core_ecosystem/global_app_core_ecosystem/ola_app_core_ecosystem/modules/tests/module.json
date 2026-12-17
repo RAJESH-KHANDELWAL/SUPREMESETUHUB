@@ -1,0 +1,10 @@
+{
+  "provider_id": "ola",
+  "provider_name": "Ola",
+  "layer": "CORE",
+  "module_id": "tests",
+  "status": "CATALOG_DEFINED",
+  "responsibility": "Offline metadata and contract validation only.",
+  "network_calls": false,
+  "credential_storage": false
+}

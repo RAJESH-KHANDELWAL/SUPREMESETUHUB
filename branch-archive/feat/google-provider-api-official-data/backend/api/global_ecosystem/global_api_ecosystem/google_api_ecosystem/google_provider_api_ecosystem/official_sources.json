@@ -1,0 +1,27 @@
+{
+  "provider": "Google",
+  "classification": "google_owned_public_api_metadata_only",
+  "sources": [
+    {
+      "source_id": "google_api_discovery_directory",
+      "name": "Google APIs Discovery Directory",
+      "owner": "Google",
+      "url": "https://www.googleapis.com/discovery/v1/apis",
+      "documentation_url": "https://developers.google.com/discovery/v1/getting_started",
+      "scope": "Public directory of API name/version entries supported by Google's API Discovery Service."
+    },
+    {
+      "source_id": "google_api_discovery_document_reference",
+      "name": "Google API Discovery Document reference",
+      "owner": "Google",
+      "url": "https://developers.google.com/discovery/v1/reference/apis",
+      "scope": "Official reference for fields returned by the Discovery API, including API identity, documentation links, versions and Discovery document URLs."
+    }
+  ],
+  "evidence_rules": [
+    "Only Google-owned public sources substantiate provider facts.",
+    "Preserve the API IDs, names, versions and URLs returned by Google.",
+    "A directory entry is not proof of API enablement, authorization, entitlement or live API connectivity.",
+    "Do not claim the Discovery Directory is a complete inventory of every Google API surface."
+  ]
+}

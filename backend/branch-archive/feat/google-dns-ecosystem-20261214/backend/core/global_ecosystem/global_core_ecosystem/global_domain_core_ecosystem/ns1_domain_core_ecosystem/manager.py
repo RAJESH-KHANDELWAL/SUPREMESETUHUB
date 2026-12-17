@@ -1,6 +1,0 @@
-"""Offline CORE facade: NS1 Connect."""
-PROVIDER_ID="ns1"
-PROVIDER_NAME="NS1 Connect"
-CATEGORY="managed_dns"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

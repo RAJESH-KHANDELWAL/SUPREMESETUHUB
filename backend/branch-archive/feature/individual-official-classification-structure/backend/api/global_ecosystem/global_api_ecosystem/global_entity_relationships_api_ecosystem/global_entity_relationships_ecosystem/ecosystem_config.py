@@ -1,9 +1,0 @@
-"""API category configuration for Global Entity Relationships."""
-CATEGORY_KEY = "global_entity_relationships"
-CATEGORY_NAME = "Global Entity Relationships"
-ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM"
-CORE_PACKAGE = "global_entity_relationships_core_ecosystem"
-IMPLEMENTED_OPERATIONS = ["CATEGORY_STATUS_METADATA"]
-WRITE_OPERATIONS_ENABLED = False
-LIVE_EXTERNAL_INTEGRATION_VERIFIED = False

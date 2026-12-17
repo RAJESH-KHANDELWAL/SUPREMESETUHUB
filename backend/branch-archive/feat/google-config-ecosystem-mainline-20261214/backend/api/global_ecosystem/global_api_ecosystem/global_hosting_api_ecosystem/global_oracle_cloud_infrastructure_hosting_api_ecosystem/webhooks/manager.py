@@ -1,6 +1,0 @@
-"""Webhooks module manager for ORACLE CLOUD INFRASTRUCTURE Hosting API."""
-MODULE_NAME = "webhooks"
-PROVIDER_ID = "global_oracle_cloud_infrastructure"
-MODULE_STATUS = "STRUCTURE_READY"
-def module_metadata():
-    return {"module": MODULE_NAME, "provider_id": PROVIDER_ID, "status": MODULE_STATUS}

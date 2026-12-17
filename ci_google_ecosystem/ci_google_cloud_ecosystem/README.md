@@ -1,3 +1,5 @@
 # GOOGLE CLOUD ECOSYSTEM CI
 
-Root entry points delegate to `backend/ci_google_ecosystem/ci_google_cloud_ecosystem/`. Run the Python or PHP runner from the repository root. Validation is local and contract-based; it does not establish live Google connectivity.
+Canonical Python and PHP entry points for Google CLOUD validation.
+
+Run from repository root using the matching files in this folder. Root entry points delegate to this backend implementation. Checks cover local repository tests and contracts only; no live Google service connectivity is claimed.

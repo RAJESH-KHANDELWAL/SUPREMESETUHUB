@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product_id": "photos",
+  "product_name": "Google Photos",
+  "core_package": "google_photos_core_ecosystem",
+  "technical_domain": "photo_video_library_and_media_management",
+  "related_ecosystems": [
+    "google_photos_api_ecosystem",
+    "google_storage_ecosystem",
+    "google_workspace_core_ecosystem"
+  ],
+  "official_product_directory": "https://about.google/products/",
+  "mapping_status": "official_product_listing_recorded_technical_capability_mapping_pending",
+  "live_connection_verified": false,
+  "security_note": "No personal photos, videos, albums, or account data are accessed by this metadata manager."
+}

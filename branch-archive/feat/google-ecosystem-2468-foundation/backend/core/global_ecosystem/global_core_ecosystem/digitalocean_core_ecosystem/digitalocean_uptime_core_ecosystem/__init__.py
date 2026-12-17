@@ -1,0 +1,1 @@
+"""Uptime DigitalOcean CORE package."""

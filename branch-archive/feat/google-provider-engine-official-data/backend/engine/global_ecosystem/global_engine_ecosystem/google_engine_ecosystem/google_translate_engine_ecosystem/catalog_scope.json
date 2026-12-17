@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Translation",
+    "slug": "translate",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Cloud Translation API REST reference",
+      "url": "https://cloud.google.com/translate/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents v3 projects and locations methods for text/document translation, language detection, supported languages, glossaries and models."
+    },
+    {
+      "name": "Cloud Translation v3 projects translateText method",
+      "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects/translateText",
+      "source_owner": "Google",
+      "evidence": "Documents synchronous text translation."
+    },
+    {
+      "name": "Cloud Translation v3 projects detectLanguage method",
+      "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects/detectLanguage",
+      "source_owner": "Google",
+      "evidence": "Documents source-language detection."
+    },
+    {
+      "name": "Cloud Translation v3 projects supportedLanguages method",
+      "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects/supportedLanguages",
+      "source_owner": "Google",
+      "evidence": "Documents retrieval of supported translation languages."
+    },
+    {
+      "name": "Cloud Translation v3 locations translateDocument method",
+      "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects.locations/translateDocument",
+      "source_owner": "Google",
+      "evidence": "Documents synchronous document translation."
+    },
+    {
+      "name": "Cloud Translation v3 locations glossaries resource",
+      "url": "https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects.locations.glossaries",
+      "source_owner": "Google",
+      "evidence": "Documents glossary create/get/list/patch/delete operations."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components."
+}

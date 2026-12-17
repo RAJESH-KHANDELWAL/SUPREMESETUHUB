@@ -1,0 +1,941 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem_id": "GLOBAL-DEVELOPER-CORE-ECOSYSTEM",
+  "provider_count": 65,
+  "category_count": 20,
+  "inventory_policy": "Curated developer platforms, source control, IDEs, languages, build/package tooling, cloud developer platforms, CI/CD, API lifecycle, infrastructure automation, containers, security, observability and internal developer platforms. Catalog registration is not a live integration.",
+  "categories": [
+    "ai_developer_platform",
+    "api_design_testing_and_management",
+    "artifact_and_package_management",
+    "backend_as_a_service",
+    "build_and_package_tooling",
+    "ci_cd_and_release_automation",
+    "cloud_developer_platforms",
+    "code_quality_and_security",
+    "collaboration_and_work_management",
+    "configuration_and_automation",
+    "containers_and_orchestration",
+    "developer_ide_and_coding_agents",
+    "infrastructure_as_code",
+    "internal_developer_platforms",
+    "mobile_platforms",
+    "observability_and_monitoring",
+    "observability_and_search",
+    "programming_languages_and_runtimes",
+    "source_control_and_code_hosting",
+    "web_servers_and_networking"
+  ],
+  "providers": [
+    {
+      "provider_id": "anthropic",
+      "name": "Anthropic",
+      "category": "ai_developer_platform",
+      "package_path": "anthropic_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.anthropic.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "apple",
+      "name": "Apple Developer",
+      "category": "mobile_platforms",
+      "package_path": "apple_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://developer.apple.com/documentation/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "atlassian",
+      "name": "Atlassian Developer",
+      "category": "collaboration_and_work_management",
+      "package_path": "atlassian_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://developer.atlassian.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "aws",
+      "name": "AWS Developer Tools",
+      "category": "cloud_developer_platforms",
+      "package_path": "aws_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.aws.amazon.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "cohere",
+      "name": "Cohere",
+      "category": "ai_developer_platform",
+      "package_path": "cohere_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.cohere.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "deepseek",
+      "name": "DeepSeek",
+      "category": "ai_developer_platform",
+      "package_path": "deepseek_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://api-docs.deepseek.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "github",
+      "name": "GitHub",
+      "category": "source_control_and_code_hosting",
+      "package_path": "github_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.github.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "google",
+      "name": "Google for Developers",
+      "category": "cloud_developer_platforms",
+      "package_path": "google_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://developers.google.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "huggingface",
+      "name": "Hugging Face",
+      "category": "ai_developer_platform",
+      "package_path": "huggingface_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://huggingface.co/docs",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "microsoft",
+      "name": "Microsoft Developer",
+      "category": "cloud_developer_platforms",
+      "package_path": "microsoft_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://learn.microsoft.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "mistral",
+      "name": "Mistral AI",
+      "category": "ai_developer_platform",
+      "package_path": "mistral_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.mistral.ai/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "nvidia",
+      "name": "NVIDIA Developer",
+      "category": "ai_developer_platform",
+      "package_path": "nvidia_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.nvidia.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "openai",
+      "name": "OpenAI",
+      "category": "ai_developer_platform",
+      "package_path": "openai_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://platform.openai.com/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "ansible",
+      "name": "Ansible",
+      "category": "configuration_and_automation",
+      "package_path": "ansible_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.ansible.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "azure_devops",
+      "name": "Azure DevOps",
+      "category": "source_control_and_code_hosting",
+      "package_path": "azure_devops_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://learn.microsoft.com/en-us/azure/devops/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "bitbucket",
+      "name": "Bitbucket",
+      "category": "source_control_and_code_hosting",
+      "package_path": "bitbucket_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://developer.atlassian.com/cloud/bitbucket/rest/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "buildkite",
+      "name": "Buildkite",
+      "category": "ci_cd_and_release_automation",
+      "package_path": "buildkite_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://buildkite.com/docs",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "circleci",
+      "name": "CircleCI",
+      "category": "ci_cd_and_release_automation",
+      "package_path": "circleci_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://circleci.com/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "cloudflare",
+      "name": "Cloudflare Developers",
+      "category": "cloud_developer_platforms",
+      "package_path": "cloudflare_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://developers.cloudflare.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "codeberg",
+      "name": "Codeberg",
+      "category": "source_control_and_code_hosting",
+      "package_path": "codeberg_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.codeberg.org/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "cursor",
+      "name": "Cursor",
+      "category": "developer_ide_and_coding_agents",
+      "package_path": "cursor_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.cursor.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "datadog",
+      "name": "Datadog",
+      "category": "observability_and_monitoring",
+      "package_path": "datadog_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.datadoghq.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "digitalocean",
+      "name": "DigitalOcean",
+      "category": "cloud_developer_platforms",
+      "package_path": "digitalocean_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.digitalocean.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "docker",
+      "name": "Docker",
+      "category": "containers_and_orchestration",
+      "package_path": "docker_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.docker.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "elastic",
+      "name": "Elastic",
+      "category": "observability_and_search",
+      "package_path": "elastic_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://www.elastic.co/guide/index.html",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "firebase",
+      "name": "Firebase",
+      "category": "backend_as_a_service",
+      "package_path": "firebase_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://firebase.google.com/docs",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "flyio",
+      "name": "Fly.io",
+      "category": "cloud_developer_platforms",
+      "package_path": "flyio_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://fly.io/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "git",
+      "name": "Git",
+      "category": "source_control_and_code_hosting",
+      "package_path": "git_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://git-scm.com/docs",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "gitlab",
+      "name": "GitLab",
+      "category": "source_control_and_code_hosting",
+      "package_path": "gitlab_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.gitlab.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "grafana",
+      "name": "Grafana",
+      "category": "observability_and_monitoring",
+      "package_path": "grafana_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://grafana.com/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "gradle",
+      "name": "Gradle",
+      "category": "build_and_package_tooling",
+      "package_path": "gradle_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.gradle.org/current/userguide/userguide.html",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "hashicorp",
+      "name": "HashiCorp",
+      "category": "infrastructure_as_code",
+      "package_path": "hashicorp_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://developer.hashicorp.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "heroku",
+      "name": "Heroku",
+      "category": "cloud_developer_platforms",
+      "package_path": "heroku_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://devcenter.heroku.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "ibm",
+      "name": "IBM Cloud Developer",
+      "category": "cloud_developer_platforms",
+      "package_path": "ibm_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://cloud.ibm.com/docs",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "jetbrains",
+      "name": "JetBrains",
+      "category": "developer_ide_and_coding_agents",
+      "package_path": "jetbrains_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://www.jetbrains.com/help/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "jenkins",
+      "name": "Jenkins",
+      "category": "ci_cd_and_release_automation",
+      "package_path": "jenkins_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://www.jenkins.io/doc/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "jfrog",
+      "name": "JFrog",
+      "category": "artifact_and_package_management",
+      "package_path": "jfrog_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://jfrog.com/help/r/jfrog-rest-apis",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "containers_and_orchestration",
+      "package_path": "kubernetes_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://kubernetes.io/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "netlify",
+      "name": "Netlify",
+      "category": "cloud_developer_platforms",
+      "package_path": "netlify_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.netlify.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "newrelic",
+      "name": "New Relic",
+      "category": "observability_and_monitoring",
+      "package_path": "newrelic_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.newrelic.com/docs/apis/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "nginx",
+      "name": "NGINX",
+      "category": "web_servers_and_networking",
+      "package_path": "nginx_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://nginx.org/en/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "npm",
+      "name": "npm",
+      "category": "artifact_and_package_management",
+      "package_path": "npm_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.npmjs.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "oracle_cloud",
+      "name": "Oracle Cloud Infrastructure",
+      "category": "cloud_developer_platforms",
+      "package_path": "oracle_cloud_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.oracle.com/en-us/iaas/api/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "postman",
+      "name": "Postman",
+      "category": "api_design_testing_and_management",
+      "package_path": "postman_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://learning.postman.com/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "pulumi",
+      "name": "Pulumi",
+      "category": "infrastructure_as_code",
+      "package_path": "pulumi_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://www.pulumi.com/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "pypi",
+      "name": "Python Package Index",
+      "category": "artifact_and_package_management",
+      "package_path": "pypi_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://warehouse.pypa.io/api-reference/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "railway",
+      "name": "Railway",
+      "category": "cloud_developer_platforms",
+      "package_path": "railway_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.railway.com/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "render",
+      "name": "Render",
+      "category": "cloud_developer_platforms",
+      "package_path": "render_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://render.com/docs",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "sentry",
+      "name": "Sentry",
+      "category": "observability_and_monitoring",
+      "package_path": "sentry_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.sentry.io/api/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "sonarqube",
+      "name": "SonarQube",
+      "category": "code_quality_and_security",
+      "package_path": "sonarqube_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.sonarsource.com/sonarqube-server/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "sourcegraph",
+      "name": "Sourcegraph",
+      "category": "developer_ide_and_coding_agents",
+      "package_path": "sourcegraph_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://sourcegraph.com/docs",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "supabase",
+      "name": "Supabase",
+      "category": "backend_as_a_service",
+      "package_path": "supabase_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://supabase.com/docs/reference",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "terraform",
+      "name": "Terraform",
+      "category": "infrastructure_as_code",
+      "package_path": "terraform_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://developer.hashicorp.com/terraform/docs",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "vercel",
+      "name": "Vercel",
+      "category": "cloud_developer_platforms",
+      "package_path": "vercel_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://vercel.com/docs/rest-api",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "vscode",
+      "name": "Visual Studio Code",
+      "category": "developer_ide_and_coding_agents",
+      "package_path": "vscode_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://code.visualstudio.com/api",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "opentelemetry",
+      "name": "OpenTelemetry",
+      "category": "observability_and_monitoring",
+      "package_path": "opentelemetry_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://opentelemetry.io/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "maven",
+      "name": "Apache Maven",
+      "category": "build_and_package_tooling",
+      "package_path": "maven_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://maven.apache.org/guides/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "python",
+      "name": "Python",
+      "category": "programming_languages_and_runtimes",
+      "package_path": "python_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://docs.python.org/3/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "nodejs",
+      "name": "Node.js",
+      "category": "programming_languages_and_runtimes",
+      "package_path": "nodejs_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://nodejs.org/docs/latest/api/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "php",
+      "name": "PHP",
+      "category": "programming_languages_and_runtimes",
+      "package_path": "php_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://www.php.net/docs.php",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "ruby",
+      "name": "Ruby",
+      "category": "programming_languages_and_runtimes",
+      "package_path": "ruby_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://www.ruby-lang.org/en/documentation/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "go",
+      "name": "Go",
+      "category": "programming_languages_and_runtimes",
+      "package_path": "go_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://go.dev/doc/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "rust",
+      "name": "Rust",
+      "category": "programming_languages_and_runtimes",
+      "package_path": "rust_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://doc.rust-lang.org/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "backstage",
+      "name": "Backstage",
+      "category": "internal_developer_platforms",
+      "package_path": "backstage_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://backstage.io/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    },
+    {
+      "provider_id": "prometheus",
+      "name": "Prometheus",
+      "category": "observability_and_monitoring",
+      "package_path": "prometheus_developer_core_ecosystem",
+      "ecosystem_status": "REGISTERED",
+      "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+      "official_documentation": {
+        "url": "https://prometheus.io/docs/",
+        "reference_status": "RECORDED_NOT_INDEPENDENTLY_LIVE_VERIFIED"
+      },
+      "live_connection_verified": false,
+      "credentials_configured": false
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Kubernetes Engine API",
+    "slug": "google_kubernetes_engine",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Kubernetes Engine API v1 REST reference",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents projects, locations, clusters, node pools, server configuration and long-running operations, including create/get/list/update/delete methods."
+    },
+    {
+      "name": "GKE v1 clusters resource",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.clusters",
+      "source_owner": "Google",
+      "evidence": "Documents cluster lifecycle and configuration operations."
+    },
+    {
+      "name": "GKE v1 node pools resource",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.clusters.nodePools",
+      "source_owner": "Google",
+      "evidence": "Documents node pool create/get/list/update/delete and upgrade operations."
+    },
+    {
+      "name": "GKE v1 locations resource",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations",
+      "source_owner": "Google",
+      "evidence": "Documents location-level operations and server configuration."
+    },
+    {
+      "name": "GKE v1 operations resource",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/reference/rest/v1/projects.locations.operations",
+      "source_owner": "Google",
+      "evidence": "Documents listing, retrieval and cancellation of long-running operations."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

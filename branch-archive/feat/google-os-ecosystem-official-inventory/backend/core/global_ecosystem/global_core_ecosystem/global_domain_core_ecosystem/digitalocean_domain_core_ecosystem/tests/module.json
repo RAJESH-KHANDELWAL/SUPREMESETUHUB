@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "provider_id": "digitalocean",
+  "name": "DigitalOcean DNS",
+  "category": "cloud_dns",
+  "layer": "CORE",
+  "documentation_url": "https://docs.digitalocean.com/reference/api/reference/domains/",
+  "documentation_reference_status": "RECORDED_OFFICIAL_REFERENCE_NOT_INDEPENDENTLY_LIVE_VERIFIED",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false,
+  "network_calls_enabled": false,
+  "module": "tests",
+  "description": "Offline contract and schema tests",
+  "status": "CONTRACT_SCAFFOLD"
+}

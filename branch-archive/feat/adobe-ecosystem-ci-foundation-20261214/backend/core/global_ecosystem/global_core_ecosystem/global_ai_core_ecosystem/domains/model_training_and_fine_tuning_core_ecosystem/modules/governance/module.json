@@ -1,0 +1,22 @@
+{
+  "module_id": "governance",
+  "domain_id": "MODEL_TRAINING_AND_FINE_TUNING",
+  "domain_name": "Model Training and Fine-Tuning",
+  "layer": "CORE",
+  "module_name": "Governance",
+  "purpose": "Risk, policy, privacy, consent, rights and audit controls.",
+  "status": "CATALOG_DEFINED",
+  "scope": "Domain-specific contract catalogue; extend only with reviewed, non-duplicate entries.",
+  "catalog_version": "1.0.0",
+  "controls": [
+    "lawful_use",
+    "privacy",
+    "security",
+    "human_oversight",
+    "auditability"
+  ],
+  "adult_only_domain": false,
+  "age_assurance_required": false,
+  "consent_and_rights_required": false,
+  "child_safety_prohibited_content_blocking": true
+}

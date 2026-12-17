@@ -1,21 +1,24 @@
 <?php
 declare(strict_types=1);
 
-/** Repository-root compatibility entry point for the canonical backend Google PROVIDER CI runner. */
-if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true') {
-    echo "GOOGLE PROVIDER CI: root compatibility entry point skipped; workflow runs the backend canonical runner once.\n";
-    exit(0);
-}
-$repoRoot = dirname(__DIR__, 2);
-$runner = $repoRoot . '/backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php';
+/** Canonical PHP entry point for Google official provider-data CI. */
+$runner = __DIR__ . '/ci_google_provider_ecosystem.py';
 if (!is_file($runner)) {
-    fwrite(STDERR, "Backend Google PROVIDER CI runner is missing.\n");
+    fwrite(STDERR, "Google Provider Ecosystem CI runner is missing.\n");
     exit(2);
 }
-$command = array_merge([PHP_BINARY, $runner], array_slice($argv, 1));
-$process = proc_open($command, [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, $repoRoot);
+$args = array_slice($argv, 1);
+foreach ($args as $arg) {
+    if ($arg !== '--live') {
+        fwrite(STDERR, "Usage: php ci_google_provider_ecosystem.php [--live]\n");
+        exit(2);
+    }
+}
+$python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
+$command = [$python, $runner, ...$args];
+$process = proc_open($command, [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, dirname(__DIR__));
 if (!is_resource($process)) {
-    fwrite(STDERR, "Unable to start backend Google PROVIDER CI runner.\n");
+    fwrite(STDERR, "Unable to start Google Provider Ecosystem Python runner.\n");
     exit(2);
 }
 exit(proc_close($process));

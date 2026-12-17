@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "scope": "Household individual-consumption divisions 01–13",
+  "division": {
+    "code": "08",
+    "title": "INFORMATION AND COMMUNICATION"
+  },
+  "counts": {
+    "groups": 3,
+    "classes": 13,
+    "subclasses": 17
+  },
+  "levels": [
+    "division",
+    "group",
+    "class",
+    "subclass"
+  ],
+  "categories": [
+    {
+      "code": "08.1",
+      "title": "Information and communication equipment",
+      "level": "group",
+      "parent_code": "08",
+      "relative_path": "groups/08_1_information_and_communication_equipment"
+    },
+    {
+      "code": "08.1.1",
+      "title": "Fixed telephone equipment (D)",
+      "level": "class",
+      "parent_code": "08.1",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_1_fixed_telephone_equipment_d"
+    },
+    {
+      "code": "08.1.1.0",
+      "title": "Fixed telephone equipment (D)",
+      "level": "subclass",
+      "parent_code": "08.1.1",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_1_fixed_telephone_equipment_d/subclasses/08_1_1_0_fixed_telephone_equipment_d"
+    },
+    {
+      "code": "08.1.2",
+      "title": "Mobile telephone equipment (D)",
+      "level": "class",
+      "parent_code": "08.1",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_2_mobile_telephone_equipment_d"
+    },
+    {
+      "code": "08.1.2.0",
+      "title": "Mobile telephone equipment (D)",
+      "level": "subclass",
+      "parent_code": "08.1.2",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_2_mobile_telephone_equipment_d/subclasses/08_1_2_0_mobile_telephone_equipment_d"
+    },
+    {
+      "code": "08.1.3",
+      "title": "Information processing equipment (D)",
+      "level": "class",
+      "parent_code": "08.1",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_3_information_processing_equipment_d"
+    },
+    {
+      "code": "08.1.3.1",
+      "title": "Computers, laptops and tablets (D)",
+      "level": "subclass",
+      "parent_code": "08.1.3",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_3_information_processing_equipment_d/subclasses/08_1_3_1_computers_laptops_and_tablets_d"
+    },
+    {
+      "code": "08.1.3.2",
+      "title": "Peripheral equipment and its consumable components (D)",
+      "level": "subclass",
+      "parent_code": "08.1.3",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_3_information_processing_equipment_d/subclasses/08_1_3_2_peripheral_equipment_and_its_consumable_components_d"
+    },
+    {
+      "code": "08.1.4",
+      "title": "Equipment for the reception, recording and reproduction of sound and vision (D)",
+      "level": "class",
+      "parent_code": "08.1",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_4_equipment_for_the_reception_recording_and_reproduction_of_sound_a"
+    },
+    {
+      "code": "08.1.4.0",
+      "title": "Equipment for the reception, recording and reproduction of sound and vision (D)",
+      "level": "subclass",
+      "parent_code": "08.1.4",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_4_equipment_for_the_reception_recording_and_reproduction_of_sound_a/subclasses/08_1_4_0_equipment_for_the_reception_recording_and_reproduction_of_sound_a"
+    },
+    {
+      "code": "08.1.5",
+      "title": "Unrecorded recording media (SD)",
+      "level": "class",
+      "parent_code": "08.1",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_5_unrecorded_recording_media_sd"
+    },
+    {
+      "code": "08.1.5.0",
+      "title": "Unrecorded recording media (SD)",
+      "level": "subclass",
+      "parent_code": "08.1.5",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_5_unrecorded_recording_media_sd/subclasses/08_1_5_0_unrecorded_recording_media_sd"
+    },
+    {
+      "code": "08.1.9",
+      "title": "Other information and communication equipment and accessories (D)",
+      "level": "class",
+      "parent_code": "08.1",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_9_other_information_and_communication_equipment_and_accessories_d"
+    },
+    {
+      "code": "08.1.9.1",
+      "title": "Other information and communication equipment (D)",
+      "level": "subclass",
+      "parent_code": "08.1.9",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_9_other_information_and_communication_equipment_and_accessories_d/subclasses/08_1_9_1_other_information_and_communication_equipment_d"
+    },
+    {
+      "code": "08.1.9.2",
+      "title": "Other information and communication accessories (SD)",
+      "level": "subclass",
+      "parent_code": "08.1.9",
+      "relative_path": "groups/08_1_information_and_communication_equipment/classes/08_1_9_other_information_and_communication_equipment_and_accessories_d/subclasses/08_1_9_2_other_information_and_communication_accessories_sd"
+    },
+    {
+      "code": "08.2",
+      "title": "SOFTWARE EXCLUDING GAMES",
+      "level": "group",
+      "parent_code": "08",
+      "relative_path": "groups/08_2_software_excluding_games"
+    },
+    {
+      "code": "08.2.0",
+      "title": "Software (S)",
+      "level": "class",
+      "parent_code": "08.2",
+      "relative_path": "groups/08_2_software_excluding_games/classes/08_2_0_software_s"
+    },
+    {
+      "code": "08.2.0.0",
+      "title": "Software (S)",
+      "level": "subclass",
+      "parent_code": "08.2.0",
+      "relative_path": "groups/08_2_software_excluding_games/classes/08_2_0_software_s/subclasses/08_2_0_0_software_s"
+    },
+    {
+      "code": "08.3",
+      "title": "INFORMATION AND COMMUNICATION SERVICES",
+      "level": "group",
+      "parent_code": "08",
+      "relative_path": "groups/08_3_information_and_communication_services"
+    },
+    {
+      "code": "08.3.1",
+      "title": "Fixed communication services (S)",
+      "level": "class",
+      "parent_code": "08.3",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_1_fixed_communication_services_s"
+    },
+    {
+      "code": "08.3.1.0",
+      "title": "Fixed communication services (S)",
+      "level": "subclass",
+      "parent_code": "08.3.1",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_1_fixed_communication_services_s/subclasses/08_3_1_0_fixed_communication_services_s"
+    },
+    {
+      "code": "08.3.2",
+      "title": "Mobile communication services (S)",
+      "level": "class",
+      "parent_code": "08.3",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_2_mobile_communication_services_s"
+    },
+    {
+      "code": "08.3.2.0",
+      "title": "Mobile communication services (S)",
+      "level": "subclass",
+      "parent_code": "08.3.2",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_2_mobile_communication_services_s/subclasses/08_3_2_0_mobile_communication_services_s"
+    },
+    {
+      "code": "08.3.3",
+      "title": "Internet access provision services and net storage services (S)",
+      "level": "class",
+      "parent_code": "08.3",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_3_internet_access_provision_services_and_net_storage_services_s"
+    },
+    {
+      "code": "08.3.3.0",
+      "title": "Internet access provision services and net storage services (S)",
+      "level": "subclass",
+      "parent_code": "08.3.3",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_3_internet_access_provision_services_and_net_storage_services_s/subclasses/08_3_3_0_internet_access_provision_services_and_net_storage_services_s"
+    },
+    {
+      "code": "08.3.4",
+      "title": "Bundled telecommunication services (S)",
+      "level": "class",
+      "parent_code": "08.3",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_4_bundled_telecommunication_services_s"
+    },
+    {
+      "code": "08.3.4.0",
+      "title": "Bundled telecommunication services (S)",
+      "level": "subclass",
+      "parent_code": "08.3.4",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_4_bundled_telecommunication_services_s/subclasses/08_3_4_0_bundled_telecommunication_services_s"
+    },
+    {
+      "code": "08.3.5",
+      "title": "Repair and rental of information and communication equipment (S)",
+      "level": "class",
+      "parent_code": "08.3",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_5_repair_and_rental_of_information_and_communication_equipment_s"
+    },
+    {
+      "code": "08.3.5.0",
+      "title": "Repair and rental of information and communication equipment (S)",
+      "level": "subclass",
+      "parent_code": "08.3.5",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_5_repair_and_rental_of_information_and_communication_equipment_s/subclasses/08_3_5_0_repair_and_rental_of_information_and_communication_equipment_s"
+    },
+    {
+      "code": "08.3.9",
+      "title": "Other information and communication services (S)",
+      "level": "class",
+      "parent_code": "08.3",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_9_other_information_and_communication_services_s"
+    },
+    {
+      "code": "08.3.9.1",
+      "title": "TV and radio licences and fees (S)",
+      "level": "subclass",
+      "parent_code": "08.3.9",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_9_other_information_and_communication_services_s/subclasses/08_3_9_1_tv_and_radio_licences_and_fees_s"
+    },
+    {
+      "code": "08.3.9.2",
+      "title": "Subscription to audio-visual content, streaming services and rentals of audio-visual content (S)",
+      "level": "subclass",
+      "parent_code": "08.3.9",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_9_other_information_and_communication_services_s/subclasses/08_3_9_2_subscription_to_audio_visual_content_streaming_services_and_renta"
+    },
+    {
+      "code": "08.3.9.9",
+      "title": "Other information and communication services (S)",
+      "level": "subclass",
+      "parent_code": "08.3.9",
+      "relative_path": "groups/08_3_information_and_communication_services/classes/08_3_9_other_information_and_communication_services_s/subclasses/08_3_9_9_other_information_and_communication_services_s"
+    }
+  ],
+  "source": {
+    "publisher": "United Nations Statistics Division",
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+    "manual": "https://digitallibrary.un.org/record/4005292/files/COICOP_2018.pdf"
+  },
+  "status": "taxonomy_scaffold_only",
+  "layer": "API"
+}

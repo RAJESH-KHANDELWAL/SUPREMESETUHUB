@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Drive",
+    "slug": "drive",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Drive API v3 REST reference",
+      "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3",
+      "source_owner": "Google",
+      "evidence": "Documents the Drive API v3 resource surface and methods, providing official technical evidence for a repository adapter contract."
+    },
+    {
+      "name": "Google Drive API v3 files resource",
+      "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files",
+      "source_owner": "Google",
+      "evidence": "Documents file listing, retrieval, creation, update, deletion, copying, export, download, and watch methods."
+    },
+    {
+      "name": "Create and manage files",
+      "url": "https://developers.google.com/workspace/drive/api/guides/create-file",
+      "source_owner": "Google",
+      "evidence": "Explains creating Drive files and uploading file data through the API."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "INJECTABLE_HANDLER_NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "The local ProviderEngine delegates to an injected handler. Official API documentation supports the operation contract but does not prove an implemented Google API client, OAuth authorization, or live connection."
+  }
+}

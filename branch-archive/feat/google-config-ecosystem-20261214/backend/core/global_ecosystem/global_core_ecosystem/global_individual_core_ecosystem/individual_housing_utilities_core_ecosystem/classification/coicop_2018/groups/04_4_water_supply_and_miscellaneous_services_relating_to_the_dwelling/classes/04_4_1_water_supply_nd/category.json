@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "04.4.1",
+  "title": "Water supply (ND)",
+  "level": "class",
+  "parent_code": "04.4",
+  "children": [
+    {
+      "code": "04.4.1.1",
+      "title": "Water supply through network systems (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "04.4.1.2",
+      "title": "Water supply through other systems (ND)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "CORE",
+  "status": "taxonomy_scaffold_only",
+  "contract": "Canonical classification and provider-neutral domain metadata; no live execution is implied."
+}

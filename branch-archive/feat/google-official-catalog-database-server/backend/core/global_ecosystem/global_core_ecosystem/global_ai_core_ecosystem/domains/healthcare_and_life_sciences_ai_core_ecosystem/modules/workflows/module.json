@@ -1,0 +1,21 @@
+{
+  "module_id": "workflows",
+  "domain_id": "HEALTHCARE_AND_LIFE_SCIENCES_AI",
+  "domain_name": "Healthcare and Life Sciences AI",
+  "layer": "CORE",
+  "module_name": "Workflows",
+  "purpose": "Domain lifecycle stages, orchestration and approval points.",
+  "status": "CATALOG_DEFINED",
+  "scope": "Domain-specific contract catalogue; extend only with reviewed, non-duplicate entries.",
+  "catalog_version": "1.0.0",
+  "lifecycle_stages": [
+    "DISCOVER",
+    "CLASSIFY",
+    "VALIDATE",
+    "GOVERN",
+    "AUTHORIZE",
+    "EXECUTE_IN_OWNING_LAYER",
+    "OBSERVE"
+  ],
+  "human_approval_required_for_high_impact": true
+}

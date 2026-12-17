@@ -1,9 +1,0 @@
-"""API category configuration for India Entity Relationships."""
-CATEGORY_KEY = "india_entity_relationships"
-CATEGORY_NAME = "India Entity Relationships"
-ECOSYSTEM_ID = "INDIA-ENTITY-RELATIONSHIPS-API-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM"
-CORE_PACKAGE = "india_entity_relationships_core_ecosystem"
-IMPLEMENTED_OPERATIONS = ["CATEGORY_STATUS_METADATA"]
-WRITE_OPERATIONS_ENABLED = False
-LIVE_EXTERNAL_INTEGRATION_VERIFIED = False

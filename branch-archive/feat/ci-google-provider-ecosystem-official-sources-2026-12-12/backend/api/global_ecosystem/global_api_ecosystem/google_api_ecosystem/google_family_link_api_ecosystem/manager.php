@@ -1,0 +1,8 @@
+<?php
+/** Product-level Google API manager; official API contract is verified separately. */
+final class GoogleProductAPIManager
+{
+    public static function getApi(): array { return ['provider' => 'google', 'product_id' => 'google_family_link', 'product_name' => 'Google Family Link', 'api_folder' => 'google_family_link_api_ecosystem', 'official_api_name' => null, 'api_status' => 'NO_OFFICIAL_API_RECORDED', 'official_documentation_url' => null, 'verification_note' => 'No official API is recorded in the legacy index; do not invent endpoints or scopes.', 'live_connection_verified' => false]; }
+    public static function status(): array { return ['success' => true, 'api_calls_performed' => 0] + self::getApi(); }
+    public static function isImplementable(): bool { return self::getApi()['api_status'] === 'VERIFIED_OFFICIAL_API'; }
+}

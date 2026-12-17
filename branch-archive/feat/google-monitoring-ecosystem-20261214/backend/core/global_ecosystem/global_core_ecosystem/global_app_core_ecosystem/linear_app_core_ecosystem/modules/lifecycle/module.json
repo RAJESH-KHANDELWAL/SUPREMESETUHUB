@@ -1,0 +1,10 @@
+{
+  "provider_id": "linear",
+  "provider_name": "Linear",
+  "layer": "CORE",
+  "module_id": "lifecycle",
+  "status": "CATALOG_DEFINED",
+  "responsibility": "Release, lifecycle, deprecation and availability metadata.",
+  "network_calls": false,
+  "credential_storage": false
+}

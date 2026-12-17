@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "API",
+  "source_of_truth": "shared_source_catalogues",
+  "shared_catalogue_root": "backend/global_ecosystem/google_ecosystem/google_official_data/",
+  "policy": "Reference the shared catalogue files; do not duplicate their records or merge source counts.",
+  "sources": [
+    {
+      "id": "google_products_directory",
+      "path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_directory.json",
+      "url": "https://about.google/products/",
+      "role": "product_identity_context"
+    },
+    {
+      "id": "google_cloud_commercial_catalog",
+      "path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_commercial_catalog.json",
+      "url": "https://cloud.google.com/products",
+      "role": "product_capability_reference"
+    },
+    {
+      "id": "google_cloud_documentation_product_list",
+      "path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_cloud_documentation_product_list.json",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "role": "technical_capability_reference"
+    },
+    {
+      "id": "google_api_discovery_directory",
+      "path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json",
+      "url": "https://discovery.googleapis.com/discovery/v1/apis",
+      "role": "primary_api_version_directory"
+    }
+  ]
+}

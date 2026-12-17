@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Root entry point for Google ENGINE CI."""
+"""Canonical nested Google ENGINE CI entry point."""
 from pathlib import Path
-import runpy,sys
-runner=Path(__file__).resolve().parents[2]/"backend"/"ci_google_ecosystem"/"ci_google_engine_ecosystem"/"ci_google_engine_ecosystem.py"
-if not runner.is_file(): raise SystemExit(f"Backend runner missing: {runner}")
-sys.argv[0]=str(runner)
-runpy.run_path(str(runner),run_name="__main__")
+import subprocess,sys
+root=Path(__file__).resolve().parents[3]
+runner=root/"backend"/"ci_google_ecosystem"/"ci_google_ecosystem.py"
+if not runner.is_file(): raise SystemExit(f"Shared Google ecosystem CI runner missing: {runner}")
+raise SystemExit(subprocess.run([sys.executable,str(runner),"engine"],cwd=root,check=False).returncode)

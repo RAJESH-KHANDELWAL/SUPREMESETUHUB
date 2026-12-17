@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "06.2",
+  "title": "OUTPATIENT CARE SERVICES",
+  "level": "group",
+  "parent_code": "06",
+  "children": [
+    {
+      "code": "06.2.1",
+      "title": "Preventive care services (S)",
+      "level": "class"
+    },
+    {
+      "code": "06.2.2",
+      "title": "Outpatient dental services (S)",
+      "level": "class"
+    },
+    {
+      "code": "06.2.3",
+      "title": "Other outpatient care services (S)",
+      "level": "class"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "CORE",
+  "status": "taxonomy_scaffold_only",
+  "contract": "Canonical classification and provider-neutral domain metadata; no live execution is implied."
+}

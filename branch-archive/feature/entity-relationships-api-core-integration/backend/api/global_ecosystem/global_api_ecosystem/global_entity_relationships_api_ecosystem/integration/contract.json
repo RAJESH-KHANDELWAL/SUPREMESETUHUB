@@ -1,0 +1,50 @@
+{
+  "contract_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-CORE-INTEGRATION",
+  "version": "1.0.0",
+  "status": "SPECIFIED_NOT_LIVE_VERIFIED",
+  "api_scope": "READ_ONLY_LOCAL_REGISTRY",
+  "core_scope": "TAXONOMY_AND_POLICY_VALIDATION",
+  "request": {
+    "required_query_fields": [],
+    "optional_query_fields": [
+      "entity_id",
+      "relationship_type"
+    ],
+    "unknown_predicate_behavior": "REJECT"
+  },
+  "relationship_record": {
+    "required_fields": [
+      "relationship_id",
+      "source_entity_id",
+      "target_entity_id",
+      "relationship_type"
+    ],
+    "verification_states": [
+      "UNVERIFIED",
+      "PENDING_REVIEW",
+      "VERIFIED",
+      "REJECTED",
+      "EXPIRED"
+    ],
+    "verified_requires": [
+      "source_urls"
+    ],
+    "source_url_schemes": [
+      "http",
+      "https"
+    ],
+    "metadata_type": "object"
+  },
+  "provenance": {
+    "preserve_source_urls": true,
+    "preserve_verification_status": true,
+    "do_not_infer_relationships": true
+  },
+  "excluded_capabilities": [
+    "persistent_writes",
+    "external_provider_calls",
+    "identity_verification",
+    "consent_verification",
+    "live_relationship_verification"
+  ]
+}

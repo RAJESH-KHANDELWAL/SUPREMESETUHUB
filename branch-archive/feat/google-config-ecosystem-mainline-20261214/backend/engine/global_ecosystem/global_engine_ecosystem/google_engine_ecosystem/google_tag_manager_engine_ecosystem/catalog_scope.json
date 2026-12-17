@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Tag Manager",
+    "slug": "google_tag_manager",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Tag Manager API REST reference",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents accounts, containers, workspaces, tags, triggers, variables, folders, templates, transformations, versions, environments and publishing resources across the documented API versions."
+    },
+    {
+      "name": "Tag Manager workspaces REST resource",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces",
+      "source_owner": "Google",
+      "evidence": "Documents workspace create/get/list/update, status, sync, conflict resolution, quick preview and container-version creation."
+    },
+    {
+      "name": "Tag Manager workspace tags REST resource",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.tags",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing, getting, updating, deleting and reverting tags in a workspace."
+    },
+    {
+      "name": "Tag Manager workspace triggers REST resource",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.triggers",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing, getting, updating, deleting and reverting triggers in a workspace."
+    },
+    {
+      "name": "Tag Manager workspace variables REST resource",
+      "url": "https://developers.google.com/tag-platform/tag-manager/api/reference/rest/v2/accounts.containers.workspaces.variables",
+      "source_owner": "Google",
+      "evidence": "Documents creating, listing, getting, updating, deleting and reverting variables in a workspace."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped for this product. No product-specific ENGINE adapter, OAuth authorization, or live connection is claimed."
+  }
+}

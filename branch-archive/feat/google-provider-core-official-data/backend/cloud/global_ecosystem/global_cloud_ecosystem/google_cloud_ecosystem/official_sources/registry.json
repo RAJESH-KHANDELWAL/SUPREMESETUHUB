@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google Cloud",
+  "repository_layer": "CLOUD",
+  "taxonomy_owner": "SUPREMESETUHUB",
+  "google_published_layer_taxonomy": false,
+  "sources": [
+    {"id":"google_cloud_products","title":"Products and Services","url":"https://cloud.google.com/products","source_type":"official_commercial_product_directory","count_semantics":"150+ headline; not an exact itemized count"},
+    {"id":"google_cloud_product_reference","title":"Google Cloud products at a glance","url":"https://docs.cloud.google.com/docs/product-list","source_type":"official_documentation_quick_reference","count_semantics":"Documentation entries; not all are separate billable products"},
+    {"id":"google_compute_overview","title":"Google compute overview","url":"https://docs.cloud.google.com/docs/compute-area/overview","source_type":"official_architecture_documentation","supports":"Compute category and abstraction levels"},
+    {"id":"compute_engine_docs","title":"Compute Engine documentation","url":"https://docs.cloud.google.com/compute/docs","source_type":"official_product_documentation","supports":"Compute Engine capabilities and operational references"}
+  ],
+  "catalog_snapshot": "catalog.json",
+  "catalog_product_count": 188,
+  "catalog_category_count": 14,
+  "snapshot_retrieval_date": "2026-12-04",
+  "live_connectivity_verified": false,
+  "provisioning_enabled": false
+}

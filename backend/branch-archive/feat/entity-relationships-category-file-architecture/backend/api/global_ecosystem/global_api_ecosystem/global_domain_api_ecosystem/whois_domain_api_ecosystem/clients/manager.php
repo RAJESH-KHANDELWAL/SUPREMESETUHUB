@@ -1,2 +1,0 @@
-<?php
-return ['provider_id'=>'whois','module'=>'clients','integration_status'=>'NOT_CONFIGURED','network_calls_enabled'=>false];

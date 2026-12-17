@@ -1,0 +1,13 @@
+{
+  "ecosystem": "Google",
+  "layer": "API",
+  "slug": "google_api_ecosystem",
+  "description": "Public APIs, endpoints, schemas, OAuth scopes, quotas, SDKs and versioning.",
+  "classification": "repository_defined_architecture_layer",
+  "evidence_policy": "Google-owned public documentation only; distinguish facts from repository taxonomy",
+  "applicability_values": [
+    "applicable",
+    "not_applicable",
+    "unknown"
+  ]
+}

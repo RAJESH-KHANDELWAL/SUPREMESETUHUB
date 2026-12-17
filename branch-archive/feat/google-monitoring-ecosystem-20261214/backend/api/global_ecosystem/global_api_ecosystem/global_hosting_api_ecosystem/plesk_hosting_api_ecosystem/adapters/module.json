@@ -1,0 +1,11 @@
+{
+  "module": "adapters",
+  "provider_id": "plesk",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

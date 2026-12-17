@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Android",
+    "slug": "android",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Android platform SDK API reference",
+      "url": "https://developer.android.com/reference",
+      "source_owner": "Google",
+      "evidence": "The Android API reference documents platform framework and library APIs for Android application development. It is an on-device SDK surface, not a single Google server-side API."
+    },
+    {
+      "name": "Android app fundamentals",
+      "url": "https://developer.android.com/guide/components/fundamentals",
+      "source_owner": "Google",
+      "evidence": "Documents Android application components and platform lifecycle concepts, including activities, services, broadcast receivers and content providers. It complements the platform API reference as framework-level SDK documentation, not a server API."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official SDK documentation is mapped only. SDK version, runtime, platform compatibility and app implementation requirements remain prerequisites; no ENGINE adapter or live server connection is claimed."
+  }
+}

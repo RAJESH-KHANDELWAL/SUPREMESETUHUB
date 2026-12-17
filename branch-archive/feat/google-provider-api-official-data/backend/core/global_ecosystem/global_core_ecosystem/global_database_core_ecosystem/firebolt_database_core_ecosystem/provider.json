@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "package_type": "database_provider_core_package",
+  "provider_id": "firebolt",
+  "provider_name": "Firebolt",
+  "provider_type": "cloud_data_warehouse",
+  "technology_family": "analytics_warehouse",
+  "products": "Firebolt Cloud;SQL Engine",
+  "geographic_scope": "global",
+  "canonical_status": "CURATED_REFERENCE",
+  "implementation_status": "METADATA_ONLY",
+  "live_connection_verified": false,
+  "network_calls_enabled": false,
+  "notes": "Provider and technology taxonomy only. No database connection, query execution, schema change, migration, provisioning or credential operation is enabled."
+}

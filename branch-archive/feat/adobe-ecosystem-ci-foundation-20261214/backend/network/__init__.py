@@ -1,0 +1,1 @@
+"""Backend network ecosystem namespace."""

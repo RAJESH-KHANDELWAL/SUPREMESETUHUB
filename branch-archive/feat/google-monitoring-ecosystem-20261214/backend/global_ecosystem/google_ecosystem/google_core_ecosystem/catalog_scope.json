@@ -1,0 +1,13 @@
+{
+  "ecosystem": "Google",
+  "layer": "CORE",
+  "slug": "google_core_ecosystem",
+  "description": "Product identity, lifecycle, configuration, shared contracts and governance.",
+  "classification": "repository_defined_architecture_layer",
+  "evidence_policy": "Google-owned public documentation only; distinguish facts from repository taxonomy",
+  "applicability_values": [
+    "applicable",
+    "not_applicable",
+    "unknown"
+  ]
+}

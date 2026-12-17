@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Looker",
+    "slug": "looker",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Looker API 4.0 reference",
+      "url": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest",
+      "source_owner": "Google",
+      "evidence": "Documents Looker's JSON REST API for query execution, content, users, schedules, alerts and administration. Requires an instance-specific API host and configured API credentials/service account; API 3.1 is removed."
+    },
+    {
+      "name": "Looker API Query methods",
+      "url": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest/methods/Query/run_query",
+      "source_owner": "Google",
+      "evidence": "Documents retrieving query objects and running saved queries with multiple result formats through the Looker API."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. API key or instance-specific authentication, billing, authorization and product eligibility remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

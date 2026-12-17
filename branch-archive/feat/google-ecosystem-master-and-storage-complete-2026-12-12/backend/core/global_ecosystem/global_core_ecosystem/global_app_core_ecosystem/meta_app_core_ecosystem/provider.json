@@ -1,0 +1,23 @@
+{
+  "provider_id": "meta",
+  "provider_name": "Meta",
+  "category": "platform_vendor",
+  "origin": "global",
+  "ecosystem_kind": "social_messaging",
+  "application_examples": "Facebook, Instagram, WhatsApp, Messenger, Threads",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

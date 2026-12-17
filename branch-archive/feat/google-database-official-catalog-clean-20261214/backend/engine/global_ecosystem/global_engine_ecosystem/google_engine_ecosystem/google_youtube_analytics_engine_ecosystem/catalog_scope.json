@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "YouTube Analytics",
+    "slug": "youtube_analytics",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "YouTube Analytics API reference",
+      "url": "https://developers.google.com/youtube/analytics/reference",
+      "source_owner": "Google",
+      "evidence": "Documents authorized analytics report queries and group management for channels, videos, playlists and assets. Reports require supported metrics/dimensions and OAuth scopes; monetary reporting uses a separate scope."
+    },
+    {
+      "name": "YouTube Analytics reports query method",
+      "url": "https://developers.google.com/youtube/analytics/reference/reports/query",
+      "source_owner": "Google",
+      "evidence": "Documents channel/content-owner analytics report queries with metrics, dimensions, filters and sorting."
+    },
+    {
+      "name": "YouTube Analytics groups resource",
+      "url": "https://developers.google.com/youtube/analytics/reference/groups",
+      "source_owner": "Google",
+      "evidence": "Documents list/insert/update/delete of Analytics groups; membership requires groupItems methods."
+    },
+    {
+      "name": "YouTube Analytics groupItems resource",
+      "url": "https://developers.google.com/youtube/analytics/reference/groupItems",
+      "source_owner": "Google",
+      "evidence": "Documents list/insert/delete of items in Analytics groups."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped for this product. No product-specific ENGINE adapter, OAuth authorization, or live connection is claimed."
+  }
+}

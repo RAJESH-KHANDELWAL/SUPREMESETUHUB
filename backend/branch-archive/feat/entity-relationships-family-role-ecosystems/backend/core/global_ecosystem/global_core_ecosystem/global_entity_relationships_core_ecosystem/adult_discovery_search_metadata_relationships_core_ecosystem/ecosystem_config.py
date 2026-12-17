@@ -1,8 +1,0 @@
-"""Category configuration for Adult Discovery Search Metadata Relationships."""
-CATEGORY_KEY = "adult_discovery_search_metadata_relationships"
-CATEGORY_NAME = "Adult Discovery Search Metadata Relationships"
-ECOSYSTEM_ID = "ADULT-DISCOVERY-SEARCH-METADATA-RELATIONSHIPS-CORE-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
-IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
-PERSISTENCE_ENABLED = False
-LIVE_INTEGRATION_VERIFIED = False

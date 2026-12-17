@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "CORE",
+  "classification": "repository_defined_technical_view",
+  "official_google_taxonomy": false,
+  "canonical_implementation_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/",
+  "provider_layer_path": "backend/global_ecosystem/google_ecosystem/google_core_ecosystem/",
+  "direct_child_directory_count_in_canonical_package": 191,
+  "count_semantics": "Raw direct-child directory count observed in the repository; includes support namespaces and must not be interpreted as official Google product count.",
+  "purpose": "Canonical product identity, domain contracts, configuration, lifecycle, capabilities, dependencies, permissions concepts and product metadata.",
+  "implementation_status": "METADATA_INDEX_ONLY; PRODUCT_BY_PRODUCT_EVIDENCE_AUDIT_PENDING",
+  "live_google_connection_verified": false,
+  "private_google_internal_details_claimed": false
+}

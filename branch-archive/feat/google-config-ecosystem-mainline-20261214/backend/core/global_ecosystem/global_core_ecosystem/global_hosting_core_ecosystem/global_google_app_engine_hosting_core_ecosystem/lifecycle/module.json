@@ -1,0 +1,11 @@
+{
+  "module": "lifecycle",
+  "provider_id": "global_google_app_engine",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

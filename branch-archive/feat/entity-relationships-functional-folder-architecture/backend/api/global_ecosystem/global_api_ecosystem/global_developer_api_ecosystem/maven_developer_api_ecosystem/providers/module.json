@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem_id": "GLOBAL-DEVELOPER-MAVEN-PROVIDERS-API",
+  "provider_id": "maven",
+  "module_id": "providers",
+  "layer": "API",
+  "responsibility": "providers integration contract metadata for Apache Maven; provider-specific endpoints and schemas require verification.",
+  "implementation_status": "METADATA_ONLY",
+  "integration_status": "NOT_CONFIGURED",
+  "network_calls_enabled": false
+}

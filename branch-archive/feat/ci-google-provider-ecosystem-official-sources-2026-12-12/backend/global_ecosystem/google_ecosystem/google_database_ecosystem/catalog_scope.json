@@ -1,0 +1,13 @@
+{
+  "ecosystem": "Google",
+  "layer": "DATABASE",
+  "slug": "google_database_ecosystem",
+  "description": "Documented data stores, metadata and query services; distinguish public products from undisclosed internal databases.",
+  "classification": "repository_defined_architecture_layer",
+  "evidence_policy": "Google-owned public documentation only; distinguish facts from repository taxonomy",
+  "applicability_values": [
+    "applicable",
+    "not_applicable",
+    "unknown"
+  ]
+}

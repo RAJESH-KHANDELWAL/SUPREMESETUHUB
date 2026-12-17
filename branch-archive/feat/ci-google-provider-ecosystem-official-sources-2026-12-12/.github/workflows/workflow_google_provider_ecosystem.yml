@@ -1,0 +1,44 @@
+name: GOOGLE PROVIDER ECOSYSTEM TESTS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  google-provider-tests:
+    name: Google provider registry and Discovery parser tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Run root provider registry and parser checks
+        env:
+          PYTHON: python
+        run: |
+          python ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          php -l ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+      - name: Run backend provider registry and parser checks
+        env:
+          PYTHON: python
+        run: |
+          python backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          php -l backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+      - name: Verify root and backend provider entry points exist
+        run: |
+          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php

@@ -1,6 +1,0 @@
-"""rate_limits metadata manager for Apple iCloud Cloud API."""
-from pathlib import Path
-import json
-MODULE_ID="rate_limits"
-def get_metadata(): return json.loads((Path(__file__).resolve().parent/"module.json").read_text(encoding="utf-8"))
-def status(): return {"provider_id":"icloud","module_id":MODULE_ID,"layer":"API","status":get_metadata()["status"],"live_connection_verified":False}

@@ -1,0 +1,10 @@
+{
+  "provider_id": "meta",
+  "provider_name": "Meta",
+  "layer": "CORE",
+  "module_id": "authentication",
+  "status": "CATALOG_DEFINED",
+  "responsibility": "Authentication modes and identity boundaries only; never store secrets.",
+  "network_calls": false,
+  "credential_storage": false
+}

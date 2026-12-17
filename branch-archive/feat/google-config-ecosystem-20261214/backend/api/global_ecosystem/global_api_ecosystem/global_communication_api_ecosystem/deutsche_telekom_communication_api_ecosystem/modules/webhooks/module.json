@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "GLOBAL-COMMUNICATION-API-ECOSYSTEM",
+  "provider_id": "deutsche_telekom",
+  "provider_name": "Deutsche Telekom",
+  "module_id": "webhooks",
+  "module_purpose": "Provider-specific webhooks metadata and implementation contract.",
+  "implementation_status": "NOT_CONFIGURED",
+  "verification_status": "NOT_VERIFIED",
+  "network_calls_enabled": false,
+  "live_integration_enabled": false,
+  "constraints": [
+    "Do not invent endpoints or scopes",
+    "Verify official product documentation before implementation",
+    "No credentials or live requests are configured"
+  ]
+}
