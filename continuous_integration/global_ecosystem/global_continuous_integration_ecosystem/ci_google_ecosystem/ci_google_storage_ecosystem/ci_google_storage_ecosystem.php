@@ -7,7 +7,7 @@ if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true' && getenv('GITHUB_E
     exit(0);
 }
 $repoRoot = dirname(__DIR__, 5);
-$runner = $repoRoot . '/backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php';
+$runner = $repoRoot . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php';
 if (!is_file($runner)) {
     fwrite(STDERR, "Backend Google STORAGE CI runner is missing.\n");
     exit(2);
