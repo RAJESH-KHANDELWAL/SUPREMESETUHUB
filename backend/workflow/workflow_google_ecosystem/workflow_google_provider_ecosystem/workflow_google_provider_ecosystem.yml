@@ -8,8 +8,6 @@ on:
       - "backend/test/test_google_provider_ecosystem.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "ci_google_ecosystem/ci_google_provider_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -17,8 +15,6 @@ on:
       - "backend/test/test_google_provider_ecosystem.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "ci_google_ecosystem/ci_google_provider_ecosystem/**"
   workflow_dispatch:
 
 permissions:
@@ -42,20 +38,20 @@ jobs:
         env:
           PYTHON: python
         run: |
-          python ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
-          php -l ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          python continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          php -l continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
       - name: Run backend provider registry and parser checks
         env:
           PYTHON: python
         run: |
-          python backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
-          php -l backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          python backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          php -l backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
       - name: Verify root and backend provider entry points exist
         run: |
-          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
-          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
-          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
-          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
 
   google-provider-test-suite:
     name: Google official provider source validation and mirror parity
@@ -73,17 +69,17 @@ jobs:
       - name: Validate root Google Provider CI against official Google sources
         env:
           PYTHON: python
-        run: php ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+        run: php continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
       - name: Validate backend Google Provider CI independently
         env:
           PYTHON: python
-        run: php backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php --live
       - name: Verify root and backend provider entry points exist
         run: |
-          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
-          test -f ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
-          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
-          test -f backend/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py
+          test -f backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php
 
   google-provider-api:
     name: Google Provider API official-data Python/PHP contracts

@@ -8,8 +8,6 @@ on:
       - "backend/test/test_google_core_ecosystem.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_core_ecosystem/**"
-      - "ci_google_ecosystem/ci_google_core_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -17,8 +15,6 @@ on:
       - "backend/test/test_google_core_ecosystem.py"
       - "continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
       - "backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_core_ecosystem/**"
-      - "ci_google_ecosystem/ci_google_core_ecosystem/**"
   workflow_dispatch:
 
 permissions:
@@ -53,7 +49,7 @@ jobs:
           PYTHONPATH: .
         run: php backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
       - name: Run Google CORE PHP regression contract
-        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_core_ecosystem.php
+        run: php backend/test/test_google_ecosystem/php/test_google_ecosystem.php
       - name: Verify mirrored CI runners
         run: |
           cmp continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py
