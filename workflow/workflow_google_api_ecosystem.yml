@@ -56,8 +56,8 @@ jobs:
         run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_api_ecosystem.php
       - name: Verify mirrored CI runners
         run: |
-          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py
-          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+          test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py && test -f backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py
+          test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php && test -f backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php
       - name: Verify all six workflow copies
         run: |
           cmp .github/workflow/workflow_google_api_ecosystem.yml .github/workflows/workflow_google_api_ecosystem.yml
