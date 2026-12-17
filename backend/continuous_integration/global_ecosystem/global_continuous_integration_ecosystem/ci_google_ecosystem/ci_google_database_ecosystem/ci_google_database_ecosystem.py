@@ -4,7 +4,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-root = Path(__file__).resolve().parents[4]
+root = Path(__file__).resolve().parents[6]
 runner = (
     root
     / "backend"

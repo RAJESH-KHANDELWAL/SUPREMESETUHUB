@@ -3,7 +3,7 @@
 from pathlib import Path
 import subprocess
 import sys
-backend = Path(__file__).resolve().parents[3]
+backend = Path(__file__).resolve().parents[5]
 root = backend.parent
 runner = backend / "continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py"
 if not runner.is_file(): raise SystemExit("Canonical backend Google CI runner is missing.")
