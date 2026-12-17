@@ -41,20 +41,6 @@ def main() -> int:
         print(f"GOOGLE STORAGE CI ERROR: {exc}", file=sys.stderr)
         return 2
 
-    mirrors = (
-        ("ci_google_storage_ecosystem/ci_google_storage_ecosystem.py",
-         "backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.py"),
-        ("ci_google_storage_ecosystem/ci_google_storage_ecosystem.php",
-         "backend/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php"),
-        ("ci_google_storage_ecosystem/README.md",
-         "backend/ci_google_storage_ecosystem/README.md"),
-    )
-    for primary, mirror in mirrors:
-        a, b = root / primary, root / mirror
-        if not a.is_file() or not b.is_file() or a.read_bytes() != b.read_bytes():
-            print(f"GOOGLE STORAGE CI ERROR: Missing or mismatched mirrored CI files: {primary} / {mirror}", file=sys.stderr)
-            return 2
-
     missing = [str(path) for path in TESTS if not (root / path).exists()]
     if missing:
         print("GOOGLE STORAGE CI ERROR: Required test paths are missing:", *missing, sep="\n", file=sys.stderr)

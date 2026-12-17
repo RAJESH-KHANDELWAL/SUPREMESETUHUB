@@ -25,7 +25,7 @@ for ($candidate = __DIR__; ; $candidate = dirname($candidate)) {
 }
 if ($repoRoot === null) fail('Repository root or Google STORAGE package is missing.');
 
-$runner = __DIR__ . '/ci_google_storage_ecosystem.py';
+$runner = __DIR__ . '/ci_google_storage_extended_regression.py';
 if (!is_file($runner)) fail('Python CI runner is missing: ' . $runner);
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 
