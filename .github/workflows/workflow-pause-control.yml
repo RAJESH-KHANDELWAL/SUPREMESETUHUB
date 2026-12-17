@@ -31,6 +31,10 @@ jobs:
             const owner = context.repo.owner;
             const repo = context.repo.repo;
             const mode = context.payload.inputs.mode;
+            if (!["pause", "resume"].includes(mode)) {
+              core.setFailed(`Unsupported mode: ${mode}`);
+              return;
+            }
             const controllerPath = ".github/workflows/workflow-pause-control.yml";
 
             const workflows = await github.paginate(
