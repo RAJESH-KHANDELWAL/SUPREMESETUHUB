@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 6);
+$repoRoot = dirname(__DIR__, 9);
 $manager = $repoRoot . '/backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/manager.php';
 if (!is_file($manager)) { fwrite(STDERR, "Google CLOUD manager.php is missing\n"); exit(1); }
 ob_start();

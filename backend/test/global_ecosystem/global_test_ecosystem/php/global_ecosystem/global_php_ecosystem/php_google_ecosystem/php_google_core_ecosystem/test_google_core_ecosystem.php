@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 6);
+$repoRoot = dirname(__DIR__, 9);
 require_once $repoRoot . '/backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/manager.php';
 
 function expect(bool $condition, string $message): void {

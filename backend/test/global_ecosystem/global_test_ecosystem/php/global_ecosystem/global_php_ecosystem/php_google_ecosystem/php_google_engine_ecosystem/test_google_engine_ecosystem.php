@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 6);
+$repoRoot = dirname(__DIR__, 9);
 require_once $repoRoot . '/backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/manager.php';
 
 if (!class_exists('GoogleEngineEcosystemManager')) {
