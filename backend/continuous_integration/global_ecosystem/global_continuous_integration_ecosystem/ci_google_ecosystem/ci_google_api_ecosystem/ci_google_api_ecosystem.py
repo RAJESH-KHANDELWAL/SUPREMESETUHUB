@@ -3,7 +3,7 @@
 
 Canonical backend API CI runner. The repository-level entry point delegates here. Run from the repository root with either:
     python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py
-    python backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py
+    python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py
 """
 from __future__ import annotations
 
@@ -49,15 +49,15 @@ def main() -> int:
     mirror_pairs = (
         (
             repo_root / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py",
-            repo_root / "backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py",
+            repo_root / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py",
         ),
         (
             repo_root / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php",
-            repo_root / "backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php",
+            repo_root / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php",
         ),
         (
             repo_root / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/README.md",
-            repo_root / "backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/README.md",
+            repo_root / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/README.md",
         ),
     )
     for primary, mirror in mirror_pairs:
