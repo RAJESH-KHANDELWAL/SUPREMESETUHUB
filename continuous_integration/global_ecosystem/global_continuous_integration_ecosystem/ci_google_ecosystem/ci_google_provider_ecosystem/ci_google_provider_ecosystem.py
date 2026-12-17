@@ -5,7 +5,7 @@ import runpy
 import sys
 
 runner = (
-    Path(__file__).resolve().parents[3]
+    Path(__file__).resolve().parents[5]
     / "backend"
     / "continuous_integration" / "ci_google_ecosystem"
     / "ci_google_provider_ecosystem"
