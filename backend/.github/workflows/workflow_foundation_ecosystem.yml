@@ -7,7 +7,7 @@ on:
       - "frontend/foundation/**"
       - "backend/test/test_backend_foundation.py"
       - "backend/test/test_backend_foundation.php"
-      - "backend/.github/workflows/workflow_foundation_ecosystem.yml"
+      - ".github/workflows/workflow_foundation_ecosystem.yml"
       - "backend/continuous_integration/ci_foundation_ecosystem/ci_foundation_ecosystem/ci_foundation_ecosystem.py"
       - "backend/continuous_integration/ci_foundation_ecosystem/ci_foundation_ecosystem/ci_foundation_ecosystem.php"
   pull_request:
@@ -19,7 +19,7 @@ on:
       - "backend/test/test_backend_foundation.php"
       - "backend/continuous_integration/ci_foundation_ecosystem/ci_foundation_ecosystem/ci_foundation_ecosystem.py"
       - "backend/continuous_integration/ci_foundation_ecosystem/ci_foundation_ecosystem/ci_foundation_ecosystem.php"
-      - "backend/.github/workflows/workflow_foundation_ecosystem.yml"
+      - ".github/workflows/workflow_foundation_ecosystem.yml"
   workflow_dispatch:
 
 permissions:

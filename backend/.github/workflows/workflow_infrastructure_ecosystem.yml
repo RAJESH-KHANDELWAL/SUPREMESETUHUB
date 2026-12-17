@@ -14,7 +14,7 @@ on:
       - "backend/test/test_backup_storage_identifier_integrity.py"
       - "backend/test/test_rebackup_metadata_orchestration.py"
       - "backend/test/test_global_infrastructure_core_foundation.py"
-      - "backend/.github/workflows/workflow_infrastructure_ecosystem.yml"
+      - ".github/workflows/workflow_infrastructure_ecosystem.yml"
       - "backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py"
       - "backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.php"
   pull_request:
@@ -33,7 +33,7 @@ on:
       - "backend/test/test_global_infrastructure_core_foundation.py"
       - "backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py"
       - "backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.php"
-      - "backend/.github/workflows/workflow_infrastructure_ecosystem.yml"
+      - ".github/workflows/workflow_infrastructure_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
