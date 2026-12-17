@@ -4,7 +4,7 @@ from pathlib import Path
 import runpy
 import sys
 
-runner = Path(__file__).resolve().parents[3] / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_foundation_ecosystem/ci_global_foundation_ecosystem/ci_global_foundation_ecosystem.py"
+runner = Path(__file__).resolve().parents[5] / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_foundation_ecosystem/ci_global_foundation_ecosystem/ci_global_foundation_ecosystem.py"
 if not runner.is_file():
     raise SystemExit("Backend Global Foundation Ecosystem CI runner is missing.")
 sys.argv[0] = str(runner)

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 /** Repository-root PHP entry point for Backend Foundation CI. */
-$root = dirname(__DIR__, 3);
+$root = dirname(__DIR__, 5);
 $runner = $root . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_foundation_ecosystem/ci_foundation_ecosystem/ci_foundation_ecosystem.php';
 if (!is_file($runner)) {
     fwrite(STDERR, "Backend Foundation CI runner is missing.\n");
