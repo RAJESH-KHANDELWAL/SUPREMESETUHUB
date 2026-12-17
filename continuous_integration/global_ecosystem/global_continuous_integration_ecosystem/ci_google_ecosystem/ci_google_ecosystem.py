@@ -9,6 +9,8 @@ runner = (
     repository_root
     / "backend"
     / "continuous_integration"
+    / "global_ecosystem"
+    / "global_continuous_integration_ecosystem"
     / "ci_google_ecosystem"
     / "ci_google_ecosystem"
     / "ci_google_ecosystem.py"

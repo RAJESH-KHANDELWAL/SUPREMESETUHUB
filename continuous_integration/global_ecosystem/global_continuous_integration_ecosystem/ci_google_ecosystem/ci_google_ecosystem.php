@@ -4,7 +4,7 @@ declare(strict_types=1);
 /** Global CI entry point delegating to the canonical backend Google CI runner. */
 $repositoryRoot = dirname(__DIR__, 4);
 $runner = $repositoryRoot
-    . '/backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php';
+    . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php';
 
 if (!is_file($runner)) {
     fwrite(STDERR, "Canonical backend Google ecosystem CI runner is missing.\n");

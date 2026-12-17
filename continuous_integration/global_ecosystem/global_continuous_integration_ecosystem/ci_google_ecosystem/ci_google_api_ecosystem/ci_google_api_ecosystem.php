@@ -7,7 +7,7 @@ if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true') {
     exit(0);
 }
 $repoRoot = dirname(__DIR__, 5);
-$runner = $repoRoot . '/backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php';
+$runner = $repoRoot . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php';
 if (!is_file($runner)) {
     fwrite(STDERR, "Backend Google API CI runner is missing.\n");
     exit(2);
