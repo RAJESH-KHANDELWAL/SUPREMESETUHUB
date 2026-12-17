@@ -37,8 +37,11 @@ def main() -> int:
         skipped = [name for name, paths in TESTS.items() if name not in ("provider", "google") and paths and not all((ROOT / path).is_file() for path in paths)]
         run_provider = True
     elif args.ecosystem == "new":
-        selected = [name for name in NEW_ECOSYSTEMS if all((ROOT / path).is_file() for path in TESTS[name])]
-        skipped = [name for name in NEW_ECOSYSTEMS if not all((ROOT / path).is_file() for path in TESTS[name])]
+        selected = [name for name in NEW_ECOSYSTEMS if TESTS[name] and all((ROOT / path).is_file() for path in TESTS[name])]
+        skipped = [name for name in NEW_ECOSYSTEMS if not TESTS[name] or not all((ROOT / path).is_file() for path in TESTS[name])]
+        if not selected:
+            print("No configured new Google ecosystem test suites are available.", file=sys.stderr)
+            return 2
         run_provider = False
     else:
         selected = [] if args.ecosystem == "provider" else [args.ecosystem]
