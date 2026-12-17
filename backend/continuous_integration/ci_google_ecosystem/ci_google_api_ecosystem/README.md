@@ -1,24 +1,28 @@
 # Google API CI
 
-The root and backend copies are byte-identical:
+The repository-level Google API entry point is located in the Global Continuous Integration Ecosystem:
 
-- `continuous_integration/ci_google_api_ecosystem/`
-- `backend/continuous_integration/ci_google_api_ecosystem/`
+`continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/`
 
-## Combined checks
+The backend canonical runner is located at:
+
+`backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/`
+
+## Run the checks
+
+From the repository root:
 
 ```bash
-php continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php
-php backend/continuous_integration/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+php backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php
 ```
 
-Each entry point runs provider and catalog regression tests, recursively checks PHP syntax under `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/`, and validates PHP/Python manager metadata parity.
+The repository-level Python and PHP files are compatibility entry points. They delegate to the backend canonical runners. The backend Python runner validates that the repository-level and backend CI mirror files are present and identical before running the offline Google API regression tests.
 
-The suite includes the Google API package tests and the canonical regression test at `backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_api_ecosystem.py`. The Python runner also checks that the root and backend CI mirrors match.
+The suite checks the Google API package, official catalog and provider contracts, PHP syntax, and PHP/Python metadata parity. These checks do not authenticate with Google or establish live service connectivity.
 
-GitHub Actions workflows:
+GitHub Actions entry points:
 
-- `.github/workflows/google-core-domain-tests.yml`
-- `.github/workflows/google-api-ecosystem.yml`
-
-These are offline structural checks. They do not authenticate with Google, make remote API requests, or prove live connectivity or project enablement. Preserve unverified API statuses until official documentation and live verification support a change.
+- `.github/workflows/workflow_google_api_ecosystem.yml`
+- `.github/workflows/workflow_google_ecosystem/workflow_google_api_ecosystem/workflow_google_api_ecosystem.yml`
+- `.github/workflows/google-ecosystem-master.yml`
