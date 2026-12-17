@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[6]
 TEST_ROOT = ROOT / "backend/test/test_google_ecosystem/py"
-PROVIDER_RUNNER = ROOT / "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py"
+PROVIDER_RUNNER = ROOT / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py"
 NEW_ECOSYSTEMS = ("google", "config", "integration", "dns", "monitoring", "model")
 
 TESTS = {
