@@ -4,7 +4,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-ROOT = Path(__file__).resolve().parents[4]
+ROOT = Path(__file__).resolve().parents[6]
 TESTS = [
     "backend/test/test_backend_infrastructure_managers.py",
     "backend/test/test_global_infrastructure_ecosystem.py",

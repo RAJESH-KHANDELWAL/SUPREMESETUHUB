@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 /** Focused Infrastructure Ecosystem PHP checks for SUPREMESETUHUB. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 6);
 $tests = [];
 $lintDirectories = ["backend/infrastructure","frontend/infrastructure"];
 foreach ($tests as $relative) {
