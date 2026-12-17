@@ -10,7 +10,7 @@ if os.environ.get("GITHUB_ACTIONS", "").lower() == "true":
     raise SystemExit(0)
 
 repo_root = Path(__file__).resolve().parents[5] if "database" == "database" else Path(__file__).resolve().parents[2]
-runner = repo_root / "backend" / ("continuous_integration" if "database" == "database" else "ci_google_ecosystem") / "ci_google_ecosystem" / "ci_google_database_ecosystem" / "ci_google_database_ecosystem.py" if "database" == "database" else repo_root / "backend" / "ci_google_ecosystem" / "ci_google_database_ecosystem" / "ci_google_database_ecosystem.py"
+runner = repo_root / "backend" / "continuous_integration" / "global_ecosystem" / "global_continuous_integration_ecosystem" / "ci_google_ecosystem" / "ci_google_database_ecosystem" / "ci_google_database_ecosystem.py"
 if not runner.is_file():
     raise SystemExit(f"Backend Google DATABASE CI runner is missing: {runner}")
 sys.argv[0] = str(runner)
