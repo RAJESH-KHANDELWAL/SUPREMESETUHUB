@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[10]
+REPO_ROOT = Path(__file__).resolve().parents[9]
 MANIFEST = REPO_ROOT / "backend" / "global_ecosystem" / "google_ecosystem" / "provider_manifest.json"
 
 
