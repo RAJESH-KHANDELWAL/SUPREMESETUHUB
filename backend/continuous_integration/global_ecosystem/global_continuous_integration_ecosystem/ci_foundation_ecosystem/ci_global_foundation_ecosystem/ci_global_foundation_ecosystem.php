@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-$root=dirname(__DIR__,4);
+$root=dirname(__DIR__,6);
 $managerFile=$root.'/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php';
 $parentManagerFile=$root.'/backend/foundation/global_ecosystem/manager.php';
 $testFile=$root.'/backend/test/test_backend_global_foundation_ecosystem.php';
