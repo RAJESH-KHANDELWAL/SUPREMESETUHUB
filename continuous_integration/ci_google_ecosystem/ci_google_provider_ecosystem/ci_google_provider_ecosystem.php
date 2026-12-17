@@ -1,14 +1,20 @@
 <?php
 declare(strict_types=1);
 
-/** Repository-root PHP entry point for Google Provider Ecosystem CI. */
-$runner = dirname(__DIR__, 3) . '/backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php';
+/** Repository-root compatibility entry point for the canonical backend Google Provider CI runner. */
+if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true') {
+    echo "GOOGLE PROVIDER CI: root compatibility entry point skipped; workflow runs the backend canonical runner once.\n";
+    exit(0);
+}
+
+$repoRoot = dirname(__DIR__, 3);
+$runner = $repoRoot . '/backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.php';
 if (!is_file($runner)) {
     fwrite(STDERR, "Backend Google Provider Ecosystem CI runner is missing.\n");
     exit(2);
 }
 $command = [PHP_BINARY, $runner, ...array_slice($argv, 1)];
-$process = proc_open($command, [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, dirname(__DIR__, 3));
+$process = proc_open($command, [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, $repoRoot);
 if (!is_resource($process)) {
     fwrite(STDERR, "Unable to start backend Google Provider Ecosystem CI entry point.\n");
     exit(2);
