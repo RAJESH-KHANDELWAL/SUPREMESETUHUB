@@ -56,6 +56,6 @@ jobs:
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php
       - name: Verify mirrored Google SERVER CI files
         run: |
-          cmp ci_google_server_ecosystem/ci_google_server_ecosystem.py backend/ci_google_server_ecosystem/ci_google_server_ecosystem.py
+          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.py
           cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php
-          cmp ci_google_server_ecosystem/README.md backend/ci_google_server_ecosystem/README.md
+          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/README.md backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/README.md

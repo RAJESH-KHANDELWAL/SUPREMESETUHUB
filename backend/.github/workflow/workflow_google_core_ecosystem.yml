@@ -53,7 +53,7 @@ jobs:
           PYTHONPATH: .
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
       - name: Run Google CORE PHP regression contract
-        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_core_ecosystem.php
+        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_core_ecosystem/test_google_core_ecosystem.php
       - name: Verify mirrored CI runners
         run: |
           cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py

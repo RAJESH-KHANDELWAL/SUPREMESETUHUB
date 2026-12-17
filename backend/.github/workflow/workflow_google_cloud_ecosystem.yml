@@ -54,7 +54,7 @@ jobs:
         env:
           PYTHONPATH: .
         run: |
-          python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem continuous_integration/ci_google_cloud_ecosystem
+          python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem
       - name: Run root Google CLOUD CI
         env:
           PYTHON: python
