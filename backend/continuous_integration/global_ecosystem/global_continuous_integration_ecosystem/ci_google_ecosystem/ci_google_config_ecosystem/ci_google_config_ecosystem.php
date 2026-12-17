@@ -1,9 +1,9 @@
 <?php
 declare(strict_types=1);
 /** Backend entry point for Google config ecosystem CI. */
-$backend = dirname(__DIR__, 3);
+$backend = dirname(__DIR__, 5);
 $root = dirname($backend);
-$runner = $backend . '/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php';
+$runner = $backend . '/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php';
 if (!is_file($runner)) {
     fwrite(STDERR, "Canonical backend Google CI runner is missing.\n");
     exit(2);

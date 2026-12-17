@@ -8,8 +8,8 @@ from pathlib import Path
 
 STORAGE_ROOT = Path("backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem")
 REGRESSION_TEST = Path("backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_storage_ecosystem.py")
-CI_ROOT = Path("continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem")
-BACKEND_CI_ROOT = Path("backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem")
+CI_ROOT = Path("continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem")
+BACKEND_CI_ROOT = Path("backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem")
 TEST_PATHS = (
     STORAGE_ROOT / "test.py",
     STORAGE_ROOT / "test_google_cloud_storage_adapter.py",
@@ -39,7 +39,7 @@ def verify_ci_mirrors(root: Path) -> None:
         raise RuntimeError(f"Google Storage CI README mirror is missing or differs: {root_readme} / {backend_readme}")
     if not root_python.is_file() or "backend" not in root_python.read_text(encoding="utf-8") or "runpy.run_path(str(runner)" not in root_python.read_text(encoding="utf-8"):
         raise RuntimeError(f"Google Storage Python compatibility wrapper does not delegate to backend runner: {root_python}")
-    if not root_php.is_file() or "/backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/" not in root_php.read_text(encoding="utf-8"):
+    if not root_php.is_file() or "/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/" not in root_php.read_text(encoding="utf-8"):
         raise RuntimeError(f"Google Storage PHP compatibility wrapper does not delegate to backend runner: {root_php}")
 
 def main() -> int:
