@@ -6,7 +6,7 @@ if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true') {
     echo "GOOGLE DATABASE CI: root compatibility entry point skipped; workflow runs the backend canonical runner once.\n";
     exit(0);
 }
-$repoRoot = dirname(__DIR__, 3);
+$repoRoot = dirname(__DIR__, 5);
 $runner = $repoRoot . '/backend/continuous_integration/ci_google_ecosystem/ci_google_database_ecosystem/ci_google_database_ecosystem.php';
 if (!is_file($runner)) {
     fwrite(STDERR, "Backend Google DATABASE CI runner is missing.\n");
