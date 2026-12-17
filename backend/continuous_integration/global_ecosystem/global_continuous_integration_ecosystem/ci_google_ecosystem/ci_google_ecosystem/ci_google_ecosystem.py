@@ -6,7 +6,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[4]
+ROOT = Path(__file__).resolve().parents[5]
 TEST_ROOT = ROOT / "backend/test/test_google_ecosystem/py"
 PROVIDER_RUNNER = ROOT / "backend/continuous_integration/ci_google_ecosystem/ci_google_provider_ecosystem/ci_google_provider_ecosystem.py"
 NEW_ECOSYSTEMS = ("google", "config", "integration", "dns", "monitoring", "model")

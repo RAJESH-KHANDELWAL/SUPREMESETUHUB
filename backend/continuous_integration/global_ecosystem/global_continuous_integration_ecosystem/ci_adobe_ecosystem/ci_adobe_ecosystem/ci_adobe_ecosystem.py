@@ -7,7 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[4]
+ROOT = Path(__file__).resolve().parents[6]
 SUITES = {
     "core": ROOT / "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem",
     "api": ROOT / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem",

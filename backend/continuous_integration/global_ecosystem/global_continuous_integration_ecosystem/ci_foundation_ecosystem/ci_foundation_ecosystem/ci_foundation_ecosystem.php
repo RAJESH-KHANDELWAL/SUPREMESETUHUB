@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 /** Focused Foundation PHP checks for SUPREMESETUHUB. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 6);
 $tests = ["backend/test/test_backend_foundation.php"];
 $lintDirectories = [];
 foreach ($tests as $relative) {

@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** PHP validation entry point for the audited Adobe ecosystem suites. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 6);
 $base = $root . '/backend';
 $suites = [
     'core' => $base . '/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem',

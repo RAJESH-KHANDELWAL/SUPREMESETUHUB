@@ -4,7 +4,7 @@ from pathlib import Path
 import runpy
 import sys
 
-repository_root = Path(__file__).resolve().parents[4]
+repository_root = Path(__file__).resolve().parents[5]
 runner = (
     repository_root
     / "backend"
