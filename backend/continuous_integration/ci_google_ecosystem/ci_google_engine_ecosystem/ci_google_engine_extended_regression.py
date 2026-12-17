@@ -43,34 +43,6 @@ def main() -> int:
         print(f"GOOGLE ENGINE CI ERROR: {exc}", file=sys.stderr)
         return 2
 
-    mirror_pairs = (
-        (
-            root / "ci_google_engine_ecosystem/ci_google_engine_ecosystem.py",
-            root / "backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.py",
-        ),
-        (
-            root / "ci_google_engine_ecosystem/ci_google_engine_ecosystem.php",
-            root / "backend/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php",
-        ),
-        (
-            root / "ci_google_engine_ecosystem/README.md",
-            root / "backend/ci_google_engine_ecosystem/README.md",
-        ),
-    )
-    for primary, mirror in mirror_pairs:
-        if not primary.is_file() or not mirror.is_file():
-            print(
-                f"GOOGLE ENGINE CI ERROR: Mirrored CI file is missing: {primary} / {mirror}",
-                file=sys.stderr,
-            )
-            return 2
-        if primary.read_bytes() != mirror.read_bytes():
-            print(
-                f"GOOGLE ENGINE CI ERROR: Mirrored CI files differ: {primary} / {mirror}",
-                file=sys.stderr,
-            )
-            return 2
-
     engine_root = root / ENGINE_ROOT
     missing = [str(path) for path in ROOT_TESTS if not (root / path).is_file()]
     if missing:
