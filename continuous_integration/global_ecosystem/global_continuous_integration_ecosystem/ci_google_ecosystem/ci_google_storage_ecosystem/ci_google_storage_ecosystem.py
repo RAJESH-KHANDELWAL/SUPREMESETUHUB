@@ -9,7 +9,7 @@ if os.environ.get("GITHUB_ACTIONS", "").lower() == "true" and os.environ.get("GI
     print("GOOGLE STORAGE CI: automatic suite run is owned by the master workflow; skipping duplicate.")
     raise SystemExit(0)
 
-repo_root = Path(__file__).resolve().parents[3]
+repo_root = Path(__file__).resolve().parents[5]
 runner = repo_root / "backend" / "continuous_integration" / "ci_google_ecosystem" / "ci_google_storage_ecosystem" / "ci_google_storage_ecosystem.py"
 if not runner.is_file():
     raise SystemExit(f"Backend Google STORAGE CI runner is missing: {runner}")
