@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run the standalone offline Google API Ecosystem regression suite.
 
-Mirrored in both API CI directories. Run from the repository root with either:
+Canonical backend API CI runner. The repository-level entry point delegates here. Run from the repository root with either:
     python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py
     python backend/continuous_integration/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py
 """
@@ -63,16 +63,16 @@ def main() -> int:
     for primary, mirror in mirror_pairs:
         if not primary.is_file() or not mirror.is_file():
             print(
-                f"GOOGLE API CI ERROR: Mirrored CI file is missing: {primary} / {mirror}",
+                f"GOOGLE API CI ERROR: Required repository/backend CI file is missing: {primary} / {mirror}",
                 file=sys.stderr,
             )
             return 2
-        if primary.read_bytes() != mirror.read_bytes():
-            print(
-                f"GOOGLE API CI ERROR: Mirrored CI files differ: {primary} / {mirror}",
-                file=sys.stderr,
-            )
-            return 2
+    if mirror_pairs[2][0].read_bytes() != mirror_pairs[2][1].read_bytes():
+        print(
+            "GOOGLE API CI ERROR: Repository and backend README documentation differs.",
+            file=sys.stderr,
+        )
+        return 2
 
     api_root = repo_root / API_ROOT
     required = [
