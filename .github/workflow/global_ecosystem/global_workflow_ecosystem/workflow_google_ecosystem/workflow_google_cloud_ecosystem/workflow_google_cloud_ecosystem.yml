@@ -6,12 +6,12 @@ on:
     paths:
       - "backend/cloud/global_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
-      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_cloud_ecosystem/test_google_cloud_ecosystem.py"
       - "backend/test/test_global_cloud_package_contracts.py"
       - "backend/test/test_global_cloud_provider_packages.py"
       - "backend/test/test_google_cloud_structure_audit.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
       - "backend/ci_google_cloud_ecosystem/**"
       - "ci_google_cloud_ecosystem/**"
   pull_request:
@@ -19,12 +19,12 @@ on:
     paths:
       - "backend/cloud/global_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
-      - "backend/test/test_google_cloud_connection.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_cloud_ecosystem/test_google_cloud_ecosystem.py"
       - "backend/test/test_global_cloud_package_contracts.py"
       - "backend/test/test_global_cloud_provider_packages.py"
       - "backend/test/test_google_cloud_structure_audit.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
       - "backend/ci_google_cloud_ecosystem/**"
       - "ci_google_cloud_ecosystem/**"
   workflow_dispatch:
@@ -59,9 +59,9 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
       - name: Run backend Google CLOUD CI independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
