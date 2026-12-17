@@ -1,23 +1,27 @@
-# Google Ecosystem — Global Continuous Integration Entry Points
+# Google Ecosystem — Repository CI Entry Points
 
-This is the canonical repository-level Google CI entry point under the Global Continuous Integration Ecosystem.
+This is the canonical repository-side Google Continuous Integration (CI) location:
 
-The single execution authority is maintained at:
-`backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/`
+`continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/`
 
-Run the Python suite:
+The matching backend CI location uses the same relative structure, prefixed by `backend/`:
+
+`backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/`
+
+## Entry points
+
+Run the repository Python entry point:
+
 ```bash
-python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
 ```
 
-Run the PHP suite:
+Run the repository PHP entry point:
+
 ```bash
-php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
+php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
 ```
 
-Run a selected suite with Python:
-```bash
-python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py api
-```
+Both repository entry points resolve the repository root from their own file location and delegate to the matching backend entry point. A missing backend runner is a hard failure (exit code 2); it is never reported as a successful CI run.
 
-Both repository-level entry points delegate to the backend canonical runner. The category CI definitions remain organized in this Global Continuous Integration Ecosystem directory. Tests are offline by default and do not imply live Google service connectivity.
+This PR changes only the repository-side CI entry points and their documentation. Backend implementation, tests, and workflow mirrors are intentionally handled separately.
