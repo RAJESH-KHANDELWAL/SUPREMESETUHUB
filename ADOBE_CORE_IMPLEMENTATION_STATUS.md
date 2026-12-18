@@ -67,3 +67,13 @@ Repository structure and code presence are not runtime validation. A catalog map
 - Registry: `ADOBE_PRODUCT_ALIAS_REGISTRY.json`.
 - Regression coverage: `test_adobe_product_alias_registry.py` verifies all 19 aliases and their existing canonical target directories, and keeps the Elements 2027 product distinct from the bundle alias.
 - Remaining manager-only scaffolds: 71; next work is lifecycle verification for 16 versioned/legacy/lifecycle-review entries.
+
+
+## Lifecycle review — 2026-12-18
+- Reviewed: 16/16 versioned/legacy/lifecycle-review entries.
+- 6: current product or supported version/edition references.
+- 8: legacy, discontinued or support-ended references; retained as historical records.
+- 1: support/maintenance transferred to Wipro (Adobe Content Server).
+- 1: HTTP Dynamic Streaming lifecycle remains unconfirmed; no guessed EOL date.
+- Exact per-entry findings and Adobe first-party source URLs: `ADOBE_CORE_PACKAGE_RECONCILIATION.json` → `lifecycle_audit.entries`.
+- No folders deleted; all 16 still contain only generic `manager.py` and `manager.php` scaffolds. Lifecycle audit is not product implementation or API/live-connection validation.
