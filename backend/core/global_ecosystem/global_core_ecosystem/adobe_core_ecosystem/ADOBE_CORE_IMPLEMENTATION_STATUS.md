@@ -1,7 +1,7 @@
 # Adobe Core Implementation Status
 
 **Audit date:** 2026-12-18  
-**Branch inspected:** `main` (latest verified baseline: `2ac0f697971d94d1325d27475165d523c2842f8d`)
+**Branch inspected:** `main` at merge commit `cd5947332b72478c3d03b3e0ef78bc4ca8d4a242` (PR #963 merged 2026-12-18).
 
 ## Canonical implementation
 - Canonical catalog: 32 Adobe-related product-family, product/service and shared capability/platform entries.
@@ -26,7 +26,8 @@
 - The central Python and PHP launchers are under `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/`.
 - Python CI runs the central launcher, alias-registry regression, and complete Core `test/` directory once; it does not separately rerun test modules already imported by the central launcher.
 - PHP CI runs the central PHP contract launcher and the 71-manager PHP contract suite once.
-- Last verified Adobe Ecosystem Master CI: run **50332783349** (run number **127**) on commit `2ac0f697971d94d1325d27475165d523c2842f8d`. Python regression, PHP syntax/contracts and root-to-backend parity all passed.
+- Baseline main CI: run **50332783349** (run number **127**) on commit `2ac0f697971d94d1325d27475165d523c2842f8d` passed all three jobs.
+- PR #963 validation: Adobe Ecosystem Master CI run **50334356472** (run number **128**) on head `b6ee7fcabf7f61b36eebd7556047d0c4db3eb4e4` passed Python regression, PHP syntax/contracts and root-to-backend parity before merge. That exact PR head was merged to `main` as `cd5947332b72478c3d03b3e0ef78bc4ca8d4a242`.
 - Six mirrored Adobe Core workflow files have identical blob SHA `09fa2e00b16fce20fe317abdb3a0adb4d7728441`.
 
 ## Data authority and runtime boundary
