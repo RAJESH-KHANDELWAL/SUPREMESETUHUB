@@ -20,7 +20,7 @@
 - Catalog-mapped package directories: 32/32 present.
 - Unmapped product-named directories: 90.
 - All 90 unmapped folders contain only the same generic `manager.py` and `manager.php` files; they are identical manager-only scaffolds, not independently implemented product packages.
-- The one `.gitkeep` in the unmapped Acrobat Sign folder has been removed. No product folder was deleted.
+- A fresh main-branch tree audit found seven redundant `.gitkeep` placeholders in mapped package directories; all seven have now been removed. No package directory or implementation file was deleted.
 - See `ADOBE_CORE_PACKAGE_RECONCILIATION.json` for the exact folder names and classification.
 - The 32 catalog entries include both named Adobe products and shared capability domains. Product identity/lifecycle classification remains incomplete; do not count all 32 as verified commercial products.
 
