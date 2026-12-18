@@ -38,3 +38,10 @@ Adobe factual/product data must come from the Adobe first-party source allowlist
 Core owns identity, metadata, policy, lifecycle and readiness. API owns OAuth, SDK/HTTP transport and provider endpoints. Storage owns files/objects; Database owns structured persistence; Runtime/Engine owns jobs and execution; Application/UI owns user workflows.
 
 Catalog registration, API-family mapping or scaffold presence does not prove entitlement, authorization, live connectivity or production readiness. No live Adobe connection is claimed.
+
+## Classification of all 32 canonical entries — 2026-12-18
+- All 32 canonical catalog entries are now individually classified and recorded in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
+- 20 entries are official Adobe products, product families or product services.
+- 12 entries are shared platform/capability domains (for example Admin Console, identity, licensing, developer platform, accessibility, localization, security and regional metadata); these are not represented as standalone commercial products.
+- Adobe XD is marked `NOT_LISTED_IN_CURRENT_CATALOG_LIFECYCLE_REVIEW`; current availability is not asserted.
+- Runtime catalog records now expose `classification`, `official_status` and `standalone_product`. These remain metadata scaffolds, not live product integrations.
