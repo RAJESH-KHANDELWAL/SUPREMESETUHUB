@@ -1,34 +1,43 @@
-# Adobe Catalog Audit
+# Adobe Catalog and Core Package Audit
 
 ## Source snapshot
+The inventory currently combines entries from:
+- [Adobe global product catalog](https://www.adobe.com/products/catalog.html)
+- [Adobe for Business product catalog](https://business.adobe.com/products)
 
-Reviewed on 2026-11-16:
-- [Adobe global product catalog](https://www.adobe.com/products/catalog.html): page reports 100 results and Adobe states it offers nearly 100 products.
-- [Adobe for Business product catalog](https://business.adobe.com/products.html): page reports 43 results.
+The checked-in snapshots are not synchronized: `adobe_product_inventory.json` declares `generated_at: 2026-11-16`, while `official_product_catalog.py` declares `CATALOGUE_SNAPSHOT_DATE = 2026-11-30`. The inventory also retains the older `https://business.adobe.com/products.html` URL. The 119-entry merged inventory is therefore a historical snapshot, not a verified current catalogue.
 
-The machine-readable `adobe_product_inventory.json` merges named entries visible in both pages and de-duplicates names. It marks versioned, legacy, uncertain-lifecycle and partner entries separately. Catalog counts are source-page result counts, not counts of unique standalone software products; bundles, editions, services, platforms and capabilities can all appear as catalog entries.
+## Authority and provenance
+- `adobe_official_data_sources.json` declares `ADOBE_FIRST_PARTY_ONLY`.
+- GitHub repositories/mirrors and third-party catalogs are not factual sources for Adobe-owned products; GitHub is code hosting/CI only.
+- The Semrush listing is marked `partner_listing_not_adobe_product` and must remain outside the Adobe-owned product set.
+- Inventory entries do not yet carry complete per-record provenance (source ID, exact source URL, retrieval timestamp and access/licensing assessment).
+- Product catalog visibility or API reference metadata does not prove current sales availability, entitlement, authorization or live API connectivity.
 
-## What this audit does and does not establish
+## Canonical Core catalog
+- `catalog.py` registers 32 canonical product families.
+- `domain_catalog.py` adds one provider-governance domain, giving 33 logical domains.
+- All 32 catalog-mapped product-family package directories exist.
 
-- Establishes a broad named inventory from the two official Adobe catalog pages.
-- Does not assert that every listing is independently purchasable or has a public API.
-- Does not infer lifecycle state from a product name alone.
-- Does not include every capability, plan, SKU, beta, retired product, acquired brand, regional variation or undocumented internal service.
-- Requires periodic re-crawl and per-product lifecycle/API verification to maintain completeness.
+## Direct-child package directory reconciliation — 2026-12-18
+A main-branch directory listing returned 124 direct-child directories under the Adobe Core root:
+- 2 support directories: `php/` and `tests/`.
+- 122 product-named directories.
+- 32 product-named directories map to the canonical `catalog.py` families.
+- 90 additional product-named directories are not mapped by the canonical catalog.
 
-## Core package coverage
+The 90 additional directories have not yet been reconciled as official standalone Adobe products, editions/subproducts, technical/shared domains, duplicates or obsolete scaffolds. Their presence is not proof of official product identity or implementation. Do not delete or merge them until a source-backed classification and import/dependency review is complete.
 
-All 32 canonical Core domains have a package scaffold with the ten standard directories. A scaffold is not a production implementation and does not imply live Adobe connectivity.
+## CI and test evidence
+- Python tests present: `test_adobe_core_ecosystem.py`, `test_official_adobe_catalogs.py`, and `tests/test_official_source_registry.py`.
+- PHP contract test present: `test_adobe_core_ecosystem.php`.
+- The README and implementation status previously referenced a non-existent `test_adobe_core_domains.py`; the actual root Python test is `test_adobe_core_ecosystem.py`.
+- The Adobe master workflow references runner files under `backend/continuous_integration/ci_adobe_ecosystem/` and `continuous_integration/ci_adobe_ecosystem/`; those paths were not found on `main` during this audit.
+- Test files were statically inspected but not executed in this audit. No test pass is claimed.
 
-## Follow-up review — 2026-12-14
-
-The current first-party source review identified provenance drift that must be resolved before this inventory is treated as a current catalogue snapshot:
-
-- The current Adobe for Business catalogue is published at `https://business.adobe.com/products`; the inventory still records the older `https://business.adobe.com/products.html` URL.
-- `adobe_product_inventory.json` declares `generated_at: 2026-11-16`, while `official_product_catalog.py` declares `CATALOGUE_SNAPSHOT_DATE = 2026-11-30`. These are different snapshots and must not be presented as one synchronized crawl.
-- The current Adobe for Business page reports 43 results. This is a page result count, not a count of unique Adobe products.
-- Inventory entries currently carry a top-level source list and catalogue status, but not complete per-record provenance (source ID, exact source URL, retrieval timestamp, and access/licensing assessment). A fresh ingestion should add those fields per record; do not fabricate missing timestamps or infer entitlements.
-- The Semrush entry is already marked `partner_listing_not_adobe_product`; it must remain outside the Adobe-owned product set.
-- Adobe Developer Console documentation states that API availability is organization/license/permission dependent. A product catalogue listing or API reference listing is not proof of entitlement or a live API connection.
-
-Until a source-by-source recrawl and per-record provenance pass is completed, treat the existing 119-entry inventory as a historical merged snapshot requiring refresh, not as a verified current product catalogue.
+## Required closure work
+1. Classify all 90 additional product-named directories using Adobe first-party evidence and canonical ownership decisions.
+2. Repair and execute the Adobe Python/PHP CI runners.
+3. Re-crawl the current Adobe global and business catalogs and update the two snapshot files atomically from the same retrieval window.
+4. Add complete per-record provenance; never invent timestamps, lifecycle states, entitlements or API support.
+5. Reconcile documentation and tests after the canonical product and package map is approved.
