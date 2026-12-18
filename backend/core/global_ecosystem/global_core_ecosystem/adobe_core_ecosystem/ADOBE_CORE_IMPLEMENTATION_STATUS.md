@@ -18,11 +18,14 @@
 - Support directories: `php/` and `tests/`.
 - Product-named directories: 122.
 - Catalog-mapped package directories: 32/32 present.
-- Unmapped product-named directories: 90.
-- All 90 unmapped folders contain only the same generic `manager.py` and `manager.php` files; they are identical manager-only scaffolds, not independently implemented product packages.
+- Formerly unmapped product-named directories: 90; all 90 have now been individually classified in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
+- Classification: 54 official catalog product/product-line entries; 14 subproducts or editions; 4 shared capabilities; 2 bundles; 16 versioned/legacy/lifecycle-review entries.
+- The 90 folders still contain only identical generic `manager.py` and `manager.php` scaffolds. Classification does not convert these into product implementations.
+- Consolidation candidates are identified for subproducts, editions, capabilities, bundles and aliases. No folder was deleted because several represent genuine Adobe products and folder-name matching alone is not a safe deletion basis.
 - A fresh main-branch tree audit found seven redundant `.gitkeep` placeholders in mapped package directories; all seven have now been removed. No package directory or implementation file was deleted.
 - See `ADOBE_CORE_PACKAGE_RECONCILIATION.json` for the exact folder names and classification.
-- The 32 catalog entries include both named Adobe products and shared capability domains. Product identity/lifecycle classification remains incomplete; do not count all 32 as verified commercial products.
+- The 32 catalog entries include both named Adobe products and shared capability domains. They are not all verified commercial products.
+- The 90-folder identity classification is complete; the next cleanup step is consolidating the identified subproducts/capabilities/bundles into canonical parent packages and verifying lifecycle for 16 versioned/legacy entries.
 
 ## Data and authority
 - The source registry declares `ADOBE_FIRST_PARTY_ONLY` and validates the configured official-source allowlist.
@@ -39,10 +42,11 @@
 - The master workflow runner commands use those actual paths. Its path filters have now also been corrected to watch the actual nested CI directories.
 
 ## Remaining work before final approval
-1. Classify the 90 generic manager-only scaffolds against Adobe first-party product evidence and decide which should become canonical packages or be removed.
-2. Classify the 32 catalog entries into actual Adobe products versus shared capability domains; verify lifecycle for legacy/retired products.
-3. Latest Python/PHP CI and root-backend parity jobs are confirmed successful. Continue to rerun after substantive code or workflow changes.
-4. Refresh `adobe_product_inventory.json` and `official_product_catalog.py` together from one dated retrieval window. The business-catalog URL is already corrected; do not mark the snapshots refreshed until the full source contents and per-record provenance are captured.
+1. Consolidate 14 subproducts/editions, 4 capabilities and 2 bundles into their canonical parent packages; remove duplicate generic managers only after references/tests are migrated.
+2. Verify lifecycle and support for the 16 versioned/legacy entries before deciding whether to retain as historical references or retire them.
+3. Classify the 32 canonical catalog entries into actual Adobe products versus shared capability domains.
+4. Latest Python/PHP CI and root-backend parity jobs are confirmed successful. Rerun after the new reconciliation validation test.
+5. Refresh `adobe_product_inventory.json` and `official_product_catalog.py` together from one dated retrieval window. The business-catalog URL is already corrected; do not mark the snapshots refreshed until the full source contents and per-record provenance are captured.
 5. Add per-record source IDs, exact URLs, retrieval timestamps and access/licensing status without fabricating missing evidence.
 
 Repository structure and code presence are not runtime validation. A catalog mapping is not proof of endpoint, entitlement or live connectivity.
