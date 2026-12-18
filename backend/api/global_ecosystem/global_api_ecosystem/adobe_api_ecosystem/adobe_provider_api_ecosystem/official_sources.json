@@ -1,7 +1,7 @@
 {
   "provider": "Adobe",
   "classification": "adobe_owned_public_api_catalog_metadata_only",
-  "catalog_scope": "Publicly documented Adobe APIs and developer services discoverable through Adobe's official developer properties. The catalog page is a human-facing directory; this registry does not claim a complete machine-readable inventory.",
+  "catalog_scope": "Publicly documented Adobe APIs and developer services discoverable through Adobe's official developer properties. The catalog page is a human-facing directory; this is not a complete machine-readable inventory.",
   "sources": [
     {
       "source_id": "adobe_developer_api_catalog",
