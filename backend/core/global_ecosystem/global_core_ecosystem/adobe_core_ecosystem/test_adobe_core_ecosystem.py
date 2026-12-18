@@ -3,6 +3,7 @@ from .catalog import get_adobe_core_catalog
 from .domain_catalog import adobe_domain_summary, list_adobe_domain_inventory
 from .domain_runtime import AdobeCoreDomainManager
 from .manager import get_manager
+from .adobe_provider_governance_core_ecosystem import get_manager as get_provider_governance_manager
 
 
 def test_catalog_and_domain_inventory_are_consistent():
@@ -57,3 +58,16 @@ def test_unknown_domain_fails_explicitly():
         assert "UNKNOWN_ADOBE_CORE_DOMAIN" in str(exc)
     else:
         raise AssertionError("Unknown domain should raise ValueError")
+
+
+def test_provider_governance_package_matches_google_domain_manager_pattern():
+    manager = get_provider_governance_manager()
+    status = manager.status()
+    offerings = manager.list_offerings()
+    assert status["success"] is True
+    assert status["domain_id"] == "PROVIDER_GOVERNANCE"
+    assert status["runtime_status"] == "DISCOVERY_ONLY"
+    assert offerings["count"] == 1
+    assert offerings["offerings"][0]["provider"] == "adobe"
+    assert status["live_connections_verified"] == 0
+    assert status["api_calls_performed"] == 0

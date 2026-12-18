@@ -93,9 +93,8 @@ def test_all_32_canonical_entries_are_classified_as_products_or_shared_domains()
     entries = reconciliation["canonical_catalog_packages"]
     assert len(entries) == 32
     assert reconciliation["counts"]["canonical_catalog_entries_classified"] == 32
-    assert reconciliation["counts"]["canonical_commercial_product_or_family_entries"] == 19
-    assert reconciliation["counts"]["canonical_legacy_product_review_entries"] == 0
     assert reconciliation["counts"]["canonical_commercial_product_or_family_entries"] == 20
+    assert reconciliation["counts"]["canonical_legacy_product_review_entries"] == 0
     assert reconciliation["counts"]["canonical_shared_capability_or_platform_domains"] == 12
     assert all(item.get("classification") and item.get("official_status") for item in entries)
     assert all(item.get("evidence", {}).get("authority") == "ADOBE_FIRST_PARTY" for item in entries)
