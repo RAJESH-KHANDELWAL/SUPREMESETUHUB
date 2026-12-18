@@ -85,3 +85,11 @@ Repository structure and code presence are not runtime validation. A catalog map
 - Python contract: `get_manager().get_metadata()` and `get_manager().get_readiness()`; PHP contract: returned manager exposes `getMetadata()` and `getReadiness()`.
 - Added `tests/test_unmapped_product_managers.py` to exercise all 71 Python managers and verify all 71 PHP entry files.
 - Scope is discovery-only: `METADATA_ADAPTER_ONLY` / `DISCOVERY_ONLY`; API status remains `NOT_ASSESSED`, live connections verified remain 0, and integration readiness remains false. No fake endpoints, credentials, or API calls were added.
+
+
+## HTTP Dynamic Streaming evidence review — 2026-12-18
+- Adobe's Primetime glossary explicitly defines HTTP Dynamic Streaming (HDS) and distinguishes it from Apple's HTTP Live Streaming (HLS).
+- Adobe's Dynamic Media Classic video guidance, updated 27 August 2026, still lists HDS as a desktop delivery format for MP4/H.264 assets.
+- These are technical documentation references, not a current product-support policy, supported-version statement, sales listing or EOL notice.
+- Lifecycle remains `LIFECYCLE_UNCONFIRMED`; no EOL date is asserted. The folder remains a historical/documented technology reference.
+- The 71-folder metadata manager now exposes this additional evidence through the HDS record in the reconciliation JSON.

@@ -83,3 +83,7 @@ Key corrections: Audience Manager and Marketo Measure have current Adobe first-p
 - Managers read the exact folder record from `ADOBE_CORE_PACKAGE_RECONCILIATION.json`; the shared manager code is identical by design, while the resolved product record is unique per folder.
 - This closes the generic-scaffold gap for product discovery, not the provider integration gap: API contracts, product entitlements, OAuth scopes, credentials and live Adobe connectivity remain unverified and unimplemented.
 - Regression coverage: `tests/test_unmapped_product_managers.py` iterates over all 71 entries.
+
+
+## HTTP Dynamic Streaming lifecycle evidence — 2026-12-18
+Adobe first-party documentation still references HDS: the Primetime glossary defines HTTP Dynamic Streaming and distinguishes it from HLS; Dynamic Media Classic video guidance updated 27 August 2026 lists HDS for desktop delivery of MP4/H.264 assets. These references do not establish current standalone product support, entitlement or an EOL date. The HDS record therefore remains `LIFECYCLE_UNCONFIRMED`; no retirement date is inferred.

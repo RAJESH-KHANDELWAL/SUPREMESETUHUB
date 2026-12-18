@@ -1485,11 +1485,11 @@
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "note": "Adobe first-party documentation still references HTTP Dynamic Streaming in a Primetime glossary and in Dynamic Media Classic desktop video-delivery guidance. These references establish historical/current-documentation presence only, not current standalone product sales, support entitlement or lifecycle.",
       "matched_official_name": "HTTP Dynamic Streaming",
       "parent_or_family": "Streaming",
       "relationship": "LEGACY_TECHNOLOGY",
-      "recommended_action": "Keep as a historical technology reference with lifecycle status UNCONFIRMED; do not delete it or claim a specific EOL date without a direct Adobe source.",
+      "recommended_action": "Retain as a documented Adobe streaming-technology reference. Distinguish HDS from Apple's HLS; keep lifecycle UNCONFIRMED because current documentation references do not establish supported-version status or an EOL date.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
@@ -1498,9 +1498,11 @@
       },
       "lifecycle_status": "LIFECYCLE_UNCONFIRMED",
       "lifecycle_checked_on": "2026-12-18",
-      "lifecycle_finding": "This audit did not find a sufficiently authoritative current Adobe lifecycle notice or current supported-product listing that conclusively dates HTTP Dynamic Streaming's retirement.",
+      "lifecycle_finding": "Adobe's Primetime glossary explicitly defines HDS as HTTP Dynamic Streaming, and Adobe's Dynamic Media Classic video guidance (updated 27 August 2026) still lists HDS for desktop delivery of MP4/H.264 assets. Neither source is a lifecycle or support-policy statement. No authoritative Adobe notice was found that establishes HDS's current supported-version status or retirement date; lifecycle therefore remains UNCONFIRMED.",
       "lifecycle_sources": [
-        "https://helpx.adobe.com/support/programs/adobe-support-policies-supported-product-versions.html"
+        "https://helpx.adobe.com/support/programs/adobe-support-policies-supported-product-versions.html",
+        "https://helpx.adobe.com/primetime/psdk/dhls/PSDKs/psdk_glossary.html",
+        "https://experienceleague.adobe.com/en/docs/dynamic-media-classic/using/video/uploading-encoding-videos"
       ],
       "implementation": {
         "status": "METADATA_ADAPTER_ONLY",
@@ -1510,6 +1512,19 @@
         "live_connection_verified": false,
         "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
         "checked_on": "2026-12-18"
+      },
+      "documentation_evidence": {
+        "checked_on": "2026-12-18",
+        "findings": [
+          {
+            "source_url": "https://helpx.adobe.com/primetime/psdk/dhls/PSDKs/psdk_glossary.html",
+            "basis": "Adobe Primetime glossary defines HDS and distinguishes it from HLS; technical reference, not lifecycle status."
+          },
+          {
+            "source_url": "https://experienceleague.adobe.com/en/docs/dynamic-media-classic/using/video/uploading-encoding-videos",
+            "basis": "Adobe Dynamic Media Classic documentation updated 2026-08-27 lists HTTP Dynamic Streaming for desktop delivery; this is documentation presence, not proof of product support or EOL."
+          }
+        ]
       }
     },
     {
@@ -3028,12 +3043,27 @@
       {
         "dir": "adobe_http_dynamic_streaming_core_ecosystem",
         "status": "LIFECYCLE_UNCONFIRMED",
-        "finding": "This audit did not find a sufficiently authoritative current Adobe lifecycle notice or current supported-product listing that conclusively dates HTTP Dynamic Streaming's retirement.",
+        "finding": "Adobe's Primetime glossary explicitly defines HDS as HTTP Dynamic Streaming, and Adobe's Dynamic Media Classic video guidance (updated 27 August 2026) still lists HDS for desktop delivery of MP4/H.264 assets. Neither source is a lifecycle or support-policy statement. No authoritative Adobe notice was found that establishes HDS's current supported-version status or retirement date; lifecycle therefore remains UNCONFIRMED.",
         "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
-        "action": "Keep as a historical technology reference with lifecycle status UNCONFIRMED; do not delete it or claim a specific EOL date without a direct Adobe source.",
+        "action": "Retain as a documented Adobe streaming-technology reference. Distinguish HDS from Apple's HLS; keep lifecycle UNCONFIRMED because current documentation references do not establish supported-version status or an EOL date.",
         "sources": [
-          "https://helpx.adobe.com/support/programs/adobe-support-policies-supported-product-versions.html"
-        ]
+          "https://helpx.adobe.com/support/programs/adobe-support-policies-supported-product-versions.html",
+          "https://helpx.adobe.com/primetime/psdk/dhls/PSDKs/psdk_glossary.html",
+          "https://experienceleague.adobe.com/en/docs/dynamic-media-classic/using/video/uploading-encoding-videos"
+        ],
+        "documentation_evidence": {
+          "checked_on": "2026-12-18",
+          "findings": [
+            {
+              "source_url": "https://helpx.adobe.com/primetime/psdk/dhls/PSDKs/psdk_glossary.html",
+              "basis": "Adobe Primetime glossary defines HDS and distinguishes it from HLS; technical reference, not lifecycle status."
+            },
+            {
+              "source_url": "https://experienceleague.adobe.com/en/docs/dynamic-media-classic/using/video/uploading-encoding-videos",
+              "basis": "Adobe Dynamic Media Classic documentation updated 2026-08-27 lists HTTP Dynamic Streaming for desktop delivery; this is documentation presence, not proof of product support or EOL."
+            }
+          ]
+        }
       },
       {
         "dir": "adobe_marketo_measure_core_ecosystem",
