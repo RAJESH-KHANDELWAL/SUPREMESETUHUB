@@ -1,0 +1,956 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Adobe",
+  "audit_date": "2026-12-18",
+  "branch": "main",
+  "source_directory": "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem",
+  "counts": {
+    "product_named_directories": 122,
+    "canonical_catalog_entries": 32,
+    "canonical_package_directories_present": 32,
+    "unmapped_manager_only_scaffolds": 90
+  },
+  "policy": "Directory names and generic managers are not proof of Adobe product identity. Keep all entries unverified until matched to Adobe first-party sources. Do not infer current lifecycle, entitlement or API availability.",
+  "canonical_catalog_packages": [
+    {
+      "product_key": "creative_cloud",
+      "package_directory": "adobe_creative_cloud_core_ecosystem"
+    },
+    {
+      "product_key": "photoshop",
+      "package_directory": "adobe_photoshop_core_ecosystem"
+    },
+    {
+      "product_key": "illustrator",
+      "package_directory": "adobe_illustrator_core_ecosystem"
+    },
+    {
+      "product_key": "premiere_pro",
+      "package_directory": "adobe_premiere_pro_core_ecosystem"
+    },
+    {
+      "product_key": "after_effects",
+      "package_directory": "adobe_after_effects_core_ecosystem"
+    },
+    {
+      "product_key": "acrobat_pdf",
+      "package_directory": "adobe_pdf_services_core_ecosystem"
+    },
+    {
+      "product_key": "indesign",
+      "package_directory": "adobe_indesign_core_ecosystem"
+    },
+    {
+      "product_key": "lightroom",
+      "package_directory": "adobe_lightroom_core_ecosystem"
+    },
+    {
+      "product_key": "adobe_express",
+      "package_directory": "adobe_express_core_ecosystem"
+    },
+    {
+      "product_key": "adobe_fonts",
+      "package_directory": "adobe_fonts_core_ecosystem"
+    },
+    {
+      "product_key": "adobe_stock",
+      "package_directory": "adobe_stock_core_ecosystem"
+    },
+    {
+      "product_key": "substance_3d",
+      "package_directory": "adobe_substance_3d_core_ecosystem"
+    },
+    {
+      "product_key": "adobe_xd",
+      "package_directory": "adobe_xd_core_ecosystem"
+    },
+    {
+      "product_key": "frame_io",
+      "package_directory": "adobe_video_frameio_core_ecosystem"
+    },
+    {
+      "product_key": "collaboration",
+      "package_directory": "adobe_collaboration_core_ecosystem"
+    },
+    {
+      "product_key": "firefly",
+      "package_directory": "adobe_firefly_services_core_ecosystem"
+    },
+    {
+      "product_key": "experience_cloud",
+      "package_directory": "adobe_experience_platform_core_ecosystem"
+    },
+    {
+      "product_key": "commerce",
+      "package_directory": "adobe_commerce_core_ecosystem"
+    },
+    {
+      "product_key": "analytics",
+      "package_directory": "adobe_analytics_core_ecosystem"
+    },
+    {
+      "product_key": "marketo",
+      "package_directory": "adobe_marketo_core_ecosystem"
+    },
+    {
+      "product_key": "aem",
+      "package_directory": "adobe_aem_core_ecosystem"
+    },
+    {
+      "product_key": "admin_console",
+      "package_directory": "adobe_admin_console_core_ecosystem"
+    },
+    {
+      "product_key": "identity_and_access",
+      "package_directory": "adobe_oauth_identity_core_ecosystem"
+    },
+    {
+      "product_key": "licensing_and_entitlements",
+      "package_directory": "adobe_licensing_and_entitlements_core_ecosystem"
+    },
+    {
+      "product_key": "developer_platform",
+      "package_directory": "adobe_developer_platform_core_ecosystem"
+    },
+    {
+      "product_key": "automation_and_workflows",
+      "package_directory": "adobe_automation_and_workflows_core_ecosystem"
+    },
+    {
+      "product_key": "assets_and_dam",
+      "package_directory": "adobe_creative_cloud_assets_core_ecosystem"
+    },
+    {
+      "product_key": "publishing_and_delivery",
+      "package_directory": "adobe_publishing_and_delivery_core_ecosystem"
+    },
+    {
+      "product_key": "accessibility",
+      "package_directory": "adobe_accessibility_core_ecosystem"
+    },
+    {
+      "product_key": "localization",
+      "package_directory": "adobe_localization_core_ecosystem"
+    },
+    {
+      "product_key": "security_and_compliance",
+      "package_directory": "adobe_security_and_compliance_core_ecosystem"
+    },
+    {
+      "product_key": "regional",
+      "package_directory": "adobe_regional_core_ecosystem"
+    }
+  ],
+  "unmapped_scaffolds": [
+    {
+      "package_directory": "adobe_acrobat_export_pdf_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_acrobat_pdf_pack_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_acrobat_pro_2024_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_acrobat_pro_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_acrobat_reader_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_acrobat_sign_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_acrobat_standard_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_acrobat_studio_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_advertising_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_ai_assistant_for_acrobat_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_ai_assistant_for_experience_cloud_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_animate_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_audience_manager_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_audition_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_behance_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_bridge_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_campaign_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_captivate_classic_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_captivate_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_capture_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_character_animator_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_cloud_service_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_coldfusion_builder_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_coldfusion_enterprise_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_coldfusion_standard_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_color_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_connect_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_content_server_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_creative_cloud_pro_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_customer_journey_analytics_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_digital_editions_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_dreamweaver_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_embedded_print_engine_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_experience_manager_assets_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_experience_manager_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_experience_manager_forms_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_experience_manager_guides_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_experience_manager_screens_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_experience_manager_sites_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_firefly_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_frame_io_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_framemaker_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_framemaker_publishing_server_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_fresco_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_genai_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_genstudio_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_http_dynamic_streaming_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_incopy_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_indesign_server_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_intelligent_services_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_journey_optimizer_b2b_edition_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_journey_optimizer_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_journey_orchestration_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_learning_manager_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_lightroom_classic_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_marketo_engage_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_marketo_measure_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_media_encoder_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_media_server_5_professional_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_media_server_5_standard_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_media_server_extended_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_media_server_on_amazon_web_services_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_mix_modeler_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_mixamo_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_pdf_print_engine_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_photoshop_elements_2027_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_photoshop_elements_and_premiere_elements_2027_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_photoshop_express_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_portfolio_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_postscript_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_premiere_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_premiere_elements_2027_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_presenter_video_express_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_product_analytics_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_real_time_customer_data_platform_collaboration_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_real_time_customer_data_platform_connections_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_real_time_customer_data_platform_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_robohelp_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_robohelp_server_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_scan_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_stock_ai_studio_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_substance_3d_designer_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_substance_3d_modeler_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_substance_3d_painter_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_substance_3d_sampler_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_substance_3d_stager_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_target_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_technical_communication_suite_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_type_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    },
+    {
+      "package_directory": "adobe_workfront_core_ecosystem",
+      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "files": [
+        "manager.py",
+        "manager.php"
+      ],
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+    }
+  ]
+}
