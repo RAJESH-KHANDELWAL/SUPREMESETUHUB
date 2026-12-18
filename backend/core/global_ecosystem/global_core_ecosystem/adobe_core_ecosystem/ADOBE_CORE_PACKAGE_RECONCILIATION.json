@@ -8,9 +8,21 @@
     "product_named_directories": 122,
     "canonical_catalog_entries": 32,
     "canonical_package_directories_present": 32,
-    "unmapped_manager_only_scaffolds": 90
+    "unmapped_manager_only_scaffolds": 90,
+    "classified_unmapped_scaffolds": 90,
+    "by_classification": {
+      "OFFICIAL_CATALOG_SUBPRODUCT": 10,
+      "OFFICIAL_VERSIONED_LISTING": 5,
+      "OFFICIAL_CATALOG_PRODUCT": 43,
+      "OFFICIAL_BUSINESS_CATALOG_PRODUCT": 11,
+      "OFFICIAL_CATALOG_CAPABILITY": 4,
+      "OFFICIAL_CATALOG_LIFECYCLE_REVIEW": 10,
+      "OFFICIAL_CATALOG_LEGACY": 1,
+      "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT": 4,
+      "OFFICIAL_CATALOG_BUNDLE": 2
+    }
   },
-  "policy": "Directory names and generic managers are not proof of Adobe product identity. Keep all entries unverified until matched to Adobe first-party sources. Do not infer current lifecycle, entitlement or API availability.",
+  "policy": "Do not treat generic managers as product implementations. Keep official products; consolidate editions, capabilities, bundles and aliases under canonical product families; retain legacy entries only as lifecycle references. Do not delete any folder solely from name matching.",
   "canonical_catalog_packages": [
     {
       "product_key": "creative_cloud",
@@ -144,813 +156,1714 @@
   "unmapped_scaffolds": [
     {
       "package_directory": "adobe_acrobat_export_pdf_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Acrobat Export PDF",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "SUBPRODUCT",
+      "recommended_action": "Merge into canonical Acrobat/PDF package; do not keep a duplicate standalone manager.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_acrobat_pdf_pack_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Acrobat PDF Pack",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "SUBPRODUCT",
+      "recommended_action": "Merge into canonical Acrobat/PDF package; do not keep a duplicate standalone manager.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_acrobat_pro_2024_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_VERSIONED_LISTING",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Acrobat Pro 2024",
+      "parent_or_family": "Acrobat Pro",
+      "relationship": "VERSIONED_EDITION",
+      "recommended_action": "Keep as historical/versioned reference under Acrobat; do not treat as a separate current product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_acrobat_pro_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Acrobat Pro",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "EDITION",
+      "recommended_action": "Merge into canonical Acrobat/PDF package as an edition.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_acrobat_reader_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Acrobat Reader",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "EDITION",
+      "recommended_action": "Merge into canonical Acrobat/PDF package as Reader.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_acrobat_sign_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Acrobat Sign",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "PRODUCT_LINE",
+      "recommended_action": "Keep as a distinct product line under Acrobat/PDF; implement product-specific contract.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_acrobat_standard_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Acrobat Standard",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "EDITION",
+      "recommended_action": "Merge into canonical Acrobat/PDF package as an edition.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_acrobat_studio_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Acrobat Studio",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "PRODUCT_LINE",
+      "recommended_action": "Keep as a distinct current offering under Acrobat/PDF.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_advertising_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Advertising",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as an Adobe business product domain.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_ai_assistant_for_acrobat_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "AI Assistant for Acrobat",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "CAPABILITY",
+      "recommended_action": "Merge into Acrobat/PDF capabilities; not a separate product ecosystem.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_ai_assistant_for_experience_cloud_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_CAPABILITY",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "AI Assistant",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "CAPABILITY",
+      "recommended_action": "Merge into Experience Cloud; AI Assistant is described as embedded Experience Cloud capability.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_animate_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Animate",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct creative application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_audience_manager_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Audience Manager",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "LEGACY_OR_LIFECYCLE_REVIEW",
+      "recommended_action": "Keep only as a lifecycle-tracked legacy product until Adobe confirms current availability/support.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_audition_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Audition",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct creative application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_behance_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Behance",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "SERVICE",
+      "recommended_action": "Keep as a distinct Adobe creative community service.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_bridge_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Bridge",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct creative asset application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_campaign_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Campaign",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct marketing product line.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_captivate_classic_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LEGACY",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Captivate Classic",
+      "parent_or_family": "Adobe Captivate",
+      "relationship": "LEGACY_EDITION",
+      "recommended_action": "Keep as legacy edition reference; do not combine with current Captivate implementation.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_captivate_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Captivate",
+      "parent_or_family": "Learning",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as current learning product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_capture_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Capture",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "APP",
+      "recommended_action": "Keep as a distinct mobile creative app.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_character_animator_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Character Animator",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct creative application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_cloud_service_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Experience Manager Cloud Service",
+      "parent_or_family": "Experience Manager",
+      "relationship": "DEPLOYMENT_OFFERING",
+      "recommended_action": "Merge under Experience Manager; cloud service is a deployment offering, not a separate product family.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_coldfusion_builder_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_VERSIONED_LISTING",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "ColdFusion Builder (2018)",
+      "parent_or_family": "ColdFusion",
+      "relationship": "VERSIONED_PRODUCT",
+      "recommended_action": "Keep in legacy/versioned references; lifecycle and support require verification.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_coldfusion_enterprise_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_VERSIONED_LISTING",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "ColdFusion Enterprise (2023)",
+      "parent_or_family": "ColdFusion",
+      "relationship": "EDITION",
+      "recommended_action": "Keep under ColdFusion product family; verify current supported version.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_coldfusion_standard_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_VERSIONED_LISTING",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "ColdFusion Standard (2023)",
+      "parent_or_family": "ColdFusion",
+      "relationship": "EDITION",
+      "recommended_action": "Keep under ColdFusion product family; verify current supported version.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_color_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Color",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "SERVICE",
+      "recommended_action": "Keep as a distinct creative web service.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_connect_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Connect",
+      "parent_or_family": "Collaboration",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_content_server_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Content Server",
+      "parent_or_family": "Digital Publishing",
+      "relationship": "LEGACY_OR_LIFECYCLE_REVIEW",
+      "recommended_action": "Keep as historical reference only until current support/availability is confirmed.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_creative_cloud_pro_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Creative Cloud Pro",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "SUBSCRIPTION_PLAN",
+      "recommended_action": "Merge into Creative Cloud; plan/tier is not a separate product ecosystem.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_customer_journey_analytics_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Customer Journey Analytics",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep under Experience Cloud analytics.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_digital_editions_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Digital Editions",
+      "parent_or_family": "Digital Publishing",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct product, with lifecycle monitored.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_dreamweaver_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Dreamweaver",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct creative application; verify current lifecycle separately.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_embedded_print_engine_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Embedded Print Engine",
+      "parent_or_family": "Print & Imaging",
+      "relationship": "ENGINE",
+      "recommended_action": "Keep as a distinct embedded technology product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_experience_manager_assets_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Experience Manager Assets",
+      "parent_or_family": "Experience Manager",
+      "relationship": "SOLUTION_MODULE",
+      "recommended_action": "Keep as a product module under canonical AEM package; no duplicate top-level manager.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_experience_manager_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Experience Manager",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT_FAMILY",
+      "recommended_action": "Merge into canonical AEM package; this is the parent product family.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_experience_manager_forms_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Experience Manager Forms",
+      "parent_or_family": "Experience Manager",
+      "relationship": "SOLUTION_MODULE",
+      "recommended_action": "Keep as a module under canonical AEM package.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_experience_manager_guides_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Experience Manager Guides",
+      "parent_or_family": "Experience Manager",
+      "relationship": "SOLUTION_MODULE",
+      "recommended_action": "Keep as a module under canonical AEM package.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_experience_manager_screens_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Experience Manager Screens",
+      "parent_or_family": "Experience Manager",
+      "relationship": "LEGACY_OR_LIFECYCLE_REVIEW",
+      "recommended_action": "Keep in lifecycle reference under AEM; verify current support before implementation.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_experience_manager_sites_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Experience Manager Sites",
+      "parent_or_family": "Experience Manager",
+      "relationship": "SOLUTION_MODULE",
+      "recommended_action": "Keep as a module under canonical AEM package.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_firefly_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Firefly",
+      "parent_or_family": "Firefly",
+      "relationship": "PRODUCT_FAMILY",
+      "recommended_action": "Merge into canonical Adobe Firefly Services package; avoid duplicate top-level manager.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_frame_io_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Frame.io",
+      "parent_or_family": "Frame.io",
+      "relationship": "PRODUCT",
+      "recommended_action": "Merge into canonical Frame.io package `adobe_video_frameio_core_ecosystem`; duplicate alias folder.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_framemaker_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "FrameMaker",
+      "parent_or_family": "Technical Communication",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct technical communication product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_framemaker_publishing_server_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_VERSIONED_LISTING",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "FrameMaker Publishing Server (2019)",
+      "parent_or_family": "FrameMaker",
+      "relationship": "VERSIONED_PRODUCT",
+      "recommended_action": "Keep as versioned/legacy reference under FrameMaker; verify lifecycle.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_fresco_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Fresco",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct creative app.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_genai_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_CAPABILITY",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe GenAI",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "CAPABILITY_FAMILY",
+      "recommended_action": "Merge into Adobe GenStudio/Experience Cloud capabilities unless separate official SKU/API is established.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_genstudio_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "GenStudio",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct enterprise product family.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_http_dynamic_streaming_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "HTTP Dynamic Streaming",
+      "parent_or_family": "Streaming",
+      "relationship": "LEGACY_TECHNOLOGY",
+      "recommended_action": "Keep only as legacy technology reference; verify current support.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_incopy_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "InCopy",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct creative application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_indesign_server_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "InDesign Server",
+      "parent_or_family": "InDesign",
+      "relationship": "SERVER_PRODUCT",
+      "recommended_action": "Keep as a distinct server product under InDesign.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_intelligent_services_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_CAPABILITY",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Intelligent Services",
+      "parent_or_family": "Adobe Experience Platform",
+      "relationship": "CAPABILITY",
+      "recommended_action": "Merge into Experience Platform; not a separate standalone product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_journey_optimizer_b2b_edition_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Journey Optimizer B2B Edition",
+      "parent_or_family": "Journey Optimizer",
+      "relationship": "EDITION",
+      "recommended_action": "Keep as a distinct B2B edition under Journey Optimizer.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_journey_optimizer_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Journey Optimizer",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct product under Experience Cloud.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_journey_orchestration_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_CAPABILITY",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Journey Orchestration",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "LEGACY_OR_CAPABILITY_REVIEW",
+      "recommended_action": "Map to Journey Optimizer only after product lineage/API scope is confirmed; avoid separate duplicate manager.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_learning_manager_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Learning Manager",
+      "parent_or_family": "Learning",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct Adobe Learning Manager product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_lightroom_classic_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Lightroom Classic",
+      "parent_or_family": "Lightroom",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct desktop product within Lightroom family.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_marketo_engage_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Marketo Engage",
+      "parent_or_family": "Marketo",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct marketing automation product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_marketo_measure_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Marketo Measure",
+      "parent_or_family": "Marketo",
+      "relationship": "PRODUCT_LIFECYCLE_REVIEW",
+      "recommended_action": "Keep as a separate product reference; verify current sales/support status.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_media_encoder_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Media Encoder",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct creative application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_media_server_5_professional_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Media Server 5 Professional",
+      "parent_or_family": "Media Server",
+      "relationship": "VERSIONED_LEGACY_PRODUCT",
+      "recommended_action": "Keep as historical/versioned reference only; verify support.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_media_server_5_standard_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Media Server 5 Standard",
+      "parent_or_family": "Media Server",
+      "relationship": "VERSIONED_LEGACY_PRODUCT",
+      "recommended_action": "Keep as historical/versioned reference only; verify support.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_media_server_extended_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Media Server Extended",
+      "parent_or_family": "Media Server",
+      "relationship": "LEGACY_PRODUCT",
+      "recommended_action": "Keep as historical reference only; verify support.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_media_server_on_amazon_web_services_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Media Server on Amazon Web Services",
+      "parent_or_family": "Media Server",
+      "relationship": "DEPLOYMENT_EDITION",
+      "recommended_action": "Keep as historical/deployment reference only; verify support.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_mix_modeler_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Mix Modeler",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct analytics product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_mixamo_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Mixamo",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "SERVICE",
+      "recommended_action": "Keep as a distinct 3D/animation service.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_pdf_print_engine_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe PDF Print Engine",
+      "parent_or_family": "Print & Imaging",
+      "relationship": "ENGINE",
+      "recommended_action": "Keep as a distinct print technology product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_photoshop_elements_2027_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Photoshop Elements 2027",
+      "parent_or_family": "Photoshop Elements",
+      "relationship": "VERSIONED_PRODUCT",
+      "recommended_action": "Keep as current versioned Elements product; do not merge with full Photoshop.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_photoshop_elements_and_premiere_elements_2027_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_BUNDLE",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Photoshop Elements & Premiere Elements 2027",
+      "parent_or_family": "Elements",
+      "relationship": "BUNDLE",
+      "recommended_action": "Merge as a bundle reference under Elements; not a separate product ecosystem.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_photoshop_express_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Photoshop Express",
+      "parent_or_family": "Photoshop",
+      "relationship": "PRODUCT_VARIANT",
+      "recommended_action": "Keep as distinct app variant under Photoshop family.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_portfolio_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Portfolio",
+      "parent_or_family": "Creative Cloud",
+      "relationship": "SERVICE",
+      "recommended_action": "Keep as distinct portfolio publishing service; verify lifecycle.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_postscript_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe PostScript",
+      "parent_or_family": "Print & Imaging",
+      "relationship": "TECHNOLOGY",
+      "recommended_action": "Keep as Adobe technology/product reference.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_premiere_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Premiere",
+      "parent_or_family": "Premiere Pro",
+      "relationship": "PRODUCT",
+      "recommended_action": "Merge into canonical Premiere Pro package; align naming to current Adobe product naming.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_premiere_elements_2027_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Premiere Elements 2027",
+      "parent_or_family": "Premiere Elements",
+      "relationship": "VERSIONED_PRODUCT",
+      "recommended_action": "Keep as distinct Elements product; not the Premiere Pro package.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_presenter_video_express_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Presenter Video Express",
+      "parent_or_family": "Learning",
+      "relationship": "LEGACY_PRODUCT",
+      "recommended_action": "Keep as historical reference only; verify lifecycle/support.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_product_analytics_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Product Analytics",
+      "parent_or_family": "Adobe Experience Platform",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct product/capability under Experience Platform.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_real_time_customer_data_platform_collaboration_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Real-Time CDP Collaboration",
+      "parent_or_family": "Real-Time CDP",
+      "relationship": "CAPABILITY",
+      "recommended_action": "Merge under canonical Real-Time CDP package.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_real_time_customer_data_platform_connections_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Real-Time CDP Connections",
+      "parent_or_family": "Real-Time CDP",
+      "relationship": "CAPABILITY",
+      "recommended_action": "Merge under canonical Real-Time CDP package.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_real_time_customer_data_platform_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Real-Time Customer Data Platform",
+      "parent_or_family": "Adobe Experience Platform",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct product under Experience Platform.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_robohelp_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "RoboHelp",
+      "parent_or_family": "Technical Communication",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct technical communication product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_robohelp_server_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "RoboHelp Server",
+      "parent_or_family": "RoboHelp",
+      "relationship": "SERVER_PRODUCT",
+      "recommended_action": "Keep as a distinct server product under RoboHelp.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_scan_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Scan",
+      "parent_or_family": "Acrobat PDF",
+      "relationship": "APP",
+      "recommended_action": "Keep as a distinct mobile app under Acrobat/PDF.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_stock_ai_studio_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Adobe Stock AI Studio",
+      "parent_or_family": "Adobe Stock",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct current product offering; check API scope separately.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_substance_3d_designer_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Substance 3D Designer",
+      "parent_or_family": "Substance 3D",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct Substance 3D application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_substance_3d_modeler_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Substance 3D Modeler",
+      "parent_or_family": "Substance 3D",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct Substance 3D application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_substance_3d_painter_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Substance 3D Painter",
+      "parent_or_family": "Substance 3D",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct Substance 3D application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_substance_3d_sampler_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Substance 3D Sampler",
+      "parent_or_family": "Substance 3D",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct Substance 3D application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_substance_3d_stager_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Substance 3D Stager",
+      "parent_or_family": "Substance 3D",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct Substance 3D application.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_target_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Target",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct Experience Cloud product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_technical_communication_suite_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_BUNDLE",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Technical Communication Suite",
+      "parent_or_family": "Technical Communication",
+      "relationship": "BUNDLE",
+      "recommended_action": "Keep as a suite/bundle reference; map constituent products separately.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_type_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Type",
+      "parent_or_family": "Adobe Fonts",
+      "relationship": "SERVICE",
+      "recommended_action": "Merge into canonical Adobe Fonts package; Type is the font collection/service label.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     },
     {
       "package_directory": "adobe_workfront_core_ecosystem",
-      "classification": "UNMAPPED_GENERIC_MANAGER_ONLY_SCAFFOLD",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
       ],
-      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation."
+      "note": "Same generic manager file blobs as the other unmapped folders; not a verified product implementation.",
+      "matched_official_name": "Workfront",
+      "parent_or_family": "Adobe Experience Cloud",
+      "relationship": "PRODUCT",
+      "recommended_action": "Keep as a distinct work management product.",
+      "evidence": {
+        "global_catalog": "https://www.adobe.com/products/catalog.html",
+        "business_catalog": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      }
     }
-  ]
+  ],
+  "classification_methodology": "All 90 folders were matched individually against Adobe first-party global/business catalog evidence and the checked-in Adobe catalog snapshot. Classification distinguishes product, product line, subproduct, capability, bundle, versioned/legacy listing. This is product identity classification only; it does not validate APIs, entitlements, live connections or implementation quality. Generic manager.py/manager.php files remain identical scaffolds."
 }
