@@ -1,9 +1,17 @@
 #!/usr/bin/env python3
-"""Root Adobe CORE CI entry point; delegates to backend."""
+"""Repository-root compatibility entry point for the canonical Adobe Core CI runner."""
 from pathlib import Path
-import subprocess, sys
-ROOT = Path(__file__).resolve().parents[5]
-RUNNER = ROOT / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_core_ecosystem.py"
-if not RUNNER.is_file():
-    print(f"Missing backend Adobe CORE CI runner: {RUNNER}", file=sys.stderr); raise SystemExit(2)
-raise SystemExit(subprocess.run([sys.executable, str(RUNNER), *sys.argv[1:]], cwd=ROOT, check=False).returncode)
+import os
+import runpy
+import sys
+
+if os.environ.get("GITHUB_ACTIONS", "").lower() == "true":
+    print("ADOBE CORE CI: root compatibility entry point skipped; workflow runs backend CI once.")
+    raise SystemExit(0)
+
+repo_root = Path(__file__).resolve().parents[5]
+runner = repo_root / "backend" / "continuous_integration" / "global_ecosystem" / "global_continuous_integration_ecosystem" / "ci_adobe_ecosystem" / "ci_adobe_core_ecosystem" / "ci_adobe_core_ecosystem.py"
+if not runner.is_file():
+    raise SystemExit(f"Backend Adobe Core CI runner is missing: {runner}")
+sys.argv[0] = str(runner)
+runpy.run_path(str(runner), run_name="__main__")
