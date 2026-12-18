@@ -34,7 +34,7 @@ concurrency:
 
 jobs:
   adobe-python:
-    name: Adobe Core, API and Storage Python contracts
+    name: Adobe Core Python regression tests
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -55,7 +55,7 @@ jobs:
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py all
 
   adobe-php:
-    name: Adobe PHP syntax and Core contract
+    name: Adobe Core PHP syntax and contract
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
