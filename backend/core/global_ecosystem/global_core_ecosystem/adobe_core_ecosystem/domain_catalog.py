@@ -25,6 +25,8 @@ def list_adobe_domain_inventory() -> list[dict[str, Any]]:
             "api_mapping_status": item.get("api_mapping_status", "UNMAPPED"),
             "status": item.get("status", "UNKNOWN"),
             "enabled": bool(item.get("enabled", True)),
+            "catalog_registered": bool(item.get("catalog_registered", True)),
+            "runtime_enabled": bool(item.get("runtime_enabled", False)),
         })
     return domains
 
