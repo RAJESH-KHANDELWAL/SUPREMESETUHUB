@@ -61,3 +61,18 @@ Adobe XD is officially documented by Adobe as being in maintenance mode; existin
 - 38 generic files removed (19 `manager.py` + 19 `manager.php`); all were identical scaffolds with no unique product code.
 - 19 alias records retained in the machine-readable registry and reconciliation report.
 - 16 lifecycle/versioned/legacy entries remain for the next stage.
+
+
+## Lifecycle audit — 2026-12-18
+All 16 versioned/legacy/lifecycle-review entries have now been checked against Adobe first-party product pages, legal product descriptions, support-period matrix and Help/Experience League documentation. The results and exact source URLs are recorded per entry in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
+
+| Outcome | Count | Treatment |
+|---|---:|---|
+| Current product or supported version/edition | 6 | Retain as current product or versioned family references |
+| Legacy, discontinued or support-ended | 8 | Retain as historical references; do not present as current supported products |
+| Support transferred outside Adobe | 1 | Retain with Wipro identified as support/maintenance owner |
+| Lifecycle not conclusively verified | 1 | Retain with explicit UNCONFIRMED status; no guessed EOL date |
+
+Key corrections: Audience Manager and Marketo Measure have current Adobe first-party product evidence; Experience Manager Screens is available as a Cloud Service; ColdFusion 2023 support extends to 2028/2029; Acrobat Pro 2024 is a three-year term license; ColdFusion Builder, Presenter Video Express and Media Server 5 editions are historical/ended; Adobe Content Server support moved to Wipro in July 2025. Captivate Classic and FrameMaker Publishing Server are version-specific, not blanket product-wide EOL cases. HTTP Dynamic Streaming remains unresolved and is not falsely marked discontinued.
+
+**No additional directories were deleted.** The 16 folders contain only generic manager scaffolds, not product implementations. Lifecycle classification does not create implementations, API entitlements or live connections.
