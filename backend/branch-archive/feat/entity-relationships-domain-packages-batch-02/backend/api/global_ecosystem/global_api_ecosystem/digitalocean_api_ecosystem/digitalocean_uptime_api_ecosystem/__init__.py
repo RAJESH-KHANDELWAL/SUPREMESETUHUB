@@ -1,0 +1,1 @@
+"""Uptime DigitalOcean API package."""

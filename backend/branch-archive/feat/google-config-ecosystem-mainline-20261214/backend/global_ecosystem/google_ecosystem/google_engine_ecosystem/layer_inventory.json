@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "ENGINE",
+  "inventory_date": "2026-12-04",
+  "classification": "repository_defined_technical_view",
+  "official_google_engine_catalog_exists_as_this_exact_taxonomy": false,
+  "repository_package_count": 64,
+  "count_semantics": "Count of direct google_*_engine_ecosystem directories in the canonical ENGINE provider package; not a Google-published product count.",
+  "canonical_implementation_path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/",
+  "root_components": [
+    "catalog.py",
+    "engine.py",
+    "models.py",
+    "manager.py",
+    "manager.php",
+    "registry.py",
+    "runtime.py",
+    "dispatch/",
+    "official_catalog/",
+    "planning/",
+    "google_official_data/",
+    "test.py",
+    "test_manager.py"
+  ],
+  "documented_capability_families": [
+    {
+      "family": "virtual_machine_execution",
+      "examples": [
+        "Compute Engine"
+      ],
+      "evidence_status": "official_documentation_supported",
+      "source": "https://docs.cloud.google.com/compute/docs/overview"
+    },
+    {
+      "family": "container_orchestration",
+      "examples": [
+        "Google Kubernetes Engine"
+      ],
+      "evidence_status": "official_documentation_supported",
+      "source": "https://docs.cloud.google.com/kubernetes-engine/docs"
+    },
+    {
+      "family": "serverless_container_execution",
+      "examples": [
+        "Cloud Run"
+      ],
+      "evidence_status": "official_documentation_supported",
+      "source": "https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run"
+    },
+    {
+      "family": "compute_platform_selection",
+      "examples": [
+        "Compute Engine",
+        "Google Kubernetes Engine",
+        "Cloud Run",
+        "VMware Engine"
+      ],
+      "evidence_status": "official_documentation_supported",
+      "source": "https://docs.cloud.google.com/docs/compute-area/choose-compute-options"
+    }
+  ],
+  "mapping_policy": "The family mapping is a repository analysis of public product capabilities, not Google's own ENGINE taxonomy.",
+  "live_google_connection_verified": false,
+  "private_google_engine_details_claimed": false
+}

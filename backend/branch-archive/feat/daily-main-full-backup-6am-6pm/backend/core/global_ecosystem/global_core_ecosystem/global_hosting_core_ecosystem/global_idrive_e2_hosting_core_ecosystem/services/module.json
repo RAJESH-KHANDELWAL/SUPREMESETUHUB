@@ -1,0 +1,11 @@
+{
+  "module": "services",
+  "provider_id": "global_idrive_e2",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "provider_id": "digilocker",
+  "provider_name": "DigiLocker",
+  "category": "indian_public_app",
+  "origin": "india",
+  "ecosystem_kind": "digital_government",
+  "application_examples": "Digital documents and credentials",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

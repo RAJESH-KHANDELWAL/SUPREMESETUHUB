@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "ENTITY_RELATIONSHIP_CORE_CATEGORY_MANIFEST",
+  "ecosystem_id": "ADULT-DISCOVERY-SEARCH-METADATA-RELATIONSHIPS-CORE-ECOSYSTEM",
+  "category_key": "adult_discovery_search_metadata_relationships",
+  "category_name": "Adult Discovery Search Metadata Relationships",
+  "parent_ecosystem_id": "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM",
+  "package_directory": "adult_discovery_search_metadata_relationships_core_ecosystem",
+  "implementation_level": "REFERENCE_MODULES",
+  "modules": [
+    "models",
+    "schemas",
+    "capabilities",
+    "authentication",
+    "security",
+    "services",
+    "events",
+    "lifecycle",
+    "tests"
+  ],
+  "responsibilities": [
+    "canonical entity references",
+    "directed relationship semantics",
+    "provenance and evidence metadata",
+    "validation and lifecycle policy"
+  ],
+  "persistence": {
+    "enabled": false,
+    "adapter": "NOT_CONFIGURED"
+  },
+  "external_integrations": {
+    "enabled": false,
+    "verified": false
+  },
+  "verification_default": "UNVERIFIED",
+  "privacy": {
+    "infer_sensitive_personal_attributes": false,
+    "adult_scope": "lawful business metadata only",
+    "age_and_consent_safeguards_required": true
+  }
+}

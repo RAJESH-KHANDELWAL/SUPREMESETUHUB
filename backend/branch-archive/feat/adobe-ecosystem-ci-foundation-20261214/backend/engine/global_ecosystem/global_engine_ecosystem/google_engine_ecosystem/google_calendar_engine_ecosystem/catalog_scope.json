@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Calendar",
+    "slug": "calendar",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Calendar API overview",
+      "url": "https://developers.google.com/workspace/calendar/api/guides/overview",
+      "source_owner": "Google",
+      "evidence": "Defines Calendar as a REST API with Calendar, Event, Calendar List, Setting and ACL resources."
+    },
+    {
+      "name": "Google Calendar API reference",
+      "url": "https://developers.google.com/workspace/calendar/api/v3/reference",
+      "source_owner": "Google",
+      "evidence": "Documents Calendar REST resources and methods, including Events, Calendars and Freebusy."
+    },
+    {
+      "name": "Google Calendar API OAuth scopes",
+      "url": "https://developers.google.com/workspace/calendar/api/auth",
+      "source_owner": "Google",
+      "evidence": "Documents supported OAuth scopes; this repository's adapter accepts a host-injected token provider."
+    }
+  ],
+  "inventory_count": 8,
+  "count_note": "Eight official API reference resource groups. The repository implements only a tested subset of Calendar operations; this count is not a count of engine components or live integrations."
+}

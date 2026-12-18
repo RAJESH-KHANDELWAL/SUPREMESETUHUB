@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Gmail",
+    "slug": "gmail",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Gmail API overview",
+      "url": "https://developers.google.com/workspace/gmail/api/guides",
+      "source_owner": "Google",
+      "evidence": "Defines Gmail API as a REST API for authorized mailbox access and sending mail; documents message, thread, draft, label, filter, and push-notification concepts.",
+      "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+      "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+      "source_domain": "developers.google.com",
+      "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+    },
+    {
+      "name": "Gmail API REST reference",
+      "url": "https://developers.google.com/workspace/gmail/api/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Defines the v1 users resource and REST resources/methods for drafts, history, labels, messages, attachments, settings, and threads.",
+      "evidence_type": "REST_API_REFERENCE",
+      "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+      "source_domain": "developers.google.com",
+      "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+    },
+    {
+      "name": "Gmail messages REST resource",
+      "url": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages",
+      "source_owner": "Google",
+      "evidence": "Documents message list/get/send/modify/trash/untrash and related batch/import/insert operations.",
+      "evidence_type": "REST_API_REFERENCE",
+      "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+      "source_domain": "developers.google.com",
+      "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+    },
+    {
+      "name": "Gmail API authorization scopes",
+      "url": "https://developers.google.com/workspace/gmail/api/auth/scopes",
+      "source_owner": "Google",
+      "evidence": "Defines Gmail OAuth scopes and their sensitivity/restriction classifications; recommends requesting the narrowest scopes needed.",
+      "evidence_type": "API_TECHNICAL_DOCUMENTATION",
+      "evidence_role": "PRIMARY_TECHNICAL_REFERENCE",
+      "source_domain": "developers.google.com",
+      "source_domain_class": "GOOGLE_CONTROLLED_DOMAIN"
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "INJECTED_SEND_OPERATION_ADAPTER_IMPLEMENTED",
+    "live_connection_verified": false,
+    "implementation_note": "The ENGINE layer exposes a limited send-operation adapter through an explicitly injected Gmail API service; it does not create OAuth credentials or establish a live mailbox connection."
+  }
+}

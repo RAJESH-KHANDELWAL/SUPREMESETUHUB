@@ -1,0 +1,13 @@
+{
+  "provider_id": "razorpay",
+  "provider_name": "Razorpay",
+  "layer": "API",
+  "module_id": "webhooks",
+  "status": "NOT_CONFIGURED",
+  "responsibility": "Documented webhook contracts only; no listeners enabled.",
+  "official_documentation_url": "https://razorpay.com/docs/api/",
+  "api_documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "live_connection_verified": false,
+  "network_calls_enabled": false,
+  "credentials_configured": false
+}

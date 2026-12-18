@@ -1,0 +1,11 @@
+{
+  "module": "models",
+  "provider_id": "pantheon",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

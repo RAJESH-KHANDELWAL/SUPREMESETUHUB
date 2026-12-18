@@ -1,0 +1,51 @@
+{
+  "generated_by": "generated_by: build_global_entity_relationship_coverage.py",
+  "schema_version": "1.0.0",
+  "artifact_type": "CORE_RELATIONSHIP_SEMANTICS",
+  "coverage_id": "friendship.work_friend",
+  "domain_id": "friendship",
+  "domain_label": "Friendship and companionship",
+  "coverage_area": "work friend",
+  "canonical_edge": {
+    "subject": "entity_reference",
+    "predicate": "relationship_type",
+    "object": "entity_reference"
+  },
+  "qualifiers": [
+    "basis",
+    "status",
+    "direction",
+    "temporality",
+    "jurisdiction",
+    "evidence",
+    "provenance"
+  ],
+  "allowed_basis_values": [
+    "biological",
+    "genetic",
+    "gestational",
+    "adoptive",
+    "foster",
+    "step",
+    "marital",
+    "legal",
+    "social",
+    "professional",
+    "educational",
+    "commercial",
+    "digital",
+    "caregiving",
+    "contractual",
+    "self_declared"
+  ],
+  "validation_rules": [
+    "predicate_must_be_registered",
+    "subject_and_object_must_be_referenced",
+    "basis_must_match_evidence",
+    "effective_dates_must_be_ordered",
+    "jurisdiction_must_be_explicit_when_relevant",
+    "provenance_required_for_verified_status"
+  ],
+  "interpretation_boundary": "A taxonomy match or valid record does not prove that a real-world relationship exists.",
+  "implementation_status": "SEMANTIC_CONTRACT_NOT_LIVE_RELATIONSHIP_DATA"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "cloudflare",
+  "official_sdk_or_iac_options": [
+    {
+      "language": "typescript",
+      "package": "cloudflare",
+      "reference": "https://developers.cloudflare.com/api/node/"
+    },
+    {
+      "language": "python",
+      "package": "cloudflare",
+      "reference": "https://developers.cloudflare.com/api/python/"
+    },
+    {
+      "language": "go",
+      "package": "cloudflare-go",
+      "reference": "https://developers.cloudflare.com/api/go/"
+    },
+    {
+      "language": "terraform",
+      "package": "cloudflare",
+      "reference": "https://developers.cloudflare.com/terraform/"
+    }
+  ],
+  "sdk_versions": "Do not pin versions in this inventory; resolve current stable versions from official package registries before implementation.",
+  "status": "REFERENCE_ONLY"
+}

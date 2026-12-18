@@ -1,0 +1,2 @@
+<?php
+return ['provider_id'=>'he','module'=>'schemas','integration_status'=>'NOT_CONFIGURED','network_calls_enabled'=>false];

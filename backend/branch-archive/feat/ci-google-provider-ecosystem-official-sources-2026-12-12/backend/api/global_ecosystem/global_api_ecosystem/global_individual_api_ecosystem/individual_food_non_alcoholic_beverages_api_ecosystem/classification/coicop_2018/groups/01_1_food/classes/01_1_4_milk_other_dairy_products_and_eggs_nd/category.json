@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "01.1.4",
+  "title": "Milk, other dairy products and eggs (ND)",
+  "level": "class",
+  "parent_code": "01.1",
+  "children": [
+    {
+      "code": "01.1.4.1",
+      "title": "Raw and whole milk (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.4.2",
+      "title": "Skimmed milk (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.4.3",
+      "title": "Other milk and cream (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.4.4",
+      "title": "Non-animal milk (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.4.5",
+      "title": "Cheese (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.4.6",
+      "title": "Yoghurt and similar products (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.4.7",
+      "title": "Milk-based dessert and beverages (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.4.8",
+      "title": "Eggs (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "01.1.4.9",
+      "title": "Other dairy products (ND)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

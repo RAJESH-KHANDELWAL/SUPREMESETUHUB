@@ -1,0 +1,49 @@
+name: BACKEND INFRASTRUCTURE
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/infrastructure/**"
+      - "frontend/infrastructure/**"
+      - "backend/test/**infrastructure**"
+      - "backend/test/test_backup_storage_identifier_integrity.py"
+      - "backend/test/test_rebackup_metadata_orchestration.py"
+      - "backend/test/test_global_infrastructure_core_foundation.py"
+      - "continuous_integration/ci_backend_infrastructure/ci_backend_infrastructure/**"
+      - "workflow/workflow_backend_infrastructure.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/infrastructure/**"
+      - "frontend/infrastructure/**"
+      - "backend/test/**infrastructure**"
+      - "backend/test/test_backup_storage_identifier_integrity.py"
+      - "backend/test/test_rebackup_metadata_orchestration.py"
+      - "backend/test/test_global_infrastructure_core_foundation.py"
+      - "continuous_integration/ci_backend_infrastructure/ci_backend_infrastructure/**"
+      - "workflow/workflow_backend_infrastructure.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci_backend_infrastructure-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r backend/requirements.txt
+      - run: python continuous_integration/ci_backend_infrastructure/ci_backend_infrastructure/ci_backend_infrastructure.py
+  php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php continuous_integration/ci_backend_infrastructure/ci_backend_infrastructure/ci_backend_infrastructure.php

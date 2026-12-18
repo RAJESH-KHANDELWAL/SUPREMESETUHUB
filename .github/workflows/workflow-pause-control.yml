@@ -1,0 +1,281 @@
+name: WORKFLOW PAUSE CONTROL
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Pause non-Google workflows or restore the exact previous state"
+        required: true
+        type: choice
+        options:
+          - pause
+          - resume
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: workflow-pause-control
+  cancel-in-progress: false
+
+jobs:
+  resolve_snapshot:
+    name: Resolve saved pause snapshot
+    runs-on: ubuntu-latest
+    outputs:
+      snapshot_run_id: ${{ steps.resolve.outputs.snapshot_run_id }}
+      snapshot_artifact_id: ${{ steps.resolve.outputs.snapshot_artifact_id }}
+    steps:
+      - name: Find the latest valid pause snapshot
+        id: resolve
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const mode = context.payload.inputs.mode;
+            const controllerPath = ".github/workflows/workflow-pause-control.yml";
+
+            const artifacts = await github.paginate(
+              github.rest.actions.listArtifactsForRepo,
+              { owner, repo, per_page: 100 }
+            );
+            const candidates = artifacts
+              .filter(a => a.name === "workflow-pause-snapshot" && !a.expired)
+              .sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
+
+            let latest = null;
+            for (const artifact of candidates) {
+              const runId = artifact.workflow_run?.id;
+              if (!runId) continue;
+              try {
+                const { data: run } = await github.rest.actions.getWorkflowRun({
+                  owner, repo, run_id: runId
+                });
+                if ((run.path || "").split("@")[0] === controllerPath && run.head_branch === "main") {
+                  latest = artifact;
+                  break;
+                }
+              } catch (error) {
+                core.warning(`Could not inspect artifact run ${runId}: ${error.message}`);
+              }
+            }
+
+            if (mode === "pause" && latest) {
+              core.setFailed("A pause snapshot already exists. Resume first; the existing snapshot will be preserved.");
+              return;
+            }
+            if (mode === "resume" && !latest) {
+              core.setFailed("No valid pause snapshot was found. No workflows were changed.");
+              return;
+            }
+            if (latest) {
+              core.setOutput("snapshot_run_id", String(latest.workflow_run.id));
+              core.setOutput("snapshot_artifact_id", String(latest.id));
+              core.info(`Using pause snapshot from run ${latest.workflow_run.id}.`);
+            } else {
+              core.info("No existing pause snapshot; a new one can be created.");
+            }
+
+  control:
+    name: Pause or restore non-Google workflows
+    needs: resolve_snapshot
+    if: ${{ needs.resolve_snapshot.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download saved snapshot for resume
+        if: ${{ inputs.mode == 'resume' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: workflow-pause-snapshot
+          run-id: ${{ needs.resolve_snapshot.outputs.snapshot_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: .workflow-pause-state
+
+      - name: Capture active workflows before pausing
+        if: ${{ inputs.mode == 'pause' }}
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const controllerPaths = new Set([
+              ".github/workflows/workflow-pause-control.yml",
+              "backend/.github/workflows/workflow-pause-control.yml"
+            ]);
+            const workflows = await github.paginate(
+              github.rest.actions.listRepoWorkflows,
+              { owner, repo, per_page: 100 }
+            );
+            const isProtected = w =>
+              controllerPaths.has(w.path) ||
+              /google/i.test(w.name || "") ||
+              /google/i.test(w.path || "");
+            const activeTargets = workflows
+              .filter(w => !isProtected(w) && w.state === "active")
+              .map(w => ({ id: w.id, name: w.name, path: w.path }));
+
+            if (activeTargets.length === 0) {
+              core.setFailed("No active non-Google workflows were found. Snapshot not created.");
+              return;
+            }
+
+            fs.mkdirSync(".workflow-pause-state", { recursive: true });
+            fs.writeFileSync(
+              ".workflow-pause-state/snapshot.json",
+              JSON.stringify({
+                schema_version: 1,
+                repository: `${owner}/${repo}`,
+                branch: "main",
+                created_at: new Date().toISOString(),
+                workflows: activeTargets
+              }, null, 2)
+            );
+            core.info(`Captured ${activeTargets.length} active non-Google workflows.`);
+
+      - name: Persist pause snapshot
+        if: ${{ inputs.mode == 'pause' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: workflow-pause-snapshot
+          path: .workflow-pause-state/snapshot.json
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Apply pause or exact resume
+        uses: actions/github-script@v7
+        env:
+          CONTROL_MODE: ${{ inputs.mode }}
+          SNAPSHOT_ARTIFACT_ID: ${{ needs.resolve_snapshot.outputs.snapshot_artifact_id }}
+        with:
+          script: |
+            const fs = require("fs");
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const mode = process.env.CONTROL_MODE;
+            const controllerPaths = new Set([
+              ".github/workflows/workflow-pause-control.yml",
+              "backend/.github/workflows/workflow-pause-control.yml"
+            ]);
+
+            const workflows = await github.paginate(
+              github.rest.actions.listRepoWorkflows,
+              { owner, repo, per_page: 100 }
+            );
+            const isProtected = w =>
+              controllerPaths.has(w.path) ||
+              /google/i.test(w.name || "") ||
+              /google/i.test(w.path || "");
+            const byId = new Map(workflows.map(w => [String(w.id), w]));
+            let changed = 0;
+            let failures = 0;
+
+            if (mode === "pause") {
+              const snapshot = JSON.parse(
+                fs.readFileSync(".workflow-pause-state/snapshot.json", "utf8")
+              );
+              if (snapshot.repository !== `${owner}/${repo}` ||
+                  snapshot.branch !== "main" ||
+                  !Array.isArray(snapshot.workflows) ||
+                  snapshot.workflows.length === 0) {
+                core.setFailed("Pause snapshot validation failed; no workflows changed.");
+                return;
+              }
+
+              const targetIds = new Set(snapshot.workflows.map(w => String(w.id)));
+              for (const saved of snapshot.workflows) {
+                const current = byId.get(String(saved.id));
+                if (!current || isProtected(current)) {
+                  failures++;
+                  core.warning(`Skipped missing/protected workflow: ${saved.name} (${saved.path})`);
+                  continue;
+                }
+                if (current.state === "active") {
+                  try {
+                    await github.rest.actions.disableWorkflow({
+                      owner, repo, workflow_id: current.id
+                    });
+                    changed++;
+                    core.info(`Paused: ${current.name} (${current.path})`);
+                  } catch (error) {
+                    failures++;
+                    core.warning(`Could not pause ${current.name}: ${error.message}`);
+                  }
+                }
+              }
+
+              for (const status of ["queued", "in_progress"]) {
+                const runs = await github.paginate(
+                  github.rest.actions.listWorkflowRunsForRepo,
+                  { owner, repo, status, per_page: 100 }
+                );
+                for (const run of runs) {
+                  if (!targetIds.has(String(run.workflow_id))) continue;
+                  try {
+                    await github.rest.actions.cancelWorkflowRun({
+                      owner, repo, run_id: run.id
+                    });
+                    core.info(`Cancellation requested for run ${run.id}.`);
+                  } catch (error) {
+                    failures++;
+                    core.warning(`Could not cancel run ${run.id}: ${error.message}`);
+                  }
+                }
+              }
+
+              core.summary.addHeading("Workflow pause completed")
+                .addRaw(`Snapshot saved for ${snapshot.workflows.length} workflows. Disabled now: ${changed}. Errors: ${failures}. Google and controller workflows were excluded.`)
+                .write();
+            } else if (mode === "resume") {
+              const snapshot = JSON.parse(
+                fs.readFileSync(".workflow-pause-state/snapshot.json", "utf8")
+              );
+              if (snapshot.repository !== `${owner}/${repo}` ||
+                  snapshot.branch !== "main" ||
+                  !Array.isArray(snapshot.workflows)) {
+                core.setFailed("Pause snapshot validation failed; no workflows changed.");
+                return;
+              }
+
+              for (const saved of snapshot.workflows) {
+                const current = byId.get(String(saved.id));
+                if (!current || isProtected(current)) {
+                  failures++;
+                  core.warning(`Skipped missing/protected workflow: ${saved.name} (${saved.path})`);
+                  continue;
+                }
+                if (current.state !== "active") {
+                  try {
+                    await github.rest.actions.enableWorkflow({
+                      owner, repo, workflow_id: current.id
+                    });
+                    changed++;
+                    core.info(`Restored: ${current.name} (${current.path})`);
+                  } catch (error) {
+                    failures++;
+                    core.warning(`Could not restore ${current.name}: ${error.message}`);
+                  }
+                }
+              }
+
+              if (failures === 0) {
+                await github.rest.actions.deleteArtifact({
+                  owner, repo,
+                  artifact_id: Number(process.env.SNAPSHOT_ARTIFACT_ID)
+                });
+                core.info("Pause snapshot deleted after successful restore.");
+              } else {
+                core.warning("Snapshot retained because some workflows could not be restored. Retry resume after resolving the warnings.");
+              }
+
+              core.summary.addHeading("Workflow resume completed")
+                .addRaw(`Restored from the saved snapshot: ${changed}. Errors: ${failures}. Workflows disabled before the pause were not enabled.`)
+                .write();
+            } else {
+              core.setFailed(`Unsupported mode: ${mode}`);
+              return;
+            }
+
+            if (failures > 0) core.setFailed(`Completed with ${failures} error(s); inspect warnings and retry if needed.`);

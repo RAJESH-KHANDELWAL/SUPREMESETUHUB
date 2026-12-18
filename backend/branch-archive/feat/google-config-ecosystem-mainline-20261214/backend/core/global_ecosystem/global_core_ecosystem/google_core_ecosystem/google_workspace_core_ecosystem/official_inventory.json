@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": "Google Workspace",
+  "product_id": "workspace",
+  "source_class": "official_google_workspace_developer_documentation",
+  "official_sources": [
+    {
+      "title": "Google Workspace developer products",
+      "url": "https://developers.google.com/workspace/products"
+    },
+    {
+      "title": "Enable Google Workspace APIs",
+      "url": "https://developers.google.com/workspace/guides/enable-apis"
+    },
+    {
+      "title": "Google Workspace",
+      "url": "https://workspace.google.com/"
+    }
+  ],
+  "suite_components": [
+    "Gmail",
+    "Google Calendar",
+    "Google Chat",
+    "Google Classroom",
+    "Google Docs",
+    "Google Drive",
+    "Google Forms",
+    "Google Keep",
+    "Google Meet",
+    "Google Sheets",
+    "Google Sites",
+    "Google Slides",
+    "Google Tasks",
+    "Google Vault",
+    "Google Workspace Marketplace",
+    "Admin console",
+    "Cloud Search"
+  ],
+  "development_platforms": [
+    "Google Workspace REST APIs",
+    "Google Apps Script",
+    "Google Workspace add-ons",
+    "Google Chat apps",
+    "Google Workspace Marketplace API and SDK"
+  ],
+  "documented_api_products": [
+    "Admin SDK Directory API",
+    "People API",
+    "Reports API",
+    "Reseller API",
+    "Classroom API",
+    "Cloud Search API",
+    "Gmail API",
+    "Calendar API",
+    "Chat API",
+    "Drive API",
+    "Drive Activity API",
+    "Drive Labels API",
+    "Google Picker API",
+    "Docs API",
+    "Forms API",
+    "Keep API",
+    "Meet REST API",
+    "Sheets API",
+    "Sites API (Classic)",
+    "Slides API",
+    "Tasks API",
+    "Vault API",
+    "Workspace Marketplace API"
+  ],
+  "capability_domains": [
+    "identity_and_admin",
+    "users_groups_devices_and_licenses",
+    "email_and_messaging",
+    "calendar_and_scheduling",
+    "documents_and_content",
+    "file_storage_and_sharing",
+    "spreadsheets_and_data",
+    "presentations",
+    "forms_and_surveys",
+    "video_meetings",
+    "chat_and_collaboration",
+    "classroom_and_learning",
+    "search_and_discovery",
+    "retention_and_ediscovery",
+    "automation_and_extensions",
+    "marketplace_publishing_and_licensing",
+    "usage_reporting_and_reseller_management"
+  ],
+  "architecture_rules": [
+    "Workspace is the suite-level umbrella package.",
+    "Each constituent product retains its own Core package and manager files.",
+    "Cross-product relationships are references, not duplicate copies of component code.",
+    "API enablement, OAuth scopes, editions and admin privileges must be modelled per API/product."
+  ],
+  "notes": [
+    "This is a developer-product inventory, not an exhaustive count of every Workspace feature or SKU.",
+    "Google's API enablement guide states APIs must be enabled in a Google Cloud project before use."
+  ]
+}

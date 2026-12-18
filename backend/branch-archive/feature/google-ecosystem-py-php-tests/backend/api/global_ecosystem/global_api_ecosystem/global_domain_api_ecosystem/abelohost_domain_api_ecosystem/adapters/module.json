@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "provider_id": "abelohost",
+  "name": "AbeloHost",
+  "category": "domain_hosting",
+  "layer": "API",
+  "documentation_url": null,
+  "documentation_reference_status": "NOT_VERIFIED",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false,
+  "network_calls_enabled": false,
+  "api_surface_verification": "NOT_VERIFIED_PER_PRODUCT_AND_EDITION",
+  "integration_status": "NOT_CONFIGURED",
+  "module": "adapters",
+  "description": "Adapter contracts; implementation disabled"
+}

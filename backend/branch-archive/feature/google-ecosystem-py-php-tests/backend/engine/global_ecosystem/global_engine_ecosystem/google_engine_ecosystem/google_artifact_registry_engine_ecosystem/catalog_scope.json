@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Artifact Registry",
+    "slug": "artifact_registry",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Artifact Registry API v1 REST reference",
+      "url": "https://cloud.google.com/artifact-registry/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents repositories, packages, versions and multiple artifact-format resources, with IAM policy operations."
+    },
+    {
+      "name": "Artifact Registry packages REST resource",
+      "url": "https://docs.cloud.google.com/artifact-registry/docs/reference/rest/v1/projects.locations.repositories.packages",
+      "source_owner": "Google",
+      "evidence": "Documents package get/list/patch/delete methods within a repository."
+    },
+    {
+      "name": "Artifact Registry versions REST resource",
+      "url": "https://docs.cloud.google.com/artifact-registry/docs/reference/rest/v1/projects.locations.repositories.packages.versions",
+      "source_owner": "Google",
+      "evidence": "Documents package version resources and list/get/update/delete operations."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

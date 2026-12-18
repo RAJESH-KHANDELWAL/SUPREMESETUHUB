@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud VPC networking",
+    "slug": "google_cloud_vpc",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official Compute Engine API resources support these mapped capabilities; no dedicated API separation or live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Compute Engine API v1 REST reference",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
+      "source_owner": "Google",
+      "evidence": "The official Compute Engine REST reference documents networks, subnetworks, routes, network attachments, firewall policies and methods for peering, CIDR expansion and effective firewall retrieval."
+    },
+    {
+      "name": "Compute Engine networks REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/networks",
+      "source_owner": "Google",
+      "evidence": "Documents VPC networks, network peering and effective firewall retrieval."
+    },
+    {
+      "name": "Compute Engine subnetworks REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/subnetworks",
+      "source_owner": "Google",
+      "evidence": "Documents subnetworks and IP range configuration."
+    },
+    {
+      "name": "Compute Engine routes REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/routes",
+      "source_owner": "Google",
+      "evidence": "Documents VPC network route resources."
+    },
+    {
+      "name": "Compute Engine networkAttachments REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/networkAttachments",
+      "source_owner": "Google",
+      "evidence": "Documents network attachment resources."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; REST API resources are not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Armor",
+    "slug": "google_cloud_armor",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official Compute Engine API resources support these mapped capabilities; no dedicated API separation or live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Compute Engine API v1 REST reference",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1",
+      "source_owner": "Google",
+      "evidence": "The official Compute Engine REST reference documents global/regional securityPolicies, firewallPolicies, policy rules and backendServices.setSecurityPolicy methods used to manage Cloud Armor policies."
+    },
+    {
+      "name": "Cloud Armor securityPolicies REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/securityPolicies",
+      "source_owner": "Google",
+      "evidence": "Documents Cloud Armor security policy resources, WAF expression sets, policy rules and associations."
+    },
+    {
+      "name": "Compute Engine backendServices REST resource",
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/backendServices",
+      "source_owner": "Google",
+      "evidence": "Documents backend services and the securityPolicy association used to attach Cloud Armor policies."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; REST API resources are not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "ecosystem": "Google Cloud",
+  "layer": "CLOUD",
+  "canonical_catalog_path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/catalog.json",
+  "sources": [
+    {
+      "name": "Google Cloud products at a glance",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "owner": "Google Cloud",
+      "purpose": "Official documentation product reference; count entries in dated snapshots and preserve the page's category taxonomy."
+    },
+    {
+      "name": "Google Cloud products and services",
+      "url": "https://cloud.google.com/products",
+      "owner": "Google Cloud",
+      "purpose": "Commercial product directory; its 150+ headline is not an exact itemized total."
+    }
+  ],
+  "count_policy": "Keep documentation-reference entry counts separate from commercial product headline counts. Do not count APIs, features, documentation pages or versions as products unless the source explicitly classifies them as products.",
+  "snapshot_policy": "Record source URL, retrieval date, source page update date, parser version, item count and extraction limitations."
+}

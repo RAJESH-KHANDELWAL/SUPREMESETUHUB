@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "cloudflare",
+  "recommended_authentication": "scoped_api_token",
+  "header": "Authorization: Bearer <API_TOKEN>",
+  "base_url": "https://api.cloudflare.com/client/v4/",
+  "token_types": [
+    "user_api_token",
+    "account_api_token"
+  ],
+  "legacy_authentication": {
+    "type": "global_api_key",
+    "status": "LEGACY_NOT_RECOMMENDED_FOR_NEW_INTEGRATIONS",
+    "headers": [
+      "X-Auth-Email",
+      "X-Auth-Key"
+    ]
+  },
+  "security_controls": [
+    "least_privilege_permission_groups",
+    "resource_scope_restrictions",
+    "optional_expiration",
+    "optional_client_ip_filtering",
+    "secret_storage_outside_source_control",
+    "token_rotation"
+  ],
+  "verification_endpoint": {
+    "method": "GET",
+    "path": "/user/tokens/verify",
+    "reference": "https://developers.cloudflare.com/fundamentals/api/troubleshooting/"
+  },
+  "credential_status": "NOT_CONFIGURED",
+  "live_token_verification": false,
+  "source": "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/"
+}

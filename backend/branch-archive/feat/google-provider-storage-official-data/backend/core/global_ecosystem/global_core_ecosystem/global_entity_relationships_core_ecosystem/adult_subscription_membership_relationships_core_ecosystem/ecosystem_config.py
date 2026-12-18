@@ -1,0 +1,8 @@
+"""Category configuration for Adult Subscription Membership Relationships."""
+CATEGORY_KEY = "adult_subscription_membership_relationships"
+CATEGORY_NAME = "Adult Subscription Membership Relationships"
+ECOSYSTEM_ID = "ADULT-SUBSCRIPTION-MEMBERSHIP-RELATIONSHIPS-CORE-ECOSYSTEM"
+PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
+IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
+PERSISTENCE_ENABLED = False
+LIVE_INTEGRATION_VERIFIED = False

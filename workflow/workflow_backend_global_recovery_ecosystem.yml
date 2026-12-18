@@ -1,0 +1,57 @@
+name: BACKEND GLOBAL RECOVERY ECOSYSTEM
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/recovery/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.*"
+      - "backend/test/test_backend_global_foundation_ecosystem*"
+      - "backend/test/test_frontend_global_foundation_ecosystem.py"
+      - "continuous_integration/ci_backend_global_recovery_ecosystem/**"
+      - "backend/continuous_integration/ci_backend_global_recovery_ecosystem/**"
+      - ".github/workflows/workflow_backend_global_recovery_ecosystem.yml"
+      - ".github/workflow/workflow_backend_global_recovery_ecosystem.yml"
+      - "workflow/workflow_backend_global_recovery_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_recovery_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_recovery_ecosystem.yml"
+      - "backend/workflow/workflow_backend_global_recovery_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/recovery/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.*"
+      - "backend/test/test_backend_global_foundation_ecosystem*"
+      - "backend/test/test_frontend_global_foundation_ecosystem.py"
+      - "continuous_integration/ci_backend_global_recovery_ecosystem/**"
+      - "backend/continuous_integration/ci_backend_global_recovery_ecosystem/**"
+      - ".github/workflows/workflow_backend_global_recovery_ecosystem.yml"
+      - ".github/workflow/workflow_backend_global_recovery_ecosystem.yml"
+      - "workflow/workflow_backend_global_recovery_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_recovery_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_recovery_ecosystem.yml"
+      - "backend/workflow/workflow_backend_global_recovery_ecosystem.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci_backend_global_recovery_ecosystem-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: python continuous_integration/ci_backend_global_recovery_ecosystem/ci_backend_global_recovery_ecosystem/ci_backend_global_recovery_ecosystem.py
+  php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php continuous_integration/ci_backend_global_recovery_ecosystem/ci_backend_global_recovery_ecosystem/ci_backend_global_recovery_ecosystem.php

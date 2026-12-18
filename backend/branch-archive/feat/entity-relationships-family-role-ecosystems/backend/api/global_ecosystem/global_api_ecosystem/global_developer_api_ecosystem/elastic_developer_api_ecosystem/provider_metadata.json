@@ -1,0 +1,13 @@
+{
+  "provider_id": "elastic",
+  "name": "Elastic",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "observability_and_search",
+  "documentation_url": "https://www.elastic.co/guide/index.html",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false,
+  "api_integration_status": "NOT_CONFIGURED",
+  "api_surface_verification": "NOT_VERIFIED_PER_PRODUCT_AND_EDITION",
+  "network_calls_enabled": false
+}

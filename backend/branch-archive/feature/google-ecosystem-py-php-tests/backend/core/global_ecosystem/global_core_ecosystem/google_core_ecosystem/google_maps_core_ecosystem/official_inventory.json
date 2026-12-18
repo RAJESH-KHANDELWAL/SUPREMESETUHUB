@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": "Google Maps",
+  "product_id": "maps",
+  "source_class": "official_google_maps_platform_documentation",
+  "official_sources": [
+    {
+      "title": "Google Maps Platform Documentation",
+      "url": "https://developers.google.com/maps/documentation"
+    },
+    {
+      "title": "Google Maps Platform APIs by platform",
+      "url": "https://developers.google.com/maps/apis-by-platform"
+    },
+    {
+      "title": "Google Maps Platform FAQ",
+      "url": "https://developers.google.com/maps/faq"
+    },
+    {
+      "title": "Google Maps Platform SKU details",
+      "url": "https://developers.google.com/maps/billing-and-pricing/sku-details"
+    }
+  ],
+  "product_domains": [
+    "Maps",
+    "Routes",
+    "Places",
+    "Environment",
+    "Datasets",
+    "Resources for AI"
+  ],
+  "documented_apis_and_sdks": [
+    "Maps JavaScript API",
+    "Maps SDK for Android",
+    "Maps SDK for iOS",
+    "Maps Static API",
+    "Maps Embed API",
+    "Maps URLs",
+    "Map Tiles API",
+    "Aerial View API",
+    "Street View Static API",
+    "Elevation API",
+    "Routes API",
+    "Roads API",
+    "Route Optimization API",
+    "Navigation SDK for Android",
+    "Navigation SDK for iOS",
+    "Places API",
+    "Places SDK for Android",
+    "Geocoding API",
+    "Geolocation API",
+    "Address Validation API",
+    "Time Zone API",
+    "Air Quality API",
+    "Pollen API",
+    "Solar API",
+    "Weather API",
+    "Maps Datasets API",
+    "Places Aggregate API",
+    "Places Insights",
+    "Population Dynamics Insights",
+    "Roads Management Insights",
+    "Street View Insights"
+  ],
+  "capability_domains": [
+    "interactive_maps_and_map_rendering",
+    "static_and_embedded_maps",
+    "3d_and_aerial_imagery",
+    "street_view",
+    "geocoding_and_address_validation",
+    "places_search_and_details",
+    "directions_and_route_computation",
+    "route_optimization_and_navigation",
+    "roads_and_snapping",
+    "environmental_data",
+    "geospatial_datasets_and_insights",
+    "ai_agent_tools"
+  ],
+  "notes": [
+    "The list includes products/APIs/SDKs/datasets shown across official Maps Platform documentation; it is not a claim that every item is a separately marketed product.",
+    "Some legacy APIs coexist with newer APIs and should be tagged legacy rather than silently treated as current."
+  ]
+}

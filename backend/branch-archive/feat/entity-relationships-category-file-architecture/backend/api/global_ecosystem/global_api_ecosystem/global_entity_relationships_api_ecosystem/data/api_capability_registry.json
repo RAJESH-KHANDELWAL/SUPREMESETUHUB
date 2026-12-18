@@ -1,0 +1,37 @@
+{
+  "registry_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-CAPABILITIES",
+  "schema_version": "1.0.0",
+  "api_root": "/api/v1/global-api-ecosystem/global/entity-relationships",
+  "capabilities": [
+    {
+      "capability_id": "REL-API-STATUS",
+      "method": "GET",
+      "path": "/api/v1/global-api-ecosystem/global/entity-relationships/status",
+      "purpose": "Return registry readiness and record count",
+      "implementation_status": "IMPLEMENTED_LOCAL_READ_ONLY"
+    },
+    {
+      "capability_id": "REL-API-SEARCH",
+      "method": "GET",
+      "path": "/api/v1/global-api-ecosystem/global/entity-relationships",
+      "query_parameters": [
+        "entity_id",
+        "relationship_type"
+      ],
+      "purpose": "Filter local relationship metadata by entity or canonical predicate",
+      "implementation_status": "IMPLEMENTED_LOCAL_READ_ONLY"
+    }
+  ],
+  "not_implemented": [
+    "Persistent write API",
+    "External graph database connector",
+    "SPARQL endpoint",
+    "GraphQL endpoint",
+    "OAuth or external provider integrations",
+    "Automated relationship verification",
+    "Webhook or event delivery"
+  ],
+  "security_boundary": "Read-only local JSON registry. No external calls or assertions of legal ownership, affiliation, consent, licensing, employment or API access.",
+  "relationship_vocabulary_source": "../../../../core/global_ecosystem/global_core_ecosystem/global_entity_relationships_core_ecosystem/data/relationship_type_registry.json",
+  "note": "Cross-repository relative paths are documentation references only; runtime loading must use configured package paths, not filesystem traversal across API and CORE."
+}

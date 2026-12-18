@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "05.5",
+  "title": "TOOLS AND EQUIPMENT FOR HOUSE AND GARDEN",
+  "level": "group",
+  "parent_code": "05",
+  "children": [
+    {
+      "code": "05.5.1",
+      "title": "Motorized tools and equipment (D)",
+      "level": "class"
+    },
+    {
+      "code": "05.5.2",
+      "title": "Non-motorized tools and miscellaneous accessories (SD)",
+      "level": "class"
+    },
+    {
+      "code": "05.5.3",
+      "title": "Repair and hire of motorized and non-motorized tools and equipment (S)",
+      "level": "class"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

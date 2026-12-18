@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "ecosystem": "Google",
+  "layer": "ENGINE",
+  "classification": "repository_defined_technical_view",
+  "source_policy": "Google-owned public documentation only. A product's documented execution or processing capability does not prove Google's private internal engine design.",
+  "sources": [
+    {
+      "name": "Google Cloud products at a glance",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "owner": "Google Cloud",
+      "purpose": "Official product and service reference; use source category and exact product record."
+    },
+    {
+      "name": "Google Cloud products and services",
+      "url": "https://cloud.google.com/products",
+      "owner": "Google Cloud",
+      "purpose": "Commercial product directory; headline counts are not exact itemized totals."
+    },
+    {
+      "name": "Compute Engine overview",
+      "url": "https://docs.cloud.google.com/compute/docs/overview",
+      "owner": "Google Cloud",
+      "purpose": "Official IaaS, VM, bare-metal, storage, API and client-library capabilities."
+    },
+    {
+      "name": "Google Kubernetes Engine documentation",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs",
+      "owner": "Google Cloud",
+      "purpose": "Official Kubernetes deployment, management, scaling, networking and security capabilities."
+    },
+    {
+      "name": "What is Cloud Run",
+      "url": "https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run",
+      "owner": "Google Cloud",
+      "purpose": "Official serverless container execution and integrations."
+    },
+    {
+      "name": "Choose compute options",
+      "url": "https://docs.cloud.google.com/docs/compute-area/choose-compute-options",
+      "owner": "Google Cloud",
+      "purpose": "Official comparison of Cloud Run, GKE, Compute Engine and VMware Engine workload boundaries."
+    }
+  ],
+  "evidence_rules": [
+    "Separate Google-published facts from repository architecture labels.",
+    "Do not claim access to private Google engines or internal infrastructure.",
+    "Record product-specific applicability as applicable, not_applicable or pending_verification.",
+    "Do not count APIs, SDKs, features or versions as products."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "ecosystem": "Google",
+  "model": "product_first_with_shared_technical_layers",
+  "official_discovery_source": "https://about.google/products/",
+  "shared_layers": [
+    {
+      "slug": "google_core_ecosystem",
+      "name": "CORE"
+    },
+    {
+      "slug": "google_api_ecosystem",
+      "name": "API"
+    },
+    {
+      "slug": "google_engine_ecosystem",
+      "name": "ENGINE"
+    },
+    {
+      "slug": "google_server_ecosystem",
+      "name": "SERVER"
+    },
+    {
+      "slug": "google_storage_ecosystem",
+      "name": "STORAGE"
+    },
+    {
+      "slug": "google_database_ecosystem",
+      "name": "DATABASE"
+    },
+    {
+      "slug": "google_cloud_ecosystem",
+      "name": "CLOUD"
+    }
+  ],
+  "implemented_product_scaffolds": [
+    {
+      "slug": "google_gmail_ecosystem",
+      "name": "Google Gmail",
+      "path": "backend/global_ecosystem/google_ecosystem/google_gmail_ecosystem",
+      "status": "scaffolded",
+      "official_sources": [
+        "https://www.google.com/gmail/about/",
+        "https://developers.google.com/gmail/api"
+      ]
+    },
+    {
+      "slug": "google_drive_ecosystem",
+      "name": "Google Drive",
+      "path": "backend/global_ecosystem/google_ecosystem/google_drive_ecosystem",
+      "status": "scaffolded",
+      "official_sources": [
+        "https://www.google.com/drive/",
+        "https://developers.google.com/drive/api"
+      ]
+    }
+  ],
+  "rollout_status": "seven_shared_technical_layer_indexes_present; product_by_product_official_evidence_audit_pending",
+  "rules": [
+    "Each product has its own ecosystem folder.",
+    "Shared layers are separate Google architecture packages.",
+    "Map applicability per product; use unknown where public evidence is insufficient.",
+    "Do not infer private Google internals.",
+    "Repository directory counts are not Google's official product count."
+  ]
+}

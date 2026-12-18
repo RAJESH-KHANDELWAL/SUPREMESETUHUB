@@ -1,0 +1,169 @@
+# fix/ Branch Archive Register
+
+**Status:** Inventory captured; full branch-tree snapshots are not yet copied into this folder.
+
+**Repository:** `RAJESH-KHANDELWAL/SUPREMESETUHUB`  
+**Captured against main commit:** `822b5e2d5f34af6e66ecb02e8e8584c3ac326ac6`  
+**Branch count at capture:** 150
+
+This register records the exact branch names to support the subsequent content-level archive and audit. It is not a substitute for the branch contents. Original branches must remain until each complete snapshot is independently verified. Open pull-request branches must remain protected.
+
+## Source branches
+
+- `fix/abelohost-domain-core-singular-folders`
+- `fix/acme-domain-core-singular-folders`
+- `fix/adobe-core-align-google-core`
+- `fix/adobe-storage-ecosystem-scope`
+- `fix/adult-industry-api-folder-naming`
+- `fix/afilias-domain-core-singular-folders`
+- `fix/afraid-domain-core-singular-folders`
+- `fix/android-workflow-ecosystem-tests`
+- `fix/backend-android-workflow-path`
+- `fix/backend-foundation-domain-paths`
+- `fix/backend-foundation-infrastructure-scaffold`
+- `fix/backend-foundation-part-01-backup`
+- `fix/backend-foundation-test-suites`
+- `fix/backup-storage-unique-identifiers-20261214`
+- `fix/bada-business-add-gmail-basics-link`
+- `fix/bada-business-gmail-basics-core-api-placement`
+- `fix/bada-business-gmail-basics-core-folder`
+- `fix/ci-python-syntax-registry-tests`
+- `fix/cohere-provider-folder-file-system`
+- `fix/connector-ftps-path`
+- `fix/crm-dashboard-public-assets`
+- `fix/domain-core-json-standard-alignment`
+- `fix/domain-core-singular-directory-names`
+- `fix/ecosystem-ci-path-isolation-2026-12-10`
+- `fix/engine-canonical-category-discovery-20261214`
+- `fix/engine-layer-import-boundary-test-2026-12-06`
+- `fix/entity-relationships-count-inventory-honesty`
+- `fix/entity-relationships-direct-folder-count-claims`
+- `fix/exact-five-identity-gates`
+- `fix/exact-government-jobs-folder-names`
+- `fix/exact-singular-career-folder-name`
+- `fix/flatten-relationship-intimacy-category-folders`
+- `fix/foundation-domain-health-parity-20261214`
+- `fix/github-google-aws-parity`
+- `fix/github-google-aws-structure`
+- `fix/global-ai-core-google-standard`
+- `fix/global-app-core-google-standard`
+- `fix/global-cloud-core-google-standard`
+- `fix/global-cloudflare-core-google-standard`
+- `fix/global-communication-core-google-standard`
+- `fix/global-database-core-google-standard`
+- `fix/global-developer-core-google-standard`
+- `fix/global-domain-core-google-standard`
+- `fix/global-engine-catalog-taxonomy-foundation-2026-12-10`
+- `fix/global-engine-ecosystem-rebased-2026-12-10`
+- `fix/gmail-basics-correct-bada-business-ecosystems`
+- `fix/google-api-auth-and-transport-ci-2026-12-06`
+- `fix/google-api-workflow-triggers-main-20261214`
+- `fix/google-ci-runner-parity-20261214`
+- `fix/google-ci-trigger-scope-20261214`
+- `fix/google-cloud-ci-discovery-and-workflow-paths-20261213`
+- `fix/google-cloud-ci-structure-audit-regression-20261213`
+- `fix/google-cloud-server-ci-runner-tests-20261211`
+- `fix/google-cloud-structure-audit-2026-12-10`
+- `fix/google-core-actions-workflow-path-20261209`
+- `fix/google-core-api-package-contracts`
+- `fix/google-database-ci-rebased-2026-12-10`
+- `fix/google-database-workflow-mirrors-20261214`
+- `fix/google-ecosystem-workflow-chain-2026-12-12`
+- `fix/google-engine-central-php-test-ci`
+- `fix/google-engine-provider-parity-2026-12-06`
+- `fix/google-engine-server-cloud-ecosystems-20261210`
+- `fix/google-integration-secret-redaction-test-20261214`
+- `fix/google-official-source-host-allowlist-20261214`
+- `fix/google-official-source-host-allowlist-mainline-20261214`
+- `fix/google-provider-catalog-names-2026-12-10`
+- `fix/google-provider-storage-canonical-ci-20261213`
+- `fix/google-server-catalog-test-schema-20261213`
+- `fix/google-server-domain-contract-2026-12-10`
+- `fix/google-server-manager-php-parity`
+- `fix/google-server-official-catalog-mainline-20261213`
+- `fix/google-server-package-test-discovery`
+- `fix/google-server-provider-adapter-ci`
+- `fix/google-server-python-php-metric-parity`
+- `fix/google-storage-ci-runners-clean-main-2026-12-11`
+- `fix/google-storage-ci-single-runner-20261213`
+- `fix/google-storage-ci-workflow-foundation-2026-12-11`
+- `fix/google-storage-full-package-ci`
+- `fix/google-storage-global-registry-tests-2026-12-11`
+- `fix/google-storage-object-store-hardening-20261213`
+- `fix/google-storage-recursive-package-test-discovery`
+- `fix/google-storage-single-workflow-entrypoint`
+- `fix/google-storage-structure-validation`
+- `fix/google-storage-supplemental-integrity-20261213`
+- `fix/google-storage-supplemental-integrity-reconciled-20261213`
+- `fix/google-storage-workflow-canonical-ci-2026-12-12`
+- `fix/google-storage-workflow-reconciled-20261213`
+- `fix/google-workflow-files-inside-packages`
+- `fix/google-workflow-folder-structure-2026-12-12`
+- `fix/google-workflow-package-folders`
+- `fix/google-workflow-remove-duplicate-package-files`
+- `fix/google-workflow-test-migration-2026-12-12`
+- `fix/government-private-jobs-careers-ecosystem-placement`
+- `fix/government-public-private-labour-ecosystems`
+- `fix/hospitality-bada-business-core-placement`
+- `fix/hostinger-private-db-file-loader`
+- `fix/hostinger-referral-link-growth`
+- `fix/identity-named-files-metadata`
+- `fix/infrastructure-12-domain-scaffolds-2026-11-25`
+- `fix/infrastructure-ci-and-engine-contracts`
+- `fix/infrastructure-domain-facades-2026-11-25`
+- `fix/infrastructure-pr432-history-split-2026-11-25`
+- `fix/infrastructure-pr432-rebackup-split-2026-11-25`
+- `fix/infrastructure-pr432-recovery-split-2026-11-25`
+- `fix/infrastructure-pr432-redatabase-split-2026-11-25`
+- `fix/infrastructure-pr432-rehistory-split-2026-11-25`
+- `fix/infrastructure-pr432-rerecovery-split-2026-11-25`
+- `fix/infrastructure-pr432-restorage-split-2026-11-25`
+- `fix/infrastructure-pr432-resync-split-2026-11-25`
+- `fix/infrastructure-pr432-sync-split-2026-11-25`
+- `fix/infrastructure-server-singular`
+- `fix/legal-work-and-service-business-ecosystem-placement`
+- `fix/linksetu-notification-persistence`
+- `fix/microsoft-api-ecosystem-canonical-path`
+- `fix/move-relationship-intimacy-categories-to-own-ecosystem`
+- `fix/password-manager-clear-dom-on-lock`
+- `fix/password-manager-clear-manual-fields-on-lock`
+- `fix/password-manager-clear-passphrase-on-unlock-failure`
+- `fix/password-manager-clear-state-on-unlock-failure`
+- `fix/password-manager-csv-blank-headers`
+- `fix/password-manager-csv-bom`
+- `fix/password-manager-csv-bom-on-latest-main`
+- `fix/password-manager-csv-duplicate-headers`
+- `fix/password-manager-csv-import-dedup`
+- `fix/password-manager-csv-malformed-quotes`
+- `fix/password-manager-csv-row-column-count`
+- `fix/password-manager-csv-size-limit`
+- `fix/password-manager-csv-unclosed-quote`
+- `fix/password-manager-ecosystem-csv-import-dedup`
+- `fix/password-manager-export-visible-status`
+- `fix/password-manager-reject-unknown-csv-headers`
+- `fix/password-manager-skip-empty-account-rows`
+- `fix/password-manager-vault-file-size-limit`
+- `fix/pr-488-latest-main`
+- `fix/pr-495-latest-main`
+- `fix/pr-496-latest-main`
+- `fix/private-config-function-order`
+- `fix/professional-work-ecosystem-placement`
+- `fix/provider-manager-parity-adobe-anthropic-apple-20261130`
+- `fix/remove-empty-healthcare-wellness-folder`
+- `fix/remove-google-server-duplicate-test-2026-12-13`
+- `fix/remove-stale-infrastructure-api-imports`
+- `fix/salesforce-api-ecosystem-canonical-path`
+- `fix/separate-hospitality-core-ecosystems`
+- `fix/supreme-ecosystem-official-identity-php`
+- `fix/supreme-identities-four-gates`
+- `fix/supreme-password-manager-csv-dedup`
+- `fix/wordpress-connector-live-diagnostics-2026-10-16`
+- `fix/wordpress-python-readonly-db-connector`
+- `fix/wordpress-qikink-shipping-preflight-2026-10-16`
+
+## Safety
+
+- No source branch has been deleted by this register.
+- No branch has been merged into `main`.
+- No existing backend application files were changed by this register.
+- Do not delete any listed branch until its full tree, commit SHA, and file count are captured and verified under this archive.

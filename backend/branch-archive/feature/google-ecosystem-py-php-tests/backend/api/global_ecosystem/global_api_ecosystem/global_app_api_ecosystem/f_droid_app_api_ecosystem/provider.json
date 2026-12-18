@@ -1,0 +1,26 @@
+{
+  "id": "f_droid",
+  "name": "F-Droid",
+  "category": "app_store",
+  "origin": "global",
+  "ecosystem_kind": "open_source_distribution",
+  "application_examples": "Free and open-source Android apps",
+  "api_documentation_status": "NOT_VERIFIED",
+  "official_documentation_url": null,
+  "access_status": "ACCESS_REQUIREMENTS_NOT_ASSESSED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "verification_note": "No official API documentation URL verified in this pass; do not infer public API availability.",
+  "layer": "API",
+  "package_status": "NOT_CONFIGURED",
+  "module_ids": [
+    "providers",
+    "authentication",
+    "clients",
+    "endpoints",
+    "adapters",
+    "schemas",
+    "rate_limits",
+    "webhooks"
+  ]
+}

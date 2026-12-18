@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "cloudflare",
+  "api_family": "Cloudflare API v4",
+  "base_url": "https://api.cloudflare.com/client/v4/",
+  "api_reference": "https://developers.cloudflare.com/api/",
+  "authentication_reference": "https://developers.cloudflare.com/fundamentals/api/get-started/",
+  "sdk_reference": "https://developers.cloudflare.com/fundamentals/api/reference/sdks/",
+  "api_version": "v4",
+  "resource_families": [
+    {
+      "id": "accounts",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/accounts/"
+    },
+    {
+      "id": "zones",
+      "scope": "zone",
+      "reference": "https://developers.cloudflare.com/api/resources/zones/"
+    },
+    {
+      "id": "user_tokens",
+      "scope": "user",
+      "reference": "https://developers.cloudflare.com/api/resources/user/"
+    },
+    {
+      "id": "dns_records",
+      "scope": "zone",
+      "reference": "https://developers.cloudflare.com/api/resources/dns/"
+    },
+    {
+      "id": "workers",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/workers/"
+    },
+    {
+      "id": "pages",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/pages/"
+    },
+    {
+      "id": "r2",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/r2/"
+    },
+    {
+      "id": "d1",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/d1/"
+    },
+    {
+      "id": "kv",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/workers/subresources/kv/"
+    },
+    {
+      "id": "zero_trust_access_gateway_devices",
+      "scope": "account_or_zone",
+      "reference": "https://developers.cloudflare.com/api/resources/zero_trust/"
+    },
+    {
+      "id": "images",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/images/"
+    },
+    {
+      "id": "stream",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/stream/"
+    },
+    {
+      "id": "load_balancers",
+      "scope": "zone",
+      "reference": "https://developers.cloudflare.com/api/resources/load_balancers/"
+    },
+    {
+      "id": "firewall_waf_rulesets",
+      "scope": "zone_or_account",
+      "reference": "https://developers.cloudflare.com/api/resources/rulesets/"
+    },
+    {
+      "id": "analytics",
+      "scope": "zone_or_account",
+      "reference": "https://developers.cloudflare.com/api/resources/"
+    },
+    {
+      "id": "workflows",
+      "scope": "account",
+      "reference": "https://developers.cloudflare.com/api/resources/workflows/"
+    }
+  ],
+  "status": "DOCUMENTATION_INDEX_ONLY",
+  "endpoint_level_validation": "NOT_COMPLETED",
+  "note": "Resource-family links are official API reference navigation pointers. Verify each operation, method, path, permissions and plan requirements against the current reference before implementing a client."
+}

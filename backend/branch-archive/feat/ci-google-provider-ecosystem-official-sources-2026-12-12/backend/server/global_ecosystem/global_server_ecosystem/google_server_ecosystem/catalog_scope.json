@@ -1,0 +1,11 @@
+{
+  "ecosystem": "Google Server Ecosystem",
+  "layer": "SERVER",
+  "status": "REPOSITORY_DEFINED",
+  "official_google_taxonomy": false,
+  "scope": "Documented Google server-side hosting, compute, runtime, networking and operations capabilities.",
+  "evidence_policy": "Google-owned primary sources only for official claims; retain URL, title, retrieval date, lifecycle status and evidence note.",
+  "boundary": "A Google app namespace does not prove a dedicated server, VPS or hosting product exists.",
+  "default_mode": "offline",
+  "live_mutations": false
+}

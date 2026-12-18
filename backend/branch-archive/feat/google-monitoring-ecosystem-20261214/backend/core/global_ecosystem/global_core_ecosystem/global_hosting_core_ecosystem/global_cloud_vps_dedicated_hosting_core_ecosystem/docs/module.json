@@ -1,0 +1,11 @@
+{
+  "module": "docs",
+  "provider_id": "global_cloud_vps_dedicated",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

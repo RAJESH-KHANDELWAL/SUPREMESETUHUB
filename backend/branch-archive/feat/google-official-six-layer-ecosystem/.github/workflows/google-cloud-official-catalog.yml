@@ -1,0 +1,29 @@
+name: GOOGLE CLOUD OFFICIAL CATALOG TESTS
+
+on:
+  pull_request:
+    paths:
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud/**"
+      - ".github/workflows/google-cloud-official-catalog.yml"
+  push:
+    branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud/**"
+      - ".github/workflows/google-cloud-official-catalog.yml"
+
+jobs:
+  catalogue-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test runner
+        run: python -m pip install pytest
+      - name: Run central and per-product contracts
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -d '' test_files < <(find backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud/official_catalog -name test.py -print0)
+          python -m pytest -q "${test_files[@]}"

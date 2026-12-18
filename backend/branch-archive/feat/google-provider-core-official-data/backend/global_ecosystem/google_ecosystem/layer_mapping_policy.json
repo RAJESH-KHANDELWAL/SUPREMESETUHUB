@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "policy_type": "repository_layer_classification",
+  "disclaimer": "These are repository-defined technical layers, not Google's official taxonomy.",
+  "layers": {
+    "core": {
+      "purpose": "Product identity, domain contracts, configuration, lifecycle, feature boundaries, dependencies and permissions concepts.",
+      "required_files": [
+        "README.md",
+        "catalog_scope.json",
+        "manager.py",
+        "manager.php",
+        "test_manager.py"
+      ]
+    },
+    "api": {
+      "purpose": "Public API surfaces, endpoints, methods, resources, schemas, authentication, OAuth scopes, IAM permissions, quotas, errors, client libraries and version lifecycle.",
+      "required_files": [
+        "README.md",
+        "catalog_scope.json",
+        "manager.py",
+        "manager.php",
+        "test_manager.py"
+      ]
+    },
+    "engine": {
+      "purpose": "Execution, compute abstractions, runtimes, jobs, schedulers, event processing, workflow orchestration, builds, model training and inference.",
+      "required_files": [
+        "README.md",
+        "catalog_scope.json",
+        "manager.py",
+        "manager.php",
+        "test_manager.py"
+      ]
+    },
+    "server": {
+      "purpose": "Documented hosting, deployment, networking, ingress/egress, load balancing, edge delivery and service operations; never infer Google's private hardware topology.",
+      "required_files": [
+        "README.md",
+        "catalog_scope.json",
+        "manager.py",
+        "manager.php",
+        "test_manager.py"
+      ]
+    },
+    "storage": {
+      "purpose": "Object, block, file, archival, cache where applicable, backup, restore, replication, retention, encryption and transfer.",
+      "required_files": [
+        "README.md",
+        "catalog_scope.json",
+        "manager.py",
+        "manager.php",
+        "test_manager.py"
+      ]
+    },
+    "database": {
+      "purpose": "Relational, document, key-value, graph, time-series, search/index, warehouse and analytical database capabilities.",
+      "required_files": [
+        "README.md",
+        "catalog_scope.json",
+        "manager.py",
+        "manager.php",
+        "test_manager.py"
+      ]
+    },
+    "cloud": {
+      "purpose": "Google Cloud provider-level catalog, projects, organizations, folders, billing, IAM, regions/zones, quotas, service enablement, Marketplace and resource management.",
+      "required_files": [
+        "README.md",
+        "catalog_scope.json",
+        "manager.py",
+        "manager.php",
+        "test_manager.py"
+      ]
+    }
+  },
+  "applicability": {
+    "rule": "Do not force all seven layers onto every product. Mark APPLICABLE, NOT_APPLICABLE, or PENDING_VERIFICATION with evidence.",
+    "statuses": [
+      "APPLICABLE",
+      "NOT_APPLICABLE",
+      "PENDING_VERIFICATION",
+      "REPOSITORY_DEFINED"
+    ],
+    "evidence_fields": [
+      "source_url",
+      "retrieved_at_utc",
+      "evidence_note",
+      "verification_status"
+    ]
+  },
+  "implementation_statuses": [
+    "OFFICIAL_VERIFIED",
+    "OFFICIAL_CANDIDATE",
+    "REPOSITORY_DEFINED",
+    "PENDING_VERIFICATION",
+    "RETIRED_VERIFIED",
+    "IMPLEMENTED_METADATA_ONLY",
+    "INTEGRATION_NOT_CONFIGURED",
+    "LIVE_INTEGRATION_VERIFIED"
+  ]
+}

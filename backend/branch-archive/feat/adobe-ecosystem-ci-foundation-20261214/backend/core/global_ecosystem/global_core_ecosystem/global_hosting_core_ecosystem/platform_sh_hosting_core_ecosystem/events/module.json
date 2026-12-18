@@ -1,0 +1,11 @@
+{
+  "module": "events",
+  "provider_id": "platform_sh",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

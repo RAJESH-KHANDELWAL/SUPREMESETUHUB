@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Play Developer API",
+    "slug": "google_play_console",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Play Developer API v3 REST reference",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest",
+      "source_owner": "Google",
+      "evidence": "Documents applications, edits, APKs, bundles, subscriptions, purchases, orders, reviews and developer users."
+    },
+    {
+      "name": "Google Play Android Publisher edits.tracks REST resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/edits.tracks",
+      "source_owner": "Google",
+      "evidence": "Documents track create/get/list/patch/update operations within an app edit."
+    },
+    {
+      "name": "Google Play Android Publisher reviews REST resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/reviews",
+      "source_owner": "Google",
+      "evidence": "Documents retrieving/listing app reviews and replying to or updating replies."
+    },
+    {
+      "name": "Google Play Android Publisher subscriptionsv2 REST resource",
+      "url": "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2",
+      "source_owner": "Google",
+      "evidence": "Documents subscription purchase retrieval and supported subscription lifecycle actions."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Firebase Cloud Messaging API",
+    "slug": "firebase_cloud_messaging",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Firebase Cloud Messaging REST API v1",
+      "url": "https://firebase.google.com/docs/reference/fcm/rest",
+      "source_owner": "Google",
+      "evidence": "Documents projects.messages.send for sending messages to registration tokens, topics or conditions."
+    },
+    {
+      "name": "Firebase Cloud Messaging projects.messages.send method",
+      "url": "https://firebase.google.com/docs/reference/fcm/rest/v1/projects.messages/send",
+      "source_owner": "Google",
+      "evidence": "Documents the HTTP v1 send method for delivering messages to an FCM target."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

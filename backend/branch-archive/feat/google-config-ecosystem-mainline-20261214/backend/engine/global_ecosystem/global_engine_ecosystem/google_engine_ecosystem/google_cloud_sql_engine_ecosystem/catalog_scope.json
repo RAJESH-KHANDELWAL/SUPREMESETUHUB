@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud SQL Admin API",
+    "slug": "cloud_sql",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Cloud SQL Admin API REST reference",
+      "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest",
+      "source_owner": "Google",
+      "evidence": "Documents instances, databases, users, backup runs, backups, operations, SSL certificates, tiers and import/export/failover operations."
+    },
+    {
+      "name": "Cloud SQL Admin API instances REST resource",
+      "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/instances",
+      "source_owner": "Google",
+      "evidence": "Documents instance create/get/list/update/patch/delete, import/export, restart, failover, replica, restore and maintenance operations."
+    },
+    {
+      "name": "Cloud SQL Admin API databases REST resource",
+      "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/databases",
+      "source_owner": "Google",
+      "evidence": "Documents database create/get/list/update/patch/delete operations for a Cloud SQL instance."
+    },
+    {
+      "name": "Cloud SQL Admin API backupRuns REST resource",
+      "url": "https://docs.cloud.google.com/sql/docs/postgres/admin-api/rest/v1/backupRuns",
+      "source_owner": "Google",
+      "evidence": "Documents creating, getting, listing and deleting on-demand or scheduled backup runs."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

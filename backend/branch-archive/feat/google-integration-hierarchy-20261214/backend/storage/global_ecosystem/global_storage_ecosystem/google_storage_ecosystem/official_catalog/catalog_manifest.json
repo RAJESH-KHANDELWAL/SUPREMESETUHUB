@@ -1,0 +1,14 @@
+{
+  "provider": "GOOGLE",
+  "layer": "STORAGE",
+  "package": "official_catalog",
+  "purpose": "Source snapshots, object/file storage metadata, versioning, retention, replication and integrity boundaries.",
+  "official_sources": [
+    "https://cloud.google.com/storage/docs",
+    "https://docs.cloud.google.com/storage/docs"
+  ],
+  "source_snapshot_only": true,
+  "live_fetch_performed": false,
+  "live_connection_verified": false,
+  "credential_storage": false
+}

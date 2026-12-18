@@ -1,0 +1,1 @@
+"""Insights DigitalOcean API package."""

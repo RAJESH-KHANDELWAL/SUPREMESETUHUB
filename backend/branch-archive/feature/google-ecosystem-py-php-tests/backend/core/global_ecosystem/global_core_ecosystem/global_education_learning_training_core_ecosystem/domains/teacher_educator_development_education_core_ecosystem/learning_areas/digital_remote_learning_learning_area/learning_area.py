@@ -1,0 +1,7 @@
+"""Provider-neutral CORE learning-area model ELT-2337."""
+LEARNING_AREA = {
+ "id": "ELT-2337", "domain_key": "teacher_educator_development_education", "slug": "digital_remote_learning_learning_area",
+ "title": "Digital, online and remote learning", "lifecycle_context": "digital_remote_learning",
+ "principles": ["learner-centered progression","age- and context-appropriate design","accessibility and inclusion","evidence-informed practice","safeguarding and ethical responsibility","lifelong transfer and renewal"],
+ "entities": ["learner_context","learning_outcome","competency","prerequisite","learning_activity","resource","assessment_evidence","feedback","progression","recognition_reference"],
+}
