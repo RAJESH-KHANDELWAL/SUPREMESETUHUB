@@ -49,7 +49,8 @@ All 32 entries in the canonical Adobe Core catalog have now been classified agai
 
 | Classification group | Count | Treatment |
 |---|---:|---|
-| Official products, product families and services | 20 | Retain as product identity/family registrations |
+| Currently listed products, product families and services | 19 | Retain as product identity/family registrations |
+| Legacy product lifecycle review | 1 | Retain as historical reference; current availability not asserted |
 | Shared platform or capability domains | 12 | Retain as internal cross-product domains; not standalone commercial products |
 
 Adobe XD is not present in the current visible catalog snapshot and is retained only as a lifecycle-review reference. This classification does not prove API availability, entitlements, runtime implementation or live connectivity. Evidence URLs and the individual decision for each entry are stored in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
