@@ -27,7 +27,7 @@ A main-branch listing returned 124 direct-child directories:
 - 32 catalog-mapped package directories.
 - 90 unmapped product-named directories.
 
-All 90 unmapped directories contain the same generic `manager.py` and `manager.php` files with identical file blob hashes. They are manager-only scaffolds, not independent product implementations. One folder additionally contained `.gitkeep`; that file has been removed. No product folder was deleted. The exact names are recorded in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
+All 90 unmapped directories contain the same generic `manager.py` and `manager.php` files with identical file blob hashes. They are manager-only scaffolds, not independent product implementations. A separate full-tree check found seven redundant `.gitkeep` placeholders in mapped package directories; all seven have been removed. No package directory or implementation file was deleted. The exact names are recorded in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
 
 ## CI and test evidence
 - Python tests present: `test_adobe_core_ecosystem.py`, `test_official_adobe_catalogs.py`, and `tests/test_official_source_registry.py`.
