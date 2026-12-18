@@ -1,4 +1,5 @@
 from pathlib import Path
+import json
 import sys
 
 CORE_ROOT = Path(__file__).resolve().parent
@@ -71,3 +72,15 @@ def test_each_registered_core_domain_uses_shared_runtime_contract():
         assert offerings["domain_id"] == item["domain_id"]
         assert offerings["count"] >= 1, item["domain_id"]
         assert status["live_connections_verified"] == 0
+
+
+def test_all_90_adobe_manager_scaffolds_are_classified():
+    reconciliation_path = CORE_ROOT / "ADOBE_CORE_PACKAGE_RECONCILIATION.json"
+    reconciliation = json.loads(reconciliation_path.read_text(encoding="utf-8"))
+    scaffolds = reconciliation["unmapped_scaffolds"]
+    assert len(scaffolds) == 90
+    assert reconciliation["counts"]["classified_unmapped_scaffolds"] == 90
+    assert all(item.get("classification") for item in scaffolds)
+    assert all(item.get("matched_official_name") for item in scaffolds)
+    assert all(item.get("recommended_action") for item in scaffolds)
+    assert all(item.get("evidence", {}).get("checked_on") == "2026-12-18" for item in scaffolds)
