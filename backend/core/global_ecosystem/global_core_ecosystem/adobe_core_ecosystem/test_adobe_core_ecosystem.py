@@ -81,10 +81,10 @@ def test_global_and_business_product_catalogs_are_separate_and_source_scoped():
     business_catalog = json.loads((package_dir / "adobe_for_business_product_catalog.json").read_text(encoding="utf-8"))
 
     assert global_catalog["catalog_scope"] == "global"
-    assert global_catalog["displayed_result_count"] == 100
-    assert global_catalog["listed_name_count"] == 100
-    assert len(global_catalog["entries"]) == 100
-    assert len({entry["name"] for entry in global_catalog["entries"]}) == 100
+    assert global_catalog["displayed_result_count"] == 99
+    assert global_catalog["listed_name_count"] == 99
+    assert len(global_catalog["entries"]) == 99
+    assert len({entry["name"] for entry in global_catalog["entries"]}) == 99
 
     assert business_catalog["catalog_scope"] == "adobe_for_business"
     assert business_catalog["displayed_result_count"] == 43
