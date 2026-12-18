@@ -15,7 +15,7 @@ _SOURCE = (
     ("adobe_fonts", "Adobe Fonts", "Font discovery, activation, licensing metadata and typography."),
     ("adobe_stock", "Adobe Stock", "Stock asset discovery, licensing, attribution and management."),
     ("substance_3d", "Adobe Substance 3D", "3D material authoring, painting, modeling, staging and rendering."),
-    ("adobe_xd", "Adobe XD", "UX design, prototypes and handoff; lifecycle requires verification."),
+    ("adobe_xd", "Adobe XD", "UX design, prototypes and handoff; official product is in maintenance mode."),
     ("frame_io", "Frame.io", "Media collaboration, review, comments and approvals."),
     ("collaboration", "Adobe Collaboration", "Cross-product sharing, coediting, review and approvals."),
     ("firefly", "Adobe Firefly", "Generative AI capabilities, model metadata and usage policy."),
