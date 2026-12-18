@@ -25,7 +25,7 @@ Run the same controller with `resume`. This re-enables the workflows that were a
 
 - This is a temporary repository-wide Actions pause, not a code-level conditional in every workflow.
 - The pause action requests cancellation; GitHub may take time to stop jobs, and a cancellation request can fail. Check the run results and controller warnings.
-- A running GitHub-hosted runner cannot be reassigned mid-job. The controller stops eligible non-Google runs so available capacity can be allocated to Google CI jobs next.
-- Resume re-enables all non-Google workflows, including any that may have been intentionally disabled before the pause. Check the Actions workflow list before using resume if some workflows were intentionally disabled.
+- A running GitHub-hosted runner cannot be reassigned mid-job. The controller stops eligible non-priority runs so available capacity can be allocated to Google and Adobe CI jobs next.
+- Resume re-enables only workflows recorded as active in the pause snapshot. Workflows that were disabled before the pause remain disabled.
 - The controller needs repository Actions write permission on its `GITHUB_TOKEN`.
-- Protecting a Google workflow from pause does not guarantee an immediate runner; GitHub-hosted runner availability and queue limits still apply.
+- Protecting Google and Adobe workflows from pause does not guarantee an immediate runner; GitHub-hosted runner availability and queue limits still apply.
