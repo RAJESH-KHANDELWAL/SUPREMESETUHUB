@@ -27,7 +27,7 @@
 ## Data and authority
 - The source registry declares `ADOBE_FIRST_PARTY_ONLY` and validates the configured official-source allowlist.
 - GitHub is code hosting/CI only, not an Adobe factual-data source.
-- Inventory snapshot date and product-catalog snapshot date differ; the inventory retains an older business-catalog URL.
+- Inventory snapshot date and product-catalog snapshot date differ; both remain historical snapshots pending a same-window refresh.
 - Per-record provenance is incomplete; the inventory is a historical snapshot, not a verified current complete Adobe catalog.
 
 ## Runtime and validation status
