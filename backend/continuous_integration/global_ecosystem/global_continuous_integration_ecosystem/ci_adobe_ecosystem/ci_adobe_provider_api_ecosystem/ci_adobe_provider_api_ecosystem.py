@@ -12,4 +12,4 @@ TEST = ROOT / "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ec
 if not TEST.is_file():
     print(f"Missing Adobe provider API Python test: {TEST}", file=sys.stderr)
     raise SystemExit(2)
-raise SystemExit(subprocess.run([sys.executable, "-m", "unittest", str(TEST)], cwd=ROOT, check=False).returncode)
+raise SystemExit(subprocess.run([sys.executable, "-m", "pytest", "-q", str(TEST)], cwd=ROOT, check=False).returncode)
