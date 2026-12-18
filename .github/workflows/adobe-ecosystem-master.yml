@@ -7,8 +7,8 @@ on:
       - "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_adobe_ecosystem/**"
-      - "continuous_integration/ci_adobe_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
   push:
     branches: [main]
@@ -16,8 +16,8 @@ on:
       - "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_adobe_ecosystem/**"
-      - "continuous_integration/ci_adobe_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
   workflow_dispatch:
 
