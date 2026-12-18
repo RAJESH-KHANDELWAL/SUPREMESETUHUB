@@ -50,3 +50,11 @@
 5. Add per-record source IDs, exact URLs, retrieval timestamps and access/licensing status without fabricating missing evidence.
 
 Repository structure and code presence are not runtime validation. A catalog mapping is not proof of endpoint, entitlement or live connectivity.
+
+## 32-entry canonical classification — 2026-12-18
+- Classified: 32/32 canonical entries.
+- 20: official Adobe products, product families or product services.
+- 12: shared platform/capability domains; not standalone commercial products.
+- Adobe XD: lifecycle review only; not currently listed in the visible catalog snapshot.
+- Runtime catalog now exposes classification metadata and a regression test checks parity with the reconciliation inventory.
+- This is product identity/domain classification only. Product-specific implementation, API entitlement checks, source snapshot refresh and authenticated live connectivity remain separate work.
