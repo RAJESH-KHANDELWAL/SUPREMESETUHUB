@@ -1,49 +1,23 @@
 <?php
 declare(strict_types=1);
-
-/** PHP validation entry point for the audited Adobe ecosystem suites. */
+/** Adobe PHP CI: lint provider PHP files and run canonical Adobe PHP tests. */
 $root = dirname(__DIR__, 6);
 $base = $root . '/backend';
-$suites = [
-    'core' => $base . '/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem',
-    'api' => $base . '/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem',
-    'storage' => $base . '/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem',
-];
-$suite = $argv[1] ?? 'all';
-if (!in_array($suite, ['core', 'api', 'storage', 'all'], true)) {
-    fwrite(STDERR, "Usage: php ci_adobe_ecosystem.php [core|api|storage|all]\n");
-    exit(2);
-}
-$selected = $suite === 'all' ? array_keys($suites) : [$suite];
-$files = [];
-foreach ($selected as $name) {
-    if (!is_dir($suites[$name])) {
-        fwrite(STDERR, "ADOBE ECOSYSTEM CI: missing suite directory: {$suites[$name]}\n");
+$core = $base . '/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem';
+$testRunner = $base . '/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/php_adobe_ecosystem.php';
+foreach ([$core, $testRunner] as $required) {
+    if (!is_dir($required) && !is_file($required)) {
+        fwrite(STDERR, "ADOBE ECOSYSTEM CI: required PHP test path missing: {$required}\n");
         exit(2);
     }
-    $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($suites[$name]));
-    foreach ($iterator as $file) {
-        if ($file->isFile() && strtolower($file->getExtension()) === 'php') {
-            $files[] = $file->getPathname();
-        }
+}
+$iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($core));
+foreach ($iterator as $file) {
+    if ($file->isFile() && strtolower($file->getExtension()) === 'php') {
+        passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($file->getPathname()), $status);
+        if ($status !== 0) exit($status);
     }
 }
-sort($files);
-foreach ($files as $file) {
-    passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($file), $status);
-    if ($status !== 0) {
-        exit($status);
-    }
-}
-if (in_array('core', $selected, true)) {
-    $coreTest = $suites['core'] . '/test_adobe_core_ecosystem.php';
-    if (!is_file($coreTest)) {
-        fwrite(STDERR, "ADOBE ECOSYSTEM CI: Adobe Core PHP contract test missing.\n");
-        exit(2);
-    }
-    passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($coreTest), $status);
-    if ($status !== 0) {
-        exit($status);
-    }
-}
+passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($testRunner) . ' all', $status);
+if ($status !== 0) exit($status);
 echo "ADOBE ECOSYSTEM PHP CI: PASS\n";

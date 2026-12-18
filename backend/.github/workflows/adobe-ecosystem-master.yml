@@ -8,7 +8,11 @@ on:
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
       - "backend/.github/workflows/adobe-ecosystem-master.yml"
   push:
