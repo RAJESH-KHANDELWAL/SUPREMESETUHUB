@@ -4,9 +4,11 @@ on:
     branches: [main]
     paths:
       - "backend/foundation/global_ecosystem/**"
+      - "backend/test/test_backend_global_foundation_ecosystem.py"
+      - "backend/test/test_backend_global_foundation_ecosystem.php"
+      - "backend/test/test_frontend_global_foundation_ecosystem.py"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_foundation_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_foundation_ecosystem/**"
-      - "backend/test/test_frontend_global_foundation_ecosystem.py"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/**"
       - ".github/workflows/workflow_backend_global_foundation_ecosystem.yml"
@@ -15,9 +17,11 @@ on:
     branches: [main]
     paths:
       - "backend/foundation/global_ecosystem/**"
+      - "backend/test/test_backend_global_foundation_ecosystem.py"
+      - "backend/test/test_backend_global_foundation_ecosystem.php"
+      - "backend/test/test_frontend_global_foundation_ecosystem.py"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_foundation_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_foundation_ecosystem/**"
-      - "backend/test/test_frontend_global_foundation_ecosystem.py"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/**"
       - ".github/workflows/workflow_backend_global_foundation_ecosystem.yml"
@@ -30,6 +34,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   python:
+    name: Backend Global Foundation Python tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -37,10 +42,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.py
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.py
-      - run: cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.py
+      - name: Run root Python CI runner
+        run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.py
+      - name: Run backend Python CI runner
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.py
+      - name: Verify Python runner mirror
+        run: cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.py
   php:
+    name: Backend Global Foundation PHP tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -48,6 +57,9 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.php
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.php
-      - run: cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.php
+      - name: Run root PHP CI runner
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.php
+      - name: Run backend PHP CI runner
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.php
+      - name: Verify PHP runner mirror
+        run: cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem/ci_backend_global_foundation_ecosystem.php

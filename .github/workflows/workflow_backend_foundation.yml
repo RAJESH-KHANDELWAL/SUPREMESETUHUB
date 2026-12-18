@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - "backend/foundation/**"
+      - "backend/test/test_backend_foundation.py"
+      - "backend/test/test_backend_foundation.php"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_foundation_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_foundation_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/**"
@@ -14,6 +16,8 @@ on:
     branches: [main]
     paths:
       - "backend/foundation/**"
+      - "backend/test/test_backend_foundation.py"
+      - "backend/test/test_backend_foundation.php"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_foundation_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_foundation_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/**"
@@ -28,6 +32,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   python:
+    name: Backend Foundation Python tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -35,10 +40,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py
-      - run: cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py
+      - name: Run root Python CI runner
+        run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py
+      - name: Run backend Python CI runner
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py
+      - name: Verify Python runner mirror
+        run: cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py
   php:
+    name: Backend Foundation PHP tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -46,6 +55,9 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.php
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.php
-      - run: cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.php
+      - name: Run root PHP CI runner
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.php
+      - name: Run backend PHP CI runner
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.php
+      - name: Verify PHP runner mirror
+        run: cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.php
