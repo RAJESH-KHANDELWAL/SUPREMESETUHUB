@@ -130,9 +130,20 @@ def test_all_32_canonical_package_manifests_match_the_catalog():
         assert manifest["provider"] == "adobe", item["product_key"]
         assert manifest["product_key"] == item["product_key"], item["product_key"]
         assert manifest["ecosystem_id"] == runtime_by_key[item["product_key"]]["ecosystem_id"]
+        assert runtime_by_key[item["product_key"]]["core_module"] == item["package_directory"]
         assert manifest["layer"] == "core", item["product_key"]
         assert (package_root / "manager.py").is_file(), item["product_key"]
         assert (package_root / "manager.php").is_file(), item["product_key"]
         assert (package_root / "service.py").is_file(), item["product_key"]
         assert manifest["live_connection_verified"] is False, item["product_key"]
         assert manifest["credentials_configured"] is False, item["product_key"]
+
+
+def test_adobe_xd_is_retained_as_a_maintenance_mode_product():
+    manifest_path = CORE_ROOT / "adobe_xd_core_ecosystem" / "ecosystem_manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert manifest["product_lifecycle_status"] == "MAINTENANCE_MODE"
+    from global_core_ecosystem.adobe_core_ecosystem.adobe_xd_core_ecosystem.service import adobe_xd_core_status
+    status = adobe_xd_core_status()
+    assert status["product_lifecycle_status"] == "MAINTENANCE_MODE"
+    assert status["live_connection_verified"] is False
