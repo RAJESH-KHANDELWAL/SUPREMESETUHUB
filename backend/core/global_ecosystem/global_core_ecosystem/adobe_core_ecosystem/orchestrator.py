@@ -27,6 +27,8 @@ class AdobeCoreOrchestrator:
                 "status": "CORE_CATALOG_AVAILABLE", "product_family_count": len(products),
                 "domain_count": domains["domain_count"],
                 "enabled_product_family_count": sum(bool(p.get("enabled", True)) for p in products),
+                "catalog_registered_product_family_count": sum(bool(p.get("catalog_registered", True)) for p in products),
+                "runtime_enabled_product_family_count": sum(bool(p.get("runtime_enabled", False)) for p in products),
                 "api_adapter_declared_count": sum(bool(p.get("api_catalog_ref")) for p in products),
                 "live_connections_verified": 0, "api_calls_performed": 0,
                 "warning": "Catalog and domain metadata are not evidence of deployed adapters or live Adobe connectivity."}
