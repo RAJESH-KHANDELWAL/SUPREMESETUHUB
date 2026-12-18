@@ -5,17 +5,15 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/workflow_google_ecosystem.yml"
-      - ".github/workflow/workflow_google_ecosystem.yml"
-      - "workflow/workflow_google_ecosystem.yml"
       - "backend/.github/workflows/workflow_google_ecosystem.yml"
-      - "backend/.github/workflow/workflow_google_ecosystem.yml"
-      - "backend/workflow/workflow_google_ecosystem.yml"
-      - ".github/workflows/workflow_google_ecosystem/**"
-      - ".github/workflow/workflow_google_ecosystem/**"
-      - "workflow/workflow_google_ecosystem/**"
-      - "backend/.github/workflows/workflow_google_ecosystem/**"
-      - "backend/.github/workflow/workflow_google_ecosystem/**"
-      - "backend/workflow/workflow_google_ecosystem/**"
+      - ".github/workflows/workflow_google_*_ecosystem.yml"
+      - "backend/.github/workflows/workflow_google_*_ecosystem.yml"
+      - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
   workflow_dispatch:
   workflow_call:
 
@@ -37,55 +35,53 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          bases=(
-            ".github/workflows/workflow_google_ecosystem"
-            ".github/workflow/workflow_google_ecosystem"
-            "workflow/workflow_google_ecosystem"
-            "backend/.github/workflows/workflow_google_ecosystem"
-            "backend/.github/workflow/workflow_google_ecosystem"
-            "backend/workflow/workflow_google_ecosystem"
+          locations=(
+            ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
+            ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
+            "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
+            "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
+            "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
+            "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
           )
+          canonical="${locations[0]}"
+          test -f "${canonical}/workflow_google_ecosystem.yml"
+          test -f "${canonical}/google-ecosystem-master.yml"
+          for location in "${locations[@]}"; do
+            test -f "${location}/workflow_google_ecosystem.yml"
+            cmp "${canonical}/workflow_google_ecosystem.yml" "${location}/workflow_google_ecosystem.yml"
+            test -f "${location}/google-ecosystem-master.yml"
+            cmp "${canonical}/google-ecosystem-master.yml" "${location}/google-ecosystem-master.yml"
+          done
           for ecosystem in core api engine provider storage server cloud database; do
             filename="workflow_google_${ecosystem}_ecosystem.yml"
-            source=".github/workflows/${filename}"
+            top_source=".github/workflows/${filename}"
             backend_source="backend/.github/workflows/${filename}"
-            test -f "${source}"
+            package="${canonical}/${filename%.yml}/${filename}"
+            test -f "${top_source}"
             test -f "${backend_source}"
-            cmp "${source}" "${backend_source}"
-            for base in "${bases[@]}"; do
-              package="${base}/${filename%.yml}"
-              test -f "${package}/${filename}"
-              cmp "${source}" "${package}/${filename}"
-            done
-            for copy in \
-              ".github/workflow/${filename}" \
-              "workflow/${filename}" \
-              "backend/.github/workflow/${filename}" \
-              "backend/workflow/${filename}"; do
-              test -f "${copy}"
-              cmp "${source}" "${copy}"
+            cmp "${top_source}" "${backend_source}"
+            test -f "${package}"
+            cmp "${top_source}" "${package}"
+            for location in "${locations[@]}"; do
+              mirror="${location}/${filename%.yml}/${filename}"
+              test -f "${mirror}"
+              cmp "${package}" "${mirror}"
             done
           done
-      - name: Verify master workflow mirrors and YAML syntax
+      - name: Verify Google workflow YAML syntax
         shell: bash
         run: |
           set -euo pipefail
-          source=".github/workflows/workflow_google_ecosystem.yml"
-          copies=(
-            ".github/workflow/workflow_google_ecosystem.yml"
-            "workflow/workflow_google_ecosystem.yml"
-            "backend/.github/workflows/workflow_google_ecosystem.yml"
-            "backend/.github/workflow/workflow_google_ecosystem.yml"
-            "backend/workflow/workflow_google_ecosystem.yml"
-          )
-          for copy in "${copies[@]}"; do cmp "${source}" "${copy}"; done
-          ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' \
-            "${source}" "${copies[@]}" \
-            .github/workflows/workflow_google_core_ecosystem.yml \
-            .github/workflows/workflow_google_api_ecosystem.yml \
-            .github/workflows/workflow_google_engine_ecosystem.yml \
-            .github/workflows/workflow_google_provider_ecosystem.yml \
-            .github/workflows/workflow_google_storage_ecosystem.yml \
-            .github/workflows/workflow_google_server_ecosystem.yml \
-            .github/workflows/workflow_google_cloud_ecosystem.yml \
+          files=(
+            .github/workflows/workflow_google_ecosystem.yml
+            backend/.github/workflows/workflow_google_ecosystem.yml
+            .github/workflows/workflow_google_core_ecosystem.yml
+            .github/workflows/workflow_google_api_ecosystem.yml
+            .github/workflows/workflow_google_engine_ecosystem.yml
+            .github/workflows/workflow_google_provider_ecosystem.yml
+            .github/workflows/workflow_google_storage_ecosystem.yml
+            .github/workflows/workflow_google_server_ecosystem.yml
+            .github/workflows/workflow_google_cloud_ecosystem.yml
             .github/workflows/workflow_google_database_ecosystem.yml
+          )
+          ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' "${files[@]}"
