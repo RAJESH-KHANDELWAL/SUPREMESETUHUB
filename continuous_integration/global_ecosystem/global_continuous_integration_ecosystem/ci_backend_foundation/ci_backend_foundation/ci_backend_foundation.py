@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Run Backend Foundation Python regression tests."""
+"""Mirrored entry point delegating to the canonical backend Foundation CI runner."""
 from pathlib import Path
-import subprocess, sys
-TEST = "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_foundation_ecosystem/test_backend_foundation_ecosystem.py"
-def main():
-    root = next((p for p in (Path(__file__).resolve().parent, *Path(__file__).resolve().parents) if (p / "backend/foundation/manager.py").is_file()), None)
-    if root is None or not (root / TEST).is_file():
-        print("Backend Foundation CI: repository or nested test file missing", file=sys.stderr); return 2
-    result = subprocess.run([sys.executable, "-m", "pytest", "-q", str(root / TEST)], cwd=root)
-    print("BACKEND FOUNDATION PYTHON CI: " + ("PASS" if result.returncode == 0 else "FAIL"))
-    return result.returncode
-if __name__ == "__main__": raise SystemExit(main())
+import runpy
+import sys
+root = next((p for p in (Path(__file__).resolve().parent, *Path(__file__).resolve().parents) if (p / "backend/foundation/manager.py").is_file()), None)
+if root is None:
+    raise SystemExit("Backend Foundation repository root is missing.")
+runner = root / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation/ci_backend_foundation/ci_backend_foundation.py"
+if not runner.is_file():
+    raise SystemExit(f"Canonical Backend Foundation Ecosystem CI runner is missing: {runner}")
+sys.argv[0] = str(runner)
+runpy.run_path(str(runner), run_name="__main__")
