@@ -112,3 +112,27 @@ def test_all_32_canonical_entries_are_classified_as_products_or_shared_domains()
             item["classification"] in {"PRODUCT", "PRODUCT_FAMILY", "PRODUCT_SERVICE", "PRODUCT_MAINTENANCE_MODE"}
         )
     assert by_key["adobe_xd"]["official_status"] == "OFFICIAL_PRODUCT_MAINTENANCE_MODE"
+
+
+def test_all_32_canonical_package_manifests_match_the_catalog():
+    reconciliation_path = CORE_ROOT / "ADOBE_CORE_PACKAGE_RECONCILIATION.json"
+    reconciliation = json.loads(reconciliation_path.read_text(encoding="utf-8"))
+    catalog = get_adobe_core_catalog()
+    runtime_by_key = {item["product_key"]: item for item in catalog["children"]}
+
+    assert len(reconciliation["canonical_catalog_packages"]) == 32
+    for item in reconciliation["canonical_catalog_packages"]:
+        package_root = CORE_ROOT / item["package_directory"]
+        manifest_path = package_root / "ecosystem_manifest.json"
+        assert package_root.is_dir(), item["package_directory"]
+        assert manifest_path.is_file(), item["package_directory"]
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        assert manifest["provider"] == "adobe", item["product_key"]
+        assert manifest["product_key"] == item["product_key"], item["product_key"]
+        assert manifest["ecosystem_id"] == runtime_by_key[item["product_key"]]["ecosystem_id"]
+        assert manifest["layer"] == "core", item["product_key"]
+        assert (package_root / "manager.py").is_file(), item["product_key"]
+        assert (package_root / "manager.php").is_file(), item["product_key"]
+        assert (package_root / "service.py").is_file(), item["product_key"]
+        assert manifest["live_connection_verified"] is False, item["product_key"]
+        assert manifest["credentials_configured"] is False, item["product_key"]
