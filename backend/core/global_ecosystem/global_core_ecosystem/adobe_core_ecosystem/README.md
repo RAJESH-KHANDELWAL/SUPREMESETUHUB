@@ -5,27 +5,31 @@
 **Root:** `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/`
 
 ## Purpose
-Adobe Core is the provider-level control plane and catalog for Adobe product-family identities, capability metadata, domain classification, lifecycle, policy boundaries, dependency references and readiness.
+Adobe Core is the provider-level control plane for Adobe product-family identities, capability metadata, domain classification, lifecycle, policy boundaries, dependency references and readiness.
 
 ## Canonical shared entry points
-- `manager.py`: stable Python manager for status, product/domain discovery and dependency metadata.
+- `manager.py`: Python manager for status, product/domain discovery and dependency metadata.
 - `manager.php`: PHP interoperability facade using the shared result contract.
-- `catalog.py`: canonical Adobe product-family catalog (32 product families).
+- `catalog.py`: canonical catalog of 32 Adobe-related product-family and capability-domain entries.
 - `domain_catalog.py`: domain inventory and coverage summary derived from the catalog, plus provider governance.
 - `domain_runtime.py`: reusable read-only manager for each catalog domain.
 - `contracts.py`: tenant context, secret references, readiness and result contracts.
 - `policy.py`: metadata policy guardrails (not provider authorization).
-- `module_service.py`: shared product Core facade.
-- `orchestrator.py`: product discovery, domain inventory, health and dependency metadata.
+- `module_service.py`: shared Core facade.
+- `orchestrator.py`: discovery, domain inventory, health and dependency metadata.
 - `service.py`: public ecosystem status.
 - `test_adobe_core_ecosystem.py`: structural and behavior tests.
 - `test_official_adobe_catalogs.py`: official product/API catalog and source-registry tests.
 - `tests/`: additional source-registry unit tests.
 
-## Domain coverage and package reconciliation
-The canonical catalog currently registers 32 product families. The domain inventory adds one provider-governance domain, for 33 logical domains total.
-
-A main-branch directory audit on 2026-12-18 found 122 direct-child product-named directories (excluding the `php/` and `tests/` support directories). Only 32 of those directories are referenced by the canonical `catalog.py` module mapping; the other 90 require an explicit classification as an official product package, a subproduct/edition, a technical/shared domain, a duplicate, or an obsolete scaffold. They must not be treated as canonical catalog products merely because a folder exists. Do not delete or merge them until that reconciliation is reviewed.
+## Package reconciliation — main branch, 2026-12-18
+- 124 direct-child directories exist: 122 product-named folders plus `php/` and `tests/`.
+- The catalog maps 32 canonical entries to 32 existing package directories.
+- 90 additional product-named folders are not mapped by the canonical catalog.
+- Inspection of all 90 unmapped folders found the same two generic files in each: `manager.py` and `manager.php`. Their file blob hashes are identical across these folders; these are generic manager-only scaffolds, not independently implemented product packages.
+- One of those 90 folders also contained a redundant `.gitkeep`; it has been removed. No product folder was deleted.
+- The 32 catalog entries themselves mix named Adobe products with cross-product capability domains (for example accessibility, localization and regional services). They must not all be represented as independently verified commercial products without source-backed classification.
+- A machine-readable folder inventory is maintained in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`. Unmapped folders are marked as scaffolds pending official-source classification.
 
 ## Official-data boundary
 Adobe factual/product data must come from the Adobe first-party source allowlist in `adobe_official_data_sources.json`. GitHub is code hosting and CI only; it is not an Adobe product-data authority. Partner listings must remain separate from Adobe-owned products.
