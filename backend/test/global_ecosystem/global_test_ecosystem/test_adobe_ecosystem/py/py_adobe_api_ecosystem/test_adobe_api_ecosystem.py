@@ -40,9 +40,9 @@ def test_adobe_api_catalog_is_unique_and_source_backed():
     assert all(item["source_url"].startswith("https://developer.adobe.com/") for item in items)
 
 
-def test_only_canonical_api_families_and_shared_package_are_directories():
+def test_only_canonical_api_families_provider_registry_and_shared_package_are_directories():
     actual = {path.name for path in API_ROOT.iterdir() if path.is_dir() and path.name != "__pycache__"}
-    assert actual == EXPECTED_FAMILIES | {"shared"}
+    assert actual == EXPECTED_FAMILIES | {"adobe_provider_api_ecosystem", "shared"}
 
 
 def test_all_eight_family_contract_fixtures_exist():
