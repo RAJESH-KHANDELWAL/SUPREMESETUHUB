@@ -43,3 +43,13 @@ All 90 formerly unmapped directories contain the same generic `manager.py` and `
 4. Latest corrected Python/PHP CI jobs and root-to-backend parity are confirmed successful; rerun after the new reconciliation test.
 5. Re-crawl the Adobe global and business catalogs and update both snapshots atomically from the same retrieval window.
 5. Add complete per-record provenance; never invent timestamps, lifecycle states, entitlements or API support.
+
+## Canonical 32-entry classification
+All 32 entries in the canonical Adobe Core catalog have now been classified against Adobe first-party product listings and official documentation.
+
+| Classification group | Count | Treatment |
+|---|---:|---|
+| Official products, product families and services | 20 | Retain as product identity/family registrations |
+| Shared platform or capability domains | 12 | Retain as internal cross-product domains; not standalone commercial products |
+
+Adobe XD is not present in the current visible catalog snapshot and is retained only as a lifecycle-review reference. This classification does not prove API availability, entitlements, runtime implementation or live connectivity. Evidence URLs and the individual decision for each entry are stored in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
