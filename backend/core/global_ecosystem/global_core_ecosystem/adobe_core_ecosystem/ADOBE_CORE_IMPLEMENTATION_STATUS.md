@@ -34,14 +34,14 @@
 - Live Adobe connections verified: 0.
 - Product-specific entitlements, scopes and production API integrations remain unverified.
 - Static source inspection completed for the manager, catalog, domain runtime, source registry, Python/PHP tests and mirrored CI runners.
-- Python and PHP tests have not yet been confirmed successful in GitHub Actions; no pass result is claimed.
+- Latest GitHub Actions run `50275128444` on main commit `0101435fbf45aead1d3bba6e61555a640949aa53` completed successfully: Adobe Ecosystem Python regression tests, Adobe Ecosystem PHP syntax/contracts, and root-to-backend CI parity all passed. Earlier detailed logs recorded 23 Python tests passed and five PHP suites with zero failures.
 - Backend and root CI runners exist at their mirrored global ecosystem paths.
 - The master workflow runner commands use those actual paths. Its path filters have now also been corrected to watch the actual nested CI directories.
 
 ## Remaining work before final approval
 1. Classify the 90 generic manager-only scaffolds against Adobe first-party product evidence and decide which should become canonical packages or be removed.
 2. Classify the 32 catalog entries into actual Adobe products versus shared capability domains; verify lifecycle for legacy/retired products.
-3. Confirm successful Python/PHP CI jobs and inspect failures if any.
+3. Latest Python/PHP CI and root-backend parity jobs are confirmed successful. Continue to rerun after substantive code or workflow changes.
 4. Refresh `adobe_product_inventory.json` and `official_product_catalog.py` together from one dated retrieval window. The business-catalog URL is already corrected; do not mark the snapshots refreshed until the full source contents and per-record provenance are captured.
 5. Add per-record source IDs, exact URLs, retrieval timestamps and access/licensing status without fabricating missing evidence.
 
