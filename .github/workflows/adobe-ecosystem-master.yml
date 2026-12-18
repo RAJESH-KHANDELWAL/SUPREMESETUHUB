@@ -7,6 +7,8 @@ on:
       - "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
+      - "backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/**"
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/**"
@@ -19,6 +21,8 @@ on:
       - "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
+      - "backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/**"
+      - "backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/**"
@@ -49,6 +53,9 @@ jobs:
             /backend/requirements.txt
             /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
             /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+            /backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/
+            /backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/
+            /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
             /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
             /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
             /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
@@ -82,6 +89,9 @@ jobs:
             /backend/requirements.txt
             /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
             /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+            /backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/
+            /backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/
+            /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
             /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
             /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
             /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
@@ -111,6 +121,9 @@ jobs:
             /backend/requirements.txt
             /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
             /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+            /backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/
+            /backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/
+            /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
             /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
             /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
             /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/

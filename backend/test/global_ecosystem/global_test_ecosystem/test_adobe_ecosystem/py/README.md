@@ -1,6 +1,6 @@
 # Adobe Ecosystem Python Tests
 
-The central Adobe Python test suite collects every implemented Adobe regression test under this directory.
+The central Python suite is layer-wise and collects every implemented Adobe regression test.
 
 Run from the repository root:
 
@@ -8,4 +8,4 @@ Run from the repository root:
 python backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_ecosystem.py
 ```
 
-Current implemented coverage includes Adobe Core contracts and the official Adobe product/API reference catalogs. These are offline metadata and contract tests; they do not claim live Adobe API connectivity.
+Layer coverage: Core, API, Database, Engine, and Storage. Database checks explicitly verify that its current folders remain scaffolds; they do not claim an operational database connection.
