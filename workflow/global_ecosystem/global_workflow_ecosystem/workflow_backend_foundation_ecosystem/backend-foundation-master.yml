@@ -1,0 +1,29 @@
+name: BACKEND FOUNDATION ECOSYSTEM MASTER
+on:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  verify-foundation-workflow-package:
+    name: Verify Backend Foundation workflow package mirrors
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify all six package copies
+        shell: bash
+        run: |
+          set -euo pipefail
+          locations=(
+            ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_ecosystem"
+            ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_ecosystem"
+            "workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_ecosystem"
+            "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_ecosystem"
+            "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_ecosystem"
+            "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_ecosystem"
+          )
+          canonical="${locations[0]}"
+          for location in "${locations[@]}"; do
+            cmp "${canonical}/workflow_backend_foundation.yml" "${location}/workflow_backend_foundation.yml"
+            cmp "${canonical}/backend-foundation-master.yml" "${location}/backend-foundation-master.yml"
+          done
