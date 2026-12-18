@@ -6,20 +6,20 @@ Central temporary control for GitHub Actions in SUPREMESETUHUB.
 
 This folder is at the repository root so it is visible near the top of the repository.
 
-## Pause other workflows and prioritize Google CI
+## Pause other workflows and prioritize Google + Adobe CI
 
 1. Open **Actions** in GitHub.
 2. Select **WORKFLOW PAUSE CONTROL**.
 3. Select **Run workflow**.
 4. Choose `pause` and run it.
 
-The controller keeps every workflow whose name or file path contains `Google` enabled. This includes Google Engine, Storage, Master, Database, Cloud, API, Core, Provider, and other Google CI workflows. The controller itself also remains enabled.
+The controller keeps every workflow whose name or file path contains `Google` or `Adobe` enabled. This protects the Google and Adobe master CI workflows and their ecosystem workflow-call dependencies. The controller itself also remains enabled.
 
-It disables other enabled repository workflows and requests cancellation of queued and in-progress runs belonging to non-Google workflows.
+It disables other enabled repository workflows and requests cancellation of queued and in-progress runs belonging to non-priority workflows. This frees runner capacity for Google and Adobe CI; it does not guarantee an immediate runner because GitHub controls hosted-runner availability.
 
 ## Resume other workflows
 
-Run the same controller with `resume`. This re-enables non-Google workflows. Google workflows and this controller remain enabled.
+Run the same controller with `resume`. This re-enables the workflows that were active when the pause snapshot was captured. Google workflows, Adobe workflows, and this controller remain enabled.
 
 ## Important behavior
 
