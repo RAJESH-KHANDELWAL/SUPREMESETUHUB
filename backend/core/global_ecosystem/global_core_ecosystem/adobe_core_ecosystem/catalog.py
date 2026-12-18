@@ -36,6 +36,41 @@ _SOURCE = (
     ("security_and_compliance", "Adobe Security and Compliance", "Security, privacy, governance, audit and compliance."),
     ("regional", "Adobe Regional Services", "Regional availability, language and data residency metadata."),
 )
+_CLASSIFICATION = {
+    "creative_cloud": ("PRODUCT_FAMILY", "OFFICIAL_PRODUCT_FAMILY"),
+    "photoshop": ("PRODUCT", "OFFICIAL_PRODUCT"),
+    "illustrator": ("PRODUCT", "OFFICIAL_PRODUCT"),
+    "premiere_pro": ("PRODUCT", "OFFICIAL_PRODUCT_NAME_PREMIERE"),
+    "after_effects": ("PRODUCT", "OFFICIAL_PRODUCT"),
+    "acrobat_pdf": ("PRODUCT_FAMILY", "OFFICIAL_PRODUCT_FAMILY"),
+    "indesign": ("PRODUCT", "OFFICIAL_PRODUCT"),
+    "lightroom": ("PRODUCT_FAMILY", "OFFICIAL_PRODUCT_FAMILY"),
+    "adobe_express": ("PRODUCT", "OFFICIAL_PRODUCT"),
+    "adobe_fonts": ("PRODUCT_SERVICE", "OFFICIAL_PRODUCT_SERVICE"),
+    "adobe_stock": ("PRODUCT_SERVICE", "OFFICIAL_PRODUCT_SERVICE"),
+    "substance_3d": ("PRODUCT_FAMILY", "OFFICIAL_PRODUCT_FAMILY"),
+    "adobe_xd": ("LEGACY_PRODUCT_REVIEW", "NOT_LISTED_IN_CURRENT_CATALOG_LIFECYCLE_REVIEW"),
+    "frame_io": ("PRODUCT_SERVICE", "OFFICIAL_PRODUCT_SERVICE"),
+    "collaboration": ("CROSS_PRODUCT_CAPABILITY", "NOT_A_STANDALONE_PRODUCT"),
+    "firefly": ("PRODUCT_FAMILY", "OFFICIAL_PRODUCT_FAMILY"),
+    "experience_cloud": ("PRODUCT_FAMILY", "OFFICIAL_PRODUCT_FAMILY"),
+    "commerce": ("PRODUCT", "OFFICIAL_BUSINESS_PRODUCT"),
+    "analytics": ("PRODUCT", "OFFICIAL_BUSINESS_PRODUCT"),
+    "marketo": ("PRODUCT", "OFFICIAL_BUSINESS_PRODUCT"),
+    "aem": ("PRODUCT_FAMILY", "OFFICIAL_PRODUCT_FAMILY"),
+    "admin_console": ("ADMIN_PLATFORM_CAPABILITY", "OFFICIAL_ADMIN_PLATFORM"),
+    "identity_and_access": ("IDENTITY_PLATFORM_CAPABILITY", "OFFICIAL_PLATFORM_CAPABILITY"),
+    "licensing_and_entitlements": ("ENTITLEMENT_GOVERNANCE_CAPABILITY", "OFFICIAL_PLATFORM_CAPABILITY"),
+    "developer_platform": ("DEVELOPER_PLATFORM", "OFFICIAL_DEVELOPER_PLATFORM"),
+    "automation_and_workflows": ("CROSS_PRODUCT_CAPABILITY", "NOT_A_STANDALONE_PRODUCT"),
+    "assets_and_dam": ("CROSS_PRODUCT_CAPABILITY", "PRODUCT_CAPABILITY_WITHIN_AEM_AND_CREATIVE_CLOUD"),
+    "publishing_and_delivery": ("CROSS_PRODUCT_CAPABILITY", "NOT_A_STANDALONE_PRODUCT"),
+    "accessibility": ("CROSS_PRODUCT_CAPABILITY", "NOT_A_STANDALONE_PRODUCT"),
+    "localization": ("CROSS_PRODUCT_CAPABILITY", "NOT_A_STANDALONE_PRODUCT"),
+    "security_and_compliance": ("CROSS_PRODUCT_CAPABILITY", "NOT_A_STANDALONE_PRODUCT"),
+    "regional": ("REGIONAL_PLATFORM_CAPABILITY", "NOT_A_STANDALONE_PRODUCT"),
+}
+
 _MODULE_OVERRIDES = {
     "creative_cloud":"adobe_creative_cloud_core_ecosystem",
     "acrobat_pdf":"adobe_pdf_services_core_ecosystem",
@@ -66,5 +101,5 @@ def get_adobe_core_catalog() -> dict[str, Any]:
         }
         api_families = api_family_map.get(key, ())
         api_refs = [f"backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/{family}" for family in api_families]
-        children.append({"ecosystem_id":f"ADOBE-{key.upper().replace('_','-')}-CORE-ECOSYSTEM","name":name,"product_key":key,"description":description,"core_module":module,"api_catalog_refs":api_refs,"api_catalog_ref":api_refs[0] if api_refs else None,"api_mapping_status":"FAMILY_CATALOG_MAPPED_NOT_ENTITLEMENT_VERIFIED" if api_refs else "NO_DIRECT_API_FAMILY_MAPPED","capabilities":[],"status":"CORE_SCAFFOLDED","enabled":True,"catalog_registered":True,"runtime_enabled":False,"package_scaffolded":True,"live_connection_verified":False})
+        classification, official_status = _CLASSIFICATION[key]\n        children.append({"ecosystem_id":f"ADOBE-{key.upper().replace('_','-')}-CORE-ECOSYSTEM","name":name,"product_key":key,"description":description,"classification":classification,"official_status":official_status,"standalone_product":classification in {"PRODUCT","PRODUCT_FAMILY","PRODUCT_SERVICE"},"core_module":module,"api_catalog_refs":api_refs,"api_catalog_ref":api_refs[0] if api_refs else None,"api_mapping_status":"FAMILY_CATALOG_MAPPED_NOT_ENTITLEMENT_VERIFIED" if api_refs else "NO_DIRECT_API_FAMILY_MAPPED","capabilities":[],"status":"CORE_SCAFFOLDED","enabled":True,"catalog_registered":True,"runtime_enabled":False,"package_scaffolded":True,"live_connection_verified":False})
     return {"ecosystem_id":"ADOBE-CORE-ECOSYSTEM","name":"ADOBE CORE ECOSYSTEM","provider":"adobe","status":"CORE_CATALOG_AVAILABLE","source_catalog":"backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/catalog.py","api_catalog_ref":"backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem","product_domain_count":len(children),"package_scaffolded_count":len(children),"live_connections_verified":0,"children":children}
