@@ -75,12 +75,12 @@ def test_each_registered_core_domain_uses_shared_runtime_contract():
         assert status["live_connections_verified"] == 0
 
 
-def test_all_90_adobe_manager_scaffolds_are_classified():
+def test_all_71_adobe_manager_scaffolds_are_classified():
     reconciliation_path = CORE_ROOT / "ADOBE_CORE_PACKAGE_RECONCILIATION.json"
     reconciliation = json.loads(reconciliation_path.read_text(encoding="utf-8"))
     scaffolds = reconciliation["unmapped_scaffolds"]
-    assert len(scaffolds) == 90
-    assert reconciliation["counts"]["classified_unmapped_scaffolds"] == 90
+    assert len(scaffolds) == 71
+    assert reconciliation["counts"]["classified_unmapped_scaffolds"] == 71
     assert all(item.get("classification") for item in scaffolds)
     assert all(item.get("matched_official_name") for item in scaffolds)
     assert all(item.get("recommended_action") for item in scaffolds)
