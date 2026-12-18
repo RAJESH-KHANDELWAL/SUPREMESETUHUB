@@ -32,12 +32,13 @@ The 90 additional directories have not yet been reconciled as official standalon
 - Python tests present: `test_adobe_core_ecosystem.py`, `test_official_adobe_catalogs.py`, and `tests/test_official_source_registry.py`.
 - PHP contract test present: `test_adobe_core_ecosystem.php`.
 - The README and implementation status previously referenced a non-existent `test_adobe_core_domains.py`; the actual root Python test is `test_adobe_core_ecosystem.py`.
-- The Adobe master workflow references runner files under `backend/continuous_integration/ci_adobe_ecosystem/` and `continuous_integration/ci_adobe_ecosystem/`; those paths were not found on `main` during this audit.
+- Backend and root mirrored Adobe CI runners exist under `continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/` and its `backend/` counterpart.
+- The master workflow previously pointed to incorrect shallower paths. Those references have now been corrected in `.github/workflows/adobe-ecosystem-master.yml`.
 - Test files were statically inspected but not executed in this audit. No test pass is claimed.
 
 ## Required closure work
 1. Classify all 90 additional product-named directories using Adobe first-party evidence and canonical ownership decisions.
-2. Repair and execute the Adobe Python/PHP CI runners.
+2. Run the corrected Adobe Python/PHP CI workflow and verify the result.
 3. Re-crawl the current Adobe global and business catalogs and update the two snapshot files atomically from the same retrieval window.
 4. Add complete per-record provenance; never invent timestamps, lifecycle states, entitlements or API support.
 5. Reconcile documentation and tests after the canonical product and package map is approved.
