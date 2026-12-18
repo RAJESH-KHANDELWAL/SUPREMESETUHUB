@@ -12,6 +12,7 @@ Both files include their own source URL, retrieval date, result counter, listed-
 The older `adobe_product_inventory.json` (generated 2026-11-16) remains a historical merged snapshot and must not be treated as the current canonical source. The older `official_product_catalog.py` is also a prior global-catalog transcription. Consumers should migrate to the two separate JSON snapshots; any compatibility migration must preserve the distinction between catalog cards, bundles, product families, versioned/legacy entries and partner listings.
 
 Validation performed on the new branch:
+- Added a Python regression test in `test_adobe_core_ecosystem.py` for snapshot separation, counts, unique names, and Semrush partner classification.
 - Global snapshot: 100 listed names; 100 unique names; displayed counter 100.
 - Business snapshot: 43 listed names; 43 unique names; displayed counter 43.
 - Semrush: one partner listing; excluded from Adobe-owned product classification.
