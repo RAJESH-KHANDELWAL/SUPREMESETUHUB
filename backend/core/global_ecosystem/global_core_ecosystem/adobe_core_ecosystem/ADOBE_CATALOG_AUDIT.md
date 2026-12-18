@@ -21,8 +21,9 @@ The snapshots are not synchronized: `adobe_product_inventory.json` declares `gen
 - The catalog contains both named product families and shared capability areas; it is not yet a verified list of 32 separately marketed Adobe products.
 
 ## Package directory reconciliation — 2026-12-18
-A main-branch listing returned 124 direct-child directories:
+A main-branch listing returned 125 direct-child directories after adding the provider-governance package:
 - 2 support directories: `php/` and `tests/`.
+- 1 provider-governance package: `adobe_provider_governance_core_ecosystem/` (README.md, __init__.py, manager.py), matching Google's provider-governance package surface.
 - 122 product-named directories.
 - 32 catalog-mapped package directories.
 - 90 unmapped product-named directories.
@@ -34,15 +35,15 @@ All 90 formerly unmapped directories contain the same generic `manager.py` and `
 - PHP contract test present: `test_adobe_core_ecosystem.php`.
 - Backend and root mirrored CI runners exist under the nested global CI paths.
 - The workflow runner commands already used the nested paths; its path filters still referenced obsolete shallower paths. Those path filters have now been corrected.
-- Latest GitHub Actions run `50275128444` on main commit `0101435fbf45aead1d3bba6e61555a640949aa53` completed successfully. Python regression tests, PHP syntax/contracts and root-to-backend parity all passed. Earlier detailed logs recorded 23 Python tests passed and five PHP suites with zero failures.
+- Last historically confirmed successful GitHub Actions run `50275128444` on main commit `0101435fbf45aead1d3bba6e61555a640949aa53` completed successfully. Python regression tests, PHP syntax/contracts and root-to-backend parity all passed. Earlier detailed logs recorded 23 Python tests passed and five PHP suites with zero failures.
 
 ## Required closure work
 1. Consolidate the 19 explicitly marked merge candidates into canonical parent packages after migrating references and tests; retain Technical Communication Suite as a bundle reference.
 2. Verify lifecycle/support for 16 versioned, legacy or lifecycle-review entries before retirement decisions.
-3. Separate actual Adobe product identities from shared capability domains in the 32-entry catalog.
-4. Latest corrected Python/PHP CI jobs and root-to-backend parity are confirmed successful; rerun after the new reconciliation test.
+3. The 32-entry classification is complete: 20 official product/product-family/service identities (including XD in maintenance mode) and 12 shared platform/capability domains.
+4. Rerun Python/PHP CI and root-to-backend parity after the provider-governance package and added regression tests; current validation is pending.
 5. Re-crawl the Adobe global and business catalogs and update both snapshots atomically from the same retrieval window.
-5. Add complete per-record provenance; never invent timestamps, lifecycle states, entitlements or API support.
+6. Add complete per-record provenance; never invent timestamps, lifecycle states, entitlements or API support.
 
 ## Canonical 32-entry classification
 All 32 entries in the canonical Adobe Core catalog have now been classified against Adobe first-party product listings and official documentation.
