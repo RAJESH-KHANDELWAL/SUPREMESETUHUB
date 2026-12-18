@@ -27,7 +27,7 @@
 ## Data and authority
 - The source registry declares `ADOBE_FIRST_PARTY_ONLY` and validates the configured official-source allowlist.
 - GitHub is code hosting/CI only, not an Adobe factual-data source.
-- Inventory snapshot date and product-catalog snapshot date differ; both remain historical snapshots pending a same-window refresh.
+- Inventory snapshot date and product-catalog snapshot date differ; both remain historical snapshots pending a same-window refresh. The official Adobe global and business catalog pages were reachable during the 2026-12-18 audit, but the full datasets have not yet been re-ingested.
 - Per-record provenance is incomplete; the inventory is a historical snapshot, not a verified current complete Adobe catalog.
 
 ## Runtime and validation status
@@ -42,7 +42,7 @@
 1. Classify the 90 generic manager-only scaffolds against Adobe first-party product evidence and decide which should become canonical packages or be removed.
 2. Classify the 32 catalog entries into actual Adobe products versus shared capability domains; verify lifecycle for legacy/retired products.
 3. Confirm successful Python/PHP CI jobs and inspect failures if any.
-4. Correct the stale business-catalog URL and refresh both catalog snapshots together from the same retrieval window.
+4. Refresh `adobe_product_inventory.json` and `official_product_catalog.py` together from one dated retrieval window. The business-catalog URL is already corrected; do not mark the snapshots refreshed until the full source contents and per-record provenance are captured.
 5. Add per-record source IDs, exact URLs, retrieval timestamps and access/licensing status without fabricating missing evidence.
 
 Repository structure and code presence are not runtime validation. A catalog mapping is not proof of endpoint, entitlement or live connectivity.
