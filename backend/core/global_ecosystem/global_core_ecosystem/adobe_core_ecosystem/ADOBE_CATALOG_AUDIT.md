@@ -34,11 +34,11 @@ All 90 unmapped directories contain the same generic `manager.py` and `manager.p
 - PHP contract test present: `test_adobe_core_ecosystem.php`.
 - Backend and root mirrored CI runners exist under the nested global CI paths.
 - The workflow runner commands already used the nested paths; its path filters still referenced obsolete shallower paths. Those path filters have now been corrected.
-- GitHub Actions execution is still pending/in progress; no Python or PHP pass result is claimed in this audit.
+- Latest GitHub Actions run `50275128444` on main commit `0101435fbf45aead1d3bba6e61555a640949aa53` completed successfully. Python regression tests, PHP syntax/contracts and root-to-backend parity all passed. Earlier detailed logs recorded 23 Python tests passed and five PHP suites with zero failures.
 
 ## Required closure work
 1. Classify all 90 manager-only scaffolds using Adobe first-party evidence and decide which are canonical, subproducts, obsolete or unnecessary.
 2. Separate actual Adobe product identities from shared capability domains in the 32-entry catalog.
-3. Confirm the corrected Python/PHP CI jobs complete successfully.
+3. Latest corrected Python/PHP CI jobs and root-to-backend parity are confirmed successful; rerun after substantive changes.
 4. Re-crawl the Adobe global and business catalogs and update both snapshots atomically from the same retrieval window.
 5. Add complete per-record provenance; never invent timestamps, lifecycle states, entitlements or API support.
