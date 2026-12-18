@@ -7,22 +7,28 @@ on:
       - "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_adobe_ecosystem/**"
-      - "continuous_integration/ci_adobe_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
+      - "backend/.github/workflows/adobe-ecosystem-master.yml"
   push:
     branches: [main]
     paths:
       - "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/**"
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_adobe_ecosystem/**"
-      - "continuous_integration/ci_adobe_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
+      - "backend/.github/workflows/adobe-ecosystem-master.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: adobe-ecosystem-master-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   adobe-python:
@@ -41,10 +47,10 @@ jobs:
           python -m pip install -r backend/requirements.txt "pytest>=8,<9"
       - name: Compile canonical and root CI runners
         run: |
-          python -m py_compile backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
-          python -m py_compile continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
+          python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
+          python -m py_compile continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
       - name: Run Adobe Python contracts
-        run: python backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py all
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py all
 
   adobe-php:
     name: Adobe PHP syntax and Core contract
@@ -58,10 +64,10 @@ jobs:
           php-version: "8.2"
       - name: Validate canonical and root PHP entry points
         run: |
-          php -l backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
-          php -l continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
+          php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
       - name: Run Adobe PHP contracts
-        run: php backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php all
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php all
 
   adobe-root-backend-parity:
     name: Verify root delegates to backend CI
@@ -71,7 +77,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Verify mirrored entry points exist
         run: |
-          test -f continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
-          test -f continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
-          test -f backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
-          test -f backend/continuous_integration/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
+          test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
+          test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
+          test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
+          test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php

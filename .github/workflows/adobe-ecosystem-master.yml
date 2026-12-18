@@ -10,6 +10,7 @@ on:
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
+      - "backend/.github/workflows/adobe-ecosystem-master.yml"
   push:
     branches: [main]
     paths:
@@ -19,10 +20,15 @@ on:
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
+      - "backend/.github/workflows/adobe-ecosystem-master.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: adobe-ecosystem-master-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   adobe-python:
