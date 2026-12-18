@@ -1,23 +1,19 @@
-# Google Ecosystem — Global Continuous Integration Entry Points
+# Google Ecosystem — Global Continuous Integration
 
-This is the canonical repository-level Google CI entry point under the Global Continuous Integration Ecosystem.
+Canonical CI entry points live under `ci_google_ecosystem/ci_google_ecosystem/`.
 
-The single execution authority is maintained at:
-`backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/`
+The CI runner now uses the central Google test package:
 
-Run the Python suite:
+- Python: `backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/`
+- PHP: `backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/`
+
+All 13 Google categories are represented in both languages: Core, API, Engine, Provider, Storage, Server, Cloud, Database, Config, Integration, DNS, Monitoring, and Model.
+
+Run from the repository root:
+
 ```bash
-python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
 ```
 
-Run the PHP suite:
-```bash
-php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
-```
-
-Run a selected suite with Python:
-```bash
-python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py api
-```
-
-Both repository-level entry points delegate to the backend canonical runner. The category CI definitions remain organized in this Global Continuous Integration Ecosystem directory. Tests are offline by default and do not imply live Google service connectivity.
+Category test wrappers delegate to the existing Python/PHP category suites. The suites remain offline by default and do not claim live Google service connectivity.

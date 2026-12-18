@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Offline Python/PHP contract parity tests for the Google Ecosystem. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 6);
 $managerPath = $root . '/backend/global_ecosystem/google_ecosystem/manager.php';
 $clientPath = $root . '/backend/global_ecosystem/google_ecosystem/google_ecosystem.php';
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');

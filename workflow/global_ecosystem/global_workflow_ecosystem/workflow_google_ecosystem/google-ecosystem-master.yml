@@ -13,7 +13,9 @@ on:
       - "backend/cloud/global_ecosystem/**"
       - "backend/database/global_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/test/test_global_engine_*.py"
       - "backend/test/test_s3_storage_adapter.py"
       - "backend/test/test_storage_engine.py"
@@ -29,7 +31,9 @@ on:
       - "backend/monitoring/global_ecosystem/**"
       - "backend/model/global_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
       - ".github/workflows/google-ecosystem-master.yml"
@@ -50,7 +54,9 @@ on:
       - "backend/cloud/global_ecosystem/**"
       - "backend/database/global_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/test/test_global_engine_*.py"
       - "backend/test/test_s3_storage_adapter.py"
       - "backend/test/test_storage_engine.py"
@@ -66,7 +72,9 @@ on:
       - "backend/monitoring/global_ecosystem/**"
       - "backend/model/global_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
       - ".github/workflows/google-ecosystem-master.yml"
@@ -128,7 +136,7 @@ jobs:
         run: |
           php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
           php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
-          php -l backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_ecosystem.php
+          php -l backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_ecosystem.php
       - name: Run canonical PHP contract suite
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
 
