@@ -6,7 +6,7 @@ _SOURCE = (
     ("creative_cloud", "Adobe Creative Cloud", "Creative apps, shared libraries, collaboration and cloud services."),
     ("photoshop", "Adobe Photoshop", "Raster imaging, compositing, generative edits and export workflows."),
     ("illustrator", "Adobe Illustrator", "Vector illustration, typography and artwork workflows."),
-    ("premiere_pro", "Adobe Premiere Pro", "Video editing, timelines, captions and delivery workflows."),
+    ("premiere_pro", "Adobe Premiere", "Video editing, timelines, captions and delivery workflows."),
     ("after_effects", "Adobe After Effects", "Motion graphics, compositing and rendering workflows."),
     ("acrobat_pdf", "Adobe Acrobat and PDF", "PDF authoring, editing, conversion, accessibility and document workflows."),
     ("indesign", "Adobe InDesign", "Page layout, preflight, publishing and print production."),
