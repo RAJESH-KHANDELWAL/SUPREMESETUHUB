@@ -4,13 +4,14 @@
   "catalog_scope": "global",
   "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
   "retrieved_on": "2026-12-18",
-  "displayed_result_count": 100,
-  "listed_name_count": 100,
+  "displayed_result_count": 99,
+  "listed_name_count": 99,
   "counting_note": "Displayed result count is the source page's result counter; named entries are transcribed from visible official catalog cards. A result count is not a guarantee of unique separately marketed SKUs.",
   "source_policy": "Adobe first-party catalog only; partner listings are explicitly separated.",
   "notes": [
-    "Names transcribed from Adobe India global All catalog listing. Product cards can include bundles, plans, versions, services and legacy entries; catalog visibility does not prove active support or sales availability.",
-    "Some entries are product families or platform capabilities rather than standalone applications. Lifecycle and API entitlement are not inferred."
+    "Names transcribed from the current Adobe India global catalog All listing on 2026-12-18. The live page currently reports 99 results; earlier crawls may show a different count as Adobe changes the catalog.",
+    "Catalog cards include products, plans, bundles, product families, services and legacy/versioned entries. A card is not necessarily a distinct commercial SKU.",
+    "Lifecycle and API status are not inferred."
   ],
   "entries": [
     {
@@ -335,7 +336,7 @@
     },
     {
       "catalog_position": 41,
-      "name": "Adobe ColdFusion Standard (2023)",
+      "name": "ColdFusion Standard (2023)",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
       "lifecycle_status": "not_inferred",
@@ -343,7 +344,7 @@
     },
     {
       "catalog_position": 42,
-      "name": "Adobe ColdFusion Enterprise (2023)",
+      "name": "ColdFusion Enterprise (2023)",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
       "lifecycle_status": "not_inferred",
@@ -551,14 +552,6 @@
     },
     {
       "catalog_position": 68,
-      "name": "Capture",
-      "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
-      "record_type": "catalog_listing",
-      "lifecycle_status": "not_inferred",
-      "api_status": "not_assessed"
-    },
-    {
-      "catalog_position": 69,
       "name": "Adobe Connect",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -566,7 +559,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 70,
+      "catalog_position": 69,
       "name": "Adobe Presenter Video Express",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -574,7 +567,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 71,
+      "catalog_position": 70,
       "name": "Content Server",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -582,7 +575,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 72,
+      "catalog_position": 71,
       "name": "Media Server Extended",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -590,7 +583,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 73,
+      "catalog_position": 72,
       "name": "Media Server 5 Standard",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -598,7 +591,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 74,
+      "catalog_position": 73,
       "name": "Media Server 5 Professional",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -606,7 +599,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 75,
+      "catalog_position": 74,
       "name": "Media Server on Amazon Web Services",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -614,7 +607,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 76,
+      "catalog_position": 75,
       "name": "Digital Editions",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -622,7 +615,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 77,
+      "catalog_position": 76,
       "name": "Adobe Embedded Print Engine",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -630,7 +623,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 78,
+      "catalog_position": 77,
       "name": "HTTP Dynamic Streaming",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -638,7 +631,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 79,
+      "catalog_position": 78,
       "name": "Adobe PostScript",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -646,7 +639,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 80,
+      "catalog_position": 79,
       "name": "Behance",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -654,7 +647,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 81,
+      "catalog_position": 80,
       "name": "Bridge",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -662,7 +655,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 82,
+      "catalog_position": 81,
       "name": "Media Encoder",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -670,7 +663,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 83,
+      "catalog_position": 82,
       "name": "Adobe Color",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -678,7 +671,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 84,
+      "catalog_position": 83,
       "name": "Mixamo",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -686,7 +679,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 85,
+      "catalog_position": 84,
       "name": "Experience Manager",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -694,7 +687,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 86,
+      "catalog_position": 85,
       "name": "Experience Platform",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -702,7 +695,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 87,
+      "catalog_position": 86,
       "name": "Experience Manager Assets",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -710,7 +703,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 88,
+      "catalog_position": 87,
       "name": "Adobe Experience Manager Guides",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -718,7 +711,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 89,
+      "catalog_position": 88,
       "name": "Experience Manager Sites",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -726,7 +719,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 90,
+      "catalog_position": 89,
       "name": "Experience Manager Forms",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -734,7 +727,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 91,
+      "catalog_position": 90,
       "name": "Experience Manager Screens",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -742,7 +735,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 92,
+      "catalog_position": 91,
       "name": "Audience Manager",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -750,7 +743,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 93,
+      "catalog_position": 92,
       "name": "Campaign",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -758,7 +751,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 94,
+      "catalog_position": 93,
       "name": "Customer Journey Analytics",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -766,7 +759,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 95,
+      "catalog_position": 94,
       "name": "Advertising",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -774,7 +767,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 96,
+      "catalog_position": 95,
       "name": "Commerce",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -782,7 +775,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 97,
+      "catalog_position": 96,
       "name": "Journey Optimizer",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -790,7 +783,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 98,
+      "catalog_position": 97,
       "name": "Marketo Measure",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -798,7 +791,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 99,
+      "catalog_position": 98,
       "name": "Real-Time Customer Data Platform Connections",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
@@ -806,7 +799,7 @@
       "api_status": "not_assessed"
     },
     {
-      "catalog_position": 100,
+      "catalog_position": 99,
       "name": "Analytics",
       "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
       "record_type": "catalog_listing",
