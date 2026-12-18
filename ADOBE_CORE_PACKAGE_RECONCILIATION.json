@@ -11,14 +11,13 @@
     "unmapped_manager_only_scaffolds": 71,
     "classified_unmapped_scaffolds": 71,
     "by_classification": {
-      "OFFICIAL_CATALOG_SUBPRODUCT": 0,
-      "OFFICIAL_VERSIONED_LISTING": 5,
+      "OFFICIAL_VERSIONED_LISTING": 3,
       "OFFICIAL_CATALOG_PRODUCT": 38,
-      "OFFICIAL_BUSINESS_CATALOG_PRODUCT": 11,
+      "OFFICIAL_BUSINESS_CATALOG_PRODUCT": 13,
+      "OFFICIAL_CATALOG_LEGACY": 8,
+      "OFFICIAL_CATALOG_LIFECYCLE_REVIEW": 2,
+      "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT": 5,
       "OFFICIAL_CATALOG_CAPABILITY": 1,
-      "OFFICIAL_CATALOG_LIFECYCLE_REVIEW": 10,
-      "OFFICIAL_CATALOG_LEGACY": 1,
-      "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT": 4,
       "OFFICIAL_CATALOG_BUNDLE": 1
     },
     "canonical_catalog_entries_classified": 32,
@@ -37,7 +36,9 @@
     "canonical_commercial_product_or_family_entries": 20,
     "canonical_shared_capability_or_platform_domains": 12,
     "canonical_legacy_product_review_entries": 0,
-    "consolidated_aliases": 19
+    "consolidated_aliases": 19,
+    "lifecycle_entries_reviewed": 16,
+    "lifecycle_entries_unconfirmed": 1
   },
   "policy": "Do not treat generic managers as product implementations. Keep official products; consolidate editions, capabilities, bundles and aliases under canonical product families; retain legacy entries only as lifecycle references. Do not delete any folder solely from name matching.",
   "canonical_catalog_packages": [
@@ -502,13 +503,20 @@
       "matched_official_name": "Acrobat Pro 2024",
       "parent_or_family": "Acrobat Pro",
       "relationship": "VERSIONED_EDITION",
-      "recommended_action": "Keep as historical/versioned reference under Acrobat; do not treat as a separate current product.",
+      "recommended_action": "Retain as a current time-limited versioned Acrobat reference under the canonical Acrobat/PDF family; do not treat it as a separate product family.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "CURRENT_TERM_LICENSE",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's current download page still offers Acrobat Pro 2024. Adobe describes it as a desktop-only, non-subscription three-year term license; updates during supported lifecycle are bug fixes and security updates, not new feature releases.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/in/acrobat/kb/download-acrobat-pro-2024.html",
+        "https://helpx.adobe.com/acrobat/desktop/get-started/learn-the-basics/faq-acrobat-pro-2024.html"
+      ]
     },
     {
       "package_directory": "adobe_acrobat_sign_core_ecosystem",
@@ -588,7 +596,7 @@
     },
     {
       "package_directory": "adobe_audience_manager_core_ecosystem",
-      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
@@ -597,13 +605,19 @@
       "matched_official_name": "Audience Manager",
       "parent_or_family": "Adobe Experience Cloud",
       "relationship": "LEGACY_OR_LIFECYCLE_REVIEW",
-      "recommended_action": "Keep only as a lifecycle-tracked legacy product until Adobe confirms current availability/support.",
+      "recommended_action": "Retain as an Adobe business product; do not mark discontinued. Product description does not establish public self-serve sales or API entitlement.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "ACTIVE_CONTRACT_PRODUCT",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's first-party legal product description is effective 23 July 2026 and describes Audience Manager as an on-demand service with a license metric. This is stronger current evidence than the old lifecycle-review label.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/in/legal/product-descriptions/audience-manager.html"
+      ]
     },
     {
       "package_directory": "adobe_audition_core_ecosystem",
@@ -692,13 +706,20 @@
       "matched_official_name": "Captivate Classic",
       "parent_or_family": "Adobe Captivate",
       "relationship": "LEGACY_EDITION",
-      "recommended_action": "Keep as legacy edition reference; do not combine with current Captivate implementation.",
+      "recommended_action": "Keep as a legacy-edition reference separate from current Captivate; record version-specific support rather than declaring every Classic build unsupported.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "LEGACY_EDITION_WITH_VERSIONED_SUPPORT",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe identifies Captivate Classic as the older generation/legacy tool. The support matrix shows 11.5 extended support ended 12 June 2025, while 11.8.3 support is stated to continue until Adobe announces otherwise.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/captivate/help/frequently-asked-questions-adobe-captivate.html",
+        "https://helpx.adobe.com/support/programs/eol-matrix.html"
+      ]
     },
     {
       "package_directory": "adobe_captivate_core_ecosystem",
@@ -759,7 +780,7 @@
     },
     {
       "package_directory": "adobe_coldfusion_builder_core_ecosystem",
-      "classification": "OFFICIAL_VERSIONED_LISTING",
+      "classification": "OFFICIAL_CATALOG_LEGACY",
       "files": [
         "manager.py",
         "manager.php"
@@ -768,13 +789,19 @@
       "matched_official_name": "ColdFusion Builder (2018)",
       "parent_or_family": "ColdFusion",
       "relationship": "VERSIONED_PRODUCT",
-      "recommended_action": "Keep in legacy/versioned references; lifecycle and support require verification.",
+      "recommended_action": "Retain only as a historical IDE reference; point current development guidance to Adobe's ColdFusion extension for Visual Studio Code. Do not represent Builder as supported.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "END_OF_LIFE",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe states ColdFusion Builder reached end of life on 1 October 2024; sale stopped 1 May 2024 and official downloads ceased 13 July 2024.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/coldfusion/kb/coldfusion-builder-eol-faq.html"
+      ]
     },
     {
       "package_directory": "adobe_coldfusion_enterprise_core_ecosystem",
@@ -787,13 +814,19 @@
       "matched_official_name": "ColdFusion Enterprise (2023)",
       "parent_or_family": "ColdFusion",
       "relationship": "EDITION",
-      "recommended_action": "Keep under ColdFusion product family; verify current supported version.",
+      "recommended_action": "Retain as the Enterprise edition reference under ColdFusion 2023; inherit the version-level lifecycle dates and avoid separate product-family claims.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "SUPPORTED_VERSION_FAMILY_EDITION",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's support matrix lists ColdFusion 2023 with end of core support 16 May 2028 and extended support 16 May 2029. Enterprise is an edition under that version, not a separate product family.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/support/programs/eol-matrix.html"
+      ]
     },
     {
       "package_directory": "adobe_coldfusion_standard_core_ecosystem",
@@ -806,13 +839,19 @@
       "matched_official_name": "ColdFusion Standard (2023)",
       "parent_or_family": "ColdFusion",
       "relationship": "EDITION",
-      "recommended_action": "Keep under ColdFusion product family; verify current supported version.",
+      "recommended_action": "Retain as the Standard edition reference under ColdFusion 2023; inherit the version-level lifecycle dates and avoid separate product-family claims.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "SUPPORTED_VERSION_FAMILY_EDITION",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's support matrix lists ColdFusion 2023 with end of core support 16 May 2028 and extended support 16 May 2029. Standard is an edition under that version, not a separate product family.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/support/programs/eol-matrix.html"
+      ]
     },
     {
       "package_directory": "adobe_color_core_ecosystem",
@@ -863,13 +902,19 @@
       "matched_official_name": "Content Server",
       "parent_or_family": "Digital Publishing",
       "relationship": "LEGACY_OR_LIFECYCLE_REVIEW",
-      "recommended_action": "Keep as historical reference only until current support/availability is confirmed.",
+      "recommended_action": "Retain as an external-maintenance/historical Adobe-origin reference; clearly identify Wipro as the current support and maintenance owner, not Adobe.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "SUPPORT_TRANSFERRED_OUTSIDE_ADOBE",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's 27 August 2026 notice says ongoing platform support and feature development for Adobe Content Server moved to Wipro Engineering – Connected Services in July 2025. Wipro now manages updates and support.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/captivate/kb/eol-faq-adobe-digital-editions.html"
+      ]
     },
     {
       "package_directory": "adobe_customer_journey_analytics_core_ecosystem",
@@ -1006,7 +1051,7 @@
     },
     {
       "package_directory": "adobe_experience_manager_screens_core_ecosystem",
-      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT",
       "files": [
         "manager.py",
         "manager.php"
@@ -1015,13 +1060,20 @@
       "matched_official_name": "Experience Manager Screens",
       "parent_or_family": "Experience Manager",
       "relationship": "LEGACY_OR_LIFECYCLE_REVIEW",
-      "recommended_action": "Keep in lifecycle reference under AEM; verify current support before implementation.",
+      "recommended_action": "Retain as a current AEM product offering under Experience Manager; remove the obsolete lifecycle-review-only treatment.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "CURRENT_PRODUCT_OFFERING",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's current business product page states Experience Manager Screens as a Cloud Service is available; Experience League has current 2026 documentation.",
+      "lifecycle_sources": [
+        "https://business.adobe.com/products/experience-manager/screens.html",
+        "https://experienceleague.adobe.com/en/docs/experience-manager-screens/using/overview/introduction"
+      ]
     },
     {
       "package_directory": "adobe_experience_manager_sites_core_ecosystem",
@@ -1063,7 +1115,7 @@
     },
     {
       "package_directory": "adobe_framemaker_publishing_server_core_ecosystem",
-      "classification": "OFFICIAL_VERSIONED_LISTING",
+      "classification": "OFFICIAL_CATALOG_LEGACY",
       "files": [
         "manager.py",
         "manager.php"
@@ -1072,13 +1124,20 @@
       "matched_official_name": "FrameMaker Publishing Server (2019)",
       "parent_or_family": "FrameMaker",
       "relationship": "VERSIONED_PRODUCT",
-      "recommended_action": "Keep as versioned/legacy reference under FrameMaker; verify lifecycle.",
+      "recommended_action": "Keep 2019 only as a historical version reference; do not present it as supported. Track December 2022 release separately under the canonical FrameMaker Publishing Server family.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "VERSION_2019_SUPPORT_ENDED",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's support matrix lists FrameMaker Publishing Server 2019 end of core support 22 August 2024 and end of extended support 22 August 2026. Adobe's requirements page documents the newer December 2022 release.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/support/programs/eol-matrix.html",
+        "https://helpx.adobe.com/framemaker-publishing-server/system-requirements.html"
+      ]
     },
     {
       "package_directory": "adobe_fresco_core_ecosystem",
@@ -1129,13 +1188,19 @@
       "matched_official_name": "HTTP Dynamic Streaming",
       "parent_or_family": "Streaming",
       "relationship": "LEGACY_TECHNOLOGY",
-      "recommended_action": "Keep only as legacy technology reference; verify current support.",
+      "recommended_action": "Keep as a historical technology reference with lifecycle status UNCONFIRMED; do not delete it or claim a specific EOL date without a direct Adobe source.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "LIFECYCLE_UNCONFIRMED",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "This audit did not find a sufficiently authoritative current Adobe lifecycle notice or current supported-product listing that conclusively dates HTTP Dynamic Streaming's retirement.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/support/programs/adobe-support-policies-supported-product-versions.html"
+      ]
     },
     {
       "package_directory": "adobe_incopy_core_ecosystem",
@@ -1291,7 +1356,7 @@
     },
     {
       "package_directory": "adobe_marketo_measure_core_ecosystem",
-      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+      "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
       "files": [
         "manager.py",
         "manager.php"
@@ -1300,13 +1365,19 @@
       "matched_official_name": "Marketo Measure",
       "parent_or_family": "Marketo",
       "relationship": "PRODUCT_LIFECYCLE_REVIEW",
-      "recommended_action": "Keep as a separate product reference; verify current sales/support status.",
+      "recommended_action": "Retain as an Adobe business product; remove the obsolete lifecycle-review-only treatment. This does not establish a live API integration.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "CURRENT_PRODUCT_OFFERING",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's current Business product page describes Marketo Measure as an active B2B marketing attribution tool and includes current product content.",
+      "lifecycle_sources": [
+        "https://business.adobe.com/products/marketo/marketo-measure.html"
+      ]
     },
     {
       "package_directory": "adobe_media_encoder_core_ecosystem",
@@ -1329,7 +1400,7 @@
     },
     {
       "package_directory": "adobe_media_server_5_professional_core_ecosystem",
-      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+      "classification": "OFFICIAL_CATALOG_LEGACY",
       "files": [
         "manager.py",
         "manager.php"
@@ -1338,17 +1409,23 @@
       "matched_official_name": "Media Server 5 Professional",
       "parent_or_family": "Media Server",
       "relationship": "VERSIONED_LEGACY_PRODUCT",
-      "recommended_action": "Keep as historical/versioned reference only; verify support.",
+      "recommended_action": "Keep only as a historical Media Server 5 edition reference; mark support ended.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "END_OF_SUPPORT",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's support matrix lists Media Server Professional 5 end of core support as 21 June 2018 and no extended support.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/support/programs/eol-matrix.html"
+      ]
     },
     {
       "package_directory": "adobe_media_server_5_standard_core_ecosystem",
-      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+      "classification": "OFFICIAL_CATALOG_LEGACY",
       "files": [
         "manager.py",
         "manager.php"
@@ -1357,17 +1434,23 @@
       "matched_official_name": "Media Server 5 Standard",
       "parent_or_family": "Media Server",
       "relationship": "VERSIONED_LEGACY_PRODUCT",
-      "recommended_action": "Keep as historical/versioned reference only; verify support.",
+      "recommended_action": "Keep only as a historical Media Server 5 edition reference; mark support ended.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "END_OF_SUPPORT",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's support matrix lists Media Server Standard 5 end of core support as 21 June 2018 and no extended support.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/support/programs/eol-matrix.html"
+      ]
     },
     {
       "package_directory": "adobe_media_server_extended_core_ecosystem",
-      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+      "classification": "OFFICIAL_CATALOG_LEGACY",
       "files": [
         "manager.py",
         "manager.php"
@@ -1376,17 +1459,23 @@
       "matched_official_name": "Media Server Extended",
       "parent_or_family": "Media Server",
       "relationship": "LEGACY_PRODUCT",
-      "recommended_action": "Keep as historical reference only; verify support.",
+      "recommended_action": "Keep only as a historical Media Server 5 edition reference; mark support ended.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "END_OF_SUPPORT",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's support matrix lists Media Server Extended 5 end of core support as 21 June 2018 and no extended support.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/support/programs/eol-matrix.html"
+      ]
     },
     {
       "package_directory": "adobe_media_server_on_amazon_web_services_core_ecosystem",
-      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+      "classification": "OFFICIAL_CATALOG_LEGACY",
       "files": [
         "manager.py",
         "manager.php"
@@ -1395,13 +1484,19 @@
       "matched_official_name": "Media Server on Amazon Web Services",
       "parent_or_family": "Media Server",
       "relationship": "DEPLOYMENT_EDITION",
-      "recommended_action": "Keep as historical/deployment reference only; verify support.",
+      "recommended_action": "Keep only as a historical deployment reference under Media Server 5; mark support ended and do not model it as a current independent product.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "END_OF_SUPPORT_DEPLOYMENT_REFERENCE",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "The Adobe support matrix lists Media Server 5 editions as ending core support on 21 June 2018 with no extended support. The AWS-labelled folder is a deployment variant, not a separate current product identity.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/support/programs/eol-matrix.html"
+      ]
     },
     {
       "package_directory": "adobe_mix_modeler_core_ecosystem",
@@ -1557,7 +1652,7 @@
     },
     {
       "package_directory": "adobe_presenter_video_express_core_ecosystem",
-      "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+      "classification": "OFFICIAL_CATALOG_LEGACY",
       "files": [
         "manager.py",
         "manager.php"
@@ -1566,13 +1661,19 @@
       "matched_official_name": "Adobe Presenter Video Express",
       "parent_or_family": "Learning",
       "relationship": "LEGACY_PRODUCT",
-      "recommended_action": "Keep as historical reference only; verify lifecycle/support.",
+      "recommended_action": "Keep only as a discontinued historical product reference; do not represent as currently sold or supported.",
       "evidence": {
         "global_catalog": "https://www.adobe.com/products/catalog.html",
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
-      }
+      },
+      "lifecycle_status": "DISCONTINUED",
+      "lifecycle_checked_on": "2026-12-18",
+      "lifecycle_finding": "Adobe's Technical Communication Suite FAQ states Presenter Video Express was discontinued effective 1 November 2021 and was no longer included in the suite.",
+      "lifecycle_sources": [
+        "https://helpx.adobe.com/ua/tech-comm-suite/help/tech-comm-suite-faq.html"
+      ]
     },
     {
       "package_directory": "adobe_product_analytics_core_ecosystem",
@@ -1841,7 +1942,7 @@
       }
     }
   ],
-  "classification_methodology": "All 90 folders were matched individually against Adobe first-party global/business catalog evidence and the checked-in Adobe catalog snapshot. Classification distinguishes product, product line, subproduct, capability, bundle, versioned/legacy listing. This is product identity classification only; it does not validate APIs, entitlements, live connections or implementation quality. Generic manager.py/manager.php files remain identical scaffolds. The 32 canonical entries were individually classified on 2026-12-18 as official products/product families/services, legacy product review, or shared platform/capability domains. The 12 shared domains are internal architectural domains, not independently verified Adobe commercial products. Adobe XD is retained as a lifecycle-review reference because it is absent from the current visible product catalogue; current availability is not asserted. Count clarification: 19 entries are currently listed Adobe products/product families/services; one additional entry (Adobe XD) is a legacy/lifecycle-review reference, not counted as a currently listed offering. Correction after direct lifecycle verification: Adobe XD is not an unlisted legacy item. Adobe's XD Help and FAQ explicitly identify it as a product in maintenance mode; it is classified as PRODUCT_MAINTENANCE_MODE, with support continuing for existing customers and no ongoing feature development.",
+  "classification_methodology": "All 90 folders were matched individually against Adobe first-party global/business catalog evidence and the checked-in Adobe catalog snapshot. Classification distinguishes product, product line, subproduct, capability, bundle, versioned/legacy listing. This is product identity classification only; it does not validate APIs, entitlements, live connections or implementation quality. Generic manager.py/manager.php files remain identical scaffolds. The 32 canonical entries were individually classified on 2026-12-18 as official products/product families/services, legacy product review, or shared platform/capability domains. The 12 shared domains are internal architectural domains, not independently verified Adobe commercial products. Adobe XD is retained as a lifecycle-review reference because it is absent from the current visible product catalogue; current availability is not asserted. Count clarification: 19 entries are currently listed Adobe products/product families/services; one additional entry (Adobe XD) is a legacy/lifecycle-review reference, not counted as a currently listed offering. Correction after direct lifecycle verification: Adobe XD is not an unlisted legacy item. Adobe's XD Help and FAQ explicitly identify it as a product in maintenance mode; it is classified as PRODUCT_MAINTENANCE_MODE, with support continuing for existing customers and no ongoing feature development. Lifecycle review on 2026-12-18 covered all 16 versioned/legacy/review entries using Adobe first-party legal product descriptions, business product pages, support matrix and help documentation. Version-specific support is preserved; one HTTP Dynamic Streaming entry remains explicitly unconfirmed because no conclusive first-party lifecycle date was found.",
   "consolidated_aliases": [
     {
       "alias_directory": "adobe_acrobat_export_pdf_core_ecosystem",
@@ -2182,5 +2283,182 @@
       "adobe_photoshop_elements_2027_core_ecosystem"
     ],
     "note": "The Photoshop Elements 2027 product remains a distinct versioned product; only the combined Photoshop Elements & Premiere Elements bundle alias was moved to the alias registry."
+  },
+  "lifecycle_audit": {
+    "checked_on": "2026-12-18",
+    "entries_reviewed": 16,
+    "entries": [
+      {
+        "dir": "adobe_acrobat_pro_2024_core_ecosystem",
+        "status": "CURRENT_TERM_LICENSE",
+        "finding": "Adobe's current download page still offers Acrobat Pro 2024. Adobe describes it as a desktop-only, non-subscription three-year term license; updates during supported lifecycle are bug fixes and security updates, not new feature releases.",
+        "classification": "OFFICIAL_VERSIONED_LISTING",
+        "action": "Retain as a current time-limited versioned Acrobat reference under the canonical Acrobat/PDF family; do not treat it as a separate product family.",
+        "sources": [
+          "https://helpx.adobe.com/in/acrobat/kb/download-acrobat-pro-2024.html",
+          "https://helpx.adobe.com/acrobat/desktop/get-started/learn-the-basics/faq-acrobat-pro-2024.html"
+        ]
+      },
+      {
+        "dir": "adobe_audience_manager_core_ecosystem",
+        "status": "ACTIVE_CONTRACT_PRODUCT",
+        "finding": "Adobe's first-party legal product description is effective 23 July 2026 and describes Audience Manager as an on-demand service with a license metric. This is stronger current evidence than the old lifecycle-review label.",
+        "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
+        "action": "Retain as an Adobe business product; do not mark discontinued. Product description does not establish public self-serve sales or API entitlement.",
+        "sources": [
+          "https://helpx.adobe.com/in/legal/product-descriptions/audience-manager.html"
+        ]
+      },
+      {
+        "dir": "adobe_captivate_classic_core_ecosystem",
+        "status": "LEGACY_EDITION_WITH_VERSIONED_SUPPORT",
+        "finding": "Adobe identifies Captivate Classic as the older generation/legacy tool. The support matrix shows 11.5 extended support ended 12 June 2025, while 11.8.3 support is stated to continue until Adobe announces otherwise.",
+        "classification": "OFFICIAL_CATALOG_LEGACY",
+        "action": "Keep as a legacy-edition reference separate from current Captivate; record version-specific support rather than declaring every Classic build unsupported.",
+        "sources": [
+          "https://helpx.adobe.com/captivate/help/frequently-asked-questions-adobe-captivate.html",
+          "https://helpx.adobe.com/support/programs/eol-matrix.html"
+        ]
+      },
+      {
+        "dir": "adobe_coldfusion_builder_core_ecosystem",
+        "status": "END_OF_LIFE",
+        "finding": "Adobe states ColdFusion Builder reached end of life on 1 October 2024; sale stopped 1 May 2024 and official downloads ceased 13 July 2024.",
+        "classification": "OFFICIAL_CATALOG_LEGACY",
+        "action": "Retain only as a historical IDE reference; point current development guidance to Adobe's ColdFusion extension for Visual Studio Code. Do not represent Builder as supported.",
+        "sources": [
+          "https://helpx.adobe.com/coldfusion/kb/coldfusion-builder-eol-faq.html"
+        ]
+      },
+      {
+        "dir": "adobe_coldfusion_enterprise_core_ecosystem",
+        "status": "SUPPORTED_VERSION_FAMILY_EDITION",
+        "finding": "Adobe's support matrix lists ColdFusion 2023 with end of core support 16 May 2028 and extended support 16 May 2029. Enterprise is an edition under that version, not a separate product family.",
+        "classification": "OFFICIAL_VERSIONED_LISTING",
+        "action": "Retain as the Enterprise edition reference under ColdFusion 2023; inherit the version-level lifecycle dates and avoid separate product-family claims.",
+        "sources": [
+          "https://helpx.adobe.com/support/programs/eol-matrix.html"
+        ]
+      },
+      {
+        "dir": "adobe_coldfusion_standard_core_ecosystem",
+        "status": "SUPPORTED_VERSION_FAMILY_EDITION",
+        "finding": "Adobe's support matrix lists ColdFusion 2023 with end of core support 16 May 2028 and extended support 16 May 2029. Standard is an edition under that version, not a separate product family.",
+        "classification": "OFFICIAL_VERSIONED_LISTING",
+        "action": "Retain as the Standard edition reference under ColdFusion 2023; inherit the version-level lifecycle dates and avoid separate product-family claims.",
+        "sources": [
+          "https://helpx.adobe.com/support/programs/eol-matrix.html"
+        ]
+      },
+      {
+        "dir": "adobe_content_server_core_ecosystem",
+        "status": "SUPPORT_TRANSFERRED_OUTSIDE_ADOBE",
+        "finding": "Adobe's 27 August 2026 notice says ongoing platform support and feature development for Adobe Content Server moved to Wipro Engineering – Connected Services in July 2025. Wipro now manages updates and support.",
+        "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+        "action": "Retain as an external-maintenance/historical Adobe-origin reference; clearly identify Wipro as the current support and maintenance owner, not Adobe.",
+        "sources": [
+          "https://helpx.adobe.com/captivate/kb/eol-faq-adobe-digital-editions.html"
+        ]
+      },
+      {
+        "dir": "adobe_experience_manager_screens_core_ecosystem",
+        "status": "CURRENT_PRODUCT_OFFERING",
+        "finding": "Adobe's current business product page states Experience Manager Screens as a Cloud Service is available; Experience League has current 2026 documentation.",
+        "classification": "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT",
+        "action": "Retain as a current AEM product offering under Experience Manager; remove the obsolete lifecycle-review-only treatment.",
+        "sources": [
+          "https://business.adobe.com/products/experience-manager/screens.html",
+          "https://experienceleague.adobe.com/en/docs/experience-manager-screens/using/overview/introduction"
+        ]
+      },
+      {
+        "dir": "adobe_framemaker_publishing_server_core_ecosystem",
+        "status": "VERSION_2019_SUPPORT_ENDED",
+        "finding": "Adobe's support matrix lists FrameMaker Publishing Server 2019 end of core support 22 August 2024 and end of extended support 22 August 2026. Adobe's requirements page documents the newer December 2022 release.",
+        "classification": "OFFICIAL_CATALOG_LEGACY",
+        "action": "Keep 2019 only as a historical version reference; do not present it as supported. Track December 2022 release separately under the canonical FrameMaker Publishing Server family.",
+        "sources": [
+          "https://helpx.adobe.com/support/programs/eol-matrix.html",
+          "https://helpx.adobe.com/framemaker-publishing-server/system-requirements.html"
+        ]
+      },
+      {
+        "dir": "adobe_http_dynamic_streaming_core_ecosystem",
+        "status": "LIFECYCLE_UNCONFIRMED",
+        "finding": "This audit did not find a sufficiently authoritative current Adobe lifecycle notice or current supported-product listing that conclusively dates HTTP Dynamic Streaming's retirement.",
+        "classification": "OFFICIAL_CATALOG_LIFECYCLE_REVIEW",
+        "action": "Keep as a historical technology reference with lifecycle status UNCONFIRMED; do not delete it or claim a specific EOL date without a direct Adobe source.",
+        "sources": [
+          "https://helpx.adobe.com/support/programs/adobe-support-policies-supported-product-versions.html"
+        ]
+      },
+      {
+        "dir": "adobe_marketo_measure_core_ecosystem",
+        "status": "CURRENT_PRODUCT_OFFERING",
+        "finding": "Adobe's current Business product page describes Marketo Measure as an active B2B marketing attribution tool and includes current product content.",
+        "classification": "OFFICIAL_BUSINESS_CATALOG_PRODUCT",
+        "action": "Retain as an Adobe business product; remove the obsolete lifecycle-review-only treatment. This does not establish a live API integration.",
+        "sources": [
+          "https://business.adobe.com/products/marketo/marketo-measure.html"
+        ]
+      },
+      {
+        "dir": "adobe_media_server_5_professional_core_ecosystem",
+        "status": "END_OF_SUPPORT",
+        "finding": "Adobe's support matrix lists Media Server Professional 5 end of core support as 21 June 2018 and no extended support.",
+        "classification": "OFFICIAL_CATALOG_LEGACY",
+        "action": "Keep only as a historical Media Server 5 edition reference; mark support ended.",
+        "sources": [
+          "https://helpx.adobe.com/support/programs/eol-matrix.html"
+        ]
+      },
+      {
+        "dir": "adobe_media_server_5_standard_core_ecosystem",
+        "status": "END_OF_SUPPORT",
+        "finding": "Adobe's support matrix lists Media Server Standard 5 end of core support as 21 June 2018 and no extended support.",
+        "classification": "OFFICIAL_CATALOG_LEGACY",
+        "action": "Keep only as a historical Media Server 5 edition reference; mark support ended.",
+        "sources": [
+          "https://helpx.adobe.com/support/programs/eol-matrix.html"
+        ]
+      },
+      {
+        "dir": "adobe_media_server_extended_core_ecosystem",
+        "status": "END_OF_SUPPORT",
+        "finding": "Adobe's support matrix lists Media Server Extended 5 end of core support as 21 June 2018 and no extended support.",
+        "classification": "OFFICIAL_CATALOG_LEGACY",
+        "action": "Keep only as a historical Media Server 5 edition reference; mark support ended.",
+        "sources": [
+          "https://helpx.adobe.com/support/programs/eol-matrix.html"
+        ]
+      },
+      {
+        "dir": "adobe_media_server_on_amazon_web_services_core_ecosystem",
+        "status": "END_OF_SUPPORT_DEPLOYMENT_REFERENCE",
+        "finding": "The Adobe support matrix lists Media Server 5 editions as ending core support on 21 June 2018 with no extended support. The AWS-labelled folder is a deployment variant, not a separate current product identity.",
+        "classification": "OFFICIAL_CATALOG_LEGACY",
+        "action": "Keep only as a historical deployment reference under Media Server 5; mark support ended and do not model it as a current independent product.",
+        "sources": [
+          "https://helpx.adobe.com/support/programs/eol-matrix.html"
+        ]
+      },
+      {
+        "dir": "adobe_presenter_video_express_core_ecosystem",
+        "status": "DISCONTINUED",
+        "finding": "Adobe's Technical Communication Suite FAQ states Presenter Video Express was discontinued effective 1 November 2021 and was no longer included in the suite.",
+        "classification": "OFFICIAL_CATALOG_LEGACY",
+        "action": "Keep only as a discontinued historical product reference; do not represent as currently sold or supported.",
+        "sources": [
+          "https://helpx.adobe.com/ua/tech-comm-suite/help/tech-comm-suite-faq.html"
+        ]
+      }
+    ],
+    "summary": {
+      "current_or_supported_version_entries": 6,
+      "legacy_or_ended_entries": 8,
+      "external_maintenance_entries": 1,
+      "unconfirmed_entries": 1
+    },
+    "policy": "Lifecycle status is version-specific where applicable. Keep historical references unless a separate deletion decision is justified. Product listing, legal product descriptions and support status do not prove API entitlement or live connectivity."
   }
 }
