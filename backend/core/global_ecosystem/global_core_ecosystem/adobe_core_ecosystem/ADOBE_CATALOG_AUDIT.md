@@ -1,7 +1,7 @@
 # Adobe Catalog and Core Package Audit
 
 **Audit date:** 2026-12-18  
-**Branch:** `main` baseline; see current reconciliation JSON for exact record-level evidence.
+**Branch:** `main` at merge commit `cd5947332b72478c3d03b3e0ef78bc4ca8d4a242` (PR #963 merged 2026-12-18); see current reconciliation JSON for exact record-level evidence.
 
 ## Official Adobe catalog snapshots
 Two separate first-party snapshots are maintained:
@@ -48,7 +48,8 @@ HTTP Dynamic Streaming remains `LIFECYCLE_UNCONFIRMED`. Adobe technical document
 - Additional internal tests are in singular `test/`, including official-source registry and 71-manager regression coverage.
 - Central Python/PHP launchers are in `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/`.
 - Root/backend CI runners are mirrored under the global CI paths.
-- Latest verified Adobe Ecosystem Master CI: run **50332783349** (run number **127**) on commit `2ac0f697971d94d1325d27475165d523c2842f8d`; Python regression, PHP syntax/contracts and root-to-backend parity all passed.
+- Baseline main CI: run **50332783349** (run number **127**) on commit `2ac0f697971d94d1325d27475165d523c2842f8d` passed all three jobs.
+- PR #963 validation: Adobe Ecosystem Master CI run **50334356472** (run number **128**) on head `b6ee7fcabf7f61b36eebd7556047d0c4db3eb4e4` passed Python regression, PHP syntax/contracts and root-to-backend parity before merge. That exact PR head was merged to `main` as `cd5947332b72478c3d03b3e0ef78bc4ca8d4a242`.
 - Six mirrored Adobe Core workflow files have identical blob SHA `09fa2e00b16fce20fe317abdb3a0adb4d7728441`.
 
 ## Remaining closure work
