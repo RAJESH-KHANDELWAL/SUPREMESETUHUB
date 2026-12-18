@@ -1,30 +1,31 @@
 # Adobe Core CI
 
-The root and backend CI entry points are maintained as a mirrored pair. The root entry points delegate to the backend runners, so the test implementation has one canonical location.
+Root and backend CI entry points are mirrored compatibility launchers. The backend runners are canonical; GitHub Actions invokes each backend runner once.
 
-## CI locations
+## CI directories
 
 - Root: `continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/`
 - Backend: `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/`
 
-Both locations contain the Python and PHP entry points:
+Each directory contains `README.md`, `ci_adobe_core_ecosystem.py`, and `ci_adobe_core_ecosystem.php`. The README copies are maintained byte-for-byte identical.
 
-- `ci_adobe_core_ecosystem.py`
-- `ci_adobe_core_ecosystem.php`
+## Python coverage
 
-The root runners delegate to their backend counterparts. The backend runners execute the canonical Adobe Core test suites.
+The backend Python runner executes:
+- Central Adobe Core Python suite: `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_core_ecosystem/test_adobe_core_ecosystem.py`
+- Core regression suite: `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/test_adobe_core_ecosystem.py`
+- Product alias registry suite: `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/test_adobe_product_alias_registry.py`
+- Official catalog suite: `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/test_official_adobe_catalogs.py`
+- All Python tests in `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/tests/`
 
-## Tests executed
+## PHP coverage
 
-Python CI runs:
+The backend PHP runner executes:
+- Central Adobe Core PHP suite: `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_core_ecosystem/test_adobe_core_ecosystem.php`
+- Core PHP regression suite: `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/test_adobe_core_ecosystem.php`
+- Unmapped product manager PHP suite: `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/tests/test_unmapped_product_managers.php`
 
-- `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_core_ecosystem/test_adobe_core_ecosystem.py`
-- `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/tests/test_unmapped_product_managers.py`
-
-PHP CI runs:
-
-- `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_core_ecosystem/test_adobe_core_ecosystem.php`
-- `backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/tests/test_unmapped_product_managers.php`
+Both runners fail immediately if a required test target is missing or a test suite fails.
 
 ## Run locally
 
@@ -33,20 +34,18 @@ From the repository root:
 ```bash
 python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_core_ecosystem.py
 python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_core_ecosystem.py
-
 php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_core_ecosystem.php
 php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_core_ecosystem.php
 ```
 
 ## GitHub Actions
 
-The mirrored workflow files are:
-
+Root and backend workflow mirrors are located at:
 - `.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_core_ecosystem/workflow_adobe_core_ecosystem.yml`
 - `backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_core_ecosystem/workflow_adobe_core_ecosystem.yml`
 
-Both workflow files run the backend Python and PHP CI entry points. The workflows are configured for relevant pushes, pull requests targeting `main`, and manual dispatch.
+Both workflow files invoke the canonical backend Python and PHP runners for relevant pushes, pull requests targeting `main`, and manual dispatch.
 
-## Scope and limitations
+## Scope
 
-These are offline regression and contract checks. They do not authenticate to Adobe, call Adobe production APIs, verify product entitlements, or prove live Adobe connectivity. A passing CI run confirms only the checks that were executed.
+These are offline regression and contract checks. They do not authenticate to Adobe, call Adobe production APIs, verify product entitlements, or prove live Adobe connectivity. Passing CI proves only the checks actually executed.
