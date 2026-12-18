@@ -20,137 +20,472 @@
       "OFFICIAL_CATALOG_LEGACY": 1,
       "OFFICIAL_BUSINESS_CATALOG_SUBPRODUCT": 4,
       "OFFICIAL_CATALOG_BUNDLE": 2
-    }
+    },
+    "canonical_catalog_entries_classified": 32,
+    "canonical_catalog_classification_counts": {
+      "PRODUCT_FAMILY": 7,
+      "PRODUCT": 9,
+      "PRODUCT_SERVICE": 3,
+      "LEGACY_PRODUCT_REVIEW": 1,
+      "CROSS_PRODUCT_CAPABILITY": 7,
+      "ADMIN_PLATFORM_CAPABILITY": 1,
+      "IDENTITY_PLATFORM_CAPABILITY": 1,
+      "ENTITLEMENT_GOVERNANCE_CAPABILITY": 1,
+      "DEVELOPER_PLATFORM": 1,
+      "REGIONAL_PLATFORM_CAPABILITY": 1
+    },
+    "canonical_commercial_product_or_family_entries": 20,
+    "canonical_shared_capability_or_platform_domains": 12
   },
   "policy": "Do not treat generic managers as product implementations. Keep official products; consolidate editions, capabilities, bundles and aliases under canonical product families; retain legacy entries only as lifecycle references. Do not delete any folder solely from name matching.",
   "canonical_catalog_packages": [
     {
       "product_key": "creative_cloud",
-      "package_directory": "adobe_creative_cloud_core_ecosystem"
+      "package_directory": "adobe_creative_cloud_core_ecosystem",
+      "classification": "PRODUCT_FAMILY",
+      "official_name": "Adobe Creative Cloud",
+      "official_status": "OFFICIAL_PRODUCT_FAMILY",
+      "evidence": {
+        "source_url": "https://www.adobe.com/creativecloud.html",
+        "checked_on": "2026-12-18",
+        "basis": "Adobe Creative Cloud is an official suite/family, not one standalone app.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "photoshop",
-      "package_directory": "adobe_photoshop_core_ecosystem"
+      "package_directory": "adobe_photoshop_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Adobe Photoshop",
+      "official_status": "OFFICIAL_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Individually listed Adobe application.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "illustrator",
-      "package_directory": "adobe_illustrator_core_ecosystem"
+      "package_directory": "adobe_illustrator_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Adobe Illustrator",
+      "official_status": "OFFICIAL_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Individually listed Adobe application.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "premiere_pro",
-      "package_directory": "adobe_premiere_pro_core_ecosystem"
+      "package_directory": "adobe_premiere_pro_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Adobe Premiere",
+      "official_status": "OFFICIAL_PRODUCT_NAME_PREMIERE",
+      "evidence": {
+        "source_url": "https://www.adobe.com/products/premiere.html",
+        "checked_on": "2026-12-18",
+        "basis": "Current official product naming is Premiere; Pro is a legacy/internal label in this key.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "after_effects",
-      "package_directory": "adobe_after_effects_core_ecosystem"
+      "package_directory": "adobe_after_effects_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Adobe After Effects",
+      "official_status": "OFFICIAL_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/products/aftereffects.html",
+        "checked_on": "2026-12-18",
+        "basis": "Individually listed Adobe application.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "acrobat_pdf",
-      "package_directory": "adobe_pdf_services_core_ecosystem"
+      "package_directory": "adobe_pdf_services_core_ecosystem",
+      "classification": "PRODUCT_FAMILY",
+      "official_name": "Adobe Acrobat and PDF services",
+      "official_status": "OFFICIAL_PRODUCT_FAMILY",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Acrobat family containing multiple editions, apps and document services.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "indesign",
-      "package_directory": "adobe_indesign_core_ecosystem"
+      "package_directory": "adobe_indesign_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Adobe InDesign",
+      "official_status": "OFFICIAL_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Individually listed Adobe application.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "lightroom",
-      "package_directory": "adobe_lightroom_core_ecosystem"
+      "package_directory": "adobe_lightroom_core_ecosystem",
+      "classification": "PRODUCT_FAMILY",
+      "official_name": "Adobe Lightroom",
+      "official_status": "OFFICIAL_PRODUCT_FAMILY",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Product family includes Lightroom and Lightroom Classic.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "adobe_express",
-      "package_directory": "adobe_express_core_ecosystem"
+      "package_directory": "adobe_express_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Adobe Express",
+      "official_status": "OFFICIAL_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Individually listed Adobe application/service.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "adobe_fonts",
-      "package_directory": "adobe_fonts_core_ecosystem"
+      "package_directory": "adobe_fonts_core_ecosystem",
+      "classification": "PRODUCT_SERVICE",
+      "official_name": "Adobe Fonts",
+      "official_status": "OFFICIAL_PRODUCT_SERVICE",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Official font service/product, not a general platform capability.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "adobe_stock",
-      "package_directory": "adobe_stock_core_ecosystem"
+      "package_directory": "adobe_stock_core_ecosystem",
+      "classification": "PRODUCT_SERVICE",
+      "official_name": "Adobe Stock",
+      "official_status": "OFFICIAL_PRODUCT_SERVICE",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Official stock-content service/product.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "substance_3d",
-      "package_directory": "adobe_substance_3d_core_ecosystem"
+      "package_directory": "adobe_substance_3d_core_ecosystem",
+      "classification": "PRODUCT_FAMILY",
+      "official_name": "Adobe Substance 3D",
+      "official_status": "OFFICIAL_PRODUCT_FAMILY",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Product family containing multiple distinct 3D applications.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "adobe_xd",
-      "package_directory": "adobe_xd_core_ecosystem"
+      "package_directory": "adobe_xd_core_ecosystem",
+      "classification": "LEGACY_PRODUCT_REVIEW",
+      "official_name": "Adobe XD",
+      "official_status": "NOT_LISTED_IN_CURRENT_CATALOG_LIFECYCLE_REVIEW",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Not present in current visible product catalogue; retain only as lifecycle/historical reference pending direct Adobe lifecycle confirmation.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a lifecycle-tracked historical product reference; do not claim current availability."
     },
     {
       "product_key": "frame_io",
-      "package_directory": "adobe_video_frameio_core_ecosystem"
+      "package_directory": "adobe_video_frameio_core_ecosystem",
+      "classification": "PRODUCT_SERVICE",
+      "official_name": "Frame.io",
+      "official_status": "OFFICIAL_PRODUCT_SERVICE",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Individually listed Adobe media collaboration service.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "collaboration",
-      "package_directory": "adobe_collaboration_core_ecosystem"
+      "package_directory": "adobe_collaboration_core_ecosystem",
+      "classification": "CROSS_PRODUCT_CAPABILITY",
+      "official_name": "Adobe collaboration capabilities",
+      "official_status": "NOT_A_STANDALONE_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/creativecloud.html",
+        "checked_on": "2026-12-18",
+        "basis": "Shared collaboration/review capability across products; do not claim a standalone Adobe SKU.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "firefly",
-      "package_directory": "adobe_firefly_services_core_ecosystem"
+      "package_directory": "adobe_firefly_services_core_ecosystem",
+      "classification": "PRODUCT_FAMILY",
+      "official_name": "Adobe Firefly",
+      "official_status": "OFFICIAL_PRODUCT_FAMILY",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Official generative AI product family and services.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "experience_cloud",
-      "package_directory": "adobe_experience_platform_core_ecosystem"
+      "package_directory": "adobe_experience_platform_core_ecosystem",
+      "classification": "PRODUCT_FAMILY",
+      "official_name": "Adobe Experience Cloud",
+      "official_status": "OFFICIAL_PRODUCT_FAMILY",
+      "evidence": {
+        "source_url": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Enterprise product portfolio/family; children remain separate products.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "commerce",
-      "package_directory": "adobe_commerce_core_ecosystem"
+      "package_directory": "adobe_commerce_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Adobe Commerce",
+      "official_status": "OFFICIAL_BUSINESS_PRODUCT",
+      "evidence": {
+        "source_url": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Individually named Adobe business product.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "analytics",
-      "package_directory": "adobe_analytics_core_ecosystem"
+      "package_directory": "adobe_analytics_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Adobe Analytics",
+      "official_status": "OFFICIAL_BUSINESS_PRODUCT",
+      "evidence": {
+        "source_url": "https://business.adobe.com/products",
+        "checked_on": "2026-12-18",
+        "basis": "Individually named Adobe business product.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "marketo",
-      "package_directory": "adobe_marketo_core_ecosystem"
+      "package_directory": "adobe_marketo_core_ecosystem",
+      "classification": "PRODUCT",
+      "official_name": "Marketo Engage",
+      "official_status": "OFFICIAL_BUSINESS_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Individually named Adobe marketing product.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "aem",
-      "package_directory": "adobe_aem_core_ecosystem"
+      "package_directory": "adobe_aem_core_ecosystem",
+      "classification": "PRODUCT_FAMILY",
+      "official_name": "Adobe Experience Manager",
+      "official_status": "OFFICIAL_PRODUCT_FAMILY",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Product family with distinct products such as Sites, Assets, Forms and Guides.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a canonical Adobe product or product-family registration."
     },
     {
       "product_key": "admin_console",
-      "package_directory": "adobe_admin_console_core_ecosystem"
+      "package_directory": "adobe_admin_console_core_ecosystem",
+      "classification": "ADMIN_PLATFORM_CAPABILITY",
+      "official_name": "Adobe Admin Console",
+      "official_status": "OFFICIAL_ADMIN_PLATFORM",
+      "evidence": {
+        "source_url": "https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-developers.html",
+        "checked_on": "2026-12-18",
+        "basis": "Organization administration surface; not a separately sold product family.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "identity_and_access",
-      "package_directory": "adobe_oauth_identity_core_ecosystem"
+      "package_directory": "adobe_oauth_identity_core_ecosystem",
+      "classification": "IDENTITY_PLATFORM_CAPABILITY",
+      "official_name": "Adobe Identity Management Services (IMS)",
+      "official_status": "OFFICIAL_PLATFORM_CAPABILITY",
+      "evidence": {
+        "source_url": "https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-admin-console/adobe-set-up-identity-and-sso",
+        "checked_on": "2026-12-18",
+        "basis": "Identity types, federation and SSO are shared platform capabilities.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "licensing_and_entitlements",
-      "package_directory": "adobe_licensing_and_entitlements_core_ecosystem"
+      "package_directory": "adobe_licensing_and_entitlements_core_ecosystem",
+      "classification": "ENTITLEMENT_GOVERNANCE_CAPABILITY",
+      "official_name": "Adobe licensing and product entitlements",
+      "official_status": "OFFICIAL_PLATFORM_CAPABILITY",
+      "evidence": {
+        "source_url": "https://helpx.adobe.com/business/enterprise/licensing/licensing-overview/adobe-licensing-overview.html",
+        "checked_on": "2026-12-18",
+        "basis": "Licensing and entitlement governance is shared across products and managed through Admin Console.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "developer_platform",
-      "package_directory": "adobe_developer_platform_core_ecosystem"
+      "package_directory": "adobe_developer_platform_core_ecosystem",
+      "classification": "DEVELOPER_PLATFORM",
+      "official_name": "Adobe Developer Console / Developer Platform",
+      "official_status": "OFFICIAL_DEVELOPER_PLATFORM",
+      "evidence": {
+        "source_url": "https://developer.adobe.com/developer-console/",
+        "checked_on": "2026-12-18",
+        "basis": "Shared developer destination for APIs, SDKs, Events, Runtime, projects and plugins.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "automation_and_workflows",
-      "package_directory": "adobe_automation_and_workflows_core_ecosystem"
+      "package_directory": "adobe_automation_and_workflows_core_ecosystem",
+      "classification": "CROSS_PRODUCT_CAPABILITY",
+      "official_name": "Adobe automation and workflows",
+      "official_status": "NOT_A_STANDALONE_PRODUCT",
+      "evidence": {
+        "source_url": "https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/campaign-faq-comprehensive",
+        "checked_on": "2026-12-18",
+        "basis": "Workflow automation is a capability within products such as Campaign/AEM, not a separate product identity.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "assets_and_dam",
-      "package_directory": "adobe_creative_cloud_assets_core_ecosystem"
+      "package_directory": "adobe_creative_cloud_assets_core_ecosystem",
+      "classification": "CROSS_PRODUCT_CAPABILITY",
+      "official_name": "Adobe Assets and Digital Asset Management",
+      "official_status": "PRODUCT_CAPABILITY_WITHIN_AEM_AND_CREATIVE_CLOUD",
+      "evidence": {
+        "source_url": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/overview",
+        "checked_on": "2026-12-18",
+        "basis": "DAM is delivered through product offerings such as AEM Assets; this broad domain is not a separate standalone product.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "publishing_and_delivery",
-      "package_directory": "adobe_publishing_and_delivery_core_ecosystem"
+      "package_directory": "adobe_publishing_and_delivery_core_ecosystem",
+      "classification": "CROSS_PRODUCT_CAPABILITY",
+      "official_name": "Adobe publishing and delivery",
+      "official_status": "NOT_A_STANDALONE_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/in/products/catalog.html?sort=name",
+        "checked_on": "2026-12-18",
+        "basis": "Cross-product workflow spanning authoring, export, publishing and delivery products.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "accessibility",
-      "package_directory": "adobe_accessibility_core_ecosystem"
+      "package_directory": "adobe_accessibility_core_ecosystem",
+      "classification": "CROSS_PRODUCT_CAPABILITY",
+      "official_name": "Adobe accessibility capabilities",
+      "official_status": "NOT_A_STANDALONE_PRODUCT",
+      "evidence": {
+        "source_url": "https://helpx.adobe.com/acrobat/desktop/make-pdfs-accessible/create-and-check-accessible-pdfs/create-verify-pdf-accessibility.html",
+        "checked_on": "2026-12-18",
+        "basis": "Accessibility is documented as capabilities in Acrobat and authoring products, not a standalone product.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "localization",
-      "package_directory": "adobe_localization_core_ecosystem"
+      "package_directory": "adobe_localization_core_ecosystem",
+      "classification": "CROSS_PRODUCT_CAPABILITY",
+      "official_name": "Adobe localization and translation capabilities",
+      "official_status": "NOT_A_STANDALONE_PRODUCT",
+      "evidence": {
+        "source_url": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/administering/reusing-content/translation/overview",
+        "checked_on": "2026-12-18",
+        "basis": "Translation/localization workflows are documented within AEM, not as a separate Adobe product family.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "security_and_compliance",
-      "package_directory": "adobe_security_and_compliance_core_ecosystem"
+      "package_directory": "adobe_security_and_compliance_core_ecosystem",
+      "classification": "CROSS_PRODUCT_CAPABILITY",
+      "official_name": "Adobe security, privacy and compliance",
+      "official_status": "NOT_A_STANDALONE_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/trust/document-cloud-hosting-locations.html",
+        "checked_on": "2026-12-18",
+        "basis": "Trust, security and compliance are shared governance/platform concerns, not a standalone product family.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     },
     {
       "product_key": "regional",
-      "package_directory": "adobe_regional_core_ecosystem"
+      "package_directory": "adobe_regional_core_ecosystem",
+      "classification": "REGIONAL_PLATFORM_CAPABILITY",
+      "official_name": "Adobe regional hosting and data-residency metadata",
+      "official_status": "NOT_A_STANDALONE_PRODUCT",
+      "evidence": {
+        "source_url": "https://www.adobe.com/trust/document-cloud-hosting-locations.html",
+        "checked_on": "2026-12-18",
+        "basis": "Regional hosting and data-residency information is documented as service/hosting attributes, not a separate product.",
+        "authority": "ADOBE_FIRST_PARTY"
+      },
+      "recommended_action": "Keep as a shared Core capability/domain; do not represent as a standalone commercial product."
     }
   ],
   "unmapped_scaffolds": [
@@ -1865,5 +2200,5 @@
       }
     }
   ],
-  "classification_methodology": "All 90 folders were matched individually against Adobe first-party global/business catalog evidence and the checked-in Adobe catalog snapshot. Classification distinguishes product, product line, subproduct, capability, bundle, versioned/legacy listing. This is product identity classification only; it does not validate APIs, entitlements, live connections or implementation quality. Generic manager.py/manager.php files remain identical scaffolds."
+  "classification_methodology": "All 90 folders were matched individually against Adobe first-party global/business catalog evidence and the checked-in Adobe catalog snapshot. Classification distinguishes product, product line, subproduct, capability, bundle, versioned/legacy listing. This is product identity classification only; it does not validate APIs, entitlements, live connections or implementation quality. Generic manager.py/manager.php files remain identical scaffolds. The 32 canonical entries were individually classified on 2026-12-18 as official products/product families/services, legacy product review, or shared platform/capability domains. The 12 shared domains are internal architectural domains, not independently verified Adobe commercial products. Adobe XD is retained as a lifecycle-review reference because it is absent from the current visible product catalogue; current availability is not asserted."
 }
