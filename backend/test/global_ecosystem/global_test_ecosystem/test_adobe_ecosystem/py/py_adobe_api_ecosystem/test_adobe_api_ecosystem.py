@@ -41,7 +41,7 @@ def test_adobe_api_catalog_is_unique_and_source_backed():
 
 
 def test_only_canonical_api_families_and_shared_package_are_directories():
-    actual = {path.name for path in API_ROOT.iterdir() if path.is_dir()}
+    actual = {path.name for path in API_ROOT.iterdir() if path.is_dir() and path.name != "__pycache__"}
     assert actual == EXPECTED_FAMILIES | {"shared"}
 
 
