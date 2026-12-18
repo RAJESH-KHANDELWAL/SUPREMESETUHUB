@@ -5,19 +5,19 @@ on:
     branches: [main]
     paths:
       - "backend/core/global_ecosystem/**"
-      - "backend/test/test_google_core_ecosystem.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_core_ecosystem/test_google_core_ecosystem.py"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/**"
       - "ci_google_ecosystem/ci_google_core_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
       - "backend/core/global_ecosystem/**"
-      - "backend/test/test_google_core_ecosystem.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_core_ecosystem/test_google_core_ecosystem.py"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/**"
       - "ci_google_ecosystem/ci_google_core_ecosystem/**"
   workflow_dispatch:
 
@@ -46,18 +46,18 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
       - name: Run backend Google CORE CI
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
       - name: Run Google CORE PHP regression contract
-        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_core_ecosystem.php
+        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_core_ecosystem/test_google_core_ecosystem.php
       - name: Verify mirrored CI runners
         run: |
-          cmp continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py
-          cmp continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/continuous_integration/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py
+          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
       - name: Verify all six workflow copies
         run: |
           cmp .github/workflow/workflow_google_core_ecosystem.yml .github/workflows/workflow_google_core_ecosystem.yml

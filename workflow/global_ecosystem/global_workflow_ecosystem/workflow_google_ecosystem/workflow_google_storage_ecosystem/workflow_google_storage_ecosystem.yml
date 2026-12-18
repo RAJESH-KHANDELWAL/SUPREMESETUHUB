@@ -5,12 +5,12 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_storage_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_storage_ecosystem/test_google_storage_ecosystem.py"
       - "backend/test/test_s3_storage_adapter.py"
       - "backend/test/test_storage_engine.py"
       - "backend/test/test_storage_http_api.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - ".github/workflows/workflow_google_storage_ecosystem.yml"
       - ".github/workflow/workflow_google_storage_ecosystem.yml"
       - "workflow/workflow_google_storage_ecosystem.yml"
@@ -27,12 +27,12 @@ on:
     branches: [main]
     paths:
       - "backend/storage/global_ecosystem/global_storage_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_storage_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_storage_ecosystem/test_google_storage_ecosystem.py"
       - "backend/test/test_s3_storage_adapter.py"
       - "backend/test/test_storage_engine.py"
       - "backend/test/test_storage_http_api.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/**"
       - ".github/workflows/workflow_google_storage_ecosystem.yml"
       - ".github/workflow/workflow_google_storage_ecosystem.yml"
       - "workflow/workflow_google_storage_ecosystem.yml"
@@ -80,13 +80,13 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
       - name: Verify root compatibility wrappers and backend README mirror
         shell: bash
         run: |
           set -euo pipefail
-          root="continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem"
-          backend="backend/continuous_integration/ci_google_ecosystem/ci_google_storage_ecosystem"
+          root="continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem"
+          backend="backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem"
           cmp "${root}/README.md" "${backend}/README.md"
           grep -q 'backend.*ci_google_storage_ecosystem' "${root}/ci_google_storage_ecosystem.py"
           grep -q 'backend.*ci_google_storage_ecosystem' "${root}/ci_google_storage_ecosystem.php"
