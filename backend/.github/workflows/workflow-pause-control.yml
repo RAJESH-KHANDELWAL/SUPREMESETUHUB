@@ -53,7 +53,7 @@ jobs:
                 const { data: run } = await github.rest.actions.getWorkflowRun({
                   owner, repo, run_id: runId
                 });
-                if (run.path === controllerPath && run.head_branch === "main") {
+                if ((run.path || "").split("@")[0] === controllerPath && run.head_branch === "main") {
                   latest = artifact;
                   break;
                 }
