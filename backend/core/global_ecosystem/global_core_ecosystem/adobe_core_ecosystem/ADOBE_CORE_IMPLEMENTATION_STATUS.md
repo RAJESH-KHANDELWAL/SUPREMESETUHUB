@@ -21,7 +21,7 @@
 - Formerly unmapped product-named directories: 90; all 90 have now been individually classified in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
 - Classification: 54 official catalog product/product-line entries; 14 subproducts or editions; 4 shared capabilities; 2 bundles; 16 versioned/legacy/lifecycle-review entries.
 - The 90 folders still contain only identical generic `manager.py` and `manager.php` scaffolds. Classification does not convert these into product implementations.
-- Consolidation candidates are identified for subproducts, editions, capabilities, bundles and aliases. No folder was deleted because several represent genuine Adobe products and folder-name matching alone is not a safe deletion basis.
+- 19 folders are explicitly marked for consolidation into canonical parents; the Technical Communication Suite remains a suite reference. Versioned/legacy entries remain separate until lifecycle evidence is verified. No folder was deleted because several represent genuine Adobe products and folder-name matching alone is not a safe deletion basis.
 - A fresh main-branch tree audit found seven redundant `.gitkeep` placeholders in mapped package directories; all seven have now been removed. No package directory or implementation file was deleted.
 - See `ADOBE_CORE_PACKAGE_RECONCILIATION.json` for the exact folder names and classification.
 - The 32 catalog entries include both named Adobe products and shared capability domains. They are not all verified commercial products.
@@ -42,7 +42,7 @@
 - The master workflow runner commands use those actual paths. Its path filters have now also been corrected to watch the actual nested CI directories.
 
 ## Remaining work before final approval
-1. Consolidate 14 subproducts/editions, 4 capabilities and 2 bundles into their canonical parent packages; remove duplicate generic managers only after references/tests are migrated.
+1. Consolidate the 19 explicit alias/subproduct/capability folders into canonical parents; retain Technical Communication Suite as a suite reference. Remove generic managers only after references/tests are migrated.
 2. Verify lifecycle and support for the 16 versioned/legacy entries before deciding whether to retain as historical references or retire them.
 3. Classify the 32 canonical catalog entries into actual Adobe products versus shared capability domains.
 4. Latest Python/PHP CI and root-backend parity jobs are confirmed successful. Rerun after the new reconciliation validation test.
