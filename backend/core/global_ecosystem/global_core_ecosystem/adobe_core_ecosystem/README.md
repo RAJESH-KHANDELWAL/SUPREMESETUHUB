@@ -20,16 +20,16 @@ Adobe Core is the provider-level control plane for Adobe product-family identiti
 - `service.py`: public ecosystem status.
 - `test_adobe_core_ecosystem.py`: structural and behavior tests.
 - `test_official_adobe_catalogs.py`: official product/API catalog and source-registry tests.
-- `tests/`: additional source-registry unit tests.
+- `test/`: additional source-registry unit tests.
 
 ## Package reconciliation — main branch, 2026-12-18
-- 106 direct-child directories remain after consolidation: 103 product-named folders, `php/`, `tests/`, and the provider-governance package.
+- 106 direct-child directories remain after consolidation: 103 product-named folders, `php/`, `test/`, and the provider-governance package.
 - The catalog maps 32 canonical entries to 32 existing package directories.
-- 71 product-named manager-only scaffolds remain outside the canonical catalog.
+- 71 product-named metadata-only adapters remain outside the canonical catalog.
 - 19 alias/subproduct/capability folders were consolidated into existing canonical parent packages. Their identities, classifications, evidence and canonical targets are preserved in `ADOBE_PRODUCT_ALIAS_REGISTRY.json` and `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
 - All 19 removed folders contained only the same two generic manager files (`manager.py` and `manager.php`) with identical file blobs; no product-specific implementation or unique data was removed.
 - The 32 catalog entries mix named Adobe products with cross-product capability domains (for example accessibility, localization and regional services); they are not all independently verified commercial products.
-- The 71 remaining product-named folders are classified metadata-only adapters (generic `manager.py` and `manager.php` files), not verified product implementations. The 16-entry versioned/legacy/lifecycle audit is complete: 6 current/supported-version entries, 8 legacy/ended entries, 1 external-maintenance entry, and 1 lifecycle-unconfirmed entry (HTTP Dynamic Streaming). The current Photoshop Elements 2027 product remains a distinct folder.
+- The 71 remaining product-named folders have product-aware Python/PHP metadata adapters, not verified product implementations. The 16-entry versioned/legacy/lifecycle audit is complete: 6 current/supported-version entries, 8 legacy/ended entries, 1 external-maintenance entry, and 1 lifecycle-unconfirmed entry (HTTP Dynamic Streaming). The current Photoshop Elements 2027 product remains a distinct folder.
 
 ## Official-data boundary
 Adobe factual/product data must come from the Adobe first-party source allowlist in `adobe_official_data_sources.json`. GitHub is code hosting and CI only; it is not an Adobe product-data authority. Partner listings must remain separate from Adobe-owned products.

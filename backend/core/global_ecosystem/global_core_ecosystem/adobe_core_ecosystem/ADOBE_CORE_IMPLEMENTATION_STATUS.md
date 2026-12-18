@@ -1,95 +1,46 @@
 # Adobe Core Implementation Status
 
 **Audit date:** 2026-12-18  
-**Branch inspected:** `main`
+**Branch inspected:** `main` (latest verified baseline: `2ac0f697971d94d1325d27475165d523c2842f8d`)
 
 ## Canonical implementation
-- Catalog entries: 32 Adobe-related product-family/capability-domain entries.
+- Canonical catalog: 32 Adobe-related product-family, product/service and shared capability/platform entries.
 - Logical domain inventory: 33 (32 catalog entries plus provider governance).
-- Root manager: `manager.py` and `get_manager()`.
-- PHP interoperability: `manager.php` with `php/AdobeCoreContract.php`.
-- Shared domain runtime: `domain_runtime.py`.
-- Shared control plane: catalog, contracts, module service, orchestrator, policy and service.
-- Actual Python test files: `test_adobe_core_ecosystem.py`, `test_official_adobe_catalogs.py`, and `tests/test_official_source_registry.py`.
-- Actual PHP contract test file: `test_adobe_core_ecosystem.php`.
+- Python entry point: `manager.py` / `get_manager()`.
+- PHP interoperability facade: `manager.php` with `php/AdobeCoreContract.php`.
+- Shared control plane: catalog, contracts, domain runtime, module service, orchestrator, policy and service.
+- Canonical package manifests: 32/32 present and checked by regression tests.
+- Product classification: 20 official Adobe product/product-family/service identities (including XD in maintenance mode) and 12 shared capability/platform domains.
 
-## Package-directory reconciliation
-- Direct-child directories after alias consolidation: 106.
-- Product-named directories after alias consolidation: 103.
-- Support directories: `php/` and `tests/`.
-- Provider governance package: `adobe_provider_governance_core_ecosystem/` (three files, matching Google's provider-governance package surface).
-- Catalog-mapped package directories: 32/32 present.
-- Formerly unmapped product-named directories: 90; 19 alias folders have been consolidated, leaving 71 classified manager-only scaffolds.
-- Remaining 71 scaffold classifications: 49 product/product-line entries; 4 subproducts/editions; 1 shared capability; 1 bundle; 16 versioned/legacy/lifecycle-review entries.
-- The 90 folders still contain only identical generic `manager.py` and `manager.php` scaffolds. Classification does not convert these into product implementations.
-- 19 alias/subproduct/capability folders have been consolidated into canonical parent packages. Their identities and source evidence are preserved in `ADOBE_PRODUCT_ALIAS_REGISTRY.json`; the 19 removed directories contained only identical generic `manager.py`/`manager.php` scaffolds. Photoshop Elements 2027 remains distinct from the combined Elements bundle alias. The 16 versioned/legacy/lifecycle-review entries remain separate for the next lifecycle audit.
-- A fresh main-branch tree audit found seven redundant `.gitkeep` placeholders in mapped package directories; all seven have now been removed. No package directory or implementation file was deleted.
-- See `ADOBE_CORE_PACKAGE_RECONCILIATION.json` for the exact folder names and classification.
-- The 32 catalog entries are classified: 20 official product/product-family/service identities (including Adobe XD in maintenance mode) and 12 shared platform/capability domains.
-- The 90-folder identity classification is complete; 19 aliases are consolidated and 16 versioned/legacy/lifecycle-review entries remain for lifecycle verification.
+## Package reconciliation
+- Direct-child directories: 106 = 103 product-named directories + `php/` + `test/` + provider-governance package.
+- 19 alias/subproduct/capability directories were consolidated; their identities, evidence and canonical targets remain in `ADOBE_PRODUCT_ALIAS_REGISTRY.json`.
+- 71 remaining product-named directories have product-aware metadata adapters. These expose identity, classification, provenance and readiness metadata; they are not full product implementations.
+- Lifecycle review: 16/16 entries reviewed — 6 current/supported-version references, 8 legacy/ended references, 1 external-maintenance reference (Adobe Content Server/Wipro), and 1 unconfirmed lifecycle (HTTP Dynamic Streaming).
+- The HDS folder remains a documented technology reference. Adobe technical documentation is not enough to assert current product support or an EOL date.
+- Exact counts and per-entry evidence are in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
 
-## Data and authority
-- The source registry declares `ADOBE_FIRST_PARTY_ONLY` and validates the configured official-source allowlist.
-- GitHub is code hosting/CI only, not an Adobe factual-data source.
-- Inventory snapshot date and product-catalog snapshot date differ; both remain historical snapshots pending a same-window refresh. The official Adobe global and business catalog pages were reachable during the 2026-12-18 audit, but the full datasets have not yet been re-ingested.
-- Per-record provenance is incomplete; the inventory is a historical snapshot, not a verified current complete Adobe catalog.
+## Test layout and CI
+- Internal Core tests use the singular `test/` directory.
+- Root-level Core regression tests remain `test_adobe_core_ecosystem.py`, `test_official_adobe_catalogs.py`, and `test_adobe_product_alias_registry.py`.
+- The central Python and PHP launchers are under `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/`.
+- Python CI runs the central launcher, alias-registry regression, and complete Core `test/` directory once; it does not separately rerun test modules already imported by the central launcher.
+- PHP CI runs the central PHP contract launcher and the 71-manager PHP contract suite once.
+- Last verified Adobe Ecosystem Master CI: run **50332783349** (run number **127**) on commit `2ac0f697971d94d1325d27475165d523c2842f8d`. Python regression, PHP syntax/contracts and root-to-backend parity all passed.
+- Six mirrored Adobe Core workflow files have identical blob SHA `09fa2e00b16fce20fe317abdb3a0adb4d7728441`.
 
-## Runtime and validation status
-- Live Adobe connections verified: 0.
-- Product-specific entitlements, scopes and production API integrations remain unverified.
-- Static source inspection completed for the manager, catalog, domain runtime, source registry, Python/PHP tests and mirrored CI runners.
-- Last historically confirmed successful GitHub Actions run `50275128444` on main commit `0101435fbf45aead1d3bba6e61555a640949aa53` completed successfully: Adobe Ecosystem Python regression tests, Adobe Ecosystem PHP syntax/contracts, and root-to-backend CI parity all passed. Earlier detailed logs recorded 23 Python tests passed and five PHP suites with zero failures.
-- Backend and root CI runners exist at their mirrored global ecosystem paths.
-- The master workflow runner commands use those actual paths. Its path filters have now also been corrected to watch the actual nested CI directories.
+## Data authority and runtime boundary
+- The source registry enforces `ADOBE_FIRST_PARTY_ONLY`; GitHub is code hosting/CI, not an Adobe product-data authority.
+- Separate snapshots are maintained for Adobe global (99 visible entries) and Adobe for Business (43 visible entries). These are page-card counts, not verified unique commercial SKU totals.
+- The older merged 119-entry inventory and older Python transcription remain historical snapshots; a same-window refresh and complete per-record provenance are still required.
+- Live Adobe API integrations verified: **0**.
+- Product entitlements, OAuth scopes, credentials, production API behavior and authenticated live connectivity are not verified. Metadata registration is not proof of integration readiness.
 
-## Remaining work before final approval
-1. Verify lifecycle and support for the 16 versioned/legacy entries before deciding whether to retain as historical references or retire them.
-2. Confirm alias-registry integration in any future product-discovery consumers; the registry is metadata-only and does not create product implementations.
-3. Canonical 32-entry classification is complete (20 product/product-family/service identities and 12 shared domains); keep the catalog and reconciliation JSON in sync.
-4. Rerun Python/PHP CI and root-backend parity after the provider-governance package and new tests; the current run is not yet confirmed successful.
-5. Refresh `adobe_product_inventory.json` and `official_product_catalog.py` together from one dated retrieval window; preserve complete source contents.
-6. Add per-record source IDs, exact URLs, retrieval timestamps and access/licensing status without fabricating missing evidence.
+## Remaining work before unconditional completion
+1. Refresh both official catalog snapshots in one retrieval window and reconcile the historical merged inventory without fabricating missing records.
+2. Complete per-record provenance (source ID, exact first-party URL, retrieval timestamp and access/licensing assessment).
+3. Keep HDS lifecycle explicitly unconfirmed until Adobe first-party evidence establishes a support state.
+4. Implement and validate actual Adobe API integrations only in the dedicated API layer, with documented entitlements, scopes and credentials.
+5. Continue to report the 71 adapters as metadata-only until product-specific behavior is genuinely implemented and tested.
 
-Repository structure and code presence are not runtime validation. A catalog mapping is not proof of endpoint, entitlement or live connectivity.
-
-## 32-entry canonical classification — 2026-12-18
-- Classified: 32/32 canonical entries.
-- 20: official Adobe products, product families or product services.
-- Adobe XD is an official product in maintenance mode; support for existing customers continues, but ongoing feature development has stopped.
-- 12: shared platform/capability domains; not standalone commercial products.
-- Adobe XD: official product in maintenance mode, based on Adobe's current Help and FAQ.
-- Runtime catalog now exposes classification metadata and a regression test checks parity with the reconciliation inventory.
-- This is product identity/domain classification only. Product-specific implementation, API entitlement checks, source snapshot refresh and authenticated live connectivity remain separate work.
-
-## Alias consolidation — 2026-12-18
-- Consolidated aliases: 19/19.
-- New read-only resolver: `product_alias_registry.py`.
-- Registry: `ADOBE_PRODUCT_ALIAS_REGISTRY.json`.
-- Regression coverage: `test_adobe_product_alias_registry.py` verifies all 19 aliases and their existing canonical target directories, and keeps the Elements 2027 product distinct from the bundle alias.
-- Remaining manager-only scaffolds: 71; next work is lifecycle verification for 16 versioned/legacy/lifecycle-review entries.
-
-
-## Lifecycle review — 2026-12-18
-- Reviewed: 16/16 versioned/legacy/lifecycle-review entries.
-- 6: current product or supported version/edition references.
-- 8: legacy, discontinued or support-ended references; retained as historical records.
-- 1: support/maintenance transferred to Wipro (Adobe Content Server).
-- 1: HTTP Dynamic Streaming lifecycle remains unconfirmed; no guessed EOL date.
-- Exact per-entry findings and Adobe first-party source URLs: `ADOBE_CORE_PACKAGE_RECONCILIATION.json` → `lifecycle_audit.entries`.
-- No folders deleted; all 16 still contain only generic `manager.py` and `manager.php` scaffolds. Lifecycle audit is not product implementation or API/live-connection validation.
-
-
-## 71 product-aware metadata managers — 2026-12-18
-- Replaced the identical generic Python and PHP managers in all 71 unmapped product folders with product-aware managers that resolve their own folder's exact record from the reconciliation inventory.
-- Each manager exposes the Adobe first-party matched name, parent/family, relationship, classification, recommended action and available lifecycle evidence.
-- Python contract: `get_manager().get_metadata()` and `get_manager().get_readiness()`; PHP contract: returned manager exposes `getMetadata()` and `getReadiness()`.
-- Added `tests/test_unmapped_product_managers.py` to exercise all 71 Python managers and verify all 71 PHP entry files.
-- Scope is discovery-only: `METADATA_ADAPTER_ONLY` / `DISCOVERY_ONLY`; API status remains `NOT_ASSESSED`, live connections verified remain 0, and integration readiness remains false. No fake endpoints, credentials, or API calls were added.
-
-
-## HTTP Dynamic Streaming evidence review — 2026-12-18
-- Adobe's Primetime glossary explicitly defines HTTP Dynamic Streaming (HDS) and distinguishes it from Apple's HTTP Live Streaming (HLS).
-- Adobe's Dynamic Media Classic video guidance, updated 27 August 2026, still lists HDS as a desktop delivery format for MP4/H.264 assets.
-- These are technical documentation references, not a current product-support policy, supported-version statement, sales listing or EOL notice.
-- Lifecycle remains `LIFECYCLE_UNCONFIRMED`; no EOL date is asserted. The folder remains a historical/documented technology reference.
-- The 71-folder metadata manager now exposes this additional evidence through the HDS record in the reconciliation JSON.
+**Conclusion:** Core catalog, metadata, structural regression and CI layers are validated. The Adobe Core metadata/control-plane work is not equivalent to 100% production integration or full product implementations.

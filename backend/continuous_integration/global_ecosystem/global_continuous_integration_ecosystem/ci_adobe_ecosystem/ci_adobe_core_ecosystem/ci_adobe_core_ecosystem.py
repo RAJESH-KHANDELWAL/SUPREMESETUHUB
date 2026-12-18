@@ -11,10 +11,8 @@ CORE = ROOT / "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ec
 CENTRAL_TEST = ROOT / "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_core_ecosystem/test_adobe_core_ecosystem.py"
 TESTS = [
     CENTRAL_TEST,
-    CORE / "test_adobe_core_ecosystem.py",
     CORE / "test_adobe_product_alias_registry.py",
-    CORE / "test_official_adobe_catalogs.py",
-    CORE / "tests",
+    CORE / "test",
 ]
 
 missing = [str(path) for path in TESTS if not path.exists()]
@@ -30,7 +28,7 @@ command = [
 ]
 print("ADOBE CORE PYTHON CI")
 print(f"Repository: {ROOT}")
-print(f"Test targets: {len(TESTS)} (including the complete Core tests/ directory)")
+print(f"Test targets: {len(TESTS)} (central entry point, alias regression, singular Core test/ directory)")
 result = subprocess.run(command, cwd=ROOT, check=False)
 print("ADOBE CORE PYTHON CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
 raise SystemExit(result.returncode)
