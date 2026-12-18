@@ -4,8 +4,8 @@
 **Branch inspected:** `main`
 
 ## Canonical implementation
-- Canonical catalog product families: 32, derived from `catalog.py`.
-- Logical domain inventory: 33 (32 product families plus provider governance).
+- Catalog entries: 32 Adobe-related product-family/capability-domain entries.
+- Logical domain inventory: 33 (32 catalog entries plus provider governance).
 - Root manager: `manager.py` and `get_manager()`.
 - PHP interoperability: `manager.php` with `php/AdobeCoreContract.php`.
 - Shared domain runtime: `domain_runtime.py`.
@@ -14,32 +14,35 @@
 - Actual PHP contract test file: `test_adobe_core_ecosystem.php`.
 
 ## Package-directory reconciliation
-- Direct-child directories under the Adobe Core root: 124.
+- Direct-child directories: 124.
 - Support directories: `php/` and `tests/`.
 - Product-named directories: 122.
-- Product-family package directories mapped by the canonical catalog: 32/32 present.
-- Additional product-named directories not mapped by the canonical catalog: 90.
-- The 90 additional directories are not yet classified against official Adobe product identities, editions/subproducts, shared technical responsibilities, duplicates or obsolete scaffolds. They must not be called verified product coverage, and none should be deleted or merged without classification and migration tests.
+- Catalog-mapped package directories: 32/32 present.
+- Unmapped product-named directories: 90.
+- All 90 unmapped folders contain only the same generic `manager.py` and `manager.php` files; they are identical manager-only scaffolds, not independently implemented product packages.
+- The one `.gitkeep` in the unmapped Acrobat Sign folder has been removed. No product folder was deleted.
+- See `ADOBE_CORE_PACKAGE_RECONCILIATION.json` for the exact folder names and classification.
+- The 32 catalog entries include both named Adobe products and shared capability domains. Product identity/lifecycle classification remains incomplete; do not count all 32 as verified commercial products.
 
 ## Data and authority
 - The source registry declares `ADOBE_FIRST_PARTY_ONLY` and validates the configured official-source allowlist.
 - GitHub is code hosting/CI only, not an Adobe factual-data source.
-- Inventory snapshot date and product-catalog snapshot date currently differ; the business-catalog URL in the inventory is stale.
+- Inventory snapshot date and product-catalog snapshot date differ; the inventory retains an older business-catalog URL.
 - Per-record provenance is incomplete; the inventory is a historical snapshot, not a verified current complete Adobe catalog.
 
 ## Runtime and validation status
 - Live Adobe connections verified: 0.
 - Product-specific entitlements, scopes and production API integrations remain unverified.
 - Static source inspection completed for the manager, catalog, domain runtime, source registry, Python/PHP tests and mirrored CI runners.
-- Python and PHP tests have **not** been executed in this audit; no pass result is claimed.
-- Canonical CI runners exist at `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/` and `continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/`.
-- The Adobe master workflow previously referenced incorrect shallower paths. Its runner paths have now been corrected; the resulting GitHub Actions run must still complete successfully before CI is marked passed.
+- Python and PHP tests have not yet been confirmed successful in GitHub Actions; no pass result is claimed.
+- Backend and root CI runners exist at their mirrored global ecosystem paths.
+- The master workflow runner commands use those actual paths. Its path filters have now also been corrected to watch the actual nested CI directories.
 
 ## Remaining work before final approval
-1. Reconcile the 90 additional product-named directories against official Adobe sources and the 32-family canonical catalog.
-2. Execute the corrected Adobe Python/PHP CI workflow and inspect all job results.
-3. Correct the stale business-catalog source URL and refresh both catalog snapshots together.
-4. Add per-record source IDs, exact URLs, retrieval timestamps and access/licensing status without fabricating missing evidence.
-5. Reconcile product package ownership, documentation and tests after the source-backed product map is approved.
+1. Classify the 90 generic manager-only scaffolds against Adobe first-party product evidence and decide which should become canonical packages or be removed.
+2. Classify the 32 catalog entries into actual Adobe products versus shared capability domains; verify lifecycle for legacy/retired products.
+3. Confirm successful Python/PHP CI jobs and inspect failures if any.
+4. Correct the stale business-catalog URL and refresh both catalog snapshots together from the same retrieval window.
+5. Add per-record source IDs, exact URLs, retrieval timestamps and access/licensing status without fabricating missing evidence.
 
 Repository structure and code presence are not runtime validation. A catalog mapping is not proof of endpoint, entitlement or live connectivity.
