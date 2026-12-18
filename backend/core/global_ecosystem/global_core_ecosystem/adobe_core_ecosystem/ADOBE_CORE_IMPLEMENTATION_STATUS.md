@@ -77,3 +77,11 @@ Repository structure and code presence are not runtime validation. A catalog map
 - 1: HTTP Dynamic Streaming lifecycle remains unconfirmed; no guessed EOL date.
 - Exact per-entry findings and Adobe first-party source URLs: `ADOBE_CORE_PACKAGE_RECONCILIATION.json` → `lifecycle_audit.entries`.
 - No folders deleted; all 16 still contain only generic `manager.py` and `manager.php` scaffolds. Lifecycle audit is not product implementation or API/live-connection validation.
+
+
+## 71 product-aware metadata managers — 2026-12-18
+- Replaced the identical generic Python and PHP managers in all 71 unmapped product folders with product-aware managers that resolve their own folder's exact record from the reconciliation inventory.
+- Each manager exposes the Adobe first-party matched name, parent/family, relationship, classification, recommended action and available lifecycle evidence.
+- Python contract: `get_manager().get_metadata()` and `get_manager().get_readiness()`; PHP contract: returned manager exposes `getMetadata()` and `getReadiness()`.
+- Added `tests/test_unmapped_product_managers.py` to exercise all 71 Python managers and verify all 71 PHP entry files.
+- Scope is discovery-only: `METADATA_ADAPTER_ONLY` / `DISCOVERY_ONLY`; API status remains `NOT_ASSESSED`, live connections verified remain 0, and integration readiness remains false. No fake endpoints, credentials, or API calls were added.

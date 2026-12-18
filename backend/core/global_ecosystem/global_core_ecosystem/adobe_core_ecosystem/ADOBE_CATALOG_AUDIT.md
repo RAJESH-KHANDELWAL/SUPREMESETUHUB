@@ -76,3 +76,10 @@ All 16 versioned/legacy/lifecycle-review entries have now been checked against A
 Key corrections: Audience Manager and Marketo Measure have current Adobe first-party product evidence; Experience Manager Screens is available as a Cloud Service; ColdFusion 2023 support extends to 2028/2029; Acrobat Pro 2024 is a three-year term license; ColdFusion Builder, Presenter Video Express and Media Server 5 editions are historical/ended; Adobe Content Server support moved to Wipro in July 2025. Captivate Classic and FrameMaker Publishing Server are version-specific, not blanket product-wide EOL cases. HTTP Dynamic Streaming remains unresolved and is not falsely marked discontinued.
 
 **No additional directories were deleted.** The 16 folders contain only generic manager scaffolds, not product implementations. Lifecycle classification does not create implementations, API entitlements or live connections.
+
+
+## Product-aware implementation of the 71 remaining folders — 2026-12-18
+- All 71 previously generic product folders now resolve product-specific identity, classification, provenance and available lifecycle evidence through their own Python and PHP manager entry points.
+- Managers read the exact folder record from `ADOBE_CORE_PACKAGE_RECONCILIATION.json`; the shared manager code is identical by design, while the resolved product record is unique per folder.
+- This closes the generic-scaffold gap for product discovery, not the provider integration gap: API contracts, product entitlements, OAuth scopes, credentials and live Adobe connectivity remain unverified and unimplemented.
+- Regression coverage: `tests/test_unmapped_product_managers.py` iterates over all 71 entries.

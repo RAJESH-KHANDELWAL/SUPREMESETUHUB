@@ -38,7 +38,11 @@
     "canonical_legacy_product_review_entries": 0,
     "consolidated_aliases": 19,
     "lifecycle_entries_reviewed": 16,
-    "lifecycle_entries_unconfirmed": 1
+    "lifecycle_entries_unconfirmed": 1,
+    "product_specific_metadata_adapters": 71,
+    "product_specific_python_managers": 71,
+    "product_specific_php_managers": 71,
+    "live_product_api_integrations": 0
   },
   "policy": "Do not treat generic managers as product implementations. Keep official products; consolidate editions, capabilities, bundles and aliases under canonical product families; retain legacy entries only as lifecycle references. Do not delete any folder solely from name matching.",
   "canonical_catalog_packages": [
@@ -516,7 +520,16 @@
       "lifecycle_sources": [
         "https://helpx.adobe.com/in/acrobat/kb/download-acrobat-pro-2024.html",
         "https://helpx.adobe.com/acrobat/desktop/get-started/learn-the-basics/faq-acrobat-pro-2024.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_acrobat_sign_core_ecosystem",
@@ -535,6 +548,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -554,6 +576,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -573,6 +604,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -592,6 +632,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -617,7 +666,16 @@
       "lifecycle_finding": "Adobe's first-party legal product description is effective 23 July 2026 and describes Audience Manager as an on-demand service with a license metric. This is stronger current evidence than the old lifecycle-review label.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/in/legal/product-descriptions/audience-manager.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_audition_core_ecosystem",
@@ -636,6 +694,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -655,6 +722,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -674,6 +750,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -693,6 +778,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -719,7 +813,16 @@
       "lifecycle_sources": [
         "https://helpx.adobe.com/captivate/help/frequently-asked-questions-adobe-captivate.html",
         "https://helpx.adobe.com/support/programs/eol-matrix.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_captivate_core_ecosystem",
@@ -738,6 +841,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -757,6 +869,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -776,6 +897,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -801,7 +931,16 @@
       "lifecycle_finding": "Adobe states ColdFusion Builder reached end of life on 1 October 2024; sale stopped 1 May 2024 and official downloads ceased 13 July 2024.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/coldfusion/kb/coldfusion-builder-eol-faq.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_coldfusion_enterprise_core_ecosystem",
@@ -826,7 +965,16 @@
       "lifecycle_finding": "Adobe's support matrix lists ColdFusion 2023 with end of core support 16 May 2028 and extended support 16 May 2029. Enterprise is an edition under that version, not a separate product family.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/support/programs/eol-matrix.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_coldfusion_standard_core_ecosystem",
@@ -851,7 +999,16 @@
       "lifecycle_finding": "Adobe's support matrix lists ColdFusion 2023 with end of core support 16 May 2028 and extended support 16 May 2029. Standard is an edition under that version, not a separate product family.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/support/programs/eol-matrix.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_color_core_ecosystem",
@@ -870,6 +1027,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -889,6 +1055,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -914,7 +1089,16 @@
       "lifecycle_finding": "Adobe's 27 August 2026 notice says ongoing platform support and feature development for Adobe Content Server moved to Wipro Engineering – Connected Services in July 2025. Wipro now manages updates and support.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/captivate/kb/eol-faq-adobe-digital-editions.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_customer_journey_analytics_core_ecosystem",
@@ -933,6 +1117,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -952,6 +1145,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -971,6 +1173,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -990,6 +1201,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1009,6 +1229,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1028,6 +1257,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1047,6 +1285,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1073,7 +1320,16 @@
       "lifecycle_sources": [
         "https://business.adobe.com/products/experience-manager/screens.html",
         "https://experienceleague.adobe.com/en/docs/experience-manager-screens/using/overview/introduction"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_experience_manager_sites_core_ecosystem",
@@ -1092,6 +1348,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1111,6 +1376,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1137,7 +1411,16 @@
       "lifecycle_sources": [
         "https://helpx.adobe.com/support/programs/eol-matrix.html",
         "https://helpx.adobe.com/framemaker-publishing-server/system-requirements.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_fresco_core_ecosystem",
@@ -1156,6 +1439,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1175,6 +1467,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1200,7 +1501,16 @@
       "lifecycle_finding": "This audit did not find a sufficiently authoritative current Adobe lifecycle notice or current supported-product listing that conclusively dates HTTP Dynamic Streaming's retirement.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/support/programs/adobe-support-policies-supported-product-versions.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_incopy_core_ecosystem",
@@ -1219,6 +1529,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1238,6 +1557,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1257,6 +1585,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1276,6 +1613,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1295,6 +1641,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1314,6 +1669,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1333,6 +1697,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1352,6 +1725,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1377,7 +1759,16 @@
       "lifecycle_finding": "Adobe's current Business product page describes Marketo Measure as an active B2B marketing attribution tool and includes current product content.",
       "lifecycle_sources": [
         "https://business.adobe.com/products/marketo/marketo-measure.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_media_encoder_core_ecosystem",
@@ -1396,6 +1787,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1421,7 +1821,16 @@
       "lifecycle_finding": "Adobe's support matrix lists Media Server Professional 5 end of core support as 21 June 2018 and no extended support.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/support/programs/eol-matrix.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_media_server_5_standard_core_ecosystem",
@@ -1446,7 +1855,16 @@
       "lifecycle_finding": "Adobe's support matrix lists Media Server Standard 5 end of core support as 21 June 2018 and no extended support.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/support/programs/eol-matrix.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_media_server_extended_core_ecosystem",
@@ -1471,7 +1889,16 @@
       "lifecycle_finding": "Adobe's support matrix lists Media Server Extended 5 end of core support as 21 June 2018 and no extended support.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/support/programs/eol-matrix.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_media_server_on_amazon_web_services_core_ecosystem",
@@ -1496,7 +1923,16 @@
       "lifecycle_finding": "The Adobe support matrix lists Media Server 5 editions as ending core support on 21 June 2018 with no extended support. The AWS-labelled folder is a deployment variant, not a separate current product identity.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/support/programs/eol-matrix.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_mix_modeler_core_ecosystem",
@@ -1515,6 +1951,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1534,6 +1979,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1553,6 +2007,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1572,6 +2035,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1591,6 +2063,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1610,6 +2091,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1629,6 +2119,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1648,6 +2147,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1673,7 +2181,16 @@
       "lifecycle_finding": "Adobe's Technical Communication Suite FAQ states Presenter Video Express was discontinued effective 1 November 2021 and was no longer included in the suite.",
       "lifecycle_sources": [
         "https://helpx.adobe.com/ua/tech-comm-suite/help/tech-comm-suite-faq.html"
-      ]
+      ],
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
+      }
     },
     {
       "package_directory": "adobe_product_analytics_core_ecosystem",
@@ -1692,6 +2209,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1711,6 +2237,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1730,6 +2265,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1749,6 +2293,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1768,6 +2321,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1787,6 +2349,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1806,6 +2377,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1825,6 +2405,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1844,6 +2433,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1863,6 +2461,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1882,6 +2489,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1901,6 +2517,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1920,6 +2545,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     },
     {
@@ -1939,6 +2573,15 @@
         "business_catalog": "https://business.adobe.com/products",
         "checked_on": "2026-12-18",
         "basis": "Adobe first-party catalog listing or named capability; listing does not prove API entitlement or current lifecycle unless separately stated."
+      },
+      "implementation": {
+        "status": "METADATA_ADAPTER_ONLY",
+        "python_manager": "manager.py",
+        "php_manager": "manager.php",
+        "api_status": "NOT_ASSESSED",
+        "live_connection_verified": false,
+        "contract": "get_metadata/getMetadata and get_readiness/getReadiness",
+        "checked_on": "2026-12-18"
       }
     }
   ],
@@ -2460,5 +3103,6 @@
       "unconfirmed_entries": 1
     },
     "policy": "Lifecycle status is version-specific where applicable. Keep historical references unless a separate deletion decision is justified. Product listing, legal product descriptions and support status do not prove API entitlement or live connectivity."
-  }
+  },
+  "implementation_policy": "All 71 unmapped product folders use product-aware Python and PHP metadata adapters that resolve the exact folder record from this reconciliation file. These are discovery-only metadata implementations, not provider API integrations; no entitlement or live connection is claimed."
 }
