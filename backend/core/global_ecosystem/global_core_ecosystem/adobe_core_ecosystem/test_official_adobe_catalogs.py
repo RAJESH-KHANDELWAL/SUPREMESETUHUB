@@ -16,6 +16,7 @@ from global_core_ecosystem.adobe_core_ecosystem.official_source_registry import 
     validate_source_registry,
 )
 from official_api_reference_catalog import API_NAMES, get_catalog as get_api_catalog
+from global_core_ecosystem.adobe_core_ecosystem.catalog import get_adobe_core_catalog
 from global_core_ecosystem.adobe_core_ecosystem.domain_catalog import list_adobe_domain_inventory
 from global_core_ecosystem.adobe_core_ecosystem.domain_runtime import AdobeCoreDomainManager
 
@@ -84,3 +85,28 @@ def test_all_90_adobe_manager_scaffolds_are_classified():
     assert all(item.get("matched_official_name") for item in scaffolds)
     assert all(item.get("recommended_action") for item in scaffolds)
     assert all(item.get("evidence", {}).get("checked_on") == "2026-12-18" for item in scaffolds)
+
+
+def test_all_32_canonical_entries_are_classified_as_products_or_shared_domains():
+    reconciliation_path = CORE_ROOT / "ADOBE_CORE_PACKAGE_RECONCILIATION.json"
+    reconciliation = json.loads(reconciliation_path.read_text(encoding="utf-8"))
+    entries = reconciliation["canonical_catalog_packages"]
+    assert len(entries) == 32
+    assert reconciliation["counts"]["canonical_catalog_entries_classified"] == 32
+    assert reconciliation["counts"]["canonical_commercial_product_or_family_entries"] == 20
+    assert reconciliation["counts"]["canonical_shared_capability_or_platform_domains"] == 12
+    assert all(item.get("classification") and item.get("official_status") for item in entries)
+    assert all(item.get("evidence", {}).get("authority") == "ADOBE_FIRST_PARTY" for item in entries)
+    assert all(item.get("evidence", {}).get("checked_on") == "2026-12-18" for item in entries)
+
+    runtime_entries = get_adobe_core_catalog()["children"]
+    assert len(runtime_entries) == 32
+    by_key = {item["product_key"]: item for item in runtime_entries}
+    for item in entries:
+        runtime = by_key[item["product_key"]]
+        assert runtime["classification"] == item["classification"]
+        assert runtime["official_status"] == item["official_status"]
+        assert runtime["standalone_product"] is (
+            item["classification"] in {"PRODUCT", "PRODUCT_FAMILY", "PRODUCT_SERVICE"}
+        )
+    assert by_key["adobe_xd"]["official_status"] == "NOT_LISTED_IN_CURRENT_CATALOG_LIFECYCLE_REVIEW"
