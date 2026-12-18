@@ -41,6 +41,18 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /backend/requirements.txt
+            /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
+            /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/
+            /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
+            /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -62,6 +74,18 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /backend/requirements.txt
+            /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
+            /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/
+            /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
+            /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
       - name: Set up PHP
         uses: shivammathur/setup-php@v2
         with:
@@ -79,6 +103,18 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /backend/requirements.txt
+            /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
+            /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/
+            /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
+            /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
       - name: Verify mirrored entry points exist
         run: |
           test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
