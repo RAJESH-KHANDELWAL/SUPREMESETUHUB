@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem_id": "GLOBAL-WEBSETUHUB-ECOSYSTEM",
+  "product_name": "WebSetuHub",
+  "role": "Domain, DNS, hosting, deployment and website infrastructure platform for Bharat and global customers.",
+  "scope": "Bharat-first with global interoperability, subject to local laws and standards.",
+  "reference_model": "Independent SUPREMESETUHUB platform",
+  "implementation_status": "ARCHITECTURE_FOUNDATION",
+  "runtime_status": "NOT_DEPLOYED",
+  "api_status": "NOT_IMPLEMENTED",
+  "live_connection_verified": false,
+  "production_ready": false,
+  "capabilities": [
+    "domain search, registration, transfer and renewal",
+    "DNS zones, records and DNSSEC",
+    "hosting plans and account management",
+    "shared, cloud, VPS and dedicated hosting catalog",
+    "website deployment and environments",
+    "SSL/TLS, CDN and edge delivery",
+    "email integrations, backups, restore and monitoring",
+    "billing, subscriptions, migration and portability"
+  ],
+  "shared_services": [
+    "backend/global_ecosystem/global_domain_ecosystem (domain taxonomy)",
+    "backend/global_ecosystem/global_hosting_ecosystem (provider adapters)",
+    "backend/cloud, backend/server, backend/storage and backend/database (shared infrastructure)",
+    "backend/dns, backend/website and backend/web (shared services)"
+  ],
+  "architecture_boundary": "WebSetuHub owns customer-facing domain/hosting orchestration; provider adapters and DNS/cloud/server/storage services remain separate. No live registration or hosting claims without verified providers.",
+  "non_goals": [
+    "Do not copy third-party code, branding, proprietary UI or protected assets.",
+    "Do not duplicate canonical shared domain services.",
+    "Do not claim live integrations or production readiness before verification."
+  ]
+}
