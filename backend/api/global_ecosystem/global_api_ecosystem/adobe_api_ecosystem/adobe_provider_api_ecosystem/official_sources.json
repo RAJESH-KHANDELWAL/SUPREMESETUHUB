@@ -1,0 +1,38 @@
+{
+  "provider": "Adobe",
+  "classification": "adobe_owned_public_api_catalog_metadata_only",
+  "catalog_scope": "Publicly documented Adobe APIs and developer services discoverable through Adobe's official developer properties. The catalog page is a human-facing directory; this registry does not claim a complete machine-readable inventory.",
+  "sources": [
+    {
+      "source_id": "adobe_developer_api_catalog",
+      "name": "Adobe Developer API Catalog",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/apis",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/apis-and-services",
+      "scope": "Official directory for exploring APIs offered by Adobe products and their documentation. Availability and access can vary by product, organization, license, project, and permissions."
+    },
+    {
+      "source_id": "adobe_developer_console_api_services",
+      "name": "Adobe Developer Console APIs and Services",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/apis-and-services",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/services/",
+      "scope": "Official guide describing API, event, SDK, and service discovery and project configuration in Adobe Developer Console."
+    },
+    {
+      "source_id": "adobe_experience_platform_api_reference",
+      "name": "Adobe Experience Platform API Reference",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/experience-platform-apis/",
+      "documentation_url": "https://developer.adobe.com/experience-platform-apis/",
+      "scope": "Official API reference collection for Adobe Experience Platform. It is one Adobe API family reference, not a catalog of every Adobe API."
+    }
+  ],
+  "evidence_rules": [
+    "Only Adobe-owned official developer properties substantiate Adobe provider facts.",
+    "Preserve the official source URL and the scope of each source; do not infer unsupported APIs from Adobe product names.",
+    "A catalog listing or documentation page is not proof of entitlement, credentials, API enablement, successful authentication, or live connectivity.",
+    "Do not claim the Adobe Developer API Catalog is a complete machine-readable inventory of every Adobe API.",
+    "Keep third-party repositories, GitHub metadata, and SUPREMESETUHUB-generated records out of Adobe provider-source evidence."
+  ]
+}
