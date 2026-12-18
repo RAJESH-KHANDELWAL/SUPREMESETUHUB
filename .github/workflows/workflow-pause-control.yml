@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Pause non-priority workflows while keeping only Adobe active, or restore the exact previous state"
+        description: "Pause non-Core workflows while keeping Adobe Core active, or restore the exact previous state"
         required: true
         type: choice
         options:
@@ -224,7 +224,7 @@ jobs:
               }
 
               core.summary.addHeading("Workflow pause completed")
-                .addRaw(`Snapshot saved for ${snapshot.workflows.length} workflows. Disabled now: ${changed}. Errors: ${failures}. Adobe and controller workflows were excluded.`)
+                .addRaw(`Snapshot saved for ${snapshot.workflows.length} workflows. Disabled now: ${changed}. Errors: ${failures}. Adobe Core and controller workflows were excluded.`)
                 .write();
             } else if (mode === "resume") {
               const snapshot = JSON.parse(
