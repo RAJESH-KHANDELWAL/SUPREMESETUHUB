@@ -29,7 +29,7 @@ Adobe Core is the provider-level control plane for Adobe product-family identiti
 - 19 alias/subproduct/capability folders were consolidated into existing canonical parent packages. Their identities, classifications, evidence and canonical targets are preserved in `ADOBE_PRODUCT_ALIAS_REGISTRY.json` and `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
 - All 19 removed folders contained only the same two generic manager files (`manager.py` and `manager.php`) with identical file blobs; no product-specific implementation or unique data was removed.
 - The 32 catalog entries mix named Adobe products with cross-product capability domains (for example accessibility, localization and regional services); they are not all independently verified commercial products.
-- The 71 remaining scaffolds remain classified. The separate 16-entry versioned/legacy/lifecycle-review group is the next audit stage; the current Photoshop Elements 2027 product remains a distinct folder.
+- The 71 remaining product-named folders are classified metadata-only adapters (generic `manager.py` and `manager.php` files), not verified product implementations. The 16-entry versioned/legacy/lifecycle audit is complete: 6 current/supported-version entries, 8 legacy/ended entries, 1 external-maintenance entry, and 1 lifecycle-unconfirmed entry (HTTP Dynamic Streaming). The current Photoshop Elements 2027 product remains a distinct folder.
 
 ## Official-data boundary
 Adobe factual/product data must come from the Adobe first-party source allowlist in `adobe_official_data_sources.json`. GitHub is code hosting and CI only; it is not an Adobe product-data authority. Partner listings must remain separate from Adobe-owned products.
