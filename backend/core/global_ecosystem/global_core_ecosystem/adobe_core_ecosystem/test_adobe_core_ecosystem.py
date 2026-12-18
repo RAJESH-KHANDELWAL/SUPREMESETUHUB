@@ -17,7 +17,12 @@ def test_catalog_and_domain_inventory_are_consistent():
 def test_manager_exposes_google_parallel_surface():
     manager = get_manager()
     assert manager.status()["ecosystem_id"] == "ADOBE-CORE-ECOSYSTEM"
-    assert manager.health()["live_connections_verified"] == 0
+    health = manager.health()
+    assert health["live_connections_verified"] == 0
+    assert health["catalog_registered_product_family_count"] == len(get_adobe_core_catalog()["children"])
+    assert health["runtime_enabled_product_family_count"] == 0
+    assert all(item["catalog_registered"] is True for item in get_adobe_core_catalog()["children"])
+    assert all(item["runtime_enabled"] is False for item in get_adobe_core_catalog()["children"])
     assert manager.list_products()["count"] == len(get_adobe_core_catalog()["children"])
     assert manager.list_domains()["domain_count"] == len(list_adobe_domain_inventory())
     assert manager.list_domain_inventory()
