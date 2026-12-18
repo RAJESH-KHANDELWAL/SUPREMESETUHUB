@@ -28,6 +28,12 @@ def test_product_domain_manager_discovers_registered_family():
     status = manager.status()
     assert status["success"]
     assert status["domain_id"] == "PHOTOSHOP"
+    # A registered metadata scaffold must not be reported as a live/implemented integration.
+    assert status["status"] == "CORE_SCAFFOLDED"
+    assert status["runtime_status"] == "DISCOVERY_ONLY"
+    assert status["registered"] is True
+    assert status["live_connections_verified"] == 0
+    assert status["api_calls_performed"] == 0
     offerings = manager.list_offerings()
     assert offerings["count"] == 1
     assert offerings["offerings"][0]["product_key"] == "photoshop"
