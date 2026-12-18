@@ -27,6 +27,7 @@ $expected = [
     'adobe_oauth_identity_ecosystem',
     'adobe_pdf_services_api_ecosystem',
     'adobe_video_frameio_api_ecosystem',
+    'adobe_provider_api_ecosystem',
     'shared',
 ];
 $actual = array_values(array_filter(
@@ -36,7 +37,7 @@ $actual = array_values(array_filter(
 sort($expected);
 sort($actual);
 if ($actual !== $expected) {
-    throw new RuntimeException('Adobe API canonical family directory mismatch.');
+    throw new RuntimeException('Adobe API canonical family and provider directory mismatch.');
 }
 
 echo "ADOBE API PHP TESTS: PASS\n";
