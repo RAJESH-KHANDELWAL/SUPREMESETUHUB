@@ -4,20 +4,20 @@
 
 Two independent machine-readable catalog snapshots have been added on branch `audit/adobe-separated-catalogs-20261218`:
 
-- `adobe_global_product_catalog.json` — Adobe India global catalog, source page reports 100 results; 100 visible names recorded.
+- `adobe_global_product_catalog.json` — Adobe India global catalog, source page currently reports 99 results; 99 visible names recorded.
 - `adobe_for_business_product_catalog.json` — Adobe for Business catalog, source page reports 43 results; 43 visible names recorded.
 
 Both files include their own source URL, retrieval date, result counter, listed-name count, and per-entry source URL, catalog position, record type, lifecycle status (left unconfirmed) and API status (not assessed). The Business catalog's Semrush card is retained as a partner listing and explicitly marked as not Adobe-owned.
 
-The older `adobe_product_inventory.json` (generated 2026-11-16) remains a historical merged snapshot and must not be treated as the current canonical source. The older `official_product_catalog.py` is also a prior global-catalog transcription. Consumers should migrate to the two separate JSON snapshots; any compatibility migration must preserve the distinction between catalog cards, bundles, product families, versioned/legacy entries and partner listings.
+The previous draft's 100-item global count was stale: the live Adobe India catalog read on 2026-12-18 currently reports 99 results. The corrected global snapshot removes the unsupported `Capture` entry and aligns the three ColdFusion labels to Adobe's visible card names. The older `adobe_product_inventory.json` (generated 2026-11-16) remains a historical merged snapshot and must not be treated as the current canonical source. The older `official_product_catalog.py` is also a prior global-catalog transcription. Consumers should migrate to the two separate JSON snapshots; any compatibility migration must preserve the distinction between catalog cards, bundles, product families, versioned/legacy entries and partner listings.
 
 Validation performed on the new branch:
 - Added a Python regression test in `test_adobe_core_ecosystem.py` for snapshot separation, counts, unique names, and Semrush partner classification.
-- Global snapshot: 100 listed names; 100 unique names; displayed counter 100.
+- Global snapshot: 99 listed names; 99 unique names; displayed counter 99 (current page read 2026-12-18).
 - Business snapshot: 43 listed names; 43 unique names; displayed counter 43.
 - Semrush: one partner listing; excluded from Adobe-owned product classification.
 
-Important limitation: Adobe's result counter is a page-level result count, not proof of 100/43 unique commercial SKUs, active support, entitlement, API availability or product lifecycle. No lifecycle or API status has been inferred.
+Important limitation: Adobe's result counter is a page-level result count, not proof of 99/43 unique commercial SKUs, active support, entitlement, API availability or product lifecycle. No lifecycle or API status has been inferred.
 
 
 ## Source snapshot
