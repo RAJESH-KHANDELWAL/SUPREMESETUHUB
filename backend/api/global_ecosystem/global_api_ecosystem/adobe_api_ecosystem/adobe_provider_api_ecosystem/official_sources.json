@@ -32,7 +32,7 @@
     "Only Adobe-owned official developer properties substantiate Adobe provider facts.",
     "Preserve the official source URL and the scope of each source; do not infer unsupported APIs from Adobe product names.",
     "A catalog listing or documentation page is not proof of entitlement, credentials, API enablement, successful authentication, or live connectivity.",
-    "Do not claim the Adobe Developer API Catalog is a complete machine-readable inventory of every Adobe API.",
+    "This registry is not a complete machine-readable inventory of every Adobe API.",
     "Keep third-party repositories, GitHub metadata, and SUPREMESETUHUB-generated records out of Adobe provider-source evidence."
   ]
 }
