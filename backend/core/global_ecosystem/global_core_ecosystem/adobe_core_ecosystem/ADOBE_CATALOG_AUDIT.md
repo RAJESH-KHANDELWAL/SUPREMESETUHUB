@@ -27,7 +27,7 @@ A main-branch listing returned 124 direct-child directories:
 - 32 catalog-mapped package directories.
 - 90 unmapped product-named directories.
 
-All 90 unmapped directories contain the same generic `manager.py` and `manager.php` files with identical file blob hashes. They are manager-only scaffolds, not independent product implementations. A separate full-tree check found seven redundant `.gitkeep` placeholders in mapped package directories; all seven have been removed. No package directory or implementation file was deleted. The exact names are recorded in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
+All 90 formerly unmapped directories contain the same generic `manager.py` and `manager.php` file blobs; they are manager-only scaffolds, not independent implementations. On 2026-12-18, all 90 were individually classified against Adobe first-party global/business catalog evidence and the checked-in Adobe catalog snapshot. Results: 54 product/product-line entries, 14 subproducts/editions, 4 capabilities, 2 bundles and 16 versioned/legacy/lifecycle-review entries. Exact per-folder match, parent family, relationship, action and official source URLs are recorded in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`. A separate full-tree check found seven redundant `.gitkeep` placeholders in mapped package directories; all seven have been removed. No product folder was deleted: the safe next step is to consolidate the 20 subproduct/capability/bundle folders and resolve lifecycle for the 16 legacy/versioned entries.
 
 ## CI and test evidence
 - Python tests present: `test_adobe_core_ecosystem.py`, `test_official_adobe_catalogs.py`, and `tests/test_official_source_registry.py`.
@@ -37,8 +37,9 @@ All 90 unmapped directories contain the same generic `manager.py` and `manager.p
 - Latest GitHub Actions run `50275128444` on main commit `0101435fbf45aead1d3bba6e61555a640949aa53` completed successfully. Python regression tests, PHP syntax/contracts and root-to-backend parity all passed. Earlier detailed logs recorded 23 Python tests passed and five PHP suites with zero failures.
 
 ## Required closure work
-1. Classify all 90 manager-only scaffolds using Adobe first-party evidence and decide which are canonical, subproducts, obsolete or unnecessary.
-2. Separate actual Adobe product identities from shared capability domains in the 32-entry catalog.
-3. Latest corrected Python/PHP CI jobs and root-to-backend parity are confirmed successful; rerun after substantive changes.
-4. Re-crawl the Adobe global and business catalogs and update both snapshots atomically from the same retrieval window.
+1. Consolidate the 20 classified subproduct/capability/bundle folders into canonical parent packages after migrating references and tests.
+2. Verify lifecycle/support for 16 versioned, legacy or lifecycle-review entries before retirement decisions.
+3. Separate actual Adobe product identities from shared capability domains in the 32-entry catalog.
+4. Latest corrected Python/PHP CI jobs and root-to-backend parity are confirmed successful; rerun after the new reconciliation test.
+5. Re-crawl the Adobe global and business catalogs and update both snapshots atomically from the same retrieval window.
 5. Add complete per-record provenance; never invent timestamps, lifecycle states, entitlements or API support.
