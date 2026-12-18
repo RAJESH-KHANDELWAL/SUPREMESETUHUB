@@ -1,6 +1,0 @@
-"""schemas metadata manager for Backblaze Cloud API."""
-from pathlib import Path
-import json
-MODULE_ID="schemas"
-def get_metadata(): return json.loads((Path(__file__).resolve().parent/"module.json").read_text(encoding="utf-8"))
-def status(): return {"provider_id":"backblaze","module_id":MODULE_ID,"layer":"API","status":get_metadata()["status"],"live_connection_verified":False}

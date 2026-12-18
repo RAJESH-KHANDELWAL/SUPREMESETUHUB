@@ -1,1 +1,0 @@
-"""Certificates DigitalOcean API package."""

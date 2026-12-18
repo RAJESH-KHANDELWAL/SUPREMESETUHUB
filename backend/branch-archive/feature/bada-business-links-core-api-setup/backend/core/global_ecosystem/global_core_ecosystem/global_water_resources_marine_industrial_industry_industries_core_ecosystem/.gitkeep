@@ -1,3 +1,0 @@
-# Core folder placeholder
-
-This directory contains the global water resources and marine industries core ecosystem. Add core-only domain logic, models, services, and integrations here; keep service-work-business implementation in its dedicated ecosystem folder.

@@ -1,9 +1,0 @@
-"""API category configuration for Corporate Group Relationships."""
-CATEGORY_KEY = "corporate_group_relationships"
-CATEGORY_NAME = "Corporate Group Relationships"
-ECOSYSTEM_ID = "CORPORATE-GROUP-RELATIONSHIPS-API-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM"
-CORE_PACKAGE = "corporate_group_relationships_core_ecosystem"
-IMPLEMENTED_OPERATIONS = ["CATEGORY_STATUS_METADATA"]
-WRITE_OPERATIONS_ENABLED = False
-LIVE_EXTERNAL_INTEGRATION_VERIFIED = False

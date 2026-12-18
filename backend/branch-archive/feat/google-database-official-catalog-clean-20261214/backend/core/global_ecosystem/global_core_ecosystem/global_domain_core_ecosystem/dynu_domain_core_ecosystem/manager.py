@@ -1,6 +1,0 @@
-"""Offline CORE facade: Dynu."""
-PROVIDER_ID="dynu"
-PROVIDER_NAME="Dynu"
-CATEGORY="dynamic_dns"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

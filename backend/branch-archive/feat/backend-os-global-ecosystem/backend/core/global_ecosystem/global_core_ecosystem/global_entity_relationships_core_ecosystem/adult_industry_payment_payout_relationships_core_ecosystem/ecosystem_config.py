@@ -1,8 +1,0 @@
-"""Category configuration for Adult Industry Payment Payout Relationships."""
-CATEGORY_KEY = "adult_industry_payment_payout_relationships"
-CATEGORY_NAME = "Adult Industry Payment Payout Relationships"
-ECOSYSTEM_ID = "ADULT-INDUSTRY-PAYMENT-PAYOUT-RELATIONSHIPS-CORE-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
-IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
-PERSISTENCE_ENABLED = False
-LIVE_INTEGRATION_VERIFIED = False

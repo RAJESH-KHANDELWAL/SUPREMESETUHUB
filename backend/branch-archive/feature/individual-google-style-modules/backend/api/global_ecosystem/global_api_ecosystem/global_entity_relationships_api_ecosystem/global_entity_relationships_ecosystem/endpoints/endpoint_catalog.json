@@ -1,6 +1,0 @@
-{
-  "artifact_type": "API_ENDPOINT_CATALOG",
-  "operations": [],
-  "status": "NO_CATEGORY_ENDPOINTS_IMPLEMENTED",
-  "note": "Add only tested endpoints with explicit request and response schemas."
-}

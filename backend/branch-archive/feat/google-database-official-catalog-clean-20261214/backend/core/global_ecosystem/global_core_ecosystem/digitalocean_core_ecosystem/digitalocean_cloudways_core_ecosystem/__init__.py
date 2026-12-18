@@ -1,1 +1,0 @@
-"""Cloudways DigitalOcean CORE package."""
