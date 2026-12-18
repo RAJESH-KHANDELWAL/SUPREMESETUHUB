@@ -6,7 +6,6 @@
   "description": "UX design, prototypes and handoff; Adobe confirms the product is in maintenance mode.",
   "layer": "core",
   "package_status": "SCAFFOLDED",
-        "product_lifecycle_status": "MAINTENANCE_MODE",
   "product_lifecycle_status": "MAINTENANCE_MODE",
   "directories": [
     "authentication",
