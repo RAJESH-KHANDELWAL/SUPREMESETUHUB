@@ -8,8 +8,8 @@ on:
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
       - "backend/.github/workflows/adobe-ecosystem-master.yml"
@@ -20,8 +20,8 @@ on:
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
       - "backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
       - "backend/.github/workflows/adobe-ecosystem-master.yml"
@@ -49,8 +49,8 @@ jobs:
             /backend/requirements.txt
             /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
             /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
-            /backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/
-            /backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
+            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
             /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
             /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
       - name: Set up Python
@@ -82,8 +82,8 @@ jobs:
             /backend/requirements.txt
             /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
             /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
-            /backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/
-            /backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
+            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
             /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
             /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
       - name: Set up PHP
@@ -111,8 +111,8 @@ jobs:
             /backend/requirements.txt
             /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
             /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
-            /backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/
-            /backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/
+            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
+            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
             /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
             /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
       - name: Verify mirrored entry points exist
