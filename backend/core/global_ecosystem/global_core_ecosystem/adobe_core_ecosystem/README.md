@@ -41,7 +41,7 @@ Catalog registration, API-family mapping or scaffold presence does not prove ent
 
 ## Classification of all 32 canonical entries — 2026-12-18
 - All 32 canonical catalog entries are now individually classified and recorded in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
-- 19 entries are currently listed Adobe products, product families or product services; 1 entry (Adobe XD) is a legacy/lifecycle-review reference.
+- 20 entries are official Adobe products, product families or product services; Adobe XD is included as an official product in maintenance mode.
 - 12 entries are shared platform/capability domains (for example Admin Console, identity, licensing, developer platform, accessibility, localization, security and regional metadata); these are not represented as standalone commercial products.
-- Adobe XD is marked `NOT_LISTED_IN_CURRENT_CATALOG_LIFECYCLE_REVIEW`; current availability is not asserted.
+- Adobe XD is marked `OFFICIAL_PRODUCT_MAINTENANCE_MODE`; Adobe confirms continued support for existing customers but no ongoing feature development.
 - Runtime catalog records now expose `classification`, `official_status` and `standalone_product`. These remain metadata scaffolds, not live product integrations.
