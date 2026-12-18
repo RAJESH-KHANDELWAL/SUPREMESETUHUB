@@ -104,3 +104,14 @@ jobs:
           for file in .github/workflows/workflow_backend_foundation.yml .github/workflow/workflow_backend_foundation.yml workflow/workflow_backend_foundation.yml backend/.github/workflows/workflow_backend_foundation.yml backend/.github/workflow/workflow_backend_foundation.yml backend/workflow/workflow_backend_foundation.yml; do
             ruby -e 'require "yaml"; YAML.parse_file(ARGV.fetch(0))' "$file"
           done
+          for legacy in \
+            continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation \
+            backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation \
+            continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_foundation_ecosystem \
+            backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_foundation_ecosystem; do
+            test ! -e "$legacy"
+          done
+          test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.py
+          test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php
+          test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.py
+          test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php
