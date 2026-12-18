@@ -1,4 +1,6 @@
 """Structural and behavior tests for the Adobe Core Ecosystem."""
+import json
+from pathlib import Path
 from .catalog import get_adobe_core_catalog
 from .domain_catalog import adobe_domain_summary, list_adobe_domain_inventory
 from .domain_runtime import AdobeCoreDomainManager
@@ -71,3 +73,29 @@ def test_provider_governance_package_matches_google_domain_manager_pattern():
     assert offerings["offerings"][0]["provider"] == "adobe"
     assert status["live_connections_verified"] == 0
     assert status["api_calls_performed"] == 0
+
+
+def test_global_and_business_product_catalogs_are_separate_and_source_scoped():
+    package_dir = Path(__file__).resolve().parent
+    global_catalog = json.loads((package_dir / "adobe_global_product_catalog.json").read_text(encoding="utf-8"))
+    business_catalog = json.loads((package_dir / "adobe_for_business_product_catalog.json").read_text(encoding="utf-8"))
+
+    assert global_catalog["catalog_scope"] == "global"
+    assert global_catalog["displayed_result_count"] == 99
+    assert global_catalog["listed_name_count"] == 99
+    assert len(global_catalog["entries"]) == 99
+    assert len({entry["name"] for entry in global_catalog["entries"]}) == 99
+
+    assert business_catalog["catalog_scope"] == "adobe_for_business"
+    assert business_catalog["displayed_result_count"] == 43
+    assert business_catalog["listed_name_count"] == 43
+    assert len(business_catalog["entries"]) == 43
+    assert len({entry["name"] for entry in business_catalog["entries"]}) == 43
+
+    partner_entries = [
+        entry for entry in business_catalog["entries"]
+        if entry["record_type"] == "partner_listing_not_adobe_owned"
+    ]
+    assert [entry["name"] for entry in partner_entries] == ["Semrush"]
+    assert all(entry["api_status"] == "not_assessed" for entry in global_catalog["entries"])
+    assert all(entry["api_status"] == "not_assessed" for entry in business_catalog["entries"])
