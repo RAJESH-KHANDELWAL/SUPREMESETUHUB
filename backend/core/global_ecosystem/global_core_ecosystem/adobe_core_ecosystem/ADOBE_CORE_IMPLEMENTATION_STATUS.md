@@ -30,15 +30,16 @@
 ## Runtime and validation status
 - Live Adobe connections verified: 0.
 - Product-specific entitlements, scopes and production API integrations remain unverified.
-- Static source inspection completed for the manager, catalog, domain runtime, source registry and Python/PHP test entry points.
+- Static source inspection completed for the manager, catalog, domain runtime, source registry, Python/PHP tests and mirrored CI runners.
 - Python and PHP tests have **not** been executed in this audit; no pass result is claimed.
-- The Adobe master workflow references CI runner files under `backend/continuous_integration/ci_adobe_ecosystem/` and `continuous_integration/ci_adobe_ecosystem/`; those directories/files were not found at the referenced paths on `main`. The workflow therefore needs repair before it can serve as evidence of an Adobe test pass.
+- Canonical CI runners exist at `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/` and `continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/`.
+- The Adobe master workflow previously referenced incorrect shallower paths. Its runner paths have now been corrected; the resulting GitHub Actions run must still complete successfully before CI is marked passed.
 
 ## Remaining work before final approval
 1. Reconcile the 90 additional product-named directories against official Adobe sources and the 32-family canonical catalog.
-2. Repair the missing CI runner paths and run Python and PHP tests in GitHub Actions.
+2. Execute the corrected Adobe Python/PHP CI workflow and inspect all job results.
 3. Correct the stale business-catalog source URL and refresh both catalog snapshots together.
 4. Add per-record source IDs, exact URLs, retrieval timestamps and access/licensing status without fabricating missing evidence.
-5. Align README, implementation status, test names and CI runner paths after the actual CI layout is restored.
+5. Reconcile product package ownership, documentation and tests after the source-backed product map is approved.
 
 Repository structure and code presence are not runtime validation. A catalog mapping is not proof of endpoint, entitlement or live connectivity.
