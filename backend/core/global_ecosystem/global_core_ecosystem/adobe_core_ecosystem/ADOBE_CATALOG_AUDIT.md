@@ -5,7 +5,7 @@ The checked-in inventory combines entries from:
 - [Adobe global product catalog](https://www.adobe.com/products/catalog.html)
 - [Adobe for Business product catalog](https://business.adobe.com/products)
 
-The snapshots are not synchronized: `adobe_product_inventory.json` declares `generated_at: 2026-11-16`, while `official_product_catalog.py` declares `CATALOGUE_SNAPSHOT_DATE = "2026-11-30"`. The inventory also retains the older `https://business.adobe.com/products.html` URL. The 119-entry merged inventory is a historical snapshot, not a verified current catalogue.
+The snapshots are not synchronized: `adobe_product_inventory.json` declares `generated_at: 2026-11-16`, while `official_product_catalog.py` declares `CATALOGUE_SNAPSHOT_DATE = "2026-11-30"`. The inventory URL has been corrected to the canonical `https://business.adobe.com/products` endpoint, but the two datasets still require a same-window refresh. The 119-entry merged inventory is a historical snapshot, not a verified current catalogue.
 
 ## Authority and provenance
 - `adobe_official_data_sources.json` declares `ADOBE_FIRST_PARTY_ONLY`.
