@@ -33,7 +33,7 @@
       "owner": "Adobe",
       "url": "https://developer.adobe.com/developer-console/docs/guides/authentication/",
       "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/",
-      "scope": "Official overview of Adobe API authentication models. Authentication requirements must be evaluated per API and project; documentation alone does not establish a working integration."
+      "scope": "Official overview of user, server-to-server, API key, and admin authentication models. Requirements must be evaluated per API and project."
     },
     {
       "source_id": "adobe_oauth_server_to_server",
@@ -49,15 +49,15 @@
       "owner": "Adobe",
       "url": "https://developer.adobe.com/developer-console/docs/guides/authentication/UserAuthentication/",
       "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/UserAuthentication/",
-      "scope": "Official user-delegated OAuth guidance. Confirm the current flow and scopes for each Adobe API before implementation."
+      "scope": "Official user-delegated OAuth guidance using authorization-code consent flows. Confirm the current credential type and scopes for each API."
     },
     {
       "source_id": "adobe_api_key_authentication",
       "name": "Adobe API Key Authentication",
       "owner": "Adobe",
-      "url": "https://developer.adobe.com/developer-console/docs/guides/authentication/ApiKeyAuthentication/",
-      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/ApiKeyAuthentication/",
-      "scope": "Official API-key authentication guidance; do not treat an API key as proof of product entitlement or complete authorization."
+      "url": "https://developer.adobe.com/developer-console/docs/guides/authentication/APIKeyAuthentication/",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/APIKeyAuthentication/",
+      "scope": "Official API-key credential guidance for Adobe services that support workflows without access tokens. An API key identifies an application; it does not itself authenticate a user or prove product entitlement."
     },
     {
       "source_id": "adobe_developer_services_overview",
