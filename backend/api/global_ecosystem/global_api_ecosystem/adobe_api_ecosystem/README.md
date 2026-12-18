@@ -2,7 +2,7 @@
 
 Canonical Adobe API provider catalog for SUPREMESETUHUB.
 
-## API families (8)
+## Canonical API families
 
 | Family | Responsibility |
 |---|---|
@@ -14,6 +14,10 @@ Canonical Adobe API provider catalog for SUPREMESETUHUB.
 | Commerce | Adobe Commerce APIs for deployed/authorized instances |
 | Video and Frame.io | Media collaboration and Frame.io APIs |
 | OAuth and Identity | OAuth configuration boundary and Developer Console metadata |
+
+Only these eight documented API-family boundaries belong directly under this API ecosystem. Adobe applications and products are not automatically APIs. Product-only placeholder directories with generic, identical managers have been removed rather than implying unsupported API availability.
+
+The official Experience Platform reference snapshot currently lists 26 API names. That is a reference inventory, not 26 implemented endpoints and not a complete inventory of every Adobe API. See `official_api_reference_catalog.py` and its official source link.
 
 Each family has a Python adapter boundary, machine-readable API contract and offline contract test. A blank endpoint catalog is intentional until exact endpoints, API versions, OAuth scopes and entitlements are verified against applicable official Adobe documentation.
 
