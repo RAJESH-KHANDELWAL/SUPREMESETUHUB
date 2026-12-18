@@ -34,8 +34,9 @@
       "DEVELOPER_PLATFORM": 1,
       "REGIONAL_PLATFORM_CAPABILITY": 1
     },
-    "canonical_commercial_product_or_family_entries": 20,
-    "canonical_shared_capability_or_platform_domains": 12
+    "canonical_commercial_product_or_family_entries": 19,
+    "canonical_shared_capability_or_platform_domains": 12,
+    "canonical_legacy_product_review_entries": 1
   },
   "policy": "Do not treat generic managers as product implementations. Keep official products; consolidate editions, capabilities, bundles and aliases under canonical product families; retain legacy entries only as lifecycle references. Do not delete any folder solely from name matching.",
   "canonical_catalog_packages": [
@@ -2200,5 +2201,5 @@
       }
     }
   ],
-  "classification_methodology": "All 90 folders were matched individually against Adobe first-party global/business catalog evidence and the checked-in Adobe catalog snapshot. Classification distinguishes product, product line, subproduct, capability, bundle, versioned/legacy listing. This is product identity classification only; it does not validate APIs, entitlements, live connections or implementation quality. Generic manager.py/manager.php files remain identical scaffolds. The 32 canonical entries were individually classified on 2026-12-18 as official products/product families/services, legacy product review, or shared platform/capability domains. The 12 shared domains are internal architectural domains, not independently verified Adobe commercial products. Adobe XD is retained as a lifecycle-review reference because it is absent from the current visible product catalogue; current availability is not asserted."
+  "classification_methodology": "All 90 folders were matched individually against Adobe first-party global/business catalog evidence and the checked-in Adobe catalog snapshot. Classification distinguishes product, product line, subproduct, capability, bundle, versioned/legacy listing. This is product identity classification only; it does not validate APIs, entitlements, live connections or implementation quality. Generic manager.py/manager.php files remain identical scaffolds. The 32 canonical entries were individually classified on 2026-12-18 as official products/product families/services, legacy product review, or shared platform/capability domains. The 12 shared domains are internal architectural domains, not independently verified Adobe commercial products. Adobe XD is retained as a lifecycle-review reference because it is absent from the current visible product catalogue; current availability is not asserted. Count clarification: 19 entries are currently listed Adobe products/product families/services; one additional entry (Adobe XD) is a legacy/lifecycle-review reference, not counted as a currently listed offering."
 }
