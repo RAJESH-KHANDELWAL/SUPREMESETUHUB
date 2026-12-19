@@ -81,16 +81,30 @@ def test_each_owner_has_a_dedicated_ci_folder_with_python_php_and_manifest():
         assert (directory / "README.md").is_file()
 
 
-def test_each_owner_ci_folder_has_workflow_and_python_php_tests():
-    base = BACKEND / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem"
-    folders = (
-        "ci_rajeshkhandelwalofficial",
-        "ci_rajeshkhandelwal",
-        "ci_drrajeshkhandelwalibcofficial",
-        "ci_drrajeshkhandelwalibc",
-    )
-    for folder in folders:
-        directory = base / folder
-        assert (directory / "workflow" / f"ci_{folder}.yml").is_file()
-        assert (directory / "test" / f"test_{folder}.py").is_file()
-        assert (directory / "test" / f"test_{folder}.php").is_file()
+def test_each_profile_uses_separate_backend_workflow_test_py_and_php_layers():
+    profiles = {
+        "rajeshkhandelwalofficial": "USR-D8F77F36D3194FA5",
+        "rajeshkhandelwal": "USR-B7E009D3DA7E9D2A",
+        "drrajeshkhandelwalibcofficial": "USR-3859A1C466C19F8F",
+        "drrajeshkhandelwalibc": "USR-7AD11C3BDCCDB5F9",
+    }
+    workflow = BACKEND / "workflow/global_ecosystem/global_workflow_ecosystem/workflow_supreme_owner_admin_profiles"
+    py = BACKEND / "py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles"
+    php = BACKEND / "php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles"
+    tests = BACKEND / "test/global_test_ecosystem/supreme_owner_admin_profiles"
+    ci = BACKEND / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem"
+    for profile, user_id in profiles.items():
+        assert (workflow / profile / f"workflow_{profile}.yml").is_file()
+        module = py / profile / f"{profile}.py"
+        assert module.is_file()
+        assert (py / profile / "profile.json").is_file()
+        assert (php / profile / f"{profile}.php").is_file()
+        assert (tests / profile / f"test_{profile}.py").is_file()
+        assert (tests / profile / f"test_{profile}.php").is_file()
+        manifest = json.loads((py / profile / "profile.json").read_text(encoding="utf-8"))
+        assert manifest["user_id"] == user_id
+        assert manifest["role_id"] == "SUPREME_OWNER_ADMIN"
+        assert manifest["status"] == "PENDING_ACCOUNT_VERIFICATION"
+        ci_folder = ci / f"ci_{profile}"
+        assert not (ci_folder / "workflow").exists()
+        assert not (ci_folder / "test").exists()
