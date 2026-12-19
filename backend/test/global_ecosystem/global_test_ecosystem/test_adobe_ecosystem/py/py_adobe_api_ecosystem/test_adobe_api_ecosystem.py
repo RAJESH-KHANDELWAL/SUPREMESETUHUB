@@ -61,7 +61,7 @@ def test_all_eight_family_contract_fixtures_exist():
         for endpoint in contract["endpoint_catalog"]:
             assert endpoint["method"] in {"GET", "POST", "PUT", "PATCH", "DELETE"}
             assert endpoint["path"].startswith("/")
-            assert endpoint["source_url"].startswith("https://developer.adobe.com/")
+            assert endpoint["source_url"].startswith(("https://developer.adobe.com/", "https://experienceleague.adobe.com/"))
         assert contract["live_connection_verified"] is False
         assert contract["entitlement_verified"] is False
 

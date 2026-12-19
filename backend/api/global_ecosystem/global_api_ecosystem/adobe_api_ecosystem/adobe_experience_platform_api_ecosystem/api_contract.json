@@ -6,8 +6,65 @@
   "base_url_environment_variable": "ADOBE_EXPERIENCE_PLATFORM_BASE_URL",
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
-  "endpoint_catalog": [],
-  "endpoint_catalog_status": "OFFICIAL_API_FAMILY_INDEXED_ENDPOINT_ENUMERATION_IN_PROGRESS",
+  "endpoint_catalog": [
+    {
+      "method": "GET",
+      "path": "/batches",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/tutorials/dataset-data",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/dataSetFiles",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/tutorials/dataset-data",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/dataSets",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/filter-data",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/dataSets/{DATASET_ID}",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/enable-for-profile",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/batches",
+      "base_url": "https://platform.adobe.io/data/foundation/import",
+      "api_family": "Batch Ingestion",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/create",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/batches/{BATCH_ID}?action=COMPLETE",
+      "base_url": "https://platform.adobe.io/data/foundation/import",
+      "api_family": "Batch Ingestion",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/create",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/batches/{BATCH_ID}/files",
+      "base_url": "https://platform.adobe.io/data/foundation/export",
+      "api_family": "Data Access",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/api",
+      "verified_against_official_docs": true
+    }
+  ],
+  "endpoint_catalog_status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_3_OF_27_API_SUBFAMILIES",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -17,7 +74,8 @@
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
     "Adobe's official Experience Platform API reference is a collection of distinct API specifications. Select target API subfamilies before cataloging routes; no universal endpoint list is inferred.",
-    "Scope expanded to the full official Adobe Experience Platform API reference index; each subfamily must be enumerated from its own current Adobe API reference, including its own base path, version, methods, schemas and permissions. Do not collapse them into one guessed base URL."
+    "Scope expanded to the full official Adobe Experience Platform API reference index; each subfamily must be enumerated from its own current Adobe API reference, including its own base path, version, methods, schemas and permissions. Do not collapse them into one guessed base URL.",
+    "Initial route catalog covers Catalog Service, Batch Ingestion and Data Access only. Other indexed subfamilies remain to be enumerated; this is not a complete Experience Platform catalog."
   ],
   "official_documentation_url": "https://developer.adobe.com/experience-platform-apis/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/experience-platform-apis/",
