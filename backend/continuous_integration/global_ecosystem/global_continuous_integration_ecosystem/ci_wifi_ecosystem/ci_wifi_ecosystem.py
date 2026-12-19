@@ -8,11 +8,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[5]
 PACKAGES = {
-    "wifi": "backend/wifi/global_ecosystem/global_wifi_ecosystem/test/py/test_catalog.py",
-    "core": "backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/test/py/test_contract.py",
-    "engine": "backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/test/py/test_contract.py",
-    "config": "backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/test/py/test_contract.py",
-    "provider": "backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/test/py/test_contract.py",
+    "wifi": "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_wifi_ecosystem/test_wifi_wifi_ecosystem.py",
+    "core": "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_core_ecosystem/test_wifi_core_ecosystem.py",
+    "engine": "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_engine_ecosystem/test_wifi_engine_ecosystem.py",
+    "config": "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_config_ecosystem/test_wifi_config_ecosystem.py",
+    "provider": "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_provider_ecosystem/test_wifi_provider_ecosystem.py",
 }
 
 def main() -> int:
