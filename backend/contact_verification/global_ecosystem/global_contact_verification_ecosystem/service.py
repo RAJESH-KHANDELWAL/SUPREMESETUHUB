@@ -140,6 +140,10 @@ class ContactVerificationService:
         changes = self._canonical_changes(identity_changes) if purpose == "IDENTITY_CHANGE" else {}
         if purpose != "IDENTITY_CHANGE" and identity_changes:
             raise ValueError("Identity changes can only be bound to IDENTITY_CHANGE challenges.")
+        if "email" in changes and (
+            channel != "EMAIL" or target.casefold() != changes["email"].casefold()
+        ):
+            raise ValueError("A new email address must be verified through that exact email address.")
 
         now = int(time.time())
         recent = self.database.fetchone(
