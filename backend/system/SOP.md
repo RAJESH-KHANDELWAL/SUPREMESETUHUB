@@ -137,3 +137,54 @@ This SOP is considered operational only when:
 6. A dry run proves that the system reports accurately without performing unauthorized actions.
 
 **Important:** Creating this SOP and its work list documents the required process. It does not, by itself, enable autonomous GitHub changes, scheduled execution, email/WhatsApp notifications or production operations.
+
+
+## 8. SUPREMESETUHUB platform and user-space operating requirements
+
+This section tracks the product requirements for the SUPREMESETUHUB main foundation and its independently managed user spaces. These are requirements to design, implement and verify; they must not be reported as live features until evidence exists.
+
+### 8.1 Confirmed product rules
+- SUPREMESETUHUB remains the platform's main foundation and central owner-controlled system.
+- Each eligible user receives **one free space only**, with a **46 GB platform storage quota**.
+- Additional spaces are paid purchases; do not create multiple free spaces for one user.
+- The introductory free period is **one year**, not lifetime. Monthly and yearly paid plans are in scope; a lifetime plan is not currently planned.
+- Payments must support customers in Bharat and the Global World, subject to supported gateways, currencies, tax and compliance checks.
+- Users may manage their own space, work/business, team, roles and permissions independently. Buying a space does not transfer ownership of the SUPREMESETUHUB platform.
+- Users may use their own brand, logo, colors and custom domain (after verification and technical setup).
+- Users may build websites/software/apps themselves or use platform tools, and may sell products/services through their spaces.
+- Space transfer/resale and storage resale are requested features; implement only with verified ownership transfer, billing, audit history, capacity checks and applicable policy controls.
+- Users should be able to export and back up their own data; platform-managed backup and restore must also be implemented and tested.
+- The platform should automate subscription billing, entitlements, quota allocation/metering, renewals, invoices and eligible commissions rather than requiring manual per-user administration.
+- Referral, affiliate, direct-selling and reseller commissions must be tied to genuine product/service transactions with transparent terms; prohibit recruitment-only rewards and obtain legal review for applicable markets.
+
+### 8.2 Gmail identity and storage distinction — decision required
+- Record Gmail address as a possible sign-in/identity method only after the authentication design is approved.
+- The 46 GB requirement currently means a **platform-managed quota for the user's one free SUPREMESETUHUB space**.
+- Do not claim that SUPREMESETUHUB can increase the user's actual Gmail mailbox quota or Google Drive quota. Those are separate Google services and require supported Google products, APIs, permissions and commercial terms.
+- Before implementation, obtain owner confirmation whether Gmail is only the login identifier, whether Google sign-in is required, or whether a supported Google storage integration is intended.
+- Never request or store a user's Gmail password. Use a supported OAuth flow and least-privilege scopes if Google integration is approved.
+
+### 8.3 Required implementation sequence
+1. Finalize product decisions and unresolved owner questions; record them in the decision register.
+2. Define tenant/space identity, unique system ID, display name, ownership and one-free-space enforcement.
+3. Design authentication, email verification and optional Google OAuth without collecting provider passwords.
+4. Design subscription plans, one-year free entitlement, monthly/yearly billing, payment gateway integration and webhook verification.
+5. Build storage quota service for the 46 GB free allocation, paid add-on capacity, usage metering, quota enforcement and alerts.
+6. Build additional-space purchase and lifecycle management.
+7. Build space transfer/resale workflow with identity checks, seller/buyer consent, payment settlement, data handover and audit logs.
+8. Build storage marketplace/reseller workflow with actual capacity reservation, allocation, commission ledger and refund/reversal handling.
+9. Build tenant-isolated dashboard for billing, storage, team, customers, reports and settings.
+10. Implement white-label branding, custom-domain verification, TLS and tenant routing.
+11. Implement export, scheduled backups, restore tests, retention and deletion controls.
+12. Implement product/service sales, affiliate/referral/direct-selling/reseller accounting and compliance controls.
+13. Add unit, integration, security, billing, quota, tenancy and recovery tests; verify staging before any production launch.
+14. Publish an evidence-based readiness report and clearly separate designed, implemented, tested, deployed and live-connected features.
+
+### 8.4 Operating controls
+- Enforce one free space per verified account using a server-side entitlement rule, not a client-side check.
+- Treat 46 GB as a quota allocation; physical storage capacity, redundancy and cost must be capacity-planned.
+- Never promise unlimited or guaranteed capacity beyond actual infrastructure and provider commitments.
+- Billing webhooks must be authenticated, idempotent and auditable; reconcile payments and entitlements.
+- Storage usage and reseller commissions must be derived from verified records, not user-submitted claims.
+- Tenant data must remain isolated. Provide explicit access controls, export, retention and deletion policies.
+- Do not activate paid plans, live payments, Google integrations, resale, or production data migration without the required owner approvals and tests.
