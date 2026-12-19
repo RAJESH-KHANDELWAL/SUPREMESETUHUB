@@ -14,6 +14,10 @@ on:
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
       - ".github/workflows/global-wifi-ecosystems.yml"
       - "backend/.github/workflows/global-wifi-ecosystems.yml"
+      - ".github/workflow/global-wifi-ecosystems.yml"
+      - "backend/.github/workflow/global-wifi-ecosystems.yml"
+      - "workflow/global-wifi-ecosystems.yml"
+      - "backend/workflow/global-wifi-ecosystems.yml"
   pull_request:
     branches: [main]
     paths:
@@ -27,6 +31,10 @@ on:
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
       - ".github/workflows/global-wifi-ecosystems.yml"
       - "backend/.github/workflows/global-wifi-ecosystems.yml"
+      - ".github/workflow/global-wifi-ecosystems.yml"
+      - "backend/.github/workflow/global-wifi-ecosystems.yml"
+      - "workflow/global-wifi-ecosystems.yml"
+      - "backend/workflow/global-wifi-ecosystems.yml"
   workflow_dispatch:
 
 permissions:
