@@ -8,7 +8,7 @@ from copy import deepcopy
 DISPLAY_NAME = "👑 RAJESH KHANDELWAL OFFICIAL 👑"
 BRAND_ICONS = {"left": "👑", "right": "👑"}
 USERNAME = "RAJESHKHANDELWALOFFICIAL"
-INSTAGRAM_USERNAME = "RAJESHKHANDELWALOFFICIALS"
+INSTAGRAM_USERNAME = "RAJESHKHANDELWALOFFICIAL"
 DOMAIN_NAME = "rajeshkhandelwalofficial.com"
 WEBSITE_URL = "https://rajeshkhandelwalofficial.com/"
 GLOBAL_ECOSYSTEM_URL = "https://rajeshkhandelwalofficial.com/global-business-ecosystem/"
@@ -200,7 +200,7 @@ URL_DIRECTORY = {
 
 SOCIAL_PROFILES = {
     "facebook": {"username": USERNAME, "url": "https://www.facebook.com/RAJESHKHANDELWALOFFICIAL", "verification_status": "profile_url_not_account_verified"},
-    "instagram": {"username": INSTAGRAM_USERNAME, "url": "https://www.instagram.com/RAJESHKHANDELWALOFFICIALS/", "verification_status": "profile_url_not_account_verified"},
+    "instagram": {"username": INSTAGRAM_USERNAME, "url": "https://www.instagram.com/RAJESHKHANDELWALOFFICIAL/", "verification_status": "profile_url_not_account_verified"},
     "whatsapp": {"url": WHATSAPP_URL, "phone_number": "+917611967229", "verification_status": "phone_link_from_user_context"},
     "website": {"domain": DOMAIN_NAME, "url": WEBSITE_URL, "ecosystem_url": GLOBAL_ECOSYSTEM_URL, "verification_status": "domain_from_user_context_live_status_not_checked"},
     "linkedin": {"url": "https://www.linkedin.com/", "verification_status": "profile_url_pending"},
