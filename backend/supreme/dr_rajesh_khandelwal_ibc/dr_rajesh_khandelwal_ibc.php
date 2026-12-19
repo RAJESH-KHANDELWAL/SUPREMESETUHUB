@@ -17,7 +17,7 @@ return [
     'status' => 'INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED',
     'display_name' => '👑 DR RAJESH KHANDELWAL IBC 👑',
     'brand_icons' => ['left' => '👑', 'right' => '👑'],
-    'username' => 'DRRAJESHKHANDELWALIBC',
+    'username' => '👑 DR RAJESH KHANDELWAL IBC 👑',
     'domain_name' => 'drrajeshkhandelwalibc.com',
     'gmail_id_name' => 'DRRAJESHKHANDELWALIBC@GMAIL.COM',
     'tagline' => '🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠',
