@@ -7,7 +7,7 @@
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
   "endpoint_catalog": [],
-  "endpoint_catalog_status": "BLOCKED_API_SUBFAMILY_SELECTION_REQUIRED",
+  "endpoint_catalog_status": "OFFICIAL_API_FAMILY_INDEXED_ENDPOINT_ENUMERATION_IN_PROGRESS",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -16,11 +16,41 @@
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
-    "Adobe's official Experience Platform API reference is a collection of distinct API specifications. Select target API subfamilies before cataloging routes; no universal endpoint list is inferred."
+    "Adobe's official Experience Platform API reference is a collection of distinct API specifications. Select target API subfamilies before cataloging routes; no universal endpoint list is inferred.",
+    "Scope expanded to the full official Adobe Experience Platform API reference index; each subfamily must be enumerated from its own current Adobe API reference, including its own base path, version, methods, schemas and permissions. Do not collapse them into one guessed base URL."
   ],
   "official_documentation_url": "https://developer.adobe.com/experience-platform-apis/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/experience-platform-apis/",
   "api_version_and_deployment": "Multiple API families; version and endpoint base URL must be taken from each linked API reference, not assigned one version to the whole platform.",
   "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
-  "entitlement_notes": "Experience Platform organization/environment, sandbox and product profile permissions must be confirmed per API."
+  "entitlement_notes": "Experience Platform organization/environment, sandbox and product profile permissions must be confirmed per API.",
+  "api_subfamilies": [
+    "Access Control",
+    "Audit Query",
+    "Batch Ingestion",
+    "Catalog Service",
+    "Data Access",
+    "Data Distiller Authorization",
+    "Data Hygiene",
+    "Data Prep",
+    "Dataset Service",
+    "Destination Authoring (Destination SDK)",
+    "Flow Service - Sources",
+    "Flow Service - Destinations",
+    "Identity Service",
+    "MTLS Service",
+    "Observability Insights",
+    "Policy Service",
+    "Privacy Service",
+    "Query Service",
+    "Reactor",
+    "Real-Time Customer Profile",
+    "Sandbox",
+    "Schema Registry",
+    "Segmentation Service",
+    "Sensei Machine Learning",
+    "Streaming Ingestion",
+    "Unified Tags",
+    "Edge Network"
+  ]
 }
