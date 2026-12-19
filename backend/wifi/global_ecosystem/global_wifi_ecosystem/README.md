@@ -3,7 +3,7 @@
 **Canonical path:** `backend/wifi/global_ecosystem/global_wifi_ecosystem/`
 
 ## Purpose
-Top-level WiFi domain: composes Core, Engine, Config and Provider capabilities into one governed WiFi system.
+Top-level WiFi domain: composes the dedicated WiFi Core, Engine, Config and Provider ecosystems into one governed WiFi system.
 
 ## Connected Backend ecosystems
 
@@ -11,9 +11,9 @@ Top-level WiFi domain: composes Core, Engine, Config and Provider capabilities i
 - **WiFi Core:** `backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/`
 - **WiFi Engine:** `backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/`
 - **WiFi Config:** `backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/`
-- **WiFi Provider:** `backend/provider/global_ecosystem/global_provider_ecosystem/wifi/global_ecosystem/global_wifi_provider_ecosystem/`
+- **WiFi Provider:** `backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/`
 
-The Core, Engine and Config WiFi ecosystems are nested under their corresponding shared Backend ecosystems. The Provider ecosystem is nested under the Backend Provider ecosystem and then its WiFi domain.
+Core, Engine and Config each contain their own WiFi-specific ecosystem under the corresponding shared Backend ecosystem. Provider contains its WiFi-specific ecosystem directly under the shared Backend Provider ecosystem. These are separate domain boundaries; do not create duplicate WiFi ecosystems elsewhere.
 
 ## WiFi responsibilities
 
