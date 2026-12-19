@@ -7,7 +7,7 @@
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
   "endpoint_catalog": [],
-  "endpoint_catalog_status": "BLOCKED_DEPLOYMENT_VARIANT_REQUIRED",
+  "endpoint_catalog_status": "OFFICIAL_DEPLOYMENT_VARIANTS_INDEXED_ENDPOINT_ENUMERATION_IN_PROGRESS",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -16,11 +16,45 @@
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
-    "PaaS/on-prem REST and Commerce as a Cloud Service differ in routes, URL shape and authentication. Confirm deployment before adding endpoints."
+    "PaaS/on-prem REST and Commerce as a Cloud Service differ in routes, URL shape and authentication. Confirm deployment before adding endpoints.",
+    "Scope expanded to all official deployment variants and API families. SaaS and PaaS/on-prem REST endpoint sets differ; SaaS customer and guest REST APIs are not available as in PaaS/on-prem. GraphQL and Commerce Optimizer APIs must be cataloged separately from REST."
   ],
   "official_documentation_url": "https://developer.adobe.com/commerce/webapi/rest/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/commerce/webapi/rest/authentication/",
   "api_version_and_deployment": "PaaS/on-prem REST and Commerce as a Cloud Service have materially different endpoint sets and URL patterns; exact deployment and API version must be confirmed.",
   "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
-  "entitlement_notes": "Requires an entitled Commerce deployment. SaaS requires IMS auth; PaaS/on-prem supports its documented token/OAuth mechanisms."
+  "entitlement_notes": "Requires an entitled Commerce deployment. SaaS requires IMS auth; PaaS/on-prem supports its documented token/OAuth mechanisms.",
+  "deployment_variants": [
+    {
+      "name": "Adobe Commerce as a Cloud Service (SaaS)",
+      "rest_base_url_pattern": "https://<server>.api.commerce.adobe.com/<tenant-id>/<endpoint>",
+      "authentication": "Adobe IMS access token; Store header defines store scope",
+      "official_documentation_url": "https://developer.adobe.com/commerce/webapi/rest/"
+    },
+    {
+      "name": "Adobe Commerce on Cloud (PaaS)",
+      "rest_base_url_pattern": "https://<host>/rest/<store-view-code>/<endpoint>",
+      "authentication": "PaaS documented auth methods; OAuth 1.0a for integrations and token auth where documented",
+      "official_documentation_url": "https://developer.adobe.com/commerce/webapi/rest/"
+    },
+    {
+      "name": "Adobe Commerce on-premises",
+      "rest_base_url_pattern": "https://<host>/rest/<store-view-code>/<endpoint>",
+      "authentication": "On-premises documented auth methods; OAuth 1.0a for integrations and token auth where documented",
+      "official_documentation_url": "https://developer.adobe.com/commerce/webapi/rest/"
+    },
+    {
+      "name": "Magento Open Source (related framework compatibility)",
+      "rest_base_url_pattern": "https://<host>/rest/<store-view-code>/<endpoint>",
+      "authentication": "Framework documentation; keep distinct from Adobe Commerce entitlement",
+      "official_documentation_url": "https://developer.adobe.com/commerce/webapi/rest/"
+    }
+  ],
+  "api_families": [
+    "Commerce Foundation GraphQL APIs",
+    "Storefront Services GraphQL APIs",
+    "Commerce Optimizer Merchandising Services GraphQL APIs",
+    "Commerce Optimizer Data Ingestion REST APIs",
+    "Adobe Commerce REST APIs"
+  ]
 }
