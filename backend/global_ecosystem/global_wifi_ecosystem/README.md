@@ -1,13 +1,18 @@
-# Global WiFi Ecosystem
+# Legacy WiFi Ecosystem Namespace
 
-## Scope
+This directory is retained only for backward compatibility with the earlier backend-wide namespace.
 
-Wireless network coordination: Wi-Fi discovery, network profiles, access-point and router integrations, connection diagnostics, security configuration metadata, and connectivity monitoring. Never store plaintext Wi-Fi passwords.
+## Canonical location
+The active WiFi domain is now:
 
-## Architecture boundary
+`backend/wifi/global_ecosystem/global_wifi_ecosystem/`
 
-This directory is a backend global ecosystem namespace. Provider-specific APIs, authentication, authorization, credentials, runtime services, persistence, and network/device operations must remain in their separately owned layers. Use official provider documentation, least-privilege access, secure secret storage, and explicit consent for account or network access.
+Its dedicated supporting ecosystems are:
+- `backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/`
+- `backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/`
+- `backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/`
+- `backend/provider/global_ecosystem/global_provider_ecosystem/wifi/global_ecosystem/global_wifi_provider_ecosystem/`
 
-## Implementation status
+Do not add new WiFi implementation files here. Keep this namespace only until imports and references have been audited for a safe migration.
 
-Namespace scaffold only. No live provider integration, credential handling, network scan, message delivery, file transfer, or device operation is implemented or claimed here.
+No live WiFi scanning, credential retrieval, device control or router integration is implemented or claimed by this legacy namespace.
