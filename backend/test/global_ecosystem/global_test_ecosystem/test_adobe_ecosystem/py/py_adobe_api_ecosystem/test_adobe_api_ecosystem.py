@@ -1,10 +1,15 @@
 from pathlib import Path
+import io
 import json
 
 import pytest
 
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.official_api_reference_catalog import API_NAMES, get_catalog
-from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.auth import oauth_readiness
+from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.auth import (
+    AdobeOAuthError,
+    AdobeOAuthServerToServerTokenProvider,
+    oauth_readiness,
+)
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.client import AdobeApiClient
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.pagination import iter_pages
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.retry import RetryPolicy
@@ -85,7 +90,8 @@ def test_shared_client_rejects_unsafe_relative_paths(path):
 
 def test_oauth_readiness_reports_secret_presence_without_claiming_connection():
     assert oauth_readiness({}).configured is False
-    assert oauth_readiness({"ADOBE_CLIENT_ID": "id", "ADOBE_CLIENT_SECRET": "secret"}).configured is True
+    assert oauth_readiness({"ADOBE_CLIENT_ID": "id", "ADOBE_CLIENT_SECRET": "secret"}).configured is False
+    assert oauth_readiness({"ADOBE_CLIENT_ID": "id", "ADOBE_CLIENT_SECRET": "secret", "ADOBE_SCOPES": "openid,AdobeID"}).configured is True
 
 
 def test_retry_policy_rejects_invalid_attempt_count():
@@ -122,3 +128,60 @@ def test_adobe_provider_manager_reconciles_eight_contracts_and_155_entries():
     assert status["endpoint_catalog_entries_total"] == 155
     assert status["endpoint_catalogs_partial"] == 8
     assert status["live_api_connections_verified"] == 0
+
+
+def test_adobe_oauth_server_to_server_token_provider_caches_and_renews_tokens():
+    now = [1000.0]
+    calls = []
+
+    def fake_opener(request, timeout):
+        calls.append((request, timeout))
+        token = f"test-token-{len(calls)}"
+        return io.BytesIO(json.dumps({
+            "access_token": token,
+            "token_type": "bearer",
+            "expires_in": 120,
+        }).encode())
+
+    provider = AdobeOAuthServerToServerTokenProvider(
+        client_id="test-client",
+        client_secret="test-secret",
+        scopes="openid, AdobeID",
+        opener=fake_opener,
+        clock=lambda: now[0],
+    )
+    assert provider.get_access_token() == "test-token-1"
+    assert provider.get_access_token() == "test-token-1"
+    assert len(calls) == 1
+    request, timeout = calls[0]
+    assert request.full_url == "https://ims-na1.adobelogin.com/ims/token/v3"
+    assert request.get_header("Content-type") == "application/x-www-form-urlencoded"
+    body = request.data.decode()
+    assert "grant_type=client_credentials" in body
+    assert "scope=openid%2CAdobeID" in body
+    assert "test-secret" not in request.headers.values()
+    assert timeout == 15.0
+
+    now[0] += 61
+    assert provider.get_access_token() == "test-token-2"
+    assert len(calls) == 2
+
+
+def test_adobe_oauth_server_to_server_requires_explicit_scopes():
+    with pytest.raises(ValueError, match="ADOBE_SCOPES"):
+        AdobeOAuthServerToServerTokenProvider(
+            client_id="test-client",
+            client_secret="test-secret",
+            scopes="",
+        )
+
+
+def test_adobe_oauth_server_to_server_rejects_invalid_token_response():
+    provider = AdobeOAuthServerToServerTokenProvider(
+        client_id="test-client",
+        client_secret="test-secret",
+        scopes="openid",
+        opener=lambda request, timeout: io.BytesIO(b'{"access_token":"x","expires_in":0}'),
+    )
+    with pytest.raises(AdobeOAuthError, match="invalid token response"):
+        provider.get_access_token()
