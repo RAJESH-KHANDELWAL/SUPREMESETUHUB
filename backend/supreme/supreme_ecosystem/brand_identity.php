@@ -8,7 +8,11 @@ return [
     'username' => 'DRRAJESHKHANDELWALIBC',
     'domain_name' => 'DRRAJESHKHANDELWALIBC.COM',
     'gmail_id_name' => 'DRRAJESHKHANDELWALIBC@GMAIL.COM',
-    'tagline' => 'GLOBAL BUSINESS COACH | INDEPENDENT BUSINESS CONSULTANT',
+    'tagline' => '🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠',
+    'tagline_icons' => [
+        'global_business_coach' => ['left' => '🌍', 'right' => '🌍'],
+        'independent_business_consultant' => ['left' => '🧠', 'right' => '🧠'],
+    ],
     'geographic_scope' => ['BHARAT', 'GLOBAL WORLD'],
     'connected_keywords' => [
         'direct_connections' => [
