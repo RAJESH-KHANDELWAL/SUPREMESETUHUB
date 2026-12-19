@@ -1,5 +1,5 @@
 # Global Schema Ecosystem
 
-Purpose: provide the backend-wide schema domain boundary for request, response, validation, and shared data contracts.
+Purpose: backend-wide schema boundary for request, response, validation, and shared data contracts.
 
-This directory establishes the requested ecosystem structure only. The existing implementation in `backend/schemas/` remains the current schema implementation; schemas are not copied or duplicated here.
+The canonical request schemas remain in `backend/schemas/`. This ecosystem package re-exports the canonical user request schemas. The user update contract intentionally excludes username and email because those identity attributes are immutable.
