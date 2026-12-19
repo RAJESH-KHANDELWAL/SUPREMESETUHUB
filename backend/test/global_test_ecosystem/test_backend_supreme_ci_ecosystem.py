@@ -60,3 +60,22 @@ def test_both_ci_layers_contain_identical_four_profile_manifest():
         manifests.append(manifest)
     assert manifests[0] == manifests[1]
     assert {(p["user_id"], p["username"]) for p in manifests[0]["profiles"]} == EXPECTED
+
+
+def test_each_owner_has_a_dedicated_ci_folder_with_python_php_and_manifest():
+    base = BACKEND / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem"
+    expected_profiles = {
+        "ci_rajeshkhandelwalofficial": ("USR-D8F77F36D3194FA5", "RAJESHKHANDELWALOFFICIAL"),
+        "ci_rajeshkhandelwal": ("USR-B7E009D3DA7E9D2A", "RAJESHKHANDELWAL"),
+        "ci_drrajeshkhandelwalibcofficial": ("USR-3859A1C466C19F8F", "DRRAJESHKHANDELWALIBCOFFICIAL"),
+        "ci_drrajeshkhandelwalibc": ("USR-7AD11C3BDCCDB5F9", "DRRAJESHKHANDELWALIBC"),
+    }
+    for folder, (user_id, username) in expected_profiles.items():
+        directory = base / folder
+        manifest = json.loads((directory / "profile.json").read_text(encoding="utf-8"))
+        assert manifest["user_id"] == user_id
+        assert manifest["username"] == username
+        assert manifest["role_id"] == "SUPREME_OWNER_ADMIN"
+        assert (directory / f"{folder}.py").is_file()
+        assert (directory / f"{folder}.php").is_file()
+        assert (directory / "README.md").is_file()
