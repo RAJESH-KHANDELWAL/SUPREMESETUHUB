@@ -1,8 +1,7 @@
 """Global backup ecosystem manager."""
+from backend.backup.artifact_service import BackupArtifactService
 
-from backend.backup.service import BackupService
 
-
-def get_manager() -> BackupService:
-    """Return the canonical backup service facade."""
-    return BackupService()
+def get_manager() -> BackupArtifactService:
+    """Return the physical SQLite backup and verification service."""
+    return BackupArtifactService()
