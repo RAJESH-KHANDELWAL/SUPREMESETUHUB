@@ -1,0 +1,49 @@
+import json
+from pathlib import Path
+
+BACKEND = Path(__file__).resolve().parents[1]
+EXPECTED = {
+    ("USR-D8F77F36D3194FA5", "RAJESHKHANDELWALOFFICIAL"),
+    ("USR-B7E009D3DA7E9D2A", "RAJESHKHANDELWAL"),
+    ("USR-3859A1C466C19F8F", "DRRAJESHKHANDELWALIBCOFFICIAL"),
+    ("USR-7AD11C3BDCCDB5F9", "DRRAJESHKHANDELWALIBC"),
+}
+
+
+def test_all_four_owner_profiles_are_designated_supreme_owner_admin():
+    role_file = BACKEND / "role/global_ecosystem/global_role_ecosystem/roles.json"
+    data = json.loads(role_file.read_text(encoding="utf-8"))
+    assert data["system_roles"][0]["role_id"] == "SUPREME_OWNER_ADMIN"
+    designated = {
+        (p["user_id"], p["username"])
+        for p in data["initial_assignments"]["supreme_owner_admin_profiles"]
+    }
+    assert designated == EXPECTED
+    assert all(
+        p["role_id"] == "SUPREME_OWNER_ADMIN"
+        and p["status"] == "PENDING_ACCOUNT_VERIFICATION"
+        for p in data["initial_assignments"]["supreme_owner_admin_profiles"]
+    )
+
+
+def test_access_ecosystem_lists_same_four_profiles_without_activating_accounts():
+    access_file = BACKEND / "access/global_ecosystem/global_access_ecosystem/role_assignments.json"
+    data = json.loads(access_file.read_text(encoding="utf-8"))
+    listed = {
+        (p["user_id"], p["username"])
+        for p in data["reserved_profiles"]
+    }
+    assert listed == EXPECTED
+    assert all(p["proposed_role"] == "SUPREME_OWNER_ADMIN" for p in data["reserved_profiles"])
+    assert all(p["status"] == "PENDING_ACCOUNT_VERIFICATION" for p in data["reserved_profiles"])
+    assert data["assignments"] == []
+
+
+def test_supreme_owner_policy_is_global_full_control_but_default_deny_remains():
+    policy_file = BACKEND / "access/global_ecosystem/global_access_ecosystem/access_policy.json"
+    policy = json.loads(policy_file.read_text(encoding="utf-8"))
+    root = policy["roles"]["SUPREME_OWNER_ADMIN"]
+    assert root["full_control"] is True
+    assert root["resources"] == ["*"]
+    assert root["actions"] == ["*"]
+    assert policy["default_deny"] is True
