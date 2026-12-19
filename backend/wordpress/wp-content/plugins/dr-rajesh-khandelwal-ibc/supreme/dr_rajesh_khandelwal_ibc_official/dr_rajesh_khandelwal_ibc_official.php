@@ -13,4 +13,8 @@ if (!function_exists('supreme_identity_dr_rajesh_khandelwal_ibc_official_manifes
             'parent_brand' => 'DR RAJESH KHANDELWAL IBC',
         );
     }
+
+// Load this profile's independent content and identifier services.
+require_once __DIR__ . '/profile.php';
+
 }
