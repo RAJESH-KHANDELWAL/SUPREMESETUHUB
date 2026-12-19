@@ -4,11 +4,11 @@ import unittest
 from io import BytesIO
 from urllib.parse import parse_qs
 
-from ..auth import (
+from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.adobe_pdf_services_api_ecosystem.auth import (
     AdobePdfServicesTokenProvider,
     PDF_SERVICES_TOKEN_URL,
 )
-from ..client import PdfServicesClient
+from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.adobe_pdf_services_api_ecosystem.client import PdfServicesClient
 
 
 class _Response:
