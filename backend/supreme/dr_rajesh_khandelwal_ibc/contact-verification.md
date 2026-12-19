@@ -6,6 +6,12 @@
 - **EMAIL:** DRRAJESHKHANDELWALIBC@GMAIL.COM — PENDING VERIFICATION
 - **TELEGRAM:** USERNAME NOT CONFIGURED — PENDING
 
+## YOUTAG COMPANY SUPPORT (PUBLIC DETAILS)
+- **COMPANY CONTACT PHONE:** +91 96724 27864
+- **COMPANY SUPPORT EMAIL:** support@youtagwellness.com
+- **OFFICIAL CONTACT PAGE:** https://youtagindia.in/contact.aspx
+- These are YouTag company support contacts, not the user's personal mobile/WhatsApp.
+
 ## VERIFICATION METHODS
 1. **📱 MOBILE:** Send SMS OTP; user enters code to confirm control of the number.
 2. **💬 WHATSAPP:** Deliver OTP through an approved WhatsApp Business Platform provider; user enters code. A wa.me link alone is not proof of ownership.
