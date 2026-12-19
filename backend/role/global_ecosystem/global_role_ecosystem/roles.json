@@ -116,10 +116,33 @@
     "custom_roles_require_actor_permission": "roles.manage"
   },
   "initial_assignments": {
-    "status": "PENDING_PRIMARY_PROFILE_CONFIRMATION",
-    "supreme_owner_admin_user_id": null,
-    "owner_admin_user_id": null,
-    "admin_user_id": null,
-    "note": "Reserved profile IDs are not activated user accounts. Bind role assignments only after the matching registered user account is verified."
+    "status": "PENDING_ACCOUNT_VERIFICATION",
+    "supreme_owner_admin_profiles": [
+      {
+        "user_id": "USR-D8F77F36D3194FA5",
+        "username": "RAJESHKHANDELWALOFFICIAL",
+        "role_id": "SUPREME_OWNER_ADMIN",
+        "status": "PENDING_ACCOUNT_VERIFICATION"
+      },
+      {
+        "user_id": "USR-B7E009D3DA7E9D2A",
+        "username": "RAJESHKHANDELWAL",
+        "role_id": "SUPREME_OWNER_ADMIN",
+        "status": "PENDING_ACCOUNT_VERIFICATION"
+      },
+      {
+        "user_id": "USR-3859A1C466C19F8F",
+        "username": "DRRAJESHKHANDELWALIBCOFFICIAL",
+        "role_id": "SUPREME_OWNER_ADMIN",
+        "status": "PENDING_ACCOUNT_VERIFICATION"
+      },
+      {
+        "user_id": "USR-7AD11C3BDCCDB5F9",
+        "username": "DRRAJESHKHANDELWALIBC",
+        "role_id": "SUPREME_OWNER_ADMIN",
+        "status": "PENDING_ACCOUNT_VERIFICATION"
+      }
+    ],
+    "note": "All four owner-controlled profiles are designated for SUPREME_OWNER_ADMIN. Runtime activation is blocked until each profile is matched to a verified registered account."
   }
 }
