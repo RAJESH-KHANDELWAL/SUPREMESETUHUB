@@ -1,0 +1,20 @@
+name: RAJESHKHANDELWALOFFICIAL Profile CI Contract
+# Reusable per-profile CI specification. The central repository workflow invokes these checks.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwalofficial/**"
+jobs:
+  profile-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pytest -q backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwalofficial/test/test_ci_rajeshkhandelwalofficial.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwalofficial/test/test_ci_rajeshkhandelwalofficial.php
