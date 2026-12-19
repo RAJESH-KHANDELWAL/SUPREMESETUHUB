@@ -5,23 +5,34 @@
 ## Purpose
 Top-level WiFi domain: composes Core, Engine, Config and Provider capabilities into one governed WiFi system.
 
-## Responsibilities
-- `discovery/`
-- `scanning/`
-- `connection/`
-- `authentication/`
-- `security/`
-- `device_management/`
-- `router_management/`
-- `hotspot_management/`
-- `qr_code_sharing/`
-- `monitoring/`
-- `diagnostics/`
-- `automation/`
-- `backup/`
-- `api/`
-- `adapters/`
-- `governance/`
+## Connected Backend ecosystems
+
+- **WiFi main:** `backend/wifi/global_ecosystem/global_wifi_ecosystem/`
+- **WiFi Core:** `backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/`
+- **WiFi Engine:** `backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/`
+- **WiFi Config:** `backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/`
+- **WiFi Provider:** `backend/provider/global_ecosystem/global_provider_ecosystem/wifi/global_ecosystem/global_wifi_provider_ecosystem/`
+
+The Core, Engine and Config WiFi ecosystems are nested under their corresponding shared Backend ecosystems. The Provider ecosystem is nested under the Backend Provider ecosystem and then its WiFi domain.
+
+## WiFi responsibilities
+
+- `discovery/` — discover networks visible to an authorized device.
+- `scanning/` — collect permitted network and signal metadata.
+- `connection/` — connect/disconnect through supported OS interfaces.
+- `authentication/` — manage authorized authentication flows.
+- `security/` — enforce secure configuration and access policies.
+- `device_management/` — register and manage authorized devices.
+- `router_management/` — manage compatible routers with owner authorization.
+- `hotspot_management/` — manage permitted hotspot settings.
+- `qr_code_sharing/` — create shareable network QR codes without exposing credentials in source.
+- `monitoring/` — observe connection state, signal and usage where APIs permit.
+- `diagnostics/` — diagnose connectivity and configuration faults.
+- `automation/` — execute explicitly authorized, policy-checked tasks.
+- `backup/` — back up non-secret configuration and secret references.
+- `api/` — expose stable service contracts.
+- `adapters/` — bridge supported operating systems and provider interfaces.
+- `governance/` — permissions, audit records and lifecycle rules.
 
 ## Runtime boundary
 This package provides the WiFi architecture, catalogs and contracts. It does not claim live WiFi scanning, password extraction, device control or router integration until a permitted device agent/provider adapter is implemented and verified.
