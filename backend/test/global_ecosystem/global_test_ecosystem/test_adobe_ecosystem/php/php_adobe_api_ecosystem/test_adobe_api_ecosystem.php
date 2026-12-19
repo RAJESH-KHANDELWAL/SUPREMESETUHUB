@@ -70,7 +70,7 @@ if ($actualDirectories !== $expectedDirectories) {
 $oauthCalls = 0;
 $oauthNow = 1000;
 $oauthPayload = '';
-$oauthProvider = new \\Adobe\\Shared\\AdobeOAuthServerToServerTokenProvider(
+$oauthProvider = new \Adobe\Shared\AdobeOAuthServerToServerTokenProvider(
     'test-client',
     'test-secret',
     'openid, AdobeID',
