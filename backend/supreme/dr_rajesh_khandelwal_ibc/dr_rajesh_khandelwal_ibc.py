@@ -2,8 +2,25 @@
 from copy import deepcopy
 
 DISPLAY_NAME = "👑 DR RAJESH KHANDELWAL IBC 👑"
+DISPLAY_NAME_MAX_LENGTH = 280
+USERNAME_MAX_LENGTH = 280
 BRAND_ICONS = {"left": "👑", "right": "👑"}
-USERNAME = DISPLAY_NAME
+USERNAME = "drrajeshkhandelwalibc"
+PROFILE_ID = "PRF-95004815D18BD372"
+PROFILE_LINKS = [
+    {"title": "🌐 OFFICIAL WEBSITE", "url": "https://drrajeshkhandelwalibc.com"},
+    {"title": "💼 GLOBAL BUSINESS ECOSYSTEM", "url": "https://rajeshkhandelwalofficial.com/global-business-ecosystem/"},
+    {"title": "🔗 LINKEDIN", "url": "https://www.linkedin.com/in/rajeshkhandelwalofficial"},
+    {"title": "📸 INSTAGRAM", "url": "https://www.instagram.com/DRRAJESHKHANDELWALIBC/"},
+    {"title": "💬 WHATSAPP", "url": "https://wa.me/917611967229"},
+    {"title": "💻 SUPREMESETUHUB GITHUB", "url": "https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB"},
+]
+PROFILE_SECTIONS = [
+    {"key": "education", "title": "🎓 EDUCATION", "icon": "🎓"},
+    {"key": "career", "title": "🧭 CAREER", "icon": "🧭"},
+    {"key": "work", "title": "💼 WORK", "icon": "💼"},
+    {"key": "business", "title": "🚀 BUSINESS", "icon": "🚀"},
+]
 DOMAIN_NAME = "drrajeshkhandelwalibc.com"
 GMAIL_ID_NAME = "DRRAJESHKHANDELWALIBC@GMAIL.COM"
 TAGLINE = "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠"
@@ -780,7 +797,7 @@ IDENTITY = {
     "user_id": "supreme-user-dr_rajesh_khandelwal_ibc",
     "company_id": "supreme-company-khandelwal-group",
     "business_id": "supreme-business-khandelwal-group",
-    "profile_id": "supreme-profile-dr_rajesh_khandelwal_ibc",
+    "profile_id": PROFILE_ID,
     "page_id": "supreme-page-dr_rajesh_khandelwal_ibc",
     "channel_id": "supreme-channel-dr_rajesh_khandelwal_ibc",
     "community_id": "supreme-community-dr_rajesh_khandelwal_ibc",
@@ -789,6 +806,10 @@ IDENTITY = {
     "scope": "SUPREME",
     "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
     "display_name": DISPLAY_NAME,
+    "display_name_max_length": DISPLAY_NAME_MAX_LENGTH,
+    "username_max_length": USERNAME_MAX_LENGTH,
+    "profile_links": PROFILE_LINKS,
+    "profile_sections": PROFILE_SECTIONS,
     "brand_icons": BRAND_ICONS,
     "username": USERNAME,
     "domain_name": DOMAIN_NAME,
