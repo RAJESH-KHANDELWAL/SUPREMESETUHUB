@@ -188,3 +188,43 @@ This section tracks the product requirements for the SUPREMESETUHUB main foundat
 - Storage usage and reseller commissions must be derived from verified records, not user-submitted claims.
 - Tenant data must remain isolated. Provide explicit access controls, export, retention and deletion policies.
 - Do not activate paid plans, live payments, Google integrations, resale, or production data migration without the required owner approvals and tests.
+
+
+## 9. Complete repository system scope — current, ongoing and future work
+
+The SOP governs **all work in the SUPREMESETUHUB GitHub repository**, not only the user's free-space product. The system must use the complete catalog at `backend/system/SYSTEM_WORK_CATALOG.md` and the execution register at `backend/system/MASTER_WORK_LIST.md`.
+
+The governed scope includes:
+- Repository structure, backend foundation and the five layers: API, CORE, ENGINE, DATABASE and STORAGE.
+- Servers, operating systems, VPS, hosting, cloud, containers, infrastructure, network, WiFi, VPN, DNS, domains and CDN.
+- Software, code platform, CMS, websites, web applications, Android/iOS mobile apps and desktop applications.
+- AI, automation, agents, workflows, APIs, SDKs, MCP and third-party provider integrations.
+- Identity, Gmail/Google sign-in decisions, email, communications, security, permissions and privacy.
+- Database, storage, 46 GB user-space quota, backups, recovery, analytics and reporting.
+- CodeSetuHub, WebPress, WebSetuHub and GlobalSetuHub as separately owned product ecosystems with shared-service boundaries.
+- Business, work, jobs, CRM, teams, commerce, payments, subscriptions, storage/space resale and user dashboards.
+- Global sector/domain ecosystems, legal/compliance, customer support, monitoring, CI/CD, testing and release operations.
+
+### 9.1 How the system must handle work
+1. **Existing work:** inspect code, documentation, workflows, issues and PRs; record what already exists and its evidence.
+2. **Currently running work:** identify active commits, open PRs, queued/running/failed workflows and blocked dependencies; report exact links and current states.
+3. **Unfinished work:** identify missing tests, incomplete modules, failed checks, unmerged changes, unresolved decisions and legacy/duplicate paths.
+4. **Future work:** capture approved requirements in the catalog and work register with dependencies and acceptance criteria.
+5. **Execution:** prioritize critical failures and dependency foundations before feature expansion; make minimal reviewable changes.
+6. **Verification:** test the actual implementation. A catalog entry, folder, README or workflow definition is not proof of a working service.
+7. **Reporting:** provide one consolidated report that separates completed, active, failed, blocked and planned work.
+
+### 9.2 Canonical system documents
+- Complete scope and domain inventory: `backend/system/SYSTEM_WORK_CATALOG.md`.
+- Work IDs, priorities, execution status and owner decisions: `backend/system/MASTER_WORK_LIST.md`.
+- Operating process, safety gates and report format: `backend/system/SOP.md`.
+
+Do not create another competing master list. Update these canonical documents and link related source files, issues, PRs and workflow runs.
+
+### 9.3 Priority of work
+- P0: active security incident, exposed secret, data loss or critical live outage.
+- P1: failing main-branch checks, broken core/backend contracts, failed backup/restore or unsafe tenant isolation.
+- P2: incomplete infrastructure/product foundations, missing tests, broken integrations and current PR work.
+- P3: new features, optimization, expansion and non-critical catalog growth.
+
+A new feature must not automatically outrank stabilizing existing work. Before expanding an ecosystem, check the current implementation, open PRs, CI failures and dependency chain.
