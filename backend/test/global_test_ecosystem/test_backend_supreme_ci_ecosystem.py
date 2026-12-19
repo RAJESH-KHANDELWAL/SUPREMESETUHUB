@@ -79,3 +79,18 @@ def test_each_owner_has_a_dedicated_ci_folder_with_python_php_and_manifest():
         assert (directory / f"{folder}.py").is_file()
         assert (directory / f"{folder}.php").is_file()
         assert (directory / "README.md").is_file()
+
+
+def test_each_owner_ci_folder_has_workflow_and_python_php_tests():
+    base = BACKEND / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem"
+    folders = (
+        "ci_rajeshkhandelwalofficial",
+        "ci_rajeshkhandelwal",
+        "ci_drrajeshkhandelwalibcofficial",
+        "ci_drrajeshkhandelwalibc",
+    )
+    for folder in folders:
+        directory = base / folder
+        assert (directory / "workflow" / f"ci_{folder}.yml").is_file()
+        assert (directory / "test" / f"test_{folder}.py").is_file()
+        assert (directory / "test" / f"test_{folder}.php").is_file()
