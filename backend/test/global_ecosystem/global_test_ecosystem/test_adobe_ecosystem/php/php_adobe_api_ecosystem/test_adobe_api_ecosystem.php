@@ -54,7 +54,10 @@ if ($total !== 155) {
 $expectedDirectories = array_merge(array_keys($expectedCounts), ['adobe_provider_api_ecosystem', 'shared']);
 $actualDirectories = array_values(array_filter(
     scandir($apiRoot),
-    static fn(string $name): bool => $name !== '.' && $name !== '..' && is_dir($apiRoot . DIRECTORY_SEPARATOR . $name)
+    static fn(string $name): bool => $name !== '.'
+        && $name !== '..'
+        && !in_array($name, ['__pycache__', '.pytest_cache'], true)
+        && is_dir($apiRoot . DIRECTORY_SEPARATOR . $name)
 ));
 sort($expectedDirectories);
 sort($actualDirectories);
