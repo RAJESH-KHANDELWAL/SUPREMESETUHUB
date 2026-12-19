@@ -62,9 +62,339 @@
       "path": "/files/{assetId}/effective-permission",
       "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
       "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/projects/{assetId}/children",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "List project children",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/projects/{assetId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Delete project",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/projects/{assetId}/rename",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Rename project",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/projects/{assetId}/restore",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Restore project",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/projects/{assetId}/effective-permission",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Get project effective permission",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/projects/{assetId}/roles",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Get project roles",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/projects/{assetId}/roles",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Set project roles",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/projects/{projectId}/references",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Add project brand reference",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/projects/{projectId}/references",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "List project brand references",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/projects/{projectId}/references/{referenceId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Remove project brand reference",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/folders/{assetId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Get folder",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/folders/{assetId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Delete folder",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/folders/{assetId}/rename",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Rename folder",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/folders/{assetId}/restore",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Restore folder",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/files/{assetId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Delete file",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/files/{assetId}/restore",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Restore file",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/files/{assetId}/roles",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Get file roles",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/files/{assetId}/roles",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Set file roles",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/files/{assetId}/copy",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Copy file",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/files/{assetId}/move",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Move file",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/files/{assetId}/download",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Download file",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/files/{assetId}/image-rendition",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Get image rendition",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/files/upload/init",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Initiate file upload",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/files/upload/finalize",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Finalize file upload",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/files/{assetId}/upload/init",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Initiate file replacement",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/files/{assetId}/upload/finalize",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Finalize file replacement",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/brands",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Create brand",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/brands/{assetId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Get brand",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/brands/{assetId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Delete brand",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/brands/{assetId}/rename",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Rename brand",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/brands/{assetId}/elements",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "List brand elements",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/brands/{assetId}/elements/init",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Initialize brand element upload",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/brands/{assetId}/elements/finalize",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "operation": "Finalize brand element upload",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true
     }
   ],
-  "endpoint_catalog_status": "PARTIAL_OFFICIAL_ENDPOINTS_DOCUMENTED_REMAINDER_PENDING",
+  "endpoint_catalog_status": "OFFICIAL_CLOUD_STORAGE_V1_CATALOG_PARTIAL_PROJECT_FOLDER_FILE_BRAND_OPERATIONS",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -73,11 +403,21 @@
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
-    "The listed routes use https://cloudstorage.adobe.io/v1; upload/download flows may require additional pre-signed URL steps."
+    "The listed routes use https://cloudstorage.adobe.io/v1; upload/download flows may require additional pre-signed URL steps.",
+    "The current Cloud Storage and Collaboration API reference explicitly lists projects, folders, files, brands, role management, upload/download, copy/move, and rendition operations. Deprecated permissions endpoints are intentionally not added; use roles endpoints."
   ],
   "official_documentation_url": "https://developer.adobe.com/cloud-storage/guides/api/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/creative-cloud-libraries/",
-  "api_version_and_deployment": "Cloud Storage and Collaboration API v1 documented at https://cloudstorage.adobe.io/v1; Creative Cloud Libraries API is a legacy integration path and Adobe is not accepting new integrations.",
+  "api_version_and_deployment": "Cloud Storage and Collaboration API v1 at https://cloudstorage.adobe.io/v1. Creative Cloud Libraries legacy API is separate and is not represented as a current supported integration.",
   "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
-  "entitlement_notes": "Cloud Storage API requires an Adobe Developer Console project and organization enterprise shared storage access. Legacy Libraries is not available for new integrations."
+  "entitlement_notes": "Cloud Storage API requires an Adobe Developer Console project and organization enterprise shared storage access. Legacy Libraries is not available for new integrations.",
+  "endpoint_catalog_count": 41,
+  "catalog_audit": {
+    "audit_scope": "official_public_documentation_only",
+    "audited_on": "2026-12-19",
+    "endpoint_count": 41,
+    "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
+    "account_entitlement_verified": false,
+    "live_connection_verified": false
+  }
 }

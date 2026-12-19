@@ -24,9 +24,59 @@
       "source_url": "https://developer.adobe.com/firefly-services/docs/photoshop/guides/remove-background/",
       "verified_against_official_docs": true,
       "notes": "Poll returned status URL until terminal state; not a universal Firefly host/path."
+    },
+    {
+      "method": "POST",
+      "path": "/v3/images/generate",
+      "base_url": "https://firefly-api.adobe.io",
+      "api_family": "Firefly Image Generation API v3",
+      "operation": "Generate image synchronously",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/firefly-services/docs/firefly-api/guides/how-tos/firefly-generate-image-api-tutorial",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v3/images/generate-async",
+      "base_url": "https://firefly-api.adobe.io",
+      "api_family": "Firefly Image Generation API v3",
+      "operation": "Generate image asynchronously",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/firefly-services/docs/firefly-api/guides/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/mask-objects",
+      "base_url": "https://image.adobe.io",
+      "api_family": "Photoshop API image masking",
+      "operation": "Generate semantic object masks",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/firefly-services/docs/photoshop/guides/create-mask/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v2/create-artboard",
+      "base_url": "https://photoshop-api.adobe.io",
+      "api_family": "Photoshop API v2",
+      "operation": "Create artboard",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/firefly-services/docs/photoshop/guides/photoshop-v2-beta/v1-to-v2/create-artboard-v1-reference",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v2/status/{jobId}",
+      "base_url": "https://photoshop-api.adobe.io",
+      "api_family": "Photoshop API v2",
+      "operation": "Get asynchronous job status",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/firefly-services/docs/photoshop/guides/photoshop-v2-beta/v1-to-v2/create-artboard-v1-reference",
+      "verified_against_official_docs": true
     }
   ],
-  "endpoint_catalog_status": "PARTIAL_SERVICE_SPECIFIC_ENDPOINTS_DOCUMENTED_REMAINDER_PENDING",
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_FIRE FLY_V3_AND_PHOTOSHOP_V2_SERVICE_SPECIFIC_ENDPOINTS",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -34,11 +84,21 @@
     "Use only documented endpoints enabled for the Adobe organization.",
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
-    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project."
+    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
+    "Firefly Image Generation API v3 and Photoshop API v2 use distinct service hosts and versioned routes. Do not assume all Photoshop endpoints share the Firefly image-generation host; v2 Photoshop production base is photoshop-api.adobe.io."
   ],
   "official_documentation_url": "https://developer.adobe.com/firefly-services/docs/firefly-api/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/firefly-services/docs/guides/get-started",
-  "api_version_and_deployment": "Current Firefly Services API reference; individual service/model versions are specified by endpoint documentation.",
+  "api_version_and_deployment": "Firefly Image Generation v3; Photoshop API v2 generally available. Additional individual Firefly Services product APIs remain to be enumerated from their own references.",
   "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
-  "entitlement_notes": "Enterprise role/product assignment and Firefly Services access required; verify in Admin Console and Developer Console."
+  "entitlement_notes": "Enterprise role/product assignment and Firefly Services access required; verify in Admin Console and Developer Console.",
+  "endpoint_catalog_count": 7,
+  "catalog_audit": {
+    "audit_scope": "official_public_documentation_only",
+    "audited_on": "2026-12-19",
+    "endpoint_count": 7,
+    "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
+    "account_entitlement_verified": false,
+    "live_connection_verified": false
+  }
 }

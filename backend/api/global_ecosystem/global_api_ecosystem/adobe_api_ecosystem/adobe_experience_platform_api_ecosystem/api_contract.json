@@ -94,7 +94,7 @@
       "lifecycle_status": "DEPRECATED_USE_DESTINATIONS_FOR_DATA_EXPORT"
     }
   ],
-  "endpoint_catalog_status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_CATALOG_SERVICE_BATCH_INGESTION_AND_DEPRECATED_DATA_ACCESS",
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_CATALOG_SERVICE_BATCH_INGESTION_AND_DEPRECATED_DATA_ACCESS",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -106,7 +106,9 @@
     "Adobe's official Experience Platform API reference is a collection of distinct API specifications. Select target API subfamilies before cataloging routes; no universal endpoint list is inferred.",
     "Scope expanded to the full official Adobe Experience Platform API reference index; each subfamily must be enumerated from its own current Adobe API reference, including its own base path, version, methods, schemas and permissions. Do not collapse them into one guessed base URL.",
     "Verified routes currently cover Catalog Service and Batch Ingestion. The generic Catalog lookup route uses {OBJECT_TYPE} values batches, dataSets, or dataSetFiles; it is not a dataset-only route. Data Access and all other indexed API subfamilies remain to be enumerated.",
-    "Data Access API routes are included only as legacy/deprecated reference entries. Adobe's current guide explicitly marks Data Access API deprecated and recommends Destinations for data export; do not select these routes for new integrations."
+    "Data Access API routes are included only as legacy/deprecated reference entries. Adobe's current guide explicitly marks Data Access API deprecated and recommends Destinations for data export; do not select these routes for new integrations.",
+    "Data Access endpoints are legacy/deprecated only; Adobe's current guide (updated 2026-10-21) recommends Destinations for data export. They are retained for migration/compatibility visibility, not recommended for new builds.",
+    "The 27 indexed subfamilies are not equivalent to 27 completed endpoint catalogs. Catalog Service and Batch Ingestion are currently enumerated; each remaining API needs its own official reference, base URL, auth headers, schemas and permissions before routes are added."
   ],
   "official_documentation_url": "https://developer.adobe.com/experience-platform-apis/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/experience-platform-apis/",
@@ -141,5 +143,14 @@
     "Streaming Ingestion",
     "Unified Tags",
     "Edge Network"
-  ]
+  ],
+  "endpoint_catalog_count": 10,
+  "catalog_audit": {
+    "audit_scope": "official_public_documentation_only",
+    "audited_on": "2026-12-19",
+    "endpoint_count": 10,
+    "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
+    "account_entitlement_verified": false,
+    "live_connection_verified": false
+  }
 }

@@ -26,11 +26,21 @@
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
-    "OAuth token issuance authenticates the application; it does not grant product entitlement. Product profiles and scopes remain API/project-specific."
+    "OAuth token issuance authenticates the application; it does not grant product entitlement. Product profiles and scopes remain API/project-specific.",
+    "Adobe Service Account (JWT) credentials reached end of life on 2025-06-30; new server-to-server integrations must use OAuth Server-to-Server client_credentials. Product profiles govern organization data access and token issuance alone is not product entitlement."
   ],
   "official_documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/",
-  "official_authentication_or_setup_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/ims",
-  "api_version_and_deployment": "OAuth Server-to-Server uses client_credentials at IMS token endpoint /ims/token/v3; user-facing apps use authorization_code OAuth; exact scopes are project/API-specific.",
+  "official_authentication_or_setup_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/",
+  "api_version_and_deployment": "OAuth 2.0 Server-to-Server client_credentials uses IMS token endpoint /ims/token/v3; user data access uses authorization_code. Scope and product-profile assignment are project-specific.",
   "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
-  "entitlement_notes": "Developer Console project, credential type, enabled APIs, scopes and product profiles must be confirmed in the user's organization."
+  "entitlement_notes": "Developer Console project, credential type, enabled APIs, scopes and product profiles must be confirmed in the user's organization.",
+  "endpoint_catalog_count": 1,
+  "catalog_audit": {
+    "audit_scope": "official_public_documentation_only",
+    "audited_on": "2026-12-19",
+    "endpoint_count": 1,
+    "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
+    "account_entitlement_verified": false,
+    "live_connection_verified": false
+  }
 }

@@ -22,9 +22,389 @@
       "source_url": "https://developer.adobe.com/frameio/guides/",
       "verified_against_official_docs": true,
       "notes": "V4 resource hierarchy and cursor pagination."
+    },
+    {
+      "method": "GET",
+      "path": "/v4/me",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Get current user",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/workspaces",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "List workspaces",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/workspaces",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Create workspace",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Show workspace",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}/projects",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "List projects",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}/projects",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Create project",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/projects/{project_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Show project",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}/projects/{project_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Update project",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}/projects/{project_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Delete project",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/folders/{folder_id}/children",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "List folder children",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/folders/{folder_id}/folders",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Create folder",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/folders/{folder_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Show folder",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v4/accounts/{account_id}/folders/{folder_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Update folder",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/v4/accounts/{account_id}/folders/{folder_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Delete folder",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/folders/{folder_id}/files",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Create file",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/files/{file_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Show file",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/v4/accounts/{account_id}/files/{file_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Delete file",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/files/{file_id}/comments",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "List comments",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/files/{asset_id}/comments",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Create comment",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/comments/{comment_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Show comment",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v4/accounts/{account_id}/comments/{comment_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Update comment",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/v4/accounts/{account_id}/comments/{comment_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Delete comment",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/projects/{project_id}/shares",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "List shares",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/projects/{project_id}/shares",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Create share",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/shares/{share_id}/assets",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Add asset to share",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/v4/accounts/{account_id}/shares/{share_id}/assets/{asset_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Remove asset from share",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/v4/accounts/{account_id}/shares/{share_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Delete share",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v4/accounts/{account_id}/shares/{share_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Update share",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}/webhooks",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Create webhook",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}/webhooks",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "List workspace webhooks",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/webhooks/{webhook_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Get webhook",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v4/accounts/{account_id}/webhooks/{webhook_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Update webhook",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/v4/accounts/{account_id}/webhooks/{webhook_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Delete webhook",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}/actions",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Create custom action",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/workspaces/{workspace_id}/actions",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "List custom actions",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/actions/{action_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Get custom action",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v4/accounts/{account_id}/actions/{action_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Update custom action",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "DELETE",
+      "path": "/v4/accounts/{account_id}/actions/{action_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Delete custom action",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true
     }
   ],
-  "endpoint_catalog_status": "PARTIAL_OFFICIAL_ENDPOINTS_DOCUMENTED_REMAINDER_PENDING",
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_FRAME_IO_V4_ACCOUNTS_WORKSPACES_PROJECTS_FILES_COMMENTS_SHARES_WEBHOOKS_ACTIONS",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -33,11 +413,22 @@
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
-    "Frame.io V4 is not backward-compatible with legacy API routes; OAuth and account roles govern authorization."
+    "Frame.io V4 is not backward-compatible with legacy API routes; OAuth and account roles govern authorization.",
+    "Frame.io V4 uses OAuth 2.0 authorization_code for user-facing integration; legacy V2 developer tokens/JWT are not accepted on V4. Experimental-only endpoints are intentionally excluded from the stable catalog.",
+    "Frame.io V4 requires a provisioned V4 account managed in Adobe Admin Console. Route mapping comes from Adobe's migration guide and webhook guide; the reference is not exhaustive and API-version headers may apply."
   ],
   "official_documentation_url": "https://developer.adobe.com/frameio/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/frameio/docs/",
   "api_version_and_deployment": "Frame.io V4 REST API; legacy Frame.io API is a separate compatibility path.",
   "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
-  "entitlement_notes": "Requires a provisioned Frame.io V4 account administered through Adobe Admin Console; account edition/permissions must be verified."
+  "entitlement_notes": "Requires a provisioned Frame.io V4 account administered through Adobe Admin Console; account edition/permissions must be verified.",
+  "endpoint_catalog_count": 40,
+  "catalog_audit": {
+    "audit_scope": "official_public_documentation_only",
+    "audited_on": "2026-12-19",
+    "endpoint_count": 40,
+    "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
+    "account_entitlement_verified": false,
+    "live_connection_verified": false
+  }
 }

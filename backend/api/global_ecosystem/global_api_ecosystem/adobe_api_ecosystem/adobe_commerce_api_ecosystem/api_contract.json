@@ -96,9 +96,53 @@
       "protocol": "REST",
       "source_url": "https://developer.adobe.com/commerce/webapi/rest/use-rest/search-endpoint",
       "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/graphql",
+      "base_url_pattern": "https://<commerce-server>/graphql",
+      "api_family": "Adobe Commerce Core GraphQL",
+      "protocol": "GraphQL",
+      "deployment_variant": "PaaS/on-premises",
+      "operation": "Execute core Commerce GraphQL queries and mutations",
+      "source_url": "https://developer.adobe.com/commerce/webapi/graphql/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/graphql",
+      "base_url_pattern": "https://<location>.api.commerce.adobe.com/<tenant-id>/graphql",
+      "api_family": "Adobe Commerce Core GraphQL",
+      "protocol": "GraphQL",
+      "deployment_variant": "SaaS",
+      "operation": "Execute Commerce as a Cloud Service GraphQL operations",
+      "source_url": "https://developer.adobe.com/commerce/webapi/graphql/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/graphql",
+      "base_url": "https://catalog-service.adobe.io",
+      "api_family": "Catalog Service GraphQL",
+      "protocol": "GraphQL",
+      "deployment_variant": "PaaS production",
+      "operation": "Catalog Service storefront queries",
+      "source_url": "https://developer.adobe.com/commerce/webapi/graphql/schema/storefront-services/",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/graphql",
+      "base_url": "https://catalog-service-sandbox.adobe.io",
+      "api_family": "Catalog Service GraphQL",
+      "protocol": "GraphQL",
+      "deployment_variant": "PaaS testing",
+      "operation": "Catalog Service storefront queries",
+      "source_url": "https://developer.adobe.com/commerce/webapi/graphql/schema/storefront-services/",
+      "verified_against_official_docs": true
     }
   ],
-  "endpoint_catalog_status": "OFFICIAL_REST_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_SAAS_PAAS_AND_ON_PREMISES",
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_REST_AND_GRAPHQL_ENDPOINT_CATALOG_SAAS_PAAS_ON_PREMISES",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -111,7 +155,9 @@
     "Scope expanded to all official deployment variants and API families. SaaS and PaaS/on-prem REST endpoint sets differ; SaaS customer and guest REST APIs are not available as in PaaS/on-prem. GraphQL and Commerce Optimizer APIs must be cataloged separately from REST.",
     "Initial REST route catalog includes documented product/search and SaaS system-configuration routes. It is not the full REST reference. GraphQL schemas and Commerce Optimizer APIs remain separate catalogs and are not represented as REST routes here.",
     "The official REST overview explicitly states Adobe Commerce on Cloud and on-premises use the same REST framework and URL structure; matching documented PaaS routes are therefore represented separately as on-premises deployment entries. This does not imply Magento Open Source entitlement.",
-    "Commerce REST endpoint catalog remains partial; GraphQL and Commerce Optimizer APIs are separate and are not represented as REST routes."
+    "Commerce REST endpoint catalog remains partial; GraphQL and Commerce Optimizer APIs are separate and are not represented as REST routes.",
+    "GraphQL is cataloged separately from REST. Core GraphQL endpoint paths differ between PaaS/on-premises and SaaS; Storefront Services Catalog Service has dedicated Adobe endpoints. GraphQL schema/version and deployment-specific operations must be selected before implementing queries.",
+    "Commerce Optimizer API families are indexed but no guessed route is inserted; enumerate from their own current API reference."
   ],
   "official_documentation_url": "https://developer.adobe.com/commerce/webapi/rest/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/commerce/webapi/rest/authentication/",
@@ -150,5 +196,41 @@
     "Commerce Optimizer Merchandising Services GraphQL APIs",
     "Commerce Optimizer Data Ingestion REST APIs",
     "Adobe Commerce REST APIs"
-  ]
+  ],
+  "api_family_catalog": [
+    {
+      "family": "Adobe Commerce REST APIs",
+      "status": "PARTIAL_ENDPOINTS_ENUMERATED",
+      "source_url": "https://developer.adobe.com/commerce/webapi/rest/"
+    },
+    {
+      "family": "Commerce Foundation GraphQL APIs",
+      "status": "GRAPHQL_ENDPOINT_IDENTIFIED_SCHEMA_VERSION_REQUIRED",
+      "source_url": "https://developer.adobe.com/commerce/webapi/graphql/reference/"
+    },
+    {
+      "family": "Storefront Services GraphQL APIs",
+      "status": "GRAPHQL_ENDPOINTS_IDENTIFIED_SCHEMA_FAMILY_CATALOG_SERVICE_LIVE_SEARCH_RECOMMENDATIONS",
+      "source_url": "https://developer.adobe.com/commerce/webapi/graphql/schema/storefront-services/"
+    },
+    {
+      "family": "Commerce Optimizer Merchandising Services GraphQL APIs",
+      "status": "REFERENCE_INDEXED_ENDPOINT_ENUMERATION_PENDING",
+      "source_url": "https://developer.adobe.com/commerce/webapi/graphql/"
+    },
+    {
+      "family": "Commerce Optimizer Data Ingestion REST APIs",
+      "status": "REFERENCE_INDEXED_ENDPOINT_ENUMERATION_PENDING",
+      "source_url": "https://developer.adobe.com/commerce/webapi/rest/"
+    }
+  ],
+  "endpoint_catalog_count": 13,
+  "catalog_audit": {
+    "audit_scope": "official_public_documentation_only",
+    "audited_on": "2026-12-19",
+    "endpoint_count": 13,
+    "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
+    "account_entitlement_verified": false,
+    "live_connection_verified": false
+  }
 }
