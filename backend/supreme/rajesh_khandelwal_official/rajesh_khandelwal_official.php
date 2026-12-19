@@ -73,7 +73,7 @@ $urlDirectory = [
 
 $socialProfiles = [
     'facebook' => ['username' => 'RAJESHKHANDELWALOFFICIAL', 'url' => 'https://www.facebook.com/RAJESHKHANDELWALOFFICIAL', 'verification_status' => 'profile_url_not_account_verified'],
-    'instagram' => ['username' => 'RAJESHKHANDELWALOFFICIALS', 'url' => 'https://www.instagram.com/RAJESHKHANDELWALOFFICIALS/', 'verification_status' => 'profile_url_not_account_verified'],
+    'instagram' => ['username' => 'RAJESHKHANDELWALOFFICIAL', 'url' => 'https://www.instagram.com/RAJESHKHANDELWALOFFICIAL/', 'verification_status' => 'profile_url_not_account_verified'],
     'whatsapp' => ['url' => 'https://wa.me/917611967229', 'phone_number' => '+917611967229', 'verification_status' => 'phone_link_from_user_context'],
     'website' => ['domain' => 'rajeshkhandelwalofficial.com', 'url' => 'https://rajeshkhandelwalofficial.com/', 'ecosystem_url' => 'https://rajeshkhandelwalofficial.com/global-business-ecosystem/', 'verification_status' => 'domain_from_user_context_live_status_not_checked'],
     'linkedin' => ['url' => 'https://www.linkedin.com/', 'verification_status' => 'profile_url_pending'],
@@ -85,7 +85,7 @@ return [
     'display_name' => '👑 RAJESH KHANDELWAL OFFICIAL 👑',
     'brand_icons' => ['left' => '👑', 'right' => '👑'],
     'username' => 'RAJESHKHANDELWALOFFICIAL',
-    'instagram_username' => 'RAJESHKHANDELWALOFFICIALS',
+    'instagram_username' => 'RAJESHKHANDELWALOFFICIAL',
     'domain_name' => 'rajeshkhandelwalofficial.com',
     'website_url' => 'https://rajeshkhandelwalofficial.com/',
     'global_ecosystem_url' => 'https://rajeshkhandelwalofficial.com/global-business-ecosystem/',
