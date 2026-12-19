@@ -9,6 +9,7 @@ on:
       - "backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/**"
       - "backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/**"
       - "backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
       - ".github/workflows/global-wifi-ecosystems.yml"
@@ -21,6 +22,7 @@ on:
       - "backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/**"
       - "backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/**"
       - "backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
       - ".github/workflows/global-wifi-ecosystems.yml"
@@ -99,4 +101,14 @@ jobs:
           test -f backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/test/php/test_manager.php
           test -f backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/test/py/test_contract.py
           test -f backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/test/php/test_manager.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_wifi_ecosystem/test_wifi_wifi_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_core_ecosystem/test_wifi_core_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_engine_ecosystem/test_wifi_engine_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_config_ecosystem/test_wifi_config_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/py/py_wifi_provider_ecosystem/test_wifi_provider_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_wifi_ecosystem/test_wifi_wifi_ecosystem.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_core_ecosystem/test_wifi_core_ecosystem.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_engine_ecosystem/test_wifi_engine_ecosystem.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_config_ecosystem/test_wifi_config_ecosystem.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_provider_ecosystem/test_wifi_provider_ecosystem.php
           cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/README.md backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/README.md
