@@ -198,61 +198,76 @@ class ContactVerificationService:
         challenge_id = challenge_id.strip()
         if not otp or not otp.isdigit() or len(otp) != self.OTP_DIGITS:
             raise ValueError("Enter the six-digit verification code.")
-        row = self.database.fetchone(
-            "SELECT * FROM contact_verification_challenges WHERE challenge_id = ? AND user_id = ?",
-            (challenge_id, user_id),
-        )
-        now = int(time.time())
-        if row is None or row["status"] != "PENDING":
-            raise PermissionError("Verification challenge is invalid or unavailable.")
-        if int(row["expires_at"]) <= now:
+
+        # Serialize attempts and successful verification so parallel requests
+        # cannot exceed the attempt limit or mint multiple receipts.
+        self.database.begin()
+        try:
+            row = self.database.fetchone(
+                "SELECT * FROM contact_verification_challenges WHERE challenge_id = ? AND user_id = ?",
+                (challenge_id, user_id),
+            )
+            now = int(time.time())
+            if row is None or row["status"] != "PENDING":
+                raise PermissionError("Verification challenge is invalid or unavailable.")
+            if int(row["expires_at"]) <= now:
+                self.database.execute(
+                    "UPDATE contact_verification_challenges SET status = 'EXPIRED' WHERE challenge_id = ? AND status = 'PENDING'",
+                    (challenge_id,),
+                )
+                self.database.commit()
+                raise PermissionError("Verification code has expired.")
+            if int(row["attempts"]) >= self.MAX_ATTEMPTS:
+                self.database.execute(
+                    "UPDATE contact_verification_challenges SET status = 'LOCKED' WHERE challenge_id = ? AND status = 'PENDING'",
+                    (challenge_id,),
+                )
+                self.database.commit()
+                raise PermissionError("Maximum verification attempts reached.")
+
+            supplied_hash = self._digest("otp", f"{challenge_id}:{otp}")
+            if not hmac.compare_digest(supplied_hash, row["otp_hash"]):
+                attempts = int(row["attempts"]) + 1
+                status = "LOCKED" if attempts >= self.MAX_ATTEMPTS else "PENDING"
+                self.database.execute(
+                    "UPDATE contact_verification_challenges SET attempts = ?, status = ? WHERE challenge_id = ? AND status = 'PENDING'",
+                    (attempts, status, challenge_id),
+                )
+                self.database.commit()
+                raise PermissionError("Verification code is incorrect.")
+
+            receipt = secrets.token_urlsafe(32)
+            receipt_id = "CVR-" + secrets.token_hex(12).upper()
+            receipt_hash = self._digest("receipt", receipt)
             self.database.execute(
-                "UPDATE contact_verification_challenges SET status = 'EXPIRED' WHERE challenge_id = ?",
+                """
+                INSERT INTO contact_verification_receipts (
+                    receipt_id, receipt_hash, user_id, purpose, changes_hash,
+                    created_at, expires_at, used_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, NULL)
+                """,
+                (
+                    receipt_id, receipt_hash, user_id, row["purpose"],
+                    row["changes_hash"], now, now + self.RECEIPT_TTL_SECONDS,
+                ),
+            )
+            cursor = self.database.execute(
+                "UPDATE contact_verification_challenges SET status = 'VERIFIED' WHERE challenge_id = ? AND status = 'PENDING'",
                 (challenge_id,),
             )
-            raise PermissionError("Verification code has expired.")
-        if int(row["attempts"]) >= self.MAX_ATTEMPTS:
-            self.database.execute(
-                "UPDATE contact_verification_challenges SET status = 'LOCKED' WHERE challenge_id = ?",
-                (challenge_id,),
-            )
-            raise PermissionError("Maximum verification attempts reached.")
-
-        supplied_hash = self._digest("otp", f"{challenge_id}:{otp}")
-        if not hmac.compare_digest(supplied_hash, row["otp_hash"]):
-            attempts = int(row["attempts"]) + 1
-            status = "LOCKED" if attempts >= self.MAX_ATTEMPTS else "PENDING"
-            self.database.execute(
-                "UPDATE contact_verification_challenges SET attempts = ?, status = ? WHERE challenge_id = ?",
-                (attempts, status, challenge_id),
-            )
-            raise PermissionError("Verification code is incorrect.")
-
-        receipt = secrets.token_urlsafe(32)
-        receipt_id = "CVR-" + secrets.token_hex(12).upper()
-        receipt_hash = self._digest("receipt", receipt)
-        self.database.execute(
-            """
-            INSERT INTO contact_verification_receipts (
-                receipt_id, receipt_hash, user_id, purpose, changes_hash,
-                created_at, expires_at, used_at
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, NULL)
-            """,
-            (
-                receipt_id, receipt_hash, user_id, row["purpose"],
-                row["changes_hash"], now, now + self.RECEIPT_TTL_SECONDS,
-            ),
-        )
-        self.database.execute(
-            "UPDATE contact_verification_challenges SET status = 'VERIFIED' WHERE challenge_id = ? AND status = 'PENDING'",
-            (challenge_id,),
-        )
-        return {
-            "verified": True,
-            "receipt": receipt,
-            "receipt_expires_in_seconds": self.RECEIPT_TTL_SECONDS,
-            "purpose": row["purpose"],
-        }
+            if cursor.rowcount != 1:
+                raise PermissionError("Verification challenge has already been consumed.")
+            self.database.commit()
+            return {
+                "verified": True,
+                "receipt": receipt,
+                "receipt_expires_in_seconds": self.RECEIPT_TTL_SECONDS,
+                "purpose": row["purpose"],
+            }
+        except Exception:
+            if self.database._transaction_active:
+                self.database.rollback()
+            raise
 
     def verify_identity_change_receipt(
         self,
