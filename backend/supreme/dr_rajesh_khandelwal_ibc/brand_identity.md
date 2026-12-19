@@ -22,9 +22,9 @@
 - **🚀 BUSINESS**
 
 ## 🔗 SECTION LINKS
-- **🎓 EDUCATION:** https://www.badabusiness.com/dd/BIRK076336/
+- **🎓 EDUCATION:** https://www.badabusiness.com/digitaldukan/BIRK076336
 - **🧭 CAREER:** https://idigitalpreneur.com/
 - **💼 WORK:** https://www.youtagwellness.com
-- **🚀 BUSINESS:** https://www.badabusiness.com/dd/BIRK076336/
+- **🚀 BUSINESS:** https://www.badabusiness.com/digitaldukan/BIRK076336
 
 The canonical identity uses separate Display Name and lowercase Username fields. Internal limits are 280 characters; external platform limits may differ.
