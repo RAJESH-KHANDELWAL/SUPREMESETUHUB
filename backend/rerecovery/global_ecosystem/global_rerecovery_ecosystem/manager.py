@@ -1,4 +1,7 @@
-"""Global rerecovery ecosystem capability status."""
+"""Global rerecovery ecosystem manager."""
+from backend.rerecovery.service import RerecoveryService
 
-def get_manager() -> dict:
-    return {"ecosystem": "global_rerecovery_ecosystem", "implementation_status": "SCAFFOLD_ONLY", "rerecovery_execution_enabled": False}
+
+def get_manager() -> RerecoveryService:
+    """Return the linked second-stage recovery service."""
+    return RerecoveryService()
