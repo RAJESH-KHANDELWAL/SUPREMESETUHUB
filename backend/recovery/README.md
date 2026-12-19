@@ -1,8 +1,7 @@
 # Backend Recovery
 
-Canonical backend recovery domain. The existing infrastructure tree contains a recovery namespace and ecosystem scaffold, but no verified recovery executor is exposed yet. This package establishes the direct backend location without claiming that restore operations are available.
+Recovery is exposed by `backend/recovery/service.py` and the global ecosystem manager.
 
-- Global ecosystem: `backend/recovery/global_ecosystem/global_recovery_ecosystem/`
-- Existing infrastructure namespace: `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/recovery/`
+Use `RecoveryService.restore_to_new_location(backup_id, destination)`. It verifies the source artifact and manifest, copies only to a new isolated destination, checks the SHA-256 digest and SQLite integrity, and records a recovery operation. It refuses to overwrite an existing destination, the live database, or a location inside the backup root.
 
-Recovery must validate backup identity, manifest, encryption/key availability, destination isolation, integrity checks, approval, and post-restore verification before marking a restore successful.
+This is a verified database-file recovery copy, not an automatic production cutover. Application-level validation, approval workflow, permissions, and operator-controlled cutover remain deployment responsibilities.
