@@ -20,8 +20,12 @@ class UserService:
     PASSWORD_ITERATIONS = 310000
     PASSWORD_SALT_BYTES = 32
 
-    def __init__(self):
+    def __init__(self, identifier_verifier=None):
         self.database = DatabaseService()
+        # Fail closed: identifier changes are disabled until the contact-
+        # verification ecosystem injects a verifier that validates a
+        # one-time, user-bound verification receipt.
+        self.identifier_verifier = identifier_verifier
         self.initialize()
 
     def initialize(self):
@@ -318,9 +322,9 @@ class UserService:
 
         new_full_name = full_name.strip() if full_name is not None else current.full_name
         if username is not None and username.strip() != current.username:
-            raise ValueError("Username is permanent and cannot be changed.")
+            raise ValueError("Use update_verified_identifiers(); username changes require a verified identity-change receipt.")
         if email is not None and email.strip().lower() != current.email.strip().lower():
-            raise ValueError("Email identity is permanent and cannot be changed.")
+            raise ValueError("Use update_verified_identifiers(); email changes require verification of the new email address.")
 
         new_username = current.username
         new_email = current.email
@@ -382,6 +386,83 @@ class UserService:
                 (self._hash_password(password), user_id),
             )
 
+        return self.get_user(user_id)
+
+    def update_verified_identifiers(
+        self,
+        user_id: str,
+        *,
+        verification_receipt: str,
+        username: Optional[str] = None,
+        email: Optional[str] = None,
+    ) -> Optional[User]:
+        """Change username/email only after an injected verifier validates a one-time receipt.
+
+        The verifier contract is:
+            verifier(user_id, identifier_changes, verification_receipt) -> True
+        It must validate ownership, expiry, one-time use, intended new values,
+        and the required channel proof. Missing/ambiguous verification fails closed.
+        The receipt must never be logged or persisted by this service.
+        """
+        current = self.get_user(user_id)
+        if current is None:
+            return None
+
+        if not verification_receipt or self.identifier_verifier is None:
+            raise PermissionError(
+                "Identifier changes are disabled until the contact-verification service is connected."
+            )
+
+        changes = {}
+        if username is not None:
+            value = username.strip()
+            if not value:
+                raise ValueError("Username cannot be empty.")
+            if len(value) < 3 or len(value) > 50:
+                raise ValueError("Username must contain 3 to 50 characters.")
+            if not re.fullmatch(r"[A-Za-z0-9._]+", value):
+                raise ValueError("Username may contain only letters, numbers, dots, and underscores.")
+            changes["username"] = value
+
+        if email is not None:
+            value = email.strip().lower()
+            if not re.fullmatch(r"[^@\\s]+@[^@\\s]+\\.[^@\\s]+", value):
+                raise ValueError("Invalid email address.")
+            changes["email"] = value
+
+        if not changes:
+            raise ValueError("Provide a new username or email address.")
+
+        if not self.identifier_verifier(user_id, changes.copy(), verification_receipt):
+            raise PermissionError("The identity-change verification receipt is invalid, expired, or already used.")
+
+        if "username" in changes:
+            existing = self.database.fetchone(
+                "SELECT user_id FROM users WHERE LOWER(username) = LOWER(?) AND user_id != ? LIMIT 1",
+                (changes["username"], user_id),
+            )
+            if existing:
+                raise ValueError("Username already exists.")
+
+        if "email" in changes:
+            existing = self.database.fetchone(
+                "SELECT user_id FROM users WHERE LOWER(email) = ? AND user_id != ? LIMIT 1",
+                (changes["email"], user_id),
+            )
+            if existing:
+                raise ValueError("Email already exists.")
+
+        assignments = []
+        values = []
+        for field_name, value in changes.items():
+            assignments.append(f"{field_name} = ?")
+            values.append(value)
+        values.append(user_id)
+
+        self.database.execute(
+            f"UPDATE users SET {', '.join(assignments)} WHERE user_id = ?",
+            tuple(values),
+        )
         return self.get_user(user_id)
 
     def delete_user(self, user_id: str) -> bool:
