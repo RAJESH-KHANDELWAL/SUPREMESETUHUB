@@ -5,10 +5,12 @@ from __future__ import annotations
 
 import hashlib
 import hmac
+import re
 import secrets
 from typing import Optional
 
 from backend.database.service import DatabaseService
+from backend.identity.generator import IdentityGenerator
 from backend.users.model import User
 
 
@@ -131,8 +133,8 @@ class UserService:
 
     @staticmethod
     def _generate_user_id() -> str:
-        """Generate a unique user identifier."""
-        return f"USR-{secrets.token_hex(8).upper()}"
+        """Use the canonical permanent 16-character hexadecimal User ID generator."""
+        return IdentityGenerator.generate_user_id()
 
     @staticmethod
     def _generate_username() -> str:
@@ -192,10 +194,19 @@ class UserService:
         if status not in {"ACTIVE", "INACTIVE", "BLOCKED", "DELETED"}:
             raise ValueError("Invalid user status.")
 
-        final_user_id = user_id.strip() if user_id else self._generate_user_id()
-
-        if self.get_user(final_user_id):
-            raise ValueError("User ID already exists.")
+        if user_id:
+            final_user_id = user_id.strip().upper()
+            if not re.fullmatch(r"USR-[0-9A-F]{16}", final_user_id):
+                raise ValueError("User ID must use the permanent format USR- followed by 16 hexadecimal characters.")
+            if self.get_user(final_user_id):
+                raise ValueError("User ID already exists.")
+        else:
+            for _ in range(100):
+                final_user_id = self._generate_user_id()
+                if self.get_user(final_user_id) is None:
+                    break
+            else:
+                raise RuntimeError("Unable to generate a unique User ID after 100 attempts.")
 
         user = User(
             user_id=final_user_id,
