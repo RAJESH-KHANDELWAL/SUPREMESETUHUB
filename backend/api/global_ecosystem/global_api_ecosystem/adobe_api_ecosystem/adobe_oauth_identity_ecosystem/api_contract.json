@@ -2,12 +2,22 @@
   "provider": "adobe",
   "family_id": "oauth_identity",
   "display_name": "Adobe Identity Management Services OAuth",
-  "status": "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
+  "status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": null,
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
-  "endpoint_catalog": [],
-  "endpoint_catalog_status": "REFERENCE_DISCOVERY_ONLY_ENDPOINT_CATALOG_NOT_YET_POPULATED",
+  "endpoint_catalog": [
+    {
+      "operation": "Generate OAuth Server-to-Server access token",
+      "method": "POST",
+      "path": "/ims/token/v3",
+      "base_url": "https://ims-na1.adobelogin.com",
+      "source_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/ims",
+      "verified_against_official_docs": true,
+      "notes": "OAuth client_credentials; send client_id, client_secret, grant_type and project-enabled scope as form data; keep secrets server-side."
+    }
+  ],
+  "endpoint_catalog_status": "OFFICIAL_TOKEN_ENDPOINT_DOCUMENTED_PRODUCT_SCOPES_PENDING",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -15,7 +25,8 @@
     "Use only documented endpoints enabled for the Adobe organization.",
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
-    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project."
+    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
+    "OAuth token issuance authenticates the application; it does not grant product entitlement. Product profiles and scopes remain API/project-specific."
   ],
   "official_documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/ims",

@@ -2,12 +2,37 @@
   "provider": "adobe",
   "family_id": "acrobat_sign",
   "display_name": "Acrobat Sign REST API",
-  "status": "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
+  "status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": "ADOBE_ACROBAT_SIGN_BASE_URL",
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
-  "endpoint_catalog": [],
-  "endpoint_catalog_status": "REFERENCE_DISCOVERY_ONLY_ENDPOINT_CATALOG_NOT_YET_POPULATED",
+  "endpoint_catalog": [
+    {
+      "operation": "Discover account regional API access point",
+      "method": "GET",
+      "path": "/api/rest/v6/baseUris",
+      "source_url": "https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/bestpractices",
+      "verified_against_official_docs": true,
+      "notes": "Use returned apiAccessPoint for subsequent resource calls."
+    },
+    {
+      "operation": "List agreements",
+      "method": "GET",
+      "path": "/api/rest/v6/agreements",
+      "source_url": "https://developer.adobe.com/acrobat-sign/docs/overview/releasenotes/v6releasenotes",
+      "verified_against_official_docs": true,
+      "notes": "Paginated v6 endpoint."
+    },
+    {
+      "operation": "Create agreement",
+      "method": "POST",
+      "path": "/api/rest/v6/agreements",
+      "source_url": "https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/apiusage",
+      "verified_against_official_docs": true,
+      "notes": "Use current v6 request schema."
+    }
+  ],
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_ENDPOINTS_DOCUMENTED_REMAINDER_PENDING",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [

@@ -2,12 +2,21 @@
   "provider": "adobe",
   "family_id": "pdf_services",
   "display_name": "PDF Services API",
-  "status": "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
+  "status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": "ADOBE_PDF_SERVICES_BASE_URL",
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
-  "endpoint_catalog": [],
-  "endpoint_catalog_status": "REFERENCE_DISCOVERY_ONLY_ENDPOINT_CATALOG_NOT_YET_POPULATED",
+  "endpoint_catalog": [
+    {
+      "operation": "Create upload asset",
+      "method": "POST",
+      "path": "/assets",
+      "source_url": "https://developer.adobe.com/document-services/docs/overview/pdf-services-api/gettingstarted",
+      "verified_against_official_docs": true,
+      "notes": "Returns a pre-signed upload URI; upload file bytes separately to that URI."
+    }
+  ],
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_ENDPOINTS_DOCUMENTED_REMAINDER_PENDING",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [

@@ -2,12 +2,12 @@
   "provider": "adobe",
   "family_id": "commerce",
   "display_name": "Adobe Commerce REST API",
-  "status": "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
+  "status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": "ADOBE_COMMERCE_BASE_URL",
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
   "endpoint_catalog": [],
-  "endpoint_catalog_status": "REFERENCE_DISCOVERY_ONLY_ENDPOINT_CATALOG_NOT_YET_POPULATED",
+  "endpoint_catalog_status": "BLOCKED_DEPLOYMENT_VARIANT_REQUIRED",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -15,7 +15,8 @@
     "Use only documented endpoints enabled for the Adobe organization.",
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
-    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project."
+    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
+    "PaaS/on-prem REST and Commerce as a Cloud Service differ in routes, URL shape and authentication. Confirm deployment before adding endpoints."
   ],
   "official_documentation_url": "https://developer.adobe.com/commerce/webapi/rest/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/commerce/webapi/rest/authentication/",

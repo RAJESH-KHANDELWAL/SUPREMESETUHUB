@@ -2,12 +2,29 @@
   "provider": "adobe",
   "family_id": "video_frameio",
   "display_name": "Frame.io V4 API",
-  "status": "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
+  "status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": "ADOBE_FRAMEIO_BASE_URL",
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
-  "endpoint_catalog": [],
-  "endpoint_catalog_status": "REFERENCE_DISCOVERY_ONLY_ENDPOINT_CATALOG_NOT_YET_POPULATED",
+  "endpoint_catalog": [
+    {
+      "operation": "List accounts for authenticated user",
+      "method": "GET",
+      "path": "/v4/accounts",
+      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
+      "verified_against_official_docs": true,
+      "notes": "Frame.io V4 route; do not use legacy /v2/accounts."
+    },
+    {
+      "operation": "List folder children",
+      "method": "GET",
+      "path": "/v4/accounts/{account_id}/folders/{folder_id}/children",
+      "source_url": "https://developer.adobe.com/frameio/guides/",
+      "verified_against_official_docs": true,
+      "notes": "V4 resource hierarchy and cursor pagination."
+    }
+  ],
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_ENDPOINTS_DOCUMENTED_REMAINDER_PENDING",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -15,7 +32,8 @@
     "Use only documented endpoints enabled for the Adobe organization.",
     "No credentials, tokens, or customer data belong in this file.",
     "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
-    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project."
+    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
+    "Frame.io V4 is not backward-compatible with legacy API routes; OAuth and account roles govern authorization."
   ],
   "official_documentation_url": "https://developer.adobe.com/frameio/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/frameio/docs/",
