@@ -1,4 +1,7 @@
 """SUPREME ECOSYSTEM identity metadata for 👑 DR RAJESH KHANDELWAL IBC 👑; no credentials stored."""
+from copy import deepcopy
+
+from .brand_identity import DR_RAJESH_KHANDELWAL_IBC_BRAND
 IDENTITY = {
     "slug": "dr_rajesh_khandelwal_ibc",
     "display_name": "👑 DR RAJESH KHANDELWAL IBC 👑",
@@ -10,5 +13,9 @@ IDENTITY = {
     "tagline": "🌍 GLOBAL BUSINESS COACH | 🧠 INDEPENDENT BUSINESS CONSULTANT",
 }
 
+
+IDENTITY.update(DR_RAJESH_KHANDELWAL_IBC_BRAND)
+
+
 def get_identity() -> dict:
-    return IDENTITY.copy()
+    return deepcopy(IDENTITY)
