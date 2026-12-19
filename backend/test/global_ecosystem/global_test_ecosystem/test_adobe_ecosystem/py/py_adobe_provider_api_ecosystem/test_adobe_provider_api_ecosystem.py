@@ -80,10 +80,6 @@ class AdobeProviderApiRegistryTests(unittest.TestCase):
         self.assertIn("not proof of entitlement", rules)
         self.assertIn("live-tested connectivity", rules)
 
-
-if __name__ == "__main__":
-    unittest.main()
-
     def test_provider_manager_is_metadata_only(self) -> None:
         import sys
         sys.path.insert(0, str(ROOT / "backend/api/global_ecosystem/global_api_ecosystem"))
