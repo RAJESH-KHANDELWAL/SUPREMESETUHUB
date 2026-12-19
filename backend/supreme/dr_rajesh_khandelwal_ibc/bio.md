@@ -1,17 +1,16 @@
 # 👑 DR RAJESH KHANDELWAL IBC 👑
 
-## 🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍
+- **DISPLAY NAME:** 👑 DR RAJESH KHANDELWAL IBC 👑
+- **USERNAME:** `drrajeshkhandelwalibc`
+- **PROFILE URL:** https://drrajeshkhandelwalibc.com
+- **DISPLAY NAME LIMIT:** 280 CHARACTERS
+- **USERNAME LIMIT:** 280 CHARACTERS
 
-💼 **BUSINESS** 💼 | 🚀 **ENTREPRENEURSHIP** 🚀 | 👔 **LEADERSHIP** 👔 | 🎯 **STRATEGY** 🎯 | ⚙️ **MANAGEMENT** ⚙️ | 📢 **MARKETING** 📢 | 💳 **SALES** 💳 | 🏷️ **BRANDING** 🏷️ | 💰 **FINANCE** 💰 | 📈 **INVESTMENT** 📈 | 🌐 **ECONOMICS** 🌐 | 💡 **INNOVATION** 💡 | 💻 **TECHNOLOGY** 💻 | 🤖 **AI** 🤖 | 🔄 **AUTOMATION** 🔄 | 🏢 **OPERATIONS** 🏢 | 📊 **GROWTH** 📊 | 🌱 **STARTUPS** 🌱 | 🌍 **TRADE** 🌍 | 🛒 **COMMERCE** 🛒 | 🏠 **PROPERTY** 🏠 | 📱 **DIGITAL** 📱 | 🧠 **CONSULTING** 🧠 | 🌏 **NETWORKING** 🌏 | 🔗 **PARTNERSHIPS** 🔗 | 🫱🏻‍🫲🏼 **COLLABORATION** 🫱🏻‍🫲🏼
+## 🌍 GLOBAL BUSINESS COACH 🌍
+## 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠
 
-🤝 **COLLABORATIONS & PARTNERSHIPS OPEN**
+💼 BUSINESS | 🚀 ENTREPRENEURSHIP | 👔 CAREER | 🎓 EDUCATION | 🏢 WORK | 🏡 REAL ESTATE | ❤️ RELATIONSHIPS | 🤖 AI & TECHNOLOGY
 
-📩 **BUSINESS PROPOSALS & PROFESSIONAL CONNECTIONS — DM OPEN**
+🇮🇳 BHARAT | 🌍 GLOBAL WORLD
 
----
-
-**Geographic scope:** BHARAT | GLOBAL WORLD
-
-**Profile username:** DRRAJESHKHANDELWALIBC
-
-**Website:** https://drrajeshkhandelwalibc.com
+🤝 **PROFESSIONAL CONNECTIONS & COLLABORATIONS OPEN**
