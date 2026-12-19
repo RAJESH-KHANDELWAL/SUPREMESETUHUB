@@ -19,7 +19,7 @@ class ApiContractTests(unittest.TestCase):
         for endpoint in catalog:
             self.assertIn(endpoint["method"], {"GET", "POST", "PUT", "PATCH", "DELETE"})
             self.assertTrue(endpoint["path"].startswith("/"))
-            self.assertTrue(endpoint["source_url"].startswith("https://developer.adobe.com/"))
+            self.assertTrue(endpoint["source_url"].startswith(("https://developer.adobe.com/", "https://developer.frame.io/")))
             self.assertIs(endpoint["verified_against_official_docs"], True)
         if not catalog:
             self.assertTrue(self.contract["endpoint_catalog_status"].startswith("BLOCKED_"))

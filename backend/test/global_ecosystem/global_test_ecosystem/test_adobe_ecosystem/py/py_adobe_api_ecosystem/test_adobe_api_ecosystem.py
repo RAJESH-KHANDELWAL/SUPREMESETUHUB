@@ -63,12 +63,12 @@ def test_all_eight_family_contracts_have_audited_partial_catalogs():
         for endpoint in contract["endpoint_catalog"]:
             assert endpoint["method"] in {"GET", "POST", "PUT", "PATCH", "DELETE"}
             assert endpoint["path"].startswith("/")
-            assert endpoint["source_url"].startswith(("https://developer.adobe.com/", "https://experienceleague.adobe.com/"))
+            assert endpoint["source_url"].startswith(("https://developer.adobe.com/", "https://experienceleague.adobe.com/", "https://developer.frame.io/"))
             assert endpoint["verified_against_official_docs"] is True
             key = (endpoint["method"], endpoint["path"], endpoint.get("api_family"), endpoint.get("deployment_variant"), endpoint.get("base_url"), endpoint.get("base_url_pattern"))
             assert key not in seen, f"duplicate endpoint {family}: {key}"
             seen.add(key)
-    assert sum(observed.values()) == 147
+    assert sum(observed.values()) == 155
 
 
 def test_shared_client_requires_https_base_url():
