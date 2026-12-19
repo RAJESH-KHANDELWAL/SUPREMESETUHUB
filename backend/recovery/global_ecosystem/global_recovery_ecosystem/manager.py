@@ -1,4 +1,7 @@
-"""Global recovery ecosystem capability status."""
+"""Global recovery ecosystem manager."""
+from backend.recovery.service import RecoveryService
 
-def get_manager() -> dict:
-    return {"ecosystem": "global_recovery_ecosystem", "implementation_status": "SCAFFOLD_ONLY", "restore_execution_enabled": False}
+
+def get_manager() -> RecoveryService:
+    """Return the non-destructive, integrity-verified recovery service."""
+    return RecoveryService()
