@@ -20,8 +20,8 @@ class UserService:
     PASSWORD_ITERATIONS = 310000
     PASSWORD_SALT_BYTES = 32
 
-    def __init__(self, identifier_verifier=None):
-        self.database = DatabaseService()
+    def __init__(self, identifier_verifier=None, database_service=None):
+        self.database = database_service or DatabaseService()
         # Fail closed: identifier changes are disabled until the contact-
         # verification ecosystem injects a verifier that validates a
         # one-time, user-bound verification receipt.
@@ -433,9 +433,6 @@ class UserService:
         if not changes:
             raise ValueError("Provide a new username or email address.")
 
-        if not self.identifier_verifier(user_id, changes.copy(), verification_receipt):
-            raise PermissionError("The identity-change verification receipt is invalid, expired, or already used.")
-
         if "username" in changes:
             existing = self.database.fetchone(
                 "SELECT user_id FROM users WHERE LOWER(username) = LOWER(?) AND user_id != ? LIMIT 1",
@@ -459,10 +456,20 @@ class UserService:
             values.append(value)
         values.append(user_id)
 
-        self.database.execute(
-            f"UPDATE users SET {', '.join(assignments)} WHERE user_id = ?",
-            tuple(values),
-        )
+        # Receipt consumption and identifier update must share one database
+        # transaction; otherwise a failed update could burn a valid receipt.
+        self.database.begin()
+        try:
+            if not self.identifier_verifier(user_id, changes.copy(), verification_receipt):
+                raise PermissionError("The identity-change verification receipt is invalid, expired, or already used.")
+            self.database.execute(
+                f"UPDATE users SET {', '.join(assignments)} WHERE user_id = ?",
+                tuple(values),
+            )
+            self.database.commit()
+        except Exception:
+            self.database.rollback()
+            raise
         return self.get_user(user_id)
 
     def delete_user(self, user_id: str) -> bool:
