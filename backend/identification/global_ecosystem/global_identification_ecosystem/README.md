@@ -1,7 +1,5 @@
 # Global Identification Ecosystem
 
-Purpose: provide the backend-wide identification domain boundary for identification concepts, identifiers, and identification workflows.
+Purpose: backend-wide identification boundary for identifiers and generation workflows.
 
-This directory establishes the requested ecosystem structure only. It does not create a second User ID generator or change the existing identity/user registration implementation.
-
-Existing related implementation remains under `backend/identity/` and `backend/users/` until it is deliberately consolidated and tested.
+The canonical ID generator remains in `backend/identity/generator.py`. This package exposes a compatibility facade and does not create a second generator. Permanent User IDs use `USR-` followed by 16 uppercase hexadecimal characters.
