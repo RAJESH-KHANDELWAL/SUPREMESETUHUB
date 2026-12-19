@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-BACKEND = Path(__file__).resolve().parents[1]
+BACKEND = Path(__file__).resolve().parents[2]
 EXPECTED = {
     ("USR-D8F77F36D3194FA5", "RAJESHKHANDELWALOFFICIAL"),
     ("USR-B7E009D3DA7E9D2A", "RAJESHKHANDELWAL"),
