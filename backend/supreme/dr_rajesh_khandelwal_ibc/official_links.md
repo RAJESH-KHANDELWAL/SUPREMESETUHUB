@@ -1,15 +1,16 @@
 # 🔗 OFFICIAL LINKS DIRECTORY
 
-## PRIMARY WEBSITE
-- https://drrajeshkhandelwalibc.com
-- https://rajeshkhandelwalofficial.com/global-business-ecosystem/
+- **🌐 OFFICIAL WEBSITE:** https://drrajeshkhandelwalibc.com
+- **💼 GLOBAL BUSINESS ECOSYSTEM:** https://rajeshkhandelwalofficial.com/global-business-ecosystem/
+- **🔗 LINKEDIN:** https://www.linkedin.com/in/rajeshkhandelwalofficial
+- **📸 INSTAGRAM:** https://www.instagram.com/DRRAJESHKHANDELWALIBC/
+- **💬 WHATSAPP:** https://wa.me/917611967229
+- **💻 SUPREMESETUHUB GITHUB:** https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB
 
-## PROFESSIONAL / SOCIAL LINKS
-- LinkedIn: https://www.linkedin.com/in/rajeshkhandelwalofficial
-- Instagram: https://www.instagram.com/DRRAJESHKHANDELWALIBC/
-- WhatsApp: https://wa.me/917611967229
+## 📚 PROFILE SECTIONS
+- **🎓 EDUCATION**
+- **🧭 CAREER**
+- **💼 WORK**
+- **🚀 BUSINESS**
 
-## REPOSITORY PROFILE
-- SUPREMESETUHUB: https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB
-
-**Source of truth:** The broader Bharat + global official-resource directory is maintained under `URL_DIRECTORY` in the canonical Python and PHP identity registries. Platform handles and external destinations should be verified before publishing.
+**Link display rule:** Show the URL title in CAPITAL BOLD text with its icon/emoji, followed by the complete URL. Links are stored as official references; verify reachability and account ownership before external publication.
