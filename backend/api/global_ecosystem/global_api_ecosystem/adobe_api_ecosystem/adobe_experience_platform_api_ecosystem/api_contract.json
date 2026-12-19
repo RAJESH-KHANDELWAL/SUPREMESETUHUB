@@ -62,9 +62,39 @@
       "api_family": "Batch Ingestion",
       "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/ingestion/batch/api-overview",
       "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/batches/{BATCH_ID}/files",
+      "base_url": "https://platform.adobe.io/data/foundation/export",
+      "api_family": "Data Access API (deprecated)",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/api",
+      "verified_against_official_docs": true,
+      "deprecated": true,
+      "lifecycle_status": "DEPRECATED_USE_DESTINATIONS_FOR_DATA_EXPORT"
+    },
+    {
+      "method": "GET",
+      "path": "/files/{FILE_ID}",
+      "base_url": "https://platform.adobe.io/data/foundation/export",
+      "api_family": "Data Access API (deprecated)",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/api",
+      "verified_against_official_docs": true,
+      "deprecated": true,
+      "lifecycle_status": "DEPRECATED_USE_DESTINATIONS_FOR_DATA_EXPORT"
+    },
+    {
+      "method": "GET",
+      "path": "/files/{FILE_ID}?path={FILE_NAME}",
+      "base_url": "https://platform.adobe.io/data/foundation/export",
+      "api_family": "Data Access API (deprecated)",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/api",
+      "verified_against_official_docs": true,
+      "deprecated": true,
+      "lifecycle_status": "DEPRECATED_USE_DESTINATIONS_FOR_DATA_EXPORT"
     }
   ],
-  "endpoint_catalog_status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_CATALOG_SERVICE_AND_BATCH_INGESTION",
+  "endpoint_catalog_status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_CATALOG_SERVICE_BATCH_INGESTION_AND_DEPRECATED_DATA_ACCESS",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -75,7 +105,8 @@
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
     "Adobe's official Experience Platform API reference is a collection of distinct API specifications. Select target API subfamilies before cataloging routes; no universal endpoint list is inferred.",
     "Scope expanded to the full official Adobe Experience Platform API reference index; each subfamily must be enumerated from its own current Adobe API reference, including its own base path, version, methods, schemas and permissions. Do not collapse them into one guessed base URL.",
-    "Verified routes currently cover Catalog Service and Batch Ingestion. The generic Catalog lookup route uses {OBJECT_TYPE} values batches, dataSets, or dataSetFiles; it is not a dataset-only route. Data Access and all other indexed API subfamilies remain to be enumerated."
+    "Verified routes currently cover Catalog Service and Batch Ingestion. The generic Catalog lookup route uses {OBJECT_TYPE} values batches, dataSets, or dataSetFiles; it is not a dataset-only route. Data Access and all other indexed API subfamilies remain to be enumerated.",
+    "Data Access API routes are included only as legacy/deprecated reference entries. Adobe's current guide explicitly marks Data Access API deprecated and recommends Destinations for data export; do not select these routes for new integrations."
   ],
   "official_documentation_url": "https://developer.adobe.com/experience-platform-apis/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/experience-platform-apis/",

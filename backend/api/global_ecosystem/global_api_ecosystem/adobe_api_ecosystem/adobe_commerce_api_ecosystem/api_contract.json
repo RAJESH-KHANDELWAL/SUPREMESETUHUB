@@ -66,9 +66,39 @@
       "protocol": "REST",
       "source_url": "https://developer.adobe.com/commerce/webapi/rest/saas-integrations/system-config/",
       "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/V1/products",
+      "base_url_pattern": "https://<host>/rest/<store-view-code>",
+      "api_family": "Adobe Commerce REST - Catalog",
+      "deployment_variant": "on-premises",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/commerce/webapi/rest/use-rest/search-endpoint",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/V1/products",
+      "base_url_pattern": "https://<host>/rest/<store-view-code>",
+      "api_family": "Adobe Commerce REST - Catalog",
+      "deployment_variant": "on-premises",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/commerce/webapi/rest/tutorials/configurable-product/create-simple-products",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/V1/search",
+      "base_url_pattern": "https://<host>/rest/<store-view-code>",
+      "api_family": "Adobe Commerce REST - Search",
+      "deployment_variant": "on-premises",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/commerce/webapi/rest/use-rest/search-endpoint",
+      "verified_against_official_docs": true
     }
   ],
-  "endpoint_catalog_status": "OFFICIAL_REST_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_SAAS_AND_PAAS",
+  "endpoint_catalog_status": "OFFICIAL_REST_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_SAAS_PAAS_AND_ON_PREMISES",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -79,7 +109,9 @@
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
     "PaaS/on-prem REST and Commerce as a Cloud Service differ in routes, URL shape and authentication. Confirm deployment before adding endpoints.",
     "Scope expanded to all official deployment variants and API families. SaaS and PaaS/on-prem REST endpoint sets differ; SaaS customer and guest REST APIs are not available as in PaaS/on-prem. GraphQL and Commerce Optimizer APIs must be cataloged separately from REST.",
-    "Initial REST route catalog includes documented product/search and SaaS system-configuration routes. It is not the full REST reference. GraphQL schemas and Commerce Optimizer APIs remain separate catalogs and are not represented as REST routes here."
+    "Initial REST route catalog includes documented product/search and SaaS system-configuration routes. It is not the full REST reference. GraphQL schemas and Commerce Optimizer APIs remain separate catalogs and are not represented as REST routes here.",
+    "The official REST overview explicitly states Adobe Commerce on Cloud and on-premises use the same REST framework and URL structure; matching documented PaaS routes are therefore represented separately as on-premises deployment entries. This does not imply Magento Open Source entitlement.",
+    "Commerce REST endpoint catalog remains partial; GraphQL and Commerce Optimizer APIs are separate and are not represented as REST routes."
   ],
   "official_documentation_url": "https://developer.adobe.com/commerce/webapi/rest/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/commerce/webapi/rest/authentication/",
