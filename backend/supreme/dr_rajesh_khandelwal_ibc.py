@@ -1,4 +1,7 @@
 """👑 DR RAJESH KHANDELWAL IBC 👑 identity registry metadata; IDs are internal SUPREME registry IDs, not third-party platform IDs."""
+from copy import deepcopy
+
+from .supreme_ecosystem.brand_identity import DR_RAJESH_KHANDELWAL_IBC_BRAND
 IDENTITY = {
     "slug": "dr_rajesh_khandelwal_ibc",
     "display_name": "👑 DR RAJESH KHANDELWAL IBC 👑",
@@ -18,5 +21,9 @@ IDENTITY = {
     "tagline": "GLOBAL BUSINESS COACH | INDEPENDENT BUSINESS CONSULTANT",
 }
 
+
+IDENTITY.update(DR_RAJESH_KHANDELWAL_IBC_BRAND)
+
+
 def get_identity() -> dict:
-    return IDENTITY.copy()
+    return deepcopy(IDENTITY)
