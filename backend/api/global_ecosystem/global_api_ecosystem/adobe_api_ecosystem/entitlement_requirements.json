@@ -1,0 +1,103 @@
+{
+  "provider": "Adobe",
+  "review_date": "2026-12-19",
+  "classification": "public_documentation_requirements_not_account_entitlement_evidence",
+  "account_specific_entitlement_verified": false,
+  "common_gates": [
+    "An Adobe account and an active personal or enterprise organization context.",
+    "For enterprise organizations, Developer or System Administrator privileges as required by the target API and organization policy.",
+    "The target API must be available to the account or organization under its applicable license or subscription.",
+    "The API must be addable to the intended Developer Console project/workspace.",
+    "Any required product profile must be assigned to the integration; API calls inherit that profile's permissions.",
+    "Required credential type, scopes, quotas, tenant identifiers and regional/deployment configuration must be verified from the API-specific official documentation and project configuration."
+  ],
+  "evidence_policy": "Public documentation establishes access prerequisites only. It cannot prove this user's subscription, product profiles, API enablement, credentials, quotas, or successful API calls.",
+  "families": [
+    {
+      "id": "adobe_pdf_services_api_ecosystem",
+      "name": "PDF Services API",
+      "official_docs": "https://developer.adobe.com/document-services/docs/overview/pdf-services-api/gettingstarted",
+      "access_gate": "Adobe PDF Services API credentials and applicable service access; verify current project credential and quota.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_VERIFIED",
+      "endpoint_catalog_status": "NOT_POPULATED",
+      "live_test_status": "NOT_TESTED"
+    },
+    {
+      "id": "adobe_acrobat_sign_api_ecosystem",
+      "name": "Acrobat Sign API",
+      "official_docs": "https://developer.adobe.com/document-services/apis/sign-api/",
+      "access_gate": "Acrobat Sign account/API access and account-specific API access point; verify account region and permissions.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_VERIFIED",
+      "endpoint_catalog_status": "NOT_POPULATED",
+      "live_test_status": "NOT_TESTED"
+    },
+    {
+      "id": "adobe_firefly_services_api_ecosystem",
+      "name": "Firefly Services API",
+      "official_docs": "https://developer.adobe.com/firefly-services/docs/firefly-api/",
+      "access_gate": "Firefly Services availability for the organization/account and API project; confirm applicable product assignment and quotas.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_VERIFIED",
+      "endpoint_catalog_status": "NOT_POPULATED",
+      "live_test_status": "NOT_TESTED"
+    },
+    {
+      "id": "adobe_creative_cloud_assets_api_ecosystem",
+      "name": "Creative Cloud Assets / Cloud Storage and Collaboration API",
+      "official_docs": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "access_gate": "Current Cloud Storage and Collaboration API access, required enterprise storage product assignment and product-profile permissions where applicable; do not treat legacy Libraries APIs as equivalent.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_VERIFIED",
+      "endpoint_catalog_status": "NOT_POPULATED",
+      "live_test_status": "NOT_TESTED"
+    },
+    {
+      "id": "adobe_experience_platform_api_ecosystem",
+      "name": "Experience Platform APIs",
+      "official_docs": "https://developer.adobe.com/experience-platform-apis/",
+      "access_gate": "Organization must have the relevant Experience Platform product/API; required developer role, product profile, permissions and API-specific scopes must be confirmed.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_VERIFIED",
+      "endpoint_catalog_status": "NOT_POPULATED",
+      "live_test_status": "NOT_TESTED"
+    },
+    {
+      "id": "adobe_commerce_api_ecosystem",
+      "name": "Adobe Commerce API",
+      "official_docs": "https://developer.adobe.com/commerce/webapi/rest/",
+      "access_gate": "An authorized Commerce deployment and its deployment-specific authentication/permissions; determine PaaS/on-premises versus Adobe Commerce as a Cloud Service before configuring endpoints.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_APPLICABLE_UNTIL_DEPLOYMENT_CONFIRMED",
+      "endpoint_catalog_status": "NOT_POPULATED",
+      "live_test_status": "NOT_TESTED"
+    },
+    {
+      "id": "adobe_video_frameio_api_ecosystem",
+      "name": "Frame.io API V4",
+      "official_docs": "https://developer.adobe.com/frameio/",
+      "access_gate": "Provisioned Frame.io V4 account and account/team-level authorization; do not infer V4 access from legacy Frame.io API availability.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_VERIFIED",
+      "endpoint_catalog_status": "NOT_POPULATED",
+      "live_test_status": "NOT_TESTED"
+    },
+    {
+      "id": "adobe_oauth_identity_ecosystem",
+      "name": "Adobe OAuth / Identity",
+      "official_docs": "https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/",
+      "access_gate": "A Developer Console project and supported credential type for each target API; scopes and product-profile permissions are API/project-specific. OAuth setup alone does not grant product entitlement.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_VERIFIED",
+      "endpoint_catalog_status": "NOT_POPULATED",
+      "live_test_status": "NOT_TESTED"
+    }
+  ],
+  "official_access_sources": [
+    "https://developer.adobe.com/developer-console/docs/guides/getting-started",
+    "https://developer.adobe.com/developer-console/docs/guides/apis-and-services",
+    "https://developer.adobe.com/developer-console/docs/guides/services/services-add-api-oauth-s2-s",
+    "https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-developers.html"
+  ]
+}
