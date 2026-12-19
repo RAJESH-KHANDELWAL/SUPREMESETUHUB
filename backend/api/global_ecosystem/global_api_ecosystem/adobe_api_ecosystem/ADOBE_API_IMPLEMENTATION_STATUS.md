@@ -5,7 +5,7 @@ Review date: 2026-12-19.
 ## Verified repository state
 - Canonical API family declarations: 8.
 - Python adapter boundaries and machine-readable contracts: 8/8.
-- Offline contract tests: 8/8 present and passed in Adobe Ecosystem Master CI run #156 (run ID 50461704244; commit 43075c74b01f2253aad8fddae2681f91f751175b). The six commits between that tested commit and the current main commit changed only System Intelligence workflow mirrors; no Adobe API files changed.
+- Offline contract tests: 8/8 present and passed in Adobe Ecosystem Master CI run #157 (run ID 50466185409; main commit f6d8d6628df9253a3a7a2024c444866a98e8c0da). All three jobs passed: Python regression tests, PHP syntax/contracts, and root-to-backend CI delegation.
 - Shared transport: HTTPS JSON client, token-provider protocol, normalized errors, idempotent retry policy and pagination helper.
 - Product-specific endpoint catalogs populated in the canonical eight-family catalog: 0/8.
 - OAuth grant/token refresh implementation verified end-to-end: 0.
@@ -23,7 +23,7 @@ Adobe authentication is product-specific:
 Official references:
 - https://developer.adobe.com/developer-console/docs/guides/authentication/
 - https://developer.adobe.com/developer-console/docs/guides/authentication/APIKeyAuthentication/
-- https://developer.adobe.com/developer-console/docs/guides/services/services-add-api-oauth-s2s/
+- https://developer.adobe.com/developer-console/docs/guides/services/services-add-api-oauth-s2s
 
 ## Required before production
 1. Confirm the exact Adobe API, version, product entitlement and organization product profile for each integration.
