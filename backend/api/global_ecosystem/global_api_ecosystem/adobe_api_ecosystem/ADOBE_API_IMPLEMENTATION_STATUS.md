@@ -35,12 +35,13 @@ The Cloud Storage and Collaboration API project/folder/file/brand action table h
 
 ## Layer implementation status
 
-- Shared HTTPS JSON transport, safe relative-path validation, token-provider interface, normalized transport/auth/rate-limit errors, conservative retry policy, and pagination helper: **implemented as reusable infrastructure**.
+- Shared HTTPS JSON transport, safe relative-path validation, Python/PHP token-provider interface, normalized transport/auth/rate-limit errors, conservative retry policy, and pagination helper: **implemented as reusable infrastructure**.
+- Adobe IMS OAuth Server-to-Server `client_credentials` exchange, form-encoded scope submission, bearer-token response validation, expiry-aware caching, and automatic token reacquisition: **implemented in Python and PHP; offline mocked tests added**.
 - Family client classes: **adapter wrappers only**; product-specific operation methods are not yet implemented.
 - Family managers: **contract readers and readiness metadata**, not live API clients.
-- OAuth: **credential-presence readiness check and token-provider interface only**; token exchange and refresh lifecycle are not verified as configured.
+- OAuth: **token exchange and expiry-aware caching implemented for Server-to-Server client_credentials**. Adobe does not issue a refresh token for this grant; the provider requests a new access token when the cached token approaches expiry. Actual Adobe token issuance, user authorization-code flow, account scopes and product-profile permissions remain unverified.
 - Secrets: no client secrets or access tokens are committed to this repository.
-- Offline contract tests: validate structure, source traceability, readiness truthfulness, and shared transport behavior; they do not prove Adobe account access.
+- Offline contract tests: validate structure, source traceability, readiness truthfulness, shared transport behavior, and mocked OAuth token caching/expiry in Python and PHP; they do not prove Adobe account access or a real IMS token exchange.
 
 ## Eight-family public documentation findings
 
@@ -91,3 +92,14 @@ The separate `official_api_reference_catalog.py` and `.php` snapshots list **26 
 ### Audit decision
 
 The contract files are internally count-consistent and source-attributed. This audit does **not** certify that every URL is current, that every endpoint is exhaustive, that every API operation is implemented, or that any Adobe account can authenticate. The partial-catalog and not-live-tested sign-off above remains unchanged.
+
+
+## OAuth implementation update — 2026-12-19
+
+- Python provider: `shared/auth.py`, class `AdobeOAuthServerToServerTokenProvider`.
+- PHP provider: `shared/auth.php`, class `Adobe\\Shared\\AdobeOAuthServerToServerTokenProvider`.
+- Grant: OAuth Server-to-Server `client_credentials`; official IMS token URL is fixed to `https://ims-na1.adobelogin.com/ims/token/v3`.
+- Required configuration: `ADOBE_CLIENT_ID`, `ADOBE_CLIENT_SECRET`, and `ADOBE_SCOPES`. Scopes must be copied from the actual Developer Console credential and are never inferred by the code.
+- Tokens are cached until the configured expiry safety window and then reacquired; this grant does not use a refresh token.
+- Python and PHP tests use mocked token responses and do not send credentials to Adobe.
+- Remaining blocker: no actual Adobe credential, scope set, product profile, or organization entitlement has been supplied through a protected secret store, so live token issuance and API calls remain **NOT VERIFIED**.
