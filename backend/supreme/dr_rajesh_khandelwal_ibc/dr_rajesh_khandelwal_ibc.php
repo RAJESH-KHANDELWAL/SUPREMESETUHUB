@@ -53,7 +53,7 @@ return [
     ],
     'work' => [
         'youtag_wellness' => [
-            'name' => 'YouTag Wellness', 'established_date' => '2020-12-30',
+            'name' => 'YouTag Wellness', 'association_start_date' => '2024-04-04',
             'location' => 'Jaipur, Rajasthan, India', 'recorded_level' => 'Bronze Level',
             'owner_context' => 'User identified Rajesh Khandelwal as owner',
             'website' => 'https://www.youtagwellness.com',
@@ -80,6 +80,14 @@ return [
     ],
     'domain_name' => 'drrajeshkhandelwalibc.com',
     'gmail_id_name' => 'DRRAJESHKHANDELWALIBC@GMAIL.COM',
+    'contact_verification' => [
+        'mobile' => ['value' => '+917611967229', 'status' => 'PENDING_VERIFICATION', 'methods' => ['SMS_OTP']],
+        'whatsapp' => ['value' => '+917611967229', 'status' => 'PENDING_VERIFICATION', 'methods' => ['WHATSAPP_OTP_VIA_APPROVED_BUSINESS_API']],
+        'telegram' => ['username' => null, 'status' => 'NOT_CONFIGURED', 'methods' => ['TELEGRAM_BOT_DEEP_LINK_HANDSHAKE']],
+        'email' => ['value' => 'DRRAJESHKHANDELWALIBC@GMAIL.COM', 'status' => 'PENDING_VERIFICATION', 'methods' => ['EMAIL_OTP', 'EMAIL_MAGIC_LINK']],
+        'security' => ['otp_expiry_seconds' => 300, 'max_attempts' => 5, 'rate_limit_required' => true, 'store_only_otp_hash' => true, 'never_commit_provider_secrets' => true],
+        'implementation_status' => 'CONFIGURATION_DEFINED_DELIVERY_AND_VERIFICATION_BACKEND_NOT_YET_CONNECTED',
+    ],
     'tagline' => '🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠',
     'tagline_icons' => [
         'global_business_coach' => ['left' => '🌍', 'right' => '🌍'],
