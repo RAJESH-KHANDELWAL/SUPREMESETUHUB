@@ -1,7 +1,10 @@
 <?php
-/** 👑 DR RAJESH KHANDELWAL IBC 👑 identity registry metadata. IDs are internal SUPREME registry IDs, not third-party platform IDs. */
+/** Canonical SUPREME identity module for 👑 DR RAJESH KHANDELWAL IBC 👑. */
 declare(strict_types=1);
-return [
+
+$brand = require dirname(__DIR__) . '/supreme_ecosystem/brand_identity.php';
+
+return array_merge($brand, [
     'slug' => 'dr_rajesh_khandelwal_ibc',
     'display_name' => '👑 DR RAJESH KHANDELWAL IBC 👑',
     'brand_icons' => ['left' => '👑', 'right' => '👑'],
@@ -10,7 +13,6 @@ return [
         'global_business_coach' => ['left' => '🌍', 'right' => '🌍'],
         'independent_business_consultant' => ['left' => '🧠', 'right' => '🧠'],
     ],
-    'username' => 'DRRAJESHKHANDELWALIBC',
     'domain_name' => 'drrajeshkhandelwalibc.com',
     'domain_status' => 'CONFIGURED_METADATA_UNVERIFIED',
     'user_id' => 'supreme-user-dr_rajesh_khandelwal_ibc',
@@ -23,4 +25,4 @@ return [
     'group_id' => 'supreme-group-dr_rajesh_khandelwal_ibc',
     'scope' => 'SUPREME',
     'status' => 'INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED',
-];
+]);
