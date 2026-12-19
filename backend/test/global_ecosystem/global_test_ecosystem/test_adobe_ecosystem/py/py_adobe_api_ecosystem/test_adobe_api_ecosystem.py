@@ -1,4 +1,5 @@
 from pathlib import Path
+import json
 
 import pytest
 
@@ -8,18 +9,18 @@ from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.share
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.pagination import iter_pages
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.retry import RetryPolicy
 
-
 API_ROOT = Path(__file__).resolve().parents[7] / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
-EXPECTED_FAMILIES = {
-    "adobe_acrobat_sign_api_ecosystem",
-    "adobe_commerce_api_ecosystem",
-    "adobe_creative_cloud_assets_api_ecosystem",
-    "adobe_experience_platform_api_ecosystem",
-    "adobe_firefly_services_api_ecosystem",
-    "adobe_oauth_identity_ecosystem",
-    "adobe_pdf_services_api_ecosystem",
-    "adobe_video_frameio_api_ecosystem",
+EXPECTED_COUNTS = {
+    "adobe_acrobat_sign_api_ecosystem": 26,
+    "adobe_commerce_api_ecosystem": 13,
+    "adobe_creative_cloud_assets_api_ecosystem": 41,
+    "adobe_experience_platform_api_ecosystem": 10,
+    "adobe_firefly_services_api_ecosystem": 7,
+    "adobe_oauth_identity_ecosystem": 1,
+    "adobe_pdf_services_api_ecosystem": 9,
+    "adobe_video_frameio_api_ecosystem": 40,
 }
+EXPECTED_FAMILIES = set(EXPECTED_COUNTS)
 
 
 class _StaticTokenProvider:
@@ -31,12 +32,7 @@ def test_adobe_api_catalog_is_unique_and_source_backed():
     items = get_catalog()
     assert len(API_NAMES) == 26 and len(set(API_NAMES)) == 26
     assert len(items) == 26
-    assert all(
-        item["vendor"] == "Adobe"
-        and item["live_connection_verified"] is False
-        and item["authentication_configured"] is False
-        for item in items
-    )
+    assert all(item["vendor"] == "Adobe" and item["live_connection_verified"] is False and item["authentication_configured"] is False for item in items)
     assert all(item["source_url"].startswith("https://developer.adobe.com/") for item in items)
 
 
@@ -45,25 +41,34 @@ def test_only_canonical_api_families_provider_registry_and_shared_package_are_di
     assert actual == EXPECTED_FAMILIES | {"adobe_provider_api_ecosystem", "shared"}
 
 
-def test_all_eight_family_contract_fixtures_exist():
+def test_all_eight_family_contracts_have_audited_partial_catalogs():
     contracts = list(API_ROOT.glob("*/api_contract.json"))
     assert len(contracts) == 8
+    observed = {}
     for contract_path in contracts:
-        import json
         contract = json.loads(contract_path.read_text(encoding="utf-8"))
+        family = contract_path.parent.name
+        observed[family] = len(contract["endpoint_catalog"])
         assert contract["provider"] == "adobe"
-        assert contract["status"] in {
-            "ADAPTER_SCAFFOLD",
-            "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
-            "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
-        }
-        assert isinstance(contract["endpoint_catalog"], list)
+        assert contract["status"] == "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING"
+        assert observed[family] == EXPECTED_COUNTS[family]
+        audit = contract["catalog_audit"]
+        assert audit["endpoint_count"] == observed[family]
+        assert audit["completeness"] == "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION"
+        assert audit["account_entitlement_verified"] is False
+        assert audit["live_connection_verified"] is False
+        assert contract["live_connection_verified"] is False
+        assert contract["entitlement_verified"] is False
+        seen = set()
         for endpoint in contract["endpoint_catalog"]:
             assert endpoint["method"] in {"GET", "POST", "PUT", "PATCH", "DELETE"}
             assert endpoint["path"].startswith("/")
             assert endpoint["source_url"].startswith(("https://developer.adobe.com/", "https://experienceleague.adobe.com/"))
-        assert contract["live_connection_verified"] is False
-        assert contract["entitlement_verified"] is False
+            assert endpoint["verified_against_official_docs"] is True
+            key = (endpoint["method"], endpoint["path"])
+            assert key not in seen, f"duplicate endpoint {family}: {key}"
+            seen.add(key)
+    assert sum(observed.values()) == 147
 
 
 def test_shared_client_requires_https_base_url():
@@ -89,39 +94,31 @@ def test_retry_policy_rejects_invalid_attempt_count():
 
 
 def test_pagination_stops_when_provider_returns_no_next_cursor():
-    pages = list(
-        iter_pages(
-            lambda cursor: {"cursor": "next" if cursor is None else None},
-            lambda page: page["cursor"],
-        )
-    )
+    pages = list(iter_pages(lambda cursor: {"cursor": "next" if cursor is None else None}, lambda page: page["cursor"]))
     assert len(pages) == 2
 
 
 def test_adobe_family_managers_read_their_official_contracts():
     import importlib
     for family in sorted(EXPECTED_FAMILIES):
-        module=importlib.import_module(f"backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.{family}.manager")
-        manager=module.get_manager()
-        metadata=manager.get_metadata()
-        assert metadata["provider"]=="adobe"
+        module = importlib.import_module(f"backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.{family}.manager")
+        manager = module.get_manager()
+        metadata = manager.get_metadata()
+        assert metadata["provider"] == "adobe"
         assert metadata["official_documentation_url"].startswith("https://developer.adobe.com/")
         assert metadata["live_connection_verified"] is False
-        contract_path = API_ROOT / family / "api_contract.json"
-        import json
-        contract = json.loads(contract_path.read_text(encoding="utf-8"))
+        contract = json.loads((API_ROOT / family / "api_contract.json").read_text(encoding="utf-8"))
         assert metadata["endpoint_catalog_count"] == len(contract["endpoint_catalog"])
         assert manager.is_implementable() is False
 
 
-def test_adobe_provider_manager_reconciles_eight_contracts():
+def test_adobe_provider_manager_reconciles_eight_contracts_and_147_entries():
     from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.manager import get_manager
-    status=get_manager().status()
-    assert status["family_count"]==8
-    assert status["official_references_recorded"]==8
-    assert status["account_entitlements_verified"]==0
-    import json
-    contracts = [json.loads(path.read_text(encoding="utf-8")) for path in API_ROOT.glob("*/api_contract.json")]
-    populated_catalogs = sum(bool(contract["endpoint_catalog"]) for contract in contracts)
-    assert status["endpoint_catalogs_populated"] == populated_catalogs
-    assert status["live_api_connections_verified"]==0
+    status = get_manager().status()
+    assert status["family_count"] == 8
+    assert status["official_references_recorded"] == 8
+    assert status["account_entitlements_verified"] == 0
+    assert status["endpoint_catalogs_populated"] == 8
+    assert status["endpoint_catalog_entries_total"] == 147
+    assert status["endpoint_catalogs_partial"] == 8
+    assert status["live_api_connections_verified"] == 0

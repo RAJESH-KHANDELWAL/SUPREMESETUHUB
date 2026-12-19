@@ -1,42 +1,55 @@
 # Adobe API Ecosystem
 
-Canonical Adobe API provider catalog for SUPREMESETUHUB.
+Canonical Adobe API provider integration layer for SUPREMESETUHUB.
 
 ## Canonical API families
 
-| Family | Responsibility |
-|---|---|
-| PDF Services | Document conversion and PDF operations |
-| Acrobat Sign | Agreements, participants and signing workflows |
-| Firefly Services | Supported generative services |
-| Creative Cloud and Assets | Documented asset and Creative Cloud APIs |
-| Experience Platform | Product- and organization-scoped Experience Platform APIs |
-| Commerce | Adobe Commerce APIs for deployed/authorized instances |
-| Video and Frame.io | Media collaboration and Frame.io APIs |
-| OAuth and Identity | OAuth configuration boundary and Developer Console metadata |
+| Family | Responsibility | Current catalog |
+|---|---|---:|
+| PDF Services | Document conversion and PDF operations | 9 |
+| Acrobat Sign | Agreements, participants and signing workflows | 26 |
+| Firefly Services | Supported generative services | 7 |
+| Creative Cloud Assets | Cloud Storage and Collaboration API | 41 |
+| Experience Platform | Product- and organization-scoped platform APIs | 10 |
+| Commerce | Deployment-specific Adobe Commerce APIs | 13 |
+| Video and Frame.io | Frame.io V4 media collaboration APIs | 40 |
+| OAuth and Identity | Adobe IMS/OAuth identity boundary | 1 |
+| **Total** | **Eight canonical API families** | **147** |
 
-Only these eight documented API-family boundaries belong directly under this API ecosystem. Adobe applications and products are not automatically APIs. Product-only placeholder directories with generic, identical managers have been removed rather than implying unsupported API availability.
+Only these eight documented API-family boundaries belong directly under this API ecosystem. Adobe applications and products are not automatically APIs. Product-only placeholder directories with generic, identical managers are intentionally not treated as supported API integrations.
 
-The official Experience Platform reference snapshot currently lists 26 API names. That is a reference inventory, not 26 implemented endpoints and not a complete inventory of every Adobe API. See `official_api_reference_catalog.py` and its official source link.
+## Implementation boundary
 
-Each family has a Python adapter boundary, machine-readable API contract and offline contract test. A blank endpoint catalog is intentional until exact endpoints, API versions, OAuth scopes and entitlements are verified against applicable official Adobe documentation.
+- Each family has a machine-readable `api_contract.json`, Python adapter/manager, PHP manager, README, and offline contract test.
+- The shared package provides HTTPS JSON transport, token-provider protocol, normalized errors, conservative idempotent retries, and pagination.
+- Family clients are currently thin transport adapters. They do **not** yet implement every product-specific operation.
+- Family managers read contracts and report readiness metadata; they do not make authenticated Adobe API calls.
+- OAuth currently has a secure token-provider interface and credential-presence readiness check, not a verified end-to-end token lifecycle.
+- Every catalog is explicitly marked partial. The 147 entries are documented records, not complete enumeration of every endpoint in every Adobe API reference.
 
-## Shared transport
+## Official documentation and API discovery
 
-`shared/` contains HTTPS transport, a token-provider protocol, normalized errors, conservative idempotent retries and a pagination helper. It does not guess API hosts or implement a universal OAuth grant. Family clients must receive an official HTTPS base URL and a secure token provider.
+Use Adobe's first-party developer documentation and the Developer Console as the authority for API availability, versions, scopes, quotas, product profiles, regions, and account-specific access:
 
-## Security and setup
+- Adobe Developer: https://developer.adobe.com/
+- Adobe Developer Console API catalog: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
+- Acrobat Services: https://developer.adobe.com/document-services/
+- Experience Platform APIs: https://developer.adobe.com/experience-platform-apis/
+- Frame.io V4: https://developer.adobe.com/frameio/
 
-- Configure the required API product and OAuth scopes in Adobe Developer Console: https://developer.adobe.com/console/
-- Store credentials and refresh/access tokens only in a managed secret store.
+An API name in the Developer Console is not proof that the current organization is entitled to use it. Adobe notes that some services require a license and may not be addable without the required access.
+
+## Security
+
+- Store client secrets and tokens only in a managed secret store or protected CI environment.
 - Use least-privilege scopes and tenant/organization isolation.
 - Never commit credentials, log tokens, or expose secrets to browser code.
-- Validate ownership and authorization before each operation.
-- Add product-specific webhook signature verification only from official specifications.
-- Do not retry non-idempotent POST requests automatically.
+- Require an official HTTPS base URL and an approved token provider; do not guess hosts.
+- Do not automatically retry non-idempotent POST requests.
+- Implement product-specific webhook signature verification only from official specifications.
 
 ## Status semantics
 
-`ADAPTER_SCAFFOLD` means structure and offline contracts exist. It does not mean an API endpoint is implemented, the account has entitlement, OAuth works, or a live connection is verified. Mark connected only after a successful authenticated product-specific smoke test.
+`ADAPTER_SCAFFOLD` and `OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING` describe repository evidence only. Neither means API access is enabled, OAuth is working, an endpoint has been called, or production readiness has been established.
 
-No shared live Adobe provider adapter was found at the previously referenced integration path during this repository review; this API layer does not claim one exists.
+See `ADOBE_API_IMPLEMENTATION_STATUS.md` for the current evidence matrix, endpoint counts, blockers, and production sign-off criteria.
