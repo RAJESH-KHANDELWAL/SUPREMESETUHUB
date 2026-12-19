@@ -84,11 +84,11 @@ class AdobeProviderApiRegistryTests(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 
-
     def test_provider_manager_is_metadata_only(self) -> None:
         import sys
         sys.path.insert(0, str(ROOT / "backend/api/global_ecosystem/global_api_ecosystem"))
         from adobe_api_ecosystem.adobe_provider_api_ecosystem import AdobeProviderAPIManager
+
         manager = AdobeProviderAPIManager()
         status = manager.status()
         self.assertEqual(status["provider"], "Adobe")
@@ -97,3 +97,7 @@ if __name__ == "__main__":
         self.assertFalse(status["network_request_performed"])
         self.assertFalse(status["live_api_connection_verified"])
         self.assertEqual(len(manager.list_official_sources()), 8)
+
+
+if __name__ == "__main__":
+    unittest.main()
