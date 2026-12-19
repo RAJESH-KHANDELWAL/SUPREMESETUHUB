@@ -2,7 +2,7 @@
 
 ECOSYSTEM_ID = "provider.global_wifi"
 ECOSYSTEM_NAME = "Global WiFi Provider Ecosystem"
-ECOSYSTEM_PATH = "backend/provider/global_ecosystem/global_provider_ecosystem/wifi/global_ecosystem/global_wifi_provider_ecosystem"
+ECOSYSTEM_PATH = "backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem"
 PROVIDERS = (
     "google",
     "android",

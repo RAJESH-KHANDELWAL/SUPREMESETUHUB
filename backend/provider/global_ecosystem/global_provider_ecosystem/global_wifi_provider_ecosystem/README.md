@@ -1,6 +1,6 @@
 # Global WiFi Provider Ecosystem
 
-**Canonical path:** `backend/provider/global_ecosystem/global_provider_ecosystem/wifi/global_ecosystem/global_wifi_provider_ecosystem/`
+**Canonical path:** `backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/`
 
 ## Purpose
 Provider-specific catalog and adapter boundary for WiFi platforms, operating systems, routers, hotspots and managed/public WiFi services.
