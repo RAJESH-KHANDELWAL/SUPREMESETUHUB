@@ -59,6 +59,19 @@ class UserService:
                     f"ALTER TABLE users ADD COLUMN {column} TEXT NOT NULL DEFAULT ''"
                 )
 
+        # Enforce case-insensitive email uniqueness for all existing and new users.
+        duplicate_email = self.database.fetchone(
+            """SELECT LOWER(email) AS normalized_email
+               FROM users GROUP BY LOWER(email) HAVING COUNT(*) > 1 LIMIT 1"""
+        )
+        if duplicate_email:
+            raise RuntimeError(
+                "Duplicate email addresses exist; resolve them before enabling the unique email constraint."
+            )
+        self.database.execute(
+            "CREATE UNIQUE INDEX IF NOT EXISTS ux_users_email_lower ON users(LOWER(email))"
+        )
+
         self._migrate_legacy_passwords()
 
     def _migrate_legacy_passwords(self):
@@ -304,8 +317,13 @@ class UserService:
             return None
 
         new_full_name = full_name.strip() if full_name is not None else current.full_name
-        new_username = username.strip() if username is not None else current.username
-        new_email = email.strip().lower() if email is not None else current.email
+        if username is not None and username.strip() != current.username:
+            raise ValueError("Username is permanent and cannot be changed.")
+        if email is not None and email.strip().lower() != current.email.strip().lower():
+            raise ValueError("Email identity is permanent and cannot be changed.")
+
+        new_username = current.username
+        new_email = current.email
         new_phone = phone.strip() if phone is not None else current.phone
         new_phone_no = phone_no.strip() if phone_no is not None else current.phone_no
         new_mobile_no = mobile_no.strip() if mobile_no is not None else current.mobile_no
@@ -328,16 +346,6 @@ class UserService:
         if new_status not in {"ACTIVE", "INACTIVE", "BLOCKED", "DELETED"}:
             raise ValueError("Invalid user status.")
 
-        existing_username = self.search_user_by_username(new_username)
-        if existing_username and existing_username.user_id != user_id:
-            raise ValueError("Username already exists.")
-
-        existing_email = self.database.fetchone(
-            "SELECT user_id FROM users WHERE LOWER(email) = ? AND user_id != ?",
-            (new_email, user_id),
-        )
-        if existing_email:
-            raise ValueError("Email already exists.")
 
         self.database.execute(
             """
