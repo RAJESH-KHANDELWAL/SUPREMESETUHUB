@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 return [
     'slug' => 'dr_rajesh_khandelwal_ibc',
-    'user_id' => 'supreme-user-dr_rajesh_khandelwal_ibc',
+    'user_id' => 'USR-7AD11C3BDCCDB5F9',
     'company_id' => 'supreme-company-khandelwal-group',
     'business_id' => 'supreme-business-khandelwal-group',
-    'profile_id' => 'PRF-95004815D18BD372',
+    'profile_id' => 'PRO-95004815D18BD372',
     'page_id' => 'supreme-page-dr_rajesh_khandelwal_ibc',
     'channel_id' => 'supreme-channel-dr_rajesh_khandelwal_ibc',
     'community_id' => 'supreme-community-dr_rajesh_khandelwal_ibc',
@@ -27,6 +27,50 @@ return [
         ['title' => '📸 INSTAGRAM', 'url' => 'https://www.instagram.com/DRRAJESHKHANDELWALIBC/'],
         ['title' => '💬 WHATSAPP', 'url' => 'https://wa.me/917611967229'],
         ['title' => '💻 SUPREMESETUHUB GITHUB', 'url' => 'https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB'],
+    ],
+    'education' => [
+        'bada_business' => [
+            'name' => 'Bada Business',
+            'start_date' => '2024-04-04',
+            'roles' => ['IBC - Independent Business Consultant', 'BA - Business Advisor'],
+            'learning_areas' => ['Idea to IPO', 'Business Strategy and Frameworks', 'Cash, Growth and Profit', 'Mergers and Acquisitions', 'Distribution and Expansion', 'Franchising and Alliances', 'ERP and SOPs', 'Leadership and Team Management', 'Sales, Marketing and Finance', 'Business Operations'],
+            'url' => 'https://www.badabusiness.com/dd/BIRK076336/',
+            'official_learning_url' => 'https://www.badabusiness.com/',
+            'completion_status' => 'Participation and learning areas recorded; individual course completion/certification not asserted',
+        ],
+        'i_digital_preneur' => [
+            'name' => 'I DIGITAL PRENEUR',
+            'learning_areas' => ['Digital Marketing', 'Personal Branding', 'AI Tools', 'Content Creation', 'Mobile Video Editing', 'Video Editing Software', 'Social Media Growth', 'Content Marketing', 'Freelancing and Online Business'],
+            'url' => 'https://idigitalpreneur.com/',
+            'premium_plus_url' => 'https://idigitalpreneur.com/package-details/premium-plus',
+            'completion_status' => 'Learning areas listed; individual course completion/certification not asserted',
+        ],
+    ],
+    'career' => [
+        'professional_titles' => ['GLOBAL BUSINESS COACH', 'INDEPENDENT BUSINESS CONSULTANT', 'BUSINESS ADVISOR', 'FOUNDER & CEO', 'REAL ESTATE COACH', 'RELATIONSHIP & INTIMACY COACH'],
+        'professional_associations' => [['name' => 'Bada Business', 'roles' => ['IBC', 'BA'], 'start_date' => '2024-04-04', 'url' => 'https://www.badabusiness.com/dd/BIRK076336/']],
+        'learning_and_development' => ['Business Strategy', 'Entrepreneurship', 'Leadership', 'Sales and Marketing', 'Finance and Profitability', 'Digital Marketing', 'AI and Automation', 'Personal Branding', 'Content Creation'],
+    ],
+    'work' => [
+        'youtag_wellness' => [
+            'name' => 'YouTag Wellness', 'established_date' => '2020-12-30',
+            'location' => 'Jaipur, Rajasthan, India', 'recorded_level' => 'Bronze Level',
+            'owner_context' => 'User identified Rajesh Khandelwal as owner',
+            'website' => 'https://www.youtagwellness.com',
+            'work_areas' => ['Wellness', 'Recharges and Services', 'E-books', 'Fashion', 'Grocery', 'Cosmetics', 'Agriculture'],
+        ],
+        'i_digital_preneur' => [
+            'name' => 'I DIGITAL PRENEUR',
+            'work_focus' => ['Digital Skills', 'Digital Marketing', 'Content Creation', 'Personal Branding', 'Freelancing and Online Business'],
+            'website' => 'https://idigitalpreneur.com/',
+            'premium_plus_url' => 'https://idigitalpreneur.com/package-details/premium-plus',
+            'status_note' => 'Platform and learning focus listed; personal completion and active work status not asserted',
+        ],
+    ],
+    'business' => [
+        'youtag_wellness' => ['name' => 'YouTag Wellness', 'established_date' => '2020-12-30', 'location' => 'Jaipur, Rajasthan, India', 'level' => 'Bronze Level', 'website' => 'https://www.youtagwellness.com'],
+        'bada_business' => ['name' => 'Bada Business', 'association_start_date' => '2024-04-04', 'roles' => ['IBC - Independent Business Consultant', 'BA - Business Advisor'], 'referral_code' => 'BIRK076336', 'url' => 'https://www.badabusiness.com/dd/BIRK076336/'],
+        'i_digital_preneur' => ['name' => 'I DIGITAL PRENEUR', 'website' => 'https://idigitalpreneur.com/', 'premium_plus_url' => 'https://idigitalpreneur.com/package-details/premium-plus'],
     ],
     'profile_sections' => [
         ['key' => 'education', 'title' => '🎓 EDUCATION', 'icon' => '🎓'],
