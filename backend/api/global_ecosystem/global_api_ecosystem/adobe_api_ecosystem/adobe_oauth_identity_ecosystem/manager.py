@@ -1,25 +1,18 @@
-"""Adobe OAuth identity API package metadata; no token exchange is performed."""
-from __future__ import annotations
+"""Adobe family manager reading its official API contract."""
+import json
+from pathlib import Path
 
-from typing import Any
+class AdobeProductApiManager:
+    def get_metadata(self):
+        contract=json.loads((Path(__file__).parent/"api_contract.json").read_text(encoding="utf-8"))
+        if contract.get("provider")!="adobe": raise ValueError("ADOBE_API_CONTRACT_PROVIDER_MISMATCH")
+        endpoints=contract.get("endpoint_catalog",[])
+        if not isinstance(endpoints,list): raise ValueError("ADOBE_ENDPOINT_CATALOG_MUST_BE_A_LIST")
+        return {**contract,"endpoint_catalog_count":len(endpoints),"authentication_configured":False,"api_calls_performed":0}
+    def status(self): return {"success":True,**self.get_metadata()}
+    def is_implementable(self):
+        m=self.get_metadata()
+        return bool(m.get("entitlement_verified")) and bool(m.get("endpoint_catalog"))
 
-
-class AdobeOAuthIdentityAPIManager:
-    NAME = "ADOBE OAUTH IDENTITY API"
-    PACKAGE_ID = "ADOBE-OAUTH-IDENTITY-API"
-
-    def metadata(self) -> dict[str, Any]:
-        return {
-            "vendor": "Adobe",
-            "package_id": self.PACKAGE_ID,
-            "source_url": "https://developer.adobe.com/developer-console/docs/guides/",
-            "implementation_status": "CATALOG_ONLY",
-            "live_connection_verified": False,
-        }
-
-
-def get_manager() -> AdobeOAuthIdentityAPIManager:
-    return AdobeOAuthIdentityAPIManager()
-
-
-__all__ = ["AdobeOAuthIdentityAPIManager", "get_manager"]
+def get_manager(): return AdobeProductApiManager()
+__all__=["AdobeProductApiManager","get_manager"]

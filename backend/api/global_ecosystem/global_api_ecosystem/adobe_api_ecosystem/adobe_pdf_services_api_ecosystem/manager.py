@@ -1,12 +1,18 @@
-"""Generic Adobe product API assessment manager; no API is assumed to exist."""
+"""Adobe family manager reading its official API contract."""
+import json
 from pathlib import Path
+
 class AdobeProductApiManager:
-    vendor = "Adobe"
-    developer_console_url = "https://developer.adobe.com/developer-console/docs/guides/apis-and-services"
-    def __init__(self):
-        self.package_name = Path(__file__).resolve().parent.name
-        self.product_slug = self.package_name.removeprefix("adobe_").removesuffix("_api_ecosystem")
     def get_metadata(self):
-        return {"vendor":self.vendor,"product_slug":self.product_slug,"developer_console_url":self.developer_console_url,"api_status":"NOT_ASSESSED","official_api_documentation":None,"authentication_configured":False,"live_connection_verified":False}
-def get_manager():
-    return AdobeProductApiManager()
+        contract=json.loads((Path(__file__).parent/"api_contract.json").read_text(encoding="utf-8"))
+        if contract.get("provider")!="adobe": raise ValueError("ADOBE_API_CONTRACT_PROVIDER_MISMATCH")
+        endpoints=contract.get("endpoint_catalog",[])
+        if not isinstance(endpoints,list): raise ValueError("ADOBE_ENDPOINT_CATALOG_MUST_BE_A_LIST")
+        return {**contract,"endpoint_catalog_count":len(endpoints),"authentication_configured":False,"api_calls_performed":0}
+    def status(self): return {"success":True,**self.get_metadata()}
+    def is_implementable(self):
+        m=self.get_metadata()
+        return bool(m.get("entitlement_verified")) and bool(m.get("endpoint_catalog"))
+
+def get_manager(): return AdobeProductApiManager()
+__all__=["AdobeProductApiManager","get_manager"]

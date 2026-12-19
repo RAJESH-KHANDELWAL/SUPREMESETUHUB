@@ -88,3 +88,26 @@ def test_pagination_stops_when_provider_returns_no_next_cursor():
         )
     )
     assert len(pages) == 2
+
+
+def test_adobe_family_managers_read_their_official_contracts():
+    import importlib
+    for family in sorted(EXPECTED_FAMILIES):
+        module=importlib.import_module(f"backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.{family}.manager")
+        manager=module.get_manager()
+        metadata=manager.get_metadata()
+        assert metadata["provider"]=="adobe"
+        assert metadata["official_documentation_url"].startswith("https://developer.adobe.com/")
+        assert metadata["live_connection_verified"] is False
+        assert metadata["endpoint_catalog_count"]==0
+        assert manager.is_implementable() is False
+
+
+def test_adobe_provider_manager_reconciles_eight_contracts():
+    from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.manager import get_manager
+    status=get_manager().status()
+    assert status["family_count"]==8
+    assert status["official_references_recorded"]==8
+    assert status["account_entitlements_verified"]==0
+    assert status["endpoint_catalogs_populated"]==0
+    assert status["live_api_connections_verified"]==0
