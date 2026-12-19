@@ -56,7 +56,9 @@ return [
             'name' => 'YouTag Wellness', 'association_start_date' => '2024-04-04',
             'location' => 'Jaipur, Rajasthan, India', 'recorded_level' => 'Bronze Level',
             'owner_context' => 'User identified Rajesh Khandelwal as owner',
-            'website' => 'https://www.youtagwellness.com',
+            'website' => 'https://www.youtagindia.in/',
+            'company_contact_phone' => '+919672427864',
+            'company_support_email' => 'support@youtagwellness.com',
             'work_areas' => ['Wellness', 'Recharges and Services', 'E-books', 'Fashion', 'Grocery', 'Cosmetics', 'Agriculture'],
         ],
         'i_digital_preneur' => [
@@ -68,7 +70,7 @@ return [
         ],
     ],
     'business' => [
-        'youtag_wellness' => ['name' => 'YouTag Wellness', 'established_date' => '2020-12-30', 'location' => 'Jaipur, Rajasthan, India', 'level' => 'Bronze Level', 'website' => 'https://www.youtagwellness.com'],
+        'youtag_wellness' => ['name' => 'YouTag Wellness', 'established_date' => '2020-12-30', 'location' => 'Jaipur, Rajasthan, India', 'level' => 'Bronze Level', 'website' => 'https://www.youtagindia.in/', 'company_contact_phone' => '+919672427864', 'company_support_email' => 'support@youtagwellness.com'],
         'bada_business' => ['name' => 'Bada Business', 'association_start_date' => '2024-04-04', 'roles' => ['IBC - Independent Business Consultant', 'BA - Business Advisor'], 'referral_code' => 'BIRK076336', 'url' => 'https://www.badabusiness.com/digitaldukan/BIRK076336'],
         'i_digital_preneur' => ['name' => 'I DIGITAL PRENEUR', 'website' => 'https://idigitalpreneur.com/', 'premium_plus_url' => 'https://idigitalpreneur.com/package-details/premium-plus'],
     ],
