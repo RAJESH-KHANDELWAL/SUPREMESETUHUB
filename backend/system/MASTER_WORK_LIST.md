@@ -198,3 +198,34 @@ For each work ID maintain:
 - **LIVE-CONNECTED** — authorized live end-to-end verification succeeded.
 
 A single DONE label is allowed only when all stages applicable to that item are satisfied. For a planning-only item, explicitly mark deployment/live connection as not applicable rather than implying completion.
+
+
+## 7. Daily operating and intelligence work
+
+The following workstreams are recurring daily requirements. Their status must be refreshed from actual workflow runs and evidence; documentation alone does not mean automation is active.
+
+| ID | Workstream | Daily requirement | Evidence / owner output |
+|---|---|---|---|
+| INT-001 | Main-branch and five-layer health | Inspect latest main SHA; check CORE, API, ENGINE, DATABASE, STORAGE, tests, PRs, Actions and security alerts. | Dated SHA-based health report and exact run/check links. |
+| INT-002 | Infrastructure health | Check server, VPS, hosting, OS, cloud, containers and deployment configuration; run live probes only when authorized and configured. | PASS/FAIL/WARNING/BLOCKED/NOT CONFIGURED matrix. |
+| INT-003 | Network and web-property health | Check network, WiFi, VPN, DNS, CDN, domains, TLS, websites, web apps and CMS. Never expose credentials or secrets. | Safe configuration/probe evidence and failures. |
+| INT-004 | Bharat intelligence | Research current developments relevant to people, technology, economy, jobs, skills, business, infrastructure and regulation. | Dated source-backed Bharat brief. |
+| INT-005 | Global intelligence | Research international developments and provider/market shifts relevant to SUPREMESETUHUB. | Dated source-backed global brief. |
+| INT-006 | Future foresight | Track 3/12/36-month scenarios, drivers, uncertainty, early signals and forecast accuracy. | Confidence-rated outlook; facts separate from forecasts. |
+| INT-007 | People-problem research | Identify recurring problems across personal, family, education, work, jobs, business and organizational segments using ethical evidence. | Problem register with sources, sample limits and severity. |
+| INT-008 | Solution-gap and uniqueness research | Compare existing alternatives; identify verified unmet needs and potential differentiated solutions. | Competitor/alternative map and solution hypotheses; no unsupported uniqueness claims. |
+| INT-009 | Validation and prioritization | Recommend low-cost user validation, metrics, failure thresholds, feasibility, cost, risk and next step. | DISCOVER MORE / VALIDATE / PROTOTYPE / DEFER / REJECT decision. |
+| INT-010 | Daily consolidated owner report | Combine technical status, Bharat/global intelligence, foresight, people problems, opportunities and owner decisions. | Dated report with links; preserve report history. |
+| INT-011 | Schedule and delivery proof | Configure daily schedule (target 06:00 IST / 00:30 UTC) after workflow review; verify successful run and approved report delivery. | Workflow run ID, logs, report link and notification evidence. |
+
+### Daily report classification
+Every finding must be labelled **VERIFIED FACT**, **ANALYSIS**, **HYPOTHESIS** or **FORECAST**. Include source URL, publisher, publication date and access date. Record confidence and limitations. Use public or explicitly authorized sources; do not collect private personal data. Do not claim a live system is healthy unless an authorized live check actually ran. Do not merge, deploy, change secrets/permissions, modify live infrastructure, spend money or contact people automatically; obtain owner approval first.
+
+### Initial implementation queue
+1. Audit existing Actions workflows for daily schedule overlap, runner capacity, concurrency and least-privilege permissions.
+2. Design the daily read-only inspection workflow and modular check jobs for five backend layers, infrastructure, network and web properties.
+3. Add approved external-source research process for Bharat/global intelligence and source provenance.
+4. Add people-problem evidence register, existing-alternative comparison and validation template.
+5. Add dated daily report generation and retention; select/approve owner notification destination.
+6. Run a dry-run, validate output and permissions, then enable the daily schedule after review.
+7. Monitor actual scheduled runs and report failures; do not mark this system operational until evidence confirms successful execution and delivery.
