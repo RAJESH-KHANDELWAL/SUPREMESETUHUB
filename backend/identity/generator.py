@@ -1,4 +1,5 @@
 import random
+import secrets
 import string
 
 
@@ -30,7 +31,8 @@ class IdentityGenerator:
 
     @staticmethod
     def generate_user_id():
-        return IdentityGenerator._generate("USR")
+        """Generate a permanent USR ID: prefix plus 16 hexadecimal characters."""
+        return f"USR-{secrets.token_hex(8).upper()}"
 
     @staticmethod
     def generate_profile_id():
