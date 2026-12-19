@@ -36,7 +36,8 @@ class IdentityGenerator:
 
     @staticmethod
     def generate_profile_id():
-        return IdentityGenerator._generate("PRO")
+        """Generate a permanent PRO ID: prefix plus 16 hexadecimal characters."""
+        return f"PRO-{secrets.token_hex(8).upper()}"
 
     @staticmethod
     def generate_team_id():
