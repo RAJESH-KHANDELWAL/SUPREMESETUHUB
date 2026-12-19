@@ -134,24 +134,23 @@ class BackupArtifactService:
             temp_manifest = manifest_path.with_suffix(".json.tmp")
             temp_manifest.write_text(json.dumps(manifest, indent=2, sort_keys=True), encoding="utf-8")
             os.replace(temp_manifest, manifest_path)
-            self.backups.create(
-                name=name, backup_type="DATABASE", source_type="SQLITE_DATABASE",
-                source_id=str(source_db), storage_id=storage_id,
-                provider="LOCAL_FILESYSTEM", size_gb=size_bytes / (1024 ** 3),
-                status="COMPLETED", retention_days=retention_days,
-                encrypted=False, description="Physical SQLite snapshot; SHA-256 manifest verified.",
+            self.database.execute(
+                """INSERT INTO backups (
+                       backup_id, name, backup_type, source_type, source_id,
+                       storage_id, provider, size_gb, status, retention_days,
+                       encrypted, description, created_at, updated_at
+                   ) VALUES (?, ?, 'DATABASE', 'SQLITE_DATABASE', ?, ?, 'LOCAL_FILESYSTEM',
+                             ?, 'COMPLETED', ?, 0,
+                             'Physical SQLite snapshot; SHA-256 manifest verified.',
+                             ?, ?)""",
+                (backup_id, name, str(source_db), storage_id, size_bytes / (1024 ** 3),
+                 retention_days, created_at, created_at),
             )
-            # Use the generated artifact ID as the canonical record key.
             self.database.execute(
                 """INSERT INTO backup_artifacts
                    (backup_id, artifact_path, manifest_path, sha256, size_bytes, created_at)
                    VALUES (?, ?, ?, ?, ?, ?)""",
                 (backup_id, str(final_db), str(manifest_path), digest, size_bytes, created_at),
-            )
-            # Ensure metadata and artifact use the same identifier.
-            self.database.execute(
-                "UPDATE backups SET backup_id = ? WHERE backup_id = (SELECT backup_id FROM backups WHERE name = ? AND storage_id = ? ORDER BY created_at DESC LIMIT 1)",
-                (backup_id, name, storage_id),
             )
             return {"backup_id": backup_id, "status": "COMPLETED", "artifact_path": str(final_db),
                     "manifest_path": str(manifest_path), "sha256": digest, "size_bytes": size_bytes,
