@@ -23,6 +23,20 @@ PROFILE_SECTIONS = [
 ]
 DOMAIN_NAME = "drrajeshkhandelwalibc.com"
 GMAIL_ID_NAME = "DRRAJESHKHANDELWALIBC@GMAIL.COM"
+CONTACT_VERIFICATION = {
+    "mobile": {"value": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["SMS_OTP"]},
+    "whatsapp": {"value": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["WHATSAPP_OTP_VIA_APPROVED_BUSINESS_API"]},
+    "telegram": {"username": None, "status": "NOT_CONFIGURED", "methods": ["TELEGRAM_BOT_DEEP_LINK_HANDSHAKE"]},
+    "email": {"value": "DRRAJESHKHANDELWALIBC@GMAIL.COM", "status": "PENDING_VERIFICATION", "methods": ["EMAIL_OTP", "EMAIL_MAGIC_LINK"]},
+    "security": {
+        "otp_expiry_seconds": 300,
+        "max_attempts": 5,
+        "rate_limit_required": True,
+        "store_only_otp_hash": True,
+        "never_commit_provider_secrets": True,
+    },
+    "implementation_status": "CONFIGURATION_DEFINED_DELIVERY_AND_VERIFICATION_BACKEND_NOT_YET_CONNECTED",
+}
 TAGLINE = "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠"
 TAGLINE_ICONS = {
     "global_business_coach": {"left": "🌍", "right": "🌍"},
@@ -84,7 +98,7 @@ CAREER = {
 WORK = {
     "youtag_wellness": {
         "name": "YouTag Wellness",
-        "established_date": "2020-12-30",
+        "association_start_date": "2024-04-04",
         "location": "Jaipur, Rajasthan, India",
         "recorded_level": "Bronze Level",
         "owner_context": "User identified Rajesh Khandelwal as owner",
@@ -102,7 +116,7 @@ WORK = {
 BUSINESS = {
     "youtag_wellness": {
         "name": "YouTag Wellness",
-        "established_date": "2020-12-30",
+        "association_start_date": "2024-04-04",
         "location": "Jaipur, Rajasthan, India",
         "level": "Bronze Level",
         "website": "https://www.youtagwellness.com",
@@ -910,6 +924,7 @@ IDENTITY = {
     "username": USERNAME,
     "domain_name": DOMAIN_NAME,
     "gmail_id_name": GMAIL_ID_NAME,
+    "contact_verification": CONTACT_VERIFICATION,
     "tagline": TAGLINE,
     "tagline_icons": TAGLINE_ICONS,
     "geographic_scope": GEOGRAPHIC_SCOPE,
