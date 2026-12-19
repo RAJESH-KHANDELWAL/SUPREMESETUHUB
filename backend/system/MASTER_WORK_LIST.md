@@ -137,3 +137,64 @@ These work items capture the owner's current product direction. They are **requi
 
 ### 7.3 Work status reporting rule
 For every PLAT item, report separately: **DESIGNED**, **IMPLEMENTED**, **TESTED**, **DEPLOYED**, and **LIVE-CONNECTED**. Do not use a single “complete” label where only documentation or code exists. Each status requires a commit, test result, configuration evidence or live integration evidence as appropriate.
+
+
+## 8. Complete repository scope and current execution queue
+
+The Master Work List is the execution tracker for the complete catalog in `backend/system/SYSTEM_WORK_CATALOG.md`. It covers existing, active, unfinished and future work across the entire repository—not only user-space/storage requirements.
+
+### 8.1 Canonical work domains
+Use the IDs and acceptance criteria in the catalog for:
+- Repository governance, architecture, task discovery, planning, SOP and owner reports.
+- Backend foundation, API, CORE, ENGINE, DATABASE, STORAGE, Python/PHP and layer-boundary validation.
+- Servers, operating systems, VPS, hosting, cloud, containers, network, WiFi, VPN, DNS, domains and CDN.
+- Software, CodeSetuHub, WebPress, WebSetuHub, GlobalSetuHub, websites, web apps, Android/iOS and desktop apps.
+- Identity, Gmail/Google OAuth decision, email, communication, security, permissions, privacy and provider integrations.
+- AI, automation, MCP, CI/CD, runners, tests, monitoring, backup/recovery, analytics and support.
+- User spaces, one free space, 46 GB quota, subscriptions, payments, additional spaces/storage, transfer/resale, dashboards and commerce.
+- Global human, community, health, education, business, government, agriculture, culture, research and other sector ecosystems.
+- Legal, compliance, IP, finance, customer lifecycle, pricing and service operations.
+
+### 8.2 Current repository snapshot — refresh on every run
+The following items were visible in the GitHub inspection used to create the catalog. These are not permanent statuses; re-fetch before acting.
+
+**Open PRs observed:**
+- #964 Adobe API canonical families and CI strengthening.
+- #959 Workflow pause control / Adobe Core priority.
+- #955 Google CI canonical entry points.
+- #952 VPN, VPS, MCP and FTP backend ecosystems.
+- #846/#845 entity-relationship API architecture and global workflow mirrors.
+- #840/#839/#838/#837 Google official inventory and API product inventory batches.
+- #760/#757/#738/#737/#736/#735/#734/#733/#732 Google CORE, workflow, catalog and official-source work.
+- #670/#669/#637/#601 entity relationships, component managers and Google/GitHub API inventory.
+- #582/#559/#558 data-protection and healthcare/government ecosystem work.
+- #429 main-to-backup/main synchronization.
+- Older recovery, server-refactor and ecosystem-alignment PRs also exist and require a dependency/overlap review.
+
+**Workflow results observed:**
+- Adobe Ecosystem Master CI for commit `4f08f9f`: success.
+- Google Storage, Google Cloud, Google Master, Google Engine and Google Server workflows for commit `4f08f9f`: failure.
+- CodeQL dynamic scans for the newest system-document commits: in progress at inspection time; earlier recent scans included failures.
+- Recheck live run/job status and logs before assigning root cause or closing any item.
+
+### 8.3 Immediate execution queue
+1. Fetch current GitHub Actions runs and inspect exact failed Google jobs/logs; classify root causes.
+2. Recheck CodeQL latest runs and remediate verified findings.
+3. Review PR #964 checks, diff and current state; do not treat an open PR as merged.
+4. Review #959, #955 and #952 for scope, dependencies, conflicts and checks.
+5. Audit all open PRs for duplicate/stale/recovery/dependent work; no mass merge or closure.
+6. Reconcile Google and Adobe ecosystem folder, catalog, workflow and test standards.
+7. Verify API/CORE/ENGINE/DATABASE/STORAGE boundaries and add automated architecture tests.
+8. Audit the four product foundations (CodeSetuHub, WebPress, WebSetuHub, GlobalSetuHub) for actual code, API, tests and deployment readiness.
+9. Build a complete directory/ecosystem inventory in manageable batches; GitHub recursive tree responses can be truncated.
+10. Map every catalog work ID to canonical source paths, related PRs/issues, tests and owner decisions.
+
+### 8.4 Work status columns required
+For each work ID maintain:
+- **DOCUMENTED** — requirement and scope recorded.
+- **IMPLEMENTED** — code/configuration exists in canonical paths.
+- **TESTED** — required checks passed with evidence.
+- **DEPLOYED** — release/deployment evidence exists.
+- **LIVE-CONNECTED** — authorized live end-to-end verification succeeded.
+
+A single DONE label is allowed only when all stages applicable to that item are satisfied. For a planning-only item, explicitly mark deployment/live connection as not applicable rather than implying completion.
