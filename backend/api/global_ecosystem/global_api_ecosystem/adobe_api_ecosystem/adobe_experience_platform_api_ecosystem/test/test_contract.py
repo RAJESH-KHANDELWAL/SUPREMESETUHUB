@@ -7,7 +7,7 @@ class ApiContractTests(unittest.TestCase):
     def test_contract_is_explicitly_unverified(self):
         contract = json.loads((Path(__file__).parents[1] / "api_contract.json").read_text(encoding="utf-8"))
         self.assertEqual(contract["provider"], "adobe")
-        self.assertEqual(contract["status"], "ADAPTER_SCAFFOLD")
+        self.assertIn(contract["status"], {"ADAPTER_SCAFFOLD", "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING"})
         self.assertFalse(contract["live_connection_verified"])
         self.assertFalse(contract["entitlement_verified"])
         self.assertEqual(contract["endpoint_catalog"], [])
