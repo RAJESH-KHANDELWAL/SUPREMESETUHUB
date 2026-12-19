@@ -72,3 +72,22 @@ Never paste client secrets or access tokens into chat, source code, logs, or com
 **Live Adobe integration / account readiness: NOT VERIFIED.**
 
 Do not label this ecosystem 100% production-complete until the endpoint references have been fully reconciled for the selected scope, product-specific operations and supported authentication flows are implemented, and authenticated tests pass with the user's authorized Adobe project credentials.
+
+
+## Contract consistency audit — 2026-12-19
+
+The eight family `api_contract.json` files were independently parsed from `main`:
+
+- Declared endpoint counts match the actual array lengths in all **8/8** contracts.
+- All **155/155** recorded endpoint entries contain a source URL.
+- All **155/155** entries currently carry `verified_against_official_docs: true`; this is repository metadata and is not a substitute for a fresh operation-by-operation live documentation review.
+- No duplicate operation keys were found when method, path, deployment variant, and base URL/base URL pattern are considered together. Repeated method/path pairs in Commerce and Firefly correspond to separate deployment/host or operation contexts.
+- Source hosts are first-party Adobe documentation hosts: `developer.adobe.com`, `experienceleague.adobe.com`, and `developer.frame.io`.
+
+### Experience Platform catalogue distinction
+
+The separate `official_api_reference_catalog.py` and `.php` snapshots list **26 Experience Platform API names**. These are service/API-family names, not 26 enumerated REST endpoint operations. The Experience Platform family contract currently contains **10 endpoint records**. Keep these two measures separate; neither represents full Adobe API coverage.
+
+### Audit decision
+
+The contract files are internally count-consistent and source-attributed. This audit does **not** certify that every URL is current, that every endpoint is exhaustive, that every API operation is implemented, or that any Adobe account can authenticate. The partial-catalog and not-live-tested sign-off above remains unchanged.
