@@ -1,12 +1,90 @@
+from pathlib import Path
+
+import pytest
+
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.official_api_reference_catalog import API_NAMES, get_catalog
+from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.auth import oauth_readiness
+from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.client import AdobeApiClient
+from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.pagination import iter_pages
+from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.retry import RetryPolicy
+
+
+API_ROOT = Path(__file__).resolve().parents[7] / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
+EXPECTED_FAMILIES = {
+    "adobe_acrobat_sign_api_ecosystem",
+    "adobe_commerce_api_ecosystem",
+    "adobe_creative_cloud_assets_api_ecosystem",
+    "adobe_experience_platform_api_ecosystem",
+    "adobe_firefly_services_api_ecosystem",
+    "adobe_oauth_identity_ecosystem",
+    "adobe_pdf_services_api_ecosystem",
+    "adobe_video_frameio_api_ecosystem",
+}
+
+
+class _StaticTokenProvider:
+    def get_access_token(self) -> str:
+        return "offline-test-token"
+
 
 def test_adobe_api_catalog_is_unique_and_source_backed():
     items = get_catalog()
     assert len(API_NAMES) == 26 and len(set(API_NAMES)) == 26
     assert len(items) == 26
-    assert all(x["vendor"] == "Adobe" and x["live_connection_verified"] is False and x["authentication_configured"] is False for x in items)
+    assert all(
+        item["vendor"] == "Adobe"
+        and item["live_connection_verified"] is False
+        and item["authentication_configured"] is False
+        for item in items
+    )
+    assert all(item["source_url"].startswith("https://developer.adobe.com/") for item in items)
 
-def test_adobe_api_contract_fixtures_exist():
-    from pathlib import Path
-    root = Path(__file__).resolve().parents[7] / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
-    assert list(root.glob("*/api_contract.json"))
+
+def test_only_canonical_api_families_provider_registry_and_shared_package_are_directories():
+    actual = {path.name for path in API_ROOT.iterdir() if path.is_dir() and path.name != "__pycache__"}
+    assert actual == EXPECTED_FAMILIES | {"adobe_provider_api_ecosystem", "shared"}
+
+
+def test_all_eight_family_contract_fixtures_exist():
+    contracts = list(API_ROOT.glob("*/api_contract.json"))
+    assert len(contracts) == 8
+    for contract_path in contracts:
+        import json
+        contract = json.loads(contract_path.read_text(encoding="utf-8"))
+        assert contract["provider"] == "adobe"
+        assert contract["status"] == "ADAPTER_SCAFFOLD"
+        assert contract["endpoint_catalog"] == []
+        assert contract["live_connection_verified"] is False
+        assert contract["entitlement_verified"] is False
+
+
+def test_shared_client_requires_https_base_url():
+    with pytest.raises(ValueError, match="HTTPS"):
+        AdobeApiClient(base_url="http://api.adobe.com", token_provider=_StaticTokenProvider())
+
+
+@pytest.mark.parametrize("path", ["https://example.invalid/steal", "../outside", "nested/../../outside"])
+def test_shared_client_rejects_unsafe_relative_paths(path):
+    client = AdobeApiClient(base_url="https://api.adobe.com/", token_provider=_StaticTokenProvider())
+    with pytest.raises(ValueError):
+        client.request("GET", path)
+
+
+def test_oauth_readiness_reports_secret_presence_without_claiming_connection():
+    assert oauth_readiness({}).configured is False
+    assert oauth_readiness({"ADOBE_CLIENT_ID": "id", "ADOBE_CLIENT_SECRET": "secret"}).configured is True
+
+
+def test_retry_policy_rejects_invalid_attempt_count():
+    with pytest.raises(ValueError, match="Invalid retry policy"):
+        RetryPolicy(max_attempts=0)
+
+
+def test_pagination_stops_when_provider_returns_no_next_cursor():
+    pages = list(
+        iter_pages(
+            lambda cursor: {"cursor": "next" if cursor is None else None},
+            lambda page: page["cursor"],
+        )
+    )
+    assert len(pages) == 2
