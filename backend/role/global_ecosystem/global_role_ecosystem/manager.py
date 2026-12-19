@@ -33,7 +33,7 @@ class RoleManager:
                 if not access.has_permission(actor_user_id, resource, action):
                     raise PermissionError("A custom role cannot grant permissions its creator does not hold.")
         data = self._load()
-        role = {"role_id": "CUSTOM_" + uuid.uuid4().hex.upper(), "display_name": display_name.strip(), "level": 0, "system_role": False, "editable_name": True, "assignable": True, "permissions": permissions}
+        role = {"role_id": "CUSTOM_" + uuid.uuid4().hex.upper(), "display_name": display_name.strip(), "level": 0, "system_role": False, "editable_name": True, "assignable": True, "scope": "assigned", "permissions": permissions}
         data.setdefault("custom_roles", []).append(role)
         self.registry_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
         return role
