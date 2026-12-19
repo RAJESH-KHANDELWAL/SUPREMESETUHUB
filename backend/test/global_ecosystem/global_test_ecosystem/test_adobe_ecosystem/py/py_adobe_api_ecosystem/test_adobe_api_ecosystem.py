@@ -52,8 +52,16 @@ def test_all_eight_family_contract_fixtures_exist():
         import json
         contract = json.loads(contract_path.read_text(encoding="utf-8"))
         assert contract["provider"] == "adobe"
-        assert contract["status"] in {"ADAPTER_SCAFFOLD", "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING"}
-        assert contract["endpoint_catalog"] == []
+        assert contract["status"] in {
+            "ADAPTER_SCAFFOLD",
+            "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
+            "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
+        }
+        assert isinstance(contract["endpoint_catalog"], list)
+        for endpoint in contract["endpoint_catalog"]:
+            assert endpoint["method"] in {"GET", "POST", "PUT", "PATCH", "DELETE"}
+            assert endpoint["path"].startswith("/")
+            assert endpoint["source_url"].startswith("https://developer.adobe.com/")
         assert contract["live_connection_verified"] is False
         assert contract["entitlement_verified"] is False
 
@@ -99,7 +107,10 @@ def test_adobe_family_managers_read_their_official_contracts():
         assert metadata["provider"]=="adobe"
         assert metadata["official_documentation_url"].startswith("https://developer.adobe.com/")
         assert metadata["live_connection_verified"] is False
-        assert metadata["endpoint_catalog_count"]==0
+        contract_path = API_ROOT / family / "api_contract.json"
+        import json
+        contract = json.loads(contract_path.read_text(encoding="utf-8"))
+        assert metadata["endpoint_catalog_count"] == len(contract["endpoint_catalog"])
         assert manager.is_implementable() is False
 
 
@@ -109,5 +120,8 @@ def test_adobe_provider_manager_reconciles_eight_contracts():
     assert status["family_count"]==8
     assert status["official_references_recorded"]==8
     assert status["account_entitlements_verified"]==0
-    assert status["endpoint_catalogs_populated"]==0
+    import json
+    contracts = [json.loads(path.read_text(encoding="utf-8")) for path in API_ROOT.glob("*/api_contract.json")]
+    populated_catalogs = sum(bool(contract["endpoint_catalog"]) for contract in contracts)
+    assert status["endpoint_catalogs_populated"] == populated_catalogs
     assert status["live_api_connections_verified"]==0
