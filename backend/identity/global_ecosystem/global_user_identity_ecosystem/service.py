@@ -1,8 +1,9 @@
 """Canonical user identity service facade.
 
 USR IDs and user records remain owned by backend.users.UserService.
-The contact-verification service is injected explicitly and must share the
-same DatabaseService instance for atomic one-time receipt consumption.
+The contact-verification service is injected explicitly. Both services share
+one DatabaseService instance so one-time receipt consumption and identity
+updates are atomic.
 """
 from backend.users.service import UserService
 
@@ -15,11 +16,17 @@ class UserIdentityService(UserService):
         contact_verification_service=None,
         database_service=None,
     ):
-        verifier = (
-            contact_verification_service.verify_identity_change_receipt
-            if contact_verification_service is not None
-            else None
-        )
+        if contact_verification_service is not None:
+            verification_database = contact_verification_service.database
+            if database_service is not None and database_service is not verification_database:
+                raise ValueError(
+                    "Identity and contact verification must share the same DatabaseService instance."
+                )
+            database_service = verification_database
+            verifier = contact_verification_service.verify_identity_change_receipt
+        else:
+            verifier = None
+
         super().__init__(
             identifier_verifier=verifier,
             database_service=database_service,
