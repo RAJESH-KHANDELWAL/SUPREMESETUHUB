@@ -227,3 +227,31 @@ A work item is DONE only when:
 The system may automatically inspect, inventory, classify, prepare plans, run safe tests and produce reports within its granted permissions. It must obtain owner approval before destructive changes, protected-branch changes, production deployments, DNS/live infrastructure changes, paid purchases, secret/permission changes, customer-data migrations or legal/public policy decisions.
 
 **This catalog is the full work map.** The SOP defines how the system works through this map; the Master Work List tracks execution and status. Neither document alone creates autonomous execution or makes any planned product live.
+
+
+## J. Daily intelligence, foresight and people-problem research
+
+| ID | Work area | Required work |
+|---|---|---|
+| INT-001 | Daily main-branch health | Inspect latest main SHA daily; review CORE, API, ENGINE, DATABASE, STORAGE, tests, workflows, PRs, issues, security and dependency alerts. |
+| INT-002 | Server and infrastructure checks | Check server, VPS, hosting, OS, cloud, containers, capacity and deployment configuration; distinguish repo checks from authorized live probes. |
+| INT-003 | Network and connectivity checks | Check network, WiFi, VPN, DNS, CDN, domains, TLS and connectivity configuration; never extract or reveal passwords, private keys or secrets. |
+| INT-004 | Website and application checks | Check websites, web apps, CMS, routes, builds, accessibility, performance, domain/TLS references and deployment evidence. |
+| INT-005 | Bharat daily intelligence | Research dated, sourced developments in Bharat across technology, economy, jobs, skills, business, infrastructure, regulation and public needs. |
+| INT-006 | Global daily intelligence | Research relevant international technology, market, provider, infrastructure, social and regulatory developments with primary sources where possible. |
+| INT-007 | Trend and future foresight | Maintain 3-, 12- and 36-month scenarios, drivers, uncertainties, confidence, early-warning signals and forecast-accuracy reviews. |
+| INT-008 | People-problem discovery | Identify evidence-backed recurring problems across individuals, families, students, homemakers, workers, job seekers, freelancers, businesses and organizations. |
+| INT-009 | Existing-solution gap analysis | Compare current products/services and identify verified gaps in price, access, trust, language, usability, quality and availability. |
+| INT-010 | Unique solution opportunity research | Propose differentiated SUPREMESETUHUB solutions; validate novelty with market/prior-art checks and state assumptions clearly. |
+| INT-011 | User validation experiments | Design low-cost interviews, surveys, prototypes and measurable tests with consent, privacy and sample limitations recorded. |
+| INT-012 | Daily owner intelligence report | Publish dated technical, market, foresight and people-problem reports with evidence, confidence, priorities and approval requests. |
+| INT-013 | Research ethics and source quality | Use public/authorized sources, avoid sensitive personal data, record provenance, cross-check material claims and respect terms/law. |
+| INT-014 | Scheduled automation and notifications | Configure least-privilege daily schedule, safe retries, concurrency, report retention and approved owner notification; verify actual runs. |
+
+### Research and reporting quality rules
+- Label every observation as VERIFIED FACT, ANALYSIS, HYPOTHESIS or FORECAST.
+- Include source URL, publisher, publication date and access date; prefer official/primary sources and corroborate material claims.
+- State sample size and limitations for surveys/interviews; do not generalize from isolated anecdotes.
+- Rank opportunities by problem severity, reach, unmet need, feasibility, affordability, accessibility, strategic fit, risk and measurable outcomes.
+- Do not call an idea unique without checking existing alternatives and relevant prior art.
+- A scheduled workflow definition is not proof of a running daily service; require successful run and delivered report evidence.
