@@ -1,14 +1,4 @@
 <?php
-/** SUPREME identity metadata for 👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑; never store credentials here. */
+/** Compatibility entry point for the official SUPREME identity. */
 declare(strict_types=1);
-
-return [
-    'slug' => 'dr_rajesh_khandelwal_ibc_official',
-    'display_name' => '👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑',
-    'username' => 'DRRAJESHKANDELWALIBCOFFICIAL',
-    'domain_name' => 'DRRAJESHKHANDELWALIBCOFFICIAL.COM',
-    'gmail_id_name' => 'DRRAJESHKANDELWALIBCOFFICIAL@GMAIL.COM',
-    'scope' => 'SUPREME',
-    'status' => 'REGISTERED_METADATA',
-    'tagline' => '🌍 GLOBAL BUSINESS COACH | 💼 BUSINESS ADVISOR',
-];
+return require __DIR__ . '/dr_rajesh_khandelwal_ibc_official/dr_rajesh_khandelwal_ibc_official.php';
