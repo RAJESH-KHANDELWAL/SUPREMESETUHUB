@@ -14,6 +14,7 @@
 - **WHATSAPP:** +91 76119 67229 — PENDING
 - **EMAIL:** DRRAJESHKHANDELWALIBC@GMAIL.COM — PENDING
 - **TELEGRAM:** HANDLE NOT CONFIGURED
+- **YOUTAG COMPANY SUPPORT:** +91 96724 27864 | support@youtagwellness.com
 - **METHODS:** SMS OTP, WhatsApp Business OTP, Telegram bot account-link handshake, Email OTP / magic link.
 - **OTP POLICY:** 5-minute expiry; maximum 5 attempts; rate limiting; store OTP hashes only; never commit provider tokens or secrets.
 - **IMPLEMENTATION STATUS:** Contact fields and verification policy are recorded. Live delivery, OTP validation, Telegram bot, and email provider integrations are NOT connected yet.
