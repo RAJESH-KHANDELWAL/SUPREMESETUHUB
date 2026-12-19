@@ -47,3 +47,16 @@ def test_supreme_owner_policy_is_global_full_control_but_default_deny_remains():
     assert root["resources"] == ["*"]
     assert root["actions"] == ["*"]
     assert policy["default_deny"] is True
+
+
+def test_both_ci_layers_contain_identical_four_profile_manifest():
+    base = BACKEND / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem"
+    manifests = []
+    for folder in ("ci_backend_supreme", "ci_backend_supreme_ecosystem"):
+        manifest = json.loads((base / folder / "supreme_owner_profiles.json").read_text(encoding="utf-8"))
+        assert manifest["role_id"] == "SUPREME_OWNER_ADMIN"
+        assert manifest["designation_status"] == "PENDING_ACCOUNT_VERIFICATION"
+        assert len(manifest["profiles"]) == 4
+        manifests.append(manifest)
+    assert manifests[0] == manifests[1]
+    assert {(p["user_id"], p["username"]) for p in manifests[0]["profiles"]} == EXPECTED
