@@ -1,9 +1,8 @@
 <?php
-/** Separate metadata for 👑 DR RAJESH KHANDELWAL IBC 👑. */
-return [
-    'display_name' => "👑 DR RAJESH KHANDELWAL IBC 👑",
-    'username' => "DRRAJESHKHANDELWALIBC",
-    'domain_name' => "DRRAJESHKHANDELWALIBC.COM",
-    'gmail_id_name' => "DRRAJESHKHANDELWALIBC@GMAIL.COM",
-    'tagline' => "🌍 GLOBAL BUSINESS COACH | 🧠 INDEPENDENT BUSINESS CONSULTANT",
-];
+/** SUPREME ECOSYSTEM identity metadata; internal registry ID only. */
+declare(strict_types=1);
+return array_merge([
+    'slug' => 'dr_rajesh_khandelwal_ibc',
+    'scope' => 'SUPREME_ECOSYSTEM',
+    'status' => 'REGISTERED_METADATA',
+], require __DIR__ . '/../../brand_identity.php');
