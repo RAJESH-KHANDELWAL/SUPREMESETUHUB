@@ -2,7 +2,7 @@
 
 Canonical Adobe API provider integration layer for SUPREMESETUHUB.
 
-## Canonical API families
+## Current selected API-family scope (8; not exhaustive)
 
 | Family | Responsibility | Current catalog |
 |---|---|---:|
@@ -15,6 +15,8 @@ Canonical Adobe API provider integration layer for SUPREMESETUHUB.
 | Video and Frame.io | Frame.io V4 media collaboration APIs | 40 |
 | OAuth and Identity | Adobe IMS/OAuth identity boundary | 1 |
 | **Total** | **Eight canonical API families** | **155** |
+
+> **Coverage boundary:** These are the eight API families currently selected and represented in this repository. They are **not** a complete inventory of every Adobe API, product API, event, SDK, or service. Adobe's Developer Console API catalogue is dynamic and license/permission-gated; its current catalogue must be re-discovered and reconciled before claiming full Adobe API coverage. See https://developer.adobe.com/developer-console/docs/guides/apis-and-services.
 
 Only these eight documented API-family boundaries belong directly under this API ecosystem. Adobe applications and products are not automatically APIs. Product-only placeholder directories with generic, identical managers are intentionally not treated as supported API integrations.
 
