@@ -1,0 +1,77 @@
+name: Global WiFi Ecosystems CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/wifi/**"
+      - "backend/core/**"
+      - "backend/engine/**"
+      - "backend/config/**"
+      - "backend/provider/**"
+      - ".github/workflows/global-wifi-ecosystems.yml"
+      - "backend/.github/workflows/global-wifi-ecosystems.yml"
+  pull_request:
+    paths:
+      - "backend/wifi/**"
+      - "backend/core/**"
+      - "backend/engine/**"
+      - "backend/config/**"
+      - "backend/provider/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  wifi-ecosystem-contracts:
+    name: WiFi Python and PHP contract tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+
+      - name: Install Python test runner
+        run: python -m pip install --upgrade pytest
+
+      - name: Run all WiFi ecosystem Python tests
+        run: |
+          python -m pytest --import-mode=importlib -q \
+            backend/wifi/global_ecosystem/global_wifi_ecosystem/test/py \
+            backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/test/py \
+            backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/test/py \
+            backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/test/py \
+            backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/test/py
+
+      - name: Lint and run all WiFi ecosystem PHP tests
+        run: |
+          set -e
+          files="
+          backend/wifi/global_ecosystem/global_wifi_ecosystem/manager.php
+          backend/wifi/global_ecosystem/global_wifi_ecosystem/test/php/test_manager.php
+          backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/manager.php
+          backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/test/php/test_manager.php
+          backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/manager.php
+          backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/test/php/test_manager.php
+          backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/manager.php
+          backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/test/php/test_manager.php
+          backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/manager.php
+          backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/test/php/test_manager.php
+          "
+          for file in $files; do php -l "$file"; done
+          php backend/wifi/global_ecosystem/global_wifi_ecosystem/test/php/test_manager.php
+          php backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/test/php/test_manager.php
+          php backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/test/php/test_manager.php
+          php backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/test/php/test_manager.php
+          php backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/test/php/test_manager.php
