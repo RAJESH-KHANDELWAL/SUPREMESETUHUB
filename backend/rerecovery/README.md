@@ -1,8 +1,7 @@
 # Backend Rerecovery
 
-Canonical backend re-recovery domain. This is a second-stage recovery attempt, not an automatic retry. The existing infrastructure namespace is currently a scaffold; no re-recovery execution is enabled.
+Second-stage recovery is exposed by `backend/rerecovery/service.py` and the global ecosystem manager.
 
-- Global ecosystem: `backend/rerecovery/global_ecosystem/global_rerecovery_ecosystem/`
-- Existing infrastructure namespace: `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/rerecovery/`
+Use `RerecoveryService.restore_again(backup_id, parent_recovery_id, destination)`. It requires an existing recovery operation linked to the same source backup, creates a new operation ID, verifies the backup again, and writes to a new isolated destination without overwriting the prior restore or live database.
 
-Each attempt must have a new operation ID, immutable linkage to the original recovery, fresh authorization, preflight checks, integrity verification, audit history, and safe-stop behavior.
+This is not an automatic retry or production cutover. Fresh authorization, operator approval, and application-level validation must be supplied by the deployment.
