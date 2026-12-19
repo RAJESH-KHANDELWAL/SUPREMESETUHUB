@@ -426,7 +426,7 @@ class UserService:
 
         if email is not None:
             value = email.strip().lower()
-            if not re.fullmatch(r"[^@\\s]+@[^@\\s]+\\.[^@\\s]+", value):
+            if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", value):
                 raise ValueError("Invalid email address.")
             changes["email"] = value
 
