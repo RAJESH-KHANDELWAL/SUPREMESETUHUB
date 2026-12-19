@@ -1,18 +1,25 @@
 {
   "provider": "adobe",
   "family_id": "acrobat_sign",
-  "display_name": "Acrobat Sign API",
-  "status": "ADAPTER_SCAFFOLD",
+  "display_name": "Acrobat Sign REST API",
+  "status": "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": "ADOBE_ACROBAT_SIGN_BASE_URL",
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
   "endpoint_catalog": [],
-  "endpoint_catalog_status": "NOT_POPULATED",
+  "endpoint_catalog_status": "REFERENCE_DISCOVERY_ONLY_ENDPOINT_CATALOG_NOT_YET_POPULATED",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
     "Do not infer endpoint availability from the product name.",
     "Use only documented endpoints enabled for the Adobe organization.",
-    "No credentials, tokens, or customer data belong in this file."
-  ]
+    "No credentials, tokens, or customer data belong in this file.",
+    "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
+    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project."
+  ],
+  "official_documentation_url": "https://developer.adobe.com/document-services/apis/sign-api/",
+  "official_authentication_or_setup_url": "https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/bestpractices",
+  "api_version_and_deployment": "REST API v6 documented; regional API access point must be obtained from baseUris for the account.",
+  "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
+  "entitlement_notes": "Acrobat Sign account and API access must be enabled; OAuth scopes and regional base URI require account/project confirmation."
 }
