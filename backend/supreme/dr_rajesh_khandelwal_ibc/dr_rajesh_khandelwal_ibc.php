@@ -26,7 +26,7 @@ return [
         'independent_business_consultant' => ['left' => '🧠', 'right' => '🧠'],
     ],
     'geographic_scope' => ['BHARAT', 'GLOBAL WORLD'],
-    [
+    'connected_keywords' => [
         'direct_connections' => [
             'Business Coaching', 'Independent Business Consulting',
             'Business Strategy', 'Business Planning', 'Business Development',
