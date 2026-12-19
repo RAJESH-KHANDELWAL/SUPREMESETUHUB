@@ -228,3 +228,76 @@ Do not create another competing master list. Update these canonical documents an
 - P3: new features, optimization, expansion and non-critical catalog growth.
 
 A new feature must not automatically outrank stabilizing existing work. Before expanding an ecosystem, check the current implementation, open PRs, CI failures and dependency chain.
+
+
+## 10. Daily technical health, Bharat/global intelligence and people-problem research
+
+This is a required recurring operating function. The target cadence is **daily**, with a consolidated owner report. The schedule must be implemented as a GitHub Actions scheduled workflow (or an approved equivalent) and verified by an actual successful run; writing this section does not itself schedule or run the work.
+
+### 10.1 Daily main-branch technical inspection
+
+At each daily cycle, inspect the latest `main` commit and record the exact commit SHA and timestamp. Check the actual repository evidence for:
+- Backend five layers: **CORE, API, ENGINE, DATABASE and STORAGE**; verify their canonical paths, contracts, dependencies, configuration, tests, Python/PHP parity where required and cross-layer integration.
+- **Server, VPS, hosting, operating systems, cloud and containers**; inspect repository configuration, infrastructure-as-code, deployment manifests, health-check definitions, security posture, capacity indicators and provider status available to the system.
+- **Network, WiFi, VPN, DNS, CDN and domains**; inspect code/configuration, certificates and expiry evidence where accessible, DNS/CDN configuration, connectivity tests and documented provider dependencies. Never attempt to discover, extract or expose WiFi/VPN passwords, private keys, tokens or other secrets. Report only safe credential-presence/rotation status, never secret values.
+- **Websites, web applications and CMS**; inspect frontend/backend routes, build/test results, CMS configuration, domain/TLS references, accessibility, performance and deployment/live status where measurable.
+- Repository health: Actions runs, failed jobs/logs, CodeQL/security alerts, dependency updates, open PRs/issues, stale or conflicting work, branch protection and backup/recovery evidence available through authorized integrations.
+
+For every check, record one of: PASS, FAIL, WARNING, BLOCKED, NOT CONFIGURED, NOT ACCESSIBLE or NOT APPLICABLE. Include source path, run/check URL, last-checked time and evidence. A missing integration or unavailable live environment must never be reported as healthy. Distinguish repository/configuration checks from real production probes; do not claim server, WiFi, VPN, DNS, CDN, website or hosting is live-healthy unless an authorized live probe actually ran.
+
+### 10.2 Bharat and Global World intelligence scan
+
+Every day, research material developments in Bharat and international markets that could affect people, technology, infrastructure, business and SUPREMESETUHUB. Use dated, attributable and preferably primary/official sources; cross-check important claims. Cover relevant developments in:
+- AI, automation, agents, robotics, software, cybersecurity, privacy and emerging technology.
+- Internet/network infrastructure, cloud, data centres, servers, OS, hosting, domains, DNS, CDN and connectivity.
+- Websites, web apps, CMS, mobile apps, developer platforms, APIs and provider ecosystems.
+- Jobs, skills, education, small business/MSMEs, entrepreneurship, commerce, payments and digital public services.
+- Relevant social, demographic, economic, regulatory and sector changes in Bharat and target global markets.
+
+For each finding, capture: what happened; date; Bharat/global relevance; source links; affected people/sectors; confidence; likely impact; opportunity/threat; and whether it changes a current SUPREMESETUHUB priority. Separate verified facts, analysis and speculation. Do not present predictions as facts or make unsupported claims about what will happen.
+
+### 10.3 Future and trend foresight
+
+Maintain a rolling 3-, 12- and 36-month horizon where evidence permits. Identify signals, drivers, uncertainties, plausible scenarios, early-warning indicators and actions that are useful across scenarios. Assign confidence (high/medium/low) and explain why. Revisit earlier forecasts against actual outcomes and record forecast accuracy; do not imply certainty.
+
+### 10.4 People-problem discovery and solution research
+
+Research recurring, high-friction problems faced by people in Bharat and relevant global markets across personal and professional life, families, students, homemakers, job seekers, workers, freelancers, entrepreneurs, MSMEs and organizations. Use ethical and privacy-respecting evidence such as public surveys, official statistics, credible research, public feedback/reviews, support patterns and voluntary interviews approved by the owner. Do not scrape private groups/accounts, infer sensitive traits, expose personal data or treat a few anecdotes as population-wide proof.
+
+For each problem, record:
+1. The specific user segment and situation.
+2. The problem stated in plain language and the job the person is trying to get done.
+3. Evidence, source/date, sample limitations, frequency/severity and confidence.
+4. Existing alternatives/competitors and exactly what remains unsolved (cost, access, trust, language, complexity, availability, quality or other verified gap).
+5. Root causes and barriers, separating evidence from hypotheses.
+6. A solution hypothesis and how it could work inside SUPREMESETUHUB or its product ecosystems.
+7. What is genuinely differentiated; compare against existing solutions and avoid calling an idea unique without a documented prior-art/market check.
+8. Expected user benefit, accessibility/local-language needs, privacy/security/legal constraints and potential harms.
+9. A low-cost validation experiment, target users, success metric, failure threshold, estimated effort/cost and dependencies.
+10. Recommendation: DISCOVER MORE, VALIDATE, BUILD PROTOTYPE, DEFER or REJECT, with rationale.
+
+Prioritize problems by evidence of severity and reach, unmet need, feasibility, affordability, inclusion, strategic fit and measurable benefit—not by novelty alone. Never promise that a proposed solution will solve a problem until tested with real users.
+
+### 10.5 Daily owner report
+
+Publish a dated report under the approved canonical reports directory (create/reuse one after checking existing paths) and link it from the Master Work List. The report must include:
+- Main branch SHA and daily technical health summary; PASS/FAIL/WARNING/BLOCKED/NOT CONFIGURED counts.
+- Five-layer status: CORE, API, ENGINE, DATABASE, STORAGE.
+- Infrastructure and digital-property status: server, VPS, hosting, OS, cloud, network, WiFi, VPN, DNS, CDN, domain, website, web app and CMS.
+- Critical failures, exact evidence, impact, recommended next action and approval needs.
+- Bharat intelligence and global intelligence, with dated source links.
+- Future signals/scenarios and confidence levels.
+- Top people problems, evidence quality, current alternatives and proposed solution hypotheses.
+- New product/feature opportunities ranked by user value, feasibility, cost, risk and validation priority.
+- What changed since yesterday; unresolved items; owner decisions required.
+
+Keep a history so trends and repeated failures can be identified. Do not overwrite prior daily reports.
+
+### 10.6 Automation, access and approval boundaries
+
+- Configure a daily scheduled workflow (target 06:00 Asia/Kolkata; GitHub cron uses UTC, so 00:30 UTC) only after checking existing workflow conventions, duplicate schedules, runner capacity, concurrency and permissions.
+- Use least-privilege, read-only access for inspection and research wherever possible. Store credentials only in approved GitHub secrets or approved secret managers; never print them.
+- Do not automatically merge PRs, push code to protected `main`, delete branches/files, change secrets/permissions, buy services, alter live DNS/network/server settings, deploy production or contact people. Prepare a recommendation and request owner approval for these actions.
+- External research must respect source terms, rate limits, privacy and applicable laws. Store source URL, title, publisher and publication/access date; note when a source is unavailable.
+- Test the workflow with a dry run, confirm the report is accurate, verify notification delivery only after a destination is approved, and monitor scheduled-run failures.
+- If the scheduled workflow, web research access, live probes or notification channel is not configured, report that limitation plainly. Never claim the daily system is active until a scheduled run and report delivery are evidenced.
