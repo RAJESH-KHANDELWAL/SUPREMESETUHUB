@@ -86,3 +86,54 @@ Never store passwords, tokens, private keys, recovery codes or secret values in 
 ## 6. What this file does not do by itself
 
 A written register is not an autonomous agent. Actual automatic execution and notifications require configured GitHub Actions/workflows, permitted runners, repository permissions, secure secrets, schedules/events, and (where needed) external integrations. Until those are configured and tested, this file is the specification and checklist—not proof that the system is running automatically.
+
+
+## 7. SUPREMESETUHUB platform / user-space work register
+
+These work items capture the owner's current product direction. They are **requirements and planned work**, not proof that the features already exist. Initial status is **DISCOVER** unless explicitly marked as an owner decision still required.
+
+| ID | Workstream | Required work / acceptance criteria | Initial status |
+|---|---|---|---|
+| PLAT-001 | Main foundation and ownership | Document SUPREMESETUHUB as the central platform; separate platform ownership from each user's ownership/administration of their own space | READY |
+| PLAT-002 | User identity and Gmail decision | Define account identity, verified email, optional Google OAuth and account recovery; confirm whether Gmail is login-only or a Google storage integration is intended | BLOCKED — owner clarification |
+| PLAT-003 | One free space entitlement | Enforce exactly one free space per eligible user, server-side, with duplicate-account abuse controls | READY |
+| PLAT-004 | 46 GB free quota | Allocate 46 GB platform-managed quota to the single free space; define units, usage calculation, reserved/system overhead and alerts | READY |
+| PLAT-005 | One-year free period | Implement the one-year introductory entitlement, expiry notifications and owner-approved expiry/grace-period policy | BLOCKED — expiry behavior decision |
+| PLAT-006 | Paid plans | Support monthly and yearly plans; lifetime plan is out of scope unless owner later approves a defined offer | READY |
+| PLAT-007 | Bharat and global payments | Evaluate gateways, currencies, taxes, payment methods, refunds, chargebacks and regional availability | DISCOVER |
+| PLAT-008 | Automated billing | Implement checkout, signed/idempotent webhooks, invoices, renewals, failed-payment handling and reconciliation | DISCOVER |
+| PLAT-009 | Additional spaces | Allow second and subsequent spaces only through paid purchase; automate provisioning, billing and entitlement checks | READY |
+| PLAT-010 | Storage add-ons | Allow purchase of additional capacity; meter usage and enforce quota automatically | READY |
+| PLAT-011 | Storage marketplace / reseller | Design capacity-backed storage resale, allocation, pricing, commission ledger, refunds and audit trail | DISCOVER |
+| PLAT-012 | Space transfer / resale | Implement verified seller/buyer consent, ownership change, payment settlement, data handover and immutable audit records | DISCOVER |
+| PLAT-013 | Independent user dashboard | Provide per-space login/dashboard for billing, storage, team, customers, reports and settings | READY |
+| PLAT-014 | Teams and permissions | Implement role-based access for cofounders, admins, managers and employees with least privilege | DISCOVER |
+| PLAT-015 | White-label and custom domains | Support branding, logo, colors, domain verification, TLS and tenant routing | DISCOVER |
+| PLAT-016 | Website/software/app tools | Define self-build capabilities and platform-assisted builders; document supported technology boundaries | DISCOVER |
+| PLAT-017 | Product/service selling | Support user catalog, orders, payments, customer records and service delivery workflows | DISCOVER |
+| PLAT-018 | Referral / affiliate / direct selling | Build transparent transaction-based attribution, commission calculation, payout, refund reversal and compliance checks; no recruitment-only rewards | DISCOVER |
+| PLAT-019 | Backup, export and restore | Provide user-initiated export, automated backups, retention controls and tested restore procedures | READY |
+| PLAT-020 | Tenant isolation and privacy | Enforce tenant-scoped authorization, data isolation, encryption, audit logs, retention and deletion controls | DISCOVER |
+| PLAT-021 | Capacity and cost model | Validate actual storage capacity, redundancy, backup overhead, compute, bandwidth, runner/API costs and margins before selling quotas | DISCOVER |
+| PLAT-022 | Observability and reporting | Report space provisioning, storage usage, payment state, failed jobs, quota events and service health | DISCOVER |
+| PLAT-023 | Test and launch readiness | Add unit/integration/security/billing/quota/tenancy/restore tests; staging evidence and release gates before production | DISCOVER |
+
+### 7.1 Confirmed product decisions
+- One free space per eligible user; no second free space.
+- The single free space has a 46 GB platform-managed quota.
+- The free introductory term is one year, not lifetime.
+- Monthly and yearly paid plans are intended; lifetime is not currently planned.
+- Bharat and Global World payments are intended.
+- Additional spaces and additional storage are paid.
+- User-owned spaces may support independent teams, branding, business activity, data export and backup.
+- Space transfer/resale and storage resale are intended but require safe implementation and policy controls.
+
+### 7.2 Open owner decisions
+1. Is Gmail only the user's sign-in/email identity, or is a Google Drive/Gmail storage integration intended? The platform's 46 GB quota must not be represented as extra Gmail mailbox quota.
+2. What should happen when the one-year free term expires: grace period, read-only access, paid upgrade, export window or another policy?
+3. What are the plan prices, supported currencies, payment gateways and refund rules?
+4. What are the transfer/resale eligibility rules and commission percentages?
+5. What are the storage unit convention (GB vs GiB), retention period, backup frequency and recovery targets?
+
+### 7.3 Work status reporting rule
+For every PLAT item, report separately: **DESIGNED**, **IMPLEMENTED**, **TESTED**, **DEPLOYED**, and **LIVE-CONNECTED**. Do not use a single “complete” label where only documentation or code exists. Each status requires a commit, test result, configuration evidence or live integration evidence as appropriate.
