@@ -624,6 +624,15 @@ class IdentityService:
             "profile_type",
         }
 
+        # Username and email are lifetime identity attributes.
+        for immutable_field in ("username", "email"):
+            requested_value = fields.get(immutable_field)
+            current_value = getattr(identity, immutable_field)
+            if requested_value is not None and str(requested_value).strip().lower() != current_value.strip().lower():
+                raise ValueError(
+                    f"{immutable_field.capitalize()} is permanent and cannot be changed."
+                )
+
         updates = {}
 
         for field_name, value in fields.items():
