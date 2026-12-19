@@ -21,10 +21,10 @@ Only these eight documented API-family boundaries belong directly under this API
 ## Implementation boundary
 
 - Each family has a machine-readable `api_contract.json`, Python adapter/manager, PHP manager, README, and offline contract test.
-- The shared package provides HTTPS JSON transport, token-provider protocol, normalized errors, conservative idempotent retries, and pagination.
+- The shared package provides HTTPS JSON transport, a Python and PHP Adobe IMS OAuth Server-to-Server `client_credentials` token provider with expiry-aware caching, normalized errors, conservative idempotent retries, and pagination. The token provider requires the exact scopes configured in Adobe Developer Console; it does not guess scopes.
 - Family clients are currently thin transport adapters. They do **not** yet implement every product-specific operation.
 - Family managers read contracts and report readiness metadata; they do not make authenticated Adobe API calls.
-- OAuth currently has a secure token-provider interface and credential-presence readiness check, not a verified end-to-end token lifecycle.
+- OAuth token exchange and token caching/renewal logic are implemented in Python and PHP and covered by offline mocked tests. Actual token issuance, organization product-profile permissions, and live API access remain unverified until authorized Adobe project credentials and scopes are configured.
 - Every catalog is explicitly marked partial. The Cloud Storage and Collaboration API action table has been reconciled against Adobe's current project, folder, file, and brand reference sections. Frame.io's duplicate folder-children record was removed and a documented account-user-role route was added. The 155 entries are documented records, not complete enumeration of every endpoint in every Adobe API reference.
 
 ## Official documentation and API discovery
@@ -50,6 +50,6 @@ An API name in the Developer Console is not proof that the current organization 
 
 ## Status semantics
 
-`ADAPTER_SCAFFOLD` and `OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING` describe repository evidence only. Neither means API access is enabled, OAuth is working, an endpoint has been called, or production readiness has been established.
+`ADAPTER_SCAFFOLD` and `OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING` describe repository evidence only. Neither means an Adobe account has issued a token, API access is enabled, a product endpoint has been called, or production readiness has been established.
 
 See `ADOBE_API_IMPLEMENTATION_STATUS.md` for the current evidence matrix, endpoint counts, blockers, and production sign-off criteria.
