@@ -5,7 +5,7 @@ Review date: 2026-12-19.
 ## Verified repository state
 - Canonical API family declarations: 8.
 - Python adapter boundaries and machine-readable contracts: 8/8.
-- Offline contract tests: 8/8 present; execution must be confirmed from the latest CI run.
+- Offline contract tests: 8/8 present and passed in Adobe Ecosystem Master CI run #156 (run ID 50461704244; commit 43075c74b01f2253aad8fddae2681f91f751175b). The six commits between that tested commit and the current main commit changed only System Intelligence workflow mirrors; no Adobe API files changed.
 - Shared transport: HTTPS JSON client, token-provider protocol, normalized errors, idempotent retry policy and pagination helper.
 - Product-specific endpoint catalogs populated in the canonical eight-family catalog: 0/8.
 - OAuth grant/token refresh implementation verified end-to-end: 0.
