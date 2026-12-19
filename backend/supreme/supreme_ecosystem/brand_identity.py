@@ -294,10 +294,14 @@ DR_RAJESH_KHANDELWAL_IBC_BRAND = {
         "left": "👑",
         "right": "👑",
     },
+    "tagline_icons": {
+        "global_business_coach": {"left": "🌍", "right": "🌍"},
+        "independent_business_consultant": {"left": "🧠", "right": "🧠"},
+    },
     "username": "DRRAJESHKHANDELWALIBC",
     "domain_name": "DRRAJESHKHANDELWALIBC.COM",
     "gmail_id_name": "DRRAJESHKHANDELWALIBC@GMAIL.COM",
-    "tagline": "GLOBAL BUSINESS COACH | INDEPENDENT BUSINESS CONSULTANT",
+    "tagline": "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠",
     "connected_keywords": CONNECTED_KEYWORDS,
     "geographic_scope": ["BHARAT", "GLOBAL WORLD"],
     "coverage_note": (
