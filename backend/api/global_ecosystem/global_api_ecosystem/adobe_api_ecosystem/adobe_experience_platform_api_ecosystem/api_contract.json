@@ -1,18 +1,25 @@
 {
   "provider": "adobe",
   "family_id": "experience_platform",
-  "display_name": "Experience Platform APIs",
-  "status": "ADAPTER_SCAFFOLD",
+  "display_name": "Adobe Experience Platform APIs",
+  "status": "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": "ADOBE_EXPERIENCE_PLATFORM_BASE_URL",
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
   "endpoint_catalog": [],
-  "endpoint_catalog_status": "NOT_POPULATED",
+  "endpoint_catalog_status": "REFERENCE_DISCOVERY_ONLY_ENDPOINT_CATALOG_NOT_YET_POPULATED",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
     "Do not infer endpoint availability from the product name.",
     "Use only documented endpoints enabled for the Adobe organization.",
-    "No credentials, tokens, or customer data belong in this file."
-  ]
+    "No credentials, tokens, or customer data belong in this file.",
+    "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
+    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project."
+  ],
+  "official_documentation_url": "https://developer.adobe.com/experience-platform-apis/",
+  "official_authentication_or_setup_url": "https://developer.adobe.com/experience-platform-apis/",
+  "api_version_and_deployment": "Multiple API families; version and endpoint base URL must be taken from each linked API reference, not assigned one version to the whole platform.",
+  "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
+  "entitlement_notes": "Experience Platform organization/environment, sandbox and product profile permissions must be confirmed per API."
 }
