@@ -39,9 +39,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  adobe-python:
-    name: Adobe Ecosystem Python regression tests
+  adobe-validation:
+    name: Adobe Ecosystem Python, PHP and root/backend parity
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -76,28 +77,6 @@ jobs:
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py all
       - name: Run Adobe Provider API Python contracts
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_api_ecosystem/ci_adobe_provider_api_ecosystem.py
-
-  adobe-php:
-    name: Adobe Ecosystem PHP syntax and contracts
-    runs-on: ubuntu-latest
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /backend/requirements.txt
-            /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
-            /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
-            /backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/
-            /backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/
-            /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
-            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
-            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
-            /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
-            /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
       - name: Set up PHP
         uses: shivammathur/setup-php@v2
         with:
@@ -110,29 +89,7 @@ jobs:
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php all
       - name: Run Adobe Provider API PHP contracts
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_api_ecosystem/ci_adobe_provider_api_ecosystem.php
-
-  adobe-root-backend-parity:
-    name: Verify root delegates to backend CI
-    runs-on: ubuntu-latest
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /backend/requirements.txt
-            /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
-            /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
-            /backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/
-            /backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/
-            /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
-            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
-            /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
-            /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
-            /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
-      - name: Verify mirrored entry points exist
+      - name: Verify mirrored root/backend entry points
         run: |
           test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
           test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
