@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 $root = dirname(__DIR__, 7);
 require_once $root . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/official_api_reference_catalog.php';
+require_once $root . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/shared/auth.php';
 $apiRoot = $root . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem';
 
 $catalog = AdobeExperiencePlatformApiCatalog::getCatalog();
@@ -63,6 +64,46 @@ sort($expectedDirectories);
 sort($actualDirectories);
 if ($actualDirectories !== $expectedDirectories) {
     throw new RuntimeException('Adobe API canonical family and provider directory mismatch.');
+}
+
+
+$oauthCalls = 0;
+$oauthNow = 1000;
+$oauthPayload = '';
+$oauthProvider = new \\Adobe\\Shared\\AdobeOAuthServerToServerTokenProvider(
+    'test-client',
+    'test-secret',
+    'openid, AdobeID',
+    60,
+    static function (string $url, string $payload) use (&$oauthCalls, &$oauthPayload): array {
+        if ($url !== 'https://ims-na1.adobelogin.com/ims/token/v3') {
+            throw new RuntimeException('Unexpected Adobe IMS token URL.');
+        }
+        $oauthCalls++;
+        $oauthPayload = $payload;
+        return [
+            'status' => 200,
+            'body' => json_encode([
+                'access_token' => 'offline-test-token-' . $oauthCalls,
+                'token_type' => 'bearer',
+                'expires_in' => 120,
+            ], JSON_THROW_ON_ERROR),
+        ];
+    },
+    static function () use (&$oauthNow): int {
+        return $oauthNow;
+    }
+);
+if ($oauthProvider->getAccessToken() !== 'offline-test-token-1'
+    || $oauthProvider->getAccessToken() !== 'offline-test-token-1'
+    || $oauthCalls !== 1
+    || !str_contains($oauthPayload, 'grant_type=client_credentials')
+    || !str_contains($oauthPayload, 'scope=openid%2C%20AdobeID')) {
+    throw new RuntimeException('Adobe OAuth token caching or form payload test failed.');
+}
+$oauthNow += 61;
+if ($oauthProvider->getAccessToken() !== 'offline-test-token-2' || $oauthCalls !== 2) {
+    throw new RuntimeException('Adobe OAuth token expiry renewal test failed.');
 }
 
 echo "ADOBE API PHP TESTS: PASS (8 families, 155 partial catalog entries)\n";
