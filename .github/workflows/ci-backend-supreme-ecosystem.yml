@@ -53,8 +53,15 @@ jobs:
       - run: python -m pip install pytest
       - name: Run role and access contract tests
         run: python -m pytest -q backend/test/global_test_ecosystem/test_backend_supreme_ci_ecosystem.py backend/test/global_test_ecosystem/test_role_access_ecosystem.py
-      - name: Compile Python CI modules
-        run: python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme/ci_backend_supreme.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme_ecosystem/ci_backend_supreme_ecosystem.py backend/py/global_ecosystem/ci_backend_supreme_ecosystem.py
+      - name: Compile Python backend modules
+        run: |
+          python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme/ci_backend_supreme.py
+          python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme_ecosystem/ci_backend_supreme_ecosystem.py
+          python -m py_compile backend/py/global_ecosystem/ci_backend_supreme_ecosystem.py
+          python -m py_compile backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/rajeshkhandelwalofficial.py
+          python -m py_compile backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwal/rajeshkhandelwal.py
+          python -m py_compile backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/drrajeshkhandelwalibcofficial/drrajeshkhandelwalibcofficial.py
+          python -m py_compile backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/drrajeshkhandelwalibc/drrajeshkhandelwalibc.py
       - name: Run four individual profile contract tests
         run: |
           python -m pytest -q backend/test/global_test_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/test_rajeshkhandelwalofficial.py
@@ -67,7 +74,7 @@ jobs:
           php-version: "8.3"
       - name: Run individual PHP profile contract tests
         run: |
-          php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwalofficial/test/test_ci_rajeshkhandelwalofficial.php
+          php backend/test/global_test_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/test_rajeshkhandelwalofficial.php
           php backend/test/global_test_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwal/test_rajeshkhandelwal.php
           php backend/test/global_test_ecosystem/supreme_owner_admin_profiles/drrajeshkhandelwalibcofficial/test_drrajeshkhandelwalibcofficial.php
           php backend/test/global_test_ecosystem/supreme_owner_admin_profiles/drrajeshkhandelwalibc/test_drrajeshkhandelwalibc.php
@@ -77,6 +84,6 @@ jobs:
           php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme_ecosystem/ci_backend_supreme_ecosystem.php
           php -l backend/php/global_ecosystem/ci_backend_supreme_ecosystem.php
           php -l backend/php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/rajeshkhandelwalofficial.php
-          php -l backend/test/global_test_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwal/test_rajeshkhandelwal.php
-          php -l backend/test/global_test_ecosystem/supreme_owner_admin_profiles/drrajeshkhandelwalibcofficial/test_drrajeshkhandelwalibcofficial.php
-          php -l backend/test/global_test_ecosystem/supreme_owner_admin_profiles/drrajeshkhandelwalibc/test_drrajeshkhandelwalibc.php
+          php -l backend/php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwal/rajeshkhandelwal.php
+          php -l backend/php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles/drrajeshkhandelwalibcofficial/drrajeshkhandelwalibcofficial.php
+          php -l backend/php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles/drrajeshkhandelwalibc/drrajeshkhandelwalibc.php
