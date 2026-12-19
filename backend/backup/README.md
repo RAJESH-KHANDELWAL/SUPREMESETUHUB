@@ -1,10 +1,12 @@
 # Backend Backup
 
-Canonical backend entry point for backup operations. The implementation remains in the existing infrastructure backup service and is re-exported here; this avoids a second backup database or competing implementation.
+Canonical backend entry point for physical SQLite database backups.
 
-- Service: `backend/backup/service.py`
-- Controller: `backend/backup/controller.py`
+- Artifact service: `backend/backup/artifact_service.py`
+- Service facade: `backend/backup/service.py`
 - Global ecosystem: `backend/backup/global_ecosystem/global_backup_ecosystem/`
-- Existing implementation: `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/backup/`
+- Shared infrastructure metadata service: `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/backup/`
 
-Backup metadata status is not proof that a physical backup file exists. Provider execution, integrity verification, encryption-key management, and restore drills must be verified separately.
+Set `SUPREME_BACKUP_ROOT` to an approved persistent directory and register a storage record whose status is `ACTIVE` or `READY`. `BackupArtifactService.create_database_backup(name, storage_id)` creates an SQLite online snapshot, runs `PRAGMA integrity_check`, writes a SHA-256 manifest, and records the physical artifact.
+
+**Security boundary:** artifacts are currently unencrypted (`encrypted: false`). Do not use this local adapter for sensitive production backups until an approved encryption/key-management adapter, access controls, off-host storage, retention enforcement, and restore drills are implemented and verified. A local directory is not an independent disaster-recovery location.
