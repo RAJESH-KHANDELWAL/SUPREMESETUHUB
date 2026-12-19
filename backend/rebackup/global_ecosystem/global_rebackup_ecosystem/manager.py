@@ -1,8 +1,7 @@
 """Global rebackup ecosystem manager."""
+from backend.rebackup.artifact_service import RebackupArtifactService
 
-from backend.rebackup.service import RebackupService
 
-
-def get_manager() -> RebackupService:
-    """Return the canonical metadata-only rebackup planning service."""
-    return RebackupService()
+def get_manager() -> RebackupArtifactService:
+    """Return the physical secondary-copy service."""
+    return RebackupArtifactService()
