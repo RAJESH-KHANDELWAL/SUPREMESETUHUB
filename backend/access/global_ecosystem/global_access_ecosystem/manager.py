@@ -1,4 +1,4 @@
-"""Global RBAC authorization checks with default-deny semantics."""
+"""Global RBAC authorization checks with default-deny and scope enforcement."""
 from __future__ import annotations
 import json
 from pathlib import Path
@@ -23,7 +23,29 @@ class AccessManager:
                 return item.get("role_id")
         return None
 
-    def has_permission(self, user_id: str, resource: str, action: str) -> bool:
+    @staticmethod
+    def _scope_allows(scope: str, user_id: str, context: dict | None) -> bool:
+        if scope == "global":
+            return True
+        if scope == "public":
+            return True
+        if not isinstance(context, dict):
+            return False
+        if scope == "own":
+            return context.get("owner_user_id") == user_id
+        if scope == "assigned":
+            return context.get("resource_id") in context.get("assigned_resource_ids", [])
+        if scope == "assigned_team":
+            return context.get("team_id") in context.get("assigned_team_ids", [])
+        if scope == "assigned_tickets":
+            return context.get("ticket_id") in context.get("assigned_ticket_ids", [])
+        if scope == "assigned_and_operational":
+            if context.get("scope") == "operational":
+                return context.get("operational_access") is True
+            return context.get("resource_id") in context.get("assigned_resource_ids", [])
+        return False
+
+    def has_permission(self, user_id: str, resource: str, action: str, context: dict | None = None) -> bool:
         role_id = self.role_for(user_id)
         if not role_id:
             return False
@@ -35,9 +57,11 @@ class AccessManager:
             if role is None:
                 return False
             permissions = role.get("permissions", {})
-            return action in permissions.get(resource, []) or "*" in permissions.get(resource, [])
+            allowed = action in permissions.get(resource, []) or "*" in permissions.get(resource, [])
+            return allowed and self._scope_allows(role.get("scope", "assigned"), user_id, context)
         if role_policy.get("full_control") is True:
             return True
         resources = role_policy.get("resources", [])
         actions = role_policy.get("actions", [])
-        return ("*" in resources or resource in resources) and ("*" in actions or action in actions)
+        allowed = ("*" in resources or resource in resources) and ("*" in actions or action in actions)
+        return allowed and self._scope_allows(role_policy.get("scope", "assigned"), user_id, context)
