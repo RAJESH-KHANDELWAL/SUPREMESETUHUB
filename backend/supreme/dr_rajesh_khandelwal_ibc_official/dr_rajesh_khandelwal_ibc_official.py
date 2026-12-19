@@ -8,8 +8,8 @@ DOMAIN_NAME = "drrajeshkhandelwalibcofficial.com"
 GMAIL_ID_NAME = "DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM"
 TAGLINE = "🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢"
 TAGLINE_ICONS = {
-    "global_business_coach": {"left": "🌍", "right": "🌍"},
-    "independent_business_consultant": {"left": "🧠", "right": "🧠"},
+    "global_business_advisor": {"left": "🌍", "right": "🌍"},
+    "founder_and_ceo": {"left": "🏢", "right": "🏢"},
 }
 GEOGRAPHIC_SCOPE = ["BHARAT", "GLOBAL WORLD"]
 
