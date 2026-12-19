@@ -76,7 +76,7 @@
       "verified_against_official_docs": true
     }
   ],
-  "endpoint_catalog_status": "PARTIAL_OFFICIAL_FIRE FLY_V3_AND_PHOTOSHOP_V2_SERVICE_SPECIFIC_ENDPOINTS",
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_FIREFLY_V3_AND_PHOTOSHOP_V2_SERVICE_SPECIFIC_ENDPOINTS",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
