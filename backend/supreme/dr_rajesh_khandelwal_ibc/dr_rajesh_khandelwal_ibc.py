@@ -102,7 +102,9 @@ WORK = {
         "location": "Jaipur, Rajasthan, India",
         "recorded_level": "Bronze Level",
         "owner_context": "User identified Rajesh Khandelwal as owner",
-        "website": "https://www.youtagwellness.com",
+        "website": "https://www.youtagindia.in/",
+        "company_contact_phone": "+919672427864",
+        "company_support_email": "support@youtagwellness.com",
         "work_areas": ["Wellness", "Recharges and Services", "E-books", "Fashion", "Grocery", "Cosmetics", "Agriculture"],
     },
     "i_digital_preneur": {
@@ -119,7 +121,9 @@ BUSINESS = {
         "association_start_date": "2024-04-04",
         "location": "Jaipur, Rajasthan, India",
         "level": "Bronze Level",
-        "website": "https://www.youtagwellness.com",
+        "website": "https://www.youtagindia.in/",
+        "company_contact_phone": "+919672427864",
+        "company_support_email": "support@youtagwellness.com",
     },
     "bada_business": {
         "name": "Bada Business",
