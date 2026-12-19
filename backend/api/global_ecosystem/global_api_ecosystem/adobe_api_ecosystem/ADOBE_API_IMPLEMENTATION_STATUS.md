@@ -10,7 +10,7 @@ Repository ref: `main`
 - Family Python adapters and managers: **8/8**.
 - Family PHP managers: **8/8**.
 - Family offline contract tests: **8/8**.
-- Endpoint catalog entries currently recorded: **147 total** across the eight contracts.
+- Endpoint catalog entries currently recorded: **155 total** across the eight contracts.
 - Endpoint catalog audit classification: **PARTIAL_NOT_FULL_REFERENCE_ENUMERATION** for every family.
 - Public Adobe documentation references: **8/8**.
 - Adobe account entitlements and product profiles verified: **0/8**.
@@ -23,15 +23,15 @@ Repository ref: `main`
 |---|---:|
 | Acrobat Sign API | 26 |
 | Adobe Commerce API | 13 |
-| Creative Cloud Assets / Cloud Storage and Collaboration API | 41 |
+| Creative Cloud Assets / Cloud Storage and Collaboration API | 49 |
 | Experience Platform APIs | 10 |
 | Firefly Services API | 7 |
 | Adobe OAuth / Identity | 1 |
 | PDF Services API | 9 |
 | Frame.io V4 API | 40 |
-| **Total** | **147** |
+| **Total** | **155** |
 
-These are documented endpoint records, not a claim that every endpoint in every Adobe API reference has been enumerated. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
+The Cloud Storage and Collaboration API project/folder/file/brand action table has been reconciled against Adobe's current reference. One duplicate Frame.io folder-children record was removed and a documented account-user-role endpoint was added. The overall catalogs remain partial: the Adobe API family references contain substantially more operations and service-specific sub-APIs than the currently enumerated records. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
 
 ## Layer implementation status
 
@@ -68,7 +68,7 @@ Never paste client secrets or access tokens into chat, source code, logs, or com
 ## Sign-off decision
 
 **Repository contract baseline: documented and testable, not fully implemented.**  
-**Public endpoint catalog: 147 recorded entries, partial reference coverage.**  
+**Public endpoint catalog: 155 recorded entries, partial reference coverage.**  
 **Live Adobe integration / account readiness: NOT VERIFIED.**
 
 Do not label this ecosystem 100% production-complete until the endpoint references have been fully reconciled for the selected scope, product-specific operations and supported authentication flows are implemented, and authenticated tests pass with the user's authorized Adobe project credentials.

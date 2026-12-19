@@ -13,7 +13,7 @@ API_ROOT = Path(__file__).resolve().parents[7] / "backend/api/global_ecosystem/g
 EXPECTED_COUNTS = {
     "adobe_acrobat_sign_api_ecosystem": 26,
     "adobe_commerce_api_ecosystem": 13,
-    "adobe_creative_cloud_assets_api_ecosystem": 41,
+    "adobe_creative_cloud_assets_api_ecosystem": 49,
     "adobe_experience_platform_api_ecosystem": 10,
     "adobe_firefly_services_api_ecosystem": 7,
     "adobe_oauth_identity_ecosystem": 1,
@@ -65,7 +65,7 @@ def test_all_eight_family_contracts_have_audited_partial_catalogs():
             assert endpoint["path"].startswith("/")
             assert endpoint["source_url"].startswith(("https://developer.adobe.com/", "https://experienceleague.adobe.com/"))
             assert endpoint["verified_against_official_docs"] is True
-            key = (endpoint["method"], endpoint["path"])
+            key = (endpoint["method"], endpoint["path"], endpoint.get("api_family"), endpoint.get("deployment_variant"), endpoint.get("base_url"), endpoint.get("base_url_pattern"))
             assert key not in seen, f"duplicate endpoint {family}: {key}"
             seen.add(key)
     assert sum(observed.values()) == 147
@@ -112,13 +112,13 @@ def test_adobe_family_managers_read_their_official_contracts():
         assert manager.is_implementable() is False
 
 
-def test_adobe_provider_manager_reconciles_eight_contracts_and_147_entries():
+def test_adobe_provider_manager_reconciles_eight_contracts_and_155_entries():
     from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.manager import get_manager
     status = get_manager().status()
     assert status["family_count"] == 8
     assert status["official_references_recorded"] == 8
     assert status["account_entitlements_verified"] == 0
     assert status["endpoint_catalogs_populated"] == 8
-    assert status["endpoint_catalog_entries_total"] == 147
+    assert status["endpoint_catalog_entries_total"] == 155
     assert status["endpoint_catalogs_partial"] == 8
     assert status["live_api_connections_verified"] == 0

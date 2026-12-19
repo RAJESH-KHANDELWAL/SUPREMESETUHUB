@@ -9,12 +9,12 @@ Canonical Adobe API provider integration layer for SUPREMESETUHUB.
 | PDF Services | Document conversion and PDF operations | 9 |
 | Acrobat Sign | Agreements, participants and signing workflows | 26 |
 | Firefly Services | Supported generative services | 7 |
-| Creative Cloud Assets | Cloud Storage and Collaboration API | 41 |
+| Creative Cloud Assets | Cloud Storage and Collaboration API | 49 |
 | Experience Platform | Product- and organization-scoped platform APIs | 10 |
 | Commerce | Deployment-specific Adobe Commerce APIs | 13 |
 | Video and Frame.io | Frame.io V4 media collaboration APIs | 40 |
 | OAuth and Identity | Adobe IMS/OAuth identity boundary | 1 |
-| **Total** | **Eight canonical API families** | **147** |
+| **Total** | **Eight canonical API families** | **155** |
 
 Only these eight documented API-family boundaries belong directly under this API ecosystem. Adobe applications and products are not automatically APIs. Product-only placeholder directories with generic, identical managers are intentionally not treated as supported API integrations.
 
@@ -25,7 +25,7 @@ Only these eight documented API-family boundaries belong directly under this API
 - Family clients are currently thin transport adapters. They do **not** yet implement every product-specific operation.
 - Family managers read contracts and report readiness metadata; they do not make authenticated Adobe API calls.
 - OAuth currently has a secure token-provider interface and credential-presence readiness check, not a verified end-to-end token lifecycle.
-- Every catalog is explicitly marked partial. The 147 entries are documented records, not complete enumeration of every endpoint in every Adobe API reference.
+- Every catalog is explicitly marked partial. The Cloud Storage and Collaboration API action table has been reconciled against Adobe's current project, folder, file, and brand reference sections. Frame.io's duplicate folder-children record was removed and a documented account-user-role route was added. The 155 entries are documented records, not complete enumeration of every endpoint in every Adobe API reference.
 
 ## Official documentation and API discovery
 

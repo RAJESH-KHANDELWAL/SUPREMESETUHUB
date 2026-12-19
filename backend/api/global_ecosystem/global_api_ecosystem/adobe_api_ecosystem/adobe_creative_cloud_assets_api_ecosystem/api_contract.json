@@ -392,6 +392,94 @@
       "protocol": "REST",
       "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
       "verified_against_official_docs": true
+    },
+    {
+      "operation": "Get folder effective permission",
+      "method": "GET",
+      "path": "/folders/{assetId}/effective-permission",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true,
+      "notes": "Enumerated from Adobe's current API Reference."
+    },
+    {
+      "operation": "Create JSON brand element",
+      "method": "POST",
+      "path": "/brands/{assetId}/elements/content",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true,
+      "notes": "Enumerated from Adobe's current API Reference."
+    },
+    {
+      "operation": "Get brand element",
+      "method": "GET",
+      "path": "/brands/{assetId}/elements/{elementId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true,
+      "notes": "Enumerated from Adobe's current API Reference."
+    },
+    {
+      "operation": "Delete brand element",
+      "method": "DELETE",
+      "path": "/brands/{assetId}/elements/{elementId}",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true,
+      "notes": "Enumerated from Adobe's current API Reference."
+    },
+    {
+      "operation": "Get JSON brand element content",
+      "method": "GET",
+      "path": "/brands/{assetId}/elements/{elementId}/content",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true,
+      "notes": "Enumerated from Adobe's current API Reference."
+    },
+    {
+      "operation": "Get brand roles",
+      "method": "GET",
+      "path": "/brands/{assetId}/roles",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true,
+      "notes": "Enumerated from Adobe's current API Reference."
+    },
+    {
+      "operation": "Set brand roles",
+      "method": "PATCH",
+      "path": "/brands/{assetId}/roles",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true,
+      "notes": "Enumerated from Adobe's current API Reference."
+    },
+    {
+      "operation": "Get brand effective permission",
+      "method": "GET",
+      "path": "/brands/{assetId}/effective-permission",
+      "base_url": "https://cloudstorage.adobe.io/v1",
+      "api_family": "Cloud Storage and Collaboration",
+      "protocol": "REST",
+      "source_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "verified_against_official_docs": true,
+      "notes": "Enumerated from Adobe's current API Reference."
     }
   ],
   "endpoint_catalog_status": "OFFICIAL_CLOUD_STORAGE_V1_CATALOG_PARTIAL_PROJECT_FOLDER_FILE_BRAND_OPERATIONS",
@@ -411,13 +499,14 @@
   "api_version_and_deployment": "Cloud Storage and Collaboration API v1 at https://cloudstorage.adobe.io/v1. Creative Cloud Libraries legacy API is separate and is not represented as a current supported integration.",
   "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
   "entitlement_notes": "Cloud Storage API requires an Adobe Developer Console project and organization enterprise shared storage access. Legacy Libraries is not available for new integrations.",
-  "endpoint_catalog_count": 41,
+  "endpoint_catalog_count": 49,
   "catalog_audit": {
     "audit_scope": "official_public_documentation_only",
     "audited_on": "2026-12-19",
-    "endpoint_count": 41,
+    "endpoint_count": 49,
     "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
     "account_entitlement_verified": false,
-    "live_connection_verified": false
+    "live_connection_verified": false,
+    "reference_reconciliation": "DOCUMENTED_REFERENCE_ACTION_TABLE_RECONCILED_FOR_PROJECT_FOLDER_FILE_AND_BRAND_SECTIONS"
   }
 }

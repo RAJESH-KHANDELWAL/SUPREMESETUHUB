@@ -114,16 +114,6 @@
       "verified_against_official_docs": true
     },
     {
-      "method": "GET",
-      "path": "/v4/accounts/{account_id}/folders/{folder_id}/children",
-      "base_url": "https://api.frame.io",
-      "api_family": "Frame.io V4",
-      "operation": "List folder children",
-      "protocol": "REST",
-      "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
-      "verified_against_official_docs": true
-    },
-    {
       "method": "POST",
       "path": "/v4/accounts/{account_id}/folders/{folder_id}/folders",
       "base_url": "https://api.frame.io",
@@ -402,6 +392,17 @@
       "protocol": "REST",
       "source_url": "https://developer.adobe.com/frameio/guides/Migration/",
       "verified_against_official_docs": true
+    },
+    {
+      "method": "PATCH",
+      "path": "/v4/accounts/{account_id}/users/{user_id}",
+      "base_url": "https://api.frame.io",
+      "api_family": "Frame.io V4",
+      "operation": "Update user role for the account",
+      "protocol": "REST",
+      "source_url": "https://developer.frame.io/platform/api-reference/account-permissions/account-user-roles-update",
+      "verified_against_official_docs": true,
+      "notes": "Stable Frame.io Platform V4 endpoint; documented account user-role update operation."
     }
   ],
   "endpoint_catalog_status": "PARTIAL_OFFICIAL_FRAME_IO_V4_ACCOUNTS_WORKSPACES_PROJECTS_FILES_COMMENTS_SHARES_WEBHOOKS_ACTIONS",
@@ -429,6 +430,7 @@
     "endpoint_count": 40,
     "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
     "account_entitlement_verified": false,
-    "live_connection_verified": false
+    "live_connection_verified": false,
+    "reference_reconciliation": "ONE_DUPLICATE_FOLDER_CHILDREN_RECORD_REMOVED; ACCOUNT_USER_ROLE_UPDATE_ADDED_FROM_CURRENT_V4_API_REFERENCE"
   }
 }

@@ -21,7 +21,7 @@ foreach ($catalog as $item) {
 $expectedCounts = [
     'adobe_acrobat_sign_api_ecosystem' => 26,
     'adobe_commerce_api_ecosystem' => 13,
-    'adobe_creative_cloud_assets_api_ecosystem' => 41,
+    'adobe_creative_cloud_assets_api_ecosystem' => 49,
     'adobe_experience_platform_api_ecosystem' => 10,
     'adobe_firefly_services_api_ecosystem' => 7,
     'adobe_oauth_identity_ecosystem' => 1,
@@ -47,7 +47,7 @@ foreach ($expectedCounts as $family => $expectedCount) {
     }
     $total += $actualCount;
 }
-if ($total !== 147) {
+if ($total !== 155) {
     throw new RuntimeException('Adobe API endpoint catalog total mismatch.');
 }
 
@@ -62,4 +62,4 @@ if ($actualDirectories !== $expectedDirectories) {
     throw new RuntimeException('Adobe API canonical family and provider directory mismatch.');
 }
 
-echo "ADOBE API PHP TESTS: PASS (8 families, 147 partial catalog entries)\n";
+echo "ADOBE API PHP TESTS: PASS (8 families, 155 partial catalog entries)\n";
