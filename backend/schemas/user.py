@@ -37,8 +37,6 @@ class UserCreateRequest(BaseModel):
 
 class UserUpdateRequest(BaseModel):
     full_name: str | None = Field(default=None, min_length=1, max_length=120)
-    username: str | None = Field(default=None, min_length=1, max_length=100)
-    email: EmailStr | None = None
     phone: str | None = Field(default=None, max_length=32)
     phone_no: str | None = Field(default=None, max_length=32)
     mobile_no: str | None = Field(default=None, max_length=32)
