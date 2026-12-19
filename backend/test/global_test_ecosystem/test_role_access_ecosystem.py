@@ -38,4 +38,6 @@ def test_role_assignments_do_not_activate_reserved_profiles():
     path = ROOT / "access/global_ecosystem/global_access_ecosystem/role_assignments.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     assert data["assignments"] == []
-    assert all(p["status"] == "PROPOSED_NOT_ASSIGNED" for p in data["reserved_profiles"])
+    assert all(p["status"] == "PENDING_ACCOUNT_VERIFICATION" for p in data["reserved_profiles"])
+    assert all(p["proposed_role"] == "SUPREME_OWNER_ADMIN" for p in data["reserved_profiles"])
+    assert len(data["reserved_profiles"]) == 4
