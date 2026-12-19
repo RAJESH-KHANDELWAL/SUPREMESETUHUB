@@ -98,7 +98,7 @@ if ($oauthProvider->getAccessToken() !== 'offline-test-token-1'
     || $oauthProvider->getAccessToken() !== 'offline-test-token-1'
     || $oauthCalls !== 1
     || !str_contains($oauthPayload, 'grant_type=client_credentials')
-    || !str_contains($oauthPayload, 'scope=openid%2C%20AdobeID')) {
+    || !str_contains($oauthPayload, 'scope=openid%2CAdobeID')) {
     throw new RuntimeException('Adobe OAuth token caching or form payload test failed.');
 }
 $oauthNow += 61;
