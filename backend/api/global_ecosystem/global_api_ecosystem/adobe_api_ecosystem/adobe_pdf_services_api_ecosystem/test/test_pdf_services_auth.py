@@ -14,6 +14,7 @@ from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.adobe
 class _Response:
     def __init__(self, payload):
         self.payload = json.dumps(payload).encode("utf-8")
+        self.headers = {"Content-Type": "application/json"}
 
     def __enter__(self):
         return self
