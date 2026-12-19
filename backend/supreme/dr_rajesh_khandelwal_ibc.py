@@ -5,6 +5,11 @@ from .supreme_ecosystem.brand_identity import DR_RAJESH_KHANDELWAL_IBC_BRAND
 IDENTITY = {
     "slug": "dr_rajesh_khandelwal_ibc",
     "display_name": "👑 DR RAJESH KHANDELWAL IBC 👑",
+    "brand_icons": {"left": "👑", "right": "👑"},
+    "tagline_icons": {
+        "global_business_coach": {"left": "🌍", "right": "🌍"},
+        "independent_business_consultant": {"left": "🧠", "right": "🧠"},
+    },
     "username": "DRRAJESHKHANDELWALIBC",
     "domain_name": "drrajeshkhandelwalibc.com",
     "domain_status": "CONFIGURED_METADATA_UNVERIFIED",
@@ -18,7 +23,7 @@ IDENTITY = {
     "group_id": "supreme-group-dr_rajesh_khandelwal_ibc",
     "scope": "SUPREME",
     "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
-    "tagline": "GLOBAL BUSINESS COACH | INDEPENDENT BUSINESS CONSULTANT",
+    "tagline": "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠",
 }
 
 
