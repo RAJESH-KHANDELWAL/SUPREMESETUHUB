@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "system_roles": [
+    {
+      "role_id": "SUPREME_OWNER_ADMIN",
+      "display_name": "👑 SUPREME OWNER ADMIN 👑",
+      "level": 1000,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": false,
+      "description": "Root owner; sole top-level authority."
+    },
+    {
+      "role_id": "OWNER_ADMIN",
+      "display_name": "👑 OWNER ADMIN 👑",
+      "level": 900,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Owner-level administration, bounded by explicit access policy."
+    },
+    {
+      "role_id": "ADMIN",
+      "display_name": "🛡️ ADMIN 🛡️",
+      "level": 800,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Operational administration, bounded by explicit access policy."
+    },
+    {
+      "role_id": "SUPER_ADMIN",
+      "display_name": "⭐ SUPER ADMIN ⭐",
+      "level": 700,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Delegated high-level administration; never root ownership."
+    },
+    {
+      "role_id": "MANAGER",
+      "display_name": "📊 MANAGER",
+      "level": 600,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Manage assigned teams and workflows."
+    },
+    {
+      "role_id": "MODERATOR",
+      "display_name": "🔰 MODERATOR",
+      "level": 500,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Moderate assigned content and communities."
+    },
+    {
+      "role_id": "EDITOR",
+      "display_name": "✍️ EDITOR",
+      "level": 400,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Edit assigned content."
+    },
+    {
+      "role_id": "CONTRIBUTOR",
+      "display_name": "🧩 CONTRIBUTOR",
+      "level": 300,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Create and submit assigned work."
+    },
+    {
+      "role_id": "SUPPORT",
+      "display_name": "🤝 SUPPORT",
+      "level": 250,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Support workflows with limited access."
+    },
+    {
+      "role_id": "VIEWER",
+      "display_name": "👁️ VIEWER",
+      "level": 100,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Read-only access to explicitly granted resources."
+    },
+    {
+      "role_id": "GUEST",
+      "display_name": "👤 GUEST",
+      "level": 10,
+      "system_role": true,
+      "editable_name": false,
+      "assignable": true,
+      "description": "Minimal temporary access."
+    }
+  ],
+  "custom_roles_policy": {
+    "enabled": true,
+    "display_name_unicode": true,
+    "allow_uppercase": true,
+    "allow_digits": true,
+    "allow_emojis": true,
+    "allow_symbols": true,
+    "allow_spaces": true,
+    "max_length": 100,
+    "custom_role_id_immutable": true,
+    "permission_escalation_prohibited": true,
+    "system_roles_cannot_be_renamed_or_deleted": true,
+    "custom_roles_require_actor_permission": "roles.manage"
+  },
+  "initial_assignments": {
+    "status": "PENDING_PRIMARY_PROFILE_CONFIRMATION",
+    "supreme_owner_admin_user_id": null,
+    "owner_admin_user_id": null,
+    "admin_user_id": null,
+    "note": "Reserved profile IDs are not activated user accounts. Bind role assignments only after the matching registered user account is verified."
+  }
+}
