@@ -1,31 +1,32 @@
 {
   "schema_version": 1,
-  "status": "PENDING_PRIMARY_PROFILE_CONFIRMATION",
+  "status": "PENDING_ACCOUNT_VERIFICATION",
   "assignments": [],
   "reserved_profiles": [
     {
       "user_id": "USR-D8F77F36D3194FA5",
       "username": "RAJESHKHANDELWALOFFICIAL",
       "proposed_role": "SUPREME_OWNER_ADMIN",
-      "status": "PROPOSED_NOT_ASSIGNED"
+      "status": "PENDING_ACCOUNT_VERIFICATION"
     },
     {
       "user_id": "USR-B7E009D3DA7E9D2A",
       "username": "RAJESHKHANDELWAL",
-      "proposed_role": "OWNER_ADMIN",
-      "status": "PROPOSED_NOT_ASSIGNED"
+      "proposed_role": "SUPREME_OWNER_ADMIN",
+      "status": "PENDING_ACCOUNT_VERIFICATION"
     },
     {
       "user_id": "USR-3859A1C466C19F8F",
       "username": "DRRAJESHKHANDELWALIBCOFFICIAL",
-      "proposed_role": "ADMIN",
-      "status": "PROPOSED_NOT_ASSIGNED"
+      "proposed_role": "SUPREME_OWNER_ADMIN",
+      "status": "PENDING_ACCOUNT_VERIFICATION"
     },
     {
       "user_id": "USR-7AD11C3BDCCDB5F9",
       "username": "DRRAJESHKHANDELWALIBC",
-      "proposed_role": "ADMIN",
-      "status": "PROPOSED_NOT_ASSIGNED"
+      "proposed_role": "SUPREME_OWNER_ADMIN",
+      "status": "PENDING_ACCOUNT_VERIFICATION"
     }
-  ]
+  ],
+  "policy_note": "All four profiles are designated SUPREME_OWNER_ADMIN. These are reserved profile identities, not proof of active registered accounts; AccessManager will deny runtime access until verified account bindings are activated."
 }
