@@ -178,7 +178,11 @@ class BackupArtifactService:
             raise FileNotFoundError("Backup artifact or manifest is missing.")
         actual = self._digest(artifact)
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        valid = actual == row["sha256"] == manifest.get("sha256") and artifact.stat().st_size == int(row["size_bytes"])
+        valid = (
+            manifest.get("backup_id") == backup_id
+            and actual == row["sha256"] == manifest.get("sha256")
+            and artifact.stat().st_size == int(row["size_bytes"])
+        )
         if not valid:
             raise RuntimeError("Backup integrity verification failed.")
         return {"backup_id": backup_id, "verified": True, "sha256": actual,
@@ -188,9 +192,15 @@ class BackupArtifactService:
         verified = self.verify_backup(backup_id)
         target_dir = self._storage_directory(target_storage_id)
         source = self.database.fetchone(
-            "SELECT artifact_path, manifest_path FROM backup_artifacts WHERE backup_id = ?",
+            """SELECT a.artifact_path, a.manifest_path, b.storage_id
+               FROM backup_artifacts a JOIN backups b ON b.backup_id = a.backup_id
+               WHERE a.backup_id = ?""",
             (backup_id,),
         )
+        if source is None:
+            raise ValueError("Source backup metadata is missing.")
+        if source["storage_id"] == target_storage_id:
+            raise ValueError("Secondary storage must differ from the source backup storage.")
         destination = target_dir / f"{backup_id}.replica.sqlite3"
         manifest_destination = target_dir / f"{backup_id}.replica.manifest.json"
         if destination.exists() or manifest_destination.exists():
