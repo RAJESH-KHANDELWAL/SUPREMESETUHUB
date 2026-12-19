@@ -1,25 +1,36 @@
 # Adobe API Implementation Status
 
-Review date: 2026-11-16.
+Review date: 2026-12-19.
 
-- API family directories: 8/8.
-- Python family adapter boundaries: 8/8.
-- Machine-readable family contracts: 8/8.
-- Offline contract tests added: 8/8 (not executed in this repository operation).
-- Shared transport primitives: HTTPS JSON client, token-provider protocol, normalized errors, idempotent retry policy, pagination helper.
-- Product-specific endpoint catalogs populated: 0/8.
-- OAuth grant/token refresh implementation verified: 0.
-- Adobe product entitlements verified: 0.
+## Verified repository state
+- Canonical API family declarations: 8.
+- Python adapter boundaries and machine-readable contracts: 8/8.
+- Offline contract tests: 8/8 present; execution must be confirmed from the latest CI run.
+- Shared transport: HTTPS JSON client, token-provider protocol, normalized errors, idempotent retry policy and pagination helper.
+- Product-specific endpoint catalogs populated in the canonical eight-family catalog: 0/8.
+- OAuth grant/token refresh implementation verified end-to-end: 0.
+- Adobe product entitlements and organization product profiles verified: 0.
 - Live authenticated API smoke tests executed: 0.
-- Shared live Adobe provider adapter found at the previously referenced integration path: no.
+- Production API connections verified: 0.
+
+## Official authentication guidance reviewed
+Adobe authentication is product-specific:
+- User-facing integrations may require OAuth Web App, Single Page App or Native App credentials.
+- Server-to-server integrations use Adobe OAuth Server-to-Server credentials, subject to product profiles and scopes.
+- API-key credentials are suitable only for APIs that explicitly document API-key-only access; an API key does not authenticate a user or prove authorization.
+- Adobe Service Account (JWT) credentials reached end of life on 2025-06-30 and must not be used for new server-to-server integrations.
+
+Official references:
+- https://developer.adobe.com/developer-console/docs/guides/authentication/
+- https://developer.adobe.com/developer-console/docs/guides/authentication/APIKeyAuthentication/
+- https://developer.adobe.com/developer-console/docs/guides/services/services-add-api-oauth-s2s/
 
 ## Required before production
-
-1. Confirm the exact Adobe product API and API version enabled for the target organization.
-2. Record official base URL, endpoint paths, request/response schemas, scopes and product profile requirements.
-3. Implement the correct OAuth grant and secure token refresh/revocation lifecycle for that API.
-4. Add tenant authorization, audit logging, secret redaction, quota handling and product-specific webhook verification.
-5. Add mocked unit tests and contract tests, then run sandbox/live integration smoke tests with approved credentials.
+1. Confirm the exact Adobe API, version, product entitlement and organization product profile for each integration.
+2. Record official base URL, endpoint paths, request/response schemas, OAuth scopes and quota requirements.
+3. Implement the correct product-specific OAuth/API-key flow and secure token lifecycle.
+4. Add tenant authorization, audit logging, secret redaction, quota handling and webhook signature verification where documented.
+5. Run mocked contract tests, then sandbox/live integration smoke tests with approved credentials.
 6. Update status only from observed test evidence.
 
-No production readiness or live connectivity is claimed by the presence of adapter scaffolds.
+Adapter scaffolds do not prove production readiness or live connectivity.
