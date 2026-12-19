@@ -12,7 +12,7 @@
       "path": "/batches",
       "base_url": "https://platform.adobe.io/data/foundation/catalog",
       "api_family": "Catalog Service",
-      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/tutorials/dataset-data",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/list-objects",
       "verified_against_official_docs": true
     },
     {
@@ -20,7 +20,7 @@
       "path": "/dataSetFiles",
       "base_url": "https://platform.adobe.io/data/foundation/catalog",
       "api_family": "Catalog Service",
-      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/tutorials/dataset-data",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/list-objects",
       "verified_against_official_docs": true
     },
     {
@@ -28,15 +28,23 @@
       "path": "/dataSets",
       "base_url": "https://platform.adobe.io/data/foundation/catalog",
       "api_family": "Catalog Service",
-      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/filter-data",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/list-objects",
       "verified_against_official_docs": true
     },
     {
       "method": "GET",
-      "path": "/dataSets/{DATASET_ID}",
+      "path": "/{OBJECT_TYPE}/{OBJECT_ID}",
       "base_url": "https://platform.adobe.io/data/foundation/catalog",
       "api_family": "Catalog Service",
-      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/enable-for-profile",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/look-up-object",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/dataSets",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/create-dataset",
       "verified_against_official_docs": true
     },
     {
@@ -44,27 +52,19 @@
       "path": "/batches",
       "base_url": "https://platform.adobe.io/data/foundation/import",
       "api_family": "Batch Ingestion",
-      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/create",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/create-batch",
       "verified_against_official_docs": true
     },
     {
-      "method": "POST",
-      "path": "/batches/{BATCH_ID}?action=COMPLETE",
+      "method": "PUT",
+      "path": "/batches/{BATCH_ID}/datasets/{DATASET_ID}/files/{FILE_NAME}",
       "base_url": "https://platform.adobe.io/data/foundation/import",
       "api_family": "Batch Ingestion",
-      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/create",
-      "verified_against_official_docs": true
-    },
-    {
-      "method": "GET",
-      "path": "/batches/{BATCH_ID}/files",
-      "base_url": "https://platform.adobe.io/data/foundation/export",
-      "api_family": "Data Access",
-      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/api",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/ingestion/batch/api-overview",
       "verified_against_official_docs": true
     }
   ],
-  "endpoint_catalog_status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_3_OF_27_API_SUBFAMILIES",
+  "endpoint_catalog_status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ENUMERATED_CATALOG_SERVICE_AND_BATCH_INGESTION",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
@@ -75,7 +75,7 @@
     "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
     "Adobe's official Experience Platform API reference is a collection of distinct API specifications. Select target API subfamilies before cataloging routes; no universal endpoint list is inferred.",
     "Scope expanded to the full official Adobe Experience Platform API reference index; each subfamily must be enumerated from its own current Adobe API reference, including its own base path, version, methods, schemas and permissions. Do not collapse them into one guessed base URL.",
-    "Initial route catalog covers Catalog Service, Batch Ingestion and Data Access only. Other indexed subfamilies remain to be enumerated; this is not a complete Experience Platform catalog."
+    "Verified routes currently cover Catalog Service and Batch Ingestion. The generic Catalog lookup route uses {OBJECT_TYPE} values batches, dataSets, or dataSetFiles; it is not a dataset-only route. Data Access and all other indexed API subfamilies remain to be enumerated."
   ],
   "official_documentation_url": "https://developer.adobe.com/experience-platform-apis/",
   "official_authentication_or_setup_url": "https://developer.adobe.com/experience-platform-apis/",
