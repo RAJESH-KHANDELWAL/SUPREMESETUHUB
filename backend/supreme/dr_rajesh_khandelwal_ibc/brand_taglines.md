@@ -1,16 +1,15 @@
 # 👑 BRAND TAGLINES 👑
 
-## PRIMARY BRAND LINE
-🌍 **GLOBAL BUSINESS COACH & CONSULTANT** 🌍
+## 🌍 PRIMARY PROFILE TITLE
+**🌍 GLOBAL BUSINESS COACH 🌍**
 
-## PROFESSIONAL IDENTITY LINE
-🧠 **INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR** 🧠
+## 🧠 SECOND PROFILE TITLE
+**🧠 INDEPENDENT BUSINESS CONSULTANT 🧠**
 
-## BRAND OUTLOOK
-🇮🇳 **BHARAT KE LIYE APNA AI, APNA SYSTEM, APNA FUTURE** 🌍
+## 🇮🇳 BHARAT BRAND OUTLOOK
+**🇮🇳 BHARAT KE LIYE APNA AI, APNA SYSTEM, APNA FUTURE 🌍**
 
-## GLOBAL POSITIONING
-**EMPOWERING YOUR GLOBAL VISION 2026**
+## 🌐 GLOBAL POSITIONING
+**🌍 EMPOWERING YOUR GLOBAL VISION 2026 🌍**
 
-## SOURCE OF TRUTH
-The canonical tagline registry is maintained in `dr_rajesh_khandelwal_ibc.py` and `dr_rajesh_khandelwal_ibc.php`.
+**Display rule:** The primary profile headline contains only the two titles above, each with matching icons/emojis on both sides. Detailed professional roles may remain in the About section.
