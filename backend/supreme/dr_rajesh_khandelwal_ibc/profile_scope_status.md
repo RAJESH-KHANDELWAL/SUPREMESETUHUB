@@ -1,29 +1,48 @@
 # ⚙️ PROFILE SCOPE & STATUS
 
-## PROFILE PURPOSE
-Maintain the canonical professional identity and public-facing profile content for DR RAJESH KHANDELWAL IBC within SUPREMESETUHUB.
+## PROFILE IDENTITY
+- **DISPLAY NAME:** 👑 DR RAJESH KHANDELWAL IBC 👑
+- **DISPLAY NAME LIMIT:** 280 CHARACTERS
+- **USERNAME:** `drrajeshkhandelwalibc`
+- **USERNAME LIMIT:** 280 CHARACTERS
+- **PROFILE URL:** https://drrajeshkhandelwalibc.com
+- **PROFILE ID:** `PRF-95004815D18BD372`
+- **PROFILE ID PREFIX:** `PRF` = PROFILE
+- **USER ID:** Existing canonical User ID is preserved; do not regenerate or overwrite it.
 
-## PROFILE CONTENT
-1. `bio.md` — concise professional introduction.
-2. `description.md` — detailed professional description.
-3. `about.md` — identity, vision, mission, roles and principles.
-4. `brand_taglines.md` — brand statements and positioning.
-5. `brand_identity.md` — display name, username and brand roles.
-6. `keywords.md` — search and topic coverage.
-7. `geographic_scope.md` — Bharat and global scope.
-8. `official_links.md` — profile and resource links.
+## PROFESSIONAL TITLES
+- **🌍 GLOBAL BUSINESS COACH 🌍**
+- **🧠 INDEPENDENT BUSINESS CONSULTANT 🧠**
 
-## INTERNAL ID REGISTRY
-- **USER ID:** `supreme-user-dr_rajesh_khandelwal_ibc`
-- **PROFILE ID:** `supreme-profile-dr_rajesh_khandelwal_ibc`
-- **SCOPE:** `SUPREME`
-- **REGISTRY STATUS:** `INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED`
+## PROFILE ORDER
+1. Display Name
+2. Username
+3. User ID
+4. Profile ID
+5. Professional Titles
+6. Profile Links (CAPITAL BOLD URL titles with icons/emojis)
+7. Education
+8. Career
+9. Work
+10. Business
+11. Bio
+12. Description
+13. About
 
-The existing User ID is retained; it is not regenerated. Internal IDs are distinct from third-party platform account IDs.
+## PROFILE CONTENT FILES
+- `bio.md` — concise introduction and identity.
+- `description.md` — detailed professional description.
+- `about.md` — identity, vision, mission, roles and principles.
+- `brand_taglines.md` — brand statements and positioning.
+- `brand_identity.md` — identity fields and profile presentation.
+- `keywords.md` — search and topic coverage.
+- `geographic_scope.md` — Bharat and global scope.
+- `official_links.md` — titled links and profile sections.
+- `profile_scope_status.md` — canonical profile specification.
 
 ## CANONICAL IMPLEMENTATION
 - `dr_rajesh_khandelwal_ibc.py`
 - `dr_rajesh_khandelwal_ibc.php`
 - `identity.py` and `identity.php` remain compatibility loaders.
 
-External domain, social handles and links require independent live verification before being treated as verified.
+**Note:** The previously stored User ID in the codebase is still the legacy slug-form value. The exact final `USR-` value was not confirmed in the current repository, so this update deliberately does not replace it with an invented ID. The new Profile ID is separate and permanent.
