@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-oss-licenses:17.5.3",
+  "artifact_id": "play-services-oss-licenses",
+  "listed_version": "17.5.3",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}

@@ -1,0 +1,21 @@
+{
+  "source_id": "google_play_services_android_dependencies",
+  "source_url": "https://developers.google.com/android/guides/setup",
+  "source_category": "Google Play services SDK dependencies",
+  "extraction_record": {
+    "canonical_candidate_id": "google-play-services:play-services-nearby",
+    "official_name": "Nearby device discovery and connection",
+    "entity_type": "android_sdk",
+    "source_category": "Google Play services SDK dependencies",
+    "maven_coordinate": "com.google.android.gms:play-services-nearby:19.5.1",
+    "artifact_id": "play-services-nearby",
+    "listed_version": "19.5.1",
+    "official_detail_url": "https://developers.google.com/android/guides/setup",
+    "source_id": "google_play_services_android_dependencies",
+    "ownership_attribution": "Google Play services Android dependency listed in official Google for Developers documentation; individual SDK purpose and lifecycle require verification.",
+    "verification_status": "OFFICIAL_DOCUMENTATION_DEPENDENCY_ENTRY",
+    "lifecycle_status": "NOT_INFERRED",
+    "layer_mapping_status": "NOT_INFERRED"
+  },
+  "evidence_note": "This package is listed in Google's official Android setup dependency table. Listing proves directory presence, not that every API contract, runtime capability, entitlement, or current lifecycle is verified."
+}
