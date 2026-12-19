@@ -26,7 +26,7 @@ GMAIL_ID_NAME = "DRRAJESHKHANDELWALIBC@GMAIL.COM"
 CONTACT_VERIFICATION = {
     "mobile": {"value": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["SMS_OTP"]},
     "whatsapp": {"value": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["WHATSAPP_OTP_VIA_APPROVED_BUSINESS_API"]},
-    "telegram": {"username": None, "status": "NOT_CONFIGURED", "methods": ["TELEGRAM_BOT_DEEP_LINK_HANDSHAKE"]},
+    "telegram": {"phone_number": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["TELEGRAM_BOT_CONTACT_SHARING_WITH_USER_CONSENT", "ONE_TIME_ACCOUNT_LINK_TOKEN"]},
     "email": {"value": "DRRAJESHKHANDELWALIBC@GMAIL.COM", "status": "PENDING_VERIFICATION", "methods": ["EMAIL_OTP", "EMAIL_MAGIC_LINK"]},
     "security": {
         "otp_expiry_seconds": 300,
