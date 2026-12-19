@@ -71,6 +71,20 @@ class IdentityService:
         self._migrate_columns()
         self._migrate_username_constraint()
 
+        duplicate_email = self.database.fetchone(
+            """SELECT LOWER(email) AS normalized_email
+               FROM master_identity GROUP BY LOWER(email)
+               HAVING COUNT(*) > 1 LIMIT 1"""
+        )
+        if duplicate_email:
+            raise RuntimeError(
+                "Duplicate identity email addresses exist; resolve them before enabling the unique email constraint."
+            )
+        self.database.execute(
+            "CREATE UNIQUE INDEX IF NOT EXISTS ux_master_identity_email_lower "
+            "ON master_identity(LOWER(email))"
+        )
+
     def _migrate_columns(self):
         """Add missing columns to an existing database."""
 
