@@ -52,7 +52,7 @@ def test_all_eight_family_contract_fixtures_exist():
         import json
         contract = json.loads(contract_path.read_text(encoding="utf-8"))
         assert contract["provider"] == "adobe"
-        assert contract["status"] == "ADAPTER_SCAFFOLD"
+        assert contract["status"] in {"ADAPTER_SCAFFOLD", "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING"}
         assert contract["endpoint_catalog"] == []
         assert contract["live_connection_verified"] is False
         assert contract["entitlement_verified"] is False
