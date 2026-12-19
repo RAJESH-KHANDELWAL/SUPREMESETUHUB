@@ -22,8 +22,8 @@ return [
     'gmail_id_name' => 'DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM',
     'tagline' => '🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢',
     'tagline_icons' => [
-        'global_business_coach' => ['left' => '🌍', 'right' => '🌍'],
-        'independent_business_consultant' => ['left' => '🧠', 'right' => '🧠'],
+        'global_business_advisor' => ['left' => '🌍', 'right' => '🌍'],
+        'founder_and_ceo' => ['left' => '🏢', 'right' => '🏢'],
     ],
     'geographic_scope' => ['BHARAT', 'GLOBAL WORLD'],
     'connected_keywords' => [
