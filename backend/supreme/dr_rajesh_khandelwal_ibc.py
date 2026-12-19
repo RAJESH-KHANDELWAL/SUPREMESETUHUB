@@ -23,6 +23,7 @@ IDENTITY = {
 
 
 IDENTITY.update(DR_RAJESH_KHANDELWAL_IBC_BRAND)
+IDENTITY["domain_name"] = "drrajeshkhandelwalibc.com"
 
 
 def get_identity() -> dict:
