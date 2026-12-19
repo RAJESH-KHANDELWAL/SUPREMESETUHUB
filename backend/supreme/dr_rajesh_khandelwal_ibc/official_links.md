@@ -3,7 +3,7 @@
 - **🌐 OFFICIAL WEBSITE:** https://drrajeshkhandelwalibc.com
 - **💼 GLOBAL BUSINESS ECOSYSTEM:** https://rajeshkhandelwalofficial.com/global-business-ecosystem/
 - **🌿 YOUTAG WELLNESS:** https://www.youtagwellness.com
-- **📚 BADA BUSINESS PROFILE / REFERRAL:** https://www.badabusiness.com/dd/BIRK076336/
+- **📚 BADA BUSINESS PROFILE / REFERRAL:** https://www.badabusiness.com/digitaldukan/BIRK076336
 - **🏢 BADA BUSINESS OFFICIAL:** https://www.badabusiness.com/
 - **💻 I DIGITAL PRENEUR:** https://idigitalpreneur.com/
 - **🎓 I DIGITAL PRENEUR PREMIUM PLUS:** https://idigitalpreneur.com/package-details/premium-plus
