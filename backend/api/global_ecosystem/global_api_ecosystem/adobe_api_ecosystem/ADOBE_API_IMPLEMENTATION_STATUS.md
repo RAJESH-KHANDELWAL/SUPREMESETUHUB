@@ -5,14 +5,15 @@ Repository ref: `main`
 
 ## Verified public-documentation and repository baseline
 
-- Canonical Adobe API families: **8/8**.
+- Selected API families represented in this repository: **8/8**; this is a repository scope count, **not** an exhaustive inventory of all Adobe APIs.
 - Machine-readable family contracts: **8/8**.
 - Family Python adapters and managers: **8/8**.
 - Family PHP managers: **8/8**.
 - Family offline contract tests: **8/8**.
 - Endpoint catalog entries currently recorded: **155 total** across the eight contracts.
 - Endpoint catalog audit classification: **PARTIAL_NOT_FULL_REFERENCE_ENUMERATION** for every family.
-- Public Adobe documentation references: **8/8**.
+- Public Adobe documentation references for the selected families: **8/8**.
+- Exhaustive inventory of all Adobe Developer Console APIs, Events, SDKs and services: **NOT VERIFIED**; Adobe's catalogue is dynamic and license/permission-gated (https://developer.adobe.com/developer-console/docs/guides/apis-and-services).
 - Adobe account entitlements and product profiles verified: **0/8**.
 - Authenticated live API smoke tests: **0/8**.
 - Production API connections verified: **0/8**.
@@ -31,7 +32,7 @@ Repository ref: `main`
 | Frame.io V4 API | 40 |
 | **Total** | **155** |
 
-The Cloud Storage and Collaboration API project/folder/file/brand action table has been reconciled against Adobe's current reference. One duplicate Frame.io folder-children record was removed and a documented account-user-role endpoint was added. The overall catalogs remain partial: the Adobe API family references contain substantially more operations and service-specific sub-APIs than the currently enumerated records. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
+The Cloud Storage and Collaboration API project/folder/file/brand action table has been reconciled against Adobe's current reference. One duplicate Frame.io folder-children record was removed and a documented account-user-role endpoint was added. The overall catalogs remain partial: the Adobe API family references contain substantially more operations and service-specific sub-APIs than the currently enumerated records. In addition, the eight families listed here are the repository's selected scope only; they must not be represented as the complete Adobe API inventory. Adobe's Developer Console catalogue also lists APIs, Events, Plugins and SDKs, is updated regularly, and may restrict access based on license or permissions. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
 
 ## Layer implementation status
 
