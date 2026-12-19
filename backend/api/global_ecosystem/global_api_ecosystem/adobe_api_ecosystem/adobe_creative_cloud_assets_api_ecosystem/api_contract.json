@@ -1,18 +1,25 @@
 {
   "provider": "adobe",
   "family_id": "creative_cloud_assets",
-  "display_name": "Creative Cloud and Assets APIs",
-  "status": "ADAPTER_SCAFFOLD",
+  "display_name": "Adobe Cloud Storage and Collaboration API; Creative Cloud Libraries legacy",
+  "status": "OFFICIAL_REFERENCE_IDENTIFIED_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": "ADOBE_ASSETS_BASE_URL",
   "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
   "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
   "endpoint_catalog": [],
-  "endpoint_catalog_status": "NOT_POPULATED",
+  "endpoint_catalog_status": "REFERENCE_DISCOVERY_ONLY_ENDPOINT_CATALOG_NOT_YET_POPULATED",
   "live_connection_verified": false,
   "entitlement_verified": false,
   "notes": [
     "Do not infer endpoint availability from the product name.",
     "Use only documented endpoints enabled for the Adobe organization.",
-    "No credentials, tokens, or customer data belong in this file."
-  ]
+    "No credentials, tokens, or customer data belong in this file.",
+    "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
+    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project."
+  ],
+  "official_documentation_url": "https://developer.adobe.com/cloud-storage/guides/api/",
+  "official_authentication_or_setup_url": "https://developer.adobe.com/creative-cloud-libraries/",
+  "api_version_and_deployment": "Cloud Storage and Collaboration API v1 documented at https://cloudstorage.adobe.io/v1; Creative Cloud Libraries API is a legacy integration path and Adobe is not accepting new integrations.",
+  "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
+  "entitlement_notes": "Cloud Storage API requires an Adobe Developer Console project and organization enterprise shared storage access. Legacy Libraries is not available for new integrations."
 }
