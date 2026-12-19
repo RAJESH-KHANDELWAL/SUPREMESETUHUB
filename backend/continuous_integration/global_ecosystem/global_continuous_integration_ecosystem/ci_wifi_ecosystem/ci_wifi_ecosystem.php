@@ -3,11 +3,11 @@ declare(strict_types=1);
 /** Canonical WiFi ecosystem PHP contract-test runner. */
 $root = dirname(__DIR__, 5);
 $tests = [
-    'wifi' => 'backend/wifi/global_ecosystem/global_wifi_ecosystem/test/php/test_manager.php',
-    'core' => 'backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/test/php/test_manager.php',
-    'engine' => 'backend/engine/global_ecosystem/global_engine_ecosystem/global_wifi_engine_ecosystem/test/php/test_manager.php',
-    'config' => 'backend/config/global_ecosystem/global_config_ecosystem/global_wifi_config_ecosystem/test/php/test_manager.php',
-    'provider' => 'backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/test/php/test_manager.php',
+    'wifi' => 'backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_wifi_ecosystem/test_wifi_wifi_ecosystem.php',
+    'core' => 'backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_core_ecosystem/test_wifi_core_ecosystem.php',
+    'engine' => 'backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_engine_ecosystem/test_wifi_engine_ecosystem.php',
+    'config' => 'backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_config_ecosystem/test_wifi_config_ecosystem.php',
+    'provider' => 'backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/php/php_wifi_provider_ecosystem/test_wifi_provider_ecosystem.php',
 ];
 $selected = $argv[1] ?? 'all';
 if ($selected !== 'all' && !array_key_exists($selected, $tests)) {
