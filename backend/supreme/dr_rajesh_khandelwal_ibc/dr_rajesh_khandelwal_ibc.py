@@ -39,9 +39,13 @@ EDUCATION = {
             "Cash, Growth and Profit", "Mergers and Acquisitions",
             "Distribution and Expansion", "Franchising and Alliances",
             "ERP and SOPs", "Leadership and Team Management",
-            "Sales, Marketing and Finance", "Business Operations",
+            "Sales, Marketing and Finance", "Business Operations", "Human Resources", "Customer Relationship Management (CRM)",
+            "Cyber Security", "Digital Marketing", "Email Marketing", "Lead Generation",
+            "Instagram and WhatsApp Marketing", "Startup Scaling", "Investor Pitch Decks",
+            "Business Models", "International Business", "Supply Chain Management",
+            "Advanced Excel and Business Data Analysis", "Stock Market and Financial Planning",
         ],
-        "url": "https://www.badabusiness.com/dd/BIRK076336/",
+        "url": "https://www.badabusiness.com/digitaldukan/BIRK076336",
         "official_learning_url": "https://www.badabusiness.com/",
         "completion_status": "Participation and learning areas recorded; individual course completion/certification not asserted",
     },
@@ -68,7 +72,7 @@ CAREER = {
         "RELATIONSHIP & INTIMACY COACH",
     ],
     "professional_associations": [
-        {"name": "Bada Business", "roles": ["IBC", "BA"], "start_date": "2024-04-04", "url": "https://www.badabusiness.com/dd/BIRK076336/"},
+        {"name": "Bada Business", "roles": ["IBC", "BA"], "start_date": "2024-04-04", "url": "https://www.badabusiness.com/digitaldukan/BIRK076336"},
     ],
     "learning_and_development": [
         "Business Strategy", "Entrepreneurship", "Leadership",
@@ -108,7 +112,7 @@ BUSINESS = {
         "association_start_date": "2024-04-04",
         "roles": ["IBC - Independent Business Consultant", "BA - Business Advisor"],
         "referral_code": "BIRK076336",
-        "url": "https://www.badabusiness.com/dd/BIRK076336/",
+        "url": "https://www.badabusiness.com/digitaldukan/BIRK076336",
     },
     "i_digital_preneur": {
         "name": "I DIGITAL PRENEUR",
