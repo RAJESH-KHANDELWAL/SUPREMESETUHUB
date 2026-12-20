@@ -56,7 +56,7 @@ jobs:
       - name: Run User Identification Python CI
         env:
           PYTHONPATH: .
-        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.py
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.py
 
   php:
     name: PHP User Identification checks and launcher
@@ -82,4 +82,4 @@ jobs:
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.php
