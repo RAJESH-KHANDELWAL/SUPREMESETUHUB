@@ -7,6 +7,9 @@ USERNAME = "DRRAJESHKHANDELWALIBCOFFICIAL"
 DOMAIN_NAME = "drrajeshkhandelwalibcofficial.com"
 GMAIL_ID_NAME = "DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM"
 TAGLINE = "🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢"
+BIO = "🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢 | 📈 BUSINESS 📈 | ♟️ STRATEGY ♟️ | 💹 INVESTMENT 💹 | 🤝 COLLABORATION 🤝 | 🔗 PARTNERSHIP 🔗 | 🇮🇳 BHARAT 🌏 GLOBAL WORLD | 📩 OPEN FOR DMs 📩"
+PROFILE_PHOTO_URL = ""  # Add the hosted official profile image URL when available.
+COVER_PHOTO_URL = ""  # Add the hosted full-width cover image URL when available.
 TAGLINE_ICONS = {
     "global_business_advisor": {"left": "🌍", "right": "🌍"},
     "founder_and_ceo": {"left": "🏢", "right": "🏢"},
@@ -799,6 +802,9 @@ IDENTITY = {
     "scope": "SUPREME",
     "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
     "display_name": DISPLAY_NAME,
+    "bio": BIO,
+    "profile_photo_url": PROFILE_PHOTO_URL,
+    "cover_photo_url": COVER_PHOTO_URL,
     "brand_icons": BRAND_ICONS,
     "username": USERNAME,
     "domain_name": DOMAIN_NAME,
