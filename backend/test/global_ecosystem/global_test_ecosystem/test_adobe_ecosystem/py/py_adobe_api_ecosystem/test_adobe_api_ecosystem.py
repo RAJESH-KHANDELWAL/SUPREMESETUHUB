@@ -16,6 +16,7 @@ from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.share
 
 API_ROOT = Path(__file__).resolve().parents[7] / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
 EXPECTED_COUNTS = {
+    "adobe_analytics_api_ecosystem": 7,
     "adobe_acrobat_sign_api_ecosystem": 26,
     "adobe_commerce_api_ecosystem": 13,
     "adobe_creative_cloud_assets_api_ecosystem": 49,
@@ -46,9 +47,9 @@ def test_only_canonical_api_families_provider_registry_and_shared_package_are_di
     assert actual == EXPECTED_FAMILIES | {"adobe_provider_api_ecosystem", "shared"}
 
 
-def test_all_eight_family_contracts_have_audited_partial_catalogs():
+def test_all_nine_family_contracts_have_audited_partial_catalogs():
     contracts = list(API_ROOT.glob("*/api_contract.json"))
-    assert len(contracts) == 8
+    assert len(contracts) == 9
     observed = {}
     for contract_path in contracts:
         contract = json.loads(contract_path.read_text(encoding="utf-8"))
@@ -73,7 +74,7 @@ def test_all_eight_family_contracts_have_audited_partial_catalogs():
             key = (endpoint["method"], endpoint["path"], endpoint.get("api_family"), endpoint.get("deployment_variant"), endpoint.get("base_url"), endpoint.get("base_url_pattern"))
             assert key not in seen, f"duplicate endpoint {family}: {key}"
             seen.add(key)
-    assert sum(observed.values()) == 155
+    assert sum(observed.values()) == 162
 
 
 def test_shared_client_requires_https_base_url():
@@ -118,15 +119,15 @@ def test_adobe_family_managers_read_their_official_contracts():
         assert manager.is_implementable() is False
 
 
-def test_adobe_provider_manager_reconciles_eight_contracts_and_155_entries():
+def test_adobe_provider_manager_reconciles_nine_contracts_and_162_entries():
     from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.manager import get_manager
     status = get_manager().status()
-    assert status["family_count"] == 8
-    assert status["official_references_recorded"] == 8
+    assert status["family_count"] == 9
+    assert status["official_references_recorded"] == 9
     assert status["account_entitlements_verified"] == 0
-    assert status["endpoint_catalogs_populated"] == 8
-    assert status["endpoint_catalog_entries_total"] == 155
-    assert status["endpoint_catalogs_partial"] == 8
+    assert status["endpoint_catalogs_populated"] == 9
+    assert status["endpoint_catalog_entries_total"] == 162
+    assert status["endpoint_catalogs_partial"] == 9
     assert status["live_api_connections_verified"] == 0
 
 
