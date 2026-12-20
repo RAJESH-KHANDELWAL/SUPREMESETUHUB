@@ -11,9 +11,9 @@
   - ⚠️ **ATTRIBUTION NOTE:** Owner-provided link recorded in the canonical YOUTAG referral profile. The URL identifies the YOUTAG Business app package; separate attribution for Wellness and Recharges registrations is not independently verified.
 - 📚 **BADA BUSINESS — PERSONAL PROFILE / REFERRAL:** https://www.badabusiness.com/digitaldukan/BIRK076336
   - 🆔 **REFERRAL CODE:** BIRK076336
-- 💻 **I DIGITAL PRENEUR — PERSONAL REFERRAL / REGISTRATION:** NOT YET LOCATED IN THE CURRENT CANONICAL REPOSITORY RECORDS.
-  - 🎓 **PREMIUM PLUS COURSE INFORMATION:** https://idigitalpreneur.com/package-details/premium-plus
-  - ⚠️ The course-information URL is not confirmed as a personal referral link. Do not substitute the generic company homepage.
+- 💻 **I DIGITAL PRENEUR — PERSONAL PREMIUM PLUS REFERRAL / REGISTRATION (BHARAT / INDIA — COUNTRY ID 101):** https://idigitalpreneur.com/buy-package/premium-plus?promocode=6251561325&countryId=101&expires=_XW2Ie_bBaa9VuPrQeFgB7W3d8d8JGGma0Kfq8smyzgB
+  - 🏷️ **PROMOCODE:** 6251561325
+  - ⚠️ **LINK NOTE:** This is the single India-specific personal referral link retained in the profile. It is not confirmed as a universal international link; its expiry token may expire.
 
 ## 🌐 SOCIAL & COMMUNICATION LINKS
 - 🔗 **LINKEDIN:** https://www.linkedin.com/in/rajeshkhandelwalofficial
