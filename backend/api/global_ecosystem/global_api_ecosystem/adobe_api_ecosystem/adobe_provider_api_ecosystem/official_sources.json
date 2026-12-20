@@ -66,6 +66,14 @@
       "url": "https://developer.adobe.com/developer-console/docs/guides/services/",
       "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/services/",
       "scope": "Official overview of Adobe developer services and related capabilities. Include only API-relevant services in API-family inventories."
+    },
+    {
+      "source_id": "adobe_analytics_api_2_0",
+      "name": "Adobe Analytics API 2.0",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/analytics-apis/docs/2.0/",
+      "documentation_url": "https://developer.adobe.com/analytics-apis/docs/2.0/guides/endpoints/",
+      "scope": "Official Analytics 2.0 REST API overview and endpoint guides. API groups include Discovery, Dimensions, Metrics, Reporting, Projects and additional component APIs; account access depends on Developer Console configuration and product-profile permissions."
     }
   ],
   "evidence_rules": [
