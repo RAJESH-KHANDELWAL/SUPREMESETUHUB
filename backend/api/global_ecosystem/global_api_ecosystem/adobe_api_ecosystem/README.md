@@ -2,23 +2,24 @@
 
 Canonical Adobe API provider integration layer for SUPREMESETUHUB.
 
-## Current selected API-family scope (8; not exhaustive)
+## Current selected API-family scope (9; not exhaustive)
 
 | Family | Responsibility | Current catalog |
 |---|---|---:|
 | PDF Services | Document conversion and PDF operations | 9 |
 | Acrobat Sign | Agreements, participants and signing workflows | 26 |
+| Adobe Analytics API 2.0 | Analytics reporting, dimensions, metrics and Workspace projects | 7 |
 | Firefly Services | Supported generative services | 7 |
 | Creative Cloud Assets | Cloud Storage and Collaboration API | 49 |
 | Experience Platform | Product- and organization-scoped platform APIs | 10 |
 | Commerce | Deployment-specific Adobe Commerce APIs | 13 |
 | Video and Frame.io | Frame.io V4 media collaboration APIs | 40 |
 | OAuth and Identity | Adobe IMS/OAuth identity boundary | 1 |
-| **Total** | **Eight canonical API families** | **155** |
+| **Total** | **Nine canonical API families** | **162** |
 
-> **Coverage boundary:** These are the eight API families currently selected and represented in this repository. They are **not** a complete inventory of every Adobe API, product API, event, SDK, or service. Adobe's Developer Console API catalogue is dynamic and license/permission-gated; its current catalogue must be re-discovered and reconciled before claiming full Adobe API coverage. See https://developer.adobe.com/developer-console/docs/guides/apis-and-services.
+> **Coverage boundary:** These are the nine API families currently selected and represented in this repository. They are **not** a complete inventory of every Adobe API, product API, event, SDK, or service. Adobe's Developer Console API catalogue is dynamic and license/permission-gated; its current catalogue must be re-discovered and reconciled before claiming full Adobe API coverage. See https://developer.adobe.com/developer-console/docs/guides/apis-and-services.
 
-Only these eight documented API-family boundaries belong directly under this API ecosystem. Adobe applications and products are not automatically APIs. Product-only placeholder directories with generic, identical managers are intentionally not treated as supported API integrations.
+Only these nine documented API-family boundaries belong directly under this API ecosystem. Adobe applications and products are not automatically APIs. Product-only placeholder directories with generic, identical managers are intentionally not treated as supported API integrations.
 
 ## Implementation boundary
 
@@ -60,3 +61,8 @@ See `ADOBE_API_IMPLEMENTATION_STATUS.md` for the current evidence matrix, endpoi
 ## Official API catalog expansion
 
 The auditable discovery ledger is `official_api_catalog_inventory.json`. It tracks Adobe-owned catalog surfaces, candidate API families, classification rules, current coverage boundaries, and the next reconciliation steps. Candidate APIs are not counted as verified families until an Adobe-owned API reference is confirmed. Events, Plugins, SDKs, App Builder and Runtime are tracked separately from APIs.
+
+
+## Adobe Analytics API 2.0
+
+The Analytics API 2.0 family is now represented at `adobe_analytics_api_ecosystem/` with a seven-route partial official contract, Python/PHP metadata managers, transport adapter, and offline contract test. It is included in the nine-family/162-record repository totals. The contract is not a complete Analytics API enumeration and is not live-connected.
