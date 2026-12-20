@@ -5,7 +5,9 @@ on:
   push:
     branches: [main]
     paths:
-      - "backend/continuous_integration/global_ecosystem/ci_wifi_ecosystem/**"
+      - "continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
 
 permissions:
@@ -16,28 +18,46 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  backend-wifi-python:
+  repo-python:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run canonical Backend WiFi CI suites
-        run: python backend/continuous_integration/global_ecosystem/ci_wifi_ecosystem/ci_wifi_ecosystem.py all
-      - name: Run Backend WiFi Python contract test
-        run: python backend/continuous_integration/global_ecosystem/ci_wifi_ecosystem/test/py/test_wifi_ecosystem.py
+      - run: python continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.py all
+      - run: python continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/test/py/test_backend_wifi_ecosystem.py
 
-  backend-wifi-php:
+  backend-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python backend/continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.py all
+      - run: python backend/continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/test/py/test_backend_wifi_ecosystem.py
+
+  repo-php:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
-      - name: Run canonical Backend WiFi PHP CI suites
-        run: php backend/continuous_integration/global_ecosystem/ci_wifi_ecosystem/ci_wifi_ecosystem.php all
-      - name: Lint and run Backend WiFi PHP contract test
-        run: |
-          php -l backend/continuous_integration/global_ecosystem/ci_wifi_ecosystem/test/php/test_wifi_ecosystem.php
-          php backend/continuous_integration/global_ecosystem/ci_wifi_ecosystem/test/php/test_wifi_ecosystem.php
+      - run: php continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.php all
+      - run: |
+          php -l continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/test/php/test_backend_wifi_ecosystem.php
+          php continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/test/php/test_backend_wifi_ecosystem.php
+
+  backend-php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - run: php backend/continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.php all
+      - run: |
+          php -l backend/continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/test/php/test_backend_wifi_ecosystem.php
+          php backend/continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem/test/php/test_backend_wifi_ecosystem.php
