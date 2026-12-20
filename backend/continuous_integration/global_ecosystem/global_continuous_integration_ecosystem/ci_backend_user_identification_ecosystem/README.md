@@ -1,7 +1,12 @@
 # Backend User Identification CI Ecosystem
 
-Validates the canonical user-identification implementation in `backend/users` and its global compatibility exports in `backend/user/global_ecosystem/global_user_ecosystem`.
+The CI layout follows the nested entry-point pattern used by the Google CI ecosystem. The canonical Python/PHP entry points are under `ci_backend_user_identification_ecosystem/`; the original top-level Python/PHP files remain compatibility launchers.
 
-The permanent User ID is generated centrally as `USR-` plus 16 uppercase hexadecimal characters. Profile, page, company, team, project, role, and session identifiers remain separate entity identifiers linked to the User ID; they must not replace or multiply a person's permanent User ID.
+## Canonical entry points
 
-Python CI runs the focused pytest suite. PHP provides syntax/structural checks and launches the same canonical Python suite so both entry points validate the same implementation.
+```bash
+python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.py
+php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.php
+```
+
+The shared suite validates the canonical implementation in `backend/users`, global compatibility exports, permanent `USR-` plus 16 uppercase hexadecimal IDs, and duplicate-ID protection. The nested CI contains 13 documented responsibility categories: Core, API, Engine, Provider, Storage, Server, Cloud, Database, Config, Integration, Validation, Security, and Model. Category folders currently define boundaries; the shared suite remains the actual test executor until dedicated category tests are added.
