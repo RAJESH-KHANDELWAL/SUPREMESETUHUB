@@ -7,16 +7,16 @@ Repository ref: `main`
 
 - Selected API families represented in this repository: **9/9**; this is a repository scope count, **not** an exhaustive inventory of all Adobe APIs.
 - Machine-readable family contracts: **9/9**.
-- Family Python adapters and managers: **8/8**.
-- Family PHP managers: **8/8**.
-- Family offline contract tests: **8/8**.
-- Endpoint catalog entries currently recorded: **162 total** across the eight contracts.
+- Family Python adapters and managers: **9/9**.
+- Family PHP managers: **9/9**.
+- Family offline contract tests: **9/9**.
+- Endpoint catalog entries currently recorded: **162 total** across the nine contracts.
 - Endpoint catalog audit classification: **PARTIAL_NOT_FULL_REFERENCE_ENUMERATION** for every family.
-- Public Adobe documentation references for the selected families: **8/8**.
+- Public Adobe documentation references for the selected families: **9/9**.
 - Exhaustive inventory of all Adobe Developer Console APIs, Events, SDKs and services: **NOT VERIFIED**; Adobe's catalogue is dynamic and license/permission-gated (https://developer.adobe.com/developer-console/docs/guides/apis-and-services).
 - Adobe account entitlements and product profiles verified: **0/9**.
-- Authenticated live API smoke tests: **0/8**.
-- Production API connections verified: **0/8**.
+- Authenticated live API smoke tests: **0/9**.
+- Production API connections verified: **0/9**.
 
 ## Current endpoint catalog counts
 
@@ -82,8 +82,8 @@ Do not label this ecosystem 100% production-complete until the endpoint referenc
 The nine family `api_contract.json` files were independently parsed from `main`:
 
 - Declared endpoint counts match the actual array lengths in all **9/9** contracts.
-- All **155/155** recorded endpoint entries contain a source URL.
-- All **155/155** entries currently carry `verified_against_official_docs: true`; this is repository metadata and is not a substitute for a fresh operation-by-operation live documentation review.
+- All **162/162** recorded endpoint entries contain a source URL.
+- All **162/162** entries currently carry `verified_against_official_docs: true`; this is repository metadata and is not a substitute for a fresh operation-by-operation live documentation review.
 - No duplicate operation keys were found when method, path, deployment variant, and base URL/base URL pattern are considered together. Repeated method/path pairs in Commerce and Firefly correspond to separate deployment/host or operation contexts.
 - Source hosts are first-party Adobe documentation hosts: `developer.adobe.com`, `experienceleague.adobe.com`, and `developer.frame.io`.
 
@@ -111,7 +111,7 @@ The contract files are internally count-consistent and source-attributed. This a
 
 **Workstream 1 started: Adobe-owned API discovery and catalog reconciliation.** Added `official_api_catalog_inventory.json` as the auditable discovery ledger. It records Adobe's official API directory, Developer Console availability guide, Creative Cloud developer platform, and service-classification guidance. It explicitly separates APIs from Events, Plugins, SDKs, App Builder and Runtime; these must not be mixed into the API count.
 
-The discovery pass also records additional API candidates surfaced by Adobe's own developer properties (including Analytics API and Creative Cloud API/SDK surfaces). These are **candidates requiring API-reference confirmation**, not yet counted as verified API families. The eight existing families and 155 endpoint records remain partial. No claim of exhaustive Adobe API coverage is made.
+The discovery pass also records additional API candidates surfaced by Adobe's own developer properties (including Analytics API and Creative Cloud API/SDK surfaces). Analytics was initially tracked as a candidate and has since been confirmed from its API 2.0 reference and added as the ninth selected family. Other Creative Cloud API/SDK surfaces remain candidates requiring separate API-reference confirmation. The nine-family catalog is partial. No claim of exhaustive Adobe API coverage is made.
 
 **Next:** review every official directory entry, resolve each candidate to an Adobe-owned API reference, enumerate documented operations and authentication requirements, then reconcile missing families and endpoint records in both Python and PHP catalogs. Account/license availability remains unverified until checked in the authorized Adobe Developer Console.
 
@@ -122,7 +122,7 @@ The discovery pass also records additional API candidates surfaced by Adobe's ow
 - Adobe's endpoint guide lists distinct API groups including Annotations, Calculated Metrics, Classifications, Cloud Locations, Data Feeds, Data Repair, Data Sources, Data Warehouse, Dimensions, Discovery, Projects, Reporting and Report Suites: https://developer.adobe.com/analytics-apis/docs/2.0/guides/endpoints/.
 - Authentication documentation supports OAuth User and OAuth Server-to-Server, with access governed by Adobe Analytics product-profile permissions: https://developer.adobe.com/analytics-apis/docs/2.0/guides/oauth.
 - **Lifecycle correction:** Adobe Analytics API 1.4 and WSSE authentication were shut down on 2026-08-31. Only the current 2.0 API is in scope for new integration work. See https://experienceleague.adobe.com/docs/analytics/release-notes/latest.html?lang=en.
-- Inventory classification: **OFFICIAL_REST_API_FAMILY_CONFIRMED**. Integration status: **NOT YET CREATED**. The existing eight family contracts and 155 endpoint records are unchanged; the confirmed Analytics API is not included in those counts until its own contract, Python/PHP managers, tests and documentation are added.
+- Inventory classification: **OFFICIAL_REST_API_FAMILY_CONFIRMED**. Integration status: **PARTIAL CONTRACT SCAFFOLD CREATED**. The Analytics contract, Python/PHP metadata managers, adapter, README and offline tests are now included in the nine-family/162-record totals.
 - This discovery does not verify the user's Adobe Analytics license, product profile, OAuth credentials, or live API access.
 
 
