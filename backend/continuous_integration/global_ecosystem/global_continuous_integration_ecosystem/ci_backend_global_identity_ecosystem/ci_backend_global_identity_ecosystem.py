@@ -18,7 +18,7 @@ def main() -> int:
     compile_result = subprocess.run([sys.executable, "-m", "compileall", "-q", *map(str, required)], cwd=root)
     if compile_result.returncode:
         return compile_result.returncode
-    tests = [root / "backend/test/test_identity.py", root / "backend/test/test_identity_gate.py"]
+    tests = [root / "backend/test/test_identity.py", root / "backend/test/test_identity_gate.py", root / "backend/test/global_ecosystem/global_test_ecosystem/test_backend_identity_ecosystem/py/test_backend_identity_ecosystem.py"]
     tests = [path for path in tests if path.is_file()]
     if not tests:
         print("No focused identity pytest files were found.", file=sys.stderr)
