@@ -16,6 +16,7 @@ return [
     'scope' => 'SUPREME',
     'status' => 'INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED',
     'display_name' => '👑 DR RAJESH KHANDELWAL IBC 👑',
+    'username_display' => 'DRRAJESH KHANDELWALIBC',
     'display_name_max_length' => 280,
     'username_max_length' => 280,
     'brand_icons' => ['left' => '👑', 'right' => '👑'],
