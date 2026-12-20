@@ -74,3 +74,62 @@ class AdobeApiClient:
                     continue
                 raise AdobeTransportError("Adobe API transport failed", retryable=True) from None
         raise AdobeTransportError("Adobe API request exhausted retries", retryable=True)
+
+    def request_catalog_operation(
+        self,
+        contract_path: str,
+        operation: str,
+        *,
+        path_params: Mapping[str, str] | None = None,
+        params: Mapping[str, str] | None = None,
+        json_body: Any = None,
+        headers: Mapping[str, str] | None = None,
+    ) -> Any:
+        """Execute one uniquely named operation from a reviewed family api_contract.json."""
+        from pathlib import Path
+        import re
+        from urllib.parse import quote
+
+        contract_file = Path(contract_path)
+        try:
+            contract = json.loads(contract_file.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise ValueError(f"Unable to read Adobe API contract: {contract_file}") from exc
+        catalog = contract.get("endpoint_catalog")
+        if not isinstance(catalog, list):
+            raise ValueError("Adobe API contract endpoint_catalog must be a list")
+        matches = [
+            item for item in catalog
+            if isinstance(item, dict) and item.get("operation") == operation
+        ]
+        if len(matches) != 1:
+            raise ValueError(
+                f"Expected exactly one catalog operation named {operation!r}; found {len(matches)}"
+            )
+        endpoint = matches[0]
+        method = endpoint.get("method")
+        path = endpoint.get("path")
+        if not isinstance(method, str) or not isinstance(path, str):
+            raise ValueError("Catalog operation must define method and path")
+        supplied = dict(path_params or {})
+        placeholders = re.findall(r"\{([A-Za-z][A-Za-z0-9_]*)\}", path)
+        if set(placeholders) != set(supplied):
+            missing = sorted(set(placeholders) - set(supplied))
+            extra = sorted(set(supplied) - set(placeholders))
+            raise ValueError(f"Path parameter mismatch; missing={missing}, extra={extra}")
+        for key in placeholders:
+            value = supplied[key]
+            if not isinstance(value, str) or not value:
+                raise ValueError(f"Path parameter {key!r} must be a non-empty string")
+            path = path.replace("{" + key + "}", quote(value, safe=""))
+        if "://" in path or path.startswith(("/", "\\\\")):
+            raise ValueError("Catalog path must be a relative API path")
+        if method.upper() in {"GET", "HEAD", "OPTIONS"} and json_body is not None:
+            raise ValueError(f"{method.upper()} catalog operations do not accept a JSON body")
+        return self.request(
+            method,
+            path,
+            params=params,
+            json_body=json_body,
+            headers=headers,
+        )
