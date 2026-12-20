@@ -213,8 +213,12 @@ async function handleProfileSubmit(event) {
                     .value
                     .trim(),
 
-            metadata:
-                getMetadata()
+            metadata: {
+                ...getMetadata(),
+                bio: getElement("bio").value.trim(),
+                profile_photo_url: getElement("profilePhotoUrl").value.trim(),
+                cover_photo_url: getElement("coverPhotoUrl").value.trim()
+            }
 
         };
 
