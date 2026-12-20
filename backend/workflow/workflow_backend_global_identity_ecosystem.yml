@@ -7,30 +7,50 @@ on:
       - "backend/identity/**"
       - "backend/users/**"
       - "backend/api/identity.py"
-      - "backend/test/**"
+      - "backend/test/test_identity.py"
+      - "backend/test/test_identity_gate.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_identity_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_identity_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_identity_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_identity_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_identity_ecosystem/**"
-      - ".github/**"
-      - "workflow/**"
-      - "backend/.github/**"
-      - "backend/workflow/**"
+      - ".github/workflows/workflow_backend_identity_ecosystem.yml"
+      - ".github/workflows/workflow_backend_global_identity_ecosystem.yml"
+      - ".github/workflow/workflow_backend_identity_ecosystem.yml"
+      - ".github/workflow/workflow_backend_global_identity_ecosystem.yml"
+      - "workflow/workflow_backend_identity_ecosystem.yml"
+      - "workflow/workflow_backend_global_identity_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_identity_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_identity_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_identity_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_identity_ecosystem.yml"
+      - "backend/workflow/workflow_backend_identity_ecosystem.yml"
+      - "backend/workflow/workflow_backend_global_identity_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/identity/**"
       - "backend/users/**"
       - "backend/api/identity.py"
-      - "backend/test/**"
+      - "backend/test/test_identity.py"
+      - "backend/test/test_identity_gate.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_identity_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_identity_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_identity_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_identity_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_identity_ecosystem/**"
-      - ".github/**"
-      - "workflow/**"
-      - "backend/.github/**"
-      - "backend/workflow/**"
+      - ".github/workflows/workflow_backend_identity_ecosystem.yml"
+      - ".github/workflows/workflow_backend_global_identity_ecosystem.yml"
+      - ".github/workflow/workflow_backend_identity_ecosystem.yml"
+      - ".github/workflow/workflow_backend_global_identity_ecosystem.yml"
+      - "workflow/workflow_backend_identity_ecosystem.yml"
+      - "workflow/workflow_backend_global_identity_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_identity_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_identity_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_identity_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_identity_ecosystem.yml"
+      - "backend/workflow/workflow_backend_identity_ecosystem.yml"
+      - "backend/workflow/workflow_backend_global_identity_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
@@ -42,25 +62,30 @@ concurrency:
 
 jobs:
   python:
+    name: Python identity tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install "pytest>=8,<9"
+      - name: Install pytest
+        run: python -m pip install "pytest>=8,<9"
       - name: Run Python identity CI
         env:
           PYTHONPATH: .
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_identity_ecosystem/ci_backend_global_identity_ecosystem.py
+
   php:
+    name: PHP identity tests and launcher
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install "pytest>=8,<9"
+      - name: Install pytest for PHP-launched suite
+        run: python -m pip install "pytest>=8,<9"
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
