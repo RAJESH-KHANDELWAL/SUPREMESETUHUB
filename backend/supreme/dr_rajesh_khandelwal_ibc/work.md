@@ -1,41 +1,39 @@
 # 💼 WORK & PROFESSIONAL EXPERIENCE
 
-## 🌿 1. YOUTAG WELLNESS
-- 🗓️ **ASSOCIATION / START DATE:** 04/04/2024
-- 📍 **LOCATION:** JAIPUR, RAJASTHAN, BHARAT 🇮🇳
-- 🏅 **RECORDED LEVEL:** BRONZE LEVEL
-- 🧩 **WORK / BUSINESS AREAS:** WELLNESS, RECHARGES & SERVICES, E-BOOKS, FASHION, GROCERY, COSMETICS AND AGRICULTURE.
-- 🔗 **PERSONAL REFERRAL / REGISTRATION LINK:** https://play.google.com/store/apps/details?id=com.youtagindia.business&referrer=utm_source%3Dgoogle%26utm_campaign%3D2043272
-- 🆔 **REFERRAL ID:** 2043272
-- 📱 **APP PACKAGE:** com.youtagindia.business
-- 🏢 **COMPANY SUPPORT:** +91 96724 27864
-- 📧 **SUPPORT EMAIL:** support@youtagwellness.com
-- ⚠️ **LINK NOTE:** Owner-provided personal referral link. Separate attribution for Wellness and Recharges app registrations has not been independently verified.
+## 🌿 YOUTAG WELLNESS
+- **PLATFORM NAME:** YOUTAG WELLNESS
+- **COMPANY / BRAND NAME:** YOUTAG WELLNESS (LEGAL ENTITY NAME NOT INDEPENDENTLY VERIFIED)
+- **WORK TYPE:** WELLNESS & LIFESTYLE PRODUCT / SERVICE BUSINESS; REFERRAL-BASED REGISTRATION AND BUSINESS DEVELOPMENT.
+- **DESCRIPTION:** BUSINESS EXPOSURE ACROSS WELLNESS, RECHARGES & SERVICES, E-BOOKS, FASHION, GROCERY, COSMETICS AND AGRICULTURE.
+- **ABOUT:** ASSOCIATION RECORDED FROM 04/04/2024; RECORDED LEVEL: BRONZE. LOCATION: JAIPUR, RAJASTHAN, BHARAT. COMPANY SUPPORT: +91 96724 27864 | support@youtagwellness.com. REFERRAL ID: 2043272.
+- **PERSONAL REFERRAL / REGISTRATION LINK:** https://play.google.com/store/apps/details?id=com.youtagindia.business&referrer=utm_source%3Dgoogle%26utm_campaign%3D2043272
 
-## 💻 2. I DIGITAL PRENEUR
-- 🗓️ **ASSOCIATION / START DATE:** 04/04/2024
-- 🎯 **WORK FOCUS:** DIGITAL SKILLS, DIGITAL MARKETING, PERSONAL BRANDING, AI-ASSISTED CONTENT, VIDEO EDITING, CONTENT CREATION, SOCIAL MEDIA GROWTH AND ONLINE BUSINESS.
-- ℹ️ **LINK STATUS:** No personal work / referral link is recorded here. The Premium Plus course-details link belongs in the EDUCATION section.
+## 💼 BADA BUSINESS
+- **PLATFORM NAME:** BADA BUSINESS
+- **COMPANY / BRAND NAME:** BADA BUSINESS (LEGAL ENTITY NAME NOT INDEPENDENTLY VERIFIED)
+- **WORK TYPE:** INDEPENDENT BUSINESS CONSULTING / BUSINESS ADVISORY ASSOCIATION; REFERRAL-BASED PROFILE.
+- **DESCRIPTION:** BUSINESS CONSULTING, BUSINESS STRATEGY, IDEA TO IPO, CASH–GROWTH–PROFIT, SALES, MARKETING, FINANCE, DISTRIBUTION, EXPANSION, ERP, SOPs, CRM, HR, DIGITAL MARKETING, LEAD GENERATION, STARTUP SCALING AND BUSINESS OPERATIONS.
+- **ABOUT:** ASSOCIATION RECORDED FROM 04/04/2024. STATED PROFESSIONAL ROLES: IBC — INDEPENDENT BUSINESS CONSULTANT | BA — BUSINESS ADVISOR. REFERRAL CODE: BIRK076336.
+- **PERSONAL PROFILE / REFERRAL LINK:** https://www.badabusiness.com/digitaldukan/BIRK076336
 
-## 🤝 3. BADA BUSINESS
-- 🗓️ **ASSOCIATION / START DATE:** 04/04/2024
-- 🧑‍💼 **PROFESSIONAL ROLES:** IBC — INDEPENDENT BUSINESS CONSULTANT | BA — BUSINESS ADVISOR
-- 📈 **WORK / DEVELOPMENT AREAS:** BUSINESS CONSULTING, BUSINESS STRATEGY, IDEA TO IPO, CASH–GROWTH–PROFIT, SALES, MARKETING, FINANCE, DISTRIBUTION, EXPANSION, ERP, SOPs, CRM, HR, DIGITAL MARKETING, LEAD GENERATION AND BUSINESS OPERATIONS.
-- 🔗 **PERSONAL PROFILE / REFERRAL LINK:** https://www.badabusiness.com/digitaldukan/BIRK076336
-- 🆔 **REFERRAL CODE:** BIRK076336
+## 💻 I DIGITAL PRENEUR
+- **PLATFORM NAME:** I DIGITAL PRENEUR
+- **COMPANY / BRAND NAME:** I DIGITAL PRENEUR (LEGAL ENTITY NAME NOT INDEPENDENTLY VERIFIED)
+- **WORK TYPE:** DIGITAL SKILLS LEARNING AND AFFILIATE / REFERRAL-BASED ONLINE BUSINESS.
+- **DESCRIPTION:** DIGITAL MARKETING, PERSONAL BRANDING, AI TOOLS, CONTENT CREATION, VIDEO EDITING, SOCIAL MEDIA GROWTH, CONTENT MARKETING, FREELANCING AND ONLINE BUSINESS.
+- **ABOUT:** ASSOCIATION RECORDED FROM 04/04/2024. PREMIUM PLUS REFERRAL IS INDIA-SPECIFIC (COUNTRY ID 101). PROMOCODE: 6251561325. EXPIRY TOKEN MAY EXPIRE; CURRENT LINK VALIDITY HAS NOT BEEN INDEPENDENTLY VERIFIED.
+- **PERSONAL PREMIUM PLUS REFERRAL / JOINING LINK (BHARAT / INDIA):** https://idigitalpreneur.com/buy-package/premium-plus?promocode=6251561325&countryId=101&expires=_XW2Ie_bBaa9VuPrQeFgB7W3d8d8JGGma0Kfq8smyzgB
 
-## 📞 4. CONTACT & VERIFICATION
-- 📱 **MOBILE:** +91 76119 67229 — ⏳ PENDING OTP / OWNERSHIP VERIFICATION
-- 💬 **WHATSAPP:** https://wa.me/917611967229 — ⏳ PENDING VERIFICATION
-- 📧 **EMAIL:** DRRAJESHKHANDELWALIBC@GMAIL.COM — ⏳ PENDING OWNERSHIP / EMAIL VERIFICATION
-- ✈️ **TELEGRAM:** USERNAME NOT YET CONFIGURED — ⏳ VERIFICATION PENDING
+## 📞 CONTACT & VERIFICATION
+- **MOBILE:** +91 76119 67229 — PENDING OTP / OWNERSHIP VERIFICATION
+- **WHATSAPP:** https://wa.me/917611967229 — PENDING VERIFICATION
+- **EMAIL:** DRRAJESHKHANDELWALIBC@GMAIL.COM — PENDING OWNERSHIP / EMAIL VERIFICATION
+- **TELEGRAM:** USERNAME NOT YET CONFIGURED — VERIFICATION PENDING
 
-## 🔎 5. RECORDING & LINK POLICY
-- ✅ Keep work / professional links in this WORK section.
-- 🎓 Keep course and programme information links in the EDUCATION section.
-- ✅ Use the owner's personal referral URL wherever it is available and confirmed.
-- 🚫 Do not label a general course-information page as a personal referral link.
-- 🔐 Never store OTPs, passwords, recovery codes or private account credentials in this profile.
-- ⚖️ A recorded association does not imply employment, guaranteed income, verified credentials or guaranteed business outcomes.
+## 🔎 RECORDING & LINK POLICY
+- Keep the same six information fields for every platform: PLATFORM NAME, COMPANY / BRAND NAME, WORK TYPE, DESCRIPTION, ABOUT AND LINK.
+- Use personal referral URLs only where available; distinguish them from official websites and course-information pages.
+- Do not imply employment, legal company ownership, guaranteed income or guaranteed business outcomes without evidence.
+- Never store OTPs, passwords or recovery codes in this profile.
 
-**RECORDING NOTE:** This file records stated associations, work focus and available work-related links. Referral links remain subject to the provider's current terms and successful attribution at registration.
+**RECORDING NOTE:** Associations and work areas are recorded as stated; referral links remain subject to provider terms and successful registration attribution.
