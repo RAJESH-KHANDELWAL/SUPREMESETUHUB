@@ -1,0 +1,175 @@
+{
+  "provider": "Adobe",
+  "catalog_name": "Adobe Official API Discovery Inventory",
+  "catalog_owner": "Adobe",
+  "repository_scope": "SUPREMESETUHUB Adobe API Ecosystem",
+  "review_date": "2026-12-20",
+  "status": "DISCOVERY_IN_PROGRESS",
+  "authoritative_discovery_surfaces": [
+    {
+      "id": "adobe_apis_directory",
+      "name": "Adobe Developer APIs directory",
+      "url": "https://developer.adobe.com/apis",
+      "purpose": "Discover Adobe product API offerings and their documentation links.",
+      "classification": "PRIMARY_API_DISCOVERY",
+      "inventory_extraction": "HUMAN_REVIEW_REQUIRED_DYNAMIC_DIRECTORY"
+    },
+    {
+      "id": "developer_console_apis_services",
+      "name": "Adobe Developer Console APIs and services",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/apis-and-services",
+      "purpose": "Current available APIs and separate Events, Plugins, Runtime and Downloads surfaces.",
+      "classification": "PRIMARY_AVAILABILITY_AND_SCOPE_REFERENCE",
+      "inventory_extraction": "ACCOUNT_AND_LICENSE_DEPENDENT"
+    },
+    {
+      "id": "creative_cloud_developer_platform",
+      "name": "Creative Cloud Developer Platform",
+      "url": "https://developer.adobe.com/creative-cloud/",
+      "purpose": "Discover Creative Cloud API and SDK surfaces; classify REST APIs separately from SDKs, plugins and scripting interfaces.",
+      "classification": "PRODUCT_FAMILY_DISCOVERY",
+      "inventory_extraction": "MANUAL_CLASSIFICATION_REQUIRED"
+    },
+    {
+      "id": "developer_services_overview",
+      "name": "Adobe Developer Console services overview",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/services/",
+      "purpose": "Distinguish APIs from Events, Plugins, App Builder and Runtime.",
+      "classification": "SCOPE_AND_CLASSIFICATION_RULES",
+      "inventory_extraction": "DOCUMENTATION_REVIEW"
+    }
+  ],
+  "classification_rules": [
+    "Include an item in the API inventory only when an Adobe-owned source identifies it as an API or documents an API/REST interface.",
+    "Keep Events, Plugins, SDKs, App Builder, Runtime, scripts and extension interfaces in separate inventories; do not count them as APIs merely because they appear in Developer Console.",
+    "Record product family, official API name, documentation URL, API style/version, authentication model, scopes/permissions, availability gates, lifecycle/deprecation state and review date when Adobe documents them.",
+    "Do not infer that a product has a public API from the existence of an Adobe product or SDK.",
+    "A public documentation listing does not prove this user's organization has license entitlement or project access.",
+    "The Adobe Developer Console catalog is dynamic and availability is license/permission dependent; account-specific availability must remain NOT_VERIFIED until checked in the user's console."
+  ],
+  "current_repository_scope": {
+    "selected_api_families": 8,
+    "recorded_endpoint_entries": 155,
+    "endpoint_catalog_status": "PARTIAL_REFERENCE_CATALOG",
+    "selected_families_exhaustively_reconciled": false,
+    "all_adobe_api_families_exhaustively_discovered": false,
+    "account_entitlements_verified": false,
+    "live_api_access_verified": false
+  },
+  "existing_selected_families": [
+    {
+      "id": "adobe_pdf_services_api_ecosystem",
+      "name": "PDF Services API",
+      "documentation": "https://developer.adobe.com/document-services/docs/overview/pdf-services-api/gettingstarted",
+      "catalog_entries": 9
+    },
+    {
+      "id": "adobe_acrobat_sign_api_ecosystem",
+      "name": "Acrobat Sign API",
+      "documentation": "https://developer.adobe.com/document-services/apis/sign-api/",
+      "catalog_entries": 26
+    },
+    {
+      "id": "adobe_firefly_services_api_ecosystem",
+      "name": "Firefly Services API",
+      "documentation": "https://developer.adobe.com/firefly-services/docs/firefly-api/",
+      "catalog_entries": 7
+    },
+    {
+      "id": "adobe_creative_cloud_assets_api_ecosystem",
+      "name": "Creative Cloud Assets / Cloud Storage and Collaboration API",
+      "documentation": "https://developer.adobe.com/cloud-storage/guides/api/",
+      "catalog_entries": 49
+    },
+    {
+      "id": "adobe_experience_platform_api_ecosystem",
+      "name": "Experience Platform APIs",
+      "documentation": "https://developer.adobe.com/experience-platform-apis/",
+      "catalog_entries": 10
+    },
+    {
+      "id": "adobe_commerce_api_ecosystem",
+      "name": "Adobe Commerce API",
+      "documentation": "https://developer.adobe.com/commerce/webapi/rest/",
+      "catalog_entries": 13
+    },
+    {
+      "id": "adobe_video_frameio_api_ecosystem",
+      "name": "Frame.io API V4",
+      "documentation": "https://developer.adobe.com/frameio/",
+      "catalog_entries": 40
+    },
+    {
+      "id": "adobe_oauth_identity_ecosystem",
+      "name": "Adobe OAuth / Identity",
+      "documentation": "https://developer.adobe.com/developer-console/docs/guides/authentication/",
+      "catalog_entries": 1
+    }
+  ],
+  "additional_discovery_candidates": [
+    {
+      "name": "Adobe Analytics API",
+      "source": "https://developer.adobe.com/",
+      "evidence": "Adobe Developer homepage explicitly features Adobe Analytics API.",
+      "classification": "API_CANDIDATE",
+      "status": "REQUIRES_REFERENCE_AND_ENDPOINT_AUDIT"
+    },
+    {
+      "name": "Photoshop APIs",
+      "source": "https://developer.adobe.com/creative-cloud/",
+      "evidence": "Creative Cloud developer platform identifies Photoshop APIs and SDKs.",
+      "classification": "API_AND_SDK_SURFACE_REQUIRES_SEPARATION",
+      "status": "REQUIRES_API_REFERENCE_CONFIRMATION"
+    },
+    {
+      "name": "Lightroom Services API",
+      "source": "https://developer.adobe.com/creative-cloud/",
+      "evidence": "Creative Cloud developer platform identifies Lightroom Services REST APIs.",
+      "classification": "REST_API_CANDIDATE",
+      "status": "REQUIRES_REFERENCE_AND_ENDPOINT_AUDIT"
+    },
+    {
+      "name": "Illustrator APIs and SDKs",
+      "source": "https://developer.adobe.com/creative-cloud/",
+      "evidence": "Creative Cloud developer platform identifies APIs and SDKs for Illustrator.",
+      "classification": "API_AND_SDK_SURFACE_REQUIRES_SEPARATION",
+      "status": "REQUIRES_API_REFERENCE_CONFIRMATION"
+    },
+    {
+      "name": "InDesign APIs and SDKs",
+      "source": "https://developer.adobe.com/creative-cloud/",
+      "evidence": "Creative Cloud developer platform identifies APIs and SDKs for InDesign.",
+      "classification": "API_AND_SDK_SURFACE_REQUIRES_SEPARATION",
+      "status": "REQUIRES_API_REFERENCE_CONFIRMATION"
+    },
+    {
+      "name": "Premiere Pro APIs and SDKs",
+      "source": "https://developer.adobe.com/creative-cloud/",
+      "evidence": "Creative Cloud developer platform identifies APIs and SDKs for Premiere Pro.",
+      "classification": "API_AND_SDK_SURFACE_REQUIRES_SEPARATION",
+      "status": "REQUIRES_API_REFERENCE_CONFIRMATION"
+    },
+    {
+      "name": "After Effects APIs and SDKs",
+      "source": "https://developer.adobe.com/creative-cloud/",
+      "evidence": "Creative Cloud developer platform identifies APIs and SDKs for After Effects.",
+      "classification": "API_AND_SDK_SURFACE_REQUIRES_SEPARATION",
+      "status": "REQUIRES_API_REFERENCE_CONFIRMATION"
+    },
+    {
+      "name": "Bridge APIs and SDKs",
+      "source": "https://developer.adobe.com/creative-cloud/",
+      "evidence": "Creative Cloud developer platform identifies APIs and SDKs for Bridge.",
+      "classification": "API_AND_SDK_SURFACE_REQUIRES_SEPARATION",
+      "status": "REQUIRES_API_REFERENCE_CONFIRMATION"
+    }
+  ],
+  "next_audit_steps": [
+    "Review the full Adobe Developer APIs directory and capture every API product card and its official documentation URL.",
+    "Cross-check each candidate against Developer Console's APIs tab and classify account/license-gated offerings separately.",
+    "Separate APIs from Events, Plugins, SDK downloads, App Builder and Runtime.",
+    "For every confirmed API family, enumerate documented operations/endpoints with method, path, version, base URL, auth/scopes, pagination, rate limits and source URL.",
+    "Compare the expanded official inventory against the eight existing family contracts and identify missing family directories and missing endpoint records.",
+    "Update Python and PHP catalog snapshots from the same machine-readable source and add parity/validation tests."
+  ]
+}
