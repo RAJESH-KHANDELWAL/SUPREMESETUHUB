@@ -20,6 +20,7 @@ REQUIRED_SOURCES = {
     "adobe_user_oauth",
     "adobe_api_key_authentication",
     "adobe_developer_services_overview",
+    "adobe_analytics_api_2_0",
 }
 
 
