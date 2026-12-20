@@ -6,7 +6,7 @@ DISPLAY_NAME_MAX_LENGTH = 280
 USERNAME_MAX_LENGTH = 280
 BRAND_ICONS = {"left": "👑", "right": "👑"}
 USERNAME = "DRRAJESHKHANDELWALIBCOFFICIAL"
-PROFILE_ID = "supreme-profile-dr_rajesh_khandelwal_ibc_official"
+PROFILE_ID = "PRO-6A3D91C8E4B725F0"
 PROFILE_LINKS = [
     {"title": "🌐 OFFICIAL WEBSITE", "url": "https://drrajeshkhandelwalibcofficial.com"},
     {"title": "💼 GLOBAL BUSINESS ECOSYSTEM", "url": "https://rajeshkhandelwalofficial.com/global-business-ecosystem/"},
@@ -37,10 +37,10 @@ CONTACT_VERIFICATION = {
     },
     "implementation_status": "CONFIGURATION_DEFINED_DELIVERY_AND_VERIFICATION_BACKEND_NOT_YET_CONNECTED",
 }
-TAGLINE = "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR 🧠"
+TAGLINE = "🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢"
 TAGLINE_ICONS = {
-    "global_business_coach": {"left": "🌍", "right": "🌍"},
-    "independent_business_consultant": {"left": "🧠", "right": "🧠"},
+    "global_business_advisor": {"left": "🌍", "right": "🌍"},
+    "founder_ceo": {"left": "🏢", "right": "🏢"},
 }
 GEOGRAPHIC_SCOPE = ["BHARAT", "GLOBAL WORLD"]
 EDUCATION = {
@@ -907,7 +907,7 @@ IDENTITY = {
     "user_id": "USR-7AD11C3BDCCDB5F9",
     "company_id": "supreme-company-khandelwal-group",
     "business_id": "supreme-business-khandelwal-group",
-    "profile_id": "supreme-profile-dr_rajesh_khandelwal_ibc_official",
+    "profile_id": "PRO-6A3D91C8E4B725F0",
     "page_id": "supreme-page-dr_rajesh_khandelwal_ibc_official",
     "channel_id": "supreme-channel-dr_rajesh_khandelwal_ibc_official",
     "community_id": "supreme-community-dr_rajesh_khandelwal_ibc_official",
@@ -916,9 +916,12 @@ IDENTITY = {
     "scope": "SUPREME",
     "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
     "display_name": DISPLAY_NAME,
-    "bio": "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR 🧠 | 🏢 FOUNDER & CEO 🏢 | 🏡 REAL ESTATE COACH 🏡 | ❤️ RELATIONSHIP & INTIMACY COACH ❤️",
+    "bio": "🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢 | 🇮🇳 BHARAT | 🌍 GLOBAL WORLD | 🤝 COLLABORATION OPEN | 🔗 PARTNERSHIP OPEN | 📩 DM OPEN",
     "profile_photo_url": "",
+    "profile_photo_status": "ASSET_NOT_PROVIDED",
     "cover_photo_url": "",
+    "cover_photo_display": "FULL_WIDTH",
+    "cover_photo_status": "ASSET_NOT_PROVIDED",
     "display_name_max_length": DISPLAY_NAME_MAX_LENGTH,
     "education": EDUCATION,
     "career": CAREER,
