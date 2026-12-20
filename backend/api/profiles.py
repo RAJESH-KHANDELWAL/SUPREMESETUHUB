@@ -7,7 +7,7 @@ from typing import Any, Optional
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
-from backend.profiles.controller import ProfileController
+from backend.profile.controller import ProfileController
 from backend.security.dependencies import require_admin
 
 
