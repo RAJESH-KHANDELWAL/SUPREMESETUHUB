@@ -37,3 +37,11 @@
 - Never store OTPs, passwords or recovery codes in this profile.
 
 **RECORDING NOTE:** Associations and work areas are recorded as stated; referral links remain subject to provider terms and successful registration attribution.
+
+---
+
+## 🌟 BRAND TAGLINE
+
+🌱 **LIFE** | ❤️ **HEALTH** | 💰 **WEALTH** | 🌿 **WELLNESS** | 🚀 **CAREER**
+
+**EMPOWERING PEOPLE TO GROW IN LIFE, HEALTH, WEALTH, WELLNESS & CAREER.**
