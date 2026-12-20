@@ -8,6 +8,12 @@
 - **PROFILE URL:** https://drrajeshkhandelwalibcofficial.com
 - **USER ID:** `USR-7AD11C3BDCCDB5F9`
 - **PROFILE ID:** `supreme-profile-dr_rajesh_khandelwal_ibc_official`
+- **COMPANY ID:** `supreme-company-khandelwal-group` (shared company)
+- **BUSINESS ID:** `supreme-business-khandelwal-group` (shared business)
+- **PAGE ID:** `supreme-page-dr_rajesh_khandelwal_ibc_official`
+- **CHANNEL ID:** `supreme-channel-dr_rajesh_khandelwal_ibc_official`
+- **COMMUNITY ID:** `supreme-community-dr_rajesh_khandelwal_ibc_official`
+- **GROUP ID:** `supreme-group-dr_rajesh_khandelwal_ibc_official`
 
 ## CONTACT VERIFICATION
 - **MOBILE:** +91 76119 67229 — PENDING
