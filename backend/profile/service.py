@@ -262,4 +262,82 @@ class ProfileService:
         return self.get_profile(profile_id)
 
 
+    def list_profiles(
+        self,
+        master_id: Optional[str] = None,
+        profile_type: Optional[str] = None,
+        status: Optional[str] = None,
+    ) -> list[Profile]:
+        """List profiles using optional identity, category, and status filters."""
+        clauses = []
+        parameters = []
+        if master_id is not None:
+            clauses.append("master_id = ?")
+            parameters.append(master_id)
+        if profile_type is not None:
+            normalized_type = profile_type.strip().upper()
+            if normalized_type not in self.PROFILE_TYPES:
+                raise ValueError(f"Unsupported profile type: {normalized_type}")
+            clauses.append("profile_type = ?")
+            parameters.append(normalized_type)
+        if status is not None:
+            clauses.append("status = ?")
+            parameters.append(status.strip().upper())
+        where = (" WHERE " + " AND ".join(clauses)) if clauses else ""
+        rows = self.database_service.fetchall(
+            "SELECT * FROM profiles" + where + " ORDER BY created_at DESC",
+            parameters,
+        )
+        return [self._row_to_profile(row) for row in rows]
+
+    def update_profile(
+        self,
+        profile_id: str,
+        updates: dict,
+    ) -> Optional[Profile]:
+        """Update only explicitly supported profile fields."""
+        if not isinstance(updates, dict):
+            raise TypeError("updates must be a dictionary")
+        allowed = {
+            "profile_type", "profile_name", "display_name", "description",
+            "language", "country", "state", "city", "verified", "status", "metadata",
+        }
+        clean = {key: value for key, value in updates.items() if key in allowed and value is not None}
+        if not clean:
+            return self.get_profile(profile_id)
+        if "profile_type" in clean:
+            normalized_type = str(clean["profile_type"]).strip().upper()
+            if normalized_type not in self.PROFILE_TYPES:
+                raise ValueError(f"Unsupported profile type: {normalized_type}")
+            clean["profile_type"] = normalized_type
+        if "metadata" in clean:
+            clean["metadata"] = json.dumps(clean["metadata"] or {})
+        if "verified" in clean:
+            clean["verified"] = int(bool(clean["verified"]))
+        clean["updated_at"] = datetime.now(timezone.utc).isoformat()
+        assignments = ", ".join(f"{key} = ?" for key in clean)
+        values = list(clean.values()) + [profile_id]
+        self.database_service.execute(
+            f"UPDATE profiles SET {assignments} WHERE profile_id = ?",
+            values,
+        )
+        return self.get_profile(profile_id)
+
+    def delete_profile(self, profile_id: str) -> bool:
+        """Delete one profile by its unique profile ID."""
+        cursor = self.database_service.execute(
+            "DELETE FROM profiles WHERE profile_id = ?",
+            (profile_id,),
+        )
+        return cursor.rowcount > 0
+
+    def profile_exists(self, profile_id: str) -> bool:
+        """Return whether a profile ID exists."""
+        row = self.database_service.fetchone(
+            "SELECT 1 FROM profiles WHERE profile_id = ? LIMIT 1",
+            (profile_id,),
+        )
+        return row is not None
+
+
 __all__ = ["ProfileService"]
