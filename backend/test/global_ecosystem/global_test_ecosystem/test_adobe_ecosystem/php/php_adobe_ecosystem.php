@@ -18,6 +18,17 @@ if ($testFiles === []) {
 }
 
 $repositoryRoot = dirname(__DIR__, 6);
+$apiTestRoot = $repositoryRoot . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem';
+if (is_dir($apiTestRoot)) {
+    $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($apiTestRoot, FilesystemIterator::SKIP_DOTS));
+    foreach ($iterator as $fileInfo) {
+        if ($fileInfo->isFile() && $fileInfo->getFilename() === 'test_contract.php') {
+            $testFiles[] = $fileInfo->getPathname();
+        }
+    }
+    $testFiles = array_values(array_unique($testFiles));
+    sort($testFiles, SORT_STRING);
+}
 $failures = 0;
 foreach ($testFiles as $file) {
     fwrite(STDOUT, "Running " . basename(dirname($file)) . "/" . basename($file) . "\n");
