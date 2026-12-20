@@ -135,3 +135,52 @@ The discovery pass also records additional API candidates surfaced by Adobe's ow
 - Repository selected scope is now **9 families / 162 endpoint records** (155 previous + 7 Analytics). All nine families remain partial; account entitlement, product profiles, live authentication and production connectivity remain unverified.
 - Analytics-specific routing uses the Discovery endpoint for Global Company ID and company-scoped routes under `https://analytics.adobe.io/api/{GLOBAL_COMPANY_ID}`. OAuth User or OAuth Server-to-Server is selected per Developer Console project. Reporting permissions require Report Suites, Metrics and Dimensions at minimum.
 - Analytics API 1.4 retirement applies to reporting and administration APIs; data collection APIs are separate. New integration work here targets API 2.0 only.
+
+
+## Expanded official API discovery pass — 2026-12-20
+
+A further public-documentation pass confirmed ten additional Adobe-owned API reference surfaces that are not yet represented as separate selected family contracts. This is a discovery update, **not** an exhaustive Adobe API inventory and not a claim that all ten must become separate top-level families. Some may be subfamilies, product-specific APIs, experimental APIs, or overlap with existing contracts.
+
+| Newly confirmed official API reference | Classification work still required |
+|---|---|
+| Marketo Engage APIs | Separate REST, SOAP, JavaScript and User Management surfaces; verify identity-specific constraints. |
+| Journey Optimizer APIs | Enumerate endpoint groups and permissions. |
+| Journey Optimizer B2B APIs | Distinguish Adobe-hosted Content Assets APIs from External Actions APIs implemented by an integration partner. |
+| Experience Manager as a Cloud Service APIs | Enumerate OpenAPI groups and mark experimental endpoints. |
+| Customer Journey Analytics APIs | Keep distinct from traditional Adobe Analytics API 2.0. |
+| Workfront Platform APIs | Split Workflow, Planning, Intake, webhook and review/approval surfaces. |
+| Workfront Fusion APIs | Mark experimental and track incremental release status. |
+| Acrobat Analyzer REST API | Record regional hosts and resolve base URI behavior. |
+| Photoshop API (Firefly Services) | Reconcile API v2 with existing Firefly Services family to avoid double counting. |
+| Lightroom API | Record partner entitlement, customer consent and OAuth requirements. |
+
+Adobe also documents multiple Acrobat Services API surfaces: PDF Services, PDF Embed, Document Generation, PDF Extract, PDF Accessibility Auto-Tag and PDF Electronic Seal. These must be represented in the sub-API inventory and mapped to the existing PDF Services contract before deciding whether any deserve separate top-level family status.
+
+The Creative Cloud Developer Platform also lists extensibility for Photoshop, InDesign, Premiere Pro, Lightroom Services, Lightroom Classic, After Effects, Illustrator, Bridge, Animate and Audition. This list mixes APIs, SDKs, plugins, scripting and events. **Do not count each application as a REST API family without an API-specific official reference.**
+
+### Official source references
+
+- Adobe APIs directory: https://developer.adobe.com/apis
+- Developer Console availability and license gating: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
+- Marketo Engage: https://developer.adobe.com/marketo-apis/
+- Journey Optimizer: https://developer.adobe.com/journey-optimizer-apis/
+- Journey Optimizer B2B: https://developer.adobe.com/journey-optimizer-b2b-apis/
+- Experience Manager: https://developer.adobe.com/experience-cloud/experience-manager-apis/
+- Customer Journey Analytics: https://developer.adobe.com/cja-apis/docs/
+- Workfront Platform: https://developer.adobe.com/workfront-apis/
+- Workfront Fusion: https://developer.adobe.com/workfront-fusion-apis/
+- Acrobat Analyzer: https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/analyzer
+- Photoshop API: https://developer.adobe.com/firefly-services/docs/photoshop/
+- Lightroom API: https://developer.adobe.com/lightroom/lightroom-api-docs/
+- Acrobat Services API overview: https://developer.adobe.com/document-services/docs/overview/
+- Creative Cloud developer platform: https://developer.adobe.com/creative-cloud/
+
+### Updated discovery decision
+
+- Existing selected repository families: **9** (unchanged).
+- Existing endpoint records: **162** (unchanged; no new endpoint contracts added in this discovery-only update).
+- Additional official API reference surfaces confirmed in this pass: **10**, pending canonical family/subfamily classification and integration.
+- Full official Adobe API discovery: **INCOMPLETE**; the dynamic Adobe API directory and account-gated Developer Console catalogue have not been exhaustively reconciled.
+- Adobe account entitlements, live token issuance and live API connectivity: **NOT VERIFIED**.
+
+Next implementation work: resolve family boundaries, enumerate all official operations for the confirmed candidates, expand PDF sub-API coverage, and update Python/PHP catalogs from a single source of truth. Do not change the 9-family or 162-endpoint counts until endpoint contracts are actually added and validated.
