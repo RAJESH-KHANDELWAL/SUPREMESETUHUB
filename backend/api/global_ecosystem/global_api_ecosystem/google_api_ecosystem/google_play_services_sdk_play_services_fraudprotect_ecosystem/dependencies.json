@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-fraudprotect:16.0.1",
+  "artifact_id": "play-services-fraudprotect",
+  "listed_version": "16.0.1",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}

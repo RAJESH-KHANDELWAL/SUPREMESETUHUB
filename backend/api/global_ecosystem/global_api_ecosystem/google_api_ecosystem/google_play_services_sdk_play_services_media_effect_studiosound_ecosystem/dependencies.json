@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-media-effect-studiosound:16.0.0-beta03",
+  "artifact_id": "play-services-media-effect-studiosound",
+  "listed_version": "16.0.0-beta03",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}
