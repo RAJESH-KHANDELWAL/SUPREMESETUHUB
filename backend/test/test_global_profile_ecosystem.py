@@ -1,7 +1,7 @@
 """Contract tests for the Global Profile Ecosystem metadata scaffold."""
 import pytest
 
-from backend.profiles.profile.global_ecosystem.global_profile_ecosystem.manager import (
+from backend.profile.global_ecosystem.global_profile_ecosystem.manager import (
     GlobalProfileEcosystemManager,
 )
 
