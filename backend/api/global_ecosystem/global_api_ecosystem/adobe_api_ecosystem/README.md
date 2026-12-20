@@ -28,7 +28,7 @@ Only these nine documented API-family boundaries belong directly under this API 
 - Family clients are currently thin transport adapters. They do **not** yet implement every product-specific operation.
 - Family managers read contracts and report readiness metadata; they do not make authenticated Adobe API calls.
 - OAuth token exchange and token caching/renewal logic are implemented in Python and PHP and covered by offline mocked tests. Actual token issuance, organization product-profile permissions, and live API access remain unverified until authorized Adobe project credentials and scopes are configured.
-- Every catalog is explicitly marked partial. The Cloud Storage and Collaboration API action table has been reconciled against Adobe's current project, folder, file, and brand reference sections. Frame.io's duplicate folder-children record was removed and a documented account-user-role route was added. The 155 entries are documented records, not complete enumeration of every endpoint in every Adobe API reference.
+- Every catalog is explicitly marked partial. The Cloud Storage and Collaboration API action table has been reconciled against Adobe's current project, folder, file, and brand reference sections. Frame.io's duplicate folder-children record was removed and a documented account-user-role route was added. The 162 entries are documented records, not complete enumeration of every endpoint in every Adobe API reference.
 
 ## Official documentation and API discovery
 
