@@ -1,0 +1,85 @@
+name: BACKEND USER IDENTIFICATION ECOSYSTEM CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/user/**"
+      - "backend/users/**"
+      - "backend/identity/generator.py"
+      - "backend/database/service.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_user_identification_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_user_identification_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/**"
+      - ".github/workflows/workflow_backend_user_identification_ecosystem.yml"
+      - ".github/workflow/workflow_backend_user_identification_ecosystem.yml"
+      - "workflow/workflow_backend_user_identification_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_user_identification_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_user_identification_ecosystem.yml"
+      - "backend/workflow/workflow_backend_user_identification_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/user/**"
+      - "backend/users/**"
+      - "backend/identity/generator.py"
+      - "backend/database/service.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_user_identification_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_user_identification_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/**"
+      - ".github/workflows/workflow_backend_user_identification_ecosystem.yml"
+      - ".github/workflow/workflow_backend_user_identification_ecosystem.yml"
+      - "workflow/workflow_backend_user_identification_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_user_identification_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_user_identification_ecosystem.yml"
+      - "backend/workflow/workflow_backend_user_identification_ecosystem.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-user-identification-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Python User Identification tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: python -m pip install "pytest>=8,<9"
+      - name: Run User Identification Python CI
+        env:
+          PYTHONPATH: .
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.py
+
+  php:
+    name: PHP User Identification checks and launcher
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pytest for PHP-launched suite
+        run: python -m pip install "pytest>=8,<9"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Validate PHP syntax
+        run: |
+          php -l backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_user_identification_ecosystem/test_backend_user_identification_ecosystem.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.php
+      - name: Run PHP structural checks
+        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_user_identification_ecosystem/test_backend_user_identification_ecosystem.php
+      - name: Run PHP CI launcher
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.php
