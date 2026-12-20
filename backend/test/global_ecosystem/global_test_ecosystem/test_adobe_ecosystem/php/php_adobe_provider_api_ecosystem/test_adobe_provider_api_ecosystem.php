@@ -27,6 +27,7 @@ $required = [
     'adobe_user_oauth',
     'adobe_api_key_authentication',
     'adobe_developer_services_overview',
+    'adobe_analytics_api_2_0',
 ];
 $ids = [];
 $byId = [];
@@ -85,6 +86,6 @@ if (($providerStatus['provider'] ?? null) !== 'Adobe'
     throw new RuntimeException('Adobe provider manager metadata boundary is invalid.');
 }
 $providerSources = AdobeProviderAPIManager::listOfficialSources();
-if (count($providerSources) !== 8) {
-    throw new RuntimeException('Adobe provider manager did not load all official source records.');
+if (count($providerSources) !== 9) {
+    throw new RuntimeException('Adobe provider manager did not load all nine official source records.');
 }
