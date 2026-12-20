@@ -13,10 +13,19 @@ class ProfileService:
 
     PROFILE_TYPES = {
         "PERSONAL",
+        "FAMILY",
+        "STUDENT",
+        "PROFESSIONAL",
+        "EMPLOYEE",
+        "FREELANCER",
         "BUSINESS",
         "COMPANY",
-        "FARM",
+        "ORGANIZATION",
         "SHOP",
+        "FARM",
+        "SERVICE_PROVIDER",
+        "CREATOR",
+        "NON_PROFIT",
     }
 
     def __init__(self):
