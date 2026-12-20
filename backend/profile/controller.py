@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from typing import Any, Optional
 
-from backend.profiles.model import Profile
-from backend.profiles.service import ProfileService
+from backend.profile.model import Profile
+from backend.profile.service import ProfileService
 
 
 class ProfileController:
@@ -44,7 +44,21 @@ class ProfileController:
             metadata=metadata or {},
         )
 
-        return self.service.create_profile(profile)
+        return self.service.create_profile(
+            profile_id=profile.profile_id,
+            master_id=profile.master_id,
+            profile_type=profile.profile_type,
+            profile_name=profile.profile_name,
+            display_name=profile.display_name,
+            description=profile.description,
+            language=profile.language,
+            country=profile.country,
+            state=profile.state,
+            city=profile.city,
+            verified=profile.verified,
+            status=profile.status,
+            metadata=profile.metadata,
+        )
 
     def get(self, profile_id: str) -> Optional[Profile]:
         """Get a profile by ID."""
