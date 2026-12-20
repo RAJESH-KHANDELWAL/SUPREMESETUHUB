@@ -79,6 +79,29 @@ function showProfile(profile) {
     }
 
 
+    const metadata = profile.metadata || {};
+
+    const cover = getElement("profileCoverPhoto");
+    const coverUrl = metadata.cover_photo_url || profile.cover_photo_url;
+    if (cover && coverUrl) {
+        cover.src = coverUrl;
+        cover.hidden = false;
+    }
+
+    const avatar = getElement("profilePhoto");
+    const avatarUrl = metadata.profile_photo_url || profile.profile_photo_url;
+    if (avatar && avatarUrl) {
+        avatar.src = avatarUrl;
+        avatar.hidden = false;
+    }
+
+    const bio = metadata.bio || profile.bio || "";
+    const bioSection = getElement("profileBioSection");
+    if (bio && bioSection) {
+        setText("profileBio", bio);
+        bioSection.hidden = false;
+    }
+
     setText(
         "profileType",
         profile.profile_type
@@ -142,12 +165,12 @@ function showProfile(profile) {
     }
 
 
-    const metadata =
+    const metadataElement =
         getElement("profileMetadata");
 
-    if (metadata) {
+    if (metadataElement) {
 
-        metadata.textContent =
+        metadataElement.textContent =
             JSON.stringify(
                 profile.metadata || {},
                 null,
