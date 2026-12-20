@@ -15,8 +15,7 @@
 ## 💻 2. I DIGITAL PRENEUR
 - 🗓️ **ASSOCIATION / START DATE:** 04/04/2024
 - 🎯 **WORK FOCUS:** DIGITAL SKILLS, DIGITAL MARKETING, PERSONAL BRANDING, AI-ASSISTED CONTENT, VIDEO EDITING, CONTENT CREATION, SOCIAL MEDIA GROWTH AND ONLINE BUSINESS.
-- 🔗 **COURSE / PROGRAM INFORMATION LINK:** https://idigitalpreneur.com/package-details/premium-plus
-- ⚠️ **LINK NOTE:** This is the available Premium Plus course information page. It is not confirmed as a personal referral link.
+- ℹ️ **LINK STATUS:** No personal work / referral link is recorded here. The Premium Plus course-details link belongs in the EDUCATION section.
 
 ## 🤝 3. BADA BUSINESS
 - 🗓️ **ASSOCIATION / START DATE:** 04/04/2024
@@ -32,10 +31,11 @@
 - ✈️ **TELEGRAM:** USERNAME NOT YET CONFIGURED — ⏳ VERIFICATION PENDING
 
 ## 🔎 5. RECORDING & LINK POLICY
-- ✅ Keep one clearly labelled link for each organization.
+- ✅ Keep work / professional links in this WORK section.
+- 🎓 Keep course and programme information links in the EDUCATION section.
 - ✅ Use the owner's personal referral URL wherever it is available and confirmed.
 - 🚫 Do not label a general course-information page as a personal referral link.
 - 🔐 Never store OTPs, passwords, recovery codes or private account credentials in this profile.
 - ⚖️ A recorded association does not imply employment, guaranteed income, verified credentials or guaranteed business outcomes.
 
-**RECORDING NOTE:** This file records stated associations, work focus and available links. Referral links remain subject to the provider's current terms and successful attribution at registration.
+**RECORDING NOTE:** This file records stated associations, work focus and available work-related links. Referral links remain subject to the provider's current terms and successful attribution at registration.
