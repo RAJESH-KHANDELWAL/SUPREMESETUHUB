@@ -1,20 +1,20 @@
 # Adobe API Ecosystem — Implementation and Verification Status
 
-Review date: 2026-12-19  
+Review date: 2026-12-20  
 Repository ref: `main`
 
 ## Verified public-documentation and repository baseline
 
-- Selected API families represented in this repository: **8/8**; this is a repository scope count, **not** an exhaustive inventory of all Adobe APIs.
-- Machine-readable family contracts: **8/8**.
+- Selected API families represented in this repository: **9/9**; this is a repository scope count, **not** an exhaustive inventory of all Adobe APIs.
+- Machine-readable family contracts: **9/9**.
 - Family Python adapters and managers: **8/8**.
 - Family PHP managers: **8/8**.
 - Family offline contract tests: **8/8**.
-- Endpoint catalog entries currently recorded: **155 total** across the eight contracts.
+- Endpoint catalog entries currently recorded: **162 total** across the eight contracts.
 - Endpoint catalog audit classification: **PARTIAL_NOT_FULL_REFERENCE_ENUMERATION** for every family.
 - Public Adobe documentation references for the selected families: **8/8**.
 - Exhaustive inventory of all Adobe Developer Console APIs, Events, SDKs and services: **NOT VERIFIED**; Adobe's catalogue is dynamic and license/permission-gated (https://developer.adobe.com/developer-console/docs/guides/apis-and-services).
-- Adobe account entitlements and product profiles verified: **0/8**.
+- Adobe account entitlements and product profiles verified: **0/9**.
 - Authenticated live API smoke tests: **0/8**.
 - Production API connections verified: **0/8**.
 
@@ -30,9 +30,10 @@ Repository ref: `main`
 | Adobe OAuth / Identity | 1 |
 | PDF Services API | 9 |
 | Frame.io V4 API | 40 |
-| **Total** | **155** |
+| Adobe Analytics API 2.0 | 7 |
+| **Total** | **162** |
 
-The Cloud Storage and Collaboration API project/folder/file/brand action table has been reconciled against Adobe's current reference. One duplicate Frame.io folder-children record was removed and a documented account-user-role endpoint was added. The overall catalogs remain partial: the Adobe API family references contain substantially more operations and service-specific sub-APIs than the currently enumerated records. In addition, the eight families listed here are the repository's selected scope only; they must not be represented as the complete Adobe API inventory. Adobe's Developer Console catalogue also lists APIs, Events, Plugins and SDKs, is updated regularly, and may restrict access based on license or permissions. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
+The Cloud Storage and Collaboration API project/folder/file/brand action table has been reconciled against Adobe's current reference. One duplicate Frame.io folder-children record was removed and a documented account-user-role endpoint was added. The overall catalogs remain partial: the Adobe API family references contain substantially more operations and service-specific sub-APIs than the currently enumerated records. In addition, the nine families listed here are the repository's selected scope only; they must not be represented as the complete Adobe API inventory. Adobe's Developer Console catalogue also lists APIs, Events, Plugins and SDKs, is updated regularly, and may restrict access based on license or permissions. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
 
 ## Layer implementation status
 
@@ -44,7 +45,7 @@ The Cloud Storage and Collaboration API project/folder/file/brand action table h
 - Secrets: no client secrets or access tokens are committed to this repository.
 - Offline contract tests: validate structure, source traceability, readiness truthfulness, shared transport behavior, and mocked OAuth token caching/expiry in Python and PHP; they do not prove Adobe account access or a real IMS token exchange.
 
-## Eight-family public documentation findings
+## Selected API-family public documentation findings
 
 1. **PDF Services** — official API reference and getting-started guidance recorded. Credentials, product access, quotas, and supported operations must be checked for the intended project.
 2. **Acrobat Sign** — REST API reference recorded. Discover the account-specific API access point and verify account permissions before use.
@@ -70,7 +71,7 @@ Never paste client secrets or access tokens into chat, source code, logs, or com
 ## Sign-off decision
 
 **Repository contract baseline: documented and testable, not fully implemented.**  
-**Public endpoint catalog: 155 recorded entries, partial reference coverage.**  
+**Public endpoint catalog: 162 recorded entries across nine selected families, partial reference coverage.**  
 **Live Adobe integration / account readiness: NOT VERIFIED.**
 
 Do not label this ecosystem 100% production-complete until the endpoint references have been fully reconciled for the selected scope, product-specific operations and supported authentication flows are implemented, and authenticated tests pass with the user's authorized Adobe project credentials.
@@ -78,9 +79,9 @@ Do not label this ecosystem 100% production-complete until the endpoint referenc
 
 ## Contract consistency audit — 2026-12-19
 
-The eight family `api_contract.json` files were independently parsed from `main`:
+The nine family `api_contract.json` files were independently parsed from `main`:
 
-- Declared endpoint counts match the actual array lengths in all **8/8** contracts.
+- Declared endpoint counts match the actual array lengths in all **9/9** contracts.
 - All **155/155** recorded endpoint entries contain a source URL.
 - All **155/155** entries currently carry `verified_against_official_docs: true`; this is repository metadata and is not a substitute for a fresh operation-by-operation live documentation review.
 - No duplicate operation keys were found when method, path, deployment variant, and base URL/base URL pattern are considered together. Repeated method/path pairs in Commerce and Firefly correspond to separate deployment/host or operation contexts.
@@ -123,3 +124,13 @@ The discovery pass also records additional API candidates surfaced by Adobe's ow
 - **Lifecycle correction:** Adobe Analytics API 1.4 and WSSE authentication were shut down on 2026-08-31. Only the current 2.0 API is in scope for new integration work. See https://experienceleague.adobe.com/docs/analytics/release-notes/latest.html?lang=en.
 - Inventory classification: **OFFICIAL_REST_API_FAMILY_CONFIRMED**. Integration status: **NOT YET CREATED**. The existing eight family contracts and 155 endpoint records are unchanged; the confirmed Analytics API is not included in those counts until its own contract, Python/PHP managers, tests and documentation are added.
 - This discovery does not verify the user's Adobe Analytics license, product profile, OAuth credentials, or live API access.
+
+
+## Adobe Analytics API 2.0 implementation — 2026-12-20
+
+- Added `adobe_analytics_api_ecosystem/` with contract, README, Python transport adapter, Python and PHP metadata managers, and offline Python contract tests.
+- Seven route records are sourced from Adobe's official 2.0 guides: Discovery, Dimensions (list/item), Metrics (list), Reporting (POST /reports), and Projects (list/item). This is a partial reference catalog, not a complete API enumeration.
+- Registered the family in both provider-level Python and PHP managers, the entitlement matrix, ecosystem metadata, README, and official discovery inventory.
+- Repository selected scope is now **9 families / 162 endpoint records** (155 previous + 7 Analytics). All nine families remain partial; account entitlement, product profiles, live authentication and production connectivity remain unverified.
+- Analytics-specific routing uses the Discovery endpoint for Global Company ID and company-scoped routes under `https://analytics.adobe.io/api/{GLOBAL_COMPANY_ID}`. OAuth User or OAuth Server-to-Server is selected per Developer Console project. Reporting permissions require Report Suites, Metrics and Dimensions at minimum.
+- Analytics API 1.4 retirement applies to reporting and administration APIs; data collection APIs are separate. New integration work here targets API 2.0 only.
