@@ -1,7 +1,8 @@
 # 👑 DR RAJESH KHANDELWAL IBC 👑
 
 - **DISPLAY NAME:** 👑 DR RAJESH KHANDELWAL IBC 👑
-- **USERNAME:** `drrajeshkhandelwalibc`
+- **USERNAME — DISPLAY FORMAT:** `DRRAJESH KHANDELWALIBC`
+- **USERNAME — SYSTEM FORMAT:** `drrajeshkhandelwalibc`
 - **PROFILE URL:** https://drrajeshkhandelwalibc.com
 - **DISPLAY NAME LIMIT:** 280 CHARACTERS
 - **USERNAME LIMIT:** 280 CHARACTERS
