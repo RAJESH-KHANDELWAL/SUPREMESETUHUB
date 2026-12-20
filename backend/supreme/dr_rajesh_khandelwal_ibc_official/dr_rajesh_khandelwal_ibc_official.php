@@ -102,6 +102,8 @@ return [
         'founder_ceo' => ['left' => '🏢', 'right' => '🏢'],
     ],
     'geographic_scope' => ['BHARAT', 'GLOBAL WORLD'],
+    'business_keywords' => ['BUSINESS','ENTREPRENEURSHIP','COMMERCE','INDUSTRY','CORPORATE','LEADERSHIP','MANAGEMENT','STRATEGY','INNOVATION','GROWTH','INVESTMENT','FINANCE','CAPITAL','MARKETS','TRADE','TECHNOLOGY','DIGITAL','AI','AUTOMATION','SOFTWARE','INTERNATIONAL','EXPORT','IMPORT','LOGISTICS','SUPPLYCHAIN','CONSULTING','ADVISORY','PARTNERSHIP','COLLABORATION','FRANCHISE','BRANDING','MARKETING','SALES','CUSTOMER','DISTRIBUTION'],
+    'collaboration' => ['status' => 'OPEN', 'partnership' => 'OPEN', 'direct_messages' => 'OPEN'],
     'connected_keywords' => [
         'direct_connections' => [
             'Business Coaching', 'Independent Business Consulting',
