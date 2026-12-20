@@ -5,8 +5,8 @@
 - **DISPLAY NAME LIMIT:** 280 CHARACTERS
 - **USERNAME:** `DRRAJESHKHANDELWALIBCOFFICIAL`
 - **USERNAME LIMIT:** 280 CHARACTERS
-- **PROFILE URL:** https://DRRAJESHKHANDELWALIBCOFFICIALofficial.com
-- **USER ID:** `supreme-user-dr_rajesh_khandelwal_ibc_official`
+- **PROFILE URL:** https://drrajeshkhandelwalibcofficial.com
+- **USER ID:** `USR-7AD11C3BDCCDB5F9`
 - **PROFILE ID:** `supreme-profile-dr_rajesh_khandelwal_ibc_official`
 
 ## CONTACT VERIFICATION
