@@ -1,7 +1,7 @@
 """Contract checks for the Backend WiFi CI entry points."""
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[5]
+ROOT = Path(__file__).resolve().parents[6]
 BASE = ROOT / "backend/continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem"
 CANONICAL = ROOT / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem"
 
