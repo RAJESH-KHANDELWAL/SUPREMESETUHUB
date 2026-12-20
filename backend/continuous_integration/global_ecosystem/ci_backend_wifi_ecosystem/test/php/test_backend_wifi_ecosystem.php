@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Structural contract check for Backend WiFi CI. */
-$root = dirname(__DIR__, 5);
+$root = dirname(__DIR__, 6);
 $base = $root . '/backend/continuous_integration/global_ecosystem/ci_backend_wifi_ecosystem';
 $canonical = $root . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem';
 $required = [
