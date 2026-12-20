@@ -184,3 +184,15 @@ The Creative Cloud Developer Platform also lists extensibility for Photoshop, In
 - Adobe account entitlements, live token issuance and live API connectivity: **NOT VERIFIED**.
 
 Next implementation work: resolve family boundaries, enumerate all official operations for the confirmed candidates, expand PDF sub-API coverage, and update Python/PHP catalogs from a single source of truth. Do not change the 9-family or 162-endpoint counts until endpoint contracts are actually added and validated.
+
+
+## Adobe Stock API discovery verification — 2026-12-20
+
+- Confirmed Adobe Stock as an additional Adobe-owned REST API reference: https://developer.adobe.com/stock/docs/api/.
+- The official API reference documents the REST namespace `https://stock.adobe.io/Rest` and the Search/Files, Files, Search/CategoryTree, Content/Info, Content/License, Member/Profile and Member/LicenseHistory operations: https://developer.adobe.com/stock/docs/api/.
+- Adobe separately documents Enterprise License History Report CSV operations: https://developer.adobe.com/stock/docs/api/license-history-report-csv-api.
+- Authentication differs by operation: API key and product-identification headers are required; Search may be called without a bearer token, while licensing and license-history operations require an Adobe IMS bearer token. Do not assume the existing generic OAuth provider alone proves Stock access: https://developer.adobe.com/stock/docs/getting-started/03-api-authentication.
+- **Availability restriction:** Adobe states that from November 2024 the Stock API is available to Stock for Enterprise customers and approved Adobe Affiliates; licensing/API access and integration changes may require the relevant program or account approval: https://developer.adobe.com/stock/docs/getting-started/ and https://developer.adobe.com/stock/docs/faq/stock-api-business-faq.
+- Inventory action: added Adobe Stock as the eleventh confirmed additional API reference surface in `official_api_catalog_inventory.json`. The previous ten confirmed references remain unchanged.
+- No Adobe Stock family contract or endpoint records were added in this discovery-only step. The selected implementation baseline remains **9 families / 162 partial endpoint records** until the Stock API operations are fully enumerated, validated and assigned a canonical family boundary.
+- Adobe Stock entitlement, approved affiliate/enterprise status, credentials and live API calls remain **NOT VERIFIED**.
