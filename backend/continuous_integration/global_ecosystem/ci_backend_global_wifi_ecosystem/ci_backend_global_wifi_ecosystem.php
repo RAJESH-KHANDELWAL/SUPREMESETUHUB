@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Backend Global WiFi CI entry point; delegates to the canonical WiFi CI runner. */
-$root = dirname(__DIR__, 3);
+$root = dirname(__DIR__, 4);
 $runner = $root
     . '/backend/continuous_integration/global_ecosystem'
     . '/global_continuous_integration_ecosystem/ci_wifi_ecosystem/ci_wifi_ecosystem.php';
