@@ -135,8 +135,8 @@
     "all_adobe_api_families_exhaustively_discovered": false,
     "account_entitlements_verified": false,
     "live_api_access_verified": false,
-    "confirmed_additional_api_families_not_yet_integrated": 11,
-    "discovery_note": "A public-documentation discovery pass confirmed ten additional Adobe-owned API reference surfaces not represented as separate selected family contracts. This is not an exhaustive count of all Adobe APIs, and some items may be grouped as sub-APIs or product-specific surfaces after architecture review."
+    "discovery_note": "A public-documentation discovery pass confirmed ten additional Adobe-owned API reference surfaces not represented as separate selected family contracts. This is not an exhaustive count of all Adobe APIs, and some items may be grouped as sub-APIs or product-specific surfaces after architecture review.",
+    "confirmed_additional_api_reference_surfaces_not_yet_integrated": 11
   },
   "existing_selected_families": [
     {
