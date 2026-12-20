@@ -5,20 +5,22 @@ on:
     branches: [main]
     paths:
       - "backend/engine/global_ecosystem/**"
-      - "backend/test/test_global_engine_ecosystem.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/requirements.txt"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_engine_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
       - "backend/engine/global_ecosystem/**"
-      - "backend/test/test_global_engine_ecosystem.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/test_google_engine_ecosystem.py"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
   workflow_dispatch:
 
 permissions:
@@ -48,7 +50,7 @@ jobs:
       - name: Run Google ENGINE Python ecosystem tests
         env:
           PYTHONPATH: .
-        run: python -m pytest backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.py -q
+        run: python -m pytest backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/test_google_engine_ecosystem.py -q
       - name: Run every Google ENGINE package test
         env:
           PYTHONPATH: .
@@ -69,14 +71,43 @@ jobs:
           python -m pytest --import-mode=importlib -q "${package_tests[@]}"
 
       - name: Run Google ENGINE PHP ecosystem tests
-        run: php backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/test_google_engine_ecosystem.php
+        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_engine_ecosystem/test_google_engine_ecosystem.php
       - name: Run root Google ENGINE CI runner
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
       - name: Run backend Google ENGINE CI runner independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/ci_google_engine_ecosystem.php
+
+  google-engine-static:
+    name: Google ENGINE Python compilation and PHP syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Compile Google ENGINE Python package
+        run: python -m compileall -q backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem
+      - name: Lint Google ENGINE PHP files
+        shell: bash
+        run: |
+          set -euo pipefail
+          engine_root="backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
+          mapfile -d '' php_files < <(find "$engine_root" -type f -name '*.php' -print0 | sort -z)
+          if [[ "${#php_files[@]}" -eq 0 ]]; then
+            echo "No Google ENGINE PHP files found."
+            exit 1
+          fi
+          for file in "${php_files[@]}"; do
+            php -l "$file"
+          done
