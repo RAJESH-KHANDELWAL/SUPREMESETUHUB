@@ -1,19 +1,22 @@
-# CI Backend Global WiFi Ecosystem
+# Backend Global WiFi Ecosystem CI
 
-Backend-level entry point for the global WiFi ecosystem CI package.
+Dedicated CI package for the **Backend Global WiFi Ecosystem**.
 
-## Canonical runner
+## Structure
 
-The backend WiFi CI implementation remains in:
-`backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/`
+- `workflow/workflow_backend_global_wifi_ecosystem.yml` — workflow definition.
+- `test/py/test_backend_global_wifi_ecosystem.py` — Python contract checks.
+- `test/php/test_backend_global_wifi_ecosystem.php` — PHP contract checks.
+- `ci_backend_global_wifi_ecosystem.py` — Python CI entry point.
+- `ci_backend_global_wifi_ecosystem.php` — PHP CI entry point.
 
-This sibling package deliberately delegates to that canonical runner. It does not duplicate test definitions or create a second source of truth.
+The entry points execute the existing WiFi contract suites through the canonical backend WiFi CI runner. The dedicated tests verify that the Backend Global WiFi CI entry points and canonical runners are present; they do not replace the underlying WiFi test suites.
 
-## Entry points
+Run from repository root:
 
-- `ci_backend_global_wifi_ecosystem.py` delegates to the canonical Python runner.
-- `ci_backend_global_wifi_ecosystem.php` delegates to the canonical PHP runner.
-
-Run either entry point from the repository root. Supported selections are `all`, `wifi`, `core`, `engine`, `config`, and `provider`.
-
-This directory is a sibling of `global_continuous_integration_ecosystem/`, not a child of it.
+```bash
+python backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.py all
+php backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.php all
+python backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/py/test_backend_global_wifi_ecosystem.py
+php backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/php/test_backend_global_wifi_ecosystem.php
+```
