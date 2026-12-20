@@ -62,3 +62,26 @@ Adobe explicitly states that the APIs tab in Developer Console lists all current
 - Adobe Developer Console says the APIs tab lists currently available APIs and is updated regularly; services may require licenses or permissions: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
 - Adobe's Creative Cloud platform describes app extensibility using a mixture of APIs, SDKs and Events: https://developer.adobe.com/creative-cloud/
 - Adobe Stock's official documentation describes its API and Developer Console key/allow-list workflow: https://developer.adobe.com/stock/docs/Affiliate-API-workflow.pdf
+
+
+## Public directory inspection — 2026-12-20 follow-up
+
+The public directory URL was opened and checked again:
+- https://developer.adobe.com/apis — page title and directory shell are accessible; the returned public page exposes the heading, product/API browsing controls and filters, but does not expose the full entry dataset in the retrieved page content.
+- This inspection therefore does **not** establish a complete entry count or a complete entry-by-entry audit.
+- Adobe's official Developer Console guide confirms that the signed-in APIs tab lists currently available APIs, is updated regularly, and that API visibility/addability can depend on license and permissions: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
+- Adobe distinguishes REST APIs from Events, Plugins, Runtime and SDK Downloads. These must be classified separately rather than counted as API entries: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
+- Adobe's Creative Cloud platform also mixes APIs, SDKs, Events, plugins and scripts across products; each capability must be classified from its own official documentation: https://developer.adobe.com/creative-cloud
+
+### Correct status after this inspection
+
+| Audit item | Status |
+|---|---|
+| Public Adobe API directory URL opened | DONE |
+| Public directory page structure / filters inspected | DONE |
+| Full public directory entries extracted and enumerated | PENDING |
+| Every directory entry reconciled to official API documentation | PENDING |
+| Signed-in Developer Console API list inspected | BLOCKED — account view not supplied |
+| Final exhaustive API family and endpoint counts | PENDING |
+
+**Audit conclusion:** Keep “full Adobe API directory entry-by-entry check” as **PENDING**. Overall discovery is **IN PROGRESS**, not complete. The next required evidence is an export or screenshots of the Developer Console APIs tab and, where available, the public directory's fully expanded product/API entries. Do not share passwords, client secrets, private keys or access tokens.
