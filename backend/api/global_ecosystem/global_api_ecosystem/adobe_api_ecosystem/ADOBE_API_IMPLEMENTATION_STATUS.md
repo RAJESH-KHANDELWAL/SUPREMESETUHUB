@@ -104,3 +104,12 @@ The contract files are internally count-consistent and source-attributed. This a
 - Tokens are cached until the configured expiry safety window and then reacquired; this grant does not use a refresh token.
 - Python and PHP tests use mocked token responses and do not send credentials to Adobe.
 - Remaining blocker: no actual Adobe credential, scope set, product profile, or organization entitlement has been supplied through a protected secret store, so live token issuance and API calls remain **NOT VERIFIED**.
+
+
+## Official API catalog expansion — 2026-12-20
+
+**Workstream 1 started: Adobe-owned API discovery and catalog reconciliation.** Added `official_api_catalog_inventory.json` as the auditable discovery ledger. It records Adobe's official API directory, Developer Console availability guide, Creative Cloud developer platform, and service-classification guidance. It explicitly separates APIs from Events, Plugins, SDKs, App Builder and Runtime; these must not be mixed into the API count.
+
+The discovery pass also records additional API candidates surfaced by Adobe's own developer properties (including Analytics API and Creative Cloud API/SDK surfaces). These are **candidates requiring API-reference confirmation**, not yet counted as verified API families. The eight existing families and 155 endpoint records remain partial. No claim of exhaustive Adobe API coverage is made.
+
+**Next:** review every official directory entry, resolve each candidate to an Adobe-owned API reference, enumerate documented operations and authentication requirements, then reconcile missing families and endpoint records in both Python and PHP catalogs. Account/license availability remains unverified until checked in the authorized Adobe Developer Console.
