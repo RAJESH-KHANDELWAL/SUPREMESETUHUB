@@ -6,7 +6,7 @@
 - **USERNAME MAXIMUM:** 280 CHARACTERS
 - **PROFILE URL:** https://drrajeshkhandelwalibcofficial.com
 - **USER ID:** `USR-7AD11C3BDCCDB5F9`
-- **PROFILE ID:** `supreme-profile-dr_rajesh_khandelwal_ibc_official`
+- **PROFILE ID:** `PRO-6A3D91C8E4B725F0`
 - **COMPANY ID:** `supreme-company-khandelwal-group` (shared company)
 - **BUSINESS ID:** `supreme-business-khandelwal-group` (shared business)
 - **PAGE ID:** `supreme-page-dr_rajesh_khandelwal_ibc_official`
@@ -14,12 +14,14 @@
 - **COMMUNITY ID:** `supreme-community-dr_rajesh_khandelwal_ibc_official`
 - **GROUP ID:** `supreme-group-dr_rajesh_khandelwal_ibc_official`
 - **PROFILE ID SHORT FORM:** `PRO` = PROFILE
+- **PROFILE PHOTO:** ASSET NOT PROVIDED — URL FIELD READY
+- **COVER PHOTO:** ASSET NOT PROVIDED — FULL-WIDTH DISPLAY FIELD READY
 
 ## 🌍 PRIMARY TITLE
-**🌍 GLOBAL BUSINESS COACH 🌍**
+**🌍 GLOBAL BUSINESS ADVISOR 🌍**
 
-## 🧠 SECOND TITLE
-**🧠 INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR 🧠**
+## 🏢 SECOND TITLE
+**🏢 FOUNDER & CEO 🏢**
 
 ## 📚 PROFILE SECTIONS
 - **🎓 EDUCATION**
