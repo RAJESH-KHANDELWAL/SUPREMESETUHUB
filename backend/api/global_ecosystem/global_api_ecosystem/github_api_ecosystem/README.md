@@ -7,9 +7,9 @@ Canonical provider-owned catalog for GitHub's official REST and GraphQL APIs. Th
 - `manager.py`: root `GitHubApiEcosystemManager` with family discovery and status metadata.
 - `manager.php`: PHP metadata facade.
 - `github_api_ecosystem.py`: provider-level metadata.
-- `official_api_catalog.py`: canonical 12-surface API catalogue plus 28 REST resource groups.
-- `OFFICIAL_API_INVENTORY.md`: human-readable API inventory.
-- `tests/`: catalogue contract tests.
+- `official_api_catalog.py`: canonical 12-surface API catalogue plus 29 REST resource groups.
+- `OFFICIAL_API_INVENTORY.md`: human-readable official API inventory and source map.
+- `tests/`: catalogue and inventory contract tests.
 
 ## API family structure
 
@@ -30,11 +30,13 @@ Every API family folder contains `manager.py`, `manager.php`, `README.md` and `_
 
 ## REST resource group catalogue
 
-The 12 top-level API families are retained. The REST family additionally exposes 28 official endpoint/resource groups through `list_rest_resource_groups()` and the root manager's `list_rest_resources()` method. This keeps resource categories under REST rather than creating duplicate top-level API ecosystems.
+The 12 top-level discovery families are retained. The REST family additionally exposes 29 official REST resource categories through `list_rest_resource_groups()` and the root manager's `list_rest_resources()` method. These are categories under REST, not duplicate top-level API ecosystems.
 
 ## Official source-of-truth inventory
 
-GitHub publishes REST API descriptions in OpenAPI 3.0 and 3.1 formats and generates its GraphQL reference from the official schema:
+See [OFFICIAL_API_INVENTORY.md](OFFICIAL_API_INVENTORY.md) for the complete 12-surface and 29-resource-group source map.
+
+GitHub publishes REST API descriptions in OpenAPI 3.0 and 3.1 formats and a separate GraphQL schema/reference:
 
 - REST OpenAPI description: https://docs.github.com/en/rest/about-the-rest-api/about-the-openapi-description-for-the-rest-api
 - REST specification repository: https://github.com/github/rest-api-description
