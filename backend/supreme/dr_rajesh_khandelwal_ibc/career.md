@@ -11,11 +11,20 @@
 ## 💼 BADA BUSINESS
 - **ASSOCIATION FROM:** 04/04/2024
 - **ROLES:** IBC — INDEPENDENT BUSINESS CONSULTANT | BA — BUSINESS ADVISOR
-- **LEARNING:** BUSINESS STRATEGY, IDEA TO IPO, CASH-GROWTH-PROFIT, SALES, MARKETING, FINANCE, LEADERSHIP, ERP, SOPs, CRM, HR, DIGITAL MARKETING, LEAD GENERATION, STARTUP SCALING, INVESTOR PITCH DECKS & BUSINESS OPERATIONS.
-- **LINK:** https://www.badabusiness.com/digitaldukan/BIRK076336
+- **PROFESSIONAL DEVELOPMENT AREAS:** BUSINESS STRATEGY, IDEA TO IPO, CASH-GROWTH-PROFIT, SALES, MARKETING, FINANCE, LEADERSHIP, ERP, SOPs, CRM, HR, DIGITAL MARKETING, LEAD GENERATION, STARTUP SCALING, INVESTOR PITCH DECKS & BUSINESS OPERATIONS.
+- **PROFILE / REFERRAL LINK:** https://www.badabusiness.com/digitaldukan/BIRK076336
+- **OFFICIAL WEBSITE:** https://www.badabusiness.com/
+
+## 🌿 YOUTAG WELLNESS
+- **PERSONAL ASSOCIATION / START DATE:** 30/12/2020
+- **LOCATION:** JAIPUR, RAJASTHAN, BHARAT
+- **RECORDED LEVEL:** BRONZE LEVEL
+- **PROFESSIONAL EXPOSURE AREAS:** WELLNESS, RECHARGES & SERVICES, E-BOOKS, FASHION, GROCERY, COSMETICS & AGRICULTURE.
+- **OFFICIAL WEBSITE:** https://www.youtagindia.in/
 
 ## 💻 I DIGITAL PRENEUR
 - **CAREER DEVELOPMENT AREAS:** DIGITAL MARKETING, PERSONAL BRANDING, AI TOOLS, VIDEO EDITING, CONTENT CREATION, SOCIAL MEDIA GROWTH & FREELANCING.
-- **LINK:** https://idigitalpreneur.com/
+- **OFFICIAL WEBSITE:** https://idigitalpreneur.com/
+- **PREMIUM PLUS COURSE DETAILS:** https://idigitalpreneur.com/package-details/premium-plus
 
-**STATUS:** Professional positioning and learning areas are listed; no unverified degree, certificate or completed-course claim is made.
+**STATUS:** Professional positioning, programme associations and development areas are listed; no unverified degree, certificate or completed-course claim is made.
