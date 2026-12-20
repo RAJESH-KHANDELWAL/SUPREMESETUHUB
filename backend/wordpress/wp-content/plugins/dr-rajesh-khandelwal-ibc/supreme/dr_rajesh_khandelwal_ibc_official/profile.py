@@ -11,7 +11,7 @@ from uuid import uuid4
 
 PROFILE_KEY = "dr_rajesh_khandelwal_ibc_official"
 DISPLAY_NAME = "👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑"
-USERNAME = DISPLAY_NAME
+USERNAME = "DRRAJESHKHANDELWALIBCOFFICIAL"
 PROFESSIONAL_TITLES = ("GLOBAL BUSINESS ADVISOR", "FOUNDER & CEO")
 FIELD_LIMITS = {"bio": 280, "description": 1000, "about": 2000}
 
@@ -20,7 +20,7 @@ PROFILE_DATA = {
   "profile_key": "dr_rajesh_khandelwal_ibc_official",
   "identity_type": "independent_public_official_profile",
   "display_name": "👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑",
-  "username": "👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑",
+  "username": "DRRAJESHKHANDELWALIBCOFFICIAL",
   "identity_separation": {
     "independent": True,
     "must_not_merge_with": [
