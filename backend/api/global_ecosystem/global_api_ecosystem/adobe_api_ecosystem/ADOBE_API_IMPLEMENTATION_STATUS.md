@@ -47,14 +47,15 @@ The Cloud Storage and Collaboration API project/folder/file/brand action table h
 
 ## Selected API-family public documentation findings
 
-1. **PDF Services** — official API reference and getting-started guidance recorded. Credentials, product access, quotas, and supported operations must be checked for the intended project.
-2. **Acrobat Sign** — REST API reference recorded. Discover the account-specific API access point and verify account permissions before use.
-3. **Firefly Services** — official API reference and OAuth setup guidance recorded. Product assignment, scopes, and service quotas are account/project-specific.
-4. **Creative Cloud Assets** — current Cloud Storage and Collaboration API reference recorded. Do not treat legacy Creative Cloud Libraries as equivalent to the current API.
-5. **Experience Platform** — official API reference index recorded. Its component APIs have distinct paths, permissions, scopes, and sometimes separate authentication guidance.
-6. **Adobe Commerce** — official API reference recorded. PaaS/on-premises and Commerce as a Cloud Service have materially different endpoint and authentication models; deployment must be identified first.
-7. **Frame.io V4** — official V4 documentation recorded. A provisioned V4 account and appropriate Adobe Admin Console configuration are required; legacy Frame.io API access is not proof of V4 access.
-8. **Adobe OAuth / Identity** — official IMS/OAuth guidance recorded. Supported credential type, scopes, and product-profile permissions depend on the Developer Console project and target API.
+1. **Adobe Analytics API 2.0** — seven documented route records currently cover Discovery, Dimensions, Metrics, Reporting, and Projects. The contract is partial; product-profile permissions and account access remain unverified.
+2. **PDF Services** — official API reference and getting-started guidance recorded. Credentials, product access, quotas, and supported operations must be checked for the intended project.
+3. **Acrobat Sign** — REST API reference recorded. Discover the account-specific API access point and verify account permissions before use.
+4. **Firefly Services** — official API reference and OAuth setup guidance recorded. Product assignment, scopes, and service quotas are account/project-specific.
+5. **Creative Cloud Assets** — current Cloud Storage and Collaboration API reference recorded. Do not treat legacy Creative Cloud Libraries as equivalent to the current API.
+6. **Experience Platform** — official API reference index recorded. Its component APIs have distinct paths, permissions, scopes, and sometimes separate authentication guidance.
+7. **Adobe Commerce** — official API reference recorded. PaaS/on-premises and Commerce as a Cloud Service have materially different endpoint and authentication models; deployment must be identified first.
+8. **Frame.io V4** — official V4 documentation recorded. A provisioned V4 account and appropriate Adobe Admin Console configuration are required; legacy Frame.io API access is not proof of V4 access.
+9. **Adobe OAuth / Identity** — official IMS/OAuth guidance recorded. Supported credential type, scopes, and product-profile permissions depend on the Developer Console project and target API.
 
 ## Required evidence before production-ready sign-off
 
