@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from typing import Optional
 
 from backend.database.service import DatabaseService
-from backend.profiles.model import Profile
+from backend.profile.model import Profile
 
 
 class ProfileService:
