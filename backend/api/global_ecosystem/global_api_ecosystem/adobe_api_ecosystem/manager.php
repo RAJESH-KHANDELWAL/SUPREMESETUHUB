@@ -4,6 +4,7 @@ declare(strict_types=1);
 return new class {
     private const FAMILIES = [
         'adobe_acrobat_sign_api_ecosystem',
+        'adobe_analytics_api_ecosystem',
         'adobe_commerce_api_ecosystem',
         'adobe_creative_cloud_assets_api_ecosystem',
         'adobe_experience_platform_api_ecosystem',
