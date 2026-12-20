@@ -135,7 +135,7 @@
     "all_adobe_api_families_exhaustively_discovered": false,
     "account_entitlements_verified": false,
     "live_api_access_verified": false,
-    "confirmed_additional_api_families_not_yet_integrated": 10,
+    "confirmed_additional_api_families_not_yet_integrated": 11,
     "discovery_note": "A public-documentation discovery pass confirmed ten additional Adobe-owned API reference surfaces not represented as separate selected family contracts. This is not an exhaustive count of all Adobe APIs, and some items may be grouped as sub-APIs or product-specific surfaces after architecture review."
   },
   "existing_selected_families": [
@@ -281,5 +281,73 @@
     "Cross-check public API availability against the user's authorized Developer Console; record license and product-profile entitlements separately.",
     "Generate Python and PHP catalog snapshots from one canonical machine-readable inventory and add parity tests.",
     "Keep all live authentication and production connectivity status NOT_VERIFIED until protected credentials, entitlements and approved smoke tests are available."
+  ],
+  "confirmed_additional_api_reference_surfaces": [
+    {
+      "name": "Adobe Marketo Engage APIs",
+      "url": "https://developer.adobe.com/marketo-apis/",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Separate REST, SOAP, JavaScript and User Management surfaces; enumerate operations."
+    },
+    {
+      "name": "Adobe Journey Optimizer APIs",
+      "url": "https://developer.adobe.com/journey-optimizer-apis/",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Enumerate endpoint groups, versions and permissions."
+    },
+    {
+      "name": "Adobe Journey Optimizer B2B APIs",
+      "url": "https://developer.adobe.com/journey-optimizer-b2b-apis/",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Separate Adobe-hosted Content Assets APIs from External Actions integration contracts."
+    },
+    {
+      "name": "Adobe Experience Manager as a Cloud Service APIs",
+      "url": "https://developer.adobe.com/experience-cloud/experience-manager-apis/",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Enumerate OpenAPI groups and preserve experimental/lifecycle labels."
+    },
+    {
+      "name": "Adobe Customer Journey Analytics APIs",
+      "url": "https://developer.adobe.com/cja-apis/docs/",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Enumerate Connections, Data Views, reporting and related operations; keep distinct from Analytics 2.0."
+    },
+    {
+      "name": "Adobe Workfront Platform APIs",
+      "url": "https://developer.adobe.com/workfront-apis/",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Split Workflow, Planning, Intake, webhook and review/approval API surfaces."
+    },
+    {
+      "name": "Adobe Workfront Fusion APIs",
+      "url": "https://developer.adobe.com/workfront-fusion-apis/",
+      "classification": "OFFICIAL_API_REFERENCE_EXPERIMENTAL",
+      "next_step": "Enumerate documented operations and track experimental/incremental release status."
+    },
+    {
+      "name": "Adobe Acrobat Sign Analyzer REST API",
+      "url": "https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/analyzer",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Enumerate operations and verify regional host/base URI behavior."
+    },
+    {
+      "name": "Adobe Photoshop API (Firefly Services)",
+      "url": "https://developer.adobe.com/firefly-services/docs/photoshop/",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Enumerate API v2 and resolve grouping under Firefly Services versus a distinct subfamily."
+    },
+    {
+      "name": "Adobe Lightroom API",
+      "url": "https://developer.adobe.com/lightroom/lightroom-api-docs/",
+      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
+      "next_step": "Enumerate operations and record partner entitlement, customer consent and OAuth requirements."
+    },
+    {
+      "name": "Adobe Stock API",
+      "url": "https://developer.adobe.com/stock/docs/api/",
+      "classification": "OFFICIAL_REST_API_REFERENCE_CONFIRMED",
+      "next_step": "Enumerate Search, Files, Category Tree, Content Info/License, Member Profile/License History and Enterprise Report CSV operations; verify Enterprise/Affiliate eligibility."
+    }
   ]
 }
