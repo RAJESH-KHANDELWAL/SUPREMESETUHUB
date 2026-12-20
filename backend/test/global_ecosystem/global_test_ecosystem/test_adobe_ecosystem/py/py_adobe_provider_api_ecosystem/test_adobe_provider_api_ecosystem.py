@@ -93,7 +93,7 @@ class AdobeProviderApiRegistryTests(unittest.TestCase):
         self.assertEqual(status["data_policy"], "ADOBE_OFFICIAL_PUBLIC_DATA_ONLY")
         self.assertFalse(status["network_request_performed"])
         self.assertFalse(status["live_api_connection_verified"])
-        self.assertEqual(len(manager.list_official_sources()), 8)
+        self.assertEqual(len(manager.list_official_sources()), 9)
 
 
 if __name__ == "__main__":
