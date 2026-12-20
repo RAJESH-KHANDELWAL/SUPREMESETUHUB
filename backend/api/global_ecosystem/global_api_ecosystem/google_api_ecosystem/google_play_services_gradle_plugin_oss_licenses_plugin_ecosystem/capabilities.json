@@ -1,0 +1,5 @@
+{
+  "status": "NOT_TECHNICALLY_VERIFIED",
+  "declared_capabilities": [],
+  "note": "Do not infer runtime methods or features from the Maven artifact name. Add capabilities only after reviewing official product-specific API documentation."
+}
