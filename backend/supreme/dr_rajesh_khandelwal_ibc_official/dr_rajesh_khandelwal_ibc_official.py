@@ -2,19 +2,143 @@
 from copy import deepcopy
 
 DISPLAY_NAME = "👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑"
+DISPLAY_NAME_MAX_LENGTH = 280
+USERNAME_MAX_LENGTH = 280
 BRAND_ICONS = {"left": "👑", "right": "👑"}
 USERNAME = "DRRAJESHKHANDELWALIBCOFFICIAL"
-DOMAIN_NAME = "drrajeshkhandelwalibcofficial.com"
+PROFILE_ID = "supreme-profile-dr_rajesh_khandelwal_ibc_official"
+PROFILE_LINKS = [
+    {"title": "🌐 OFFICIAL WEBSITE", "url": "https://DRRAJESHKHANDELWALIBCOFFICIALofficial.com"},
+    {"title": "💼 GLOBAL BUSINESS ECOSYSTEM", "url": "https://rajeshkhandelwalofficial.com/global-business-ecosystem/"},
+    {"title": "🔗 LINKEDIN", "url": "https://www.linkedin.com/in/rajeshkhandelwalofficial"},
+    {"title": "📸 INSTAGRAM", "url": "https://www.instagram.com/DRRAJESHKHANDELWALIBCOFFICIAL/"},
+    {"title": "💬 WHATSAPP", "url": "https://wa.me/917611967229"},
+    {"title": "💻 SUPREMESETUHUB GITHUB", "url": "https://github.com/RAJESH-KHANDELWAL/SUPREMESETUHUB"},
+]
+PROFILE_SECTIONS = [
+    {"key": "education", "title": "🎓 EDUCATION", "icon": "🎓"},
+    {"key": "career", "title": "🧭 CAREER", "icon": "🧭"},
+    {"key": "work", "title": "💼 WORK", "icon": "💼"},
+    {"key": "business", "title": "🚀 BUSINESS", "icon": "🚀"},
+]
+DOMAIN_NAME = "DRRAJESHKHANDELWALIBCOFFICIAL.com"
 GMAIL_ID_NAME = "DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM"
-TAGLINE = "🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢"
-BIO = "🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢 | 📈 BUSINESS 📈 | ♟️ STRATEGY ♟️ | 💹 INVESTMENT 💹 | 🤝 COLLABORATION 🤝 | 🔗 PARTNERSHIP 🔗 | 🇮🇳 BHARAT 🌏 GLOBAL WORLD | 📩 OPEN FOR DMs 📩"
-PROFILE_PHOTO_URL = ""  # Add the hosted official profile image URL when available.
-COVER_PHOTO_URL = ""  # Add the hosted full-width cover image URL when available.
+CONTACT_VERIFICATION = {
+    "mobile": {"value": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["SMS_OTP"]},
+    "whatsapp": {"value": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["WHATSAPP_OTP_VIA_APPROVED_BUSINESS_API"]},
+    "telegram": {"phone_number": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["TELEGRAM_BOT_CONTACT_SHARING_WITH_USER_CONSENT", "ONE_TIME_ACCOUNT_LINK_TOKEN"]},
+    "email": {"value": "DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM", "status": "PENDING_VERIFICATION", "methods": ["EMAIL_OTP", "EMAIL_MAGIC_LINK"]},
+    "security": {
+        "otp_expiry_seconds": 300,
+        "max_attempts": 5,
+        "rate_limit_required": True,
+        "store_only_otp_hash": True,
+        "never_commit_provider_secrets": True,
+    },
+    "implementation_status": "CONFIGURATION_DEFINED_DELIVERY_AND_VERIFICATION_BACKEND_NOT_YET_CONNECTED",
+}
+TAGLINE = "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR 🧠"
 TAGLINE_ICONS = {
-    "global_business_advisor": {"left": "🌍", "right": "🌍"},
-    "founder_and_ceo": {"left": "🏢", "right": "🏢"},
+    "global_business_coach": {"left": "🌍", "right": "🌍"},
+    "independent_business_consultant": {"left": "🧠", "right": "🧠"},
 }
 GEOGRAPHIC_SCOPE = ["BHARAT", "GLOBAL WORLD"]
+EDUCATION = {
+    "bada_business": {
+        "name": "Bada Business",
+        "start_date": "2024-04-04",
+        "roles": ["IBC - Independent Business Consultant", "BA - Business Advisor"],
+        "learning_areas": [
+            "Idea to IPO", "Business Strategy and Frameworks",
+            "Cash, Growth and Profit", "Mergers and Acquisitions",
+            "Distribution and Expansion", "Franchising and Alliances",
+            "ERP and SOPs", "Leadership and Team Management",
+            "Sales, Marketing and Finance", "Business Operations", "Human Resources", "Customer Relationship Management (CRM)",
+            "Cyber Security", "Digital Marketing", "Email Marketing", "Lead Generation",
+            "Instagram and WhatsApp Marketing", "Startup Scaling", "Investor Pitch Decks",
+            "Business Models", "International Business", "Supply Chain Management",
+            "Advanced Excel and Business Data Analysis", "Stock Market and Financial Planning",
+        ],
+        "url": "https://www.badabusiness.com/digitaldukan/BIRK076336",
+        "official_learning_url": "https://www.badabusiness.com/",
+        "completion_status": "Participation and learning areas recorded; individual course completion/certification not asserted",
+    },
+    "i_digital_preneur": {
+        "name": "I DIGITAL PRENEUR",
+        "learning_areas": [
+            "Digital Marketing", "Personal Branding", "AI Tools",
+            "Content Creation", "Mobile Video Editing",
+            "Video Editing Software", "Social Media Growth",
+            "Content Marketing", "Freelancing and Online Business",
+        ],
+        "url": "https://idigitalpreneur.com/",
+        "premium_plus_url": "https://idigitalpreneur.com/package-details/premium-plus",
+        "completion_status": "Learning areas listed; individual course completion/certification not asserted",
+    },
+}
+CAREER = {
+    "professional_titles": [
+        "GLOBAL BUSINESS COACH",
+        "INDEPENDENT BUSINESS CONSULTANT",
+        "BUSINESS ADVISOR",
+        "FOUNDER & CEO",
+        "REAL ESTATE COACH",
+        "RELATIONSHIP & INTIMACY COACH",
+    ],
+    "professional_associations": [
+        {"name": "Bada Business", "roles": ["IBC", "BA"], "start_date": "2024-04-04", "url": "https://www.badabusiness.com/digitaldukan/BIRK076336"},
+    ],
+    "learning_and_development": [
+        "Business Strategy", "Entrepreneurship", "Leadership",
+        "Sales and Marketing", "Finance and Profitability",
+        "Digital Marketing", "AI and Automation",
+        "Personal Branding", "Content Creation",
+    ],
+}
+WORK = {
+    "youtag_wellness": {
+        "name": "YouTag Wellness",
+        "association_start_date": "2024-04-04",
+        "location": "Jaipur, Rajasthan, India",
+        "recorded_level": "Bronze Level",
+        "owner_context": "User identified Rajesh Khandelwal as owner",
+        "website": "https://www.youtagindia.in/",
+        "company_contact_phone": "+919672427864",
+        "company_support_email": "support@youtagwellness.com",
+        "work_areas": ["Wellness", "Recharges and Services", "E-books", "Fashion", "Grocery", "Cosmetics", "Agriculture"],
+    },
+    "i_digital_preneur": {
+        "name": "I DIGITAL PRENEUR",
+        "work_focus": ["Digital Skills", "Digital Marketing", "Content Creation", "Personal Branding", "Freelancing and Online Business"],
+        "website": "https://idigitalpreneur.com/",
+        "premium_plus_url": "https://idigitalpreneur.com/package-details/premium-plus",
+        "status_note": "Platform and learning focus listed; personal completion and active work status not asserted",
+    },
+}
+BUSINESS = {
+    "youtag_wellness": {
+        "name": "YouTag Wellness",
+        "association_start_date": "2024-04-04",
+        "location": "Jaipur, Rajasthan, India",
+        "level": "Bronze Level",
+        "website": "https://www.youtagindia.in/",
+        "company_contact_phone": "+919672427864",
+        "company_support_email": "support@youtagwellness.com",
+    },
+    "bada_business": {
+        "name": "Bada Business",
+        "association_start_date": "2024-04-04",
+        "roles": ["IBC - Independent Business Consultant", "BA - Business Advisor"],
+        "referral_code": "BIRK076336",
+        "url": "https://www.badabusiness.com/digitaldukan/BIRK076336",
+    },
+    "i_digital_preneur": {
+        "name": "I DIGITAL PRENEUR",
+        "website": "https://idigitalpreneur.com/",
+        "premium_plus_url": "https://idigitalpreneur.com/package-details/premium-plus",
+    },
+}
+
 
 CONNECTED_KEYWORDS = {
     "direct_connections": [
@@ -778,44 +902,42 @@ URL_DIRECTORY = {
     ],
 }
 
-SOCIAL_PROFILES = {
-    "facebook": {"username": "DRRAJESHKHANDELWALIBCOFFICIAL", "url": "https://www.facebook.com/DRRAJESHKHANDELWALIBCOFFICIAL", "verification_status": "proposed_url_not_account_verified"},
-    "instagram": {"username": "DRRAJESHKHANDELWALIBCOFFICIAL", "url": "https://www.instagram.com/DRRAJESHKHANDELWALIBCOFFICIAL/", "verification_status": "proposed_url_not_account_verified"},
-    "linkedin": {"username": "DRRAJESHKHANDELWALIBCOFFICIAL", "url": "https://www.linkedin.com/", "verification_status": "official_profile_url_pending"},
-    "whatsapp": {"username": "DRRAJESHKHANDELWALIBCOFFICIAL", "url": "https://wa.me/917611967229", "phone_number": "+917611967229", "verification_status": "phone_link_from_user_context_username_not_verified"},
-    "youtube": {"username": "DRRAJESHKHANDELWALIBCOFFICIAL", "url": "https://www.youtube.com/@DRRAJESHKHANDELWALIBCOFFICIAL", "verification_status": "proposed_url_not_channel_verified"},
-    "gmail": {"email": "DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM", "url": "https://mail.google.com/", "verification_status": "email_address_name_only_not_mailbox_verified"},
-    "website": {"domain": "drrajeshkhandelwalibcofficial.com", "url": "https://drrajeshkhandelwalibcofficial.com/", "verification_status": "configured_metadata_unverified"}
-}
-
 IDENTITY = {
     "slug": "dr_rajesh_khandelwal_ibc_official",
     "user_id": "supreme-user-dr_rajesh_khandelwal_ibc_official",
     "company_id": "supreme-company-khandelwal-group",
     "business_id": "supreme-business-khandelwal-group",
     "profile_id": "supreme-profile-dr_rajesh_khandelwal_ibc_official",
-    "page_id": "supreme-page-dr_rajesh_khandelwal_ibc_official",
-    "channel_id": "supreme-channel-dr_rajesh_khandelwal_ibc_official",
-    "community_id": "supreme-community-dr_rajesh_khandelwal_ibc_official",
-    "group_id": "supreme-group-dr_rajesh_khandelwal_ibc_official",
+    "page_id": "supreme-page-dr_rajesh_khandelwal_ibc_official_official",
+    "channel_id": "supreme-channel-dr_rajesh_khandelwal_ibc_official_official",
+    "community_id": "supreme-community-dr_rajesh_khandelwal_ibc_official_official",
+    "group_id": "supreme-group-dr_rajesh_khandelwal_ibc_official_official",
     "domain_status": "CONFIGURED_METADATA_UNVERIFIED",
     "scope": "SUPREME",
     "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
     "display_name": DISPLAY_NAME,
-    "bio": BIO,
-    "profile_photo_url": PROFILE_PHOTO_URL,
-    "cover_photo_url": COVER_PHOTO_URL,
+    "bio": "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR 🧠 | 🏢 FOUNDER & CEO 🏢 | 🏡 REAL ESTATE COACH 🏡 | ❤️ RELATIONSHIP & INTIMACY COACH ❤️",
+    "profile_photo_url": "",
+    "cover_photo_url": "",
+    "display_name_max_length": DISPLAY_NAME_MAX_LENGTH,
+    "education": EDUCATION,
+    "career": CAREER,
+    "work": WORK,
+    "business": BUSINESS,
+    "username_max_length": USERNAME_MAX_LENGTH,
+    "profile_links": PROFILE_LINKS,
+    "profile_sections": PROFILE_SECTIONS,
     "brand_icons": BRAND_ICONS,
     "username": USERNAME,
     "domain_name": DOMAIN_NAME,
     "gmail_id_name": GMAIL_ID_NAME,
+    "contact_verification": CONTACT_VERIFICATION,
     "tagline": TAGLINE,
     "tagline_icons": TAGLINE_ICONS,
     "geographic_scope": GEOGRAPHIC_SCOPE,
     "connected_keywords": CONNECTED_KEYWORDS,
     "extended_connected_keywords": EXTENDED_CONNECTED_KEYWORDS,
     "url_directory": URL_DIRECTORY,
-    "social_profiles": SOCIAL_PROFILES,
     "coverage_note": "Extensible cross-sector keyword and official-resource directory for Bharat and global markets. URLs are curated official references; live reachability, API access, eligibility, and service availability are not guaranteed by inclusion."
 }
 
