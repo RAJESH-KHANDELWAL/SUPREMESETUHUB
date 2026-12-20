@@ -4,7 +4,15 @@ on:
   push:
     paths:
       - "backend/role/**"
+      - "backend/permission/**"
+      - "backend/organization/**"
+      - "backend/team/**"
+      - "backend/membership/**"
+      - "backend/department/**"
+      - "backend/business/**"
+      - "backend/project/**"
       - "backend/access/**"
+      - "backend/test/test_singular_domain_services.py"
       - "backend/continuous_integration/**/ci_backend_supreme*/**"
       - "backend/continuous_integration/**/ci_rajeshkhandelwalofficial/**"
       - "backend/continuous_integration/**/ci_rajeshkhandelwal/**"
@@ -18,7 +26,15 @@ on:
   pull_request:
     paths:
       - "backend/role/**"
+      - "backend/permission/**"
+      - "backend/organization/**"
+      - "backend/team/**"
+      - "backend/membership/**"
+      - "backend/department/**"
+      - "backend/business/**"
+      - "backend/project/**"
       - "backend/access/**"
+      - "backend/test/test_singular_domain_services.py"
       - "backend/continuous_integration/**/ci_backend_supreme*/**"
       - "backend/py/global_ecosystem/ci_backend_supreme_ecosystem.py"
       - "backend/php/global_ecosystem/ci_backend_supreme_ecosystem.php"
@@ -45,6 +61,12 @@ jobs:
       - run: python -m pip install pytest
       - name: Run role and access contract tests
         run: python -m pytest -q backend/test/global_test_ecosystem/test_backend_supreme_ci_ecosystem.py backend/test/global_test_ecosystem/test_role_access_ecosystem.py
+      - name: Run singular domain service regression tests
+        env:
+          PYTHONPATH: .
+        run: python -m pytest -q backend/test/test_singular_domain_services.py
+      - name: Compile singular domain modules
+        run: python -m compileall -q backend/role backend/permission backend/organization backend/team backend/membership backend/department backend/business backend/project
       - name: Compile Python CI modules
         run: python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme/ci_backend_supreme.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme_ecosystem/ci_backend_supreme_ecosystem.py backend/py/global_ecosystem/ci_backend_supreme_ecosystem.py
       - name: Run four individual profile contract tests
