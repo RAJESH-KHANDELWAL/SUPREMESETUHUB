@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths:
       - "backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_wifi_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/**"
 
 permissions:
   contents: read
@@ -23,10 +23,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run Backend Global WiFi Python tests
+      - name: Run canonical Backend Global WiFi CI suites
         env:
           PYTHONPATH: .
-        run: python -m unittest backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/py/test_backend_global_wifi_ecosystem.py
+        run: python backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.py all
+      - name: Run Backend Global WiFi Python contract tests
+        run: python backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/py/test_backend_global_wifi_ecosystem.py
 
   backend-global-wifi-php:
     runs-on: ubuntu-latest
@@ -35,8 +37,9 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
-      - name: Validate PHP entry point and test
+      - name: Run canonical Backend Global WiFi PHP CI suites
+        run: php backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.php all
+      - name: Validate and run Backend Global WiFi PHP contract test
         run: |
-          php -l backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.php
           php -l backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/php/test_backend_global_wifi_ecosystem.php
           php backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/php/test_backend_global_wifi_ecosystem.php
