@@ -7,7 +7,9 @@
 - **USERNAME LIMIT:** 280 CHARACTERS
 - **PROFILE URL:** https://drrajeshkhandelwalibcofficial.com
 - **USER ID:** `USR-7AD11C3BDCCDB5F9`
-- **PROFILE ID:** `supreme-profile-dr_rajesh_khandelwal_ibc_official`
+- **PROFILE ID:** `PRO-6A3D91C8E4B725F0`
+- **PROFILE PHOTO:** ASSET NOT PROVIDED — URL FIELD READY
+- **COVER PHOTO:** ASSET NOT PROVIDED — FULL-WIDTH DISPLAY FIELD READY
 - **COMPANY ID:** `supreme-company-khandelwal-group` (shared company)
 - **BUSINESS ID:** `supreme-business-khandelwal-group` (shared business)
 - **PAGE ID:** `supreme-page-dr_rajesh_khandelwal_ibc_official`
