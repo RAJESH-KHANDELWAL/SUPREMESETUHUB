@@ -11,6 +11,7 @@ on:
       - "backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
       - ".github/workflows/workflow_wifi_ecosystem.yml"
       - "backend/.github/workflows/workflow_wifi_ecosystem.yml"
@@ -34,6 +35,7 @@ on:
       - "backend/provider/global_ecosystem/global_provider_ecosystem/global_wifi_provider_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/**"
       - ".github/workflows/workflow_wifi_ecosystem.yml"
       - "backend/.github/workflows/workflow_wifi_ecosystem.yml"
@@ -84,6 +86,10 @@ jobs:
         env:
           PYTHONPATH: .
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/ci_global_wifi_ecosystem/ci_global_wifi_ecosystem.py all
+      - name: Run backend global WiFi sibling CI entry point
+        env:
+          PYTHONPATH: .
+        run: python backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.py all
 
   wifi-php:
     name: Run WiFi ecosystem PHP contracts
@@ -108,6 +114,10 @@ jobs:
         run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/ci_global_wifi_ecosystem/ci_global_wifi_ecosystem.php all
       - name: Run backend global WiFi PHP entry point
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/ci_global_wifi_ecosystem/ci_global_wifi_ecosystem.php all
+      - name: Validate backend global WiFi sibling PHP entry point
+        run: php -l backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.php
+      - name: Run backend global WiFi sibling PHP entry point
+        run: php backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.php all
 
   wifi-ci-layout:
     name: Verify root/backend CI entry points and all test suites
@@ -126,6 +136,9 @@ jobs:
             test -f "${base}/ci_global_wifi_ecosystem/ci_global_wifi_ecosystem.py"
             test -f "${base}/ci_global_wifi_ecosystem/ci_global_wifi_ecosystem.php"
           done
+          test -f backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/README.md
+          test -f backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.py
+          test -f backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.php
           test -f backend/wifi/global_ecosystem/global_wifi_ecosystem/test/py/test_catalog.py
           test -f backend/wifi/global_ecosystem/global_wifi_ecosystem/test/php/test_manager.php
           test -f backend/core/global_ecosystem/global_core_ecosystem/global_wifi_core_ecosystem/test/py/test_contract.py
