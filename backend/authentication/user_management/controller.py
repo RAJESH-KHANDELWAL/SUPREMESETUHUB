@@ -1,10 +1,10 @@
-"""User controller layer."""
+"""User controller layer inside the unified authentication package."""
 
-from backend.users.service import UserService
+from backend.authentication.user_management.service import UserService
 
 
 class UserController:
-    """Coordinate API requests with UserService."""
+    """Coordinate account requests with UserService."""
 
     def __init__(self):
         self.service = UserService()
@@ -16,7 +16,6 @@ class UserController:
         user = self.service.create_user(**kwargs)
         return self.service.save_user(user)
 
-    # Backward-compatible alias for existing internal callers.
     def register(self, **kwargs):
         return self.signup(**kwargs)
 
@@ -36,10 +35,7 @@ class UserController:
         return self.service.search_user_by_username(username)
 
     def verify_password(self, username, password):
-        return self.service.verify_user_password(
-            username,
-            password,
-        )
+        return self.service.verify_user_password(username, password)
 
 
 __all__ = ["UserController"]

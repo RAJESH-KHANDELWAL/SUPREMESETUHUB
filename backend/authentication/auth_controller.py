@@ -1,6 +1,6 @@
 """Authentication controller layer."""
 
-from backend.auth.service import AuthenticationService
+from backend.authentication.auth_service import AuthenticationService
 
 
 class AuthenticationController:

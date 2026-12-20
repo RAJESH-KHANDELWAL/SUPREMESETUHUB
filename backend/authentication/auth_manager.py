@@ -1,4 +1,4 @@
-from backend.auth.controller import AuthenticationController
+from backend.authentication.auth_controller import AuthenticationController
 
 
 class AuthenticationManager:

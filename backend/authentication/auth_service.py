@@ -7,10 +7,10 @@ import hashlib
 import secrets
 from datetime import datetime, timedelta, timezone
 
-from backend.auth.model import AuthenticationInfo
+from backend.authentication.auth_model import AuthenticationInfo
 from backend.database.service import DatabaseService
 from backend.identity.service import IdentityService
-from backend.users.service import UserService
+from backend.authentication.user_management.service import UserService
 
 
 class AuthenticationService:
