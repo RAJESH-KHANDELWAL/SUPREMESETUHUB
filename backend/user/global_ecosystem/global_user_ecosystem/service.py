@@ -1,3 +1,3 @@
-"""Compatibility export for the canonical user service."""
-from backend.users.service import UserService
+"""Compatibility export for the canonical authentication user service."""
+from backend.authentication.user_management.service import UserService
 __all__ = ["UserService"]
