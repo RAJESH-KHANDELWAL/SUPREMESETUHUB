@@ -4,7 +4,15 @@ on:
   push:
     paths:
       - "backend/role/**"
+      - "backend/permission/**"
+      - "backend/organization/**"
+      - "backend/team/**"
+      - "backend/membership/**"
+      - "backend/department/**"
+      - "backend/business/**"
+      - "backend/project/**"
       - "backend/access/**"
+      - "backend/test/test_singular_domain_services.py"
       - "backend/continuous_integration/**/ci_backend_supreme*/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_supreme_owner_admin_profiles/**"
       - "backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/**"
