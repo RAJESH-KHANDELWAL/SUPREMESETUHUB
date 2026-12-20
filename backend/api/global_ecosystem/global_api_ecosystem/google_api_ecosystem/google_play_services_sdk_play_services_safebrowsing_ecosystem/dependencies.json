@@ -1,0 +1,7 @@
+{
+  "maven_coordinate": "com.google.android.gms:play-services-safebrowsing:16.0.0",
+  "artifact_id": "play-services-safebrowsing",
+  "listed_version": "16.0.0",
+  "transitive_dependencies": "NOT_CAPTURED",
+  "note": "Only the source-listed coordinate and version are recorded; dependency graph not inferred."
+}
