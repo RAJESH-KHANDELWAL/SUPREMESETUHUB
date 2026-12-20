@@ -55,3 +55,8 @@ An API name in the Developer Console is not proof that the current organization 
 `ADAPTER_SCAFFOLD` and `OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING` describe repository evidence only. Neither means an Adobe account has issued a token, API access is enabled, a product endpoint has been called, or production readiness has been established.
 
 See `ADOBE_API_IMPLEMENTATION_STATUS.md` for the current evidence matrix, endpoint counts, blockers, and production sign-off criteria.
+
+
+## Official API catalog expansion
+
+The auditable discovery ledger is `official_api_catalog_inventory.json`. It tracks Adobe-owned catalog surfaces, candidate API families, classification rules, current coverage boundaries, and the next reconciliation steps. Candidate APIs are not counted as verified families until an Adobe-owned API reference is confirmed. Events, Plugins, SDKs, App Builder and Runtime are tracked separately from APIs.
