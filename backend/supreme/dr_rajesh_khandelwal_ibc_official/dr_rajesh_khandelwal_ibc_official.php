@@ -4,14 +4,14 @@ declare(strict_types=1);
 
 return [
     'slug' => 'dr_rajesh_khandelwal_ibc_official',
-    'user_id' => 'supreme-user-dr_rajesh_khandelwal_ibc_official',
+    'user_id' => 'USR-7AD11C3BDCCDB5F9',
     'company_id' => 'supreme-company-khandelwal-group',
     'business_id' => 'supreme-business-khandelwal-group',
     'profile_id' => 'supreme-profile-dr_rajesh_khandelwal_ibc_official',
-    'page_id' => 'supreme-page-dr_rajesh_khandelwal_ibc_official_official',
-    'channel_id' => 'supreme-channel-dr_rajesh_khandelwal_ibc_official_official',
-    'community_id' => 'supreme-community-dr_rajesh_khandelwal_ibc_official_official',
-    'group_id' => 'supreme-group-dr_rajesh_khandelwal_ibc_official_official',
+    'page_id' => 'supreme-page-dr_rajesh_khandelwal_ibc_official',
+    'channel_id' => 'supreme-channel-dr_rajesh_khandelwal_ibc_official',
+    'community_id' => 'supreme-community-dr_rajesh_khandelwal_ibc_official',
+    'group_id' => 'supreme-group-dr_rajesh_khandelwal_ibc_official',
     'domain_status' => 'CONFIGURED_METADATA_UNVERIFIED',
     'scope' => 'SUPREME',
     'status' => 'INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED',
@@ -24,7 +24,7 @@ return [
     'brand_icons' => ['left' => '👑', 'right' => '👑'],
     'username' => 'DRRAJESHKHANDELWALIBCOFFICIAL',
     'profile_links' => [
-        ['title' => '🌐 OFFICIAL WEBSITE', 'url' => 'https://DRRAJESHKHANDELWALIBCOFFICIALofficial.com'],
+        ['title' => '🌐 OFFICIAL WEBSITE', 'url' => 'https://drrajeshkhandelwalibcofficial.com'],
         ['title' => '💼 GLOBAL BUSINESS ECOSYSTEM', 'url' => 'https://rajeshkhandelwalofficial.com/global-business-ecosystem/'],
         ['title' => '🔗 LINKEDIN', 'url' => 'https://www.linkedin.com/in/rajeshkhandelwalofficial'],
         ['title' => '📸 INSTAGRAM', 'url' => 'https://www.instagram.com/DRRAJESHKHANDELWALIBCOFFICIAL/'],
@@ -83,7 +83,7 @@ return [
         ['key' => 'work', 'title' => '💼 WORK', 'icon' => '💼'],
         ['key' => 'business', 'title' => '🚀 BUSINESS', 'icon' => '🚀'],
     ],
-    'domain_name' => 'DRRAJESHKHANDELWALIBCOFFICIAL.com',
+    'domain_name' => 'drrajeshkhandelwalibcofficial.com',
     'gmail_id_name' => 'DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM',
     'contact_verification' => [
         'mobile' => ['value' => '+917611967229', 'status' => 'PENDING_VERIFICATION', 'methods' => ['SMS_OTP']],
@@ -93,7 +93,7 @@ return [
         'security' => ['otp_expiry_seconds' => 300, 'max_attempts' => 5, 'rate_limit_required' => true, 'store_only_otp_hash' => true, 'never_commit_provider_secrets' => true],
         'implementation_status' => 'CONFIGURATION_DEFINED_DELIVERY_AND_VERIFICATION_BACKEND_NOT_YET_CONNECTED',
     ],
-    'tagline' => '🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠',
+    'tagline' => '🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR 🧠',
     'tagline_icons' => [
         'global_business_coach' => ['left' => '🌍', 'right' => '🌍'],
         'independent_business_consultant' => ['left' => '🧠', 'right' => '🧠'],
