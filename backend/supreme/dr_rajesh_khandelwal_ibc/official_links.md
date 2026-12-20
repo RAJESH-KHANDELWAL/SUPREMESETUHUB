@@ -15,11 +15,6 @@
   - 🎓 **PREMIUM PLUS COURSE INFORMATION:** https://idigitalpreneur.com/package-details/premium-plus
   - ⚠️ The course-information URL is not confirmed as a personal referral link. Do not substitute the generic company homepage.
 
-## 🏢 COMPANY INFORMATION PAGES
-- 📚 **BADA BUSINESS OFFICIAL WEBSITE:** https://www.badabusiness.com/
-- 🌿 **YOUTAG OFFICIAL WEBSITE:** NOT LISTED AS A PERSONAL REFERRAL LINK.
-- 💻 **I DIGITAL PRENEUR OFFICIAL WEBSITE:** NOT LISTED AS A PERSONAL REFERRAL LINK.
-
 ## 🌐 SOCIAL & COMMUNICATION LINKS
 - 🔗 **LINKEDIN:** https://www.linkedin.com/in/rajeshkhandelwalofficial
 - 📸 **INSTAGRAM:** https://www.instagram.com/DRRAJESHKHANDELWALIBC/
