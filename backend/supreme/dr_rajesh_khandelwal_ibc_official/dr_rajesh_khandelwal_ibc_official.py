@@ -43,6 +43,7 @@ TAGLINE_ICONS = {
     "founder_ceo": {"left": "🏢", "right": "🏢"},
 }
 GEOGRAPHIC_SCOPE = ["BHARAT", "GLOBAL WORLD"]
+BUSINESS_KEYWORDS = ["BUSINESS","ENTREPRENEURSHIP","COMMERCE","INDUSTRY","CORPORATE","LEADERSHIP","MANAGEMENT","STRATEGY","INNOVATION","GROWTH","INVESTMENT","FINANCE","CAPITAL","MARKETS","TRADE","TECHNOLOGY","DIGITAL","AI","AUTOMATION","SOFTWARE","INTERNATIONAL","EXPORT","IMPORT","LOGISTICS","SUPPLYCHAIN","CONSULTING","ADVISORY","PARTNERSHIP","COLLABORATION","FRANCHISE","BRANDING","MARKETING","SALES","CUSTOMER","DISTRIBUTION"]
 EDUCATION = {
     "bada_business": {
         "name": "Bada Business",
@@ -927,6 +928,8 @@ IDENTITY = {
     "career": CAREER,
     "work": WORK,
     "business": BUSINESS,
+    "business_keywords": BUSINESS_KEYWORDS,
+    "collaboration": {"status": "OPEN", "partnership": "OPEN", "direct_messages": "OPEN"},
     "username_max_length": USERNAME_MAX_LENGTH,
     "profile_links": PROFILE_LINKS,
     "profile_sections": PROFILE_SECTIONS,
