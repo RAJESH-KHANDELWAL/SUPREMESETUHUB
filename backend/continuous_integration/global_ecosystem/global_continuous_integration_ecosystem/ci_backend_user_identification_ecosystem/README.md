@@ -1,6 +1,6 @@
 # Backend User Identification CI Ecosystem
 
-The CI layout follows the nested entry-point pattern used by the Google CI ecosystem. The canonical Python/PHP entry points are under `ci_backend_user_identification_ecosystem/`; the original top-level Python/PHP files remain compatibility launchers.
+The CI layout follows the nested entry-point pattern used by the Google CI ecosystem. The canonical Python/PHP entry points are under `ci_backend_user_identification_ecosystem/`; the original top-level Python/PHP files remain the shared execution engine invoked by the nested entry points.
 
 ## Canonical entry points
 
