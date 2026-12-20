@@ -31,7 +31,7 @@ class ContractOperationTests(unittest.TestCase):
             str(self.contract), "Get agreement", path_params={"agreementId": "a/b c"}
         )
         self.assertEqual(result, {"ok": True})
-        self.assertEqual(self.calls[0][0], ("GET", "/api/v6/agreements/a%2Fb%20c"))
+        self.assertEqual(self.calls[0][0], ("GET", "api/v6/agreements/a%2Fb%20c"))
 
     def test_rejects_missing_path_parameter(self):
         with self.assertRaisesRegex(ValueError, "Path parameter mismatch"):
@@ -48,7 +48,7 @@ class ContractOperationTests(unittest.TestCase):
         self.client.request_catalog_operation(
             str(self.contract), "Create agreement", json_body={"name": "test"}
         )
-        self.assertEqual(self.calls[0][0], ("POST", "/api/v6/agreements"))
+        self.assertEqual(self.calls[0][0], ("POST", "api/v6/agreements"))
         self.assertEqual(self.calls[0][1]["json_body"], {"name": "test"})
 
 
