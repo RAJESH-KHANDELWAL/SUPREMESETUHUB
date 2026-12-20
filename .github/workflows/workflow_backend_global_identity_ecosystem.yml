@@ -10,7 +10,7 @@ on:
       - "backend/test/test_identity.py"
       - "backend/test/test_identity_gate.py"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_identity_ecosystem/**
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_identity_ecosystem/**""
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_identity_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_identity_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_identity_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_identity_ecosystem/**"
@@ -48,7 +48,7 @@ on:
       - "backend/test/test_identity.py"
       - "backend/test/test_identity_gate.py"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_identity_ecosystem/**
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_identity_ecosystem/**""
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_identity_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_identity_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_identity_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_identity_ecosystem/**"
