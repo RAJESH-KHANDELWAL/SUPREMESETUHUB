@@ -39,3 +39,11 @@
 - **CONNECT:** BUILD PROFESSIONAL RELATIONSHIPS AND COLLABORATION OPPORTUNITIES.
 
 **RECORDING NOTE:** Platform, brand, work type, description, about information and personal links are shown separately. Legal company names, employment status, credentials and outcomes are not claimed unless independently verified.
+
+---
+
+## 🌟 BRAND TAGLINE
+
+🌱 **LIFE** | ❤️ **HEALTH** | 💰 **WEALTH** | 🌿 **WELLNESS** | 🚀 **CAREER**
+
+**EMPOWERING PEOPLE TO GROW IN LIFE, HEALTH, WEALTH, WELLNESS & CAREER.**
