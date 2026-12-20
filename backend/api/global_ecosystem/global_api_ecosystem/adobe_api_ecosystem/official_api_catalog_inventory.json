@@ -48,14 +48,14 @@
     "The Adobe Developer Console catalog is dynamic and availability is license/permission dependent; account-specific availability must remain NOT_VERIFIED until checked in the user's console."
   ],
   "current_repository_scope": {
-    "selected_api_families": 8,
-    "recorded_endpoint_entries": 155,
+    "selected_api_families": 9,
+    "recorded_endpoint_entries": 162,
     "endpoint_catalog_status": "PARTIAL_REFERENCE_CATALOG",
     "selected_families_exhaustively_reconciled": false,
     "all_adobe_api_families_exhaustively_discovered": false,
     "account_entitlements_verified": false,
     "live_api_access_verified": false,
-    "confirmed_additional_api_families_not_yet_integrated": 1
+    "confirmed_additional_api_families_not_yet_integrated": 0
   },
   "existing_selected_families": [
     {
@@ -105,20 +105,15 @@
       "name": "Adobe OAuth / Identity",
       "documentation": "https://developer.adobe.com/developer-console/docs/guides/authentication/",
       "catalog_entries": 1
+    },
+    {
+      "id": "adobe_analytics_api_ecosystem",
+      "name": "Adobe Analytics API 2.0",
+      "documentation": "https://developer.adobe.com/analytics-apis/docs/2.0/",
+      "catalog_entries": 7
     }
   ],
   "additional_discovery_candidates": [
-    {
-      "name": "Adobe Analytics API",
-      "source": "https://developer.adobe.com/analytics-apis/docs/2.0/",
-      "evidence": "Adobe's official Analytics 2.0 API documentation identifies a collection of REST APIs; the endpoint guide enumerates endpoint groups including Annotations, Calculated Metrics, Classifications, Cloud Locations, Data Feeds, Data Repair, Data Sources, Data Warehouse, Dimensions, Discovery, Projects, Reporting and Report Suites.",
-      "classification": "OFFICIAL_REST_API_FAMILY_CONFIRMED",
-      "status": "OFFICIAL_REFERENCE_CONFIRMED_CONTRACT_NOT_YET_CREATED",
-      "api_version": "2.0",
-      "endpoint_guide": "https://developer.adobe.com/analytics-apis/docs/2.0/guides/endpoints/",
-      "authentication": "OAuth User or OAuth Server-to-Server; product-profile permissions required",
-      "important_lifecycle_note": "Adobe Analytics API 1.4 and WSSE authentication were shut down on 2026-08-31; do not implement 1.4."
-    },
     {
       "name": "Photoshop APIs",
       "source": "https://developer.adobe.com/creative-cloud/",
@@ -170,7 +165,7 @@
     }
   ],
   "next_audit_steps": [
-    "Create an Adobe Analytics API 2.0 family contract from the official endpoint guides; do not include retired Analytics API 1.4 or WSSE authentication.",
+    "Expand the Adobe Analytics API 2.0 contract beyond its initial seven verified routes using the individual official endpoint guides.",
     "Review the full Adobe Developer APIs directory and capture every API product card and its official documentation URL.",
     "Cross-check each candidate against Developer Console's APIs tab and classify account/license-gated offerings separately.",
     "Separate APIs from Events, Plugins, SDK downloads, App Builder and Runtime.",
