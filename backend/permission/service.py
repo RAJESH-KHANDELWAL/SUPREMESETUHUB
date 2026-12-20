@@ -28,7 +28,7 @@ from typing import Any, Dict, List, Optional
 
 from backend.database.service import DatabaseService
 
-from backend.permissions.model import (
+from backend.permission.model import (
     Permission,
     SupremeOwnerPermission,
     SystemPermission,

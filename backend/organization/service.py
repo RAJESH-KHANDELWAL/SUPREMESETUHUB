@@ -1,5 +1,5 @@
 from backend.database.service import DatabaseService
-from backend.organizations.model import Organization
+from backend.organization.model import Organization
 
 
 class OrganizationService:

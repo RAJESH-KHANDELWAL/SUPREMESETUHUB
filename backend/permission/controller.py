@@ -20,8 +20,8 @@ PermissionService.
 
 from typing import Any, Optional
 
-from backend.permissions.model import Permission
-from backend.permissions.service import PermissionService
+from backend.permission.model import Permission
+from backend.permission.service import PermissionService
 
 
 # =========================================================

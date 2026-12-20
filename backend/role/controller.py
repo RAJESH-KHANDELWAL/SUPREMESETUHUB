@@ -1,4 +1,4 @@
-from backend.roles.service import RoleService
+from backend.role.service import RoleService
 
 
 class RoleController:

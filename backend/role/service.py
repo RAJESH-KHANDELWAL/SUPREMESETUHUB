@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from backend.database.service import DatabaseService
-from backend.roles.model import Role
+from backend.role.model import Role
 
 
 class RoleService:

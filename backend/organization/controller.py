@@ -1,4 +1,4 @@
-from backend.organizations.service import OrganizationService
+from backend.organization.service import OrganizationService
 
 
 class OrganizationController:
