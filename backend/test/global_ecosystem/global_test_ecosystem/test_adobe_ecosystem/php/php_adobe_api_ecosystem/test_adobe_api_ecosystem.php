@@ -20,6 +20,7 @@ foreach ($catalog as $item) {
 }
 
 $expectedCounts = [
+    'adobe_analytics_api_ecosystem' => 7,
     'adobe_acrobat_sign_api_ecosystem' => 26,
     'adobe_commerce_api_ecosystem' => 13,
     'adobe_creative_cloud_assets_api_ecosystem' => 49,
@@ -48,7 +49,7 @@ foreach ($expectedCounts as $family => $expectedCount) {
     }
     $total += $actualCount;
 }
-if ($total !== 155) {
+if ($total !== 162) {
     throw new RuntimeException('Adobe API endpoint catalog total mismatch.');
 }
 
@@ -106,4 +107,4 @@ if ($oauthProvider->getAccessToken() !== 'offline-test-token-2' || $oauthCalls !
     throw new RuntimeException('Adobe OAuth token expiry renewal test failed.');
 }
 
-echo "ADOBE API PHP TESTS: PASS (8 families, 155 partial catalog entries)\n";
+echo "ADOBE API PHP TESTS: PASS (9 families, 162 partial catalog entries)\n";
