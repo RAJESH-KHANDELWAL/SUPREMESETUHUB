@@ -122,8 +122,9 @@ class AdobeApiClient:
             if not isinstance(value, str) or not value:
                 raise ValueError(f"Path parameter {key!r} must be a non-empty string")
             path = path.replace("{" + key + "}", quote(value, safe=""))
-        if "://" in path or path.startswith(("/", "\\\\")):
-            raise ValueError("Catalog path must be a relative API path")
+        if "://" in path or any(part == ".." for part in path.split("/")):
+            raise ValueError("Catalog path must be a safe relative API path")
+        path = path.lstrip("/")
         if method.upper() in {"GET", "HEAD", "OPTIONS"} and json_body is not None:
             raise ValueError(f"{method.upper()} catalog operations do not accept a JSON body")
         return self.request(
