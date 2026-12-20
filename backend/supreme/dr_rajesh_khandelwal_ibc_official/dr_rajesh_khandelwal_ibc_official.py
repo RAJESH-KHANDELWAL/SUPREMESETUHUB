@@ -8,7 +8,7 @@ BRAND_ICONS = {"left": "👑", "right": "👑"}
 USERNAME = "DRRAJESHKHANDELWALIBCOFFICIAL"
 PROFILE_ID = "supreme-profile-dr_rajesh_khandelwal_ibc_official"
 PROFILE_LINKS = [
-    {"title": "🌐 OFFICIAL WEBSITE", "url": "https://DRRAJESHKHANDELWALIBCOFFICIALofficial.com"},
+    {"title": "🌐 OFFICIAL WEBSITE", "url": "https://drrajeshkhandelwalibcofficial.com"},
     {"title": "💼 GLOBAL BUSINESS ECOSYSTEM", "url": "https://rajeshkhandelwalofficial.com/global-business-ecosystem/"},
     {"title": "🔗 LINKEDIN", "url": "https://www.linkedin.com/in/rajeshkhandelwalofficial"},
     {"title": "📸 INSTAGRAM", "url": "https://www.instagram.com/DRRAJESHKHANDELWALIBCOFFICIAL/"},
@@ -21,7 +21,7 @@ PROFILE_SECTIONS = [
     {"key": "work", "title": "💼 WORK", "icon": "💼"},
     {"key": "business", "title": "🚀 BUSINESS", "icon": "🚀"},
 ]
-DOMAIN_NAME = "DRRAJESHKHANDELWALIBCOFFICIAL.com"
+DOMAIN_NAME = "drrajeshkhandelwalibcofficial.com"
 GMAIL_ID_NAME = "DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM"
 CONTACT_VERIFICATION = {
     "mobile": {"value": "+917611967229", "status": "PENDING_VERIFICATION", "methods": ["SMS_OTP"]},
@@ -904,14 +904,14 @@ URL_DIRECTORY = {
 
 IDENTITY = {
     "slug": "dr_rajesh_khandelwal_ibc_official",
-    "user_id": "supreme-user-dr_rajesh_khandelwal_ibc_official",
+    "user_id": "USR-7AD11C3BDCCDB5F9",
     "company_id": "supreme-company-khandelwal-group",
     "business_id": "supreme-business-khandelwal-group",
     "profile_id": "supreme-profile-dr_rajesh_khandelwal_ibc_official",
-    "page_id": "supreme-page-dr_rajesh_khandelwal_ibc_official_official",
-    "channel_id": "supreme-channel-dr_rajesh_khandelwal_ibc_official_official",
-    "community_id": "supreme-community-dr_rajesh_khandelwal_ibc_official_official",
-    "group_id": "supreme-group-dr_rajesh_khandelwal_ibc_official_official",
+    "page_id": "supreme-page-dr_rajesh_khandelwal_ibc_official",
+    "channel_id": "supreme-channel-dr_rajesh_khandelwal_ibc_official",
+    "community_id": "supreme-community-dr_rajesh_khandelwal_ibc_official",
+    "group_id": "supreme-group-dr_rajesh_khandelwal_ibc_official",
     "domain_status": "CONFIGURED_METADATA_UNVERIFIED",
     "scope": "SUPREME",
     "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
