@@ -5,14 +5,14 @@ Repository ref: `main`
 
 ## Verified public-documentation and repository baseline
 
-- Selected API families represented in this repository: **9/9**; this is a repository scope count, **not** an exhaustive inventory of all Adobe APIs.
-- Machine-readable family contracts: **9/9**.
-- Family Python adapters and managers: **9/9**.
-- Family PHP managers: **9/9**.
-- Family offline contract tests: **9/9**.
-- Endpoint catalog entries currently recorded: **162 total** across the nine contracts.
+- Selected API families represented in this repository: **10/10**; this is a repository scope count, **not** an exhaustive inventory of all Adobe APIs.
+- Machine-readable family contracts: **10/10**.
+- Family Python adapters and managers: **10/10**.
+- Family PHP managers: **10/10**.
+- Family offline contract tests: **10/10**.
+- Endpoint catalog entries currently recorded: **176 total** across the nine contracts.
 - Endpoint catalog audit classification: **PARTIAL_NOT_FULL_REFERENCE_ENUMERATION** for every family.
-- Public Adobe documentation references for the selected families: **9/9**.
+- Public Adobe documentation references for the selected families: **10/10**.
 - Exhaustive inventory of all Adobe Developer Console APIs, Events, SDKs and services: **NOT VERIFIED**; Adobe's catalogue is dynamic and license/permission-gated (https://developer.adobe.com/developer-console/docs/guides/apis-and-services).
 - Adobe account entitlements and product profiles verified: **0/9**.
 - Authenticated live API smoke tests: **0/9**.
@@ -210,3 +210,14 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 - Adobe's current access gate remains applicable: Stock for Enterprise or approved Affiliate/program access, with required organization role/approval. See https://developer.adobe.com/stock/docs/getting-started/.
 - **Audit result:** public-documentation endpoint enumeration for the reviewed Adobe Stock reference surfaces is complete. This does not establish private/undocumented API coverage, the user's eligibility, credentials, token issuance, or live API connectivity. No API request was sent and no asset was licensed or purchased.
 - **Next implementation step:** create the canonical Adobe Stock family contract, Python/PHP manager/adapter and offline contract tests from this audited operation inventory, preserving operation-specific auth and non-retryable licensing semantics.
+
+
+## Adobe Stock API family integration — 2026-12-21
+
+- Added `adobe_stock_api_ecosystem/` using the existing Adobe family folder convention: `api_contract.json`, `manager.py`, `manager.php`, `README.md`, `__init__.py`, and `test/test_contract.py`.
+- Contract registered 14 documented method/path operations across 10 distinct paths. Method breakdown: GET 10, POST 3, DELETE 1. The audit source remains `adobe_stock_api_endpoint_audit.json`.
+- Registered Adobe Stock as the tenth selected family in `adobe_api_ecosystem.py` and `official_api_catalog_inventory.json`. Selected-scope totals are now **10 families / 176 endpoint records** (162 existing + 14 Stock).
+- Authentication boundaries are recorded per operation: required `x-api-key` and `x-Product`; bearer token optional for search/metadata/category operations and required for licensing/member/Enterprise report operations; download uses the token query parameter on Adobe's returned download URL.
+- The family managers are metadata/readiness managers only. The shared Adobe transport requires a bearer token on every call and assumes one host, so it is not incorrectly reused for Stock's mixed-token and separate download-host behavior.
+- Offline tests are authored for count, source attribution, method breakdown, authentication boundaries and no-auto-retry safeguards. They have **not yet been executed in GitHub Actions or a local runtime**.
+- Account entitlement, Developer Console product availability, credentials, token issuance and live Stock API access remain **NOT VERIFIED**. No licensing/purchase/report mutation or live request was performed.
