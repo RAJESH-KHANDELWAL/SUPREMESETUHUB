@@ -347,7 +347,7 @@
       "name": "Adobe Stock API",
       "url": "https://developer.adobe.com/stock/docs/api/",
       "classification": "OFFICIAL_REST_API_REFERENCE_CONFIRMED",
-      "next_step": "Enumerate Search, Files, Category Tree, Content Info/License, Member Profile/License History and Enterprise Report CSV operations; verify Enterprise/Affiliate eligibility."
+      "next_step": "Public endpoint audit completed: 14 documented method/path operations across 10 paths recorded in adobe_stock_api_endpoint_audit.json. Next: build canonical family contract, Python/PHP managers and offline tests; verify Enterprise/Affiliate eligibility separately."
     }
   ]
 }
