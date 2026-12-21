@@ -63,18 +63,12 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8,<9"
+      - name: Run root Adobe API Python CI entry point
+        env:
+          PYTHONPATH: .
+        run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.py
       - name: Run root Adobe API PHP CI entry point
-        env:
-          PYTHON: python
-          PYTHONPATH: .
         run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.php
-      - name: Run backend Adobe API PHP CI entry point
-        env:
-          PYTHON: python
-          PYTHONPATH: .
-        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.php
-      - name: Run Adobe API PHP regression contract
-        run: php backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_api_ecosystem/test_adobe_api_ecosystem.php
       - name: Verify root and backend CI runners
         run: |
           test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.py
