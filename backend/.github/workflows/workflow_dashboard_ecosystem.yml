@@ -6,6 +6,7 @@ on:
     paths:
       - "backend/dashboard/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_dashboard_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_dashboard_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_dashboard_ecosystem/**"
       - ".github/workflows/workflow_dashboard_ecosystem.yml"
       - "backend/.github/workflows/workflow_dashboard_ecosystem.yml"
