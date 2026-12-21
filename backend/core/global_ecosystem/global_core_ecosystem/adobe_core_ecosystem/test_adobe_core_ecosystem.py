@@ -17,6 +17,28 @@ def test_catalog_and_domain_inventory_are_consistent():
     assert len({domain["domain_id"] for domain in domains}) == len(domains)
 
 
+def test_core_api_family_mappings_are_product_specific():
+    catalog = get_adobe_core_catalog()
+    by_key = {item["product_key"]: item for item in catalog["children"]}
+    expected = {
+        "analytics": "adobe_analytics_api_ecosystem",
+        "acrobat_pdf": "adobe_pdf_services_api_ecosystem",
+        "frame_io": "adobe_video_frameio_api_ecosystem",
+        "firefly": "adobe_firefly_services_api_ecosystem",
+        "commerce": "adobe_commerce_api_ecosystem",
+        "assets_and_dam": "adobe_creative_cloud_assets_api_ecosystem",
+        "identity_and_access": "adobe_oauth_identity_ecosystem",
+    }
+    api_root = Path(__file__).resolve().parents[3] / "api" / "global_ecosystem" / "global_api_ecosystem" / "adobe_api_ecosystem"
+    for product_key, family in expected.items():
+        item = by_key[product_key]
+        assert item["api_catalog_refs"] == [f"backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/{family}"]
+        assert (api_root / family).is_dir()
+    for product_key in ("experience_cloud", "marketo", "aem", "creative_cloud"):
+        assert by_key[product_key]["api_catalog_refs"] == []
+        assert by_key[product_key]["api_mapping_status"] == "NO_DIRECT_API_FAMILY_MAPPED"
+
+
 def test_manager_exposes_google_parallel_surface():
     manager = get_manager()
     assert manager.status()["ecosystem_id"] == "ADOBE-CORE-ECOSYSTEM"
