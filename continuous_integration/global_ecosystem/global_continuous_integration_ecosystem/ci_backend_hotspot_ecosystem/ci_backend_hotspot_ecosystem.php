@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-$root = dirname(__DIR__, 3);
+$root = dirname(__DIR__, 4);
 $required = [
 'backend/hotspot/global_ecosystem/global_hotspot_ecosystem/backend_hotspot_ecosystem/README.md',
 'backend/hotspot/global_ecosystem/global_hotspot_ecosystem/backend_hotspot_ecosystem/manager.py',
