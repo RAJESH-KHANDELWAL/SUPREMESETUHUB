@@ -7,6 +7,7 @@ on:
       - "backend/editor/global_ecosystem/global_editor_ecosystem/**"
       - "backend/downloader/global_ecosystem/global_downloader_ecosystem/**"
       - "backend/agreement/global_ecosystem/global_agreement_ecosystem/**"
+      - "backend/translator/global_ecosystem/global_translator_ecosystem/**"
       - ".github/workflows/editor-downloader-agreement-tests.yml"
   pull_request:
     branches: [main]
@@ -30,7 +31,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run Editor, Downloader and Agreement unit tests
+      - name: Run Editor, Downloader, Agreement and Translator unit tests
         env:
           PYTHONPATH: .
         run: |
@@ -38,4 +39,5 @@ jobs:
             backend.editor.global_ecosystem.global_editor_ecosystem.tests.test_editor_service \
             backend.downloader.global_ecosystem.global_downloader_ecosystem.tests.test_download_queue \
             backend.agreement.global_ecosystem.global_agreement_ecosystem.tests.test_agreement_service \
+            backend.translator.global_ecosystem.global_translator_ecosystem.tests.test_translator_service \
             -v
