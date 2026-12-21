@@ -22,9 +22,13 @@ from global_core_ecosystem.adobe_core_ecosystem.domain_runtime import AdobeCoreD
 
 
 def test_official_product_catalog_is_unique_and_source_backed():
-    assert len(PRODUCT_NAMES) == 100
+    global_snapshot = json.loads((CORE_ROOT / "adobe_global_product_catalog.json").read_text(encoding="utf-8"))
+    expected_names = tuple(entry["name"] for entry in global_snapshot["entries"])
+    assert len(PRODUCT_NAMES) == global_snapshot["listed_name_count"] == 99
     assert len(set(PRODUCT_NAMES)) == len(PRODUCT_NAMES)
-    assert all(item["source_url"] == "https://www.adobe.com/products/catalog.html" for item in get_product_catalog())
+    assert PRODUCT_NAMES == expected_names
+    assert all(item["source_url"] == global_snapshot["source_url"] for item in get_product_catalog())
+    assert all(item["catalogue_snapshot_date"] == global_snapshot["retrieved_on"] for item in get_product_catalog())
 
 
 def test_experience_platform_api_reference_catalog_is_unique():
