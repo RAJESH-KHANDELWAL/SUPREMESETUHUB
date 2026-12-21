@@ -54,6 +54,47 @@ if ($total !== 176) {
     throw new RuntimeException('Adobe API endpoint catalog total mismatch.');
 }
 
+
+$inventoryPath = $apiRoot . '/official_api_catalog_inventory.json';
+$inventory = json_decode((string) file_get_contents($inventoryPath), true, 512, JSON_THROW_ON_ERROR);
+$scope = $inventory['current_repository_scope'] ?? [];
+$pending = $inventory['confirmed_additional_api_reference_surfaces'] ?? [];
+if (($scope['selected_api_families'] ?? null) !== 10
+    || ($scope['recorded_endpoint_entries'] ?? null) !== 176
+    || ($scope['confirmed_additional_api_reference_surfaces_total'] ?? null) !== 10
+    || ($scope['confirmed_additional_api_reference_surfaces_not_yet_integrated'] ?? null) !== 9
+    || ($scope['confirmed_additional_api_reference_surfaces_end_of_life'] ?? null) !== 1
+    || count($pending) !== 10) {
+    throw new RuntimeException('Adobe API discovery inventory counts are inconsistent.');
+}
+$pendingNames = array_column($pending, 'name');
+if (in_array('Adobe Stock API', $pendingNames, true)) {
+    throw new RuntimeException('Integrated Adobe Stock API must not remain in the pending discovery list.');
+}
+$lightroom = null;
+foreach ($pending as $item) {
+    if (($item['name'] ?? null) === 'Adobe Lightroom API') {
+        $lightroom = $item;
+        break;
+    }
+}
+if (($lightroom['lifecycle_status'] ?? null) !== 'END_OF_LIFE'
+    || ($lightroom['status'] ?? null) !== 'END_OF_LIFE_2026-07-31_DO_NOT_CREATE_NEW_INTEGRATION') {
+    throw new RuntimeException('Adobe Lightroom API end-of-life status is not correctly recorded.');
+}
+
+$firefly = json_decode((string) file_get_contents($apiRoot . '/adobe_firefly_services_api_ecosystem/api_contract.json'), true, 512, JSON_THROW_ON_ERROR);
+$backgroundStatus = null;
+$photoshopStatus = null;
+foreach ($firefly['endpoint_catalog'] ?? [] as $endpoint) {
+    if (($endpoint['operation'] ?? null) === 'Poll background removal job') $backgroundStatus = $endpoint;
+    if (($endpoint['operation'] ?? null) === 'Get asynchronous job status') $photoshopStatus = $endpoint;
+}
+if (($backgroundStatus['base_url'] ?? null) !== 'https://image.adobe.io'
+    || ($photoshopStatus['base_url'] ?? null) !== 'https://photoshop-api.adobe.io') {
+    throw new RuntimeException('Firefly/Photoshop status operations must retain their distinct official hosts.');
+}
+
 $expectedDirectories = array_merge(array_keys($expectedCounts), ['adobe_provider_api_ecosystem', 'shared']);
 $actualDirectories = array_values(array_filter(
     scandir($apiRoot),
