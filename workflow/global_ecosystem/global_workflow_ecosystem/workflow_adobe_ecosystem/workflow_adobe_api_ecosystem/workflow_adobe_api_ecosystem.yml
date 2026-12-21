@@ -5,33 +5,24 @@ on:
     branches: [main]
     paths:
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_api_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_api_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_api_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_api_ecosystem/**"
-      - ".github/workflow/adobe-api-ecosystem.yml"
-      - ".github/workflows/adobe-api-ecosystem.yml"
-      - "workflow/adobe-api-ecosystem.yml"
-      - "backend/.github/workflow/adobe-api-ecosystem.yml"
-      - "backend/.github/workflows/adobe-api-ecosystem.yml"
-      - "backend/workflow/adobe-api-ecosystem.yml"
-      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_api_ecosystem/**"
+      - ".github/workflows/workflow_adobe_api_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_api_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_api_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_api_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_api_ecosystem/**"
-      - ".github/workflow/adobe-api-ecosystem.yml"
-      - ".github/workflows/adobe-api-ecosystem.yml"
-      - "workflow/adobe-api-ecosystem.yml"
-      - "backend/.github/workflow/adobe-api-ecosystem.yml"
-      - "backend/.github/workflows/adobe-api-ecosystem.yml"
-      - "backend/workflow/adobe-api-ecosystem.yml"
+      - ".github/workflows/workflow_adobe_api_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
@@ -63,23 +54,23 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8,<9"
-      - name: Run root Adobe API Python CI entry point
+      - name: Run repository Adobe API Python CI entry point
         env:
           PYTHONPATH: .
         run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.py
-      - name: Run root Adobe API PHP CI entry point
+      - name: Run repository Adobe API PHP CI entry point
         run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.php
-      - name: Verify root and backend CI runners
+      - name: Verify Repo and Backend CI and Test entry points
         run: |
           test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.py
           test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.php
           test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.py
           test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_api_ecosystem/ci_adobe_api_ecosystem.php
-      - name: Verify all six workflow mirrors
-        run: |
-          cmp .github/workflow/adobe-api-ecosystem.yml .github/workflows/adobe-api-ecosystem.yml
-          cmp .github/workflow/adobe-api-ecosystem.yml workflow/adobe-api-ecosystem.yml
-          cmp .github/workflow/adobe-api-ecosystem.yml backend/.github/workflow/adobe-api-ecosystem.yml
-          cmp .github/workflow/adobe-api-ecosystem.yml backend/.github/workflows/adobe-api-ecosystem.yml
-          cmp .github/workflow/adobe-api-ecosystem.yml backend/workflow/adobe-api-ecosystem.yml
-          cmp .github/workflow/adobe-api-ecosystem.yml backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_api_ecosystem/workflow_adobe_api_ecosystem.yml
+          test -f test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_ecosystem.py
+          test -f test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_ecosystem.php
+          test -f test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_api_ecosystem/test_adobe_api_ecosystem.py
+          test -f test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_api_ecosystem/test_adobe_api_ecosystem.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_ecosystem.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_api_ecosystem/test_adobe_api_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_api_ecosystem/test_adobe_api_ecosystem.php
