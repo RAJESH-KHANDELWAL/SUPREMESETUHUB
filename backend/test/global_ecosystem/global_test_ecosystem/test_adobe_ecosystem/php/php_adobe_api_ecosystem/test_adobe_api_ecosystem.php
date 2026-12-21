@@ -108,4 +108,4 @@ if ($oauthProvider->getAccessToken() !== 'offline-test-token-2' || $oauthCalls !
     throw new RuntimeException('Adobe OAuth token expiry renewal test failed.');
 }
 
-echo "ADOBE API PHP TESTS: PASS (9 families, 162 partial catalog entries)\n";
+echo "ADOBE API PHP TESTS: PASS (10 families, 176 partial catalog entries)\n";
