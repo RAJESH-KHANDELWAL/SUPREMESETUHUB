@@ -52,8 +52,14 @@ jobs:
           done
           for ecosystem in core api engine provider storage server cloud database; do
             filename="workflow_adobe_${ecosystem}_ecosystem.yml"
+            top_source=".github/workflows/${filename}"
+            backend_source="backend/.github/workflows/${filename}"
             canonical_file="${canonical}/workflow_adobe_${ecosystem}_ecosystem/${filename}"
+            test -f "${top_source}"
+            test -f "${backend_source}"
+            cmp "${top_source}" "${backend_source}"
             test -f "${canonical_file}"
+            cmp "${top_source}" "${canonical_file}"
             for location in "${locations[@]}"; do
               mirror="${location}/workflow_adobe_${ecosystem}_ecosystem/${filename}"
               test -f "${mirror}"
