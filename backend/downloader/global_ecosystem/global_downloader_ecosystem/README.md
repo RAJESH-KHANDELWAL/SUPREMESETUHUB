@@ -47,4 +47,7 @@ Provide one central, user-controlled download and export workspace for content t
 - export_saved_revision
 
 ## Implementation status
-Architecture specification only. Provider adapters, URL safety controls, queue workers, persistent storage, media conversion and production integrations remain to be implemented and tested.
+- Implemented: persistent SQLite job queue, owner-scoped job lookup/history, explicit queued/running/paused/completed/failed/cancelled transitions, retry from failed state, byte-progress monotonicity and basic public-URL validation (`service.py`).
+- Implemented: explicit user-authorization gate and unit tests for job lifecycle, private-address rejection and invalid transitions.
+- Not yet implemented: provider adapters, DNS-rebinding-safe network egress, transfer workers, resumable streaming, destination storage, malware scanning and production API integration.
+- The queue tracks jobs only; it does not download files until a separately reviewed worker/provider is connected.
