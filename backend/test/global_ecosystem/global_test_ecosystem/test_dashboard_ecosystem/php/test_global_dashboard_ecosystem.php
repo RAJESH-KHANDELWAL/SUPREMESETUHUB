@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-require_once dirname(__DIR__, 6) . '/dashboard/global_ecosystem/global_dashboard_ecosystem/manager.php';
+require_once dirname(__DIR__, 5) . '/dashboard/global_ecosystem/global_dashboard_ecosystem/manager.php';
 $manager = new GlobalDashboardEcosystemManager();
 $catalog = $manager->metadata();
 $required = ['dashboard_registry', 'layouts', 'pages', 'templates', 'widgets', 'charts', 'tables', 'kpi_views', 'data_source_references'];
