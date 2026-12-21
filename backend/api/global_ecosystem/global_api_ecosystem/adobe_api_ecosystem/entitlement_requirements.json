@@ -1,6 +1,6 @@
 {
   "provider": "Adobe",
-  "review_date": "2026-12-20",
+  "review_date": "2026-12-21",
   "classification": "public_documentation_requirements_and_partial_repository_catalog_not_account_entitlement_evidence",
   "account_specific_entitlement_verified": false,
   "common_gates": [
@@ -111,6 +111,17 @@
       "endpoint_catalog_status": "PARTIAL_REFERENCE_CATALOG",
       "live_test_status": "NOT_TESTED",
       "endpoint_catalog_entries": 7
+    },
+    {
+      "id": "adobe_stock_api_ecosystem",
+      "name": "Adobe Stock API",
+      "official_docs": "https://developer.adobe.com/stock/docs/api/",
+      "access_gate": "Stock for Enterprise customer or approved Adobe Affiliate/program participant, with applicable Developer Console project and required organization role; verify Stock product availability and required scopes for this organization.",
+      "entitlement_status": "NOT_VERIFIED",
+      "product_profile_status": "NOT_VERIFIED",
+      "endpoint_catalog_status": "PARTIAL_REFERENCE_CATALOG",
+      "live_test_status": "NOT_TESTED",
+      "endpoint_catalog_entries": 14
     }
   ],
   "official_access_sources": [
@@ -119,6 +130,6 @@
     "https://developer.adobe.com/developer-console/docs/guides/services/services-add-api-oauth-s2-s",
     "https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-developers.html"
   ],
-  "endpoint_catalog_total": 162,
+  "endpoint_catalog_total": 176,
   "endpoint_catalog_status": "PARTIAL_REFERENCE_CATALOG"
 }
