@@ -4,6 +4,12 @@ declare(strict_types=1);
 require_once __DIR__ . '/../client.php';
 
 $contract = json_decode((string) file_get_contents(dirname(__DIR__) . '/api_contract.json'), true, 512, JSON_THROW_ON_ERROR);
+$manager = require dirname(__DIR__) . '/manager.php';
+$managerStatus = $manager->status();
+if (($managerStatus['success'] ?? false) !== true || ($managerStatus['endpoint_catalog_count'] ?? null) !== 14
+    || $manager->isImplementable() !== false) {
+    throw new RuntimeException('Adobe Stock PHP manager readiness test failed.');
+}
 if (count($contract['endpoint_catalog'] ?? []) !== ($contract['endpoint_catalog_count'] ?? null)) {
     throw new RuntimeException('Adobe Stock endpoint catalog count mismatch.');
 }
