@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Adobe Ecosystem PHP CI: lint the implemented API package and run central PHP contracts. */
-$root = dirname(__DIR__, 7);
+$root = dirname(__DIR__, 6);
 $apiRoot = $root . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem';
 $testRunner = $root . '/backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_ecosystem.php';
 
