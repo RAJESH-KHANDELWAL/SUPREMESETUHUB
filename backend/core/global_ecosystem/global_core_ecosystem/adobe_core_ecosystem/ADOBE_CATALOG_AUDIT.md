@@ -8,7 +8,7 @@ Two separate first-party snapshots are maintained:
 - `adobe_global_product_catalog.json`: Adobe global catalog page showed 99 visible results on 2026-12-18.
 - `adobe_for_business_product_catalog.json`: Adobe for Business page showed 43 visible results on 2026-12-18.
 
-The Business snapshot retains the Semrush card as a partner listing, not an Adobe-owned product. Page counters are not proof of unique commercial SKUs, current lifecycle, entitlement or API availability. The older `adobe_product_inventory.json` (generated 2026-11-16) and `official_product_catalog.py` (2026-11-30 transcription) remain historical, unsynchronized snapshots. A same-window refresh is still required.
+The Business snapshot retains the Semrush card as a partner listing, not an Adobe-owned product. Page counters are not proof of unique commercial SKUs, current lifecycle, entitlement or API availability. The older `adobe_product_inventory.json` (generated 2026-11-16) remains a historical snapshot. `official_product_catalog.py` now reads the canonical `adobe_global_product_catalog.json` directly, eliminating the duplicate 2026-11-30 transcription and its count drift. The dated JSON snapshots still require a future same-window refresh when Adobe's live page changes.
 
 ## Authority and provenance
 - `adobe_official_data_sources.json` declares `ADOBE_FIRST_PARTY_ONLY`.
