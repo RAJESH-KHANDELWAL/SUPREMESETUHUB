@@ -1,17 +1,44 @@
-# 🔎 PROFILE KEYWORDS
+# 🔎 OFFICIAL PROFILE KEYWORDS 🔎
 
-The profile keyword directory covers direct, related and indirect connections across:
+## 🌍 PRIMARY OFFICIAL POSITIONING 🌍
 
-- Business coaching, consulting, strategy, planning and development
-- Entrepreneurs, founders, owners, executives, professionals and teams
-- Startups, MSMEs, enterprises, family businesses and institutions
-- Marketing, sales, branding, finance, investment awareness and operations
-- Technology, software, AI, automation, digital systems and infrastructure
-- Real estate, property, trade, commerce, import and export
-- Employment, careers, skills, remote work and entrepreneurship
-- People, professional development, relationships, family and collaboration
-- Bharat, Indian markets, international markets and global partnerships
+- 🌍 **GLOBAL BUSINESS ADVISORY** 🌍
+- 🏢 **FOUNDER & CEO** 🏢
+- ♟️ **CORPORATE & BUSINESS STRATEGY** ♟️
+- 🏛️ **ENTERPRISE DEVELOPMENT & GOVERNANCE** 🏛️
+- 👑 **LEADERSHIP & EXECUTIVE MANAGEMENT** 👑
 
-**Canonical full keyword datasets:** `CONNECTED_KEYWORDS` and `EXTENDED_CONNECTED_KEYWORDS` in `dr_rajesh_khandelwal_ibc_official.py`, with the matching PHP registry in `dr_rajesh_khandelwal_ibc_official.php`.
+## 💼 BUSINESS & ENTERPRISE FOCUS 💼
 
-Keywords describe discoverability and areas of interest; they do not imply that every listed service is offered or professionally licensed.
+- 📊 **MARKET INTELLIGENCE & MARKET DEVELOPMENT** 📊
+- 💰 **CAPITAL, INVESTMENT AWARENESS & FINANCIAL STRATEGY** 💰
+- 📈 **BUSINESS GROWTH & ORGANIZATIONAL DEVELOPMENT** 📈
+- ⚙️ **OPERATIONS, MANAGEMENT & BUSINESS SYSTEMS** ⚙️
+- 🤝 **STRATEGIC PARTNERSHIPS & COLLABORATIONS** 🤝
+- 🚀 **ENTREPRENEURSHIP, STARTUPS & INNOVATION** 🚀
+
+## 🌐 TECHNOLOGY & GLOBAL OUTLOOK 🌐
+
+- 🤖 **ARTIFICIAL INTELLIGENCE & AUTOMATION** 🤖
+- 💻 **DIGITAL TRANSFORMATION & TECHNOLOGY** 💻
+- 🌍 **GLOBAL EXPANSION, TRADE & COMMERCE** 🌍
+- 🇮🇳 **BHARAT BUSINESS ECOSYSTEM & INDIAN MARKETS** 🇮🇳
+- 🌐 **INTERNATIONAL MARKETS & GLOBAL NETWORKS** 🌐
+
+## 🧭 RELATED PROFESSIONAL AREAS 🧭
+
+- 🏡 **REAL ESTATE & PROPERTY** 🏡
+- ❤️ **RELATIONSHIPS, COMMUNICATION & FAMILY WELL-BEING** ❤️
+- 🧠 **RESEARCH, PROBLEM ANALYSIS & KNOWLEDGE DEVELOPMENT** 🧠
+- 📚 **PROFESSIONAL LEARNING & SKILL DEVELOPMENT** 📚
+
+## ⚙️ CANONICAL KEYWORD REGISTRY ⚙️
+
+The complete structured keyword datasets are maintained in `CONNECTED_KEYWORDS` and `EXTENDED_CONNECTED_KEYWORDS` in `dr_rajesh_khandelwal_ibc_official.py`, with the corresponding PHP registry in `dr_rajesh_khandelwal_ibc_official.php`.
+
+## 🛡️ PROFILE SEPARATION & USAGE RULES 🛡️
+
+- 👑 **OFFICIAL PROFILE TITLES:** USE ONLY “GLOBAL BUSINESS ADVISOR” AND “FOUNDER & CEO” AS THE TWO PRIMARY OFFICIAL TITLES.
+- 🔎 **KEYWORD PURPOSE:** KEYWORDS SUPPORT TOPIC CLASSIFICATION AND DISCOVERABILITY; THEY ARE NOT A GUARANTEE OF SEARCH RANKING OR BUSINESS RESULTS.
+- ⚖️ **SCOPE:** KEYWORDS INDICATE AREAS OF INTEREST AND INTENDED PROFESSIONAL FOCUS. THEY DO NOT CLAIM UNSTATED QUALIFICATIONS, REGULATED AUTHORIZATION OR THAT EVERY RELATED SERVICE IS CURRENTLY OFFERED.
+- 🔐 **PROFILE DISTINCTION:** KEEP THIS OFFICIAL KEYWORD SET DISTINCT FROM THE ORIGINAL PROFILE'S PRIMARY BRAND TITLES: “GLOBAL BUSINESS COACH” AND “INDEPENDENT BUSINESS CONSULTANT”.
