@@ -135,8 +135,10 @@
     "all_adobe_api_families_exhaustively_discovered": false,
     "account_entitlements_verified": false,
     "live_api_access_verified": false,
-    "discovery_note": "A public-documentation discovery pass confirmed ten additional Adobe-owned API reference surfaces that remain outside the ten selected family contracts. Adobe Stock API was subsequently integrated as the tenth selected family with 14 documented method/path operations. This is not an exhaustive count of all Adobe APIs, and some remaining items may be grouped as sub-APIs or product-specific surfaces after architecture review. Account access remains unverified.",
-    "confirmed_additional_api_reference_surfaces_not_yet_integrated": 10
+    "discovery_note": "Ten additional official Adobe API reference surfaces have been confirmed beyond the ten selected families. They are not ten new top-level families: seven are additional product API groups, Acrobat Analyzer and Photoshop API v2 are subfamily candidates under existing product families, and the legacy Lightroom API reached end of life on 2026-07-31 and must not receive a new integration. Nine surfaces still need endpoint-level mapping or subfamily integration review; Lightroom is lifecycle-closed. The dynamic Developer Console catalogue is organization/license dependent, so this is not an exhaustive count of every Adobe API.",
+    "confirmed_additional_api_reference_surfaces_not_yet_integrated": 9,
+    "confirmed_additional_api_reference_surfaces_total": 10,
+    "confirmed_additional_api_reference_surfaces_end_of_life": 1
   },
   "existing_selected_families": [
     {
@@ -203,19 +205,21 @@
   "additional_discovery_candidates": [
     {
       "name": "Photoshop APIs",
-      "source": "https://developer.adobe.com/creative-cloud/",
+      "source": "https://developer.adobe.com/firefly-services/docs/photoshop/",
       "evidence": "Creative Cloud developer platform identifies Photoshop APIs and SDKs.",
-      "classification": "API_AND_SDK_SURFACE_REQUIRES_SEPARATION",
-      "status": "OFFICIAL_SURFACE_REQUIRES_API_VS_SDK_OR_PLUGIN_CLASSIFICATION",
-      "prior_status": "REQUIRES_API_REFERENCE_CONFIRMATION"
+      "classification": "CONFIRMED_REST_API_SUBFAMILY_OF_FIREFLY_SERVICES",
+      "status": "PHOTOSHOP_API_V2_GENERAL_AVAILABILITY; ENDPOINT_MAPPING_REQUIRED",
+      "prior_status": "REQUIRES_API_REFERENCE_CONFIRMATION",
+      "lifecycle_status": "V2_GENERAL_AVAILABILITY"
     },
     {
       "name": "Lightroom Services API",
-      "source": "https://developer.adobe.com/creative-cloud/",
+      "source": "https://developer.adobe.com/firefly-services/docs/lightroom/getting-started/deprecation-announcement/",
       "evidence": "Creative Cloud developer platform identifies Lightroom Services REST APIs.",
-      "classification": "REST_API_CANDIDATE",
-      "status": "OFFICIAL_SURFACE_REQUIRES_API_VS_SDK_OR_PLUGIN_CLASSIFICATION",
-      "prior_status": "REQUIRES_REFERENCE_AND_ENDPOINT_AUDIT"
+      "classification": "LEGACY_REST_API_END_OF_LIFE",
+      "status": "END_OF_LIFE_2026-07-31_DO_NOT_INTEGRATE_NEW",
+      "prior_status": "REQUIRES_REFERENCE_AND_ENDPOINT_AUDIT",
+      "lifecycle_status": "END_OF_LIFE"
     },
     {
       "name": "Illustrator APIs and SDKs",
@@ -271,10 +275,10 @@
     },
     {
       "name": "Adobe Photoshop and Lightroom API overlap",
-      "source": "https://developer.adobe.com/photoshop/photoshop-api-docs",
+      "source": "https://developer.adobe.com/firefly-services/docs/photoshop/",
       "evidence": "Photoshop API reference describes Photoshop and Lightroom REST-like operations; a separate Lightroom API reference exists for entitled partner applications.",
-      "classification": "POTENTIAL_OVERLAP_REQUIRES_CANONICAL_FAMILY_BOUNDARY",
-      "status": "RECONCILE_WITH_FIREFLY_SERVICES_AND_CREATIVE_CLOUD_SCOPE"
+      "classification": "RESOLVED_PRODUCT_BOUNDARY",
+      "status": "PHOTOSHOP_API_V2_IS_THE_CURRENT_UNIFIED_SURFACE; LEGACY_LIGHTROOM_API_EOL_2026-07-31"
     }
   ],
   "next_audit_steps": [
@@ -293,61 +297,74 @@
       "name": "Adobe Marketo Engage APIs",
       "url": "https://developer.adobe.com/marketo-apis/",
       "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Separate REST, SOAP, JavaScript and User Management surfaces; enumerate operations."
+      "next_step": "Enumerate REST, SOAP, JavaScript, User Management and Data Ingestion surfaces separately; verify identity model and endpoint lifecycle.",
+      "status": "PENDING_ENDPOINT_ENUMERATION_AND_PROTOCOL_SPLIT"
     },
     {
       "name": "Adobe Journey Optimizer APIs",
       "url": "https://developer.adobe.com/journey-optimizer-apis/",
       "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Enumerate endpoint groups, versions and permissions."
+      "next_step": "Enumerate REST endpoint groups, versions, authentication and permissions.",
+      "status": "PENDING_ENDPOINT_ENUMERATION"
     },
     {
       "name": "Adobe Journey Optimizer B2B APIs",
       "url": "https://developer.adobe.com/journey-optimizer-b2b-apis/",
       "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Separate Adobe-hosted Content Assets APIs from External Actions integration contracts."
+      "next_step": "Treat Content Assets as Adobe-hosted REST APIs; separately classify External Actions as an inbound contract implemented by external services.",
+      "status": "PENDING_SURFACE_CLASSIFICATION"
     },
     {
       "name": "Adobe Experience Manager as a Cloud Service APIs",
       "url": "https://developer.adobe.com/experience-cloud/experience-manager-apis/",
       "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Enumerate OpenAPI groups and preserve experimental/lifecycle labels."
+      "next_step": "Enumerate OpenAPI groups and preserve stable versus experimental labels.",
+      "status": "PENDING_OPENAPI_GROUP_ENUMERATION"
     },
     {
       "name": "Adobe Customer Journey Analytics APIs",
       "url": "https://developer.adobe.com/cja-apis/docs/",
       "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Enumerate Connections, Data Views, reporting and related operations; keep distinct from Analytics 2.0."
+      "next_step": "Enumerate Connections, Data Views, reporting, filters and calculated metrics; keep distinct from Adobe Analytics 2.0.",
+      "status": "PENDING_ENDPOINT_ENUMERATION_DISTINCT_FROM_ANALYTICS_2_0"
     },
     {
       "name": "Adobe Workfront Platform APIs",
       "url": "https://developer.adobe.com/workfront-apis/",
       "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Split Workflow, Planning, Intake, webhook and review/approval API surfaces."
+      "next_step": "Separate Workflow, Planning, Intake, Document Webhooks and Unified Review and Approvals.",
+      "status": "PENDING_SUBSURFACE_ENUMERATION"
     },
     {
       "name": "Adobe Workfront Fusion APIs",
       "url": "https://developer.adobe.com/workfront-fusion-apis/",
       "classification": "OFFICIAL_API_REFERENCE_EXPERIMENTAL",
-      "next_step": "Enumerate documented operations and track experimental/incremental release status."
+      "next_step": "Enumerate the currently documented API v3 operations and preserve experimental status; do not mark production-stable.",
+      "status": "PENDING_ENDPOINT_ENUMERATION_EXPERIMENTAL",
+      "lifecycle_status": "EXPERIMENTAL_INCREMENTAL_PUBLIC_RELEASE"
     },
     {
       "name": "Adobe Acrobat Sign Analyzer REST API",
       "url": "https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/analyzer",
-      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Enumerate operations and verify regional host/base URI behavior."
+      "classification": "SUBFAMILY_CANDIDATE_UNDER_ACROBAT_SIGN",
+      "next_step": "Enumerate baseUris, documents upload/search/detail and attributes; resolve tenant region before service calls.",
+      "status": "PENDING_SUBFAMILY_CONTRACT_AND_REGIONAL_HOST_RESOLUTION"
     },
     {
       "name": "Adobe Photoshop API (Firefly Services)",
       "url": "https://developer.adobe.com/firefly-services/docs/photoshop/",
-      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Enumerate API v2 and resolve grouping under Firefly Services versus a distinct subfamily."
+      "classification": "SUBFAMILY_OF_FIREFLY_SERVICES",
+      "next_step": "Map Photoshop API v2 endpoints under Firefly Services; do not create a duplicate top-level family.",
+      "status": "PHOTOSHOP_API_V2_GENERAL_AVAILABILITY_PENDING_CONTRACT_MAPPING",
+      "lifecycle_status": "V2_GENERAL_AVAILABILITY"
     },
     {
       "name": "Adobe Lightroom API",
-      "url": "https://developer.adobe.com/lightroom/lightroom-api-docs/",
-      "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
-      "next_step": "Enumerate operations and record partner entitlement, customer consent and OAuth requirements."
+      "url": "https://developer.adobe.com/firefly-services/docs/lightroom/getting-started/deprecation-announcement/",
+      "classification": "LEGACY_API_END_OF_LIFE",
+      "next_step": "Do not integrate the retired Lightroom API. Follow Adobe's migration guidance to Photoshop API v2.",
+      "status": "END_OF_LIFE_2026-07-31_DO_NOT_CREATE_NEW_INTEGRATION",
+      "lifecycle_status": "END_OF_LIFE"
     }
   ]
 }
