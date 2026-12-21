@@ -2,7 +2,7 @@
 """Backend-scoped structural CI for Hotspot."""
 from pathlib import Path
 import sys
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[4]
 REQUIRED = (
  "hotspot/global_ecosystem/global_hotspot_ecosystem/backend_hotspot_ecosystem/README.md",
  "hotspot/global_ecosystem/global_hotspot_ecosystem/backend_hotspot_ecosystem/manager.py",
