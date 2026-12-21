@@ -196,3 +196,17 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 - Inventory action: added Adobe Stock as the eleventh confirmed additional API reference surface in `official_api_catalog_inventory.json`. The previous ten confirmed references remain unchanged.
 - No Adobe Stock family contract or endpoint records were added in this discovery-only step. The selected implementation baseline remains **9 families / 162 partial endpoint records** until the Stock API operations are fully enumerated, validated and assigned a canonical family boundary.
 - Adobe Stock entitlement, approved affiliate/enterprise status, credentials and live API calls remain **NOT VERIFIED**.
+
+
+## Adobe Stock API public endpoint audit — 2026-12-21
+
+- Completed an operation-level review of Adobe's public Stock API reference, including Search/Files, Files metadata, CategoryTree, Content/Info, Content/License, Member/Profile, legacy Member/LicenseHistory, licensed-file Download, and Enterprise License History Report CSV.
+- Audit artifact: `adobe_stock_api_endpoint_audit.json`.
+- Verified inventory: **14 documented method/path operations across 10 distinct API paths** (GET 10, POST 3, DELETE 1). Search/Files supports GET and POST (POST only for uploaded similar-image search); Content/License supports GET and POST (POST for enterprise license references).
+- The legacy Member/LicenseHistory endpoint is retained and marked legacy; Adobe recommends the CSV API for larger exports.
+- The licensed-file Download route uses the exact URL returned by Content/License; its access token is a query parameter and must not be sent as an Authorization header.
+- The Enterprise Report CSV surface is organization-admin/Enterprise gated; it has a maximum five-year date range, one active job per organization, and seven-day job/result visibility.
+- Authentication requirements are operation-specific: `x-api-key` and `x-Product` identify the integration; licensing and report operations require an IMS bearer token; search, metadata and CategoryTree can be used without bearer authentication for their non-entitlement features.
+- Adobe's current access gate remains applicable: Stock for Enterprise or approved Affiliate/program access, with required organization role/approval. See https://developer.adobe.com/stock/docs/getting-started/.
+- **Audit result:** public-documentation endpoint enumeration for the reviewed Adobe Stock reference surfaces is complete. This does not establish private/undocumented API coverage, the user's eligibility, credentials, token issuance, or live API connectivity. No API request was sent and no asset was licensed or purchased.
+- **Next implementation step:** create the canonical Adobe Stock family contract, Python/PHP manager/adapter and offline contract tests from this audited operation inventory, preserving operation-specific auth and non-retryable licensing semantics.
