@@ -3,7 +3,7 @@
   "catalog_name": "Adobe Official API Discovery Inventory",
   "catalog_owner": "Adobe",
   "repository_scope": "SUPREMESETUHUB Adobe API Ecosystem",
-  "review_date": "2026-12-20",
+  "review_date": "2026-12-21",
   "status": "DISCOVERY_IN_PROGRESS_CONFIRMED_ADDITIONAL_API_REFERENCES",
   "authoritative_discovery_surfaces": [
     {
@@ -128,14 +128,14 @@
     "The Adobe Developer Console catalog is dynamic and availability is license/permission dependent; account-specific availability must remain NOT_VERIFIED until checked in the user's console."
   ],
   "current_repository_scope": {
-    "selected_api_families": 9,
-    "recorded_endpoint_entries": 162,
+    "selected_api_families": 10,
+    "recorded_endpoint_entries": 176,
     "endpoint_catalog_status": "PARTIAL_REFERENCE_CATALOG",
     "selected_families_exhaustively_reconciled": false,
     "all_adobe_api_families_exhaustively_discovered": false,
     "account_entitlements_verified": false,
     "live_api_access_verified": false,
-    "discovery_note": "A public-documentation discovery pass confirmed ten additional Adobe-owned API reference surfaces not represented as separate selected family contracts. This is not an exhaustive count of all Adobe APIs, and some items may be grouped as sub-APIs or product-specific surfaces after architecture review.",
+    "discovery_note": "A public-documentation discovery pass confirmed ten additional Adobe-owned API reference surfaces not represented as separate selected family contracts. This is not an exhaustive count of all Adobe APIs, and some items may be grouped as sub-APIs or product-specific surfaces after architecture review. Adobe Stock API is now integrated as a selected family contract with 14 documented method/path operations; access remains unverified.",
     "confirmed_additional_api_reference_surfaces_not_yet_integrated": 11
   },
   "existing_selected_families": [
@@ -192,6 +192,12 @@
       "name": "Adobe Analytics API 2.0",
       "documentation": "https://developer.adobe.com/analytics-apis/docs/2.0/",
       "catalog_entries": 7
+    },
+    {
+      "id": "adobe_stock_api_ecosystem",
+      "name": "Adobe Stock API",
+      "documentation": "https://developer.adobe.com/stock/docs/api/",
+      "catalog_entries": 14
     }
   ],
   "additional_discovery_candidates": [
