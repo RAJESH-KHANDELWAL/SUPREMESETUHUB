@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from translator.global_ecosystem.global_translator_ecosystem.service import (
+from backend.translator.global_ecosystem.global_translator_ecosystem.service import (
     TranslationError,
     TranslationStore,
 )
