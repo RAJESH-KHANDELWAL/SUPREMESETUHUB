@@ -8,7 +8,6 @@ on:
       - "backend/downloader/global_ecosystem/global_downloader_ecosystem/**"
       - "backend/agreement/global_ecosystem/global_agreement_ecosystem/**"
       - "backend/translator/global_ecosystem/global_translator_ecosystem/**"
-      - "backend/translator/global_ecosystem/global_translator_ecosystem/**"
       - ".github/workflows/editor-downloader-agreement-tests.yml"
   pull_request:
     branches: [main]
