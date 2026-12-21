@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 from urllib.parse import urlparse
 
-REPOSITORY_ROOT = Path(__file__).resolve().parents[9]
+REPOSITORY_ROOT = Path(__file__).resolve().parents[8]
 REGISTRY = (
     REPOSITORY_ROOT
     / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
