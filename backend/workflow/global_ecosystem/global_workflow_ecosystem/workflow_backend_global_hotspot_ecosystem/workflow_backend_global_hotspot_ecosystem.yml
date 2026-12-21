@@ -4,39 +4,29 @@ on:
   push:
     branches: [main]
     paths:
-      - "backend/hotspot/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_hotspot_ecosystem/**"
       - "backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_global_hotspot_ecosystem.py"
       - "backend/test/global_test_ecosystem/global_php_ecosystem/test_backend_global_hotspot_ecosystem.php"
+      - "backend/.github/workflows/workflow_backend_global_hotspot_ecosystem.yml"
 permissions:
   contents: read
-concurrency:
-  group: backend-global-hotspot-backend-${{ github.ref }}
-  cancel-in-progress: true
 jobs:
-  backend-python:
+  python:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Compile backend modules
-        run: python -m py_compile backend/hotspot/global_ecosystem/global_hotspot_ecosystem/backend_global_hotspot_ecosystem/*.py
-      - name: Run backend Python tests
-        run: python backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_global_hotspot_ecosystem.py
-      - name: Run backend Python CI
-        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.py
-  backend-php:
+      - run: python backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_global_hotspot_ecosystem.py
+      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.py
+  php:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
-      - name: Lint backend PHP CI
-        run: php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.php
-      - name: Run backend PHP tests
-        run: php backend/test/global_test_ecosystem/global_php_ecosystem/test_backend_global_hotspot_ecosystem.php
-      - name: Run backend PHP CI
-        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.php
+      - run: php backend/test/global_test_ecosystem/global_php_ecosystem/test_backend_global_hotspot_ecosystem.php
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.php

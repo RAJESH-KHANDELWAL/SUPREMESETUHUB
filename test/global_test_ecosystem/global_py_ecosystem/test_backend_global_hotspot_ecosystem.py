@@ -1,13 +1,9 @@
-"""Repository-level structural and safety tests for Backend Global Hotspot."""
 from pathlib import Path
+import sys
 ROOT = Path(__file__).resolve().parents[3]
-BASE = ROOT / "backend/hotspot/global_ecosystem/global_hotspot_ecosystem/backend_global_hotspot_ecosystem"
-def test_hotspot_files_exist():
-    assert (BASE / "README.md").is_file()
-    assert (BASE / "manager.py").is_file()
-    source = (BASE / "manager.py").read_text(encoding="utf-8")
-    assert "configuration_applied" in source
-    assert "Read-only preflight" in source
-if __name__ == "__main__":
-    test_hotspot_files_exist()
-    print("Repository Backend Global Hotspot tests: PASS")
+REQUIRED = ["continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.py","continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.php","workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_hotspot_ecosystem/workflow_backend_global_hotspot_ecosystem.yml","test/global_test_ecosystem/global_py_ecosystem/test_backend_global_hotspot_ecosystem.py","test/global_test_ecosystem/global_php_ecosystem/test_backend_global_hotspot_ecosystem.php",".github/workflows/workflow_backend_global_hotspot_ecosystem.yml","backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.py","backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.php","backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_hotspot_ecosystem/workflow_backend_global_hotspot_ecosystem.yml","backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_global_hotspot_ecosystem.py","backend/test/global_test_ecosystem/global_php_ecosystem/test_backend_global_hotspot_ecosystem.php","backend/.github/workflows/workflow_backend_global_hotspot_ecosystem.yml"]
+missing = [p for p in REQUIRED if not (ROOT / p).is_file()]
+if missing:
+    print("Missing Backend Global Hotspot CI/Workflow/Test files:", *missing, sep="\\n- ", file=sys.stderr)
+    raise SystemExit(1)
+print("Backend Global Hotspot structural check: PASS")

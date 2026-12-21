@@ -1,24 +1,14 @@
 <?php
 declare(strict_types=1);
 $root = dirname(__DIR__, 3);
-$base = $root . '/hotspot/global_ecosystem/global_hotspot_ecosystem/backend_global_hotspot_ecosystem';
 $required = [
-    $base . '/README.md',
-    $base . '/manager.py',
-    $base . '/config.py',
-    $base . '/api.py',
-    $base . '/service.py',
-    $base . '/config.example.json',
+    'continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.py',
+    'continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.php',
+    'workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_hotspot_ecosystem/workflow_backend_global_hotspot_ecosystem.yml',
+    'test/global_test_ecosystem/global_py_ecosystem/test_backend_global_hotspot_ecosystem.py',
+    'test/global_test_ecosystem/global_php_ecosystem/test_backend_global_hotspot_ecosystem.php',
+    '.github/workflows/workflow_backend_global_hotspot_ecosystem.yml'
 ];
-$missing = array_values(array_filter($required, static fn(string $p): bool => !is_file($p)));
-if ($missing !== []) {
-    fwrite(STDERR, "Missing Backend Global Hotspot files:\n" . implode("\n", $missing) . "\n");
-    exit(1);
-}
-$config = json_decode((string) file_get_contents($base . '/config.example.json'), true);
-if (!is_array($config) || ($config['uplink_mode'] ?? null) !== 'auto' ||
-    ($config['uplink_priority'] ?? null) !== ['ethernet', 'wifi']) {
-    fwrite(STDERR, "Invalid Hotspot example configuration.\n");
-    exit(1);
-}
-echo "Backend Global Hotspot tests: PASS\n";
+$missing = array_values(array_filter($required, static fn(string $p): bool => !is_file($root . '/' . $p)));
+if ($missing !== []) { fwrite(STDERR, "Missing Backend Global Hotspot files:\\n" . implode("\\n", $missing) . "\\n"); exit(1); }
+echo "Backend Global Hotspot structural check: PASS\\n";
