@@ -1,6 +1,6 @@
 """Structural checks for backend-level Backend WiFi CI."""
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[4]
 CI = ROOT / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem"
 WORKFLOW = ROOT / "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_wifi_ecosystem/workflow_backend_wifi_ecosystem.yml"
 
