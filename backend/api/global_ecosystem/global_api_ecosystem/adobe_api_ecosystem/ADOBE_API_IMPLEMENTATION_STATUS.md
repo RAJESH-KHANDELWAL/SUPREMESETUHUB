@@ -1,22 +1,22 @@
 # Adobe API Ecosystem — Implementation and Verification Status
 
-Review date: 2026-12-20  
+Review date: 2026-12-21  
 Repository ref: `main`
 
 ## Verified public-documentation and repository baseline
 
 - Selected API families represented in this repository: **10/10**; this is a repository scope count, **not** an exhaustive inventory of all Adobe APIs.
 - Machine-readable family contracts: **10/10**.
-- Family Python managers: **10/10**; family-specific Python client adapters: **9/10** (Stock transport adapter pending).
+- Family Python managers: **10/10**; family-specific Python request clients/adapters: **10/10** (Stock uses its dedicated mixed-auth client).
 - Family PHP managers: **10/10**.
-- Family offline contract test files: **10/10**; execution of the new Stock test file is pending.
-- Endpoint catalog entries currently recorded: **176 total** across the nine contracts.
+- Family offline contract test files: **10/10**; Stock Python and PHP client-policy tests are now included in the existing Adobe test discovery runners; execution awaits the queued GitHub Actions run.
+- Endpoint catalog entries currently recorded: **176 total** across ten family contracts.
 - Endpoint catalog audit classification: **PARTIAL_NOT_FULL_REFERENCE_ENUMERATION** for every family.
 - Public Adobe documentation references for the selected families: **10/10**.
 - Exhaustive inventory of all Adobe Developer Console APIs, Events, SDKs and services: **NOT VERIFIED**; Adobe's catalogue is dynamic and license/permission-gated (https://developer.adobe.com/developer-console/docs/guides/apis-and-services).
-- Adobe account entitlements and product profiles verified: **0/9**.
-- Authenticated live API smoke tests: **0/9**.
-- Production API connections verified: **0/9**.
+- Adobe account entitlements and product profiles verified: **0/10**.
+- Authenticated live API smoke tests: **0/10**.
+- Production API connections verified: **0/10**.
 
 ## Current endpoint catalog counts
 
@@ -33,7 +33,7 @@ Repository ref: `main`
 | Adobe Analytics API 2.0 | 7 |
 | **Total** | **162** |
 
-The Cloud Storage and Collaboration API project/folder/file/brand action table has been reconciled against Adobe's current reference. One duplicate Frame.io folder-children record was removed and a documented account-user-role endpoint was added. The overall catalogs remain partial: the Adobe API family references contain substantially more operations and service-specific sub-APIs than the currently enumerated records. In addition, the nine families listed here are the repository's selected scope only; they must not be represented as the complete Adobe API inventory. Adobe's Developer Console catalogue also lists APIs, Events, Plugins and SDKs, is updated regularly, and may restrict access based on license or permissions. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
+The Cloud Storage and Collaboration API project/folder/file/brand action table has been reconciled against Adobe's current reference. One duplicate Frame.io folder-children record was removed and a documented account-user-role endpoint was added. The overall catalogs remain partial: the Adobe API family references contain substantially more operations and service-specific sub-APIs than the currently enumerated records. In addition, the ten families listed here are the repository's selected scope only; they must not be represented as the complete Adobe API inventory. Adobe's Developer Console catalogue also lists APIs, Events, Plugins and SDKs, is updated regularly, and may restrict access based on license or permissions. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
 
 ## Layer implementation status
 
@@ -72,7 +72,7 @@ Never paste client secrets or access tokens into chat, source code, logs, or com
 ## Sign-off decision
 
 **Repository contract baseline: documented and testable, not fully implemented.**  
-**Public endpoint catalog: 162 recorded entries across nine selected families, partial reference coverage.**  
+**Public endpoint catalog: 176 recorded entries across ten selected families, partial reference coverage.**  
 **Live Adobe integration / account readiness: NOT VERIFIED.**
 
 Do not label this ecosystem 100% production-complete until the endpoint references have been fully reconciled for the selected scope, product-specific operations and supported authentication flows are implemented, and authenticated tests pass with the user's authorized Adobe project credentials.
@@ -123,7 +123,7 @@ The discovery pass also records additional API candidates surfaced by Adobe's ow
 - Adobe's endpoint guide lists distinct API groups including Annotations, Calculated Metrics, Classifications, Cloud Locations, Data Feeds, Data Repair, Data Sources, Data Warehouse, Dimensions, Discovery, Projects, Reporting and Report Suites: https://developer.adobe.com/analytics-apis/docs/2.0/guides/endpoints/.
 - Authentication documentation supports OAuth User and OAuth Server-to-Server, with access governed by Adobe Analytics product-profile permissions: https://developer.adobe.com/analytics-apis/docs/2.0/guides/oauth.
 - **Lifecycle correction:** Adobe Analytics API 1.4 and WSSE authentication were shut down on 2026-08-31. Only the current 2.0 API is in scope for new integration work. See https://experienceleague.adobe.com/docs/analytics/release-notes/latest.html?lang=en.
-- Inventory classification: **OFFICIAL_REST_API_FAMILY_CONFIRMED**. Integration status: **PARTIAL CONTRACT SCAFFOLD CREATED**. The Analytics contract, Python/PHP metadata managers, adapter, README and offline tests are now included in the nine-family/162-record totals.
+- Inventory classification: **OFFICIAL_REST_API_FAMILY_CONFIRMED**. Integration status: **PARTIAL CONTRACT SCAFFOLD CREATED**. The Analytics contract, Python/PHP metadata managers, adapter, README and offline tests are now included in the ten-family/176-record totals.
 - This discovery does not verify the user's Adobe Analytics license, product profile, OAuth credentials, or live API access.
 
 
@@ -221,3 +221,14 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 - The family managers are metadata/readiness managers only. The shared Adobe transport requires a bearer token on every call and assumes one host, so it is not incorrectly reused for Stock's mixed-token and separate download-host behavior.
 - Offline tests are authored for count, source attribution, method breakdown, authentication boundaries and no-auto-retry safeguards. They have **not yet been executed in GitHub Actions or a local runtime**.
 - Account entitlement, Developer Console product availability, credentials, token issuance and live Stock API access remain **NOT VERIFIED**. No licensing/purchase/report mutation or live request was performed.
+
+
+## Adobe Stock API client and count reconciliation — 2026-12-21
+
+- Independently fetched all ten family contracts from `main`; each declared endpoint count matches its actual array length and each operation record has a source URL. Sum: **176 records** (9 + 26 + 7 + 7 + 49 + 10 + 13 + 40 + 1 + 14).
+- Added dedicated `adobe_stock_api_ecosystem/client.py` and `client.php`. Stock does not reuse the shared OAuth-only transport because its search/metadata calls can omit bearer auth, licensing/member/report operations require it, and downloads use a separate host with a token query parameter.
+- Both clients enforce the operation catalog, required `x-api-key` and `x-Product` headers, per-operation bearer-token rules, safe path substitution and Stock host allowlisting. The download operation requires the exact Adobe-returned HTTPS download URL, sends the token as a query parameter and does not send an Authorization header.
+- Both clients disable automatic redirects and automatic retries. This prevents accidental credential forwarding and blind repetition of licensing or report mutations. No API request is sent by creating or testing these clients.
+- Added offline Python client tests and a PHP client contract test. Existing Adobe CI test discovery recursively includes `test_*.py` and `test_contract.php`, so the new tests are part of the normal Adobe CI suites.
+- The current Adobe master CI run for the preceding commit was observed queued/pending because no runner had started the job. The new commit triggers the same workflow; test results must be checked after GitHub assigns a runner.
+- Account entitlement, Developer Console product access, credentials, scopes, live token issuance and live Stock API access remain **NOT VERIFIED**.
