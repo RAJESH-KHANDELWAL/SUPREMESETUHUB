@@ -1,12 +1,10 @@
 name: ADOBE CLOUD ECOSYSTEM WORKFLOW
-
 on:
   push:
     branches: [main]
     paths:
       - "backend/cloud/global_ecosystem/global_cloud_ecosystem/adobe_cloud_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_cloud_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/**"
       - "**/workflow_adobe_cloud_ecosystem.yml"
   pull_request:
     branches: [main]
@@ -15,10 +13,8 @@ on:
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_cloud_ecosystem/**"
       - "**/workflow_adobe_cloud_ecosystem.yml"
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   verify-adobe-cloud-scaffold:
     name: Verify Adobe Cloud CI scaffold status
