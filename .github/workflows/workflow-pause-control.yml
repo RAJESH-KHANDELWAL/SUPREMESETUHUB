@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Pause non-priority workflows while keeping Adobe Core and Adobe API active, or restore the exact previous state"
+        description: "Temporarily pause non-priority workflows while preserving Google CI, Adobe Core, Adobe API, Adobe Master and this controller; resume restores the saved state"
         required: true
         type: choice
         options:
@@ -115,7 +115,7 @@ jobs:
             );
             const isProtected = w =>
               controllerPaths.has(w.path) ||
-              /adobe.*core.*ecosystem|adobe.*api.*ecosystem|adobe.*ecosystem.*master/i.test((w.name || "") + " " + (w.path || ""));
+              /google.*ci|ci.*google|adobe.*core.*ecosystem|adobe.*api.*ecosystem|adobe.*ecosystem.*master/i.test((w.name || "") + " " + (w.path || ""));
             const activeTargets = workflows
               .filter(w => !isProtected(w) && w.state === "active")
               .map(w => ({ id: w.id, name: w.name, path: w.path }));
@@ -169,7 +169,7 @@ jobs:
             );
             const isProtected = w =>
               controllerPaths.has(w.path) ||
-              /adobe.*core.*ecosystem|adobe.*api.*ecosystem|adobe.*ecosystem.*master/i.test((w.name || "") + " " + (w.path || ""));
+              /google.*ci|ci.*google|adobe.*core.*ecosystem|adobe.*api.*ecosystem|adobe.*ecosystem.*master/i.test((w.name || "") + " " + (w.path || ""));
             const byId = new Map(workflows.map(w => [String(w.id), w]));
             let changed = 0;
             let failures = 0;
