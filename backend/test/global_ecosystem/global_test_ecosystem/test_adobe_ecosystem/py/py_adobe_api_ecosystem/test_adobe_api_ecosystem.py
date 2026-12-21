@@ -25,6 +25,7 @@ EXPECTED_COUNTS = {
     "adobe_oauth_identity_ecosystem": 1,
     "adobe_pdf_services_api_ecosystem": 9,
     "adobe_video_frameio_api_ecosystem": 40,
+    "adobe_stock_api_ecosystem": 14,
 }
 EXPECTED_FAMILIES = set(EXPECTED_COUNTS)
 
@@ -47,9 +48,9 @@ def test_only_canonical_api_families_provider_registry_and_shared_package_are_di
     assert actual == EXPECTED_FAMILIES | {"adobe_provider_api_ecosystem", "shared"}
 
 
-def test_all_nine_family_contracts_have_audited_partial_catalogs():
+def test_all_ten_family_contracts_have_audited_partial_catalogs():
     contracts = list(API_ROOT.glob("*/api_contract.json"))
-    assert len(contracts) == 9
+    assert len(contracts) == 10
     observed = {}
     for contract_path in contracts:
         contract = json.loads(contract_path.read_text(encoding="utf-8"))
@@ -74,7 +75,7 @@ def test_all_nine_family_contracts_have_audited_partial_catalogs():
             key = (endpoint["method"], endpoint["path"], endpoint.get("api_family"), endpoint.get("deployment_variant"), endpoint.get("base_url"), endpoint.get("base_url_pattern"))
             assert key not in seen, f"duplicate endpoint {family}: {key}"
             seen.add(key)
-    assert sum(observed.values()) == 162
+    assert sum(observed.values()) == 176
 
 
 def test_shared_client_requires_https_base_url():
@@ -119,15 +120,15 @@ def test_adobe_family_managers_read_their_official_contracts():
         assert manager.is_implementable() is False
 
 
-def test_adobe_provider_manager_reconciles_nine_contracts_and_162_entries():
+def test_adobe_provider_manager_reconciles_ten_contracts_and_176_entries():
     from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.manager import get_manager
     status = get_manager().status()
-    assert status["family_count"] == 9
-    assert status["official_references_recorded"] == 9
+    assert status["family_count"] == 10
+    assert status["official_references_recorded"] == 10
     assert status["account_entitlements_verified"] == 0
-    assert status["endpoint_catalogs_populated"] == 9
-    assert status["endpoint_catalog_entries_total"] == 162
-    assert status["endpoint_catalogs_partial"] == 9
+    assert status["endpoint_catalogs_populated"] == 10
+    assert status["endpoint_catalog_entries_total"] == 176
+    assert status["endpoint_catalogs_partial"] == 10
     assert status["live_api_connections_verified"] == 0
 
 
