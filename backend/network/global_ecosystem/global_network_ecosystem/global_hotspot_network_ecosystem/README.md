@@ -10,7 +10,8 @@ Provide a common, OS-aware runtime interface for Global Hotspot. Shared configur
 - Renders hostapd, dnsmasq, and dedicated nftables configuration text for Linux.
 - Common adapter selector identifies Linux versus other operating systems.
 - Linux adapter performs read-only prerequisite and Wi-Fi AP-mode inspection using fixed-argument `iw list`; it does not invoke a shell.
-- Linux adapter creates an in-memory deployment plan only. It does not write files, change routes/firewall state, install packages, start services, or request elevation.
+- Linux adapter creates an in-memory deployment plan only. It does not change routes/firewall state, install packages, start services, or request elevation.
+- A separate config transaction utility supports dry-run by default, explicit confirmation, atomic writes of only three allowlisted files, restrictive POSIX permissions, and in-process rollback.
 - Windows, macOS, and other OSes return an explicit `native_provider_not_implemented` report rather than a false success.
 - CI runs shared Python/PHP contract checks on Ubuntu 22.04, Ubuntu 24.04, Windows, and macOS.
 
@@ -21,12 +22,12 @@ Provide a common, OS-aware runtime interface for Global Hotspot. Shared configur
 - A missing tool, unsupported driver, missing AP mode, or unknown capability must be reported explicitly.
 
 ## Not yet implemented / verified
-- Privileged Linux apply/rollback adapter and systemd lifecycle integration.
+- Privileged network apply/rollback adapter and systemd lifecycle integration. The current transaction utility only writes config files; its rollback receipt is in-memory and does not survive process exit.
 - Native Windows and macOS runtime providers.
-- Secure atomic config-file writer, service lifecycle, IP forwarding, route management, and firewall integration.
+- Persistent crash-recovery journal, Windows ACL hardening, service lifecycle, IP forwarding, route management, and firewall integration.
 - Hardware/regulatory-domain checks beyond the read-only AP-mode probe.
 - DHCP lease/client monitoring, uplink health checks, failover execution, bandwidth accounting, and captive portal.
 - End-to-end testing on physical devices across the listed operating systems and adapters.
 
 ## Security
-Only manage hosts and networks owned by the operator or explicitly authorized. Never commit credentials. Treat the in-memory hostapd plan as sensitive because it contains the Wi-Fi passphrase; do not log or persist it without restrictive permissions. Review generated nftables rules against the host's existing firewall. Never run privileged Wi-Fi/network setup commands on generic GitHub-hosted CI runners.
+Only manage hosts and networks owned by the operator or explicitly authorized. Never commit credentials. Treat the in-memory hostapd plan and rollback receipt as sensitive because they can contain the Wi-Fi passphrase and previous configuration. The config writer defaults to dry-run; actual writes require explicit confirmation. POSIX files are written with mode 0600. On Windows, native ACL hardening is not yet implemented. Keep rollback receipts in process and do not log or persist them. Review generated nftables rules against the host's existing firewall. Never run privileged Wi-Fi/network setup commands on generic GitHub-hosted CI runners.

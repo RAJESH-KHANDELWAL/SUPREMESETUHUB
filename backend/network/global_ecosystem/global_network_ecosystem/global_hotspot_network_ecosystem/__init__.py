@@ -4,6 +4,9 @@ from .config_renderer import (
     HotspotNetworkConfig, HotspotNetworkConfigError,
     render_dnsmasq, render_hostapd, render_nftables,
 )
+from .deployment_transaction import (
+    DeploymentReceipt, rollback_config_transaction, write_config_transaction,
+)
 from .runtime_adapter import (
     HotspotDeploymentPlan, LinuxHotspotAdapter, RuntimeCapabilityReport,
     UnsupportedPlatformError, get_runtime_adapter, inspect_runtime,
@@ -12,6 +15,7 @@ from .runtime_adapter import (
 __all__ = [
     "HotspotNetworkConfig", "HotspotNetworkConfigError", "HotspotDeploymentPlan",
     "LinuxHotspotAdapter", "RuntimeCapabilityReport", "UnsupportedPlatformError",
-    "get_runtime_adapter", "inspect_runtime", "render_dnsmasq", "render_hostapd",
-    "render_nftables",
+    "DeploymentReceipt", "get_runtime_adapter", "inspect_runtime",
+    "rollback_config_transaction", "write_config_transaction",
+    "render_dnsmasq", "render_hostapd", "render_nftables",
 ]
