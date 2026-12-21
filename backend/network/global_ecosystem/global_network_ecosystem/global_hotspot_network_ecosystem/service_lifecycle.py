@@ -114,8 +114,18 @@ class LinuxSystemdServiceManager:
             for name in pending:
                 command = (systemctl, verb, f"{name}.service")
                 commands.append(command)
-                result = self._run(list(command), check=False, capture_output=True,
-                                   text=True, timeout=30, shell=False)
+                try:
+                    result = self._run(list(command), check=False, capture_output=True,
+                                       text=True, timeout=30, shell=False)
+                except (OSError, subprocess.TimeoutExpired) as command_error:
+                    # A lost response or timeout does not prove systemctl left
+                    # the unit untouched. Inspect and compensate conservatively.
+                    post_state = self.inspect((name,)).states.get(name, "unknown")
+                    if post_state == "unknown" or (post_state == "active") != previous[name]:
+                        changed.append(name)
+                    raise ServiceLifecycleError(
+                        f"systemctl {verb} did not return reliably for {name}.service"
+                    ) from command_error
                 if result.returncode != 0:
                     # A failed command can still have changed unit state. Probe
                     # before deciding whether compensation is required.

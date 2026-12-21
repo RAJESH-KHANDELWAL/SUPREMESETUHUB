@@ -186,3 +186,29 @@ def test_failed_command_with_unknown_post_state_still_attempts_compensation():
         manager(runner).apply(True, ("hostapd",), confirm=True, dry_run=False)
     assert runner.active == set()
     assert any(call[0][1:] == ("stop", "hostapd.service") for call in runner.calls)
+
+    
+def test_timeout_after_partial_start_with_unknown_state_is_compensated():
+    class TimeoutAfterPartialStartRunner(FakeRunner):
+        def __init__(self):
+            super().__init__()
+            self.unknown_probe_pending = False
+
+        def __call__(self, command, **kwargs):
+            verb = command[1]
+            if verb == "start" and command[2] == "hostapd.service":
+                self.calls.append((tuple(command), kwargs))
+                self.active.add("hostapd")
+                self.unknown_probe_pending = True
+                raise subprocess.TimeoutExpired(command, timeout=30)
+            if verb == "is-active" and command[3] == "hostapd.service" and self.unknown_probe_pending:
+                self.calls.append((tuple(command), kwargs))
+                self.unknown_probe_pending = False
+                return subprocess.CompletedProcess(command, 4, "", "state unavailable")
+            return super().__call__(command, **kwargs)
+
+    runner = TimeoutAfterPartialStartRunner()
+    with pytest.raises(ServiceLifecycleError, match="did not return reliably"):
+        manager(runner).apply(True, ("hostapd",), confirm=True, dry_run=False)
+    assert runner.active == set()
+    assert any(call[0][1:] == ("stop", "hostapd.service") for call in runner.calls)
