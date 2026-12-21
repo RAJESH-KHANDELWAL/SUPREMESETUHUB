@@ -32,7 +32,7 @@ class AdobeStockClient:
         token_provider: Any = None,
         contract_path: str | Path | None = None,
         timeout: float = 20.0,
-        opener: Callable[..., Any] = urlopen,
+        opener: Callable[..., Any] | None = None,
     ) -> None:
         if not api_key.strip() or not product.strip():
             raise ValueError("Adobe Stock x-api-key and x-Product values are required")
@@ -43,8 +43,7 @@ class AdobeStockClient:
         self.token_provider = token_provider
         self.contract_path = Path(contract_path) if contract_path else Path(__file__).with_name("api_contract.json")
         self.timeout = timeout
-        self._opener = opener
-        self._no_redirect_opener = build_opener(_NoRedirect())
+        self._opener = opener or build_opener(_NoRedirect()).open
 
     def _contract(self) -> dict[str, Any]:
         try:
@@ -158,9 +157,8 @@ class AdobeStockClient:
         if content_type:
             headers["Content-Type"] = content_type
         request = Request(url, data=payload, headers=headers, method=method)
-        opener = self._no_redirect_opener if operation == "licensed_asset_download_get" else self._opener
         try:
-            with opener(request, timeout=self.timeout) as response:
+            with self._opener(request, timeout=self.timeout) as response:
                 result = self._decode_response(response.status, response.headers, response.read())
         except HTTPError as exc:
             if 300 <= exc.code < 400:
