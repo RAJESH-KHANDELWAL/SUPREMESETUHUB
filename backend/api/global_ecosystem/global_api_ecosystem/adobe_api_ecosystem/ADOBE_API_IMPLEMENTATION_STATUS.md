@@ -81,7 +81,7 @@ Do not label this ecosystem 100% production-complete until the endpoint referenc
 
 ## Contract consistency audit — 2026-12-19
 
-The nine family `api_contract.json` files were independently parsed from `main`:
+Historical audit note (2026-12-19, before Adobe Analytics and Stock were added): the nine family `api_contract.json` files were independently parsed from `main`:
 
 - Declared endpoint counts match the actual array lengths in all **9/9** contracts.
 - All **162/162** recorded endpoint entries contain a source URL.
@@ -153,7 +153,7 @@ A further public-documentation pass confirmed ten additional Adobe-owned API ref
 | Workfront Fusion APIs | Mark experimental and track incremental release status. |
 | Acrobat Analyzer REST API | Record regional hosts and resolve base URI behavior. |
 | Photoshop API (Firefly Services) | Reconcile API v2 with existing Firefly Services family to avoid double counting. |
-| Lightroom API | Record partner entitlement, customer consent and OAuth requirements. |
+| Lightroom API | Historical candidate only; Adobe announced end of life on 2026-07-31. Do not create a new integration; migrate to Photoshop API v2. |
 
 Adobe also documents multiple Acrobat Services API surfaces: PDF Services, PDF Embed, Document Generation, PDF Extract, PDF Accessibility Auto-Tag and PDF Electronic Seal. These must be represented in the sub-API inventory and mapped to the existing PDF Services contract before deciding whether any deserve separate top-level family status.
 
@@ -172,7 +172,7 @@ The Creative Cloud Developer Platform also lists extensibility for Photoshop, In
 - Workfront Fusion: https://developer.adobe.com/workfront-fusion-apis/
 - Acrobat Analyzer: https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/analyzer
 - Photoshop API: https://developer.adobe.com/firefly-services/docs/photoshop/
-- Lightroom API: https://developer.adobe.com/lightroom/lightroom-api-docs/
+- Lightroom API end-of-life notice: https://developer.adobe.com/firefly-services/docs/lightroom/getting-started/deprecation-announcement/
 - Acrobat Services API overview: https://developer.adobe.com/document-services/docs/overview/
 - Creative Cloud developer platform: https://developer.adobe.com/creative-cloud/
 
@@ -251,7 +251,7 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 
 - Reconciled the discovery ledger after Adobe Stock was integrated as a selected family.
 - Selected implementation scope remains **10 families / 176 documented method-path records** (partial reference catalog).
-- The confirmed additional API reference list now contains **10 not-yet-integrated references**; Adobe Stock is removed from that pending list because it is already one of the ten selected families.
+- The confirmed additional reference list contains **10 total surfaces: 9 pending endpoint/subfamily review and 1 end-of-life surface (Lightroom)**. Adobe Stock is already integrated and is not in this pending list.
 - This correction fixes the prior stale count of 11, which incorrectly retained Adobe Stock after integration.
 - The remaining ten references still require API-family/subfamily classification and operation-level audit; this is not a claim that all ten should become separate top-level families.
 - Adobe account entitlements, credentials, product profiles, live token issuance and live API connectivity remain **NOT VERIFIED**.
@@ -270,3 +270,29 @@ The current consolidated discovery review is recorded in `official_api_discovery
 - Adobe account entitlements: **0/10 verified**; product profiles: **0/10 verified**; live connections: **0/10 verified**; live requests during this audit: **0**.
 - Most non-Stock family clients remain thin metadata/transport scaffolds. Contract presence is not full operation implementation or production readiness.
 - Latest main commit `de771f92b2bdf5ed7e29a71ce82d926b0328e803` has Adobe CI pending with no job assigned at review time. The prior passing Adobe CI run `50723278151` tested `3e405266b39cfabffaa800ba486acf6717a16cee`; compare confirms only Adobe API inventory/status docs changed in this directory since that tested code revision.
+
+
+## Superseding consolidated audit — 2026-12-21 (current main snapshot)
+
+This section supersedes conflicting historical discovery counts and lifecycle notes above. Earlier dated sections are retained as project history, not as the current state.
+
+- Latest audited `main` snapshot before this status update: `d604251269dc6e9f2bd0c60ad28a5656c7b114b4` (the inventory reconciliation commit). The status update itself will create a newer commit.
+- Selected family contracts: **10/10**; recorded endpoint entries: **176**; each family audit count matches its contract array and each family is explicitly partial.
+- Family endpoint counts: Acrobat Sign 26; Analytics 2.0 7; Commerce 13; Creative Cloud Assets 49; Experience Platform 10; Firefly Services 7; OAuth/Identity 1; PDF Services 9; Frame.io V4 40; Stock 14.
+- Endpoint record integrity: all 176 records have method, path, source URL and `verified_against_official_docs: true` metadata. This metadata is not independent proof of complete or current API coverage.
+- Official source hosts: Adobe documentation hosts are used; Frame.io V4 includes the first-party Frame.io developer host `developer.frame.io`, which is a legitimate official source and must not be incorrectly rejected by a strict `*.adobe.com` check.
+- Repeated Commerce method/path pairs represent distinct deployment variants or GraphQL service hosts (PaaS, SaaS, on-premises, Catalog Service). The repeated Firefly `GET /v2/status/{jobId}` path is not a duplicate: Remove Background uses `https://image.adobe.io`; Photoshop API v2 uses `https://photoshop-api.adobe.io`. The Remove Background record now explicitly records its correct host.
+- Additional official reference surfaces: **10 total**; **9** require endpoint-level mapping or subfamily review, and **1** (Lightroom API) reached end of life on **2026-07-31** and must not be newly integrated. Adobe Stock is already in the selected ten families and is not an additional pending item.
+- PDF Services sub-API review now lists PDF Embed, Document Generation, PDF Extract, PDF Accessibility Auto-Tag and PDF Electronic Seal with official Adobe source links. The existing 9-entry PDF Services catalog is not full coverage of those services.
+- Adobe Developer Console's API catalogue is dynamic and license/permission-gated; the public discovery ledger is not an exhaustive list of every API/service available to every organization.
+- Account entitlements: **0/10 verified**; product profiles: **0/10 verified** (OAuth/Identity is not applicable until a deployment is selected); live connections: **0/10 verified**; live API requests performed in this audit: **0**.
+- Implementation truth: shared transport and OAuth Server-to-Server token provider exist; Adobe Stock has a dedicated request client; PDF Services has dedicated auth/client code. Most other family clients remain thin adapters/contract scaffolds, and family managers are metadata/contract readers. This is **not** production-complete operation coverage.
+- Adobe Master CI run `50750598584` targets commit `4d7208e447173f61c44d39a2a594370a94110984`. At last check it was `pending` with no jobs assigned; therefore there is no fresh CI result for that commit yet. The latest source changes to Firefly/inventory/status require a new CI run on the resulting main HEAD.
+- Prior passing Adobe CI run `50723278151` tested commit `3e405266b39cfabffaa800ba486acf6717a16cee`. It remains historical offline-test evidence only; it does not verify the current main HEAD, account entitlement or live Adobe access.
+
+### Current sign-off
+
+**Repository metadata and contract baseline:** 10 families / 176 partial endpoint records, structurally count-consistent.  
+**Official API discovery:** incomplete; 9 additional surfaces/subfamilies still require mapping.  
+**Production readiness:** not verified; credentials, account entitlements, product profiles and live calls are absent.  
+**CI sign-off:** pending a successful Adobe Master CI run on the latest main commit.
