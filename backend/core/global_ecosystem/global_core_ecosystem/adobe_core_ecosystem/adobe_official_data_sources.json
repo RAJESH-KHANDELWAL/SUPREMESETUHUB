@@ -8,7 +8,8 @@
     "helpx.adobe.com",
     "www.adobe.com",
     "wwwimages2.adobe.com",
-    "business.adobe.com"
+    "business.adobe.com",
+    "experienceleague.adobe.com"
   ],
   "sources": [
     {
@@ -108,6 +109,17 @@
         "business product categories"
       ],
       "access": "public"
+    },
+    {
+      "id": "adobe_experience_league_documentation",
+      "name": "Adobe Experience League Documentation",
+      "url": "https://experienceleague.adobe.com/",
+      "scope": [
+        "official Adobe product documentation",
+        "product lifecycle and capability documentation",
+        "enterprise product guidance"
+      ],
+      "access": "public documentation"
     }
   ],
   "provenance_required": [
