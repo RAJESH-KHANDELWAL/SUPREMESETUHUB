@@ -72,3 +72,10 @@ The Analytics API 2.0 family is now represented at `adobe_analytics_api_ecosyste
 ## Adobe Stock API
 
 Adobe Stock is represented at `adobe_stock_api_ecosystem/` with a 14-operation contract, Python/PHP metadata managers, and offline contract tests. The operation catalog is based on the reviewed official public Stock API reference pages. Stock's mixed optional/required bearer-token rules and separate download host are not forced into the shared OAuth-only client. The family is not live-connected; Stock for Enterprise or approved Affiliate access, credentials, scopes, and organization roles must be verified before implementation sign-off.
+
+
+## Current discovery lifecycle notes — 2026-12-21
+
+- The ten additional official API reference surfaces are classified in `official_api_catalog_inventory.json`; they are not ten new top-level families. Seven are additional product API groups, Acrobat Analyzer and Photoshop API v2 are subfamily candidates, and the legacy Lightroom API reached end of life on 2026-07-31. Do not create a new Lightroom integration; use Adobe's Photoshop API v2 migration guidance.
+- Acrobat Services sub-API mapping remains pending for PDF Embed, Document Generation, PDF Extract, PDF Accessibility Auto-Tag and PDF Electronic Seal. The current nine PDF Services contract entries do not represent complete coverage of those API products.
+- See `official_api_discovery_phase1.md` for the consolidated source-by-source discovery and endpoint integrity review.
