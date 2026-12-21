@@ -313,3 +313,11 @@ This section supersedes conflicting historical discovery counts and lifecycle no
 - GitHub Actions API confirms workflow ID `462176545`, name `ADOBE API ECOSYSTEM CI`, state `active`.
 - The workflow runs the API-only Python and PHP suites and watches the Adobe API package, API tests, API CI runners and workflow definition.
 - No run is currently associated with the workflow-activation commit `f7b46fca367d29da8bd33705dcd2d926f8bd1721`; workflow activation is verified, but execution/pass is not yet verified.
+
+
+## Final API-only test coverage corrections — 2026-12-21
+
+- Activated root-level `.github/workflows/adobe-api-ecosystem.yml`; GitHub Actions confirms the workflow is active (workflow ID `462176545`).
+- Corrected the dedicated PHP API CI runner so it lints every PHP file under the Adobe API package, executes all family-level `test_*.php` files, and then runs the central Adobe API PHP contract suite. Previously the API-only PHP runner executed only the central test and omitted the family-level PHP test files.
+- Added matching Python and PHP regression assertions for the 10-family / 176-entry inventory, 9 pending + 1 end-of-life additional reference split, Stock not appearing in pending discovery, Lightroom end-of-life status, and the two distinct Firefly/Photoshop status hosts.
+- The dedicated API workflow has had queued/cancelled attempts while commits were arriving in quick succession. Final pass/fail remains **PENDING** until a run on the final code commit completes; do not infer success from workflow activation or older master CI results.
