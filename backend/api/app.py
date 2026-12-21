@@ -88,9 +88,9 @@ BASE_DIR = Path(__file__).resolve().parents[2]
 FRONTEND_DIR = BASE_DIR / "frontend"
 ROOT_FRONTEND_FILE = FRONTEND_DIR / "index.html"
 POD_JS_FILE = FRONTEND_DIR / "print-on-demand.js"
-GLOBAL_DASHBOARD_UI_DIR = FRONTEND_DIR / "global-dashboard"
-GLOBAL_DASHBOARD_HTML_FILE = GLOBAL_DASHBOARD_UI_DIR / "index.html"
-GLOBAL_DASHBOARD_JS_FILE = GLOBAL_DASHBOARD_UI_DIR / "app.js"
+DASHBOARD_UI_DIR = FRONTEND_DIR / "dashboard"
+DASHBOARD_HTML_FILE = DASHBOARD_UI_DIR / "index.html"
+DASHBOARD_JS_FILE = DASHBOARD_UI_DIR / "app.js"
 
 SUPREME_FRONTEND_DIR = FRONTEND_DIR / "supreme"
 SUPREME_HTML_FILE = SUPREME_FRONTEND_DIR / "supreme-ecosystem" / "home-html.html"
@@ -191,8 +191,8 @@ PUBLIC_API_PATHS = {
     "/users/signup",
     "/users/register",
     "/api/v1/supreme-ecosystem/whatsapp/webhook",
-    "/api/v1/frontend/global-dashboard",
-    "/api/v1/frontend/global-dashboard/app.js",
+    "/api/v1/frontend/dashboard",
+    "/api/v1/frontend/dashboard/app.js",
     "/api/v1/frontend/supreme",
     "/api/v1/frontend/supreme/style.css",
     "/api/v1/frontend/supreme/script.js",
@@ -495,18 +495,18 @@ def root():
         media_type="text/html",
     )
 
-@app.get("/api/v1/frontend/global-dashboard")
-def global_dashboard_frontend():
-    if not GLOBAL_DASHBOARD_HTML_FILE.is_file():
-        raise HTTPException(status_code=404, detail="Global Dashboard UI not found")
-    return FileResponse(GLOBAL_DASHBOARD_HTML_FILE, media_type="text/html", headers={"Cache-Control": "no-cache, no-store, must-revalidate"})
+@app.get("/api/v1/frontend/dashboard")
+def dashboard_frontend():
+    if not DASHBOARD_HTML_FILE.is_file():
+        raise HTTPException(status_code=404, detail="Dashboard UI not found")
+    return FileResponse(DASHBOARD_HTML_FILE, media_type="text/html", headers={"Cache-Control": "no-cache, no-store, must-revalidate"})
 
 
-@app.get("/api/v1/frontend/global-dashboard/app.js")
-def global_dashboard_frontend_js():
-    if not GLOBAL_DASHBOARD_JS_FILE.is_file():
-        raise HTTPException(status_code=404, detail="Global Dashboard UI script not found")
-    return FileResponse(GLOBAL_DASHBOARD_JS_FILE, media_type="application/javascript")
+@app.get("/api/v1/frontend/dashboard/app.js")
+def dashboard_frontend_js():
+    if not DASHBOARD_JS_FILE.is_file():
+        raise HTTPException(status_code=404, detail="Dashboard UI script not found")
+    return FileResponse(DASHBOARD_JS_FILE, media_type="application/javascript")
 
 
 @app.get("/print-on-demand.js")

@@ -2,7 +2,7 @@
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark light"><title>Global Dashboard | SUPREMESETUHUB</title>
+<meta name="color-scheme" content="dark light"><title>Dashboard | SUPREMESETUHUB</title>
 <style>
 :root{color-scheme:dark;--bg:#07152d;--panel:#102344;--panel2:#142b50;--line:rgba(179,204,245,.17);--text:#f5f8ff;--muted:#a8b8d4;--blue:#79adff;--gold:#d8b54b;--cyan:#70e0e5;--good:#70d6a0;--warn:#f2c66d;font-family:Inter,system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light;--bg:#f3f6fb;--panel:#fff;--panel2:#f8faff;--line:#dce4f0;--text:#14233d;--muted:#60718d;--blue:#1c5fc5;--gold:#9d7616;--cyan:#087d89;--good:#167346;--warn:#9b6200}
@@ -11,17 +11,17 @@
 @media(max-width:560px){.wrap{width:calc(100% - 22px)}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{padding:12px}.metric strong{font-size:24px}.panel{padding:13px}.bar{grid-template-columns:80px 1fr 50px;gap:6px}.search input{width:100%}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style>
-<script src="/api/v1/frontend/global-dashboard/app.js" defer></script>
+<script src="/api/v1/frontend/dashboard/app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="top">
-<a class="brand" href="/api/v1/frontend/global-dashboard"><span class="mark" aria-hidden="true">S</span><span><b>SUPREMESETUHUB</b><small>GLOBAL DASHBOARD USER INTERFACE</small></span></a>
+<a class="brand" href="/api/v1/frontend/dashboard"><span class="mark" aria-hidden="true">S</span><span><b>SUPREMESETUHUB</b><small>DASHBOARD USER INTERFACE</small></span></a>
 <div class="actions"><span id="connection" class="pill" role="status" aria-live="polite">NOT CONNECTED</span><button id="theme" class="btn" type="button">Switch theme</button><button id="refresh" class="btn primary" type="button" disabled>Refresh data</button></div>
 </header>
 <main id="main" class="wrap">
 <section id="signin" class="auth" aria-labelledby="title">
-<div><p class="eyebrow">PRIVATE OWNER WORKSPACE</p><h1 id="title">Global Dashboard</h1><p class="muted">Sign in with the SUPREME owner account to view database-backed metrics. The backend enforces owner-only access.</p></div>
+<div><p class="eyebrow">PRIVATE OWNER WORKSPACE</p><h1 id="title">Dashboard</h1><p class="muted">Sign in with the SUPREME owner account to view database-backed metrics. The backend enforces owner-only access.</p></div>
 <form id="signinForm" class="form"><label for="username">Owner username</label><input id="username" autocomplete="username" required><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required><button id="signinButton" class="btn primary" type="submit">Sign in securely</button><p id="authMessage" class="message" role="status" aria-live="polite"></p></form>
 </section>
 <section id="dashboard" hidden>
@@ -36,5 +36,5 @@
 <section class="panel table-panel"><div class="panelhead"><div><p class="eyebrow">SOURCE INSPECTION</p><h2>Metric source details</h2></div><label class="search">Filter metrics <input id="filter" type="search" placeholder="Search metric or table"></label></div><div class="scroll"><table><thead><tr><th>Metric</th><th>Database table</th><th>Records</th><th>Availability</th></tr></thead><tbody id="rows"><tr><td colspan="4">No data loaded.</td></tr></tbody></table></div></section>
 </section><p id="globalMessage" class="message" role="status" aria-live="polite"></p>
 </main>
-<footer class="foot"><span>SUPREMESETUHUB · Global Dashboard</span><span>Private owner access · Responsive interface</span></footer>
+<footer class="foot"><span>SUPREMESETUHUB · Dashboard</span><span>Private owner access · Responsive interface</span></footer>
 </body></html>

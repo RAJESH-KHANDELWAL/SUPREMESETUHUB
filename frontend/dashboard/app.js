@@ -3,8 +3,8 @@
  const API=location.origin, keys=["users","people","projects","businesses","works","opportunities","referral_links","referral_events","commissions"], labels={users:"Users",people:"People",projects:"Projects",businesses:"Businesses",works:"Works",opportunities:"Opportunities",referral_links:"Referral links",referral_events:"Referral events",commissions:"Commissions"};
  const $=id=>document.getElementById(id); let token=sessionStorage.getItem("supreme_token")||localStorage.getItem("supreme_token")||"", metrics={};
  const fmt=n=>n===null||n===undefined?"N/A":Number(n).toLocaleString();
- const setTheme=t=>{const v=t==="system"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):t;document.documentElement.dataset.theme=v;localStorage.setItem("global-dashboard-theme",t);$("theme").textContent=v==="dark"?"Use light theme":"Use dark theme";};
- setTheme(localStorage.getItem("global-dashboard-theme")||"dark");
+ const setTheme=t=>{const v=t==="system"?(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"):t;document.documentElement.dataset.theme=v;localStorage.setItem("dashboard-theme",t);$("theme").textContent=v==="dark"?"Use light theme":"Use dark theme";};
+ setTheme(localStorage.getItem("dashboard-theme")||"dark");
  $("theme").addEventListener("click",()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
  async function api(path,options={}){const headers={Accept:"application/json",...(options.headers||{})};if(token)headers.Authorization="Bearer "+token;const res=await fetch(API+path,{...options,headers});const data=await res.json().catch(()=>({}));if(!res.ok){const e=new Error(data.detail||data.message||"API request failed ("+res.status+")");e.status=res.status;throw e;}return data;}
  function signedOut(msg=""){ $("signin").hidden=false;$("dashboard").hidden=true;$("refresh").disabled=true;$("connection").textContent="SIGN IN REQUIRED";$("authMessage").textContent=msg;}
