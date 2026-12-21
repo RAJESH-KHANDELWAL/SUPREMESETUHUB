@@ -1,0 +1,92 @@
+import subprocess
+
+import pytest
+
+from backend.network.global_ecosystem.global_network_ecosystem.global_hotspot_network_ecosystem.service_lifecycle import (
+    LinuxSystemdServiceManager, ServiceLifecycleError,
+)
+
+
+class FakeRunner:
+    def __init__(self, active=None, fail_on=None):
+        self.active = set(active or ())
+        self.fail_on = fail_on
+        self.calls = []
+
+    def __call__(self, command, **kwargs):
+        self.calls.append((tuple(command), kwargs))
+        verb, service = command[1], command[2].removesuffix(".service")
+        if verb == "is-active":
+            return subprocess.CompletedProcess(command, 0 if service in self.active else 3, "", "")
+        if self.fail_on == (verb, service):
+            return subprocess.CompletedProcess(command, 1, "", "simulated failure")
+        if verb == "start":
+            self.active.add(service)
+        elif verb == "stop":
+            self.active.discard(service)
+        return subprocess.CompletedProcess(command, 0, "", "")
+
+
+def manager(runner, system="Linux"):
+    return LinuxSystemdServiceManager(
+        system_name=system, which=lambda name: "/usr/bin/systemctl", run=runner
+    )
+
+
+def test_dry_run_is_default_and_executes_no_commands():
+    runner = FakeRunner()
+    result = manager(runner).apply(True)
+    assert result.status == "dry_run"
+    assert [item[0][1] for item in result.commands] == ["start", "start"]
+    assert runner.calls == []
+
+
+def test_real_change_requires_explicit_confirmation():
+    runner = FakeRunner()
+    with pytest.raises(PermissionError):
+        manager(runner).apply(True, dry_run=False)
+    assert runner.calls == []
+
+
+def test_start_orders_hostapd_before_dnsmasq():
+    runner = FakeRunner()
+    result = manager(runner).apply(True, confirm=True, dry_run=False)
+    assert result.status == "applied"
+    assert runner.active == {"hostapd", "dnsmasq"}
+    assert [call[0][1] for call in runner.calls if call[0][1] != "is-active"] == ["start", "start"]
+
+
+def test_stop_orders_dnsmasq_before_hostapd():
+    runner = FakeRunner(active={"hostapd", "dnsmasq"})
+    manager(runner).apply(False, confirm=True, dry_run=False)
+    assert runner.active == set()
+    assert [call[0][2] for call in runner.calls if call[0][1] == "stop"] == [
+        "dnsmasq.service", "hostapd.service"
+    ]
+
+
+def test_failed_start_rolls_back_only_services_started_by_transaction():
+    runner = FakeRunner(fail_on=("start", "dnsmasq"))
+    with pytest.raises(ServiceLifecycleError, match="systemctl start failed"):
+        manager(runner).apply(True, confirm=True, dry_run=False)
+    assert runner.active == set()
+    verbs = [(call[0][1], call[0][2]) for call in runner.calls]
+    assert verbs[-1] == ("stop", "hostapd.service")
+
+
+def test_unknown_prior_state_refuses_change():
+    class UnknownRunner:
+        def __call__(self, command, **kwargs):
+            return subprocess.CompletedProcess(command, 1, "", "error")
+    with pytest.raises(ServiceLifecycleError, match="unknown"):
+        manager(UnknownRunner()).apply(True, confirm=True, dry_run=False)
+
+
+def test_rejects_unapproved_service_name():
+    with pytest.raises(ServiceLifecycleError, match="only unique"):
+        manager(FakeRunner()).apply(True, ("sshd",), confirm=True, dry_run=False)
+
+
+def test_non_linux_provider_is_explicitly_unsupported():
+    with pytest.raises(ServiceLifecycleError, match="only on Linux"):
+        manager(FakeRunner(), system="Windows").apply(True, confirm=True, dry_run=False)
