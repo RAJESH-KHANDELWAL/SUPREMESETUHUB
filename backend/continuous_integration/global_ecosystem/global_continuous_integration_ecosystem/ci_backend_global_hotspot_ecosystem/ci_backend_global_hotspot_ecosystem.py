@@ -2,6 +2,10 @@ from pathlib import Path
 import sys
 ROOT = Path(__file__).resolve().parents[4]
 REQUIRED = [
+    "backend/core/global_ecosystem/global_core_ecosystem/global_hotspot_core_ecosystem/service_contracts.py",
+    "backend/core/global_ecosystem/global_core_ecosystem/global_hotspot_core_ecosystem/service_contracts.php",
+    "backend/core/global_ecosystem/global_core_ecosystem/global_hotspot_core_ecosystem/test/py/test_service_contracts.py",
+    "backend/core/global_ecosystem/global_core_ecosystem/global_hotspot_core_ecosystem/test/php/test_service_contracts.php",
     "backend/core/global_ecosystem/global_core_ecosystem/global_hotspot_core_ecosystem/README.md",
     "backend/core/global_ecosystem/global_core_ecosystem/global_hotspot_core_ecosystem/catalog.py",
     "backend/core/global_ecosystem/global_core_ecosystem/global_hotspot_core_ecosystem/contracts.py",
