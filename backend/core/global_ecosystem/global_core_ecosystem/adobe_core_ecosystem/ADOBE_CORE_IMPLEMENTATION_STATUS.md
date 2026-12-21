@@ -33,7 +33,7 @@
 ## Data authority and runtime boundary
 - The source registry enforces `ADOBE_FIRST_PARTY_ONLY`; GitHub is code hosting/CI, not an Adobe product-data authority.
 - Separate snapshots are maintained for Adobe global (99 visible entries) and Adobe for Business (43 visible entries). These are page-card counts, not verified unique commercial SKU totals.
-- The older merged 119-entry inventory and older Python transcription remain historical snapshots; a same-window refresh and complete per-record provenance are still required.
+- The older merged 119-entry inventory remains a historical snapshot. The Python product-catalog view now reads the canonical global JSON snapshot directly, avoiding a duplicate transcription. The dated global and Business JSON snapshots still need future refreshes when their live source pages change; complete per-record provenance remains outstanding.
 - Live Adobe API integrations verified: **0**.
 - Product entitlements, OAuth scopes, credentials, production API behavior and authenticated live connectivity are not verified. Metadata registration is not proof of integration readiness.
 
