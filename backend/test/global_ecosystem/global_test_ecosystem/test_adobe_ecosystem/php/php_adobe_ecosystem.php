@@ -17,7 +17,7 @@ if ($testFiles === []) {
     exit(2);
 }
 
-$repositoryRoot = dirname(__DIR__, 6);
+$repositoryRoot = dirname(__DIR__, 5);
 $apiTestRoot = $repositoryRoot . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem';
 if (is_dir($apiTestRoot)) {
     $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($apiTestRoot, FilesystemIterator::SKIP_DOTS));
