@@ -14,7 +14,7 @@ from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.share
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.pagination import iter_pages
 from backend.api.global_ecosystem.global_api_ecosystem.adobe_api_ecosystem.shared.retry import RetryPolicy
 
-API_ROOT = Path(__file__).resolve().parents[7] / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
+API_ROOT = Path(__file__).resolve().parents[6] / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
 EXPECTED_COUNTS = {
     "adobe_analytics_api_ecosystem": 7,
     "adobe_acrobat_sign_api_ecosystem": 26,
