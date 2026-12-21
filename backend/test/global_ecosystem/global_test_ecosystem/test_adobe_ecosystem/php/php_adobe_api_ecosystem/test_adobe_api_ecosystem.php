@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$root = dirname(__DIR__, 7);
+$root = dirname(__DIR__, 6);
 require_once $root . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/official_api_reference_catalog.php';
 require_once $root . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/shared/auth.php';
 $apiRoot = $root . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem';
