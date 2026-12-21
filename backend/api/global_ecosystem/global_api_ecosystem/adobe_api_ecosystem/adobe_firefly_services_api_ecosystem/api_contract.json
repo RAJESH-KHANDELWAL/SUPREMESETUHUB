@@ -23,7 +23,8 @@
       "service": "Photoshop API documented within Firefly Services",
       "source_url": "https://developer.adobe.com/firefly-services/docs/photoshop/guides/remove-background/",
       "verified_against_official_docs": true,
-      "notes": "Poll returned status URL until terminal state; not a universal Firefly host/path."
+      "notes": "Poll the exact statusUrl returned by POST /v2/remove-background; the documented status route is https://image.adobe.io/v2/status/{jobId}. This host is distinct from the Photoshop API v2 host https://photoshop-api.adobe.io.",
+      "base_url": "https://image.adobe.io"
     },
     {
       "method": "POST",
