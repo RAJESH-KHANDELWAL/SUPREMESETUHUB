@@ -52,6 +52,8 @@ jobs:
         run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.py all
       - name: Run Backend ANDROID Python tests
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.py all
+      - name: Test Android workflow monitoring tracker
+        run: python -m pytest backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/test_android_monitoring_tracker.py -q
 
   php:
     runs-on: ubuntu-latest
