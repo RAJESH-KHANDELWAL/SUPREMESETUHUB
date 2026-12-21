@@ -12,7 +12,9 @@ on:
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/**"
       - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_android_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_android_ecosystem/**"
-      - ".github/workflows/backend-android-ecosystem.yml"\n      - "backend/.github/workflows/backend-android-ecosystem.yml"\n      - "backend/android/global_ecosystem/global_android_ecosystem/native_android_app/**"
+      - ".github/workflows/backend-android-ecosystem.yml"
+      - "backend/.github/workflows/backend-android-ecosystem.yml"
+      - "backend/android/global_ecosystem/global_android_ecosystem/native_android_app/**"
   pull_request:
     branches: [main]
     paths:
@@ -24,14 +26,16 @@ on:
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/**"
       - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_android_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_android_ecosystem/**"
-      - ".github/workflows/backend-android-ecosystem.yml"\n      - "backend/.github/workflows/backend-android-ecosystem.yml"\n      - "backend/android/global_ecosystem/global_android_ecosystem/native_android_app/**"
+      - ".github/workflows/backend-android-ecosystem.yml"
+      - "backend/.github/workflows/backend-android-ecosystem.yml"
+      - "backend/android/global_ecosystem/global_android_ecosystem/native_android_app/**"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: android-ecosystem-${{ github.ref }}
+  group: android-ecosystem-\${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -61,9 +65,13 @@ jobs:
       - name: Run Repo ANDROID PHP tests
         run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.php all
       - name: Run Backend ANDROID PHP tests
-        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.php all\n\n  android-release:
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.php all
+
+  android-release:
     name: Build Android Release AAB
+    needs: [python, php]
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -105,4 +113,4 @@ jobs:
         with:
           name: supreme-setu-hub-android-release-aab
           path: backend/android/global_ecosystem/global_android_ecosystem/native_android_app/app/build/outputs/bundle/release/app-release.aab
-          if-no-files-found: error\n
+          if-no-files-found: error

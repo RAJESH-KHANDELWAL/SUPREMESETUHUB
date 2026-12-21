@@ -65,6 +65,8 @@ from backend.api.wordpress import router as wordpress_router, wordpress_service,
 from backend.api.tenancy import router as tenancy_router
 
 from backend.api.connectors import router as connectors_router
+from backend.api.android_monitoring import router as android_monitoring_router
+from backend.api.model_context_protocol import router as model_context_protocol_router
 from backend.api.provider_connections import router as provider_connections_router
 from backend.api.bada_business_integration import router as bada_business_integration_router
 from backend.api.linksetu import router as linksetu_router
@@ -445,6 +447,8 @@ app.include_router(global_business_coach_router)
 app.include_router(global_freelancer_ecosystem_router)
 app.include_router(theme_hub_router)
 app.include_router(connectors_router)
+app.include_router(android_monitoring_router)
+app.include_router(model_context_protocol_router)
 app.include_router(provider_connections_router)
 app.include_router(bada_business_integration_router)
 app.include_router(linksetu_router)
