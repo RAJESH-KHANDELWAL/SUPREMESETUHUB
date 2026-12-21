@@ -44,12 +44,12 @@ A saved, downloaded or printed document is not automatically signed, accepted or
 - Encryption and retention/deletion policies for sensitive documents.
 - Clear labels for draft, translated, approved, signed and archived copies.
 
-## Planned interfaces
-- create_agreement
-- save_agreement_revision
-- submit_for_review
-- record_approval
-- attach_execution_evidence
-- export_agreement_revision
-- prepare_print_copy
-- archive_agreement
+## Implemented interfaces
+- `create_agreement`: creates a draft with revision 1.
+- `save_revision`: stores immutable JSON revisions while the agreement is editable.
+- `submit_for_review` and `record_approval`: enforce draft → review → approved transitions.
+- `attach_execution_evidence`: requires an explicit verified evidence reference before recording executed status.
+- `archive` and `audit_history`: archive eligible records and expose owner-scoped audit events.
+
+## Remaining implementation
+PDF/DOCX export, print preparation, role-based reviewer authorization, cryptographic signature verification, retention automation and production API integration are not yet implemented. The `verified` flag must only be supplied by a trusted signing integration; it is not self-verification.
