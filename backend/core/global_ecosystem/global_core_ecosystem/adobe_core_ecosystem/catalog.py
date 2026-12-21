@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 from typing import Any
+from .official_source_registry import is_allowed_official_url
 
 _RECONCILIATION_PATH = Path(__file__).with_name("ADOBE_CORE_PACKAGE_RECONCILIATION.json")
 _RECONCILIATION = json.loads(_RECONCILIATION_PATH.read_text(encoding="utf-8"))
@@ -115,7 +116,11 @@ def get_adobe_core_catalog() -> dict[str, Any]:
         if evidence_record is None:
             raise ValueError(f"MISSING_ADOBE_CORE_PROVENANCE: {key}")
         evidence = evidence_record.get("evidence", {})
-        if evidence.get("authority") != "ADOBE_FIRST_PARTY" or not evidence.get("source_url"):
+        if (
+            evidence.get("authority") != "ADOBE_FIRST_PARTY"
+            or not evidence.get("source_url")
+            or not is_allowed_official_url(evidence["source_url"])
+        ):
             raise ValueError(f"INVALID_ADOBE_CORE_PROVENANCE: {key}")
         if evidence_record.get("classification") != classification:
             raise ValueError(f"ADOBE_CORE_CLASSIFICATION_DRIFT: {key}")
