@@ -1,6 +1,6 @@
-"""Compatibility entry point for Adobe Provider Ecosystem tests."""
+"""Pytest-compatible bridge to the canonical Adobe Provider contract tests."""
+from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
-import runpy
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[7]
 CANONICAL_TEST = (
@@ -10,4 +10,12 @@ CANONICAL_TEST = (
 )
 if not CANONICAL_TEST.is_file():
     raise FileNotFoundError(f"Canonical Adobe Provider Python test is missing: {CANONICAL_TEST}")
-runpy.run_path(str(CANONICAL_TEST), run_name="__main__")
+
+SPEC = spec_from_file_location("adobe_provider_contract_tests", CANONICAL_TEST)
+if SPEC is None or SPEC.loader is None:
+    raise ImportError(f"Cannot load canonical Adobe Provider tests: {CANONICAL_TEST}")
+MODULE = module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+
+class TestAdobeProviderEcosystem(MODULE.AdobeProviderEcosystemTests):
+    """Expose canonical unittest contracts to the compatibility pytest suite."""
