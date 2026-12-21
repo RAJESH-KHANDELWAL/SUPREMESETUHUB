@@ -14,7 +14,7 @@ def test_dashboard_parent_contains_global_dashboard_package():
 
 def test_dashboard_api_routes_are_registered_on_router():
     paths = {route.path for route in router.routes}
-    assert {"/", "/summary", "/statistics", "/health", "/version"} <= paths
+    assert {"/dashboard/", "/dashboard/summary", "/dashboard/statistics", "/dashboard/health", "/dashboard/version"} <= paths
 
 
 def test_dashboard_metadata_validation_contract():
