@@ -1,0 +1,35 @@
+name: BACKEND HOTSPOT ECOSYSTEM WORKFLOW
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backend/hotspot/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_hotspot_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_hotspot_ecosystem/**"
+      - "backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_hotspot_ecosystem.py"
+      - "backend/test/global_test_ecosystem/global_php_ecosystem/test_backend_hotspot_ecosystem.php"
+permissions:
+  contents: read
+concurrency:
+  group: backend-hotspot-backend-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  backend-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m py_compile backend/hotspot/global_ecosystem/global_hotspot_ecosystem/backend_hotspot_ecosystem/manager.py
+      - run: python backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_hotspot_ecosystem.py
+  backend-php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - run: php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_hotspot_ecosystem/ci_backend_hotspot_ecosystem.php
+      - run: php backend/test/global_test_ecosystem/global_php_ecosystem/test_backend_hotspot_ecosystem.php
