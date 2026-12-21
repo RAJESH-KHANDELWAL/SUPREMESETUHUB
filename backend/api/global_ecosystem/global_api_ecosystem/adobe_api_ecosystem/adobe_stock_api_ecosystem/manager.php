@@ -14,6 +14,9 @@ return new class {
         if (!is_array($data['endpoint_catalog'] ?? null)) {
             throw new RuntimeException('ADOBE_STOCK_ENDPOINT_CATALOG_MUST_BE_A_LIST');
         }
+        if (($data['endpoint_catalog_count'] ?? null) !== count($data['endpoint_catalog'])) {
+            throw new RuntimeException('ADOBE_STOCK_ENDPOINT_COUNT_MISMATCH');
+        }
         return $data;
     }
 
