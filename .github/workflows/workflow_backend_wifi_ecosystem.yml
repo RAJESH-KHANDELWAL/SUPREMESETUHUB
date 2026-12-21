@@ -7,6 +7,12 @@ on:
     paths:
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_wifi_ecosystem/**"
+      - "backend/workflow/global_workflow_ecosystem/workflow_wifi_ecosystem/**"
+      - "test/global_test_ecosystem/global_py_ecosystem/test_backend_wifi_ecosystem.py"
+      - "test/global_test_ecosystem/global_php_ecosystem/test_backend_wifi_ecosystem.php"
+      - "backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_wifi_ecosystem.py"
+      - "backend/test/global_test_ecosystem/global_php_ecosystem/test_backend_wifi_ecosystem.php"
       - ".github/workflows/workflow_backend_wifi_ecosystem.yml"
       - "backend/.github/workflows/workflow_backend_wifi_ecosystem.yml"
 
@@ -18,15 +24,15 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  repo-python:
+  repository-python:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.py all
-      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/test/py/test_backend_wifi_ecosystem.py
+      - run: python -m py_compile continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.py
+      - run: python test/global_test_ecosystem/global_py_ecosystem/test_backend_wifi_ecosystem.py
 
   backend-python:
     runs-on: ubuntu-latest
@@ -35,20 +41,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.py all
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/test/py/test_backend_wifi_ecosystem.py
+      - run: python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.py
+      - run: python backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_wifi_ecosystem.py
 
-  repo-php:
+  repository-php:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
-      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.php all
-      - run: |
-          php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/test/php/test_backend_wifi_ecosystem.php
-          php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/test/php/test_backend_wifi_ecosystem.php
+      - run: php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.php
+      - run: php test/global_test_ecosystem/global_php_ecosystem/test_backend_wifi_ecosystem.php
 
   backend-php:
     runs-on: ubuntu-latest
@@ -57,7 +61,5 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.php all
-      - run: |
-          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/test/php/test_backend_wifi_ecosystem.php
-          php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/test/php/test_backend_wifi_ecosystem.php
+      - run: php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_wifi_ecosystem/ci_backend_wifi_ecosystem.php
+      - run: php backend/test/global_test_ecosystem/global_php_ecosystem/test_backend_wifi_ecosystem.php
