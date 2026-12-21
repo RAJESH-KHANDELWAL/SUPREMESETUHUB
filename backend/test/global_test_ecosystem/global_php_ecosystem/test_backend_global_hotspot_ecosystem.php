@@ -2,6 +2,7 @@
 declare(strict_types=1);
 $root = dirname(__DIR__, 3);
 $required = [
+    'hotspot/global_ecosystem/global_hotspot_ecosystem/README.md',
     'continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.py',
     'continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/ci_backend_global_hotspot_ecosystem.php',
     'workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_hotspot_ecosystem/workflow_backend_global_hotspot_ecosystem.yml',
