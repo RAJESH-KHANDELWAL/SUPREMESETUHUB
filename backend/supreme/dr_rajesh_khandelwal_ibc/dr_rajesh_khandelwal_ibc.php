@@ -91,7 +91,7 @@ return [
         'security' => ['otp_expiry_seconds' => 300, 'max_attempts' => 5, 'rate_limit_required' => true, 'store_only_otp_hash' => true, 'never_commit_provider_secrets' => true],
         'implementation_status' => 'CONFIGURATION_DEFINED_DELIVERY_AND_VERIFICATION_BACKEND_NOT_YET_CONNECTED',
     ],
-    'tagline' => '🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠',
+    'tagline' => '🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR 🧠',
     'tagline_icons' => [
         'global_business_coach' => ['left' => '🌍', 'right' => '🌍'],
         'independent_business_consultant' => ['left' => '🧠', 'right' => '🧠'],
