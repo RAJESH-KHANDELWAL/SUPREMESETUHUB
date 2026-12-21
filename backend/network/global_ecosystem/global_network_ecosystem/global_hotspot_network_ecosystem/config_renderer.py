@@ -54,7 +54,7 @@ class HotspotNetworkConfig:
             raise HotspotNetworkConfigError("hotspot subnet and addresses must use IPv4")
         if ap not in network or start not in network or end not in network:
             raise HotspotNetworkConfigError("AP and DHCP addresses must belong to the hotspot subnet")
-        if start > end or ap in (start, end) or ap in range(int(start), int(end) + 1):
+        if start > end or ap in (start, end) or int(start) <= int(ap) <= int(end):
             raise HotspotNetworkConfigError("DHCP range must be ordered and must not include the AP address")
         if ap in (network.network_address, network.broadcast_address):
             raise HotspotNetworkConfigError("AP address cannot be the network or broadcast address")
@@ -75,7 +75,7 @@ def render_hostapd(config: HotspotNetworkConfig, passphrase: str) -> str:
         raise HotspotNetworkConfigError("WPA2 passphrase must contain 8 to 63 UTF-8 bytes")
     if any(ord(c) < 32 or ord(c) == 127 for c in passphrase):
         raise HotspotNetworkConfigError("WPA2 passphrase must not contain control characters")
-    return "\\n".join((
+    return "\n".join((
         "country_code=" + config.country_code,
         "interface=" + config.ap_interface,
         "driver=nl80211",
@@ -96,7 +96,7 @@ def render_dnsmasq(config: HotspotNetworkConfig) -> str:
     """Render DHCP/DNS settings for the isolated AP interface."""
     config.validate()
     network = ipaddress.ip_network(config.subnet, strict=True)
-    return "\\n".join((
+    return "\n".join((
         "interface=" + config.ap_interface,
         "bind-interfaces",
         "dhcp-authoritative",
@@ -110,7 +110,7 @@ def render_dnsmasq(config: HotspotNetworkConfig) -> str:
 def render_nftables(config: HotspotNetworkConfig) -> str:
     """Render a dedicated NAT table; does not load rules into the host firewall."""
     config.validate()
-    return "\\n".join((
+    return "\n".join((
         "table inet global_hotspot {",
         "  chain forward {",
         "    type filter hook forward priority filter; policy drop;",
