@@ -67,7 +67,28 @@ def test_renderers_return_multiline_config_text():
     hostapd = render_hostapd(config(), "test-passphrase-123")
     dnsmasq = render_dnsmasq(config())
     nftables = render_nftables(config())
-    assert "\\n" in hostapd
-    assert "\\n" in dnsmasq
-    assert "\\n" in nftables
+    assert "\n" in hostapd
+    assert "\n" in dnsmasq
+    assert "\n" in nftables
     assert "table inet global_hotspot {" in nftables
+
+
+def test_nftables_does_not_set_a_global_forward_drop_policy():
+    rendered = render_nftables(config())
+    assert "policy drop" not in rendered
+    assert 'iifname "wlan0" drop' in rendered
+    assert 'ip saddr 10.42.0.0/24 oifname "eth0" masquerade' in rendered
+
+
+def test_rejects_newline_in_ssid():
+    invalid = HotspotNetworkConfig(
+        ssid="SetuHub\\nmalicious=1", country_code="IN", ap_interface="wlan0", uplink_interface="eth0",
+        channel=6, ap_address="10.42.0.1", subnet="10.42.0.0/24",
+        dhcp_start="10.42.0.20", dhcp_end="10.42.0.200",
+    )
+    try:
+        invalid.validate()
+    except HotspotNetworkConfigError:
+        pass
+    else:
+        raise AssertionError("SSID must reject newline configuration injection")
