@@ -83,7 +83,7 @@ jobs:
           php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
           php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
           php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
-          php backend/continuous_integration/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
+          php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
 
       - name: Run root and backend PHP tests
         run: |
