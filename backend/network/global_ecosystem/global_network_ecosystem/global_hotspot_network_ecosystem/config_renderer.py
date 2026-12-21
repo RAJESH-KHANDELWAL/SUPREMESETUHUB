@@ -86,7 +86,7 @@ def render_hostapd(config: HotspotNetworkConfig, passphrase: str) -> str:
         raise HotspotNetworkConfigError("WPA2 passphrase must contain 8 to 63 ASCII characters")
     if any(ord(char) < 32 or ord(char) > 126 for char in passphrase):
         raise HotspotNetworkConfigError("WPA2 passphrase must contain printable ASCII only")
-    return "\\n".join((
+    return "\n".join((
         "country_code=" + config.country_code,
         "ieee80211d=1",
         "interface=" + config.ap_interface,
@@ -109,7 +109,7 @@ def render_dnsmasq(config: HotspotNetworkConfig) -> str:
     """Render DHCP/DNS settings bound only to the AP interface."""
     config.validate()
     network = ipaddress.ip_network(config.subnet, strict=True)
-    return "\\n".join((
+    return "\n".join((
         "interface=" + config.ap_interface,
         "bind-interfaces",
         "dhcp-authoritative",
@@ -123,7 +123,7 @@ def render_dnsmasq(config: HotspotNetworkConfig) -> str:
 def render_nftables(config: HotspotNetworkConfig) -> str:
     """Render scoped AP forwarding/NAT rules without changing host firewall state."""
     config.validate()
-    return "\\n".join((
+    return "\n".join((
         "table inet global_hotspot {",
         "  chain forward {",
         "    type filter hook forward priority filter; policy accept;",
