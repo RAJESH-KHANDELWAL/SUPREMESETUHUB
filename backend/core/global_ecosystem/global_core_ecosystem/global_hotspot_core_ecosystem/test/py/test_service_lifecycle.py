@@ -134,7 +134,7 @@ def test_rollback_success_exit_is_verified_against_previous_state():
     class RollbackDoesNotRestoreRunner(FakeRunner):
         def __init__(self):
             super().__init__()
-            self.post_start_probe_seen = False
+            self.probe_count = 0
 
         def __call__(self, command, **kwargs):
             verb = command[1]
@@ -144,10 +144,13 @@ def test_rollback_success_exit_is_verified_against_previous_state():
                 return subprocess.CompletedProcess(command, 0, "", "")
             if verb == "is-active" and command[3] == "hostapd.service":
                 self.calls.append((tuple(command), kwargs))
-                if not self.post_start_probe_seen:
-                    self.post_start_probe_seen = True
-                    return subprocess.CompletedProcess(command, 3, "", "")
-                return subprocess.CompletedProcess(command, 0, "", "")
+                self.probe_count += 1
+                # Initial state is inactive; after start, simulate a stale
+                # inactive probe to force compensation; after rollback, report
+                # active because the stop command below lied about success.
+                return subprocess.CompletedProcess(
+                    command, 0 if self.probe_count >= 3 else 3, "", ""
+                )
             if verb == "stop" and command[2] == "hostapd.service":
                 self.calls.append((tuple(command), kwargs))
                 return subprocess.CompletedProcess(command, 0, "", "")
