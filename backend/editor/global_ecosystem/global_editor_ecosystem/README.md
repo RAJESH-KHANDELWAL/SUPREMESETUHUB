@@ -52,4 +52,7 @@ Provide one multilingual editing workspace for documents and creative media. It 
 - get_render_job_status
 
 ## Implementation status
-Architecture specification only. Document editing, image processing, video timeline/render engines, job workers, project persistence and production UI integrations remain to be implemented and validated.
+- Implemented: SQLite-backed project metadata, owner-scoped project lookup, immutable JSON revision snapshots, autosave checkpoints, revision listing and restore-as-new-revision (`service.py`).
+- Implemented: Python manager facade and unit tests for revision round-trip, owner isolation and input validation.
+- Not yet implemented: document/image/video editing engines, media upload/storage adapters, rendering workers, API routes and production UI integration.
+- The service stores project/revision metadata only; it does not process or render media files.
