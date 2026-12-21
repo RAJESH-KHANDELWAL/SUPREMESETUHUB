@@ -29,6 +29,7 @@ $expectedCounts = [
     'adobe_oauth_identity_ecosystem' => 1,
     'adobe_pdf_services_api_ecosystem' => 9,
     'adobe_video_frameio_api_ecosystem' => 40,
+    'adobe_stock_api_ecosystem' => 14,
 ];
 $total = 0;
 foreach ($expectedCounts as $family => $expectedCount) {
@@ -49,7 +50,7 @@ foreach ($expectedCounts as $family => $expectedCount) {
     }
     $total += $actualCount;
 }
-if ($total !== 162) {
+if ($total !== 176) {
     throw new RuntimeException('Adobe API endpoint catalog total mismatch.');
 }
 
