@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Offline contract tests for the Adobe Provider Ecosystem. */
-$repositoryRoot = dirname(__DIR__, 8);
+$repositoryRoot = dirname(__DIR__, 9);
 $registryPath = $repositoryRoot . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/adobe_provider_api_ecosystem/official_sources.json';
 if (!is_file($registryPath)) {
     throw new RuntimeException('Adobe provider official source registry is missing.');
