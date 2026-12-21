@@ -1,14 +1,12 @@
 # CI BACKEND WIFI ECOSYSTEM
 
-Backend WiFi CI entry point. The repository and backend copies use the same filenames and directory structure.
+Repository-level Backend WiFi CI entry point. This directory contains CI components only.
 
-## Structure
-- `ci_backend_wifi_ecosystem.py` and `.php`: CI entry points.
-- `workflow/workflow_backend_wifi_ecosystem.yml`: workflow definition.
-- `test/py/` and `test/php/`: structural contract checks.
+## CI files
+- `ci_backend_wifi_ecosystem.py`: Python CI entry point.
+- `ci_backend_wifi_ecosystem.php`: PHP CI entry point.
 
-## Run
-- Python: `python ci_backend_wifi_ecosystem.py all`
-- PHP: `php ci_backend_wifi_ecosystem.php all`
-
-Canonical runner: `continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_wifi_ecosystem/`.
+## Separate locations
+- Workflow: `workflow/global_ecosystem/global_workflow_ecosystem/workflow_wifi_ecosystem/workflow_backend_wifi_ecosystem.yml`
+- Python test: `test/global_test_ecosystem/global_py_ecosystem/test_backend_wifi_ecosystem.py`
+- PHP test: `test/global_test_ecosystem/global_php_ecosystem/test_backend_wifi_ecosystem.php`
