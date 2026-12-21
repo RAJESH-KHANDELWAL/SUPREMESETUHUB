@@ -39,7 +39,7 @@ The Cloud Storage and Collaboration API project/folder/file/brand action table h
 
 - Shared HTTPS JSON transport, safe relative-path validation, Python/PHP token-provider interface, normalized transport/auth/rate-limit errors, conservative retry policy, and pagination helper: **implemented as reusable infrastructure**.
 - Adobe IMS OAuth Server-to-Server `client_credentials` exchange, form-encoded scope submission, bearer-token response validation, expiry-aware caching, and automatic token reacquisition: **implemented in Python and PHP; offline mocked tests added**.
-- Family client classes: **adapter wrappers only**; product-specific operation methods are not yet implemented.
+- Most existing family client classes remain thin transport adapters; Adobe Stock now has a contract-driven request client with per-operation authentication and host handling. Other product-specific operation coverage remains partial.
 - Family managers: **contract readers and readiness metadata**, not live API clients.
 - OAuth: **token exchange and expiry-aware caching implemented for Server-to-Server client_credentials**. Adobe does not issue a refresh token for this grant; the provider requests a new access token when the cached token approaches expiry. Actual Adobe token issuance, user authorization-code flow, account scopes and product-profile permissions remain unverified.
 - Secrets: no client secrets or access tokens are committed to this repository.
@@ -112,7 +112,7 @@ The contract files are internally count-consistent and source-attributed. This a
 
 **Workstream 1 started: Adobe-owned API discovery and catalog reconciliation.** Added `official_api_catalog_inventory.json` as the auditable discovery ledger. It records Adobe's official API directory, Developer Console availability guide, Creative Cloud developer platform, and service-classification guidance. It explicitly separates APIs from Events, Plugins, SDKs, App Builder and Runtime; these must not be mixed into the API count.
 
-The discovery pass also records additional API candidates surfaced by Adobe's own developer properties (including Analytics API and Creative Cloud API/SDK surfaces). Analytics was initially tracked as a candidate and has since been confirmed from its API 2.0 reference and added as the ninth selected family. Other Creative Cloud API/SDK surfaces remain candidates requiring separate API-reference confirmation. The nine-family catalog is partial. No claim of exhaustive Adobe API coverage is made.
+The discovery pass also records additional API candidates surfaced by Adobe's own developer properties (including Analytics API and Creative Cloud API/SDK surfaces). Analytics was initially tracked as a candidate and has since been confirmed from its API 2.0 reference and added as the ninth selected family. Other Creative Cloud API/SDK surfaces remain candidates requiring separate API-reference confirmation. The selected-family catalog is partial. No claim of exhaustive Adobe API coverage is made.
 
 **Next:** review every official directory entry, resolve each candidate to an Adobe-owned API reference, enumerate documented operations and authentication requirements, then reconcile missing families and endpoint records in both Python and PHP catalogs. Account/license availability remains unverified until checked in the authorized Adobe Developer Console.
 
@@ -232,3 +232,5 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 - Added offline Python client tests and a PHP client contract test. Existing Adobe CI test discovery recursively includes `test_*.py` and `test_contract.php`, so the new tests are part of the normal Adobe CI suites.
 - The current Adobe master CI run for the preceding commit was observed queued/pending because no runner had started the job. The new commit triggers the same workflow; test results must be checked after GitHub assigns a runner.
 - Account entitlement, Developer Console product access, credentials, scopes, live token issuance and live Stock API access remain **NOT VERIFIED**.
+
+10. **Adobe Stock API** — 14 documented method/path operations across 10 paths. A dedicated Python/PHP request-client layer handles optional versus required bearer tokens, the separate download host, exact Adobe-returned download URLs, no automatic retries, and no automatic redirects. Contract tests and mocked client-policy tests are included; the GitHub Actions run is pending.
