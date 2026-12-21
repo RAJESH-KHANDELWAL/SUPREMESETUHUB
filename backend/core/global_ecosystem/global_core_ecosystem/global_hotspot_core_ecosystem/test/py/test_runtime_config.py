@@ -61,3 +61,13 @@ def test_rejects_invalid_passphrase():
         pass
     else:
         raise AssertionError("short WPA2 passphrase must be rejected")
+
+
+def test_renderers_return_multiline_config_text():
+    hostapd = render_hostapd(config(), "test-passphrase-123")
+    dnsmasq = render_dnsmasq(config())
+    nftables = render_nftables(config())
+    assert "\\n" in hostapd
+    assert "\\n" in dnsmasq
+    assert "\\n" in nftables
+    assert "table inet global_hotspot {" in nftables
