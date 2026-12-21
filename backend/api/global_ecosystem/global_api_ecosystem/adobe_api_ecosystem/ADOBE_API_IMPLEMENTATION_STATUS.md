@@ -7,9 +7,9 @@ Repository ref: `main`
 
 - Selected API families represented in this repository: **10/10**; this is a repository scope count, **not** an exhaustive inventory of all Adobe APIs.
 - Machine-readable family contracts: **10/10**.
-- Family Python adapters and managers: **10/10**.
+- Family Python managers: **10/10**; family-specific Python client adapters: **9/10** (Stock transport adapter pending).
 - Family PHP managers: **10/10**.
-- Family offline contract tests: **10/10**.
+- Family offline contract test files: **10/10**; execution of the new Stock test file is pending.
 - Endpoint catalog entries currently recorded: **176 total** across the nine contracts.
 - Endpoint catalog audit classification: **PARTIAL_NOT_FULL_REFERENCE_ENUMERATION** for every family.
 - Public Adobe documentation references for the selected families: **10/10**.
