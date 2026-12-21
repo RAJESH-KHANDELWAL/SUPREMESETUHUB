@@ -1,6 +1,6 @@
 # Global Hotspot Network Ecosystem
 
-**Canonical path:** \`backend/network/global_ecosystem/global_network_ecosystem/global_hotspot_network_ecosystem/\`
+**Canonical path:** `backend/network/global_ecosystem/global_network_ecosystem/global_hotspot_network_ecosystem/`
 
 ## Purpose
 Provide a common, OS-aware runtime interface for Global Hotspot. Shared configuration contracts are portable; native provisioning is delegated to explicit platform providers and is never assumed to work merely because the code runs.
@@ -9,9 +9,9 @@ Provide a common, OS-aware runtime interface for Global Hotspot. Shared configur
 - Validates SSID, country code, interface names, channel, IPv4 subnet, AP address, DHCP pool, and DNS servers.
 - Renders hostapd, dnsmasq, and dedicated nftables configuration text for Linux.
 - Common adapter selector identifies Linux versus other operating systems.
-- Linux adapter performs read-only prerequisite and Wi-Fi AP-mode inspection using fixed-argument \`iw list\`; it does not invoke a shell.
+- Linux adapter performs read-only prerequisite and Wi-Fi AP-mode inspection using fixed-argument `iw list`; it does not invoke a shell.
 - Linux adapter creates an in-memory deployment plan only. It does not write files, change routes/firewall state, install packages, start services, or request elevation.
-- Windows, macOS, and other OSes return an explicit \`native_provider_not_implemented\` report rather than a false success.
+- Windows, macOS, and other OSes return an explicit `native_provider_not_implemented` report rather than a false success.
 - CI runs shared Python/PHP contract checks on Ubuntu 22.04, Ubuntu 24.04, Windows, and macOS.
 
 ## Platform support boundary
