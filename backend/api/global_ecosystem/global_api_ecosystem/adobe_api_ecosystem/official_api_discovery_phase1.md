@@ -1,87 +1,120 @@
-# Adobe Official API Discovery — Phase 1
+# Adobe Official API Discovery — consolidated audit
 
-Review date: 2026-12-20  
+Review date: 2026-12-21  
 Repository branch: `main`  
-Scope: public Adobe-owned developer documentation; not account-entitlement verification.
+Scope: `backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/` only.  
+Evidence policy: Adobe-owned official developer documentation only. This review does not access the user's Adobe account or private Developer Console project.
 
-## Result
+## Current selected implementation scope
 
-The existing nine-family / 162-record repository inventory is a selected, partial implementation scope. It is not the complete Adobe API catalogue.
+The repository currently records **10 selected API families and 176 method/path records**. All ten family catalogs are explicitly partial; this is not the complete Adobe API catalogue.
 
-Adobe explicitly states that the APIs tab in Developer Console lists all currently available Adobe APIs, that the list is updated regularly, and that some services are license- or permission-gated. The directory is therefore dynamic and organization-dependent; public documentation alone cannot establish which APIs are available to this repository's owner.
+| Selected family | Recorded entries | Current boundary |
+|---|---:|---|
+| Acrobat Sign | 26 | Partial; Analyzer is a separately documented subfamily candidate |
+| Adobe Analytics API 2.0 | 7 | Partial; distinct from Customer Journey Analytics |
+| Adobe Commerce | 13 | Partial; PaaS/on-premises and SaaS routes/authentication differ |
+| Creative Cloud Assets / Cloud Storage | 49 | Partial; do not conflate current Cloud Storage APIs with legacy Libraries APIs |
+| Experience Platform | 10 | Partial; includes deprecated Data Access routes clearly marked deprecated |
+| Firefly Services | 7 | Partial; Photoshop API v2 belongs under this current service boundary |
+| Adobe OAuth / Identity | 1 | Authentication reference only; does not grant product entitlements |
+| PDF Services | 9 | Partial; Acrobat Services sub-API coverage needs expansion |
+| Frame.io V4 | 40 | Partial; Frame.io's official developer documentation host is used for one source |
+| Adobe Stock | 14 | Partial; dedicated Python/PHP request clients and offline tests exist |
+| **Total** | **176** | **Partial reference catalog** |
 
-## Official discovery sources reviewed
+## Contract integrity checks
 
-| Source | Official URL | Discovery result |
-|---|---|---|
-| Adobe API directory | https://developer.adobe.com/apis | Human-facing directory of product APIs and documentation; dynamic listing |
-| Developer Console APIs and services | https://developer.adobe.com/developer-console/docs/guides/apis-and-services | Separates APIs from Events, Plugins, Runtime and SDK Downloads; availability depends on license and permissions |
-| Creative Cloud Developer Platform | https://developer.adobe.com/creative-cloud/ | Lists app extensibility through APIs, SDKs and Events; each app surface requires classification |
-| Adobe Stock API documentation | https://developer.adobe.com/stock/docs/ | Official Adobe Stock API reference; API key / allow-list workflow documented |
-| Adobe Experience Platform APIs | https://developer.adobe.com/experience-platform-apis/ | Collection of product API references; one product family, not a global Adobe catalogue |
-| Adobe Analytics API 2.0 | https://developer.adobe.com/analytics-apis/docs/2.0/ | Official Analytics 2.0 REST API reference |
-| Adobe Marketo APIs | https://developer.adobe.com/marketo-apis/ | Official product API reference; sub-API and authentication boundaries need enumeration |
-| Adobe Journey Optimizer APIs | https://developer.adobe.com/journey-optimizer-apis/ | Official product API reference |
-| Adobe Journey Optimizer B2B APIs | https://developer.adobe.com/journey-optimizer-b2b-apis/ | Official product API reference; classify inbound service contracts separately |
-| Adobe Experience Manager APIs | https://developer.adobe.com/experience-cloud/experience-manager-apis/ | Official API reference collection; versions and experimental status need review |
-| Customer Journey Analytics APIs | https://developer.adobe.com/cja-apis/docs/ | Official product API reference |
-| Adobe Workfront APIs | https://developer.adobe.com/workfront-apis/ | Official product API reference |
-| Adobe Workfront Fusion APIs | https://developer.adobe.com/workfront-fusion-apis/ | Official API reference; experimental/lifecycle status must be preserved |
-| Acrobat Sign Analyzer API | https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/analyzer | Official API reference within Acrobat Sign documentation |
-| Photoshop API | https://developer.adobe.com/firefly-services/docs/photoshop/ | Official Photoshop API reference; family boundary versus Firefly Services needs reconciliation |
-| Lightroom API | https://developer.adobe.com/lightroom/lightroom-api-docs/ | Official API reference; partner entitlement and consent requirements need review |
+- All ten contract arrays match their declared `catalog_audit.endpoint_count`; total is 176.
+- Each endpoint record has a method and path.
+- Endpoint evidence uses Adobe-owned documentation hosts, including `developer.adobe.com`, `experienceleague.adobe.com` and `developer.frame.io`. The Experience Platform and Frame.io source hosts must not be incorrectly rejected by a validator that allows only `developer.adobe.com`.
+- Repeated method/path pairs in Adobe Commerce represent different deployment hosts or GraphQL services (PaaS, SaaS, on-premises, Catalog Service); they are not automatically duplicate records.
+- The repeated Photoshop status route in Firefly documentation belongs to different documented Photoshop operations/context. It must be reconciled by service/operation identity, not deleted solely because method and path match.
+- Adobe Experience Platform's three Data Access records are explicitly marked deprecated in the contract. Keep lifecycle status visible and do not present them as current recommended integrations.
+- No endpoint catalog is exhaustive. The `verified_against_official_docs` flag is repository metadata, not proof of a fresh independent verification of every operation.
 
-## Classification decisions
+## Ten additional official API reference surfaces — classified
 
-1. Adobe Stock is a confirmed additional official API reference candidate and must be included in the next family-boundary review. Do not count it as a fully implemented family yet.
-2. Photoshop, Lightroom, Marketo, Journey Optimizer, Journey Optimizer B2B, Experience Manager, Customer Journey Analytics, Workfront, Workfront Fusion and Acrobat Analyzer have official reference surfaces requiring endpoint enumeration and family/subfamily decisions.
-3. Creative Cloud app extensibility is not one blanket REST API family. Separate documented REST APIs from UXP/SDK/CEP plugins, scripts, events and desktop-host interfaces.
-4. Keep Events, Plugins, SDKs, App Builder and Runtime out of the API-family count unless an Adobe source explicitly documents an API interface.
-5. Do not inflate the family count by counting overlapping product pages or sub-APIs twice.
+These ten references are **not ten new top-level API families**. Seven are additional product API groups; two are subfamily candidates under existing product families; one legacy API is end-of-life.
 
-## Verification boundary
-
-- Public official reference found: yes, for the sources listed above.
-- Complete scrape/export of the dynamic Adobe Developer API directory: not completed.
-- Current user's Developer Console API list: not inspected; requires authorized account access.
-- Organization license/product-profile entitlements: not verified.
-- Live authentication or endpoint calls: not performed.
-- Existing 9 families / 162 endpoint entries: remain partial and unchanged by this discovery report.
-
-## Next actions
-
-1. Capture every API entry visible in the signed-in Developer Console (or an authorized export/screenshot), preserving product name and availability state.
-2. Reconcile each directory entry to its first-party documentation URL.
-3. Classify each entry as top-level API family, sub-API, SDK/plugin, event, runtime service or non-API.
-4. Enumerate operations, HTTP methods, versions, base URLs, regions, auth grant, scopes, product profiles, quotas, pagination and deprecation status from each official reference.
-5. Update the canonical JSON inventory and generate matching Python/PHP catalogues with parity tests.
-6. Only then finalize the total family and endpoint counts.
-
-## Primary evidence
-
-- Adobe Developer Console says the APIs tab lists currently available APIs and is updated regularly; services may require licenses or permissions: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
-- Adobe's Creative Cloud platform describes app extensibility using a mixture of APIs, SDKs and Events: https://developer.adobe.com/creative-cloud/
-- Adobe Stock's official documentation describes its API and Developer Console key/allow-list workflow: https://developer.adobe.com/stock/docs/Affiliate-API-workflow.pdf
-
-
-## Public directory inspection — 2026-12-20 follow-up
-
-The public directory URL was opened and checked again:
-- https://developer.adobe.com/apis — page title and directory shell are accessible; the returned public page exposes the heading, product/API browsing controls and filters, but does not expose the full entry dataset in the retrieved page content.
-- This inspection therefore does **not** establish a complete entry count or a complete entry-by-entry audit.
-- Adobe's official Developer Console guide confirms that the signed-in APIs tab lists currently available APIs, is updated regularly, and that API visibility/addability can depend on license and permissions: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
-- Adobe distinguishes REST APIs from Events, Plugins, Runtime and SDK Downloads. These must be classified separately rather than counted as API entries: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
-- Adobe's Creative Cloud platform also mixes APIs, SDKs, Events, plugins and scripts across products; each capability must be classified from its own official documentation: https://developer.adobe.com/creative-cloud
-
-### Correct status after this inspection
-
-| Audit item | Status |
+| Official reference | Classification / current disposition |
 |---|---|
-| Public Adobe API directory URL opened | DONE |
-| Public directory page structure / filters inspected | DONE |
-| Full public directory entries extracted and enumerated | PENDING |
-| Every directory entry reconciled to official API documentation | PENDING |
-| Signed-in Developer Console API list inspected | BLOCKED — account view not supplied |
-| Final exhaustive API family and endpoint counts | PENDING |
+| Marketo Engage APIs | Additional product group; split REST, SOAP, JavaScript, User Management and Data Ingestion before cataloguing |
+| Journey Optimizer APIs | Additional product group; endpoint enumeration pending |
+| Journey Optimizer B2B APIs | Content Assets are Adobe-hosted APIs; External Actions is an inbound integration contract implemented by an external service |
+| Experience Manager as a Cloud Service APIs | Additional product group; enumerate OpenAPI groups and preserve experimental labels |
+| Customer Journey Analytics APIs | Additional product group; distinct from traditional Analytics API 2.0 |
+| Workfront Platform APIs | Additional product group; split Workflow, Planning, Intake, Document Webhooks and Review/Approvals |
+| Workfront Fusion APIs | Additional product group; current public API release is experimental and incremental |
+| Acrobat Analyzer REST API | Subfamily candidate under Acrobat Sign; regional base URI must be resolved before calls |
+| Photoshop API | Subfamily of Firefly Services; Photoshop API v2 is generally available |
+| Lightroom API | Legacy API reached end of life on **2026-07-31**; do not create a new integration; follow Adobe migration guidance to Photoshop API v2 |
 
-**Audit conclusion:** Keep “full Adobe API directory entry-by-entry check” as **PENDING**. Overall discovery is **IN PROGRESS**, not complete. The next required evidence is an export or screenshots of the Developer Console APIs tab and, where available, the public directory's fully expanded product/API entries. Do not share passwords, client secrets, private keys or access tokens.
+Nine surfaces still need endpoint-level mapping or subfamily integration review. Lightroom is lifecycle-closed and is not an integration backlog item.
+
+## Acrobat Services sub-API coverage
+
+Adobe documents five main Acrobat Services APIs: PDF Services, PDF Embed, Document Generation, PDF Extract and PDF Accessibility Auto-Tag. Adobe also documents a separate PDF Electronic Seal API. The current nine-entry PDF Services contract must not be mistaken for complete coverage of all these APIs.
+
+Required follow-up:
+1. Map PDF Embed API separately (including its distinct access model).
+2. Enumerate Document Generation operations and supported SDK/REST boundaries.
+3. Expand PDF Extract coverage, including JSON and PDF-to-Markdown capabilities where documented.
+4. Map PDF Accessibility Auto-Tag operations and preserve documented file/page/rate limits.
+5. Audit PDF Electronic Seal as its own API surface and record CSC/TSP and credential requirements.
+6. Keep the shared PDF Services operations separate from the above API products when Adobe documentation does so.
+
+## Other confirmed product/API boundaries
+
+- **Acrobat Analyzer:** official documentation describes regional routing. Resolve the tenant API base URI through `GET /baseUris` on the NA1 resolver, then use the returned `apiAccessPoint`. Documented operations include document upload, document search, document detail and attributes. It requires a Technical Account and OAuth server-to-server access.
+- **Photoshop:** Photoshop API v2 is generally available and is the current unified Photoshop/Lightroom-style Firefly Services surface. Do not add a duplicate Photoshop top-level family.
+- **Lightroom:** Adobe's deprecation notice states end of life on 2026-07-31. Do not create a new legacy Lightroom adapter.
+- **Commerce:** PaaS/on-premises and SaaS differ in endpoint availability, URL structure and authentication. Keep deployment variants explicit.
+- **Workfront Fusion:** public API v3 is experimental and being released incrementally. Preserve this lifecycle status.
+- **Journey Optimizer B2B:** Content Assets and External Actions have different directions and contracts; do not treat both as Adobe-hosted REST endpoints.
+- **Creative Cloud application SDKs/plugins:** Illustrator, InDesign, Premiere Pro, After Effects and Bridge SDK/plugin surfaces must not inflate the REST API count unless an official API reference documents a REST/API interface.
+
+## Access, authentication and production readiness
+
+- Account entitlements verified: **0/10**.
+- Product profiles verified: **0/10**.
+- Live API connections verified: **0/10**.
+- Live API requests performed in this audit: **0**.
+- Credentials, organization licenses, product profiles, scopes, quotas and regional configuration must be verified separately for each API.
+- OAuth or an API key alone does not prove product entitlement.
+- Most non-Stock family clients remain thin metadata/transport scaffolds; the presence of a family folder, manager or contract does not mean all operations are implemented. Stock has dedicated request clients; PDF Services has additional authentication/client code. Production readiness requires per-family operation implementations and authorized integration tests.
+
+## CI evidence
+
+- Latest `main` at this review: `de771f92b2bdf5ed7e29a71ce82d926b0328e803`.
+- Adobe Master CI run `50750037925` for this exact commit was still pending and had no job assigned when checked. Do not label the latest commit CI-PASS until this run completes.
+- The previously successful Adobe Master CI run `50723278151` tested commit `3e405266b39cfabffaa800ba486acf6717a16cee`. The compare from that commit to this review found only the Adobe API inventory/status documentation changed inside this Adobe API directory; implementation code and tests were unchanged. Its prior offline test results remain useful code evidence, but they do not replace a fresh run on the latest commit.
+- Offline tests do not verify credentials, organization entitlement, live token issuance or live production connectivity.
+
+## Official Adobe sources reviewed
+
+- Adobe API directory: https://developer.adobe.com/apis
+- Developer Console API/service availability and license gates: https://developer.adobe.com/developer-console/docs/guides/apis-and-services
+- Marketo Engage: https://developer.adobe.com/marketo-apis/
+- Journey Optimizer: https://developer.adobe.com/journey-optimizer-apis/
+- Journey Optimizer B2B: https://developer.adobe.com/journey-optimizer-b2b-apis/
+- Experience Manager APIs: https://developer.adobe.com/experience-cloud/experience-manager-apis/
+- Customer Journey Analytics: https://developer.adobe.com/cja-apis/docs/
+- Workfront Platform: https://developer.adobe.com/workfront-apis/
+- Workfront Fusion: https://developer.adobe.com/workfront-fusion-apis/
+- Acrobat Analyzer: https://developer.adobe.com/acrobat-sign/docs/overview/developer_guide/analyzer
+- Photoshop API v2: https://developer.adobe.com/firefly-services/docs/photoshop/
+- Lightroom end-of-life notice: https://developer.adobe.com/firefly-services/docs/lightroom/getting-started/deprecation-announcement/
+- Acrobat Services overview: https://developer.adobe.com/document-services/docs/overview/
+- PDF Embed API: https://developer.adobe.com/document-services/apis/pdf-embed/
+- Document Generation: https://developer.adobe.com/document-services/docs/overview/document-generation-api/
+- PDF Extract: https://developer.adobe.com/document-services/docs/overview/pdf-extract-api/
+- PDF Accessibility Auto-Tag: https://developer.adobe.com/document-services/docs/overview/pdf-accessibility-auto-tag-api/
+- PDF Electronic Seal: https://developer.adobe.com/document-services/docs/overview/pdf-electronic-seal-api/
+- Adobe Stock API: https://developer.adobe.com/stock/docs/api/
+- Adobe Commerce REST: https://developer.adobe.com/commerce/webapi/rest/
+- Adobe Commerce GraphQL: https://developer.adobe.com/commerce/webapi/graphql/
+
+## Audit conclusion
+
+The ten-family/176-entry repository inventory is internally count-consistent and source-attributed, but remains a partial catalog. The old phase-one notes that described nine families/162 entries and treated Stock as pending are superseded by this consolidated review. Do not claim complete Adobe API discovery, complete endpoint coverage, production-ready adapters, account entitlement, or live connectivity until the corresponding evidence exists.
