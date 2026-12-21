@@ -12,6 +12,7 @@ FAMILIES = (
     "adobe_oauth_identity_ecosystem",
     "adobe_pdf_services_api_ecosystem",
     "adobe_video_frameio_api_ecosystem",
+    "adobe_stock_api_ecosystem",
 )
 ROOT = Path(__file__).parent
 
