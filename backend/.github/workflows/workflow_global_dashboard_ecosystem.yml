@@ -35,7 +35,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install test dependency
-        run: python -m pip install pytest
+        run: python -m pip install -r backend/requirements.txt pytest
       - name: Run Python contract tests
         run: python -m pytest -q --import-mode=importlib backend/test/global_ecosystem/global_test_ecosystem/test_dashboard_ecosystem/py/test_global_dashboard_ecosystem.py
   php-tests:
