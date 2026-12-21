@@ -15,7 +15,8 @@ class FakeRunner:
 
     def __call__(self, command, **kwargs):
         self.calls.append((tuple(command), kwargs))
-        verb, service = command[1], command[2].removesuffix(".service")
+        verb = command[1]
+        service = command[3].removesuffix(".service") if verb == "is-active" else command[2].removesuffix(".service")
         if verb == "is-active":
             return subprocess.CompletedProcess(command, 0 if service in self.active else 3, "", "")
         if self.fail_on == (verb, service):
@@ -90,3 +91,26 @@ def test_rejects_unapproved_service_name():
 def test_non_linux_provider_is_explicitly_unsupported():
     with pytest.raises(ServiceLifecycleError, match="only on Linux"):
         manager(FakeRunner(), system="Windows").apply(True, confirm=True, dry_run=False)
+
+
+def test_commands_never_use_a_shell_and_have_fixed_unit_names():
+    runner = FakeRunner()
+    manager(runner).apply(True, confirm=True, dry_run=False)
+    assert all(call[1].get("shell") is False for call in runner.calls)
+    assert all(call[0][-1] in {"hostapd.service", "dnsmasq.service"} for call in runner.calls)
+
+
+def test_failed_stop_that_changed_state_is_compensated():
+    class StopThenFailRunner(FakeRunner):
+        def __call__(self, command, **kwargs):
+            if command[1] == "stop" and command[2] == "dnsmasq.service":
+                self.calls.append((tuple(command), kwargs))
+                self.active.discard("dnsmasq")
+                return subprocess.CompletedProcess(command, 1, "", "partial failure")
+            return super().__call__(command, **kwargs)
+
+    runner = StopThenFailRunner(active={"hostapd", "dnsmasq"})
+    with pytest.raises(ServiceLifecycleError, match="systemctl stop failed"):
+        manager(runner).apply(False, confirm=True, dry_run=False)
+    assert runner.active == {"hostapd", "dnsmasq"}
+    assert runner.calls[-1][0][1:] == ("start", "dnsmasq.service")

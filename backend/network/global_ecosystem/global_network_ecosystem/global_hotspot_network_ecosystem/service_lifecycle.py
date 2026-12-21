@@ -117,6 +117,11 @@ class LinuxSystemdServiceManager:
                 result = self._run(list(command), check=False, capture_output=True,
                                    text=True, timeout=30, shell=False)
                 if result.returncode != 0:
+                    # A failed command can still have changed unit state. Probe
+                    # before deciding whether compensation is required.
+                    post_state = self.inspect((name,)).states.get(name, "unknown")
+                    if post_state in {"active", "inactive"} and (post_state == "active") != previous[name]:
+                        changed.append(name)
                     raise ServiceLifecycleError(
                         f"systemctl {verb} failed for {name}.service (exit {result.returncode})"
                     )
