@@ -78,6 +78,32 @@ def test_all_ten_family_contracts_have_audited_partial_catalogs():
     assert sum(observed.values()) == 176
 
 
+
+def test_discovery_inventory_reconciles_selected_pending_and_end_of_life_surfaces():
+    inventory = json.loads((API_ROOT / "official_api_catalog_inventory.json").read_text(encoding="utf-8"))
+    scope = inventory["current_repository_scope"]
+    pending = inventory["confirmed_additional_api_reference_surfaces"]
+    assert scope["selected_api_families"] == 10
+    assert scope["recorded_endpoint_entries"] == 176
+    assert scope["confirmed_additional_api_reference_surfaces_total"] == 10
+    assert scope["confirmed_additional_api_reference_surfaces_not_yet_integrated"] == 9
+    assert scope["confirmed_additional_api_reference_surfaces_end_of_life"] == 1
+    assert len(pending) == 10
+    assert not any(item["name"] == "Adobe Stock API" for item in pending)
+    lightroom = next(item for item in pending if item["name"] == "Adobe Lightroom API")
+    assert lightroom["lifecycle_status"] == "END_OF_LIFE"
+    assert lightroom["status"] == "END_OF_LIFE_2026-07-31_DO_NOT_CREATE_NEW_INTEGRATION"
+
+
+def test_firefly_status_operations_keep_their_distinct_official_hosts():
+    contract = json.loads(
+        (API_ROOT / "adobe_firefly_services_api_ecosystem/api_contract.json").read_text(encoding="utf-8")
+    )
+    background = next(item for item in contract["endpoint_catalog"] if item.get("operation") == "Poll background removal job")
+    photoshop = next(item for item in contract["endpoint_catalog"] if item.get("operation") == "Get asynchronous job status")
+    assert background["base_url"] == "https://image.adobe.io"
+    assert photoshop["base_url"] == "https://photoshop-api.adobe.io"
+
 def test_shared_client_requires_https_base_url():
     with pytest.raises(ValueError, match="HTTPS"):
         AdobeApiClient(base_url="http://api.adobe.com", token_provider=_StaticTokenProvider())
