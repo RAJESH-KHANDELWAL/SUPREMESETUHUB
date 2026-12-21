@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - "backend/user_interface/**"
+      - "backend/api/app.py"
+      - "backend/api/dashboard.py"
+      - "frontend/global-dashboard/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_global_dashboard_user_interface_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_dashboard_user_interface_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_dashboard_user_interface_ecosystem/**"
@@ -53,3 +56,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Parse workflow YAML
         run: ruby -e 'require "yaml"; YAML.parse_file(ARGV.fetch(0))' .github/workflows/workflow_backend_global_dashboard_user_interface_ecosystem.yml
+
+  frontend-tests:
+    name: Global Dashboard frontend syntax
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validate dashboard JavaScript
+        run: node --check frontend/global-dashboard/app.js
