@@ -4,6 +4,12 @@ declare(strict_types=1);
 require_once __DIR__ . '/../client.php';
 
 $contract = json_decode((string) file_get_contents(dirname(__DIR__) . '/api_contract.json'), true, 512, JSON_THROW_ON_ERROR);
+$providerManager = require dirname(__DIR__, 2) . '/manager.php';
+$providerStatus = $providerManager->status();
+if (($providerStatus['family_count'] ?? null) !== 10 || ($providerStatus['endpoint_catalog_entries_total'] ?? null) !== 176
+    || ($providerStatus['account_entitlements_verified'] ?? null) !== 0) {
+    throw new RuntimeException('Adobe provider PHP manager does not reconcile the ten-family catalog.');
+}
 $manager = require dirname(__DIR__) . '/manager.php';
 $managerStatus = $manager->status();
 if (($managerStatus['success'] ?? false) !== true || ($managerStatus['endpoint_catalog_count'] ?? null) !== 14
