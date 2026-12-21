@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Adobe PHP CI: lint Core PHP files and run every central Adobe PHP test suite. */
-$root = dirname(__DIR__, 6);
+$root = dirname(__DIR__, 7);
 $base = $root . '/backend';
 $core = $base . '/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem';
 $testRunner = $base . '/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_ecosystem.php';
