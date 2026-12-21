@@ -100,10 +100,11 @@ def get_adobe_core_catalog() -> dict[str, Any]:
         # and additional API surfaces remain unmapped until their own contracts
         # are integrated; never infer that Experience Platform covers them.
         api_family_map = {
-            "acrobat_pdf": ("adobe_pdf_services_api_ecosystem",),
+            "acrobat_pdf": ("adobe_pdf_services_api_ecosystem", "adobe_acrobat_sign_api_ecosystem"),
             "frame_io": ("adobe_video_frameio_api_ecosystem",),
             "firefly": ("adobe_firefly_services_api_ecosystem",),
             "commerce": ("adobe_commerce_api_ecosystem",),
+            "adobe_stock": ("adobe_stock_api_ecosystem",),
             "analytics": ("adobe_analytics_api_ecosystem",),
             "assets_and_dam": ("adobe_creative_cloud_assets_api_ecosystem",),
             "identity_and_access": ("adobe_oauth_identity_ecosystem",),
