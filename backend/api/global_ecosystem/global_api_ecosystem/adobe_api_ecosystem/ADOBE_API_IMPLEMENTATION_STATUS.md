@@ -276,7 +276,7 @@ The current consolidated discovery review is recorded in `official_api_discovery
 
 This section supersedes conflicting historical discovery counts and lifecycle notes above. Earlier dated sections are retained as project history, not as the current state.
 
-- Latest audited `main` snapshot before this status update: `d604251269dc6e9f2bd0c60ad28a5656c7b114b4` (the inventory reconciliation commit). The status update itself will create a newer commit.
+- Latest audited `main` snapshot before this status update: `2b29574269bbba61a92a9bbc8320f7d9d4c52692`. The status update itself creates a newer commit.
 - Selected family contracts: **10/10**; recorded endpoint entries: **176**; each family audit count matches its contract array and each family is explicitly partial.
 - Family endpoint counts: Acrobat Sign 26; Analytics 2.0 7; Commerce 13; Creative Cloud Assets 49; Experience Platform 10; Firefly Services 7; OAuth/Identity 1; PDF Services 9; Frame.io V4 40; Stock 14.
 - Endpoint record integrity: all 176 records have method, path, source URL and `verified_against_official_docs: true` metadata. This metadata is not independent proof of complete or current API coverage.
@@ -287,7 +287,7 @@ This section supersedes conflicting historical discovery counts and lifecycle no
 - Adobe Developer Console's API catalogue is dynamic and license/permission-gated; the public discovery ledger is not an exhaustive list of every API/service available to every organization.
 - Account entitlements: **0/10 verified**; product profiles: **0/10 verified** (OAuth/Identity is not applicable until a deployment is selected); live connections: **0/10 verified**; live API requests performed in this audit: **0**.
 - Implementation truth: shared transport and OAuth Server-to-Server token provider exist; Adobe Stock has a dedicated request client; PDF Services has dedicated auth/client code. Most other family clients remain thin adapters/contract scaffolds, and family managers are metadata/contract readers. This is **not** production-complete operation coverage.
-- Adobe Master CI run `50750598584` targets commit `4d7208e447173f61c44d39a2a594370a94110984`. At last check it was `pending` with no jobs assigned; therefore there is no fresh CI result for that commit yet. The latest source changes to Firefly/inventory/status require a new CI run on the resulting main HEAD.
+- Adobe Master CI run `50751364753` targets the earlier commit `1313d82935d79bc905a90137bb96aee080f45afa`; at last check it remained `pending` with no jobs assigned. No Adobe Master CI run was associated with the audited `main` snapshot `2b29574269bbba61a92a9bbc8320f7d9d4c52692`. Therefore the latest source changes are not CI-verified.
 - Prior passing Adobe CI run `50723278151` tested commit `3e405266b39cfabffaa800ba486acf6717a16cee`. It remains historical offline-test evidence only; it does not verify the current main HEAD, account entitlement or live Adobe access.
 
 ### Current sign-off
@@ -295,4 +295,12 @@ This section supersedes conflicting historical discovery counts and lifecycle no
 **Repository metadata and contract baseline:** 10 families / 176 partial endpoint records, structurally count-consistent.  
 **Official API discovery:** incomplete; 9 additional surfaces/subfamilies still require mapping.  
 **Production readiness:** not verified; credentials, account entitlements, product profiles and live calls are absent.  
-**CI sign-off:** pending a successful Adobe Master CI run on the latest main commit.
+**CI sign-off:** pending a successful Adobe Master CI run on the latest main commit; the available run is queued without jobs and targets an earlier SHA.
+
+
+## Final main-branch correction record
+
+- Updated Firefly Remove Background status polling to explicitly use `https://image.adobe.io`; retained the distinct Photoshop API v2 status route on `https://photoshop-api.adobe.io`.
+- Expanded the Adobe Acrobat Services sub-API inventory with official references for PDF Embed, Document Generation, PDF Extract, PDF Accessibility Auto-Tag and PDF Electronic Seal.
+- Replaced the stale Lightroom candidate instruction with Adobe's current end-of-life state (2026-07-31); no new Lightroom integration should be built.
+- Final audit snapshot used main SHA `2b29574269bbba61a92a9bbc8320f7d9d4c52692` before this status-file commit. The current status-file commit is the newest documentation commit.
