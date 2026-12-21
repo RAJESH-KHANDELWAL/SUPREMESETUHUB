@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 TEST_ROOT = Path(__file__).resolve().parent
-REPOSITORY_ROOT = TEST_ROOT.parents[4]
+REPOSITORY_ROOT = TEST_ROOT.parents[5]
 API_ROOT = REPOSITORY_ROOT / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
 
 test_files = sorted(TEST_ROOT.rglob("test_*.py"))
