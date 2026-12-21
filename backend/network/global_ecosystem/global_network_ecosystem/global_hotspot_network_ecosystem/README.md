@@ -11,7 +11,7 @@ Provide a common, OS-aware runtime interface for Global Hotspot. Shared configur
 - Common adapter selector identifies Linux versus other operating systems.
 - Linux adapter performs read-only prerequisite and Wi-Fi AP-mode inspection using fixed-argument `iw list`; it does not invoke a shell.
 - Linux adapter creates an in-memory deployment plan only. It does not change routes/firewall state, install packages, start services, or request elevation.
-- A separate config transaction utility supports dry-run by default, explicit confirmation, atomic writes of only three allowlisted files, restrictive POSIX permissions, and in-process rollback.
+- A separate config transaction utility supports dry-run by default, explicit confirmation, atomic writes of only three allowlisted files, restrictive POSIX permissions, and in-process rollback. Supplying an existing private journal directory adds a persistent recovery manifest that can restore original files after process interruption.
 - Windows, macOS, and other OSes return an explicit `native_provider_not_implemented` report rather than a false success.
 - CI runs shared Python/PHP contract checks on Ubuntu 22.04, Ubuntu 24.04, Windows, and macOS.
 
@@ -22,12 +22,12 @@ Provide a common, OS-aware runtime interface for Global Hotspot. Shared configur
 - A missing tool, unsupported driver, missing AP mode, or unknown capability must be reported explicitly.
 
 ## Not yet implemented / verified
-- Privileged network apply/rollback adapter and systemd lifecycle integration. The current transaction utility only writes config files; its rollback receipt is in-memory and does not survive process exit.
+- Privileged network apply/rollback adapter and systemd lifecycle integration. The current transaction utility only writes config files; without a journal directory, its rollback receipt is in-memory and does not survive process exit. With a private journal directory, `recover_config_transaction()` can restore files after process exit.
 - Native Windows and macOS runtime providers.
-- Persistent crash-recovery journal, Windows ACL hardening, service lifecycle, IP forwarding, route management, and firewall integration.
+- Windows ACL hardening, service lifecycle, IP forwarding, route management, and firewall integration. The recovery journal is local-file based, requires a private directory, and does not protect against a privileged attacker or journal tampering.
 - Hardware/regulatory-domain checks beyond the read-only AP-mode probe.
 - DHCP lease/client monitoring, uplink health checks, failover execution, bandwidth accounting, and captive portal.
 - End-to-end testing on physical devices across the listed operating systems and adapters.
 
 ## Security
-Only manage hosts and networks owned by the operator or explicitly authorized. Never commit credentials. Treat the in-memory hostapd plan and rollback receipt as sensitive because they can contain the Wi-Fi passphrase and previous configuration. The config writer defaults to dry-run; actual writes require explicit confirmation. POSIX files are written with mode 0600. On Windows, native ACL hardening is not yet implemented. Keep rollback receipts in process and do not log or persist them. Review generated nftables rules against the host's existing firewall. Never run privileged Wi-Fi/network setup commands on generic GitHub-hosted CI runners.
+Only manage hosts and networks owned by the operator or explicitly authorized. Never commit credentials. Treat the in-memory hostapd plan and rollback receipt as sensitive because they can contain the Wi-Fi passphrase and previous configuration. The config writer defaults to dry-run; actual writes require explicit confirmation. POSIX files are written with mode 0600. On Windows, native ACL hardening is not yet implemented. Keep rollback receipts and journal manifests private; they contain previous configuration and may contain credentials. Review generated nftables rules against the host's existing firewall. Never run privileged Wi-Fi/network setup commands on generic GitHub-hosted CI runners.

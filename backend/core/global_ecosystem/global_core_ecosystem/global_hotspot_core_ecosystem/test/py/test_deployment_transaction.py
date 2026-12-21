@@ -4,7 +4,7 @@ import pytest
 
 from backend.network.global_ecosystem.global_network_ecosystem.global_hotspot_network_ecosystem.runtime_adapter import HotspotDeploymentPlan
 from backend.network.global_ecosystem.global_network_ecosystem.global_hotspot_network_ecosystem.deployment_transaction import (
-    rollback_config_transaction, write_config_transaction,
+    recover_config_transaction, rollback_config_transaction, write_config_transaction,
 )
 
 
@@ -79,3 +79,45 @@ def test_rollback_can_only_run_once(tmp_path):
     rollback_config_transaction(receipt)
     with pytest.raises(ValueError, match="only an applied"):
         rollback_config_transaction(receipt)
+
+
+@pytest.mark.skipif(os.name == "nt", reason="POSIX private-directory mode is not portable")
+def test_persistent_journal_recovers_after_process_exit(tmp_path):
+    target = tmp_path / "target"
+    journal_root = tmp_path / "journal"
+    target.mkdir()
+    journal_root.mkdir(mode=0o700)
+    journal_root.chmod(0o700)
+    (target / "hostapd.conf").write_text("before")
+    receipt = write_config_transaction(
+        plan(), target, confirm=True, dry_run=False, journal_dir=journal_root
+    )
+    assert receipt.journal_path is not None
+    assert (target / "hostapd.conf").read_text().startswith("ssid=SetuHub")
+    assert receipt.journal_path.stat().st_mode & 0o777 == 0o600
+    # Simulate a fresh process: recover only from the persisted manifest.
+    assert recover_config_transaction(receipt.journal_path) == "rolled_back"
+    assert (target / "hostapd.conf").read_text() == "before"
+    assert not (target / "dnsmasq.conf").exists()
+    assert recover_config_transaction(receipt.journal_path) == "rolled_back"
+
+
+@pytest.mark.skipif(os.name == "nt", reason="POSIX directory modes are not portable")
+def test_persistent_journal_requires_private_directory(tmp_path):
+    target = tmp_path / "target"
+    journal_root = tmp_path / "journal"
+    target.mkdir()
+    journal_root.mkdir(mode=0o755)
+    journal_root.chmod(0o755)
+    with pytest.raises(PermissionError, match="journal_dir"):
+        write_config_transaction(
+            plan(), target, confirm=True, dry_run=False, journal_dir=journal_root
+        )
+    assert list(target.iterdir()) == []
+
+
+def test_recovery_rejects_untrusted_journal_path(tmp_path):
+    journal = tmp_path / "manifest.json"
+    journal.write_text('{"version": 1, "status": "prepared"}')
+    with pytest.raises(ValueError, match="invalid filenames|invalid journal"):
+        recover_config_transaction(journal)
