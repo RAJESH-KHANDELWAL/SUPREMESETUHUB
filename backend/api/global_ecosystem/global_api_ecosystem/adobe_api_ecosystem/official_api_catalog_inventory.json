@@ -266,11 +266,39 @@
       "source": "https://developer.adobe.com/document-services/docs/overview/",
       "evidence": "Adobe documents PDF Services, PDF Embed, Document Generation, PDF Extract and PDF Accessibility Auto-Tag APIs; separate PDF Electronic Seal API is also documented.",
       "classification": "CONFIRMED_API_SUBFAMILY_SET_NOT_COUNTED_AS_NEW_TOP_LEVEL_FAMILY",
-      "status": "SUB_API_INVENTORY_AND_CONTRACT_MAPPING_REQUIRED",
+      "status": "SUB_API_INVENTORY_AND_CONTRACT_MAPPING_REQUIRED; EXISTING_PDF_SERVICES_FAMILY_IS_PARTIAL",
       "related_sources": [
         "https://developer.adobe.com/document-services/apis/pdf-embed",
         "https://developer.adobe.com/document-services/docs/overview/document-generation-api/",
-        "https://developer.adobe.com/document-services/apis/pdf-services/"
+        "https://developer.adobe.com/document-services/docs/overview/pdf-extract-api/",
+        "https://developer.adobe.com/document-services/docs/overview/pdf-services-api/howtos/pdf-accessibility-auto-tag-pdf",
+        "https://developer.adobe.com/document-services/docs/overview/pdf-electronic-seal-api/"
+      ],
+      "sub_api_boundaries": [
+        {
+          "name": "Adobe PDF Services API",
+          "status": "EXISTING_SELECTED_FAMILY_PARTIAL"
+        },
+        {
+          "name": "Adobe PDF Embed API",
+          "status": "SEPARATE_JAVASCRIPT_API_SURFACE_MAPPING_REQUIRED"
+        },
+        {
+          "name": "Adobe Document Generation API",
+          "status": "PDF_SERVICES_INCLUDED_SUB_API_MAPPING_REQUIRED"
+        },
+        {
+          "name": "Adobe PDF Extract API",
+          "status": "PDF_SERVICES_INCLUDED_SUB_API_MAPPING_REQUIRED"
+        },
+        {
+          "name": "Adobe PDF Accessibility Auto-Tag API",
+          "status": "PDF_SERVICES_INCLUDED_SUB_API_MAPPING_REQUIRED"
+        },
+        {
+          "name": "Adobe PDF Electronic Seal API",
+          "status": "SEPARATE_DOCUMENTED_SERVICE_MAPPING_REQUIRED"
+        }
       ]
     },
     {
