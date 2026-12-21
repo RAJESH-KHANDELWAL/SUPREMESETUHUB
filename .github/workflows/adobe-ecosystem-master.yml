@@ -59,6 +59,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  adobe-ecosystem-structure:
+    name: Validate Adobe ecosystem workflow structure and mirrors
+    uses: ./.github/workflows/workflow_adobe_ecosystem.yml
+    permissions:
+      contents: read
+
   adobe-validation:
     name: Adobe Ecosystem Python, PHP and root/backend parity
     runs-on: ubuntu-latest
