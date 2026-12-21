@@ -31,7 +31,8 @@ Repository ref: `main`
 | PDF Services API | 9 |
 | Frame.io V4 API | 40 |
 | Adobe Analytics API 2.0 | 7 |
-| **Total** | **162** |
+| Adobe Stock API | 14 |
+| **Total** | **176** |
 
 The Cloud Storage and Collaboration API project/folder/file/brand action table has been reconciled against Adobe's current reference. One duplicate Frame.io folder-children record was removed and a documented account-user-role endpoint was added. The overall catalogs remain partial: the Adobe API family references contain substantially more operations and service-specific sub-APIs than the currently enumerated records. In addition, the ten families listed here are the repository's selected scope only; they must not be represented as the complete Adobe API inventory. Adobe's Developer Console catalogue also lists APIs, Events, Plugins and SDKs, is updated regularly, and may restrict access based on license or permissions. API families may expose multiple products, versions, regions, deployment types, scopes, and API surfaces. Each contract retains its own source URL and audit metadata.
 
