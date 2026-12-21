@@ -10,7 +10,8 @@ Provide a common, OS-aware runtime interface for Global Hotspot. Shared configur
 - Renders hostapd, dnsmasq, and dedicated nftables configuration text for Linux.
 - Common adapter selector identifies Linux versus other operating systems.
 - Linux adapter performs read-only prerequisite and Wi-Fi AP-mode inspection using fixed-argument `iw list`; it does not invoke a shell.
-- Linux adapter creates an in-memory deployment plan only. It does not change routes/firewall state, install packages, start services, or request elevation.\n- A separate systemd service manager supports read-only status inspection and explicit, reversible start/stop of only `hostapd` and `dnsmasq`; dry-run is the default and failed multi-service starts roll back services started by that transaction.
+- Linux adapter creates an in-memory deployment plan only. It does not change routes/firewall state, install packages, start services, or request elevation.
+- A separate systemd service manager supports read-only status inspection and explicit, reversible start/stop of only `hostapd` and `dnsmasq`; dry-run is the default and failed multi-service starts roll back services started by that transaction.
 - A separate config transaction utility supports dry-run by default, explicit confirmation, atomic writes of only three allowlisted files, restrictive POSIX permissions, and in-process rollback. Supplying an existing private journal directory adds a persistent recovery manifest that can restore original files after process interruption.
 - Windows, macOS, and other OSes return an explicit `native_provider_not_implemented` report rather than a false success.
 - CI runs shared Python/PHP contract checks on Ubuntu 22.04, Ubuntu 24.04, Windows, and macOS.
