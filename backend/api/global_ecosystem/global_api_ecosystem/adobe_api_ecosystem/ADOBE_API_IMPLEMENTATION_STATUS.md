@@ -256,3 +256,17 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 - The remaining ten references still require API-family/subfamily classification and operation-level audit; this is not a claim that all ten should become separate top-level families.
 - Adobe account entitlements, credentials, product profiles, live token issuance and live API connectivity remain **NOT VERIFIED**.
 - Latest main HEAD at this review: `751fe4ce582a9fbcd22211ed4617fe77318c6e9c`. The latest push workflow visible during review is the Backend WiFi workflow, not Adobe API CI; it must not be used as Adobe API test evidence.
+
+
+## Consolidated audit update — 2026-12-21
+
+The current consolidated discovery review is recorded in `official_api_discovery_phase1.md`. It supersedes earlier phase-one statements that described nine families / 162 entries or treated Adobe Stock as pending.
+
+- Current selected scope: **10 families / 176 method-path records**, all partial.
+- The ten additional official reference surfaces are classified: seven additional product API groups, Acrobat Analyzer and Photoshop API v2 as subfamily candidates, and Lightroom as end-of-life (2026-07-31). They are not ten new top-level families.
+- Adobe Acrobat Services needs explicit sub-API mapping for PDF Embed, Document Generation, PDF Extract, PDF Accessibility Auto-Tag and PDF Electronic Seal; the existing nine-entry PDF Services catalog is not complete coverage of these products.
+- Contract integrity review confirmed endpoint counts and method/path presence. Experience Platform sources on `experienceleague.adobe.com` and Frame.io source on `developer.frame.io` are official documentation hosts. Commerce repeated paths represent deployment/service variants; Firefly repeated status path represents different Photoshop operation contexts, not records to blindly delete.
+- Adobe Experience Platform includes deprecated Data Access records that remain flagged as deprecated.
+- Adobe account entitlements: **0/10 verified**; product profiles: **0/10 verified**; live connections: **0/10 verified**; live requests during this audit: **0**.
+- Most non-Stock family clients remain thin metadata/transport scaffolds. Contract presence is not full operation implementation or production readiness.
+- Latest main commit `de771f92b2bdf5ed7e29a71ce82d926b0328e803` has Adobe CI pending with no job assigned at review time. The prior passing Adobe CI run `50723278151` tested `3e405266b39cfabffaa800ba486acf6717a16cee`; compare confirms only Adobe API inventory/status docs changed in this directory since that tested code revision.
