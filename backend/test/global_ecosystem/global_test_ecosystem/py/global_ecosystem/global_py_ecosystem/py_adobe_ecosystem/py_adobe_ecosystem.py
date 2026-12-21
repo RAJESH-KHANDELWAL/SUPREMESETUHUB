@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-REPOSITORY_ROOT = Path(__file__).resolve().parents[7]
+REPOSITORY_ROOT = Path(__file__).resolve().parents[8]
 ECOSYSTEM_TEST_ROOT = Path(__file__).resolve().parent
 command = [sys.executable, "-m", "pytest", "-q", str(ECOSYSTEM_TEST_ROOT)]
 raise SystemExit(subprocess.call(command, cwd=REPOSITORY_ROOT))
