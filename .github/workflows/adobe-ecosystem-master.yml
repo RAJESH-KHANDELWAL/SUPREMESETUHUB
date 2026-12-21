@@ -12,6 +12,8 @@ on:
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
       - "backend/.github/workflows/adobe-ecosystem-master.yml"
@@ -26,6 +28,8 @@ on:
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/**"
       - ".github/workflows/adobe-ecosystem-master.yml"
       - "backend/.github/workflows/adobe-ecosystem-master.yml"
@@ -59,6 +63,8 @@ jobs:
             /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
             /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/
             /backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/
+            /backend/test/global_ecosystem/global_test_ecosystem/py/
+            /backend/test/global_ecosystem/global_test_ecosystem/php/
             /backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
             /continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/
       - name: Set up Python
