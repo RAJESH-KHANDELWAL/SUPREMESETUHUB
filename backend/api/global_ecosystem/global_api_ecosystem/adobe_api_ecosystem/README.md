@@ -66,7 +66,7 @@ The auditable discovery ledger is `official_api_catalog_inventory.json`. It trac
 
 ## Adobe Analytics API 2.0
 
-The Analytics API 2.0 family is now represented at `adobe_analytics_api_ecosystem/` with a seven-route partial official contract, Python/PHP metadata managers, transport adapter, and offline contract test. It is included in the nine-family/162-record repository totals. The contract is not a complete Analytics API enumeration and is not live-connected.
+The Analytics API 2.0 family is now represented at `adobe_analytics_api_ecosystem/` with a seven-route partial official contract, Python/PHP metadata managers, transport adapter, and offline contract test. It is included in the ten-family/176-record repository totals. The contract is not a complete Analytics API enumeration and is not live-connected.
 
 
 ## Adobe Stock API
