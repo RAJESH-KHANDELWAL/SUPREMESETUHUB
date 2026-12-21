@@ -38,7 +38,7 @@ CONTACT_VERIFICATION = {
     },
     "implementation_status": "CONFIGURATION_DEFINED_DELIVERY_AND_VERIFICATION_BACKEND_NOT_YET_CONNECTED",
 }
-TAGLINE = "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠"
+TAGLINE = "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR 🧠"
 TAGLINE_ICONS = {
     "global_business_coach": {"left": "🌍", "right": "🌍"},
     "independent_business_consultant": {"left": "🧠", "right": "🧠"},
