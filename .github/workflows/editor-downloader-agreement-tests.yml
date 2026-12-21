@@ -1,0 +1,41 @@
+name: EDITOR DOWNLOADER AGREEMENT TESTS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/editor/global_ecosystem/global_editor_ecosystem/**"
+      - "backend/downloader/global_ecosystem/global_downloader_ecosystem/**"
+      - "backend/agreement/global_ecosystem/global_agreement_ecosystem/**"
+      - ".github/workflows/editor-downloader-agreement-tests.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/editor/global_ecosystem/global_editor_ecosystem/**"
+      - "backend/downloader/global_ecosystem/global_downloader_ecosystem/**"
+      - "backend/agreement/global_ecosystem/global_agreement_ecosystem/**"
+      - ".github/workflows/editor-downloader-agreement-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ecosystem-unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Editor, Downloader and Agreement unit tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m unittest \
+            backend.editor.global_ecosystem.global_editor_ecosystem.tests.test_editor_service \
+            backend.downloader.global_ecosystem.global_downloader_ecosystem.tests.test_download_queue \
+            backend.agreement.global_ecosystem.global_agreement_ecosystem.tests.test_agreement_service \
+            -v
