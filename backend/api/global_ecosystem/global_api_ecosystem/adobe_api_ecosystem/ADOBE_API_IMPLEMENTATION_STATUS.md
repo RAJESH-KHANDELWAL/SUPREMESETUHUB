@@ -245,3 +245,14 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 - The current `main` HEAD has no Adobe Master CI run associated with its push event; the latest push changed only the backend WiFi workflow path, outside the Adobe workflow path filters. This status-file update is intended to trigger a fresh Adobe Master CI run on the current `main` HEAD.
 - Do not interpret the 10-family / 176-entry catalog as exhaustive Adobe API coverage. All ten selected family catalogs remain partial. Account entitlements, authenticated live API smoke tests and production connectivity remain unverified (0/10).
 - Next sign-off gate: the fresh run on the current `main` HEAD must complete all Python, PHP and root/backend parity steps successfully. Then continue official API discovery and operation-level reconciliation for the additional confirmed API surfaces already listed in `official_api_catalog_inventory.json`.
+
+
+## Current inventory reconciliation — 2026-12-21
+
+- Reconciled the discovery ledger after Adobe Stock was integrated as a selected family.
+- Selected implementation scope remains **10 families / 176 documented method-path records** (partial reference catalog).
+- The confirmed additional API reference list now contains **10 not-yet-integrated references**; Adobe Stock is removed from that pending list because it is already one of the ten selected families.
+- This correction fixes the prior stale count of 11, which incorrectly retained Adobe Stock after integration.
+- The remaining ten references still require API-family/subfamily classification and operation-level audit; this is not a claim that all ten should become separate top-level families.
+- Adobe account entitlements, credentials, product profiles, live token issuance and live API connectivity remain **NOT VERIFIED**.
+- Latest main HEAD at this review: `751fe4ce582a9fbcd22211ed4617fe77318c6e9c`. The latest push workflow visible during review is the Backend WiFi workflow, not Adobe API CI; it must not be used as Adobe API test evidence.
