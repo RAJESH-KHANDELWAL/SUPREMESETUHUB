@@ -39,7 +39,7 @@ jobs:
       - name: Backend Python CI
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_project_ecosystem/ci_backend_project_ecosystem.py
       - name: Python contract tests
-        run: python -m pytest continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_project_ecosystem/test/py/test_backend_project_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_project_ecosystem/test/py/test_backend_project_ecosystem.py
+        run: python -m pytest --import-mode=importlib continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_project_ecosystem/test/py/test_backend_project_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_project_ecosystem/test/py/test_backend_project_ecosystem.py
       - name: PHP CI and contract tests
         run: |
           php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_project_ecosystem/ci_backend_project_ecosystem.php
