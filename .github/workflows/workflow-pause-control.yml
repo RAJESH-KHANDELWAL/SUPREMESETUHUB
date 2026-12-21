@@ -35,7 +35,10 @@ jobs:
             const owner = context.repo.owner;
             const repo = context.repo.repo;
             const mode = context.payload.inputs.mode;
-            const controllerPath = ".github/workflows/workflow-pause-control.yml";
+            const controllerPaths = new Set([
+              ".github/workflows/workflow-pause-control.yml",
+              "backend/.github/workflows/workflow-pause-control.yml"
+            ]);
 
             const artifacts = await github.paginate(
               github.rest.actions.listArtifactsForRepo,
@@ -53,7 +56,8 @@ jobs:
                 const { data: run } = await github.rest.actions.getWorkflowRun({
                   owner, repo, run_id: runId
                 });
-                if ((run.path || "").split("@")[0] === controllerPath && run.head_branch === "main") {
+                const runPath = (run.path || "").split("@")[0];
+                if (controllerPaths.has(runPath) && run.head_branch === "main") {
                   latest = artifact;
                   break;
                 }
