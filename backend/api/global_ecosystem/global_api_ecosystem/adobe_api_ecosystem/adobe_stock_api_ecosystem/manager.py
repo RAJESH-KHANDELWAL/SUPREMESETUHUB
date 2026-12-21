@@ -10,6 +10,8 @@ class AdobeStockApiManager:
         catalog = contract.get("endpoint_catalog")
         if not isinstance(catalog, list):
             raise ValueError("ADOBE_STOCK_ENDPOINT_CATALOG_MUST_BE_A_LIST")
+        if contract.get("endpoint_catalog_count") != len(catalog):
+            raise ValueError("ADOBE_STOCK_ENDPOINT_COUNT_MISMATCH")
         return {
             **contract,
             "endpoint_catalog_count": len(catalog),
