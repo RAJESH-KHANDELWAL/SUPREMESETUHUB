@@ -16,6 +16,7 @@ on:
       - "backend/.github/workflow/adobe-api-ecosystem.yml"
       - "backend/.github/workflows/adobe-api-ecosystem.yml"
       - "backend/workflow/adobe-api-ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_api_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -87,3 +88,4 @@ jobs:
           cmp .github/workflow/adobe-api-ecosystem.yml backend/.github/workflow/adobe-api-ecosystem.yml
           cmp .github/workflow/adobe-api-ecosystem.yml backend/.github/workflows/adobe-api-ecosystem.yml
           cmp .github/workflow/adobe-api-ecosystem.yml backend/workflow/adobe-api-ecosystem.yml
+          cmp .github/workflow/adobe-api-ecosystem.yml backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_api_ecosystem/workflow_adobe_api_ecosystem.yml
