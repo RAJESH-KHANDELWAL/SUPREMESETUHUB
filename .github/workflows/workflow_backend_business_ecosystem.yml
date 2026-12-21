@@ -2,11 +2,23 @@ name: Backend business ecosystem CI
 on:
   push:
     paths:
+      - '.github/workflows/workflow_backend_business_ecosystem.yml'
+      - '.github/workflow/workflow_backend_business_ecosystem.yml'
+      - 'workflow/workflow_backend_business_ecosystem.yml'
+      - 'backend/.github/workflows/workflow_backend_business_ecosystem.yml'
+      - 'backend/.github/workflow/workflow_backend_business_ecosystem.yml'
+      - 'backend/workflow/workflow_backend_business_ecosystem.yml'
       - 'backend/business/**'
       - 'continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_business_ecosystem/**'
       - 'backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_business_ecosystem/**'
   pull_request:
     paths:
+      - '.github/workflows/workflow_backend_business_ecosystem.yml'
+      - '.github/workflow/workflow_backend_business_ecosystem.yml'
+      - 'workflow/workflow_backend_business_ecosystem.yml'
+      - 'backend/.github/workflows/workflow_backend_business_ecosystem.yml'
+      - 'backend/.github/workflow/workflow_backend_business_ecosystem.yml'
+      - 'backend/workflow/workflow_backend_business_ecosystem.yml'
       - 'backend/business/**'
       - 'continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_business_ecosystem/**'
       - 'backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_business_ecosystem/**'
