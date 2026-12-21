@@ -126,6 +126,13 @@ class LinuxSystemdServiceManager:
                         f"systemctl {verb} failed for {name}.service (exit {result.returncode})"
                     )
                 changed.append(name)
+                # Verify actual unit state; a successful systemctl exit alone
+                # is not enough to claim the requested state was reached.
+                verified_state = self.inspect((name,)).states.get(name, "unknown")
+                if verified_state == "unknown" or (verified_state == "active") != desired_running:
+                    raise ServiceLifecycleError(
+                        f"service state verification failed for {name}.service"
+                    )
         except Exception as operation_error:
             rollback_errors: list[str] = []
             for name in reversed(changed):

@@ -83,6 +83,20 @@ def test_unknown_prior_state_refuses_change():
         manager(UnknownRunner()).apply(True, confirm=True, dry_run=False)
 
 
+def test_success_exit_is_verified_before_transaction_is_reported_applied():
+    class NoStartRunner(FakeRunner):
+        def __call__(self, command, **kwargs):
+            if command[1] == "start":
+                self.calls.append((tuple(command), kwargs))
+                return subprocess.CompletedProcess(command, 0, "", "")
+            return super().__call__(command, **kwargs)
+
+    runner = NoStartRunner()
+    with pytest.raises(ServiceLifecycleError, match="state verification failed"):
+        manager(runner).apply(True, confirm=True, dry_run=False)
+    assert runner.active == set()
+
+
 def test_rejects_unapproved_service_name():
     with pytest.raises(ServiceLifecycleError, match="only unique"):
         manager(FakeRunner()).apply(True, ("sshd",), confirm=True, dry_run=False)
