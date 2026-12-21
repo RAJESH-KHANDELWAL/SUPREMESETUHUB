@@ -1,6 +1,15 @@
 """Canonical Adobe Core inventory derived from the Adobe runtime catalog."""
 from __future__ import annotations
+import json
+from pathlib import Path
 from typing import Any
+
+_RECONCILIATION_PATH = Path(__file__).with_name("ADOBE_CORE_PACKAGE_RECONCILIATION.json")
+_RECONCILIATION = json.loads(_RECONCILIATION_PATH.read_text(encoding="utf-8"))
+_EVIDENCE_BY_KEY = {
+    item["product_key"]: item
+    for item in _RECONCILIATION.get("canonical_catalog_packages", [])
+}
 
 _SOURCE = (
     ("creative_cloud", "Adobe Creative Cloud", "Creative apps, shared libraries, collaboration and cloud services."),
@@ -102,5 +111,13 @@ def get_adobe_core_catalog() -> dict[str, Any]:
         api_families = api_family_map.get(key, ())
         api_refs = [f"backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/{family}" for family in api_families]
         classification, official_status = _CLASSIFICATION[key]
-        children.append({"ecosystem_id":f"ADOBE-{key.upper().replace('_','-')}-CORE-ECOSYSTEM","name":name,"product_key":key,"description":description,"classification":classification,"official_status":official_status,"standalone_product":classification in {"PRODUCT","PRODUCT_FAMILY","PRODUCT_SERVICE","PRODUCT_MAINTENANCE_MODE"},"core_module":module,"api_catalog_refs":api_refs,"api_catalog_ref":api_refs[0] if api_refs else None,"api_mapping_status":"FAMILY_CATALOG_MAPPED_NOT_ENTITLEMENT_VERIFIED" if api_refs else "NO_DIRECT_API_FAMILY_MAPPED","capabilities":[],"status":"CORE_SCAFFOLDED","enabled":True,"catalog_registered":True,"runtime_enabled":False,"package_scaffolded":True,"live_connection_verified":False})
+        evidence_record = _EVIDENCE_BY_KEY.get(key)
+        if evidence_record is None:
+            raise ValueError(f"MISSING_ADOBE_CORE_PROVENANCE: {key}")
+        evidence = evidence_record.get("evidence", {})
+        if evidence.get("authority") != "ADOBE_FIRST_PARTY" or not evidence.get("source_url"):
+            raise ValueError(f"INVALID_ADOBE_CORE_PROVENANCE: {key}")
+        if evidence_record.get("classification") != classification:
+            raise ValueError(f"ADOBE_CORE_CLASSIFICATION_DRIFT: {key}")
+        children.append({"ecosystem_id":f"ADOBE-{key.upper().replace('_','-')}-CORE-ECOSYSTEM","name":name,"product_key":key,"description":description,"classification":classification,"official_status":official_status,"source_url":evidence["source_url"],"source_checked_on":evidence.get("checked_on"),"source_authority":evidence["authority"],"source_basis":evidence.get("basis"),"recommended_action":evidence_record.get("recommended_action"),"standalone_product":classification in {"PRODUCT","PRODUCT_FAMILY","PRODUCT_SERVICE","PRODUCT_MAINTENANCE_MODE"},"core_module":module,"api_catalog_refs":api_refs,"api_catalog_ref":api_refs[0] if api_refs else None,"api_mapping_status":"FAMILY_CATALOG_MAPPED_NOT_ENTITLEMENT_VERIFIED" if api_refs else "NO_DIRECT_API_FAMILY_MAPPED","capabilities":[],"status":"CORE_SCAFFOLDED","enabled":True,"catalog_registered":True,"runtime_enabled":False,"package_scaffolded":True,"live_connection_verified":False})
     return {"ecosystem_id":"ADOBE-CORE-ECOSYSTEM","name":"ADOBE CORE ECOSYSTEM","provider":"adobe","status":"CORE_CATALOG_AVAILABLE","source_catalog":"backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/catalog.py","api_catalog_ref":"backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem","product_domain_count":len(children),"package_scaffolded_count":len(children),"live_connections_verified":0,"children":children}
