@@ -17,7 +17,7 @@ if ($testFiles === []) {
     exit(1);
 }
 
-$repositoryRoot = dirname(__DIR__, 8);
+$repositoryRoot = dirname(__DIR__, 7);
 $failures = 0;
 foreach ($testFiles as $file) {
     fwrite(STDOUT, "Running " . basename(dirname($file)) . "/" . basename($file) . "\n");
