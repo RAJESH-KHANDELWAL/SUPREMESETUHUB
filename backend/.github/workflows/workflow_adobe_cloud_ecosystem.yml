@@ -1,0 +1,31 @@
+name: ADOBE CLOUD ECOSYSTEM WORKFLOW
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/adobe_cloud_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_cloud_ecosystem/**"
+      - "**/workflow_adobe_cloud_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/cloud/global_ecosystem/global_cloud_ecosystem/adobe_cloud_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_cloud_ecosystem/**"
+      - "**/workflow_adobe_cloud_ecosystem.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-adobe-cloud-scaffold:
+    name: Verify Adobe Cloud CI scaffold status
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confirm cloud CI remains explicitly scaffold-only
+        shell: bash
+        run: |
+          set -euo pipefail
+          readme="backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_cloud_ecosystem/README.md"
+          test -f "$readme"
+          grep -q 'SCAFFOLD_ONLY' "$readme"
+          echo "Adobe Cloud CI is scaffold-only; no executable suite is claimed."
