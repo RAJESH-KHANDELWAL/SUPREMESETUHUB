@@ -128,3 +128,32 @@ def test_failed_stop_that_changed_state_is_compensated():
         manager(runner).apply(False, confirm=True, dry_run=False)
     assert runner.active == {"hostapd", "dnsmasq"}
     assert runner.calls[-1][0][1:] == ("start", "dnsmasq.service")
+
+
+def test_rollback_success_exit_is_verified_against_previous_state():
+    class RollbackDoesNotRestoreRunner(FakeRunner):
+        def __init__(self):
+            super().__init__()
+            self.post_start_probe_seen = False
+
+        def __call__(self, command, **kwargs):
+            verb = command[1]
+            if verb == "start":
+                self.calls.append((tuple(command), kwargs))
+                self.active.add("hostapd")
+                return subprocess.CompletedProcess(command, 0, "", "")
+            if verb == "is-active" and command[3] == "hostapd.service":
+                self.calls.append((tuple(command), kwargs))
+                if not self.post_start_probe_seen:
+                    self.post_start_probe_seen = True
+                    return subprocess.CompletedProcess(command, 3, "", "")
+                return subprocess.CompletedProcess(command, 0, "", "")
+            if verb == "stop" and command[2] == "hostapd.service":
+                self.calls.append((tuple(command), kwargs))
+                return subprocess.CompletedProcess(command, 0, "", "")
+            return super().__call__(command, **kwargs)
+
+    runner = RollbackDoesNotRestoreRunner()
+    with pytest.raises(ServiceLifecycleError, match="rollback failed for: hostapd"):
+        manager(runner).apply(True, ("hostapd",), confirm=True, dry_run=False)
+    assert runner.active == {"hostapd"}

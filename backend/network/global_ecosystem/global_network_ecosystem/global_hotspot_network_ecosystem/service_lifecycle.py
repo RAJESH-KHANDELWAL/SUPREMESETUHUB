@@ -144,7 +144,11 @@ class LinuxSystemdServiceManager:
                                        text=True, timeout=30, shell=False)
                     if result.returncode != 0:
                         rollback_errors.append(name)
-                except (OSError, subprocess.TimeoutExpired):
+                        continue
+                    restored_state = self.inspect((name,)).states.get(name, "unknown")
+                    if restored_state == "unknown" or (restored_state == "active") != previous[name]:
+                        rollback_errors.append(name)
+                except (OSError, subprocess.TimeoutExpired, ServiceLifecycleError):
                     rollback_errors.append(name)
             if rollback_errors:
                 raise ServiceLifecycleError(
