@@ -1,20 +1,5 @@
-#!/usr/bin/env python3
-"""Domain-scoped Backend Foundation regression runner."""
+"""Nested canonical entry point; delegates to the sibling compatibility runner."""
 from pathlib import Path
-import re, subprocess, sys
-def main():
-    root = next((p for p in Path(__file__).resolve().parents if (p/"backend/test/test_backend_global_foundation_ecosystem.py").is_file()), None)
-    if root is None: print("Repository root not found", file=sys.stderr); return 2
-    name = Path(__file__).resolve().parents[1].name
-    match = re.fullmatch(r"ci_backend_(?:global_)?([a-z]+)(?:_ecosystem)?", name)
-    if not match: print(f"Invalid CI directory: {name}", file=sys.stderr); return 2
-    domain = match.group(1)
-    package = root/"backend/foundation/global_ecosystem/global_foundation_ecosystem"/domain/"global_ecosystem"/f"global_{domain}_ecosystem"
-    if not package.is_dir(): print(f"Missing domain ecosystem: {package}", file=sys.stderr); return 2
-    tests=[root/"backend/test/test_backend_global_foundation_ecosystem.py",root/"backend/test/test_frontend_global_foundation_ecosystem.py"]
-    missing=[str(p) for p in tests if not p.is_file()]
-    if missing: print("Missing tests: "+", ".join(missing),file=sys.stderr); return 2
-    result=subprocess.run([sys.executable,"-m","pytest","-q",*map(str,tests)],cwd=root)
-    print(name.upper()+": "+("PASS" if result.returncode==0 else "FAIL"))
-    return result.returncode
-if __name__=="__main__": raise SystemExit(main())
+import runpy
+
+runpy.run_path(str(Path(__file__).resolve().parents[1] / "ci_backend_global_android_ecosystem.py"), run_name="__main__")
