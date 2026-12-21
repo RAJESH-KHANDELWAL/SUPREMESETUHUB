@@ -304,3 +304,12 @@ This section supersedes conflicting historical discovery counts and lifecycle no
 - Expanded the Adobe Acrobat Services sub-API inventory with official references for PDF Embed, Document Generation, PDF Extract, PDF Accessibility Auto-Tag and PDF Electronic Seal.
 - Replaced the stale Lightroom candidate instruction with Adobe's current end-of-life state (2026-07-31); no new Lightroom integration should be built.
 - Final audit snapshot used main SHA `2b29574269bbba61a92a9bbc8320f7d9d4c52692` before this status-file commit. The current status-file commit is the newest documentation commit.
+
+
+## Dedicated Adobe API CI activation — 2026-12-21
+
+- The API-only workflow had been stored only under a nested `.github/workflows/global_ecosystem/...` path; GitHub Actions did not list that nested file as an active workflow.
+- Added the directly discoverable root workflow: `.github/workflows/adobe-api-ecosystem.yml`.
+- GitHub Actions API confirms workflow ID `462176545`, name `ADOBE API ECOSYSTEM CI`, state `active`.
+- The workflow runs the API-only Python and PHP suites and watches the Adobe API package, API tests, API CI runners and workflow definition.
+- No run is currently associated with the workflow-activation commit `f7b46fca367d29da8bd33705dcd2d926f8bd1721`; workflow activation is verified, but execution/pass is not yet verified.
