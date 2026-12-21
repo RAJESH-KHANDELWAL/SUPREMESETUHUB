@@ -79,9 +79,7 @@ EDUCATION = {
 }
 CAREER = {
     "professional_titles": [
-        "GLOBAL BUSINESS COACH",
-        "INDEPENDENT BUSINESS CONSULTANT",
-        "BUSINESS ADVISOR",
+        "GLOBAL BUSINESS ADVISOR",
         "FOUNDER & CEO",
         "REAL ESTATE COACH",
         "RELATIONSHIP & INTIMACY COACH",
@@ -143,18 +141,18 @@ BUSINESS = {
 
 CONNECTED_KEYWORDS = {
     "direct_connections": [
-        "Business Coaching",
-        "Independent Business Consulting",
-        "Business Strategy",
-        "Business Planning",
-        "Business Development",
-        "Business Management",
-        "Business Operations",
-        "Business Growth",
-        "Business Problem-Solving",
-        "Business Decision Support",
-        "Execution and Accountability",
-        "Business Performance Improvement",
+        "Global Business Advisory",
+        "Founder and CEO",
+        "Corporate Strategy",
+        "Enterprise Development",
+        "Executive Leadership",
+        "Market Intelligence",
+        "Capital and Investment Awareness",
+        "Business Governance",
+        "Organizational Development",
+        "Global Expansion",
+        "Strategic Partnerships",
+        "Digital Transformation",
     ],
     "people_and_organizations": [
         "Individuals",
