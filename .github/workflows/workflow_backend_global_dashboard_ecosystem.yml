@@ -8,8 +8,8 @@ on:
       - "backend/test/global_ecosystem/global_test_ecosystem/test_dashboard_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_dashboard_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_dashboard_ecosystem/**"
-      - ".github/workflows/workflow_global_dashboard_ecosystem.yml"
-      - "backend/.github/workflows/workflow_global_dashboard_ecosystem.yml"
+      - ".github/workflows/workflow_backend_global_dashboard_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_dashboard_ecosystem.yml"
       - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_ecosystem/**"
       - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_ecosystem/**"
       - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_ecosystem/**"
@@ -55,4 +55,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Parse workflow YAML
-        run: ruby -e 'require "yaml"; YAML.parse_file(ARGV.fetch(0))' .github/workflows/workflow_global_dashboard_ecosystem.yml
+        run: ruby -e 'require "yaml"; YAML.parse_file(ARGV.fetch(0))' .github/workflows/workflow_backend_global_dashboard_ecosystem.yml
