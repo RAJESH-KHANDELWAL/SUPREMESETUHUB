@@ -235,3 +235,13 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 - Account entitlement, Developer Console product access, credentials, scopes, live token issuance and live Stock API access remain **NOT VERIFIED**.
 
 10. **Adobe Stock API** — 14 documented method/path operations across 10 paths. A dedicated Python/PHP request-client layer handles optional versus required bearer tokens, the separate download host, exact Adobe-returned download URLs, no automatic retries, and no automatic redirects. Contract tests and mocked client-policy tests are included; the GitHub Actions run is pending.
+
+
+## Latest repository and CI verification — 2026-12-21 09:14 IST
+
+- Current repository `main` HEAD at review time: `796dfabc29bf50bf19cd5f8997733ea2b97b6308` ("Mirror corrected backend WiFi workflow paths"). The Adobe Stock client files and Adobe provider Python/PHP managers are present at this HEAD.
+- Adobe Master CI workflow is active and includes `workflow_dispatch`, plus push path filters for the Adobe API ecosystem, Adobe test trees and mirrored Adobe CI trees.
+- Existing Adobe Master CI run `50719710275` is **in progress**, but it targets older commit `1c6f6f6634fbb1150b2847e72af18f3a90085a23`, not the current `main` HEAD. Its single validation job had only completed job setup; checkout was in progress at the time of inspection. No Python or PHP test result is available from that run yet.
+- The current `main` HEAD has no Adobe Master CI run associated with its push event; the latest push changed only the backend WiFi workflow path, outside the Adobe workflow path filters. This status-file update is intended to trigger a fresh Adobe Master CI run on the current `main` HEAD.
+- Do not interpret the 10-family / 176-entry catalog as exhaustive Adobe API coverage. All ten selected family catalogs remain partial. Account entitlements, authenticated live API smoke tests and production connectivity remain unverified (0/10).
+- Next sign-off gate: the fresh run on the current `main` HEAD must complete all Python, PHP and root/backend parity steps successfully. Then continue official API discovery and operation-level reconciliation for the additional confirmed API surfaces already listed in `official_api_catalog_inventory.json`.
