@@ -215,11 +215,11 @@
     }
   ],
   "audit_summary": {
-    "documented_method_path_operations": 13,
+    "documented_method_path_operations": 14,
     "distinct_api_paths": 10,
     "method_breakdown": {
       "GET": 10,
-      "POST": 2,
+      "POST": 3,
       "DELETE": 1
     },
     "includes_legacy_endpoint": true,
