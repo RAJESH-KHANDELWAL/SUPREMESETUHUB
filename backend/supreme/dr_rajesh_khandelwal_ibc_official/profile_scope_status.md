@@ -3,19 +3,12 @@
 ## PROFILE IDENTITY
 - **DISPLAY NAME:** 👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑
 - **DISPLAY NAME LIMIT:** 280 CHARACTERS
-- **USERNAME:** `DRRAJESHKHANDELWALIBCOFFICIAL`
+- **USERNAME — DISPLAY FORMAT:** `DRRAJESHKHANDELWALIBCOFFICIAL`
+- **USERNAME — SYSTEM FORMAT:** `drrajeshkhandelwalibcofficial`
 - **USERNAME LIMIT:** 280 CHARACTERS
 - **PROFILE URL:** https://drrajeshkhandelwalibcofficial.com
 - **USER ID:** `USR-7AD11C3BDCCDB5F9`
 - **PROFILE ID:** `PRO-6A3D91C8E4B725F0`
-- **PROFILE PHOTO:** ASSET NOT PROVIDED — URL FIELD READY
-- **COVER PHOTO:** ASSET NOT PROVIDED — FULL-WIDTH DISPLAY FIELD READY
-- **COMPANY ID:** `supreme-company-khandelwal-group` (shared company)
-- **BUSINESS ID:** `supreme-business-khandelwal-group` (shared business)
-- **PAGE ID:** `supreme-page-dr_rajesh_khandelwal_ibc_official`
-- **CHANNEL ID:** `supreme-channel-dr_rajesh_khandelwal_ibc_official`
-- **COMMUNITY ID:** `supreme-community-dr_rajesh_khandelwal_ibc_official`
-- **GROUP ID:** `supreme-group-dr_rajesh_khandelwal_ibc_official`
 
 ## CONTACT VERIFICATION
 - **MOBILE:** +91 76119 67229 — PENDING
