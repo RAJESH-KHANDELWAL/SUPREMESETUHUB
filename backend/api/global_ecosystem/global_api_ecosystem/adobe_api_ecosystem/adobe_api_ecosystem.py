@@ -20,7 +20,7 @@ ADOBE_API_ECOSYSTEM = {
         {"id": "commerce", "name": "Adobe Commerce APIs", "folder": "adobe_commerce_api_ecosystem", "status": "ADAPTER_SCAFFOLD"},
         {"id": "video", "name": "Video and Frame.io APIs", "folder": "adobe_video_frameio_api_ecosystem", "status": "ADAPTER_SCAFFOLD"},
         {"id": "oauth_identity", "name": "OAuth and Developer Console", "folder": "adobe_oauth_identity_ecosystem", "status": "ADAPTER_SCAFFOLD"},
-        {"id": "stock", "name": "Adobe Stock API", "folder": "adobe_stock_api_ecosystem", "status": "CONTRACT_AND_OFFLINE_TEST_SCAFFOLD"},
+        {"id": "stock", "name": "Adobe Stock API", "folder": "adobe_stock_api_ecosystem", "status": "DEDICATED_PYTHON_PHP_CLIENTS_AND_OFFLINE_TESTS_NOT_LIVE_CONNECTED"},
     ],
 }
 
