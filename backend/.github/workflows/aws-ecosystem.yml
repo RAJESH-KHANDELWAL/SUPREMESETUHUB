@@ -1,14 +1,5 @@
-name: AWS Ecosystem Inventory and Manager Parity
-
+name: AWS ECOSYSTEM MASTER CI
 on:
-  pull_request:
-    branches: [main]
-    paths:
-      - "backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/**"
-      - "backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/**"
-      - "backend/test/test_aws_official_inventory_parity.py"
-      - "backend/test/test_aws_product_service_packages.py"
-      - ".github/workflows/aws-ecosystem.yml"
   push:
     branches: [main]
     paths:
@@ -17,40 +8,63 @@ on:
       - "backend/test/test_aws_official_inventory_parity.py"
       - "backend/test/test_aws_product_service_packages.py"
       - ".github/workflows/aws-ecosystem.yml"
+      - "backend/.github/workflows/aws-ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/**"
+      - "backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem/**"
+      - "backend/test/test_aws_official_inventory_parity.py"
+      - "backend/test/test_aws_product_service_packages.py"
+      - ".github/workflows/aws-ecosystem.yml"
+      - "backend/.github/workflows/aws-ecosystem.yml"
   workflow_dispatch:
-
 permissions:
   contents: read
-
+concurrency:
+  group: aws-ecosystem-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  inventory-and-python:
+  aws-python-contracts:
+    name: AWS official inventory, product packages and core/API contracts
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Install test dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -r backend/requirements.txt pytest
-      - name: Run AWS inventory and manager parity tests
+          python -m pip install -r backend/requirements.txt "pytest>=8,<9"
+      - name: Run AWS Python contracts
         env:
           PYTHONPATH: .
         run: |
-          python -m pytest -q backend/test/test_aws_official_inventory_parity.py \
-            backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/tests/test_catalog.py \
+          python -m pytest -q \
+            backend/test/test_aws_official_inventory_parity.py \
+            backend/test/test_aws_product_service_packages.py \
+            backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/tests \
             backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem/test_google_core_alignment.py
-
-  php-manager-syntax:
+  aws-php-contracts:
+    name: AWS Core and API PHP manager syntax
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.2"
-      - name: Lint all AWS Core and API managers
+          coverage: none
+      - name: Lint AWS Core and API PHP managers
+        shell: bash
         run: |
-          find backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem \
-               backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem \
-               -type f -name 'manager.php' -print0 | xargs -0 -r -n1 php -l
+          set -euo pipefail
+          find backend/core/global_ecosystem/global_core_ecosystem/aws_core_ecosystem backend/api/global_ecosystem/global_api_ecosystem/aws_api_ecosystem -type f -name '*.php' -print0 | xargs -0 -r -n1 php -l
+  aws-mirror-parity:
+    name: Verify Repo and Backend workflow mirror
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmp .github/workflows/aws-ecosystem.yml backend/.github/workflows/aws-ecosystem.yml

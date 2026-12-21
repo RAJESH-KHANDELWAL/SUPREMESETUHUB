@@ -56,7 +56,7 @@ permissions:
 
 concurrency:
   group: adobe-ecosystem-master-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   adobe-ecosystem-structure:
