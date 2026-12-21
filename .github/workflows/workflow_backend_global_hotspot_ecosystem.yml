@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "backend/hotspot/global_ecosystem/global_hotspot_ecosystem/README.md"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/**"
       - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_hotspot_ecosystem/**"
       - "test/global_test_ecosystem/global_py_ecosystem/test_backend_global_hotspot_ecosystem.py"
