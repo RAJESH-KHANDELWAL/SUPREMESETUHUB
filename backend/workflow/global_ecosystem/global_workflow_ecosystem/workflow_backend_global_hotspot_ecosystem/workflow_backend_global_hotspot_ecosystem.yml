@@ -6,6 +6,7 @@ on:
     paths:
       - "backend/hotspot/global_ecosystem/global_hotspot_ecosystem/README.md"
       - "backend/core/global_ecosystem/global_core_ecosystem/global_hotspot_core_ecosystem/**"
+      - "backend/network/global_ecosystem/global_network_ecosystem/global_hotspot_network_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_hotspot_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_hotspot_ecosystem/**"
       - "backend/test/global_test_ecosystem/global_py_ecosystem/test_backend_global_hotspot_ecosystem.py"
