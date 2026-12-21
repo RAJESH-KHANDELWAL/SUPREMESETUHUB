@@ -2,7 +2,7 @@
   "provider": "adobe",
   "family_id": "stock",
   "display_name": "Adobe Stock API",
-  "status": "OFFICIAL_PUBLIC_ENDPOINT_CATALOG_AUDITED_ACCOUNT_ENTITLEMENT_PENDING",
+  "status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
   "base_url_environment_variable": "ADOBE_STOCK_API_BASE_URL",
   "base_url_status": "PER_OPERATION_BASE_URL_IS_EXPLICIT_IN_ENDPOINT_CATALOG; DOWNLOAD_HOST_IS_SEPARATE",
   "authentication": "x-api-key and x-Product required; IMS bearer token optional for search/metadata/category operations and required for licensing/member/enterprise-report operations; download uses token query parameter on the returned URL",
@@ -229,7 +229,7 @@
     "audited_on": "2026-12-21",
     "endpoint_count": 14,
     "distinct_path_count": 10,
-    "completeness": "REVIEWED_PUBLIC_REFERENCE_OPERATIONS_NOT_PRIVATE_OR_UNDOCUMENTED_ENDPOINTS",
+    "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
     "account_entitlement_verified": false,
     "live_connection_verified": false
   },
