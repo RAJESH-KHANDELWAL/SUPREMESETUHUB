@@ -82,7 +82,7 @@ def test_nftables_does_not_set_a_global_forward_drop_policy():
 
 def test_rejects_newline_in_ssid():
     invalid = HotspotNetworkConfig(
-        ssid="SetuHub\nmalicious=1", country_code="IN", ap_interface="wlan0", uplink_interface="eth0",
+        ssid="SetuHub" + chr(10) + "malicious=1", country_code="IN", ap_interface="wlan0", uplink_interface="eth0",
         channel=6, ap_address="10.42.0.1", subnet="10.42.0.0/24",
         dhcp_start="10.42.0.20", dhcp_end="10.42.0.200",
     )
