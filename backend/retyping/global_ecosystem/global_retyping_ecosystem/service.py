@@ -178,7 +178,8 @@ class RetypingStore:
         if len(text) > 2_000_000:
             raise RetypingError("extracted text exceeds the 2 MB character limit")
         now = self._now()
-        review_status = "needs_review" if confidence is None or confidence < 0.90 else "reviewed"
+        # Model confidence is not a human quality check; every new extraction needs review.
+        review_status = "needs_review"
         with self._connect() as db:
             job = db.execute(
                 "SELECT job_id FROM retyping_jobs WHERE owner_id=? AND job_id=?",
