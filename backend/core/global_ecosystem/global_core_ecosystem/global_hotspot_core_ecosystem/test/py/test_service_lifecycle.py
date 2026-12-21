@@ -160,3 +160,29 @@ def test_rollback_success_exit_is_verified_against_previous_state():
     with pytest.raises(ServiceLifecycleError, match="rollback failed for: hostapd"):
         manager(runner).apply(True, ("hostapd",), confirm=True, dry_run=False)
     assert runner.active == {"hostapd"}
+
+
+def test_failed_command_with_unknown_post_state_still_attempts_compensation():
+    class UnknownAfterFailedStartRunner(FakeRunner):
+        def __init__(self):
+            super().__init__()
+            self.unknown_probe_pending = False
+
+        def __call__(self, command, **kwargs):
+            verb = command[1]
+            if verb == "start":
+                self.calls.append((tuple(command), kwargs))
+                self.active.add("hostapd")
+                self.unknown_probe_pending = True
+                return subprocess.CompletedProcess(command, 1, "", "partial failure")
+            if verb == "is-active" and command[3] == "hostapd.service" and self.unknown_probe_pending:
+                self.calls.append((tuple(command), kwargs))
+                self.unknown_probe_pending = False
+                return subprocess.CompletedProcess(command, 4, "", "state unavailable")
+            return super().__call__(command, **kwargs)
+
+    runner = UnknownAfterFailedStartRunner()
+    with pytest.raises(ServiceLifecycleError, match="systemctl start failed"):
+        manager(runner).apply(True, ("hostapd",), confirm=True, dry_run=False)
+    assert runner.active == set()
+    assert any(call[0][1:] == ("stop", "hostapd.service") for call in runner.calls)

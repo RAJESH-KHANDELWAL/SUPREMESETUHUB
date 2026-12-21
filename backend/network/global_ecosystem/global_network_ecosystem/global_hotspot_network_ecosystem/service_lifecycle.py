@@ -120,7 +120,10 @@ class LinuxSystemdServiceManager:
                     # A failed command can still have changed unit state. Probe
                     # before deciding whether compensation is required.
                     post_state = self.inspect((name,)).states.get(name, "unknown")
-                    if post_state in {"active", "inactive"} and (post_state == "active") != previous[name]:
+                    if post_state == "unknown" or (post_state == "active") != previous[name]:
+                        # Unknown state is not proof that the failed command
+                        # left the service untouched. Compensate to the known
+                        # pre-transaction state and verify that restoration.
                         changed.append(name)
                     raise ServiceLifecycleError(
                         f"systemctl {verb} failed for {name}.service (exit {result.returncode})"
