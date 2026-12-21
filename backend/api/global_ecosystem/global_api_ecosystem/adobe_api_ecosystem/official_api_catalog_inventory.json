@@ -135,8 +135,8 @@
     "all_adobe_api_families_exhaustively_discovered": false,
     "account_entitlements_verified": false,
     "live_api_access_verified": false,
-    "discovery_note": "A public-documentation discovery pass confirmed ten additional Adobe-owned API reference surfaces not represented as separate selected family contracts. This is not an exhaustive count of all Adobe APIs, and some items may be grouped as sub-APIs or product-specific surfaces after architecture review. Adobe Stock API is now integrated as a selected family contract with 14 documented method/path operations; access remains unverified.",
-    "confirmed_additional_api_reference_surfaces_not_yet_integrated": 11
+    "discovery_note": "A public-documentation discovery pass confirmed ten additional Adobe-owned API reference surfaces that remain outside the ten selected family contracts. Adobe Stock API was subsequently integrated as the tenth selected family with 14 documented method/path operations. This is not an exhaustive count of all Adobe APIs, and some remaining items may be grouped as sub-APIs or product-specific surfaces after architecture review. Account access remains unverified.",
+    "confirmed_additional_api_reference_surfaces_not_yet_integrated": 10
   },
   "existing_selected_families": [
     {
@@ -348,12 +348,6 @@
       "url": "https://developer.adobe.com/lightroom/lightroom-api-docs/",
       "classification": "OFFICIAL_API_REFERENCE_CONFIRMED",
       "next_step": "Enumerate operations and record partner entitlement, customer consent and OAuth requirements."
-    },
-    {
-      "name": "Adobe Stock API",
-      "url": "https://developer.adobe.com/stock/docs/api/",
-      "classification": "OFFICIAL_REST_API_REFERENCE_CONFIRMED",
-      "next_step": "Public endpoint audit completed: 14 documented method/path operations across 10 paths recorded in adobe_stock_api_endpoint_audit.json. Next: build canonical family contract, Python/PHP managers and offline tests; verify Enterprise/Affiliate eligibility separately."
     }
   ]
 }
