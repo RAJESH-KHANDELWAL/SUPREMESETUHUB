@@ -1,0 +1,55 @@
+name: BACKEND GLOBAL DASHBOARD USER INTERFACE ECOSYSTEM WORKFLOW AND TEST VALIDATION
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/user_interface/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_global_dashboard_user_interface_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_dashboard_user_interface_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_dashboard_user_interface_ecosystem/**"
+      - ".github/workflows/workflow_backend_global_dashboard_user_interface_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_dashboard_user_interface_ecosystem.yml"
+      - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_user_interface_ecosystem/**"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_user_interface_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_user_interface_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_user_interface_ecosystem/**"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_user_interface_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_dashboard_user_interface_ecosystem/**"
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+concurrency:
+  group: backend-global-dashboard-user-interface-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  python-tests:
+    name: BACKEND GLOBAL DASHBOARD USER INTERFACE Python tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependency
+        run: python -m pip install -r backend/requirements.txt pytest
+      - name: Run Python contract tests
+        run: python -m pytest -q --import-mode=importlib backend/test/global_ecosystem/global_test_ecosystem/test_global_dashboard_user_interface_ecosystem/py/test_global_dashboard_user_interface_ecosystem.py
+  php-tests:
+    name: BACKEND GLOBAL DASHBOARD USER INTERFACE PHP tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Run PHP contract tests
+        run: php backend/test/global_ecosystem/global_test_ecosystem/test_global_dashboard_user_interface_ecosystem/php/test_global_dashboard_user_interface_ecosystem.php
+  workflow-yaml:
+    name: Validate workflow YAML
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Parse workflow YAML
+        run: ruby -e 'require "yaml"; YAML.parse_file(ARGV.fetch(0))' .github/workflows/workflow_backend_global_dashboard_user_interface_ecosystem.yml
