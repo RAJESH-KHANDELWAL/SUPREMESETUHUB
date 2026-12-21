@@ -96,17 +96,16 @@ def get_adobe_core_catalog() -> dict[str, Any]:
     children=[]
     for key,name,description in _SOURCE:
         module=_MODULE_OVERRIDES.get(key, f"adobe_{key.removeprefix('adobe_')}_core_ecosystem")
+        # Map only to a matching, distinct Adobe API family. Umbrella products
+        # and additional API surfaces remain unmapped until their own contracts
+        # are integrated; never infer that Experience Platform covers them.
         api_family_map = {
             "acrobat_pdf": ("adobe_pdf_services_api_ecosystem",),
             "frame_io": ("adobe_video_frameio_api_ecosystem",),
             "firefly": ("adobe_firefly_services_api_ecosystem",),
-            "experience_cloud": ("adobe_experience_platform_api_ecosystem",),
-            "analytics": ("adobe_experience_platform_api_ecosystem",),
-            "marketo": ("adobe_experience_platform_api_ecosystem",),
-            "aem": ("adobe_experience_platform_api_ecosystem",),
             "commerce": ("adobe_commerce_api_ecosystem",),
+            "analytics": ("adobe_analytics_api_ecosystem",),
             "assets_and_dam": ("adobe_creative_cloud_assets_api_ecosystem",),
-            "creative_cloud": ("adobe_creative_cloud_assets_api_ecosystem",),
             "identity_and_access": ("adobe_oauth_identity_ecosystem",),
         }
         api_families = api_family_map.get(key, ())
