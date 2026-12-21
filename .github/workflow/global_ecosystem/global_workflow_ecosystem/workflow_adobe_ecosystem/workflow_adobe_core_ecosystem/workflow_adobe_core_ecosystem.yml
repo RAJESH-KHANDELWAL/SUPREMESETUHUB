@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - ".github/workflows/workflow_adobe_core_ecosystem.yml"
+      - "backend/.github/workflows/workflow_adobe_core_ecosystem.yml"
       - "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/**"
@@ -17,6 +19,8 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - ".github/workflows/workflow_adobe_core_ecosystem.yml"
+      - "backend/.github/workflows/workflow_adobe_core_ecosystem.yml"
       - "backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/**"
