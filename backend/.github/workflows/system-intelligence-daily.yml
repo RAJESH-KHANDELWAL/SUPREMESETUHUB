@@ -4,22 +4,6 @@ on:
   schedule:
     - cron: "30 0 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "backend/**"
-      - "continuous_integration/**"
-      - "workflow/**"
-      - "test/**"
-      - ".github/workflows/system-intelligence-daily.yml"
-  pull_request:
-    branches: [main]
-    paths:
-      - "backend/**"
-      - "continuous_integration/**"
-      - "workflow/**"
-      - "test/**"
-      - ".github/workflows/system-intelligence-daily.yml"
 
 permissions:
   contents: read
