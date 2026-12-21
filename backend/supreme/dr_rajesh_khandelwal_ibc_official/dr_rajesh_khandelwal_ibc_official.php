@@ -53,7 +53,7 @@ return [
         ],
     ],
     'career' => [
-        'professional_titles' => ['GLOBAL BUSINESS COACH', 'INDEPENDENT BUSINESS CONSULTANT', 'BUSINESS ADVISOR', 'FOUNDER & CEO', 'REAL ESTATE COACH', 'RELATIONSHIP & INTIMACY COACH'],
+        'professional_titles' => ['GLOBAL BUSINESS ADVISOR', 'FOUNDER & CEO', 'REAL ESTATE COACH', 'RELATIONSHIP & INTIMACY COACH'],
         'professional_associations' => [['name' => 'Bada Business', 'roles' => ['IBC', 'BA'], 'start_date' => '2024-04-04', 'url' => 'https://www.badabusiness.com/digitaldukan/BIRK076336']],
         'learning_and_development' => ['Business Strategy', 'Entrepreneurship', 'Leadership', 'Sales and Marketing', 'Finance and Profitability', 'Digital Marketing', 'AI and Automation', 'Personal Branding', 'Content Creation'],
     ],
@@ -106,11 +106,12 @@ return [
     'collaboration' => ['status' => 'OPEN', 'partnership' => 'OPEN', 'direct_messages' => 'OPEN'],
     'connected_keywords' => [
         'direct_connections' => [
-            'Business Coaching', 'Independent Business Consulting',
-            'Business Strategy', 'Business Planning', 'Business Development',
-            'Business Management', 'Business Operations', 'Business Growth',
-            'Business Problem-Solving', 'Business Decision Support',
-            'Execution and Accountability', 'Business Performance Improvement',
+            'Global Business Advisory', 'Founder and CEO',
+            'Corporate Strategy', 'Enterprise Development',
+            'Executive Leadership', 'Market Intelligence',
+            'Capital and Investment Awareness', 'Business Governance',
+            'Organizational Development', 'Global Expansion',
+            'Strategic Partnerships', 'Digital Transformation',
         ],
         'people_and_organizations' => [
             'Individuals', 'Self-Employed Professionals', 'Freelancers', 'Gig Workers',
