@@ -40,7 +40,7 @@ concurrency:
 
 jobs:
   adobe-python:
-    name: Adobe Core Python regression tests
+    name: Adobe Ecosystem Python regression tests
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -51,8 +51,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /backend/requirements.txt
-            /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
-            /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+                        /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
             /backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/
             /backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/
             /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
@@ -72,11 +71,11 @@ jobs:
         run: |
           python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
           python -m py_compile continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py
-      - name: Run Adobe Python contracts
+      - name: Run implemented Adobe Python contracts
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py all
 
   adobe-php:
-    name: Adobe Core PHP syntax and contract
+    name: Adobe Ecosystem PHP syntax and contract
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -87,8 +86,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /backend/requirements.txt
-            /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
-            /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+                        /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
             /backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/
             /backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/
             /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
@@ -104,7 +102,7 @@ jobs:
         run: |
           php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
           php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php
-      - name: Run Adobe PHP contracts
+      - name: Run implemented Adobe PHP contracts
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php all
 
   adobe-root-backend-parity:
@@ -119,8 +117,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /backend/requirements.txt
-            /backend/core/global_ecosystem/global_core_ecosystem/adobe_core_ecosystem/
-            /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
+                        /backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/
             /backend/database/global_ecosystem/global_database_ecosystem/adobe_database_ecosystem/
             /backend/engine/global_ecosystem/global_engine_ecosystem/adobe_engine_ecosystem/
             /backend/storage/global_ecosystem/global_storage_ecosystem/adobe_storage_ecosystem/
