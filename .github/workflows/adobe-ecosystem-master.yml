@@ -71,6 +71,8 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /.github/
+            /backend/.github/
             /backend/cloud/global_ecosystem/global_cloud_ecosystem/adobe_cloud_ecosystem/
             /backend/server/global_ecosystem/global_server_ecosystem/adobe_server_ecosystem/
             /.github/workflows/adobe-ecosystem-master.yml
