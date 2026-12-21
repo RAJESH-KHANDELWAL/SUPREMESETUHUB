@@ -1,0 +1,10 @@
+{
+  "uplink_mode": "auto",
+  "uplink_priority": ["ethernet", "wifi"],
+  "ap_interface": "",
+  "ap_ssid": "SupremeSetuHub",
+  "ap_channel": 6,
+  "client_subnet": "10.42.0.0/24",
+  "api_host": "127.0.0.1",
+  "api_port": 8765
+}
