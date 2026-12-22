@@ -15,6 +15,9 @@ on:
       - 'frontend/test/**'
       - 'continuous_integration/**'
       - 'test/**'
+      - 'workflow/**'
+      - 'backend/workflow/**'
+      - 'frontend/workflow/**'
       - '.github/workflows/repository-architecture.yml'
   pull_request:
     paths:
