@@ -12,7 +12,7 @@ class GlobalOSEcosystemManager:
     def health(self):
         required = ("README.md", "__init__.py", "manager.py", "manager.php")
         checks = {f"package_file_{name}": (self.root / name).is_file() for name in required}
-        checks["os_domain_readme"] = (self.root.parents[2] / "README.md").is_file()
+        checks["os_domain_readme"] = (self.root.parents[1] / "README.md").is_file()
         healthy = all(checks.values())
         return {
             "name": self.NAME, "version": self.VERSION,
