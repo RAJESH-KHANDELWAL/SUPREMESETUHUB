@@ -1,3 +1,7 @@
 # Backend Infrastructure Global OS Ecosystem
 
-Operating-system-neutral infrastructure adapters, host inventory contracts, runtime metadata, and lifecycle integration boundaries belong here. OS-specific implementations remain in their dedicated domains. This scaffold does not claim live host probing, remote administration, or provider connectivity.
+The Global OS Infrastructure Ecosystem exposes the OS Infrastructure domain through a stable ecosystem boundary.
+
+It aggregates the OS domain manager's status and health, and provides typed OS resource validation through the domain component. It is platform-neutral; Android-specific behavior remains in the Android domain.
+
+The current implementation covers metadata and contracts. It does not perform live host probing, remote administration, command execution, or provider operations.
