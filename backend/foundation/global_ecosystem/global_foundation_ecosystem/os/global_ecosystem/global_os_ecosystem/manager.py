@@ -1,17 +1,17 @@
 """Operating-system-neutral Foundation ecosystem adapter."""
 
+from ... import OSFoundationManager
+
 
 class GlobalOSEcosystemManager:
     NAME = "GLOBAL OS ECOSYSTEM"
     VERSION = "1.0.0"
 
+    def __init__(self, component=None):
+        self._component = component or OSFoundationManager()
+
     def contract(self):
-        return {
-            "ecosystem": "GLOBAL_OS_ECOSYSTEM",
-            "responsibility": "platform-neutral operating-system contracts",
-            "android_specific_implementation": "backend.foundation.global_ecosystem.global_foundation_ecosystem.android",
-            "provider_operations_enabled": False,
-        }
+        return self._component.contract()
 
     def health(self):
         return {
