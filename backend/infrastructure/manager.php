@@ -2,8 +2,8 @@
 /** Backend Infrastructure structural health manager. */
 final class BackendInfrastructureManager {
     public const NAME = 'BACKEND INFRASTRUCTURE';
-    public const VERSION = '1.2.0';
-    private const DOMAINS = ['backup','billing','cdn','containers','database','dns','domains','email','firewall','ftp','hosting','ipam','load_balancer','model','monitoring','network','object_storage','security','server','ssl','storage'];
+    public const VERSION = '1.3.0';
+    private const DOMAINS = ['backup','billing','containers','content_delivery_network','database','domain_name_system','domains','email','file_transfer_protocol','firewall','hosting','ip_address_management','load_balancer','model','monitoring','network','object_storage','security','server','transport_layer_security','storage'];
     public function health(): array {
         $root = __DIR__;
         $ecosystem = $root . '/global_ecosystem/global_infrastructure_ecosystem';
