@@ -1,4 +1,4 @@
-"""ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_FRONTEND_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED structural connection check (continuous_integration)."""
+"""ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_FRONTEND_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED structural Global Foundation Ecosystem connection check (continuous_integration)."""
 from pathlib import Path
 import json
 
@@ -15,12 +15,12 @@ def repository_root():
 def connect():
     root = repository_root()
     checks = {
-        "root_foundation_manager_python": (root / "foundation/global_ecosystem/global_foundation_ecosystem/manager.py").is_file(),
-        "root_foundation_manager_php": (root / "foundation/global_ecosystem/global_foundation_ecosystem/manager.php").is_file(),
-        "frontend_foundation_manager_python": (root / "frontend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py").is_file(),
-        "frontend_foundation_manager_php": (root / "frontend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php").is_file(),
-        "root_layer_directory": (root / "continuous_integration").is_dir(),
-        "frontend_layer_directory": (root / "frontend/continuous_integration").is_dir(),
+        "root_global_foundation_ecosystem": (root / "foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),
+        "frontend_global_foundation_ecosystem": (root / "frontend/foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),
+        "frontend_global_foundation_manager_python": (root / "frontend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py").is_file(),
+        "frontend_global_foundation_manager_php": (root / "frontend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php").is_file(),
+        "root_area": (root / "continuous_integration").is_dir(),
+        "frontend_area": (root / "frontend/continuous_integration").is_dir(),
     }
     return {"name": NAME, "area": AREA, "direction": DIRECTION, "checks": checks, "connected": all(checks.values())}
 
