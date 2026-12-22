@@ -1,4 +1,4 @@
-"""👑 RAJESH KHANDELWAL 👑 identity registry metadata; IDs here are internal SUPREME registry IDs, not third-party platform IDs."""
+"""👑 RAJESH KHANDELWAL 👑 — fourth-profile identity registry metadata."""
 IDENTITY = {
     "slug": "rajesh_khandelwal",
     "display_name": "👑 RAJESH KHANDELWAL 👑",
@@ -15,7 +15,12 @@ IDENTITY = {
     "group_id": "supreme-group-rajesh_khandelwal",
     "scope": "SUPREME",
     "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
-    "tagline": "GLOBAL HUMANITY COACH | GLOBAL HUMANITY CONSULTANT & ADVISOR",
+    "brand_domain": "GLOBAL HUMANITY",
+    "primary_role": "PEOPLE & LIFE COACH",
+    "supporting_roles": ["CONSULTANT", "ADVISOR"],
+    "core_brand_promise": "EMPOWERING PEOPLE, FAMILIES & BUSINESSES",
+    "geographic_reach": "BHARAT • WORLDWIDE",
+    "tagline_status": "PENDING_USER_APPROVAL",
 }
 
 def get_identity() -> dict:
