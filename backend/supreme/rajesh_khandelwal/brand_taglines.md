@@ -1,26 +1,47 @@
-# 👑 BRAND TAGLINES 👑
+# 👑 BRAND POSITIONING & KEYWORDS 👑
 
-## PRIMARY BRAND DOMAIN
+## PROFILE NAME
+**👑 RAJESH KHANDELWAL 👑**
+
+## BRAND DOMAIN
 **🌍 GLOBAL HUMANITY 🌍**
 
-## PRIMARY PROFESSIONAL TITLE
-**🌍 GLOBAL HUMANITY COACH 🌍**
+## PRIMARY ROLE
+**🧭 PEOPLE & LIFE COACH 🧭**
 
-## SECONDARY PROFESSIONAL TITLE
-**🧠 GLOBAL HUMANITY CONSULTANT & ADVISOR 🧠**
+## SUPPORTING ROLES
+**🧠 CONSULTANT & ADVISOR 🧠**
 
-## BRAND POSITIONING
-A broad people-centred identity focused on supporting individuals, families, couples, professionals and communities across Bharat and the Global World through appropriate coaching, consulting, advisory, education, coordination and solution-support services.
+## CORE BRAND PROMISE
+**EMPOWERING PEOPLE, FAMILIES & BUSINESSES**
+
+## UNIQUE KEYWORD DOMAINS
+- PEOPLE
+- PERSONAL GROWTH
+- PROFESSIONAL GROWTH
+- LIFE
+- CAREER
+- EDUCATION
+- HEALTH AWARENESS
+- WEALTH LITERACY
+- WELLNESS
+- FAMILY
+- RELATIONSHIPS & INTIMACY
+- BUSINESS
+- REAL ESTATE
+- LEADERSHIP & ENTREPRENEURSHIP
+- COMMUNITY
+
+## GEOGRAPHIC REACH
+**🇮🇳 BHARAT • WORLDWIDE 🌍**
 
 ## ROLE DISTINCTION
-- **COACH:** Ongoing guidance, development, accountability and support over time.
-- **CONSULTANT:** Understands needs and problems, analyses context, develops practical options and supports implementation or coordination.
-- **ADVISOR:** Provides focused information, recommendations, direction and decision support.
+- **COACH:** Ongoing guidance, development, accountability and progress support.
+- **CONSULTANT:** Understands needs, analyses problems and develops practical plans or solutions.
+- **ADVISOR:** Provides focused information, recommendations and decision support.
 
-## BRAND OUTLOOK
-**🇮🇳 BHARAT KE LIYE APNA AI, APNA SYSTEM, APNA FUTURE 🌍**
+## POSITIONING NOTE
+This is the broad people-centred master identity. Specialist engagements should be handled by the relevant specialist profile or an appropriately qualified provider.
 
-**🌍 EMPOWERING YOUR GLOBAL VISION 2026 🌍**
-
-## PROVISIONAL STATUS
-This is the working brand direction for the fourth profile. The wording may be refined after reviewing the complete four-profile brand architecture. Do not treat it as an externally approved or legally protected title.
+## STATUS
+The profile name is established. The brand domain, role wording and keyword architecture are a working arrangement; the final public tagline remains pending approval.
