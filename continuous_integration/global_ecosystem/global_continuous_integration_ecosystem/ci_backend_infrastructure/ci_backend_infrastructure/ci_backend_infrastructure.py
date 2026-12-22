@@ -1,18 +1,13 @@
 #!/usr/bin/env python3
-"""Backend Infrastructure CI: root manager and frontend contract regressions."""
+"""Backend Infrastructure Ecosystem Python CI entry point."""
 from pathlib import Path
 import subprocess, sys
-def find_root():
-    for parent in Path(__file__).resolve().parents:
-        if (parent / "backend/test/test_backend_infrastructure_managers.py").is_file(): return parent
-    raise RuntimeError("Repository root not found")
+TEST = "test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_infrastructure/test_backend_infrastructure_ecosystem.py"
 def main():
-    root = find_root()
-    tests = ["backend/test/test_backend_infrastructure_managers.py", "backend/test/test_frontend_infrastructure_scaffold.py"]
-    missing = [p for p in tests if not (root / p).is_file()]
-    if missing:
-        print("Missing Infrastructure tests: " + ", ".join(missing), file=sys.stderr); return 2
-    result = subprocess.run([sys.executable, "-m", "pytest", "-q", "--import-mode=importlib", *[str(root / p) for p in tests]], cwd=root)
-    print("BACKEND INFRASTRUCTURE CI: " + ("PASS" if result.returncode == 0 else "FAIL"))
+    root = next((p for p in (Path(__file__).resolve().parent, *Path(__file__).resolve().parents) if (p / "backend/infrastructure/manager.py").is_file()), None)
+    if root is None or not (root / TEST).is_file():
+        print("Repository root or test file missing: " + TEST, file=sys.stderr); return 2
+    result = subprocess.run([sys.executable, "-m", "pytest", "-q", str(root / TEST)], cwd=root)
+    print("BACKEND INFRASTRUCTURE PYTHON CI: " + ("PASS" if result.returncode == 0 else "FAIL"))
     return result.returncode
 if __name__ == "__main__": raise SystemExit(main())

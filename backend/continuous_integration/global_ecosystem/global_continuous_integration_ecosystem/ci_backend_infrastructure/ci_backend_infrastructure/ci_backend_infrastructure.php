@@ -1,17 +1,9 @@
 <?php
-declare(strict_types=1);
-/** PHP syntax validation for Backend Infrastructure. */
+/** Backend Infrastructure Ecosystem PHP CI entry point. */
 $root = __DIR__;
-while ($root !== dirname($root) && !is_dir($root . "/backend/infrastructure")) { $root = dirname($root); }
-if (!is_dir($root . "/backend/infrastructure")) { fwrite(STDERR, "Repository root not found\n"); exit(2); }
-foreach (["backend/infrastructure", "frontend/infrastructure"] as $relative) {
-    $directory = $root . "/" . $relative;
-    if (!is_dir($directory)) { fwrite(STDERR, "Required directory missing: {$relative}\n"); exit(2); }
-    $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($directory, FilesystemIterator::SKIP_DOTS));
-    foreach ($iterator as $entry) {
-        if (!$entry->isFile() || strtolower($entry->getExtension()) !== "php") continue;
-        passthru(escapeshellarg(PHP_BINARY) . " -l " . escapeshellarg($entry->getPathname()), $status);
-        if ($status !== 0) exit($status);
-    }
-}
-echo "BACKEND INFRASTRUCTURE PHP CI: PASS\n";
+while (!is_file($root . '/backend/infrastructure/manager.php')) { $parent = dirname($root); if ($parent === $root) { fwrite(STDERR, "Repository root not found.\n"); exit(2); } $root = $parent; }
+$test = $root . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_infrastructure/test_backend_infrastructure_ecosystem.php';
+if (!is_file($test)) { fwrite(STDERR, "PHP test file missing: " . $test . PHP_EOL); exit(2); }
+passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($test), $status);
+echo 'BACKEND INFRASTRUCTURE PHP CI: ' . ($status === 0 ? 'PASS' : 'FAIL') . PHP_EOL;
+exit($status);
