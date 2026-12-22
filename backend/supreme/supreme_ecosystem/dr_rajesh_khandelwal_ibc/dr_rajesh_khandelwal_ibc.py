@@ -1,14 +1,13 @@
-"""SUPREME ECOSYSTEM identity metadata for 👑 DR RAJESH KHANDELWAL IBC 👑; no credentials stored."""
-IDENTITY = {
-    "slug": "dr_rajesh_khandelwal_ibc",
-    "display_name": "👑 DR RAJESH KHANDELWAL IBC 👑",
-    "username": "DRRAJESHKHANDELWALIBC",
-    "domain_name": "DRRAJESHKHANDELWALIBC.COM",
-    "gmail_id_name": "DRRAJESHKHANDELWALIBC@GMAIL.COM",
-    "scope": "SUPREME_ECOSYSTEM",
-    "status": "REGISTERED_METADATA",
-    "tagline": "🌍 GLOBAL BUSINESS COACH | 🧠 INDEPENDENT BUSINESS CONSULTANT",
-}
+"""Nested compatibility entry point for the canonical SUPREME identity."""
+from copy import deepcopy
+
+from ...dr_rajesh_khandelwal_ibc import get_identity as get_supreme_identity
+from ..brand_identity import DR_RAJESH_KHANDELWAL_IBC_BRAND
+
+IDENTITY = get_supreme_identity()
+IDENTITY.update(deepcopy(DR_RAJESH_KHANDELWAL_IBC_BRAND))
+IDENTITY["scope"] = "SUPREME_ECOSYSTEM"
+
 
 def get_identity() -> dict:
-    return IDENTITY.copy()
+    return deepcopy(IDENTITY)
