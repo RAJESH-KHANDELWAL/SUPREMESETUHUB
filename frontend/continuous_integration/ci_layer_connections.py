@@ -1,4 +1,4 @@
-"""Frontend CI: validate Frontend managers and bidirectional Root CI connection."""
+"""Frontend CI: validate Frontend managers and all outgoing CI links."""
 from pathlib import Path
 import importlib.util
 
@@ -13,30 +13,26 @@ def _load(path, name):
 
 
 def run():
+    from frontend.foundation.manager import get_manager as foundation_manager
+    from frontend.infrastructure.manager import get_manager as infrastructure_manager
+
     foundation_connector = _load(ROOT / "frontend/foundation/frontend_foundation_backend_foundation_connect.py", "frontend_foundation_backend")
     infrastructure_connector = _load(ROOT / "frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.py", "frontend_infrastructure_backend")
-    root_ci_connector = _load(ROOT / "continuous_integration/frontend_continuous_integration_root_continuous_integration_connect.py", "frontend_to_root_ci")
-    from frontend.foundation.manager import get_manager as frontend_foundation_manager
-    from frontend.infrastructure.manager import get_manager as frontend_infrastructure_manager
+    root_connector = _load(ROOT / "continuous_integration/frontend_continuous_integration_root_continuous_integration_connect.py", "frontend_to_root_ci")
+    backend_connector = _load(ROOT / "continuous_integration/frontend_continuous_integration_backend_continuous_integration_connect.py", "frontend_to_backend_ci")
 
-    foundation = foundation_connector.connect_foundations()
-    infrastructure = infrastructure_connector.connect_infrastructure()
-    root_connection = root_ci_connector.connect()
-    managers = {
-        "frontend_foundation": frontend_foundation_manager().health(),
-        "frontend_infrastructure": frontend_infrastructure_manager().health(),
+    reports = {
+        "frontend_foundation": foundation_manager().health(),
+        "frontend_infrastructure": infrastructure_manager().health(),
+        "foundation_connection": foundation_connector.connect_foundations(),
+        "infrastructure_connection": infrastructure_connector.connect_infrastructure(),
+        "root_ci_connection": root_connector.connect(),
+        "backend_ci_connection": backend_connector.connect(),
     }
-    checks = {
-        "foundation_connected": bool(foundation.get("connected")),
-        "infrastructure_connected": bool(infrastructure.get("connected")),
-        "root_ci_connected": bool(root_connection.get("connected")),
-        "frontend_foundation_healthy": bool(managers["frontend_foundation"].get("healthy")),
-        "frontend_infrastructure_healthy": bool(managers["frontend_infrastructure"].get("healthy")),
-    }
+    checks = {name: bool(report.get("healthy", report.get("connected", False))) for name, report in reports.items()}
     healthy = all(checks.values())
     return {"name":"FRONTEND LAYER CONNECTION CI","status":"PASS" if healthy else "FAIL",
-            "checks":checks,"foundation":foundation,"infrastructure":infrastructure,
-            "root_ci_connection":root_connection,"managers":managers,"healthy":healthy}
+            "checks":checks,"reports":reports,"healthy":healthy}
 
 
 if __name__ == "__main__":
