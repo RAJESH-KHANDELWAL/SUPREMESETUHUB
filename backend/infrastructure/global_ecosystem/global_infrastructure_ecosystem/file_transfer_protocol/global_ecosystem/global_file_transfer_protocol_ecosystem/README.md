@@ -1,9 +1,3 @@
-# Ftp Global Ecosystem
+# Global File Transfer Protocol Ecosystem
 
-Reserved Global Ecosystem package for the ftp infrastructure domain.
-
-- Parent module: `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/file_transfer_protocol/`
-- Ecosystem path: `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/file_transfer_protocol/global_ecosystem/global_file_transfer_protocol_ecosystem/`
-- Status: structure scaffold only
-
-This package validates its structural boundary only. It does not duplicate domain services, execute infrastructure changes, connect to providers, or claim live integrations. Domain operations remain owned by canonical infrastructure modules and require separately reviewed, authorized, tested integrations.
+This package is the structural health and metadata boundary for the File Transfer Protocol infrastructure domain. The parent domain currently exposes read-only FTPS profile metadata; upload, delete, rename, and permission-changing operations are not exposed. Provider operations remain disabled.

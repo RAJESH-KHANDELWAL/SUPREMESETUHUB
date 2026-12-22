@@ -1,9 +1,3 @@
-# Cdn Global Ecosystem
+# Global Content Delivery Network Ecosystem
 
-Reserved Global Ecosystem package for the cdn infrastructure domain.
-
-- Parent module: `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/content_delivery_network/`
-- Ecosystem path: `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/content_delivery_network/global_ecosystem/global_content_delivery_network_ecosystem/`
-- Status: structure scaffold only
-
-This package validates its structural boundary only. It does not duplicate domain services, execute infrastructure changes, connect to providers, or claim live integrations. Domain operations remain owned by canonical infrastructure modules and require separately reviewed, authorized, tested integrations.
+This package is the structural health and metadata boundary for the Content Delivery Network infrastructure domain. It does not claim live edge configuration, cache purging, origin mutation, or provider connectivity. Provider operations remain disabled until an authenticated, authorized adapter is implemented and tested.
