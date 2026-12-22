@@ -123,7 +123,7 @@ class LinuxHotspotAdapter(HotspotRuntimeAdapter):
                 "Plan only: no files are written and no commands are executed.",
                 "Protect hostapd.conf because it contains the Wi-Fi passphrase.",
                 "Review existing firewall, routes, regulatory domain, and adapter capabilities.",
-                "Privileged apply/rollback and service lifecycle are not implemented.",
+                "This plan does not apply configuration; use the separate confirmed transaction and Linux service manager only after host-specific review.",
             ),
         )
 
