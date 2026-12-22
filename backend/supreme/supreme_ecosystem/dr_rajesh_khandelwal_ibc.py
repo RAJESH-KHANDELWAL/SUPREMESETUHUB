@@ -1,26 +1,15 @@
-"""SUPREME ECOSYSTEM identity metadata for 👑 DR RAJESH KHANDELWAL IBC 👑; no credentials stored."""
+"""SUPREME ECOSYSTEM view of the canonical DR RAJESH KHANDELWAL IBC identity."""
 from copy import deepcopy
 
+from ..dr_rajesh_khandelwal_ibc import get_identity as get_supreme_identity
 from .brand_identity import DR_RAJESH_KHANDELWAL_IBC_BRAND
-IDENTITY = {
-    "slug": "dr_rajesh_khandelwal_ibc",
-    "display_name": "👑 DR RAJESH KHANDELWAL IBC 👑",
-    "brand_icons": {"left": "👑", "right": "👑"},
-    "tagline_icons": {
-        "global_business_coach": {"left": "🌍", "right": "🌍"},
-        "independent_business_consultant": {"left": "🧠", "right": "🧠"},
-    },
-    "username": "DRRAJESHKHANDELWALIBC",
-    "domain_name": "DRRAJESHKHANDELWALIBC.COM",
-    "gmail_id_name": "DRRAJESHKHANDELWALIBC@GMAIL.COM",
-    "scope": "SUPREME_ECOSYSTEM",
-    "status": "REGISTERED_METADATA",
-    "tagline": "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠",
-}
 
-
-IDENTITY.update(DR_RAJESH_KHANDELWAL_IBC_BRAND)
+# Shared identity data comes from Backend SUPREME; ecosystem taxonomy is layered on top.
+IDENTITY = get_supreme_identity()
+IDENTITY.update(deepcopy(DR_RAJESH_KHANDELWAL_IBC_BRAND))
+IDENTITY["scope"] = "SUPREME_ECOSYSTEM"
 
 
 def get_identity() -> dict:
+    """Return an isolated SUPREME ECOSYSTEM view of the canonical identity."""
     return deepcopy(IDENTITY)
