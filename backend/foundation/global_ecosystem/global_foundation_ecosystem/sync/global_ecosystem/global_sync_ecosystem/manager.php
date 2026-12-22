@@ -1,17 +1,26 @@
 <?php
-/** Structural PHP bridge for SYNC Foundation; no provider operations are enabled. */
+/** Structural health manager for the global SYNC ecosystem. */
 final class GlobalSyncEcosystemManager {
     public const NAME = 'GLOBAL SYNC ECOSYSTEM';
     public const VERSION = '1.0.0';
+
     public function health(): array {
+        $checks = [
+            'package_init' => is_file(__DIR__ . '/__init__.py'),
+            'python_manager' => is_file(__DIR__ . '/manager.py'),
+            'php_manager' => is_file(__FILE__),
+            'readme' => is_file(__DIR__ . '/README.md'),
+        ];
+        $ready = !in_array(false, $checks, true);
         return [
             'name' => self::NAME,
             'version' => self::VERSION,
-            'status' => 'STRUCTURE_READY',
-            'component_integrated' => false,
             'component_key' => 'sync',
+            'status' => $ready ? 'SCAFFOLD_READY' : 'INCOMPLETE',
+            'checks' => $checks,
+            'implementation_ready' => false,
             'provider_operations_enabled' => false,
-            'healthy' => true,
+            'healthy' => $ready,
         ];
     }
 }

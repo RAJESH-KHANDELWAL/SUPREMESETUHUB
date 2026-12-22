@@ -1,0 +1,15 @@
+"""Entry point for the BACKUP foundation ecosystem."""
+from .global_ecosystem.global_backup_ecosystem.manager import get_manager as get_global_manager
+
+
+class BackupFoundationEcosystemManager:
+    NAME = "BACKUP FOUNDATION ECOSYSTEM"
+    VERSION = "1.0.0"
+
+    def health(self):
+        result = get_global_manager().health()
+        return {**result, "foundation_ecosystem": self.NAME}
+
+
+def get_manager():
+    return BackupFoundationEcosystemManager()
