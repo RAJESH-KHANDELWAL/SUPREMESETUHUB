@@ -3,7 +3,7 @@
 final class BackendGlobalInfrastructureEcosystemManager {
     public const NAME = 'BACKEND GLOBAL INFRASTRUCTURE ECOSYSTEM';
     public const VERSION = '1.3.0';
-    private const DOMAINS = ['backup','billing','cdn','containers','database','dns','domains','email','firewall','ftp','hosting','ipam','load_balancer','model','monitoring','network','object_storage','security','server','ssl','storage'];
+    private const DOMAINS = ['android','backup','billing','cdn','containers','database','dns','domains','email','firewall','ftp','hosting','ipam','load_balancer','model','monitoring','network','object_storage','os','security','server','ssl','storage'];
     private const DOMAIN_REQUIRED_FILES = [
         'database' => ['__init__.py','controller.py','model.py','service.py','healthcheck.py'],
         'ftp' => ['__init__.py','controller.py','model.py','service.py','healthcheck.py','profiles.py'],
@@ -46,7 +46,7 @@ final class BackendGlobalInfrastructureEcosystemManager {
             $checks['global_package_' . $domain] = $packageHealthy;
         }
 
-        foreach (['backup','rebackup','recovery','rerecovery','database','redatabase','history','rehistory','storage','restorage','sync','resync'] as $domain) {
+        foreach (['android','backup','rebackup','recovery','rerecovery','database','redatabase','history','rehistory','os','storage','restorage','sync','resync'] as $domain) {
             $package = $root . '/' . $domain . '/global_ecosystem/global_' . $domain . '_ecosystem';
             $checks['ecosystem_domain_' . $domain] = is_dir($package) && is_file($package . '/README.md');
         }
