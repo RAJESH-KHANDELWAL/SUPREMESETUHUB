@@ -1,62 +1,29 @@
-name: BACKEND GLOBAL OS ECOSYSTEM
+name: BACKEND GLOBAL OS INFRASTRUCTURE ECOSYSTEM
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "backend/os/**"
-      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/os/**"
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/os/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_os_ecosystem/ci_backend_global_os_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_os_ecosystem/ci_backend_global_os_ecosystem/**"
-      - "test/global_ecosystem/global_test_ecosystem/test_backend_global_os_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_os_ecosystem/**"
-      - ".github/workflow/workflow_backend_global_os_ecosystem.yml"
-      - ".github/workflows/workflow_backend_global_os_ecosystem.yml"
-      - "workflow/workflow_backend_global_os_ecosystem.yml"
-      - "backend/.github/workflow/workflow_backend_global_os_ecosystem.yml"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_os_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_os_ecosystem/test_backend_global_os_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_os_ecosystem/test_backend_global_os_ecosystem.php"
       - "backend/.github/workflows/workflow_backend_global_os_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_os_ecosystem.yml"
       - "backend/workflow/workflow_backend_global_os_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
-      - "backend/os/**"
-      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/os/**"
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/os/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_os_ecosystem/ci_backend_global_os_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_os_ecosystem/ci_backend_global_os_ecosystem/**"
-      - "test/global_ecosystem/global_test_ecosystem/test_backend_global_os_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_os_ecosystem/**"
-      - ".github/workflow/workflow_backend_global_os_ecosystem.yml"
-      - ".github/workflows/workflow_backend_global_os_ecosystem.yml"
-      - "workflow/workflow_backend_global_os_ecosystem.yml"
-      - "backend/.github/workflow/workflow_backend_global_os_ecosystem.yml"
-      - "backend/.github/workflows/workflow_backend_global_os_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_os_ecosystem.yml"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_os_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_os_ecosystem/test_backend_global_os_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_os_ecosystem/test_backend_global_os_ecosystem.php"
 permissions:
   contents: read
 concurrency:
   group: ci_backend_global_os_ecosystem_${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  repo_python:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python -m pip install "pytest>=8,<9"
-      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_os_ecosystem/ci_backend_global_os_ecosystem/ci_backend_global_os_ecosystem.py
-  repo_php:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.3"
-          coverage: none
-      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_os_ecosystem/ci_backend_global_os_ecosystem/ci_backend_global_os_ecosystem.php
   backend_python:
     runs-on: ubuntu-latest
     steps:
