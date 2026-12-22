@@ -2,10 +2,10 @@
 
 👑 **RAJESH KHANDELWAL** 👑
 
-🌍 **GLOBAL HUMANITY COACH**
+🌍 **GLOBAL HUMANITY**
+🧭 **PEOPLE & LIFE COACH**
+🧠 **CONSULTANT & ADVISOR**
 
-🧠 **GLOBAL HUMANITY CONSULTANT & ADVISOR**
+Empowering people, families and businesses through personal growth, professional development, education, wellness awareness and practical guidance.
 
-People-centred guidance, consulting and advisory support across personal, family, social, educational and professional life.
-
-🇮🇳 Bharat + Global World 🌍
+🇮🇳 **Bharat • Worldwide** 🌍
