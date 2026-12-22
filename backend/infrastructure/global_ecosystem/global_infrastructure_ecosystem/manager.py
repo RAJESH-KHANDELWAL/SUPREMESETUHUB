@@ -12,7 +12,7 @@ from .structure import (
 
 class BackendGlobalInfrastructureEcosystemManager:
     NAME = "BACKEND GLOBAL INFRASTRUCTURE ECOSYSTEM"
-    VERSION = "1.3.0"
+    VERSION = "1.4.0"
 
     def __init__(self):
         self.root = Path(__file__).resolve().parent
