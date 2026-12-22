@@ -1,6 +1,0 @@
-"""Offline CORE facade: KEY-SYSTEMS."""
-PROVIDER_ID="keysystems"
-PROVIDER_NAME="KEY-SYSTEMS"
-CATEGORY="registrar_reseller"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

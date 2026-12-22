@@ -1,1 +1,0 @@
-"""Integrations global ecosystem package."""

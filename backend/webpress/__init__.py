@@ -1,1 +1,0 @@
-"""WebPress backend platform package."""

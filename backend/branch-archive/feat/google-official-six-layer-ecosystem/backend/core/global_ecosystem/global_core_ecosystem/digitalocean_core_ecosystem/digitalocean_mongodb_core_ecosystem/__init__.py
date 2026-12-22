@@ -1,1 +1,0 @@
-"""MongoDB DigitalOcean CORE package."""

@@ -1,5 +1,0 @@
-"""docs CORE contract for DuckDNS; offline only."""
-PROVIDER_ID="duckdns"
-MODULE="docs"
-STATUS="CONTRACT_SCAFFOLD"
-NETWORK_CALLS_ENABLED=False

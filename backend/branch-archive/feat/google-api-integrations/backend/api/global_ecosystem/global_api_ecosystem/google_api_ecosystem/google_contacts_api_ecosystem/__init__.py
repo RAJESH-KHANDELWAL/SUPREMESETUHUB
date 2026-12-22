@@ -1,1 +1,0 @@
-"""CONTACTS API ecosystem package."""

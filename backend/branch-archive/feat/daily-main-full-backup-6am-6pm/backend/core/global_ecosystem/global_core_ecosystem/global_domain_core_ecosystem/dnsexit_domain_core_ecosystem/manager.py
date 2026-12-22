@@ -1,6 +1,0 @@
-"""Offline CORE facade: DNS Exit."""
-PROVIDER_ID="dnsexit"
-PROVIDER_NAME="DNS Exit"
-CATEGORY="dynamic_dns"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

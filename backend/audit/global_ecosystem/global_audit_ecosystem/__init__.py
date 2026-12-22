@@ -1,1 +1,0 @@
-"""Global Audit Ecosystem package."""

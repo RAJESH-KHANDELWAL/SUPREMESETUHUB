@@ -1,1 +1,0 @@
-"""CLOUD API ecosystem package."""
