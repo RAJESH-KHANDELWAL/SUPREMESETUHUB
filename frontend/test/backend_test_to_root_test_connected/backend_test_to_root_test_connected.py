@@ -6,7 +6,7 @@ SOURCE_TEST = REPOSITORY_ROOT / "backend/test"
 TARGET_TEST = REPOSITORY_ROOT / "test"
 
 
-def backend_test_to_root_test_directory_connection():
+def test_backend_test_to_root_test_directory_connection():
     assert SOURCE_TEST.is_dir(), f"Missing source test directory: {SOURCE_TEST}"
     assert TARGET_TEST.is_dir(), f"Missing target test directory: {TARGET_TEST}"
     assert (SOURCE_TEST / "__init__.py").is_file(), f"Missing source test package marker: {SOURCE_TEST}"
@@ -14,5 +14,5 @@ def backend_test_to_root_test_directory_connection():
 
 
 if __name__ == "__main__":
-    backend_test_to_root_test_directory_connection()
+    test_backend_test_to_root_test_directory_connection()
     print("backend test -> root test: OK")
