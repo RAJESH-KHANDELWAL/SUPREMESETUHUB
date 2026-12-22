@@ -3,7 +3,7 @@ from pathlib import Path
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 SOURCE_TEST = REPOSITORY_ROOT / "frontend/test"
-TARGET_TEST = REPOSITORY_ROOT / "test"
+TARGET_TEST = REPOSITORY_ROOT / "root/test"
 
 
 def test_frontend_test_to_root_test_directory_connection():

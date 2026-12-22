@@ -1,11 +1,11 @@
 <?php
 /** Filesystem architecture check: backend test package to root test package. */
-$repositoryRoot = realpath(__DIR__ . '/../../');
+$repositoryRoot = realpath(dirname(__DIR__, 3));
 if ($repositoryRoot === false) {
     throw new RuntimeException('Repository root could not be resolved.');
 }
 $sourceTest = $repositoryRoot . DIRECTORY_SEPARATOR . "backend/test";
-$targetTest = $repositoryRoot . DIRECTORY_SEPARATOR . "test";
+$targetTest = $repositoryRoot . DIRECTORY_SEPARATOR . "root/test";
 foreach ([$sourceTest, $targetTest] as $directory) {
     if (!is_dir($directory)) {
         throw new RuntimeException('Missing test directory: ' . $directory);
