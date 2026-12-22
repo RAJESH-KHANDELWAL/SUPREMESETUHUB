@@ -1,0 +1,12 @@
+# Workflow: Global Backup Foundation Ecosystem
+
+## Scope
+Validate the canonical Foundation component and its global ecosystem adapter.
+
+## Execution
+- Python: `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_backup_ecosystem/ci_backend_global_backup_ecosystem/ci_backend_global_backup_ecosystem.py`
+- PHP: `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_backup_ecosystem/ci_backend_global_backup_ecosystem/ci_backend_global_backup_ecosystem.php`
+- Python contract test: `backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_backup_ecosystem/test_backend_global_backup_ecosystem.py`
+- PHP structure test: `backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_backup_ecosystem/test_backend_global_backup_ecosystem.php`
+
+The workflow validates package integration and structural health. It does not claim that provider or device operations are enabled.
