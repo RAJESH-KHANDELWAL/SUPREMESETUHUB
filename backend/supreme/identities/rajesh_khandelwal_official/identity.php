@@ -12,5 +12,5 @@ return [
     'username' => 'RAJESHKHANDELWALOFFICIAL',
     'scope' => 'SUPREME',
     'status' => 'REGISTERED_METADATA',
-    'tagline' => 'REAL ESTATE COACH | RELATIONSHIP & INTIMACY COACH',
+    'tagline' => 'GLOBAL REAL ESTATE COACH | RELATIONSHIP & INTIMACY COACH',
 ];
