@@ -12,6 +12,6 @@ $result=$manager->validateLayout(['layout_id'=>'main','title'=>'Main Dashboard',
 if(($result['metadata_validated']??false)!==true || ($result['widget_count']??0)!==1) throw new RuntimeException('UI layout validation failed.');
 $repoRoot=dirname(__DIR__,6);
 foreach(['index.html','app.js'] as $asset) {
-    if(!is_file($repoRoot.'/frontend/global-dashboard/'.$asset)) throw new RuntimeException("Missing frontend asset: {$asset}");
+    if(!is_file($repoRoot.'/frontend/dashboard/'.$asset)) throw new RuntimeException("Missing frontend asset: {$asset}");
 }
 echo "Global Dashboard User Interface Ecosystem PHP tests passed.\n";
