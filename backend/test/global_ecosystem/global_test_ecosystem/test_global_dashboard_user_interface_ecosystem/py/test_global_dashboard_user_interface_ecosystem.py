@@ -23,9 +23,9 @@ def test_invalid_theme_rejected():
 def test_frontend_and_api_routes():
     root=Path(__file__).resolve().parents[6]
     assert (root/"frontend/dashboard/index.html").is_file()
-    assert (root/"frontend/global-dashboard/app.js").is_file()
-    html=(root/"frontend/global-dashboard/index.html").read_text(encoding="utf-8")
-    js=(root/"frontend/global-dashboard/app.js").read_text(encoding="utf-8")
+    assert (root/"frontend/dashboard/app.js").is_file()
+    html=(root/"frontend/dashboard/index.html").read_text(encoding="utf-8")
+    js=(root/"frontend/dashboard/app.js").read_text(encoding="utf-8")
     assert 'aria-live="polite"' in html and 'class="skip"' in html
     assert "/dashboard/summary" in js and "supreme_token" in js
     paths={r.path for r in app.routes}
