@@ -1,4 +1,5 @@
-"""iOS foundation component within Global Foundation Ecosystem."""
+"""OS Foundation exports, including the platform-neutral OS ecosystem."""
 from .manager import IOSFoundationManager
+from .global_ecosystem.global_os_ecosystem import GlobalOSEcosystemManager
 
-__all__ = ["IOSFoundationManager"]
+__all__ = ["IOSFoundationManager", "GlobalOSEcosystemManager"]
