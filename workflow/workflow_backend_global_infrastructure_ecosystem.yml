@@ -3,25 +3,31 @@ on:
   push:
     branches: [main]
     paths:
-      - "backend/infrastructure/**"
-      - "frontend/infrastructure/**"
-      - "backend/test/**infrastructure**"
-      - "backend/test/test_backup_storage_identifier_integrity.py"
-      - "backend/test/test_rebackup_metadata_orchestration.py"
-      - "backend/test/test_global_infrastructure_core_foundation.py"
-      - "continuous_integration/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
+      - "backend/infrastructure/global_ecosystem/**"
+      - "test/**"
+      - "backend/test/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
+      - ".github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
+      - ".github/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
       - "workflow/workflow_backend_global_infrastructure_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
+      - "backend/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
-      - "backend/infrastructure/**"
-      - "frontend/infrastructure/**"
-      - "backend/test/**infrastructure**"
-      - "backend/test/test_backup_storage_identifier_integrity.py"
-      - "backend/test/test_rebackup_metadata_orchestration.py"
-      - "backend/test/test_global_infrastructure_core_foundation.py"
-      - "continuous_integration/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
+      - "backend/infrastructure/global_ecosystem/**"
+      - "test/**"
+      - "backend/test/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
+      - ".github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
+      - ".github/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
       - "workflow/workflow_backend_global_infrastructure_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
+      - "backend/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,16 +35,18 @@ concurrency:
   group: ci_backend_global_infrastructure_ecosystem-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  python:
+  repo_python:
+    name: Repo Python tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -r backend/requirements.txt
-      - run: python continuous_integration/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.py
-  php:
+      - run: python -m pip install "pytest>=8,<9"
+      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.py
+  repo_php:
+    name: Repo PHP tests
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -46,4 +54,24 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php continuous_integration/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.php
+      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.php
+  backend_python:
+    name: Backend Python tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.py
+  backend_php:
+    name: Backend PHP tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.php

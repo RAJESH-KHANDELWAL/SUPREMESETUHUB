@@ -1,19 +1,9 @@
 <?php
-declare(strict_types=1);
-/** Backend Foundation Ecosystem CI entry point delegating to the canonical backend runner. */
-$root = null;
-for ($candidate = __DIR__; ; $candidate = dirname($candidate)) {
-    if (is_file($candidate . '/backend/foundation/manager.php')) { $root = $candidate; break; }
-    if (dirname($candidate) === $candidate) break;
-}
-$runner = $root === null ? null : $root . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php';
-if ($runner === null || !is_file($runner)) {
-    fwrite(STDERR, "Canonical Backend Foundation Ecosystem PHP CI runner is missing.\n");
-    exit(2);
-}
-$process = proc_open([PHP_BINARY, $runner, $argv[1] ?? 'all'], [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, $root);
-if (!is_resource($process)) {
-    fwrite(STDERR, "Unable to start canonical Backend Foundation Ecosystem PHP CI runner.\n");
-    exit(2);
-}
-exit(proc_close($process));
+/** BACKEND FOUNDATION ECOSYSTEM PHP CI entry point. */
+$root = __DIR__;
+while (!is_file($root . '/backend/infrastructure/manager.php')) { $parent = dirname($root); if ($parent === $root) { fwrite(STDERR, "Repository root not found.\n"); exit(2); } $root = $parent; }
+$test = $root . '/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_foundation/test_backend_foundation_ecosystem.php';
+if (!is_file($test)) { fwrite(STDERR, "PHP test file missing: " . $test . PHP_EOL); exit(2); }
+passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($test), $status);
+echo 'BACKEND FOUNDATION ECOSYSTEM PHP CI: ' . ($status === 0 ? 'PASS' : 'FAIL') . PHP_EOL;
+exit($status);
