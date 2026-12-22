@@ -10,7 +10,7 @@ class GlobalAndroidEcosystemManager:
     def project_contract(self): return self._component.project_contract()
     def health(self):
         status = self._component.status()
-        return {"name": self.NAME, "version": self.VERSION, "ecosystem": "GLOBAL_ANDROID_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": status["status"], "implementation_ready": False, "build_verified": False, "healthy": status["status"] == "CONFIGURED"}
+        return {"name": self.NAME, "version": self.VERSION, "ecosystem": "GLOBAL_ANDROID_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": status["status"], "implementation_ready": False, "provider_operations_enabled": False, "build_verified": False, "healthy": status["status"] == "CONFIGURED"}
     def status(self):
         result = self.health()
         return {"status": "INTEGRATED" if result["healthy"] else "INCOMPLETE", "ecosystem": "GLOBAL_ANDROID_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": result["component_status"]}

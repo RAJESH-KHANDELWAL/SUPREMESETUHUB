@@ -1,10 +1,10 @@
-# Global OS Ecosystem
+# Global Operating System Ecosystem
 
 ## Responsibility
-Own operating-system-neutral contracts and integrations shared across supported operating systems: OS detection, process/runtime abstractions, filesystem and environment interfaces, permissions, and platform capability contracts.
+Own platform-neutral operating-system contracts shared across supported systems: process and runtime abstractions, filesystem and environment interfaces, permissions, and platform capabilities.
 
 ## Boundaries
 - Keep platform-neutral OS abstractions here.
-- Android-specific implementations remain in android.
-- Do not treat this folder as Apple iOS-only; OS means operating systems generally.
-- This document defines scope; it does not claim OS operations are implemented.
+- Android-specific implementations remain in the Android ecosystem.
+- Operating System is the full ecosystem name; do not shorten its canonical folder name to `os`.
+- This contract layer does not claim that device-management or OS service operations are implemented.
