@@ -1,8 +1,8 @@
 """Canonical paths, ownership, and file contracts for Infrastructure."""
 INFRASTRUCTURE_MODULES = (
-    "backup", "billing", "cdn", "containers", "database", "dns", "domains",
-    "email", "firewall", "ftp", "hosting", "ipam", "load_balancer", "model",
-    "monitoring", "network", "object_storage", "security", "server", "ssl", "storage",
+    "backup", "billing", "content_delivery_network", "containers", "database", "domain_name_system", "domains",
+    "email", "firewall", "file_transfer_protocol", "hosting", "ip_address_management", "load_balancer", "model",
+    "monitoring", "network", "object_storage", "security", "server", "transport_layer_security", "storage",
 )
 # Platform and continuity ecosystems have their own ecosystem packages; they are
 # not counted as the 21 Infrastructure service domains above.
@@ -13,7 +13,7 @@ INFRASTRUCTURE_ECOSYSTEM_DOMAINS = (
 )
 DOMAIN_REQUIRED_FILES = {
     "database": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py"),
-    "ftp": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py", "profiles.py"),
+    "file_transfer_protocol": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py", "profiles.py"),
     "model": ("__init__.py", "README.md", "resource.py"),
 }
 DEFAULT_DOMAIN_REQUIRED_FILES = ("__init__.py", "controller.py", "model.py", "service.py")

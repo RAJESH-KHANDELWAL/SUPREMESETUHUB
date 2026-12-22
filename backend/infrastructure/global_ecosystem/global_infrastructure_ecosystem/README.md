@@ -13,9 +13,9 @@ The canonical implementations are stored under `modules/`:
 
 ## 21 infrastructure service domains
 All 21 service-domain folders live directly inside this ecosystem root. There is no intermediate `domains/` wrapper:
-- `backup/`, `billing/`, `cdn/`, `containers/`, `database/`, `dns/`, `domains/`
-- `email/`, `firewall/`, `ftp/`, `hosting/`, `ipam/`, `load_balancer/`, `model/`
-- `monitoring/`, `network/`, `object_storage/`, `security/`, `server/`, `ssl/`, `storage/`
+- `backup/`, `billing/`, `content_delivery_network/`, `containers/`, `database/`, `domain_name_system/`, `domains/`
+- `email/`, `firewall/`, `file_transfer_protocol/`, `hosting/`, `ip_address_management/`, `load_balancer/`, `model/`
+- `monitoring/`, `network/`, `object_storage/`, `security/`, `server/`, `transport_layer_security/`, `storage/`
 
 Most service domains expose `controller.py`, `model.py`, and `service.py`. The structural manager validates each domain against its declared file contract in `structure.py`.
 
@@ -31,25 +31,25 @@ Each uses the canonical pattern:
 
 Android and iOS (iPhone Operating System) expose metadata-only platform contracts. In documentation and display names, expand iOS as “iPhone Operating System”; keep the established technical folder identifiers `ios/` and `global_ios_ecosystem/` unchanged. Device discovery, remote management, build signing, and provider operations remain disabled until implemented and verified.
 
-## Full names for abbreviated platform and service labels
-The following labels are retained as short technical identifiers in Python imports and repository paths. Their full names are documented here; do not rename these path identifiers without migrating every import, workflow, test, registry entry, and external reference together.
+## Full technical names for platform and service paths
+The following full names are used as canonical folder and package identifiers. Legacy protocol terms may still appear in database schemas or compatibility-facing class names; those are not alternate canonical folder paths.
 
-| Technical identifier | Full name |
+| Canonical technical identifier | Full name |
 |---|---|
-| `CDN` / `cdn` | Content Delivery Network |
-| `DNS` / `dns` | Domain Name System |
-| `FTP` / `ftp` | File Transfer Protocol |
-| `IPAM` / `ipam` | IP Address Management |
-| `SSL` / `ssl` | Secure Sockets Layer (legacy name; modern secure transport uses Transport Layer Security, TLS) |
+| `content_delivery_network` | Content Delivery Network |
+| `domain_name_system` | Domain Name System |
+| `file_transfer_protocol` | File Transfer Protocol |
+| `ip_address_management` | IP Address Management |
+| `transport_layer_security` | Transport Layer Security (TLS; modern replacement for legacy SSL naming) |
 | `operating_system` | Operating System |
-| `iOS` / `ios` | iPhone Operating System |
-| `API` | Application Programming Interface |
+| `ios` | iPhone Operating System (established product name: iOS) |
+| `api` | Application Programming Interface |
 
 Other labels such as `sync` (synchronization), `resync` (resynchronization), `rebackup` (repeat/recovery backup), and `redatabase` (database reinitialization/recovery domain label) are descriptive identifiers rather than standard acronyms. Keep their exact meaning tied to their implementation documentation; do not infer additional runtime capability from the name alone.
 
 ## Intentional domain boundaries
 - `database/` exposes a read-only Infrastructure controller and typed health-check contracts. Actual persistence and database ownership remain in `backend/database/`; Infrastructure does not create a second database engine or own migrations.
-- `ftp/` exposes a read-only controller over named FTPS profiles. The `FtpProfile` model remains defined in `profiles.py` and is re-exported from `model.py`. No upload, delete, rename, or permission-changing methods are exposed.
+- `file_transfer_protocol/` exposes a read-only controller over named FTPS profiles. The `FtpProfile` model remains defined in `profiles.py` and is re-exported from `model.py`. No upload, delete, rename, or permission-changing methods are exposed.
 - `model/` is a resource catalogue domain with `resource.py`, not a CRUD service domain.
 - `server/` remains a reserved ecosystem package; the server runtime is owned by `backend/server/`.
 
