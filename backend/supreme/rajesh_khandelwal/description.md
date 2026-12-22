@@ -1,9 +1,18 @@
 # PROFILE DESCRIPTION
 
-**GLOBAL HUMANITY** is a people-centred platform concept for guidance, problem understanding, practical consulting, advisory support and ongoing coaching.
+**GLOBAL HUMANITY** is a people-centred brand domain focused on empowering people, families and businesses.
 
-It is intended to serve individuals, parents, children and young people, couples, families, students, working professionals, entrepreneurs and communities across Bharat and the Global World.
+The profile brings together coaching, consulting, advisory support, education, coordination and responsible referrals across these distinct areas:
 
-The work may include listening and needs assessment, personal and professional development planning, learning and career guidance, family and relationship education, business and work-related problem analysis, wellness awareness, financial-literacy education, community initiatives and referrals to suitable specialists.
+- People and personal growth
+- Professional growth, career and education
+- Health awareness, wellness and wealth literacy
+- Family, relationships and intimacy
+- Business, real estate, leadership and entrepreneurship
+- Community
 
-Services are scoped according to the person's needs, the provider's competence and applicable professional requirements.
+The Coach supports ongoing development and progress. The Consultant analyses needs and develops practical plans. The Advisor provides focused information and decision support.
+
+**Geographic reach:** Bharat • Worldwide.
+
+Services are scoped according to each person's needs, the provider's competence and applicable professional requirements. This profile does not claim universal specialist qualifications or licences.
