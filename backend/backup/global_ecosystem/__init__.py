@@ -1,0 +1,1 @@
+"""Backup global ecosystem namespace."""

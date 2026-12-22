@@ -1,0 +1,26 @@
+{
+  "id": "salesforce",
+  "name": "Salesforce",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "enterprise_crm",
+  "application_examples": "CRM, Sales Cloud, Service Cloud",
+  "api_documentation_status": "OFFICIAL_DOCUMENTATION_REFERENCE_RECORDED",
+  "official_documentation_url": "https://developer.salesforce.com/",
+  "access_status": "ACCESS_REQUIREMENTS_NOT_ASSESSED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "verification_note": "Official developer/documentation URL recorded; product-level API availability, entitlements, scopes and regional access still require validation.",
+  "layer": "API",
+  "package_status": "NOT_CONFIGURED",
+  "module_ids": [
+    "providers",
+    "authentication",
+    "clients",
+    "endpoints",
+    "adapters",
+    "schemas",
+    "rate_limits",
+    "webhooks"
+  ]
+}

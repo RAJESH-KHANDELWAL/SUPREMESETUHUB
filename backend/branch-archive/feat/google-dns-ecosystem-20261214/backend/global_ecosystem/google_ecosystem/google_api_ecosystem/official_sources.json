@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "API",
+  "classification": "official_public_source_register_for_repository_mapping",
+  "source_policy": "Use Google-owned public sources. Source listings support public capability mapping only; they do not prove private Google internals or live connectivity.",
+  "sources": [
+    {
+      "name": "Google APIs Discovery Service",
+      "url": "https://discovery.googleapis.com/discovery/v1/apis",
+      "owner": "Google",
+      "purpose": "API names, versions and discovery metadata; API/version records are not product counts."
+    },
+    {
+      "name": "Google APIs Explorer",
+      "url": "https://developers.google.com/apis-explorer",
+      "owner": "Google",
+      "purpose": "Public API exploration and documented request surfaces."
+    },
+    {
+      "name": "Google Cloud APIs",
+      "url": "https://cloud.google.com/apis",
+      "owner": "Google",
+      "purpose": "Google Cloud API directory; keep APIs distinct from products."
+    }
+  ],
+  "evidence_rules": [
+    "Keep official source facts separate from repository-defined architecture labels.",
+    "Do not treat APIs, SDKs, methods, features or versions as separate products.",
+    "Record product-specific applicability as applicable, not_applicable or pending_verification.",
+    "Do not claim a live integration unless authentication and a real request have been verified."
+  ]
+}

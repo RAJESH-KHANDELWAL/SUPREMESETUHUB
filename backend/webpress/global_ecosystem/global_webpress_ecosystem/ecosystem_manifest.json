@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem_id": "GLOBAL-WEBPRESS-ECOSYSTEM",
+  "product_name": "WebPress",
+  "role": "Independent CMS, visual website builder and publishing platform; WordPress-like capability model, separate product and codebase.",
+  "scope": "Bharat-first with global interoperability, subject to local laws and standards.",
+  "reference_model": "WordPress-like capabilities; independent implementation",
+  "implementation_status": "ARCHITECTURE_FOUNDATION",
+  "runtime_status": "NOT_DEPLOYED",
+  "api_status": "NOT_IMPLEMENTED",
+  "live_connection_verified": false,
+  "production_ready": false,
+  "capabilities": [
+    "visual site builder and block editor",
+    "content, pages, posts and custom types",
+    "themes, templates and design system",
+    "plugins, extensions and marketplace",
+    "media library and asset management",
+    "SEO, accessibility, multilingual and performance",
+    "multisite, roles, approvals and publishing workflows",
+    "REST API, headless delivery, commerce integrations, backups and analytics"
+  ],
+  "shared_services": [
+    "backend/global_ecosystem/global_website_ecosystem (website domain contracts)",
+    "backend/global_ecosystem/global_web_ecosystem (web standards)",
+    "backend/global_ecosystem/global_business_ecosystem (business website services)",
+    "backend/wordpress (optional WordPress compatibility/provider bridge only)"
+  ],
+  "architecture_boundary": "Existing backend/wordpress remains separate and is not renamed or overwritten. WebPress owns its CMS, content model, themes, plugins, APIs and publishing runtime.",
+  "non_goals": [
+    "Do not copy third-party code, branding, proprietary UI or protected assets.",
+    "Do not duplicate canonical shared domain services.",
+    "Do not claim live integrations or production readiness before verification."
+  ]
+}

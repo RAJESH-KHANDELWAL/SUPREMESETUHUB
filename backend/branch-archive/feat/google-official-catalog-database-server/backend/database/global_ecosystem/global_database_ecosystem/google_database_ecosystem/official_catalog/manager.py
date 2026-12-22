@@ -1,0 +1,70 @@
+"""Database-facing catalog contract for official Google product and API records.
+
+This package validates source-attributed records and persists them only through
+an explicitly injected repository. It never opens a database connection itself.
+"""
+from __future__ import annotations
+from typing import Any, Iterable
+
+GOOGLE_OFFICIAL_SOURCES = {
+    "products": "https://about.google/products/",
+    "cloud_products": "https://cloud.google.com/products",
+    "cloud_documentation": "https://docs.cloud.google.com/docs/product-list",
+    "api_discovery": "https://www.googleapis.com/discovery/v1/apis",
+    "developer_products": "https://developers.google.com/products",
+}
+
+class GoogleOfficialCatalogDatabaseManager:
+    PROVIDER = "GOOGLE"
+    NAMESPACE = "google_official_catalog"
+
+    def __init__(self, repository: Any | None = None) -> None:
+        self.repository = repository
+
+    @staticmethod
+    def normalize_records(records: Iterable[dict[str, Any]], *, record_type: str) -> list[dict[str, Any]]:
+        if record_type not in {"product", "api"}:
+            raise ValueError("RECORD_TYPE_MUST_BE_PRODUCT_OR_API")
+        key = "product_name" if record_type == "product" else "api_id"
+        normalized: list[dict[str, Any]] = []
+        seen: set[str] = set()
+        for row in records:
+            if not isinstance(row, dict):
+                continue
+            identity = row.get(key)
+            source = row.get("source_url")
+            if not isinstance(identity, str) or not identity.strip():
+                continue
+            if not isinstance(source, str) or not source.startswith("https://"):
+                continue
+            if identity in seen:
+                continue
+            seen.add(identity)
+            normalized.append({**row, "provider": "GOOGLE", "record_type": record_type,
+                               "source_url": source, "verification_status": row.get("verification_status", "SOURCE_ATTRIBUTED_NOT_LIVE_VERIFIED")})
+        return normalized
+
+    def prepare_snapshot(self, snapshot_id: str, products: Iterable[dict[str, Any]], apis: Iterable[dict[str, Any]]) -> dict[str, Any]:
+        if not isinstance(snapshot_id, str) or not snapshot_id.strip():
+            raise ValueError("SNAPSHOT_ID_REQUIRED")
+        product_rows = self.normalize_records(products, record_type="product")
+        api_rows = self.normalize_records(apis, record_type="api")
+        return {"snapshot_id": snapshot_id, "provider": self.PROVIDER,
+                "namespace": self.NAMESPACE, "products": product_rows, "apis": api_rows,
+                "sources": dict(GOOGLE_OFFICIAL_SOURCES),
+                "counts": {"products": len(product_rows), "apis": len(api_rows)},
+                "database_write_performed": False, "live_google_connection_verified": False}
+
+    def save_snapshot(self, snapshot: dict[str, Any]) -> Any:
+        if self.repository is None:
+            raise RuntimeError("DATABASE_REPOSITORY_NOT_CONFIGURED")
+        if not callable(getattr(self.repository, "save_snapshot", None)):
+            raise TypeError("REPOSITORY_MUST_IMPLEMENT_SAVE_SNAPSHOT")
+        if snapshot.get("provider") != self.PROVIDER or snapshot.get("namespace") != self.NAMESPACE:
+            raise ValueError("INVALID_GOOGLE_CATALOG_SNAPSHOT")
+        return self.repository.save_snapshot(snapshot)
+
+    def status(self) -> dict[str, Any]:
+        return {"provider": self.PROVIDER, "layer": "DATABASE", "namespace": self.NAMESPACE,
+                "sources": dict(GOOGLE_OFFICIAL_SOURCES), "repository_configured": self.repository is not None,
+                "database_connection_verified": False, "live_catalog_sync_enabled": False}

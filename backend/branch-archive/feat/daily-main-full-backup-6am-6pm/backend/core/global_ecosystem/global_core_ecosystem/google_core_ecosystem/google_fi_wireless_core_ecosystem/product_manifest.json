@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "display_name": "Google Fi Wireless",
+  "canonical_slug": "google_fi_wireless",
+  "core_package": "google_fi_wireless_core_ecosystem",
+  "core_package_id": "GOOGLE-GOOGLE-FI-WIRELESS-CORE-ECOSYSTEM",
+  "official_source": {
+    "name": "Google products and services directory",
+    "url": "https://about.google/products/",
+    "snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_products_directory.json",
+    "snapshot_date": "2026-12-04",
+    "membership": "verified_in_official_directory_snapshot"
+  },
+  "product_specific_sources": {
+    "status": "pending_individual_official_documentation_review",
+    "note": "Directory listing verifies catalogue membership only; product capabilities, APIs, plans and availability require product-specific official sources."
+  },
+  "core_layer": {
+    "responsibilities": [
+      "canonical_identity",
+      "registration",
+      "classification",
+      "source_backed_capability_metadata",
+      "lifecycle_metadata",
+      "policy_references",
+      "readiness_reporting"
+    ],
+    "excludes": [
+      "oauth_execution",
+      "api_transport",
+      "database_writes",
+      "storage_operations",
+      "compute_provisioning",
+      "user_interface"
+    ]
+  },
+  "verification": {
+    "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
+    "live_connection_verified": false,
+    "last_verified": "2026-12-04"
+  }
+}

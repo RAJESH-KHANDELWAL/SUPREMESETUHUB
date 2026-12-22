@@ -1,0 +1,23 @@
+{
+  "provider_id": "linear",
+  "provider_name": "Linear",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "developer_productivity",
+  "application_examples": "Issue and product management",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

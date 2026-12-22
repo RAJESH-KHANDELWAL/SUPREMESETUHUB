@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "GLOBAL-COMMUNICATION-CORE-ECOSYSTEM",
+  "provider_id": "amazon_connect",
+  "provider_name": "Amazon Connect",
+  "module_id": "events",
+  "module_purpose": "Provider-specific events taxonomy and governance metadata.",
+  "implementation_status": "METADATA_ONLY",
+  "verification_status": "NOT_ASSESSED",
+  "network_calls_enabled": false,
+  "live_integration_enabled": false,
+  "constraints": [
+    "Provider reference only",
+    "Validate product scope and lifecycle",
+    "No live provider connection"
+  ]
+}

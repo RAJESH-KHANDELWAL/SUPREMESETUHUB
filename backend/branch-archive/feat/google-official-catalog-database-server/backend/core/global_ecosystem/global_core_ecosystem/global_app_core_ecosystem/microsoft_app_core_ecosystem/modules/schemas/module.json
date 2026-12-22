@@ -1,0 +1,10 @@
+{
+  "provider_id": "microsoft",
+  "provider_name": "Microsoft",
+  "layer": "CORE",
+  "module_id": "schemas",
+  "status": "CATALOG_DEFINED",
+  "responsibility": "Provider-neutral contracts; no undocumented payloads.",
+  "network_calls": false,
+  "credential_storage": false
+}

@@ -1,0 +1,11 @@
+{
+  "module": "clients",
+  "provider_id": "hostgatorindia",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

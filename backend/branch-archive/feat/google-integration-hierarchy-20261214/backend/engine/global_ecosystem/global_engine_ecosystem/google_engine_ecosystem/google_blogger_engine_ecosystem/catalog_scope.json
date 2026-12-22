@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Blogger",
+    "slug": "blogger",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Blogger API v3 REST reference",
+      "url": "https://developers.google.com/blogger/docs/3.0/reference",
+      "source_owner": "Google",
+      "evidence": "Documents REST resources for blogs, posts, pages, comments and user/blog metadata with get/list/insert/update/patch/delete operations."
+    },
+    {
+      "name": "Blogger posts REST resource",
+      "url": "https://developers.google.com/blogger/docs/3.0/reference/posts",
+      "source_owner": "Google",
+      "evidence": "Documents post listing, retrieval, search, insert, delete, update, publish and revert methods."
+    },
+    {
+      "name": "Blogger pages REST resource",
+      "url": "https://developers.google.com/blogger/docs/3.0/reference/pages",
+      "source_owner": "Google",
+      "evidence": "Documents static page list/get/insert/delete/patch/update methods."
+    },
+    {
+      "name": "Blogger comments REST resource",
+      "url": "https://developers.google.com/blogger/docs/3.0/reference/comments",
+      "source_owner": "Google",
+      "evidence": "Documents comment list/get/approve/delete/spam/remove-content methods."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. User consent, OAuth scopes, account permissions and product-specific authorization remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

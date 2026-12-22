@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Maps Routes",
+    "slug": "routes",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Maps Routes API v2 REST reference",
+      "url": "https://developers.google.com/maps/documentation/routes/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents computeRoutes and computeRouteMatrix methods for route and distance calculations."
+    },
+    {
+      "name": "Google Routes API v2 computeRoutes method",
+      "url": "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "source_owner": "Google",
+      "evidence": "The computeRoutes method returns primary and optional alternate routes for specified terminal and intermediate waypoints through a POST REST endpoint."
+    },
+    {
+      "name": "Google Routes API v2 computeRouteMatrix method",
+      "url": "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRouteMatrix",
+      "source_owner": "Google",
+      "evidence": "The computeRouteMatrix method calculates route information for each origin-destination combination through a REST endpoint."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

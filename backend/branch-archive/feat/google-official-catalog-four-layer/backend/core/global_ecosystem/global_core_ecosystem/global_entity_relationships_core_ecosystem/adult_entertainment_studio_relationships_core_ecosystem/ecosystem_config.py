@@ -1,0 +1,8 @@
+"""Category configuration for Adult Entertainment Studio Relationships."""
+CATEGORY_KEY = "adult_entertainment_studio_relationships"
+CATEGORY_NAME = "Adult Entertainment Studio Relationships"
+ECOSYSTEM_ID = "ADULT-ENTERTAINMENT-STUDIO-RELATIONSHIPS-CORE-ECOSYSTEM"
+PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
+IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
+PERSISTENCE_ENABLED = False
+LIVE_INTEGRATION_VERIFIED = False

@@ -1,0 +1,10 @@
+{
+  "provider_id": "hashicorp",
+  "name": "HashiCorp",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "infrastructure_as_code",
+  "documentation_url": "https://developer.hashicorp.com/",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false
+}

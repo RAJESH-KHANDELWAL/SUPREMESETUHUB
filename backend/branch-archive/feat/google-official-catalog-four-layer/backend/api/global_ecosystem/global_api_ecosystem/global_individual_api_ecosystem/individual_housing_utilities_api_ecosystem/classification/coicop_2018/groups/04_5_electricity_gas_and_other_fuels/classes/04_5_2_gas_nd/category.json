@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "04.5.2",
+  "title": "Gas (ND)",
+  "level": "class",
+  "parent_code": "04.5",
+  "children": [
+    {
+      "code": "04.5.2.1",
+      "title": "Natural gas through networks (ND)",
+      "level": "subclass"
+    },
+    {
+      "code": "04.5.2.2",
+      "title": "Liquefied hydrocarbons (ND)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

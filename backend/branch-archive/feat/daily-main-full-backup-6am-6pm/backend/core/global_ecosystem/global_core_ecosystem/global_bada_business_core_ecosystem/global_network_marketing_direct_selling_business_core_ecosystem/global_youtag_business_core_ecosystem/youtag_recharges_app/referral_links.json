@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "record_type": "youtag_app_referral_registry",
+  "app": {
+    "key": "recharge_bill_payment",
+    "package_id": "app.youtagindia.com"
+  },
+  "owner": {
+    "name": "Rajesh Khandelwal",
+    "member_id": "2043272"
+  },
+  "registration_sequence": 2,
+  "url_template": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign={MEMBER_ID}",
+  "verification_notice": "URLs are constructed from the owner's supplied URL pattern and member IDs. generated_unverified means URL construction only; confirm provider-side attribution before treating as official referral credit.",
+  "members": [
+    {
+      "member_id": "98562774",
+      "name": "Saroj Chomal",
+      "relationship": "Neighbour; Aunty",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2025-03-05",
+      "dop": "2026-07-17",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D98562774",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "29043533",
+      "name": "Geeta Devi Khandelwal",
+      "relationship": "Mother (MOM)",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": null,
+      "dop": null,
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D29043533",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "98815302",
+      "name": "Nishant Verma",
+      "relationship": "IT Teacher; Guru",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": null,
+      "dop": null,
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D98815302",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "18310429",
+      "name": "Anjali Gupta",
+      "relationship": "Bada Business IBC & BA",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": null,
+      "dop": null,
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D18310429",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "55207092",
+      "name": "Kajal Sharma",
+      "relationship": "Bada Business IBC & BA",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": null,
+      "dop": null,
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D55207092",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "11268870",
+      "name": "Bhagwan",
+      "relationship": "Best Friend",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-04-29",
+      "dop": "2024-06-25",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D11268870",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "12837567",
+      "name": "Shubham Jangid",
+      "relationship": "Best Friend",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-06-12",
+      "dop": "2024-06-25",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D12837567",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "78870694",
+      "name": "Anil Kumar Yadav",
+      "relationship": "Best Friend",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-06-25",
+      "dop": "2024-06-25",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D78870694",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "22736368",
+      "name": "Surya Prakash Sharma",
+      "relationship": "Best Friend",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-07-08",
+      "dop": "NA",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D22736368",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "16954849",
+      "name": "Abhishek Sain",
+      "relationship": "Best Friend",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2025-06-21",
+      "dop": "NA",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D16954849",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "645741392",
+      "name": "Deepak Bhargav",
+      "relationship": "Best Friend",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2026-10-24",
+      "dop": "NA",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D645741392",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "92331310",
+      "name": "Shubham Sharma",
+      "relationship": "YOUTAG Team Member",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-04-28",
+      "dop": "NA",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D92331310",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "55277073",
+      "name": "Shubham Sharma",
+      "relationship": "YOUTAG Team Member",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-07-04",
+      "dop": "NA",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D55277073",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "17364690",
+      "name": "Pawan Kumar Verma",
+      "relationship": "YOUTAG Team Member",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-06-17",
+      "dop": "NA",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D17364690",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "20051149",
+      "name": "Sandeep Panchal",
+      "relationship": "YOUTAG Team Member",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-06-18",
+      "dop": "NA",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D20051149",
+      "verification": "generated_unverified"
+    },
+    {
+      "member_id": "13250808",
+      "name": null,
+      "relationship": "YOUTAG Team Member; name pending confirmation",
+      "team_status": "Active (as shown in supplied Team Tree View)",
+      "join_date": "2024-09-01",
+      "dop": "NA",
+      "referral_url": "https://play.google.com/store/apps/details?id=app.youtagindia.com&referrer=utm_source%3Dgoogle%26utm_campaign%3D13250808",
+      "verification": "generated_unverified"
+    }
+  ]
+}

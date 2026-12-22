@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "API_CATEGORY_PACKAGE_INVENTORY",
+  "parent_ecosystem_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM",
+  "category_count": 36,
+  "categories": [
+    {
+      "directory": "adult_affiliate_referral_relationships_ecosystem",
+      "manifest": "adult_affiliate_referral_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_affiliate_referral_relationships_ecosystem/manager.py",
+      "core_directory": "adult_affiliate_referral_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_complaints_takedown_dispute_relationships_ecosystem",
+      "manifest": "adult_complaints_takedown_dispute_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_complaints_takedown_dispute_relationships_ecosystem/manager.py",
+      "core_directory": "adult_complaints_takedown_dispute_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_content_distribution_licensing_relationships_ecosystem",
+      "manifest": "adult_content_distribution_licensing_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_content_distribution_licensing_relationships_ecosystem/manager.py",
+      "core_directory": "adult_content_distribution_licensing_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_content_hosting_cdn_relationships_ecosystem",
+      "manifest": "adult_content_hosting_cdn_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_content_hosting_cdn_relationships_ecosystem/manager.py",
+      "core_directory": "adult_content_hosting_cdn_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_content_production_services_relationships_ecosystem",
+      "manifest": "adult_content_production_services_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_content_production_services_relationships_ecosystem/manager.py",
+      "core_directory": "adult_content_production_services_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_creator_agency_management_relationships_ecosystem",
+      "manifest": "adult_creator_agency_management_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_creator_agency_management_relationships_ecosystem/manager.py",
+      "core_directory": "adult_creator_agency_management_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_creator_business_relationships_ecosystem",
+      "manifest": "adult_creator_business_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_creator_business_relationships_ecosystem/manager.py",
+      "core_directory": "adult_creator_business_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_discovery_search_metadata_relationships_ecosystem",
+      "manifest": "adult_discovery_search_metadata_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_discovery_search_metadata_relationships_ecosystem/manager.py",
+      "core_directory": "adult_discovery_search_metadata_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_entertainment_studio_relationships_ecosystem",
+      "manifest": "adult_entertainment_studio_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_entertainment_studio_relationships_ecosystem/manager.py",
+      "core_directory": "adult_entertainment_studio_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_industry_payment_payout_relationships_ecosystem",
+      "manifest": "adult_industry_payment_payout_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_industry_payment_payout_relationships_ecosystem/manager.py",
+      "core_directory": "adult_industry_payment_payout_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_industry_relationship_taxonomy",
+      "manifest": "adult_industry_relationship_taxonomy/ecosystem_manifest.json",
+      "manager": "adult_industry_relationship_taxonomy/manager.py",
+      "core_directory": "adult_industry_relationship_taxonomy"
+    },
+    {
+      "directory": "adult_legal_compliance_regional_relationships_ecosystem",
+      "manifest": "adult_legal_compliance_regional_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_legal_compliance_regional_relationships_ecosystem/manager.py",
+      "core_directory": "adult_legal_compliance_regional_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_live_streaming_relationships_ecosystem",
+      "manifest": "adult_live_streaming_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_live_streaming_relationships_ecosystem/manager.py",
+      "core_directory": "adult_live_streaming_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_performer_rights_consent_relationships_ecosystem",
+      "manifest": "adult_performer_rights_consent_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_performer_rights_consent_relationships_ecosystem/manager.py",
+      "core_directory": "adult_performer_rights_consent_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_platform_operator_relationships_ecosystem",
+      "manifest": "adult_platform_operator_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_platform_operator_relationships_ecosystem/manager.py",
+      "core_directory": "adult_platform_operator_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_privacy_security_identity_relationships_ecosystem",
+      "manifest": "adult_privacy_security_identity_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_privacy_security_identity_relationships_ecosystem/manager.py",
+      "core_directory": "adult_privacy_security_identity_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_regional_market_access_relationships_ecosystem",
+      "manifest": "adult_regional_market_access_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_regional_market_access_relationships_ecosystem/manager.py",
+      "core_directory": "adult_regional_market_access_relationships_core_ecosystem"
+    },
+    {
+      "directory": "adult_subscription_membership_relationships_ecosystem",
+      "manifest": "adult_subscription_membership_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "adult_subscription_membership_relationships_ecosystem/manager.py",
+      "core_directory": "adult_subscription_membership_relationships_core_ecosystem"
+    },
+    {
+      "directory": "age_verification_consent_relationships_ecosystem",
+      "manifest": "age_verification_consent_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "age_verification_consent_relationships_ecosystem/manager.py",
+      "core_directory": "age_verification_consent_relationships_core_ecosystem"
+    },
+    {
+      "directory": "brand_trademark_relationships_ecosystem",
+      "manifest": "brand_trademark_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "brand_trademark_relationships_ecosystem/manager.py",
+      "core_directory": "brand_trademark_relationships_core_ecosystem"
+    },
+    {
+      "directory": "business_partner_supplier_relationships_ecosystem",
+      "manifest": "business_partner_supplier_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "business_partner_supplier_relationships_ecosystem/manager.py",
+      "core_directory": "business_partner_supplier_relationships_core_ecosystem"
+    },
+    {
+      "directory": "commerce_marketplace_relationships_ecosystem",
+      "manifest": "commerce_marketplace_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "commerce_marketplace_relationships_ecosystem/manager.py",
+      "core_directory": "commerce_marketplace_relationships_core_ecosystem"
+    },
+    {
+      "directory": "company_ownership_control_relationships_ecosystem",
+      "manifest": "company_ownership_control_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "company_ownership_control_relationships_ecosystem/manager.py",
+      "core_directory": "company_ownership_control_relationships_core_ecosystem"
+    },
+    {
+      "directory": "corporate_group_relationships_ecosystem",
+      "manifest": "corporate_group_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "corporate_group_relationships_ecosystem/manager.py",
+      "core_directory": "corporate_group_relationships_core_ecosystem"
+    },
+    {
+      "directory": "dating_relationships_platform_ecosystem",
+      "manifest": "dating_relationships_platform_ecosystem/ecosystem_manifest.json",
+      "manager": "dating_relationships_platform_ecosystem/manager.py",
+      "core_directory": "dating_relationships_platform_core_ecosystem"
+    },
+    {
+      "directory": "developer_api_provider_relationships_ecosystem",
+      "manifest": "developer_api_provider_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "developer_api_provider_relationships_ecosystem/manager.py",
+      "core_directory": "developer_api_provider_relationships_core_ecosystem"
+    },
+    {
+      "directory": "digital_platform_social_media_relationships_ecosystem",
+      "manifest": "digital_platform_social_media_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "digital_platform_social_media_relationships_ecosystem/manager.py",
+      "core_directory": "digital_platform_social_media_relationships_core_ecosystem"
+    },
+    {
+      "directory": "founder_director_management_relationships_ecosystem",
+      "manifest": "founder_director_management_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "founder_director_management_relationships_ecosystem/manager.py",
+      "core_directory": "founder_director_management_relationships_core_ecosystem"
+    },
+    {
+      "directory": "global_entity_relationships_ecosystem",
+      "manifest": "global_entity_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "global_entity_relationships_ecosystem/manager.py",
+      "core_directory": "global_entity_relationships_core_ecosystem"
+    },
+    {
+      "directory": "india_entity_relationships_ecosystem",
+      "manifest": "india_entity_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "india_entity_relationships_ecosystem/manager.py",
+      "core_directory": "india_entity_relationships_core_ecosystem"
+    },
+    {
+      "directory": "normal_standard_advanced_enterprise_supreme_relationship_tiers",
+      "manifest": "normal_standard_advanced_enterprise_supreme_relationship_tiers/ecosystem_manifest.json",
+      "manager": "normal_standard_advanced_enterprise_supreme_relationship_tiers/manager.py",
+      "core_directory": "normal_standard_advanced_enterprise_supreme_relationship_tiers_core_ecosystem"
+    },
+    {
+      "directory": "payments_finance_relationships_ecosystem",
+      "manifest": "payments_finance_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "payments_finance_relationships_ecosystem/manager.py",
+      "core_directory": "payments_finance_relationships_core_ecosystem"
+    },
+    {
+      "directory": "relationship_verification_provenance_ecosystem",
+      "manifest": "relationship_verification_provenance_ecosystem/ecosystem_manifest.json",
+      "manager": "relationship_verification_provenance_ecosystem/manager.py",
+      "core_directory": "relationship_verification_provenance_core_ecosystem"
+    },
+    {
+      "directory": "sexual_health_relationships_resource_ecosystem",
+      "manifest": "sexual_health_relationships_resource_ecosystem/ecosystem_manifest.json",
+      "manager": "sexual_health_relationships_resource_ecosystem/manager.py",
+      "core_directory": "sexual_health_relationships_resource_core_ecosystem"
+    },
+    {
+      "directory": "sexual_wellness_education_relationships_ecosystem",
+      "manifest": "sexual_wellness_education_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "sexual_wellness_education_relationships_ecosystem/manager.py",
+      "core_directory": "sexual_wellness_education_relationships_core_ecosystem"
+    },
+    {
+      "directory": "trust_safety_moderation_relationships_ecosystem",
+      "manifest": "trust_safety_moderation_relationships_ecosystem/ecosystem_manifest.json",
+      "manager": "trust_safety_moderation_relationships_ecosystem/manager.py",
+      "core_directory": "trust_safety_moderation_relationships_core_ecosystem"
+    }
+  ]
+}

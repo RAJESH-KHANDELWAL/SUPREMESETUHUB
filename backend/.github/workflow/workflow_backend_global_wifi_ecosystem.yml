@@ -1,0 +1,45 @@
+name: BACKEND GLOBAL WIFI ECOSYSTEM WORKFLOW
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_wifi_ecosystem/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-global-wifi-ecosystem-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend-global-wifi-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run canonical Backend Global WiFi CI suites
+        env:
+          PYTHONPATH: .
+        run: python backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.py all
+      - name: Run Backend Global WiFi Python contract tests
+        run: python backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/py/test_backend_global_wifi_ecosystem.py
+
+  backend-global-wifi-php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Run canonical Backend Global WiFi PHP CI suites
+        run: php backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/ci_backend_global_wifi_ecosystem.php all
+      - name: Validate and run Backend Global WiFi PHP contract test
+        run: |
+          php -l backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/php/test_backend_global_wifi_ecosystem.php
+          php backend/continuous_integration/global_ecosystem/ci_backend_global_wifi_ecosystem/test/php/test_backend_global_wifi_ecosystem.php

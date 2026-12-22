@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Speech-to-Text",
+    "slug": "speech",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Cloud Speech-to-Text REST reference",
+      "url": "https://cloud.google.com/speech-to-text/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents recognition methods, long-running operations, custom classes and phrase sets."
+    },
+    {
+      "name": "Speech-to-Text v2 recognizers resource",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers",
+      "source_owner": "Google",
+      "evidence": "Documents recognizer create/get/list/patch/delete, synchronous recognize and asynchronous batchRecognize."
+    },
+    {
+      "name": "Speech-to-Text v2 phraseSets resource",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.phraseSets",
+      "source_owner": "Google",
+      "evidence": "Documents phrase set create/get/list/patch/delete and undelete."
+    },
+    {
+      "name": "Speech-to-Text v2 customClasses resource",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.customClasses",
+      "source_owner": "Google",
+      "evidence": "Documents custom class create/get/list/patch/delete and undelete."
+    },
+    {
+      "name": "Speech-to-Text v2 operations resource",
+      "url": "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.operations",
+      "source_owner": "Google",
+      "evidence": "Documents long-running operation get/list/cancel/delete methods."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

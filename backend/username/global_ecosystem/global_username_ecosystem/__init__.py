@@ -1,0 +1,1 @@
+"""Global Username Ecosystem package."""

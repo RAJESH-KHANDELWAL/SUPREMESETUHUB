@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "07.3.2",
+  "title": "Passenger transport by road (S)",
+  "level": "class",
+  "parent_code": "07.3",
+  "children": [
+    {
+      "code": "07.3.2.1",
+      "title": "Passenger transport by bus and coach (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "07.3.2.2",
+      "title": "Passenger transport by taxi and hired car with driver (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "07.3.2.3",
+      "title": "Passenger transport for students to and from school (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "07.3.2.9",
+      "title": "Other passenger transport by road (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud DNS",
+    "slug": "cloud_dns",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Cloud DNS API REST reference",
+      "url": "https://cloud.google.com/dns/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents managed zones, resource record sets, changes, DNS keys and locations."
+    },
+    {
+      "name": "Google Cloud DNS managedZones REST resource reference",
+      "url": "https://cloud.google.com/dns/docs/reference/rest/v1/managedZones",
+      "source_owner": "Google",
+      "evidence": "The managedZones resource documents operations for creating, retrieving, listing, updating and deleting managed DNS zones."
+    },
+    {
+      "name": "Google Cloud DNS resourceRecordSets REST resource reference",
+      "url": "https://cloud.google.com/dns/docs/reference/rest/v1/resourceRecordSets",
+      "source_owner": "Google",
+      "evidence": "The resourceRecordSets resource documents create, delete, get, list and patch operations for DNS records."
+    },
+    {
+      "name": "Google Cloud DNS changes REST resource reference",
+      "url": "https://cloud.google.com/dns/docs/reference/rest/v1/changes",
+      "source_owner": "Google",
+      "evidence": "The changes resource documents create, get and list operations for atomic updates to a managed zone's ResourceRecordSet collection."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

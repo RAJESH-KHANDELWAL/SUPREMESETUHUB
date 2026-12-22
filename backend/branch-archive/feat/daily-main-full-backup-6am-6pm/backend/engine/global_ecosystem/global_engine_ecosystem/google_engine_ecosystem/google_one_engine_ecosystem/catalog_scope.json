@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google One",
+    "slug": "one",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
+  "official_sources": [
+    {
+      "name": "Google One official product documentation",
+      "url": "https://one.google.com/about",
+      "source_owner": "Google",
+      "evidence": "Describes Google One consumer membership, storage and benefits. This is product documentation, not a developer API reference; no public API for subscription or benefit administration was identified in the official developer-documentation review.",
+      "evidence_type": "PRODUCT_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "mapping_status_reason": "Official product documentation describes consumer storage, backup and membership features; no public developer API for managing Google One subscriptions or member benefits was found in Google's developer documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_APPLICABLE",
+    "live_connection_verified": false,
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Do not create a speculative adapter or treat consumer product web endpoints as supported APIs."
+  }
+}

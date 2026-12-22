@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Slides API",
+    "slug": "google_slides",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Slides API REST reference",
+      "url": "https://developers.google.com/workspace/slides/api/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents presentations and pages resources, including create/get/batchUpdate, page get and thumbnail methods."
+    },
+    {
+      "name": "Google Slides presentations resource",
+      "url": "https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations",
+      "source_owner": "Google",
+      "evidence": "Documents create/get/batchUpdate operations for presentations."
+    },
+    {
+      "name": "Google Slides presentation pages resource",
+      "url": "https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations.pages",
+      "source_owner": "Google",
+      "evidence": "Documents page retrieval and thumbnail generation methods."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components."
+}

@@ -1,0 +1,99 @@
+name: SUPREMESETUHUB DAILY SYSTEM INTELLIGENCE
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  pull-requests: read
+  security-events: read
+
+concurrency:
+  group: supreme-daily-intelligence-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  daily-system-intelligence:
+    name: Daily technical health, Bharat/global signals and people-problem research
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+
+      - name: Run Python CI inspection and daily report
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.py --output-dir reports/daily-intelligence
+
+      - name: Run Python CI validation (research skipped on pull requests)
+        if: github.event_name == 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.py --skip-research --output-dir reports/daily-intelligence
+
+      - name: Run backend Python mirror
+        run: |
+          python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.py
+          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.py
+
+      - name: Run root and backend Python tests
+        run: |
+          python -m unittest discover -s test/global_test_ecosystem/test_system_intelligence_ecosystem/py -p "test_*.py" -v
+          python -m unittest discover -s backend/test/global_test_ecosystem/test_system_intelligence_ecosystem/py -p "test_*.py" -v
+
+      - name: Run root and backend PHP CI
+        run: |
+          php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
+          php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
+          php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_system_intelligence_ecosystem/ci_system_intelligence_ecosystem.php
+
+      - name: Run root and backend PHP tests
+        run: |
+          php test/global_test_ecosystem/test_system_intelligence_ecosystem/php/test_daily_intelligence.php
+          php backend/test/global_test_ecosystem/test_system_intelligence_ecosystem/php/test_daily_intelligence.php
+
+      - name: Verify all workflow mirrors
+        run: |
+          cmp .github/workflows/system-intelligence-daily.yml backend/.github/workflows/system-intelligence-daily.yml
+          cmp .github/workflows/system-intelligence-daily.yml .github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_system_intelligence_ecosystem/workflow_system_intelligence_ecosystem.yml
+          cmp .github/workflows/system-intelligence-daily.yml backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_system_intelligence_ecosystem/workflow_system_intelligence_ecosystem.yml
+          cmp .github/workflows/system-intelligence-daily.yml workflow/global_ecosystem/global_workflow_ecosystem/workflow_system_intelligence_ecosystem/workflow_system_intelligence_ecosystem.yml
+          cmp .github/workflows/system-intelligence-daily.yml backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_system_intelligence_ecosystem/workflow_system_intelligence_ecosystem.yml
+
+      - name: Publish report in workflow summary
+        if: always()
+        run: |
+          if [ -f reports/daily-intelligence/"$(date -u +%F)-daily-intelligence.md" ]; then
+            cat reports/daily-intelligence/"$(date -u +%F)-daily-intelligence.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload daily report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: supreme-daily-intelligence-${{ github.run_id }}
+          path: reports/daily-intelligence/
+          if-no-files-found: ignore
+          retention-days: 30

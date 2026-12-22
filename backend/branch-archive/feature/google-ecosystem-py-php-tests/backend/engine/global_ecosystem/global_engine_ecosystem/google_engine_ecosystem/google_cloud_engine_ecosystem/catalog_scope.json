@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud",
+    "slug": "cloud",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Core/API/Engine/Server/Storage/Database is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Cloud Resource Manager and Service Usage REST references",
+      "url": "https://docs.cloud.google.com/resource-manager/reference/rest",
+      "source_owner": "Google",
+      "evidence": "This is a bounded Google Cloud control-plane scope using Resource Manager for organization/folder/project hierarchy and Service Usage for service enablement and quota visibility. It does not represent all Google Cloud product APIs."
+    },
+    {
+      "name": "Google Cloud Service Usage API REST reference",
+      "url": "https://docs.cloud.google.com/service-usage/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents enabling/disabling services, listing enabled services and reading service quotas/usage."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific component count has been asserted. Populate only from product-specific Google documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API/SDK evidence is mapped only and intentionally bounded to the documented scope. IAM permissions, billing, platform support and service-specific authorization remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

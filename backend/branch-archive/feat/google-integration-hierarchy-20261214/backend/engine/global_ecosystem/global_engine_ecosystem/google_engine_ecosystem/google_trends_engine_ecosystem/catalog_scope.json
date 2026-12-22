@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Trends",
+    "slug": "trends",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Trends API alpha documentation",
+      "url": "https://developers.google.com/search/apis/trends",
+      "source_owner": "Google",
+      "evidence": "Google provides a limited-access API alpha for programmatic Trends data, including a rolling five-year window, regular time aggregation and geographic comparisons. Access requires applying for alpha testing; it is not generally available."
+    },
+    {
+      "name": "Introducing the Google Trends API (alpha)",
+      "url": "https://developers.google.com/search/blog/2025/07/trends-api",
+      "source_owner": "Google",
+      "evidence": "Google's Search Central announcement describes the limited alpha's programmatic search-interest data, consistent scaling, five-year rolling window and daily/weekly/monthly/yearly aggregation. Access remains limited to selected alpha testers."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Access eligibility, API key/OAuth, billing, alpha invitation or migration requirements remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

@@ -1,0 +1,118 @@
+name: ANDROID ECOSYSTEM - REPO AND BACKEND
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/android/**"
+      - "android/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_android_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_android_ecosystem/**"
+      - ".github/workflows/backend-android-ecosystem.yml"
+      - "backend/.github/workflows/backend-android-ecosystem.yml"
+      - "backend/android/global_ecosystem/global_android_ecosystem/native_android_app/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "**/android/**"
+      - "android/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_android_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_android_ecosystem/**"
+      - ".github/workflows/backend-android-ecosystem.yml"
+      - "backend/.github/workflows/backend-android-ecosystem.yml"
+      - "backend/android/global_ecosystem/global_android_ecosystem/native_android_app/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-ecosystem-\${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --upgrade pip pytest
+      - name: Run Repo ANDROID Python tests
+        run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.py all
+      - name: Run Backend ANDROID Python tests
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.py all
+      - name: Test Android workflow monitoring tracker
+        run: python -m pytest backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/test_android_monitoring_tracker.py -q
+
+  php:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Run Repo ANDROID PHP tests
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.php all
+      - name: Run Backend ANDROID PHP tests
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem/ci_backend_global_android_ecosystem.php all
+
+  android-release:
+    name: Build Android Release AAB
+    needs: [python, php]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+      - name: Prepare Android SDK
+        run: |
+          set -e
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          "$SDKMANAGER" --install \
+            "platform-tools" \
+            "platforms;android-36" \
+            "build-tools;36.0.0"
+      - name: Verify Android SDK
+        run: |
+          test -d "$ANDROID_HOME/platforms/android-36"
+          test -d "$ANDROID_HOME/build-tools/36.0.0"
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.6.0"
+      - name: Build Android Release AAB
+        working-directory: backend/android/global_ecosystem/global_android_ecosystem/native_android_app
+        run: |
+          gradle :app:bundleRelease \
+            --stacktrace \
+            --no-daemon
+      - name: Verify Release AAB
+        run: |
+          AAB="backend/android/global_ecosystem/global_android_ecosystem/native_android_app/app/build/outputs/bundle/release/app-release.aab"
+          test -f "$AAB"
+          ls -lh "$AAB"
+      - name: Upload Release AAB
+        uses: actions/upload-artifact@v4
+        with:
+          name: supreme-setu-hub-android-release-aab
+          path: backend/android/global_ecosystem/global_android_ecosystem/native_android_app/app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error

@@ -1,0 +1,11 @@
+{
+  "module": "clients",
+  "provider_id": "global_managed_database",
+  "ecosystem": "hosting",
+  "layer": "api",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

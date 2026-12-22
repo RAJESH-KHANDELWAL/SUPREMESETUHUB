@@ -1,0 +1,11 @@
+{
+  "ecosystem": "Google Cloud Ecosystem",
+  "layer": "CLOUD",
+  "status": "REPOSITORY_DEFINED",
+  "official_google_taxonomy": false,
+  "scope": "Catalog of Google Cloud products, APIs, tools, features, solutions and supporting capabilities.",
+  "count_semantics": "Documentation-reference counts are not commercial product counts. Preserve record_type and source dataset.",
+  "evidence_policy": "Google-owned official product, documentation, pricing, SLA, release and regional pages only.",
+  "default_mode": "offline",
+  "live_provisioning": false
+}

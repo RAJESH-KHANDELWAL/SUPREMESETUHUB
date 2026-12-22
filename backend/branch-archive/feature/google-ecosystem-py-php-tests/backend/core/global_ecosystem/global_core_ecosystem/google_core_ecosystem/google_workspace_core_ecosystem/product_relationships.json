@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": "Google Workspace",
+  "relationship_type": "suite_umbrella_references_independent_product_packages",
+  "direct_product_packages": [
+    "google_gmail_core_ecosystem",
+    "google_calendar_core_ecosystem",
+    "google_chat_core_ecosystem",
+    "google_classroom_core_ecosystem",
+    "google_docs_core_ecosystem",
+    "google_drive_core_ecosystem",
+    "google_forms_core_ecosystem",
+    "google_keep_core_ecosystem",
+    "google_meet_core_ecosystem",
+    "google_sheets_core_ecosystem",
+    "google_sites_core_ecosystem",
+    "google_slides_core_ecosystem",
+    "google_tasks_core_ecosystem",
+    "google_vault_core_ecosystem",
+    "google_workspace_marketplace_core_ecosystem"
+  ],
+  "supporting_surfaces": [
+    "Admin console",
+    "Cloud Search",
+    "Apps Script",
+    "Workspace add-ons",
+    "Chat apps",
+    "Marketplace SDK",
+    "People API",
+    "Admin SDK"
+  ],
+  "rules": [
+    "Workspace suite package owns suite-level identity and cross-product relationships.",
+    "Each application owns its own product-specific Core package, product manifest, managers and capability evidence.",
+    "Do not duplicate Gmail, Drive, Docs or other component implementations inside Workspace.",
+    "Cross-layer references use stable product IDs and explicit API package identifiers."
+  ],
+  "verification": "Package paths are intended relationships; confirm each target package exists before marking the link implemented."
+}

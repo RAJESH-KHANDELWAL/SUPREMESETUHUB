@@ -1,0 +1,23 @@
+{
+  "provider_id": "hubspot",
+  "provider_name": "HubSpot",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "crm_marketing",
+  "application_examples": "CRM, marketing and service",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

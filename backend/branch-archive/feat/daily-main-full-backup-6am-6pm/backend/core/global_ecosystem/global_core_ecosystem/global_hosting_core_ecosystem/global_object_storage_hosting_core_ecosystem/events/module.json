@@ -1,0 +1,11 @@
+{
+  "module": "events",
+  "provider_id": "global_object_storage",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

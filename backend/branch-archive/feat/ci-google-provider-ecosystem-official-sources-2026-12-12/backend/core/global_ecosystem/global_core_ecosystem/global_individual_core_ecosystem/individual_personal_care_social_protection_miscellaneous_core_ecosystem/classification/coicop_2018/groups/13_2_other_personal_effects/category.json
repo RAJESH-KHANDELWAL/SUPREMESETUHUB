@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "13.2",
+  "title": "OTHER PERSONAL EFFECTS",
+  "level": "group",
+  "parent_code": "13",
+  "children": [
+    {
+      "code": "13.2.1",
+      "title": "Jewellery and watches (D)",
+      "level": "class"
+    },
+    {
+      "code": "13.2.2",
+      "title": "Devotional articles and articles for religious and ritual celebrations (SD)",
+      "level": "class"
+    },
+    {
+      "code": "13.2.9",
+      "title": "Other personal effects n.e.c. (SD)",
+      "level": "class"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "CORE",
+  "status": "taxonomy_scaffold_only",
+  "contract": "Canonical classification and provider-neutral domain metadata; no live execution is implied."
+}

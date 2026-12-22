@@ -1,0 +1,15 @@
+{
+  "module_id": "providers",
+  "domain_id": "DEVELOPER_AND_CODE_AI",
+  "domain_name": "Developer and Code AI",
+  "layer": "API",
+  "module_name": "Providers",
+  "purpose": "Provider identities and domain mappings backed by first-party API documentation.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "provider_records": [],
+  "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
+  "official_first_party_documentation_required": true
+}

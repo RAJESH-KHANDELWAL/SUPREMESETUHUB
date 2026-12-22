@@ -1,0 +1,10 @@
+{
+  "provider_id": "linkedin",
+  "provider_name": "LinkedIn",
+  "layer": "CORE",
+  "module_id": "docs",
+  "status": "CATALOG_DEFINED",
+  "responsibility": "Official documentation references and evidence provenance.",
+  "network_calls": false,
+  "credential_storage": false
+}

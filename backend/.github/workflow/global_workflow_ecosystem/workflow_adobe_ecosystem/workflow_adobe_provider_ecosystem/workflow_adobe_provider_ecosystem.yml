@@ -1,0 +1,89 @@
+name: ADOBE PROVIDER ECOSYSTEM TESTS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/adobe_provider_api_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_provider_api_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_provider_api_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/**"
+      - ".github/workflows/workflow_adobe_provider_ecosystem.yml"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem/adobe_provider_api_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_provider_api_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_provider_api_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/**"
+      - ".github/workflows/workflow_adobe_provider_ecosystem.yml"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  adobe-provider-tests:
+    name: Adobe Provider Python and PHP offline contract tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Run repository-root Python CI entry point
+        env:
+          PYTHON: python
+        run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/ci_adobe_provider_ecosystem.py
+      - name: Run backend Python CI entry point
+        env:
+          PYTHON: python
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/ci_adobe_provider_ecosystem.py
+      - name: Run repository-root PHP CI entry point
+        env:
+          PYTHON: python
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/ci_adobe_provider_ecosystem.php
+      - name: Run backend PHP CI entry point
+        env:
+          PYTHON: python
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/ci_adobe_provider_ecosystem.php
+      - name: Verify Adobe Python and PHP ecosystem suites
+        run: |
+          test -f backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/py_adobe_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_adobe_ecosystem/py_adobe_provider_ecosystem/test_adobe_provider_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/php_adobe_ecosystem.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_adobe_ecosystem/php_adobe_provider_ecosystem/test_adobe_provider_ecosystem.php
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_provider_ecosystem/test_adobe_provider_ecosystem.py
+          test -f backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/php/php_adobe_provider_ecosystem/test_adobe_provider_ecosystem.php
+      - name: Verify all workflow mirrors match the active workflow
+        run: |
+          cmp .github/workflows/workflow_adobe_provider_ecosystem.yml .github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/workflow_adobe_provider_ecosystem.yml
+          cmp .github/workflows/workflow_adobe_provider_ecosystem.yml backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/workflow_adobe_provider_ecosystem.yml
+          cmp .github/workflows/workflow_adobe_provider_ecosystem.yml backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/workflow_adobe_provider_ecosystem.yml
+          cmp .github/workflows/workflow_adobe_provider_ecosystem.yml workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/workflow_adobe_provider_ecosystem.yml
+          cmp .github/workflows/workflow_adobe_provider_ecosystem.yml backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem/workflow_adobe_provider_ecosystem/workflow_adobe_provider_ecosystem.yml

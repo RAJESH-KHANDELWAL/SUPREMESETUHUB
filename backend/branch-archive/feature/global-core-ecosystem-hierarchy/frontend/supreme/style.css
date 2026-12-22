@@ -1,0 +1,2672 @@
+.DR-RAJESH-KHANDELWAL-IBC,
+.DR-RAJESH-KHANDELWAL-IBC-OFFICIAL,
+.RAJESH-KHANDELWAL,
+.RAJESH-KHANDELWAL-OFFICIAL,
+.KHANDELWAL-GROUP-AND-COMPANY,
+.KHANDELWAL-GROUP-AND-COMPANIES,
+.DRRAJESHKHANDELWALIBC,
+.DRRAJESHKHANDELWALIBCOFFICIAL,
+.RAJESHKHANDELWAL,
+.RAJESHKHANDELWALOFFICIAL,
+.KHANDELWALGROUPANDCOMPANY,
+.KHANDELWALGROUPANDCOMPANIES,
+.HOME {
+
+
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    font-family: 'Century Schoolbook', 'Libre Baskerville', serif !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    border: 4px solid #D4AF37 !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+    scroll-behavior: smooth !important;
+    
+
+    max-width: 100% !important;
+
+
+    box-sizing: border-box !important;
+
+    position: relative !important;
+
+    transition:
+        background 0.45s ease,
+        box-shadow 0.45s ease !important;
+
+
+
+
+
+
+
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.95),
+        inset 0 0 45px rgba(212, 175, 55, 0.05),
+        0 12px 35px rgba(0, 0, 0, 0.10) !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+
+
+
+.MOST-WELCOME {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    background-color: none !important;
+    border: none !important;
+    color: #D4AF37 !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+}
+
+
+@media (min-width:1440px){
+
+.MOST-WELCOME {
+
+    font-size:48px !important;
+    line-height:1.8 !important;
+    letter-spacing:1.8px !important;
+    padding:8px !important;
+    width:100% !important;
+    margin-left:0px !important;
+    margin-right:0px !important;
+    margin-top:8px !important;
+    margin-bottom:8px !important;
+    border-radius:28px !important;
+
+}
+}
+
+
+@media (min-width:1200px) and (max-width:1439px){
+
+.MOST-WELCOME {
+
+    font-size:48px !important;
+    line-height:1.8 !important;
+    letter-spacing:1.8px !important;
+    padding:8px !important;
+    width:100% !important;
+    margin-left:0px !important;
+    margin-right:0px !important;
+    margin-top:8px !important;
+    margin-bottom:8px !important;
+    border-radius:28px !important;
+
+}
+}
+
+
+@media (min-width:1025px) and (max-width:1199px){
+
+.MOST-WELCOME {
+
+    font-size:48px !important;
+    line-height:1.8 !important;
+    letter-spacing:1.8px !important;
+    padding:8px !important;
+    width:100% !important;
+    margin-left:0px !important;
+    margin-right:0px !important;
+    margin-top:8px !important;
+    margin-bottom:8px !important;
+    border-radius:28px !important;
+
+}
+}
+
+
+@media (min-width:769px) and (max-width:1024px){
+
+.MOST-WELCOME {
+
+    font-size:28px !important;
+    font-weight:800 !important;
+    line-height:1.8 !important;
+    letter-spacing:1.8px !important;
+    text-align:center !important;
+    display:flex !important;
+    width:100% !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    padding:20px 20px !important;
+    box-sizing:border-box !important;
+    white-space:normal !important;
+    word-break:break-word !important;
+    justify-content:center !important;
+
+}
+}
+
+
+@media (min-width:481px) and (max-width:768px){
+
+.MOST-WELCOME {
+
+    font-size:24px !important;
+    font-weight:800 !important;
+    line-height:1.8 !important;
+    letter-spacing:1.8px !important;
+    text-align:center !important;
+    display:flex !important;
+    width:100% !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    padding:20px 20px !important;
+    box-sizing:border-box !important;
+    white-space:normal !important;
+    word-break:break-word !important;
+    justify-content:center !important;
+
+}
+}
+
+
+@media (max-width:480px){
+
+.MOST-WELCOME {
+
+    font-size:20px !important;
+    font-weight:800 !important;
+    line-height:1.8 !important;
+    letter-spacing:1.8px !important;
+    text-align:center !important;
+    display:flex !important;
+    width:100% !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    padding:20px 20px !important;
+    box-sizing:border-box !important;
+    white-space:normal !important;
+    word-break:break-word !important;
+    justify-content:center !important;
+
+}
+}
+
+
+.HOME-DR-RAJESH-KHANDELWAL-IBC {
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    text-rendering: optimizeLegibility !important;
+
+    background-color: transparent !important;
+    border: none !important;
+
+    color: #D4AF37 !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+
+}
+
+
+@media (min-width: 1440px) {
+
+    .HOME-DR-RAJESH-KHANDELWAL-IBC {
+
+        font-size: 68px !important;
+        line-height: 1.8 !important;
+        letter-spacing: 1.8px !important;
+
+        padding: 8px !important;
+
+        width: 100% !important;
+
+        margin-left: 0px !important;
+        margin-right: 0px !important;
+        margin-top: 8px !important;
+        margin-bottom: 8px !important;
+
+        border-radius: 28px !important;
+
+    }
+
+}
+
+
+@media (min-width: 1025px) and (max-width: 1439px) {
+
+    .HOME-DR-RAJESH-KHANDELWAL-IBC {
+
+        font-size: 68px !important;
+        line-height: 1.8 !important;
+        letter-spacing: 1.8px !important;
+
+        padding: 8px !important;
+
+        width: 100% !important;
+
+        margin-left: 0px !important;
+        margin-right: 0px !important;
+        margin-top: 8px !important;
+        margin-bottom: 8px !important;
+
+        border-radius: 28px !important;
+
+    }
+
+}
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .HOME-DR-RAJESH-KHANDELWAL-IBC {
+
+        font-size: 28px !important;
+        font-weight: 800 !important;
+
+        line-height: 1.8 !important;
+        letter-spacing: 1.8px !important;
+
+        text-align: center !important;
+
+        display: flex !important;
+        width: 100% !important;
+
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        padding: 20px 20px !important;
+
+        box-sizing: border-box !important;
+
+        white-space: normal !important;
+        word-break: break-word !important;
+
+        border-radius: 18px !important;
+
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .HOME-DR-RAJESH-KHANDELWAL-IBC {
+
+        font-size: 20px !important;
+        font-weight: 800 !important;
+
+        line-height: 1.8 !important;
+        letter-spacing: 1.8px !important;
+
+        text-align: center !important;
+
+        display: flex !important;
+        width: 100% !important;
+
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        padding: 20px 20px !important;
+
+        box-sizing: border-box !important;
+
+        white-space: normal !important;
+        word-break: break-word !important;
+
+        border-radius: 18px !important;
+
+    }
+
+}
+
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-TITLE {
+
+    display: flex !important;
+    flex-direction: row !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    text-align: center !important;
+
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    text-rendering: optimizeLegibility !important;
+
+    background-color: transparent !important;
+    border: none !important;
+
+    color: #D4AF37 !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+
+}
+
+
+@media (min-width: 1440px) {
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-TITLE {
+
+        font-size: 40px !important;
+        line-height: 1.8 !important;
+        letter-spacing: 1.8px !important;
+
+        padding: 8px !important;
+
+        width: 100% !important;
+
+        margin-left: 0px !important;
+        margin-right: 0px !important;
+        margin-top: 8px !important;
+        margin-bottom: 8px !important;
+
+        border-radius: 28px !important;
+
+    }
+
+}
+
+
+@media (min-width: 1025px) and (max-width: 1439px) {
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-TITLE {
+
+        font-size: 40px !important;
+        line-height: 1.8 !important;
+        letter-spacing: 1.8px !important;
+
+        padding: 8px !important;
+
+        width: 100% !important;
+
+        margin-left: 0px !important;
+        margin-right: 0px !important;
+        margin-top: 8px !important;
+        margin-bottom: 8px !important;
+
+        border-radius: 28px !important;
+
+    }
+
+}
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-TITLE {
+
+        font-size: 28px !important;
+        font-weight: 800 !important;
+
+        line-height: 1.8 !important;
+        letter-spacing: 1.8px !important;
+
+        text-align: center !important;
+
+        display: flex !important;
+        width: 100% !important;
+
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        padding: 20px 20px !important;
+
+        box-sizing: border-box !important;
+
+        white-space: normal !important;
+        word-break: break-word !important;
+
+        border-radius: 18px !important;
+
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-TITLE {
+
+        font-size: 20px !important;
+        font-weight: 800 !important;
+
+        line-height: 1.8 !important;
+        letter-spacing: 1.8px !important;
+
+        text-align: center !important;
+
+        display: flex !important;
+        width: 100% !important;
+
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        padding: 20px 20px !important;
+
+        box-sizing: border-box !important;
+
+        white-space: normal !important;
+        word-break: break-word !important;
+
+        border-radius: 18px !important;
+
+    }
+
+}
+
+
+
+
+/* =========================================================
+   HOME — GLOBAL BUSINESS COACH CONSULTANT ADVISOR
+   ========================================================= */
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-CARD {
+    width: 100% !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow: 0 18px 40px rgba(0,0,0,0.08) !important;
+
+    font-family:
+        "Century Schoolbook",
+        "Libre Baskerville",
+        serif !important;
+
+    text-align: center !important;
+}
+
+
+/* =========================================================
+   BRAND NAME
+   ========================================================= */
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-NAME {
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    color: #AA820A !important;
+
+    font-weight: 800 !important;
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    display: block !important;
+}
+
+
+/* =========================================================
+   GLOBAL BUSINESS COACH
+   ========================================================= */
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-GLOBAL-BUSINESS-COACH {
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    color: #111111 !important;
+
+    font-weight: 800 !important;
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+}
+
+
+/* =========================================================
+   INDEPENDENT BUSINESS CONSULTANT & BUSINESS ADVISOR
+   ========================================================= */
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-INDEPENDENT-BUSINESS-CONSULTANT-AND-BUSINESS-ADVISOR {
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    color: #111111 !important;
+
+    font-weight: 800 !important;
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+}
+
+
+/* =========================================================
+   FOUNDER & CEO
+   ========================================================= */
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-FOUNDER-AND-CEO {
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    color: #111111 !important;
+
+    font-weight: 800 !important;
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+}
+
+
+/* =========================================================
+   REAL ESTATE COACH
+   ========================================================= */
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-REAL-ESTATE-COACH {
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    color: #111111 !important;
+
+    font-weight: 800 !important;
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+}
+
+
+/* =========================================================
+   RELATIONSHIP & INTIMACY COACH
+   ========================================================= */
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-RELATIONSHIP-AND-INTIMACY-COACH {
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    color: #111111 !important;
+
+    font-weight: 800 !important;
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-DESCRIPTION {
+    width: 100% !important;
+    max-width: 1100px !important;
+
+    box-sizing: border-box !important;
+
+    color: #333333 !important;
+
+    font-weight: 800 !important;
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    border-top: 4px solid #D4AF37 !important;
+
+    border-radius: 18px !important;
+
+    background: #fffdf5 !important;
+
+    box-shadow: 0 8px 28px rgba(0,0,0,0.05) !important;
+}
+
+
+/* =========================================================
+   1440PX AND ABOVE
+   DESKTOP
+   ========================================================= */
+
+@media (min-width: 1440px) {
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-CARD {
+        width: 88% !important;
+        max-width: 1480px !important;
+
+        margin-left: auto !important;
+        margin-right: auto !important;
+
+        padding: 8px !important;
+
+        border-radius: 28px !important;
+        border: 4px solid rgba(0,0,0,.08) !important;
+
+        box-shadow:
+            0 48px 100px rgba(0,0,0,.10) !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-NAME {
+        font-size: 60px !important;
+        margin-bottom: 8px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-GLOBAL-BUSINESS-COACH {
+        font-size: 66px !important;
+        margin: 8px 0 !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-INDEPENDENT-BUSINESS-CONSULTANT-AND-BUSINESS-ADVISOR {
+        font-size: 48px !important;
+        margin: 8px 0 !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-FOUNDER-AND-CEO {
+        font-size: 66px !important;
+        margin: 8px 0 !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-REAL-ESTATE-COACH {
+        font-size: 66px !important;
+        margin: 8px 0 !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-RELATIONSHIP-AND-INTIMACY-COACH {
+        font-size: 50px !important;
+        margin: 8px 0 !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-DESCRIPTION {
+        max-width: 1240px !important;
+
+        margin: 8px auto 0 auto !important;
+
+        padding-top: 8px !important;
+
+        font-size: 28px !important;
+
+        border-top: 4px solid #D4AF37 !important;
+    }
+}
+
+
+/* =========================================================
+   1025PX — 1439PX
+   ========================================================= */
+
+@media (min-width: 1025px) and (max-width: 1439px) {
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-CARD {
+        width: 88% !important;
+        padding: 8px 8px !important;
+        border-radius: 28px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-NAME {
+        font-size: 60px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-GLOBAL-BUSINESS-COACH,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-FOUNDER-AND-CEO,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-REAL-ESTATE-COACH {
+        font-size: 66px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-INDEPENDENT-BUSINESS-CONSULTANT-AND-BUSINESS-ADVISOR,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-RELATIONSHIP-AND-INTIMACY-COACH {
+        font-size: 50px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-DESCRIPTION {
+        font-size: 28px !important;
+        padding: 8px 8px !important;
+    }
+}
+
+
+/* =========================================================
+   769PX — 1024PX
+   TABLET
+   ========================================================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-CARD {
+        width: 100% !important;
+        padding: 40px 25px !important;
+        border-radius: 28px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-NAME {
+        font-size: 38px !important;
+        white-space: normal !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-GLOBAL-BUSINESS-COACH,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-FOUNDER-AND-CEO,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-REAL-ESTATE-COACH {
+        font-size: 30px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-INDEPENDENT-BUSINESS-CONSULTANT-AND-BUSINESS-ADVISOR,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-RELATIONSHIP-AND-INTIMACY-COACH {
+        font-size: 27px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-DESCRIPTION {
+        font-size: 18px !important;
+        padding: 28px 20px !important;
+    }
+}
+
+
+/* =========================================================
+   768PX AND BELOW
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-CARD {
+        width: 100% !important;
+        padding: 28px 12px !important;
+
+        border-width: 4px !important;
+        border-radius: 22px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-NAME {
+        font-size: 22px !important;
+        white-space: normal !important;
+        margin-bottom: 20px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-GLOBAL-BUSINESS-COACH,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-FOUNDER-AND-CEO,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-REAL-ESTATE-COACH {
+        font-size: 20px !important;
+        margin: 8px 0 !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-INDEPENDENT-BUSINESS-CONSULTANT-AND-BUSINESS-ADVISOR,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-TAGLINE-RELATIONSHIP-AND-INTIMACY-COACH {
+        font-size: 18px !important;
+        margin: 8px 0 !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-BRAND-DESCRIPTION {
+        width: 100% !important;
+
+        margin-top: 28px !important;
+
+        padding: 22px 12px !important;
+
+        font-size: 15px !important;
+
+        border-top-width: 4px !important;
+    }
+}
+
+
+
+
+.GLOBAL-BUSINESS-ECOSYSTEM-LINK-BUTTON {
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+
+    width: auto !important;
+    box-sizing: border-box !important;
+
+    padding: 20px 40px !important;
+    margin: 20px auto !important;
+
+    background: #ffffff !important;
+    color: #D4AF37 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 18px !important;
+
+    font-family: 'Century Schoolbook', 'Libre Baskerville', serif !important;
+    font-size: 24px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.8px !important;
+    line-height: 1.4 !important;
+
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+
+    cursor: pointer !important;
+
+    transition:
+        all 0.25s ease !important;
+}
+
+
+.GLOBAL-BUSINESS-ECOSYSTEM-LINK-BUTTON:hover {
+
+    background: #D4AF37 !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px) !important;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.15) !important;
+}
+
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE {
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    display: block !important;
+
+    margin: 45px 0 !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+
+    position: relative !important;
+
+    float: none !important;
+    clear: both !important;
+
+    text-align: center !important;
+
+    overflow: hidden !important;
+
+    border-radius: 22px !important;
+
+    background: #ffffff !important;
+
+    border: 4px solid rgba(212, 175, 55, 0.30) !important;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.08),
+        0 0 0 1px rgba(212, 175, 55, 0.08) !important;
+
+    transition:
+        transform 0.45s ease,
+        box-shadow 0.45s ease,
+        border-color 0.45s ease !important;
+}
+
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE img {
+
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: auto !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    box-sizing: border-box !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    border: 0 !important;
+    border-radius: 18px !important;
+
+    transition:
+        transform 0.6s ease,
+        filter 0.6s ease !important;
+}
+
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE:hover {
+
+    transform: translateY(-5px) !important;
+
+    border-color: #D4AF37 !important;
+
+    box-shadow:
+        0 22px 50px rgba(212, 175, 55, 0.18),
+        0 0 0 2px rgba(212, 175, 55, 0.12) !important;
+}
+
+
+.HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE:hover img {
+
+    transform: scale(1.015) !important;
+}
+
+
+@media (min-width: 1440px) {
+
+    .GLOBAL-BUSINESS-ECOSYSTEM-LINK-BUTTON {
+
+        width: auto !important;
+
+        padding: 20px 40px !important;
+
+        font-size: 24px !important;
+
+        letter-spacing: 1.8px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE {
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 60px 0 !important;
+
+        border-radius: 28px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE img {
+
+        width: 100% !important;
+
+        border-radius: 24px !important;
+    }
+}
+
+
+@media (min-width: 1025px) and (max-width: 1439px) {
+
+    .GLOBAL-BUSINESS-ECOSYSTEM-LINK-BUTTON {
+
+        width: auto !important;
+
+        padding: 19px 36px !important;
+
+        font-size: 22px !important;
+
+        letter-spacing: 1.6px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE {
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 55px 0 !important;
+
+        border-radius: 26px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE img {
+
+        width: 100% !important;
+
+        border-radius: 22px !important;
+    }
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .GLOBAL-BUSINESS-ECOSYSTEM-LINK-BUTTON {
+
+        width: 90% !important;
+
+        max-width: 700px !important;
+
+        padding: 17px 24px !important;
+
+        font-size: 20px !important;
+
+        letter-spacing: 1.4px !important;
+
+        line-height: 1.5 !important;
+
+        white-space: normal !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE {
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 40px 0 !important;
+
+        border-radius: 20px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE img {
+
+        width: 100% !important;
+
+        border-radius: 17px !important;
+    }
+}
+
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .GLOBAL-BUSINESS-ECOSYSTEM-LINK-BUTTON {
+
+        width: 92% !important;
+
+        max-width: 600px !important;
+
+        padding: 16px 20px !important;
+
+        font-size: 18px !important;
+
+        letter-spacing: 1.2px !important;
+
+        line-height: 1.5 !important;
+
+        white-space: normal !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE {
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 30px 0 !important;
+
+        border-radius: 17px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE img {
+
+        width: 100% !important;
+
+        border-radius: 14px !important;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .GLOBAL-BUSINESS-ECOSYSTEM-LINK-BUTTON {
+
+        width: 94% !important;
+
+        max-width: 100% !important;
+
+        padding: 14px 16px !important;
+
+        font-size: 16px !important;
+
+        letter-spacing: 0.9px !important;
+
+        line-height: 1.5 !important;
+
+        white-space: normal !important;
+
+        border-width: 3px !important;
+
+        border-radius: 15px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE {
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 25px 0 !important;
+
+        border-radius: 15px !important;
+
+        border-width: 3px !important;
+    }
+
+
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE img {
+
+        width: 100% !important;
+
+        border-radius: 12px !important;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .GLOBAL-BUSINESS-ECOSYSTEM-LINK-BUTTON,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE,
+    .HOME-GLOBAL-BUSINESS-COACH-CONSULTANT-ADVISOR-DR-RAJESH-KHANDELWAL-IBC-IMAGE img {
+
+        transition: none !important;
+    }
+
+}
+
+
+
+
+/* =========================================================
+   HOME — LFP
+   ========================================================= */
+
+.HOME-LFP-INTRO {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.08) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+
+/* LFP LINK */
+
+.HOME-LFP-LINK {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+
+    margin: 8px auto  !important;
+    padding: 18px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #D4AF37 !important;
+    color: #000000 !important;
+
+    border: 4px solid #AA820A !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.12) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+.HOME-LFP-LINK:hover {
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18) !important;
+
+}
+
+
+/* =========================================================
+   HOME — SOLUTIONS CONSULTANT
+   ========================================================= */
+
+.HOME-SOLUTIONS-CONSULTANT-INTRO {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.08) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+
+/* SOLUTIONS CONSULTANT LINK */
+
+.HOME-SOLUTIONS-CONSULTANT-LINK {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+
+    margin: 8px auto  !important;
+    padding: 18px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #D4AF37 !important;
+    color: #000000 !important;
+
+    border: 4px solid #AA820A !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.12) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+.HOME-SOLUTIONS-CONSULTANT-LINK:hover {
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18) !important;
+
+}
+
+
+/* =========================================================
+   HOME — CASH GROWTH PROFIT
+   ========================================================= */
+
+.HOME-CASH-GROWTH-PROFIT-INTRO {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.08) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+
+.HOME-CASH-GROWTH-PROFIT-LINK {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+
+    margin: 8px auto  !important;
+    padding: 18px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #D4AF37 !important;
+    color: #000000 !important;
+
+    border: 4px solid #AA820A !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.12) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+.HOME-CASH-GROWTH-PROFIT-LINK:hover {
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18) !important;
+
+}
+
+
+/* =========================================================
+   HOME — IDEA TO IPO
+   ========================================================= */
+
+.HOME-IDEA-TO-IPO-INTRO {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.08) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+
+.HOME-IDEA-TO-IPO-LINK {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+
+    margin: 8px auto  !important;
+    padding: 18px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #D4AF37 !important;
+    color: #000000 !important;
+
+    border: 4px solid #AA820A !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.12) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+.HOME-IDEA-TO-IPO-LINK:hover {
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18) !important;
+
+}
+
+
+/* =========================================================
+   HOME — DIGITAL DUKAN
+   ========================================================= */
+
+.HOME-DIGITAL-DUKAN-INTRO {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.08) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+
+.HOME-DIGITAL-DUKAN-LINK {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+
+    margin: 8px auto  !important;
+    padding: 18px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #D4AF37 !important;
+    color: #000000 !important;
+
+    border: 4px solid #AA820A !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.12) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+.HOME-DIGITAL-DUKAN-LINK:hover {
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18) !important;
+
+}
+
+
+/* =========================================================
+   HOME — IDIGITALPRENEUR
+   ========================================================= */
+
+.HOME-IDIGITALPRENEUR-INTRO {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.08) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+
+.HOME-IDIGITALPRENEUR-LINK {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+
+    margin: 8px auto  !important;
+    padding: 18px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #D4AF37 !important;
+    color: #000000 !important;
+
+    border: 4px solid #AA820A !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.12) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+.HOME-IDIGITALPRENEUR-LINK:hover {
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18) !important;
+
+}
+
+
+/* =========================================================
+   HOME — FOUNDER & CEO
+   ========================================================= */
+
+.HOME-FOUNDER-CEO-INTRO {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.08) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+}
+
+
+.HOME-FOUNDER-CEO-LINK {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+
+    margin: 8px auto  !important;
+    padding: 18px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #D4AF37 !important;
+    color: #000000 !important;
+
+    border: 4px solid #AA820A !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.12) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+.HOME-FOUNDER-CEO-LINK:hover {
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18) !important;
+
+}
+
+
+/* =========================================================
+   HOME — RELATIONSHIP & INTIMACY COACH
+   ========================================================= */
+
+.HOME-RELATIONSHIP-INTIMACY-COACH-INTRO {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.08) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+}
+
+
+.HOME-RELATIONSHIP-INTIMACY-COACH-LINK {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+
+    margin: 8px auto  !important;
+    padding: 18px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #D4AF37 !important;
+    color: #000000 !important;
+
+    border: 4px solid #AA820A !important;
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 28px rgba(0, 0, 0, 0.12) !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    text-decoration: none !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease !important;
+}
+
+
+.HOME-RELATIONSHIP-INTIMACY-COACH-LINK:hover {
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.18) !important;
+
+}
+
+
+/* =========================================================
+   HOME — WHAT I DO
+   ========================================================= */
+
+.HOME-WHAT-I-DO-CARD {
+
+    width: 88% !important;
+    max-width: 1480px !important;
+
+    margin: 48px auto  !important;
+    padding: 48px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #ffffff !important;
+    color: #111111 !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    box-shadow:
+        0 18px 48px rgba(0, 0, 0, 0.10) !important;
+
+    text-align: center !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+}
+
+
+.HOME-WHAT-I-DO-TITLE {
+
+    margin:  28px  !important;
+
+    color: #111111 !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 88px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+}
+
+
+.HOME-WHAT-I-DO-INTRO {
+
+    margin:  28px auto !important;
+
+    max-width: 1200px !important;
+
+    color: #222222 !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+
+}
+
+
+.HOME-WHAT-I-DO-ITEM {
+
+    width: 100% !important;
+
+    margin: 28px auto !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #fafafa !important;
+
+    border: 4px solid #D4AF37 !important;
+    border-radius: 28px !important;
+
+    text-align: center !important;
+
+}
+
+
+.HOME-WHAT-I-DO-ITEM h3 {
+
+    margin:  18px  !important;
+
+    color: #111111 !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+}
+
+
+.HOME-WHAT-I-DO-ITEM p {
+
+    margin: 0 auto !important;
+
+    max-width: 1100px !important;
+
+    color: #333333 !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 18px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+
+}
+
+
+.HOME-WHAT-I-DO-CLOSING {
+
+    margin: 28px auto  !important;
+    padding: 28px  !important;
+
+    box-sizing: border-box !important;
+
+    background: #f5f5f5 !important;
+
+    border-top: 4px solid #D4AF37 !important;
+    border-bottom: 4px solid #D4AF37 !important;
+
+    color: #111111 !important;
+
+    font-family:
+        'Century Schoolbook',
+        'Libre Baskerville',
+        serif !important;
+
+    font-size: 28px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.8 !important;
+    letter-spacing: 1.8px !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+}
+
+
+/* =========================================================
+   1440PX+ — LARGE DESKTOP
+   ========================================================= */
+
+@media (min-width: 1440px) {
+
+    .HOME-LFP-INTRO,
+    .HOME-SOLUTIONS-CONSULTANT-INTRO,
+    .HOME-CASH-GROWTH-PROFIT-INTRO,
+    .HOME-IDEA-TO-IPO-INTRO,
+    .HOME-DIGITAL-DUKAN-INTRO,
+    .HOME-IDIGITALPRENEUR-INTRO,
+    .HOME-FOUNDER-CEO-INTRO,
+    .HOME-RELATIONSHIP-INTIMACY-COACH-INTRO {
+
+        width: 88% !important;
+        max-width: 1480px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-CARD {
+
+        width: 88% !important;
+        max-width: 1480px !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   1025PX–1439PX — DESKTOP / LAPTOP
+   ========================================================= */
+
+@media (min-width: 1025px) and (max-width: 1439px) {
+
+    .HOME-LFP-INTRO,
+    .HOME-SOLUTIONS-CONSULTANT-INTRO,
+    .HOME-CASH-GROWTH-PROFIT-INTRO,
+    .HOME-IDEA-TO-IPO-INTRO,
+    .HOME-DIGITAL-DUKAN-INTRO,
+    .HOME-IDIGITALPRENEUR-INTRO,
+    .HOME-FOUNDER-CEO-INTRO,
+    .HOME-RELATIONSHIP-INTIMACY-COACH-INTRO {
+
+        width: 88% !important;
+        max-width: 100% !important;
+
+    }
+
+    .HOME-WHAT-I-DO-CARD {
+
+        width: 88% !important;
+        max-width: 100% !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   769PX–1024PX — TABLET
+   ========================================================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .HOME-LFP-INTRO,
+    .HOME-SOLUTIONS-CONSULTANT-INTRO,
+    .HOME-CASH-GROWTH-PROFIT-INTRO,
+    .HOME-IDEA-TO-IPO-INTRO,
+    .HOME-DIGITAL-DUKAN-INTRO,
+    .HOME-IDIGITALPRENEUR-INTRO,
+    .HOME-FOUNDER-CEO-INTRO,
+    .HOME-RELATIONSHIP-INTIMACY-COACH-INTRO {
+
+        width: 88% !important;
+
+        padding: 28px !important;
+
+        font-size: 22px !important;
+
+        line-height: 1.8 !important;
+
+        letter-spacing: 1.8px !important;
+
+
+    }
+
+    .HOME-LFP-LINK,
+    .HOME-SOLUTIONS-CONSULTANT-LINK,
+    .HOME-CASH-GROWTH-PROFIT-LINK,
+    .HOME-IDEA-TO-IPO-LINK,
+    .HOME-DIGITAL-DUKAN-LINK,
+    .HOME-IDIGITALPRENEUR-LINK,
+    .HOME-FOUNDER-CEO-LINK,
+    .HOME-RELATIONSHIP-INTIMACY-COACH-LINK {
+
+        font-size: 21px !important;
+
+        padding: 18px  !important;
+
+    }
+
+    .HOME-WHAT-I-DO-CARD {
+
+        width: 88% !important;
+
+        padding:  28px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-TITLE {
+
+        font-size: 31px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-INTRO {
+
+        font-size: 20px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM {
+
+        padding: 22px 20px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM h3 {
+
+        font-size: 22px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM p {
+
+        font-size: 17px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-CLOSING {
+
+        font-size: 19px !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   481PX–768PX — MOBILE
+   ========================================================= */
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .HOME-LFP-INTRO,
+    .HOME-SOLUTIONS-CONSULTANT-INTRO,
+    .HOME-CASH-GROWTH-PROFIT-INTRO,
+    .HOME-IDEA-TO-IPO-INTRO,
+    .HOME-DIGITAL-DUKAN-INTRO,
+    .HOME-IDIGITALPRENEUR-INTRO,
+    .HOME-FOUNDER-CEO-INTRO,
+    .HOME-RELATIONSHIP-INTIMACY-COACH-INTRO {
+
+        width: 94% !important;
+
+        margin: 25px auto 18px auto !important;
+
+        padding: 22px 14px !important;
+
+        font-size: 18px !important;
+
+        line-height: 1.8 !important;
+
+        letter-spacing: 1px !important;
+
+        border-width: 3px !important;
+
+        border-radius: 20px !important;
+
+        overflow-wrap: break-word !important;
+
+        word-wrap: break-word !important;
+
+        white-space: normal !important;
+
+    }
+
+    .HOME-LFP-LINK,
+    .HOME-SOLUTIONS-CONSULTANT-LINK,
+    .HOME-CASH-GROWTH-PROFIT-LINK,
+    .HOME-IDEA-TO-IPO-LINK,
+    .HOME-DIGITAL-DUKAN-LINK,
+    .HOME-IDIGITALPRENEUR-LINK,
+    .HOME-FOUNDER-CEO-LINK,
+    .HOME-RELATIONSHIP-INTIMACY-COACH-LINK {
+
+        width: 90% !important;
+
+        margin: 8px auto 30px auto !important;
+
+        padding: 15px !important;
+
+        font-size: 17px !important;
+
+        line-height: 1.6 !important;
+
+        letter-spacing: 1px !important;
+
+        border-width: 3px !important;
+
+        border-radius: 16px !important;
+
+        overflow-wrap: break-word !important;
+
+        white-space: normal !important;
+
+    }
+
+    .HOME-WHAT-I-DO-CARD {
+
+        width: 94% !important;
+
+        margin: 30px auto 40px auto !important;
+
+        padding: 25px 15px !important;
+
+        border-width: 3px !important;
+
+        border-radius: 22px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-TITLE {
+
+        margin-bottom: 20px !important;
+
+        font-size: 25px !important;
+
+        line-height: 1.5 !important;
+
+        letter-spacing: 1px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-INTRO {
+
+        margin-bottom: 25px !important;
+
+        font-size: 17px !important;
+
+        line-height: 1.8 !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM {
+
+        margin: 16px auto !important;
+
+        padding: 20px 13px !important;
+
+        border-width: 2px !important;
+
+        border-radius: 17px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM h3 {
+
+        font-size: 18px !important;
+
+        line-height: 1.6 !important;
+
+        letter-spacing: 0.7px !important;
+
+        overflow-wrap: break-word !important;
+
+        white-space: normal !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM p {
+
+        font-size: 15px !important;
+
+        line-height: 1.8 !important;
+
+        overflow-wrap: break-word !important;
+
+        white-space: normal !important;
+
+    }
+
+    .HOME-WHAT-I-DO-CLOSING {
+
+        margin-top: 25px !important;
+
+        padding: 20px 12px !important;
+
+        font-size: 16px !important;
+
+        line-height: 1.8 !important;
+
+        overflow-wrap: break-word !important;
+
+        white-space: normal !important;
+
+    }
+
+}
+
+
+/* =========================================================
+   480PX AND BELOW — MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .HOME-LFP-INTRO,
+    .HOME-SOLUTIONS-CONSULTANT-INTRO,
+    .HOME-CASH-GROWTH-PROFIT-INTRO,
+    .HOME-IDEA-TO-IPO-INTRO,
+    .HOME-DIGITAL-DUKAN-INTRO,
+    .HOME-IDIGITALPRENEUR-INTRO,
+    .HOME-FOUNDER-CEO-INTRO,
+    .HOME-RELATIONSHIP-INTIMACY-COACH-INTRO {
+
+        width: 94% !important;
+
+        margin: 25px auto 18px auto !important;
+
+        padding: 22px 14px !important;
+
+        font-size: 18px !important;
+
+        line-height: 1.8 !important;
+
+        letter-spacing: 1px !important;
+
+        border-width: 3px !important;
+
+        border-radius: 20px !important;
+
+        overflow-wrap: break-word !important;
+
+        word-wrap: break-word !important;
+
+        white-space: normal !important;
+
+        box-sizing: border-box !important;
+
+    }
+
+    .HOME-LFP-LINK,
+    .HOME-SOLUTIONS-CONSULTANT-LINK,
+    .HOME-CASH-GROWTH-PROFIT-LINK,
+    .HOME-IDEA-TO-IPO-LINK,
+    .HOME-DIGITAL-DUKAN-LINK,
+    .HOME-IDIGITALPRENEUR-LINK,
+    .HOME-FOUNDER-CEO-LINK,
+    .HOME-RELATIONSHIP-INTIMACY-COACH-LINK {
+
+        width: 90% !important;
+
+        margin: 8px auto 30px auto !important;
+
+        padding: 15px !important;
+
+        font-size: 17px !important;
+
+        line-height: 1.6 !important;
+
+        letter-spacing: 1px !important;
+
+        border-width: 3px !important;
+
+        border-radius: 16px !important;
+
+        overflow-wrap: break-word !important;
+
+        white-space: normal !important;
+
+        box-sizing: border-box !important;
+
+    }
+
+    .HOME-WHAT-I-DO-CARD {
+
+        width: 94% !important;
+
+        margin: 30px auto 40px auto !important;
+
+        padding: 25px 15px !important;
+
+        border-width: 3px !important;
+
+        border-radius: 22px !important;
+
+        box-sizing: border-box !important;
+
+        overflow: hidden !important;
+
+    }
+
+    .HOME-WHAT-I-DO-TITLE {
+
+        margin-bottom: 20px !important;
+
+        font-size: 25px !important;
+
+        line-height: 1.5 !important;
+
+        letter-spacing: 1px !important;
+
+    }
+
+    .HOME-WHAT-I-DO-INTRO {
+
+        margin-bottom: 25px !important;
+
+        font-size: 17px !important;
+
+        line-height: 1.8 !important;
+
+        overflow-wrap: break-word !important;
+
+        white-space: normal !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM {
+
+        width: 100% !important;
+
+        margin: 16px auto !important;
+
+        padding: 20px 13px !important;
+
+        border-width: 2px !important;
+
+        border-radius: 17px !important;
+
+        box-sizing: border-box !important;
+
+        overflow: hidden !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM h3 {
+
+        width: 100% !important;
+
+        max-width: 100% !important;
+
+        font-size: 18px !important;
+
+        line-height: 1.6 !important;
+
+        letter-spacing: 0.7px !important;
+
+        overflow-wrap: break-word !important;
+
+        word-break: normal !important;
+
+        white-space: normal !important;
+
+        box-sizing: border-box !important;
+
+    }
+
+    .HOME-WHAT-I-DO-ITEM p {
+
+        width: 100% !important;
+
+        max-width: 100% !important;
+
+        font-size: 15px !important;
+
+        line-height: 1.8 !important;
+
+        overflow-wrap: break-word !important;
+
+        word-break: normal !important;
+
+        white-space: normal !important;
+
+        box-sizing: border-box !important;
+
+    }
+
+    .HOME-WHAT-I-DO-CLOSING {
+
+        margin-top: 25px !important;
+
+        padding: 20px 12px !important;
+
+        font-size: 16px !important;
+
+        line-height: 1.8 !important;
+
+        overflow-wrap: break-word !important;
+
+        word-break: normal !important;
+
+        white-space: normal !important;
+
+        box-sizing: border-box !important;
+
+    }
+
+}
+
+
+
+

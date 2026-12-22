@@ -1,0 +1,8 @@
+"""Category configuration for Adult Legal Compliance Regional Relationships."""
+CATEGORY_KEY = "adult_legal_compliance_regional_relationships"
+CATEGORY_NAME = "Adult Legal Compliance Regional Relationships"
+ECOSYSTEM_ID = "ADULT-LEGAL-COMPLIANCE-REGIONAL-RELATIONSHIPS-CORE-ECOSYSTEM"
+PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
+IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
+PERSISTENCE_ENABLED = False
+LIVE_INTEGRATION_VERIFIED = False

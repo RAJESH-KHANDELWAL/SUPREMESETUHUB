@@ -1,0 +1,117 @@
+name: BACKEND FOUNDATION ECOSYSTEM
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/foundation/**"
+      - "backend/test/test_backend_foundation.py"
+      - "backend/test/test_backend_foundation.php"
+      - "backend/test/test_backend_foundation_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/**"
+      - ".github/workflows/workflow_backend_foundation.yml"
+      - ".github/workflow/workflow_backend_foundation.yml"
+      - "workflow/workflow_backend_foundation.yml"
+      - "backend/.github/workflows/workflow_backend_foundation.yml"
+      - "backend/.github/workflow/workflow_backend_foundation.yml"
+      - "backend/workflow/workflow_backend_foundation.yml"
+      - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/foundation/**"
+      - "backend/test/test_backend_foundation.py"
+      - "backend/test/test_backend_foundation.php"
+      - "backend/test/test_backend_foundation_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/**"
+      - ".github/workflows/workflow_backend_foundation.yml"
+      - ".github/workflow/workflow_backend_foundation.yml"
+      - "workflow/workflow_backend_foundation.yml"
+      - "backend/.github/workflows/workflow_backend_foundation.yml"
+      - "backend/.github/workflow/workflow_backend_foundation.yml"
+      - "backend/workflow/workflow_backend_foundation.yml"
+      - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: backend-foundation-ecosystem-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  python:
+    name: Backend Foundation Ecosystem Python tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - name: Run canonical Python CI entry point
+        run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.py
+      - name: Verify Python CI mirrors
+        run: |
+          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.py
+          test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.py
+  php:
+    name: Backend Foundation Ecosystem PHP tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Run canonical PHP CI entry point
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php
+      - name: Verify PHP CI mirrors
+        run: |
+          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php
+          test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php
+  workflow-mirrors:
+    name: Verify six workflow locations
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify package and root workflow mirrors
+        shell: bash
+        run: |
+          set -euo pipefail
+          locations=(
+            ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation"
+            ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation"
+            "workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation"
+            "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation"
+            "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation"
+            "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation"
+          )
+          canonical="${locations[0]}"
+          for location in "${locations[@]}"; do
+            cmp "${canonical}/workflow_backend_foundation.yml" "${location}/workflow_backend_foundation.yml"
+            cmp "${canonical}/backend-foundation-master.yml" "${location}/backend-foundation-master.yml"
+          done
+          for file in .github/workflows/workflow_backend_foundation.yml .github/workflow/workflow_backend_foundation.yml workflow/workflow_backend_foundation.yml backend/.github/workflows/workflow_backend_foundation.yml backend/.github/workflow/workflow_backend_foundation.yml backend/workflow/workflow_backend_foundation.yml; do
+            ruby -e 'require "yaml"; YAML.parse_file(ARGV.fetch(0))' "$file"
+          done
+          for legacy in \
+            continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation \
+            backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation \
+            continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_foundation_ecosystem \
+            backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_foundation_ecosystem; do
+            test ! -e "$legacy"
+          done
+          test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.py
+          test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php
+          test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.py
+          test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem/ci_backend_foundation_ecosystem.php

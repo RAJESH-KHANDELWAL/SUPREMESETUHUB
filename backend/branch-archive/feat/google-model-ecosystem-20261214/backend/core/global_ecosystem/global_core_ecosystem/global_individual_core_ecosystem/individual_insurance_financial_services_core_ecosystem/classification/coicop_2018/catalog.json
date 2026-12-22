@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "scope": "Household individual-consumption divisions 01–13",
+  "division": {
+    "code": "12",
+    "title": "INSURANCE AND FINANCIAL SERVICES"
+  },
+  "counts": {
+    "groups": 2,
+    "classes": 8,
+    "subclasses": 10
+  },
+  "levels": [
+    "division",
+    "group",
+    "class",
+    "subclass"
+  ],
+  "categories": [
+    {
+      "code": "12.1",
+      "title": "INSURANCE",
+      "level": "group",
+      "parent_code": "12",
+      "relative_path": "groups/12_1_insurance"
+    },
+    {
+      "code": "12.1.1",
+      "title": "Life and accident insurance (S)",
+      "level": "class",
+      "parent_code": "12.1",
+      "relative_path": "groups/12_1_insurance/classes/12_1_1_life_and_accident_insurance_s"
+    },
+    {
+      "code": "12.1.1.0",
+      "title": "Life and accident insurance (S)",
+      "level": "subclass",
+      "parent_code": "12.1.1",
+      "relative_path": "groups/12_1_insurance/classes/12_1_1_life_and_accident_insurance_s/subclasses/12_1_1_0_life_and_accident_insurance_s"
+    },
+    {
+      "code": "12.1.2",
+      "title": "Insurance connected with health (S)",
+      "level": "class",
+      "parent_code": "12.1",
+      "relative_path": "groups/12_1_insurance/classes/12_1_2_insurance_connected_with_health_s"
+    },
+    {
+      "code": "12.1.2.0",
+      "title": "Insurance connected with health (S)",
+      "level": "subclass",
+      "parent_code": "12.1.2",
+      "relative_path": "groups/12_1_insurance/classes/12_1_2_insurance_connected_with_health_s/subclasses/12_1_2_0_insurance_connected_with_health_s"
+    },
+    {
+      "code": "12.1.3",
+      "title": "Insurance connected with the dwelling (S)",
+      "level": "class",
+      "parent_code": "12.1",
+      "relative_path": "groups/12_1_insurance/classes/12_1_3_insurance_connected_with_the_dwelling_s"
+    },
+    {
+      "code": "12.1.3.0",
+      "title": "Insurance connected with the dwelling (S)",
+      "level": "subclass",
+      "parent_code": "12.1.3",
+      "relative_path": "groups/12_1_insurance/classes/12_1_3_insurance_connected_with_the_dwelling_s/subclasses/12_1_3_0_insurance_connected_with_the_dwelling_s"
+    },
+    {
+      "code": "12.1.4",
+      "title": "Insurance connected with transport (S)",
+      "level": "class",
+      "parent_code": "12.1",
+      "relative_path": "groups/12_1_insurance/classes/12_1_4_insurance_connected_with_transport_s"
+    },
+    {
+      "code": "12.1.4.1",
+      "title": "Personal transport insurance (S)",
+      "level": "subclass",
+      "parent_code": "12.1.4",
+      "relative_path": "groups/12_1_insurance/classes/12_1_4_insurance_connected_with_transport_s/subclasses/12_1_4_1_personal_transport_insurance_s"
+    },
+    {
+      "code": "12.1.4.2",
+      "title": "Travel insurance (S)",
+      "level": "subclass",
+      "parent_code": "12.1.4",
+      "relative_path": "groups/12_1_insurance/classes/12_1_4_insurance_connected_with_transport_s/subclasses/12_1_4_2_travel_insurance_s"
+    },
+    {
+      "code": "12.1.9",
+      "title": "Other insurance (S)",
+      "level": "class",
+      "parent_code": "12.1",
+      "relative_path": "groups/12_1_insurance/classes/12_1_9_other_insurance_s"
+    },
+    {
+      "code": "12.1.9.0",
+      "title": "Other insurance (S)",
+      "level": "subclass",
+      "parent_code": "12.1.9",
+      "relative_path": "groups/12_1_insurance/classes/12_1_9_other_insurance_s/subclasses/12_1_9_0_other_insurance_s"
+    },
+    {
+      "code": "12.2",
+      "title": "FINANCIAL SERVICES",
+      "level": "group",
+      "parent_code": "12",
+      "relative_path": "groups/12_2_financial_services"
+    },
+    {
+      "code": "12.2.1",
+      "title": "Financial intermediation services indirectly measured (S)",
+      "level": "class",
+      "parent_code": "12.2",
+      "relative_path": "groups/12_2_financial_services/classes/12_2_1_financial_intermediation_services_indirectly_measured_s"
+    },
+    {
+      "code": "12.2.1.0",
+      "title": "Financial intermediation services indirectly measured (S)",
+      "level": "subclass",
+      "parent_code": "12.2.1",
+      "relative_path": "groups/12_2_financial_services/classes/12_2_1_financial_intermediation_services_indirectly_measured_s/subclasses/12_2_1_0_financial_intermediation_services_indirectly_measured_s"
+    },
+    {
+      "code": "12.2.2",
+      "title": "Explicit charges by deposit-taking corporations (S)",
+      "level": "class",
+      "parent_code": "12.2",
+      "relative_path": "groups/12_2_financial_services/classes/12_2_2_explicit_charges_by_deposit_taking_corporations_s"
+    },
+    {
+      "code": "12.2.2.0",
+      "title": "Explicit charges by deposit-taking corporations (S)",
+      "level": "subclass",
+      "parent_code": "12.2.2",
+      "relative_path": "groups/12_2_financial_services/classes/12_2_2_explicit_charges_by_deposit_taking_corporations_s/subclasses/12_2_2_0_explicit_charges_by_deposit_taking_corporations_s"
+    },
+    {
+      "code": "12.2.9",
+      "title": "Other financial services (S)",
+      "level": "class",
+      "parent_code": "12.2",
+      "relative_path": "groups/12_2_financial_services/classes/12_2_9_other_financial_services_s"
+    },
+    {
+      "code": "12.2.9.1",
+      "title": "Remittances fees (S)",
+      "level": "subclass",
+      "parent_code": "12.2.9",
+      "relative_path": "groups/12_2_financial_services/classes/12_2_9_other_financial_services_s/subclasses/12_2_9_1_remittances_fees_s"
+    },
+    {
+      "code": "12.2.9.9",
+      "title": "Other financial services n.e.c. (S)",
+      "level": "subclass",
+      "parent_code": "12.2.9",
+      "relative_path": "groups/12_2_financial_services/classes/12_2_9_other_financial_services_s/subclasses/12_2_9_9_other_financial_services_n_e_c_s"
+    }
+  ],
+  "source": {
+    "publisher": "United Nations Statistics Division",
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+    "manual": "https://digitallibrary.un.org/record/4005292/files/COICOP_2018.pdf"
+  },
+  "status": "taxonomy_scaffold_only",
+  "layer": "CORE"
+}

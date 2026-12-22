@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "repository_layer": "ENGINE",
+  "taxonomy_owner": "SUPREMESETUHUB",
+  "official_google_layer_taxonomy": false,
+  "capability_groups": [
+    {
+      "id": "catalog_intake",
+      "description": "Source-attributed intake from CORE/API",
+      "capabilities": [
+        "product_identity_resolution",
+        "api_id_version_resolution",
+        "source_provenance",
+        "catalog_snapshot_validation"
+      ]
+    },
+    {
+      "id": "normalization_validation",
+      "description": "Deterministic metadata validation",
+      "capabilities": [
+        "schema_validation",
+        "stable_key_normalization",
+        "version_validation",
+        "url_host_validation",
+        "relationship_validation"
+      ]
+    },
+    {
+      "id": "planning_dispatch",
+      "description": "Local operation planning and adapter dispatch contracts",
+      "capabilities": [
+        "operation_descriptor",
+        "adapter_registry",
+        "capability_matching",
+        "preflight_validation"
+      ]
+    },
+    {
+      "id": "runtime_lifecycle",
+      "description": "Repository-defined lifecycle contracts, not claims about Google internals",
+      "capabilities": [
+        "job_state_model",
+        "task_state_model",
+        "dependency_graph",
+        "retry_policy_metadata",
+        "cancellation_contract"
+      ]
+    },
+    {
+      "id": "orchestration",
+      "description": "Local orchestration abstractions",
+      "capabilities": [
+        "workflow_definition",
+        "step_dependency",
+        "event_contract",
+        "idempotency_metadata"
+      ]
+    },
+    {
+      "id": "observability",
+      "description": "Local diagnostics and auditability",
+      "capabilities": [
+        "structured_status",
+        "error_taxonomy",
+        "audit_log_contract",
+        "metrics_metadata"
+      ]
+    },
+    {
+      "id": "security_policy",
+      "description": "Security and access policy metadata",
+      "capabilities": [
+        "credential_reference_only",
+        "oauth_scope_metadata",
+        "least_privilege_metadata",
+        "quota_policy_metadata",
+        "data_boundary_metadata"
+      ]
+    },
+    {
+      "id": "quality_assurance",
+      "description": "Offline and contract validation",
+      "capabilities": [
+        "unit_tests",
+        "contract_tests",
+        "structure_audit",
+        "fixture_validation"
+      ]
+    }
+  ],
+  "implementation_boundary": {
+    "metadata_only_by_default": true,
+    "live_google_connectivity_verified": false,
+    "remote_workloads_executed": 0,
+    "credentials_stored": false,
+    "note": "Capability names define SUPREMESETUHUB contracts. Map them to a Google product only when official product-specific technical documentation supports the relationship."
+  }
+}

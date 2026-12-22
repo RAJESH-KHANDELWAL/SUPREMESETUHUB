@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Google",
+  "audit_date": "2026-12-04",
+  "canonical_provider_path": "backend/global_ecosystem/google_ecosystem/",
+  "technical_layers": [
+    {
+      "name": "API",
+      "path": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/",
+      "direct_child_directories": 158,
+      "direct_files": 14
+    },
+    {
+      "name": "CORE",
+      "path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/",
+      "direct_child_directories": 191,
+      "direct_files": 26
+    },
+    {
+      "name": "DATABASE",
+      "path": "backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem/",
+      "direct_child_directories": 65,
+      "direct_files": 3
+    },
+    {
+      "name": "STORAGE",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem/",
+      "direct_child_directories": 214,
+      "direct_files": 16
+    },
+    {
+      "name": "ENGINE",
+      "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/",
+      "direct_child_directories": 81,
+      "direct_files": 24
+    },
+    {
+      "name": "SERVER",
+      "path": "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem/",
+      "direct_child_directories": 85,
+      "direct_files": 18
+    },
+    {
+      "name": "CLOUD",
+      "path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem/",
+      "direct_child_directories": 22,
+      "direct_files": 21
+    }
+  ],
+  "cross_cutting_locations": [
+    "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/",
+    "backend/connection/global_ecosystem/global_connection_ecosystem/",
+    "backend/foundation/global_ecosystem/global_foundation_ecosystem/",
+    "backend/ai/global_ecosystem/global_ai_ecosystem/",
+    "frontend/foundation/global_ecosystem/global_foundation_ecosystem/",
+    "frontend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/",
+    "backend/providers/",
+    "backend/integration/provider/",
+    "backend/integration/connector/",
+    "backend/global_hub/",
+    "backend/global_setu/",
+    "foundation/registry/",
+    "workflow/",
+    "schemas/"
+  ],
+  "counts_are_repository_directory_counts_not_official_google_product_counts": true,
+  "seven_layer_taxonomy_is_repository_defined": true,
+  "product_by_product_audit_status": "PENDING",
+  "tests_execution_status": "NOT_RUN_IN_THIS_AUDIT",
+  "main_branch_updated": false
+}

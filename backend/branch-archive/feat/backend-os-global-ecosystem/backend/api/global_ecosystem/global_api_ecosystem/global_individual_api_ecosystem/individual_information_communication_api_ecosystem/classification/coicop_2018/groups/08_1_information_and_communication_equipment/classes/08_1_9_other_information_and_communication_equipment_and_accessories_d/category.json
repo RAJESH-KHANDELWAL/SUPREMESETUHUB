@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "08.1.9",
+  "title": "Other information and communication equipment and accessories (D)",
+  "level": "class",
+  "parent_code": "08.1",
+  "children": [
+    {
+      "code": "08.1.9.1",
+      "title": "Other information and communication equipment (D)",
+      "level": "subclass"
+    },
+    {
+      "code": "08.1.9.2",
+      "title": "Other information and communication accessories (SD)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}
