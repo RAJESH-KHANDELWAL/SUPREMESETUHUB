@@ -16,8 +16,8 @@ on:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/domain_name_system/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_domain_name_system_ecosystem/**"
-      - "backend/test/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_domain_name_system_ecosystem/test_backend_global_domain_name_system_ecosystem.py"
-      - "backend/test/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_domain_name_system_ecosystem/test_backend_global_domain_name_system_ecosystem.php"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_domain_name_system_ecosystem/test_backend_global_domain_name_system_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_domain_name_system_ecosystem/test_backend_global_domain_name_system_ecosystem.php"
 permissions:
   contents: read
 concurrency:
