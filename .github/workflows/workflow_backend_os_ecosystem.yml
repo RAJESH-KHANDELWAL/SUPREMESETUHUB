@@ -8,6 +8,7 @@ on:
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_os_ecosystem/**"
       - "test/global_ecosystem/global_test_ecosystem/test_backend_os_ecosystem/**"
       - ".github/workflow/workflow_backend_os_ecosystem.yml"
+      - ".github/workflows/workflow_backend_os_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
