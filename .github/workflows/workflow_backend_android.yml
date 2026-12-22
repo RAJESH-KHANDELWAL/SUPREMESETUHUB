@@ -12,6 +12,7 @@ on:
       - "test/**/test_backend_android/**"
       - "backend/test/**/test_backend_android/**"
       - ".github/workflow/workflow_backend_android.yml"
+      - ".github/workflows/workflow_backend_android.yml"
       - "backend/.github/workflow/workflow_backend_android.yml"
   pull_request:
     branches: [main]
