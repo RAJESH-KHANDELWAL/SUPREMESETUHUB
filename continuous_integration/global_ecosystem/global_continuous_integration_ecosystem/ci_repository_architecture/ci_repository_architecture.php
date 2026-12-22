@@ -1,27 +1,34 @@
 <?php
-/** Three-layer PHP structural CI entry point. */
+/** Canonical three-layer PHP CI entry point for the repository. */
 $root = dirname(__DIR__, 4);
 require_once $root.'/foundation/manager.php';
 require_once $root.'/infrastructure/manager.php';
-require_once $root.'/backend/foundation/manager.php';
-require_once $root.'/backend/infrastructure/manager.php';
-require_once $root.'/frontend/foundation/manager.php';
-require_once $root.'/frontend/infrastructure/manager.php';
-require_once $root.'/backend/infrastructure/backend_infrastructure_frontend_infrastructure_connect.php';
-require_once $root.'/frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.php';
-$reports = [
-    (new RepositoryFoundationManager())->health(),
-    (new RepositoryInfrastructureManager())->health(),
-    (new BackendFoundationManager())->health(),
-    (new BackendInfrastructureManager())->health(),
-    (new FrontendFoundationManager())->health(),
-    (new FrontendInfrastructureManager())->health(),
-    (new BackendInfrastructureFrontendInfrastructureConnector())->connect(),
-    (new FrontendInfrastructureBackendInfrastructureConnector())->connect()
-];
-$healthy = true;
-foreach ($reports as $report) {
-    $healthy = $healthy && (bool)($report['healthy'] ?? $report['connected'] ?? false);
+require_once $root.'/backend/continuous_integration/ci_layer_connections.php';
+require_once $root.'/frontend/continuous_integration/ci_layer_connections.php';
+
+function run_repository_architecture_ci(): array {
+    $reports = [
+        'repository_foundation' => (new RepositoryFoundationManager())->health(),
+        'repository_infrastructure' => (new RepositoryInfrastructureManager())->health(),
+        'backend_ci' => run_backend_layer_ci(),
+        'frontend_ci' => run_frontend_layer_ci(),
+    ];
+    $checks = [];
+    foreach ($reports as $name => $report) {
+        $checks[$name] = (bool)($report['healthy'] ?? false);
+    }
+    $healthy = !in_array(false, $checks, true);
+    return [
+        'name' => 'THREE-LAYER REPOSITORY ARCHITECTURE PHP CI',
+        'scope' => ['repository', 'backend', 'frontend'],
+        'status' => $healthy ? 'PASS' : 'FAIL',
+        'checks' => $checks, 'reports' => $reports,
+        'healthy' => $healthy, 'provider_operations_enabled' => false,
+    ];
 }
-echo json_encode(['name'=>'THREE-LAYER PHP ARCHITECTURE CI','status'=>$healthy?'PASS':'FAIL','reports'=>$reports,'healthy'=>$healthy], JSON_PRETTY_PRINT).PHP_EOL;
-exit($healthy ? 0 : 1);
+
+if (basename(__FILE__) === basename($_SERVER['SCRIPT_FILENAME'] ?? '')) {
+    $report = run_repository_architecture_ci();
+    echo json_encode($report, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES).PHP_EOL;
+    exit($report['healthy'] ? 0 : 1);
+}

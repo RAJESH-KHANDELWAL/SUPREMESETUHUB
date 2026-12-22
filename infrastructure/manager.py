@@ -2,11 +2,12 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+REPOSITORY_CI = ROOT / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_repository_architecture"
 
 
 class RepositoryInfrastructureManager:
     NAME = "REPOSITORY INFRASTRUCTURE"
-    VERSION = "1.0.1"
+    VERSION = "1.0.2"
 
     def health(self):
         checks = {
@@ -21,13 +22,18 @@ class RepositoryInfrastructureManager:
             "backend_to_frontend_connector_php": (ROOT / "backend/infrastructure/backend_infrastructure_frontend_infrastructure_connect.php").is_file(),
             "frontend_to_backend_connector_py": (ROOT / "frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.py").is_file(),
             "frontend_to_backend_connector_php": (ROOT / "frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.php").is_file(),
-            "repository_ci_python": (ROOT / "continuous_integration/ci_repository_layers.py").is_file(),
-            "repository_ci_php": (ROOT / "continuous_integration/ci_repository_layers.php").is_file(),
-            "backend_ci": (ROOT / "backend/continuous_integration/ci_layer_connections.py").is_file(),
-            "frontend_ci": (ROOT / "frontend/continuous_integration/ci_layer_connections.py").is_file(),
-            "repository_workflow": (ROOT / ".github/workflows/repository-layer-architecture.yml").is_file(),
+            "repository_ci_python": (REPOSITORY_CI / "ci_repository_architecture.py").is_file(),
+            "repository_ci_php": (REPOSITORY_CI / "ci_repository_architecture.php").is_file(),
+            "backend_ci_python": (ROOT / "backend/continuous_integration/ci_layer_connections.py").is_file(),
+            "backend_ci_php": (ROOT / "backend/continuous_integration/ci_layer_connections.php").is_file(),
+            "frontend_ci_python": (ROOT / "frontend/continuous_integration/ci_layer_connections.py").is_file(),
+            "frontend_ci_php": (ROOT / "frontend/continuous_integration/ci_layer_connections.php").is_file(),
+            "repository_workflow": (ROOT / ".github/workflows/repository-architecture.yml").is_file(),
+            "repository_workflow_source": (ROOT / "workflow/repository-architecture.yml").is_file(),
             "backend_workflow": (ROOT / "backend/.github/workflows/backend-layer-connections.yml").is_file(),
+            "backend_workflow_source": (ROOT / "backend/workflow/backend-layer-connections.yml").is_file(),
             "frontend_workflow": (ROOT / "frontend/.github/workflows/frontend-layer-connections.yml").is_file(),
+            "frontend_workflow_source": (ROOT / "frontend/workflow/frontend-layer-connections.yml").is_file(),
             "repository_tests": (ROOT / "test/test_repository_architecture.py").is_file(),
         }
         healthy = all(checks.values())

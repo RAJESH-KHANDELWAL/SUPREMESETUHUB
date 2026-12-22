@@ -3,7 +3,9 @@ import unittest
 
 from foundation.manager import get_manager as foundation_manager
 from infrastructure.manager import get_manager as infrastructure_manager
-from continuous_integration.ci_repository_layers import run as repository_layer_ci
+from continuous_integration.global_ecosystem.global_continuous_integration_ecosystem.ci_repository_architecture.ci_repository_architecture import (
+    run as repository_layer_ci,
+)
 
 
 class RepositoryArchitectureTests(unittest.TestCase):
