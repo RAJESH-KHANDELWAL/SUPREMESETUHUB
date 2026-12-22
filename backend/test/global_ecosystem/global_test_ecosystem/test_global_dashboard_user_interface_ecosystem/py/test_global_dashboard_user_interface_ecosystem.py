@@ -22,12 +22,12 @@ def test_invalid_theme_rejected():
 
 def test_frontend_and_api_routes():
     root=Path(__file__).resolve().parents[6]
-    assert (root/"frontend/global-dashboard/index.html").is_file()
+    assert (root/"frontend/dashboard/index.html").is_file()
     assert (root/"frontend/global-dashboard/app.js").is_file()
     html=(root/"frontend/global-dashboard/index.html").read_text(encoding="utf-8")
     js=(root/"frontend/global-dashboard/app.js").read_text(encoding="utf-8")
     assert 'aria-live="polite"' in html and 'class="skip"' in html
     assert "/dashboard/summary" in js and "supreme_token" in js
     paths={r.path for r in app.routes}
-    assert {"/api/v1/frontend/global-dashboard","/api/v1/frontend/global-dashboard/app.js","/dashboard/summary","/dashboard/health"} <= paths
+    assert {"/api/v1/frontend/dashboard","/api/v1/frontend/dashboard/app.js","/dashboard/summary","/dashboard/health"} <= paths
     assert {"/dashboard/","/dashboard/summary","/dashboard/statistics","/dashboard/health","/dashboard/version"} <= {r.path for r in dashboard_router.routes}
