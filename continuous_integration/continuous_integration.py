@@ -9,12 +9,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CONNECTORS = (
-    ("root_to_backend", "root_continuous_integration_backend_continuous_integration_connect.py", "connect"),
-    ("backend_to_root", "backend_continuous_integration_root_continuous_integration_connect.py", "connect"),
-    ("root_to_frontend", "root_continuous_integration_frontend_continuous_integration_connect.py", "connect"),
-    ("frontend_to_root", "frontend_continuous_integration_root_continuous_integration_connect.py", "connect"),
-    ("backend_to_frontend", "backend_continuous_integration_frontend_continuous_integration_connect.py", "connect"),
-    ("frontend_to_backend", "frontend_continuous_integration_backend_continuous_integration_connect.py", "connect"),
+    ("root_to_backend", "root_continuous_integration_to_backend_continuous_integration_connected.py", "connect"),
+    ("backend_to_root", "backend_continuous_integration_to_root_continuous_integration_connected.py", "connect"),
+    ("root_to_frontend", "root_continuous_integration_to_frontend_continuous_integration_connected.py", "connect"),
+    ("frontend_to_root", "frontend_continuous_integration_to_root_continuous_integration_connected.py", "connect"),
+    ("backend_to_frontend", "backend_continuous_integration_to_frontend_continuous_integration_connected.py", "connect"),
+    ("frontend_to_backend", "frontend_continuous_integration_to_backend_continuous_integration_connected.py", "connect"),
 )
 
 

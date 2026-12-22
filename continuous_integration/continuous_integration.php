@@ -4,12 +4,12 @@
  * Root-to-layer links execute target layer CI. Reverse and peer links use
  * non-recursive structural handshakes, preventing cyclic CI invocation.
  */
-require_once __DIR__.'/root_continuous_integration_backend_continuous_integration_connect.php';
-require_once __DIR__.'/backend_continuous_integration_root_continuous_integration_connect.php';
-require_once __DIR__.'/root_continuous_integration_frontend_continuous_integration_connect.php';
-require_once __DIR__.'/frontend_continuous_integration_root_continuous_integration_connect.php';
-require_once __DIR__.'/backend_continuous_integration_frontend_continuous_integration_connect.php';
-require_once __DIR__.'/frontend_continuous_integration_backend_continuous_integration_connect.php';
+require_once __DIR__.'/root_continuous_integration_to_backend_continuous_integration_connected.php';
+require_once __DIR__.'/backend_continuous_integration_to_root_continuous_integration_connected.php';
+require_once __DIR__.'/root_continuous_integration_to_frontend_continuous_integration_connected.php';
+require_once __DIR__.'/frontend_continuous_integration_to_root_continuous_integration_connected.php';
+require_once __DIR__.'/backend_continuous_integration_to_frontend_continuous_integration_connected.php';
+require_once __DIR__.'/frontend_continuous_integration_to_backend_continuous_integration_connected.php';
 
 function run_repository_ci_connections(): array {
     $reports = [
