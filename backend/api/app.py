@@ -7,7 +7,7 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 
-from backend.auth.service import AuthenticationService
+from backend.authentication.auth_service import AuthenticationService
 from backend.supreme.config import USERNAME as SUPREME_OWNER_USERNAME
 
 from backend.api.auth import router as auth_router
