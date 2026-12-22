@@ -6,18 +6,16 @@ on:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ios/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_ios_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_ios_ecosystem/test_backend_global_ios_ecosystem.py"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_ios_ecosystem/test_backend_global_ios_ecosystem.php"
-      - "backend/.github/workflows/workflow_backend_global_ios_ecosystem.yml"
-      - "backend/.github/workflow/workflow_backend_global_ios_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_ios_ecosystem.yml"
+      - "backend/test/test_backend_global_ios_ecosystem.py"
+      - "backend/test/global_test_ecosystem/global_php_ecosystem/ios_manager_test.php"
+      - ".github/workflows/workflow_backend_global_ios_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ios/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_ios_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_ios_ecosystem/test_backend_global_ios_ecosystem.py"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_ios_ecosystem/test_backend_global_ios_ecosystem.php"
+      - "backend/test/test_backend_global_ios_ecosystem.py"
+      - "backend/test/global_test_ecosystem/global_php_ecosystem/ios_manager_test.php"
 permissions:
   contents: read
 concurrency:
