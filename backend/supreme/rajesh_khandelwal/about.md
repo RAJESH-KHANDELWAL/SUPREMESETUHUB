@@ -1,11 +1,15 @@
 # ABOUT — RAJESH KHANDELWAL
 
-Rajesh Khandelwal is developing a people-centred global coaching, consulting and advisory identity under the working brand **GLOBAL HUMANITY**.
+**GLOBAL HUMANITY** is the broad people-centred brand domain for Rajesh Khandelwal.
 
-The intended focus is to understand people's personal, family, social, educational and professional needs; help them clarify challenges; explore practical options; and connect them with appropriate information, services, teams or qualified specialists.
+Its core promise is **EMPOWERING PEOPLE, FAMILIES & BUSINESSES** through coaching, consulting, advisory support, education, coordination and responsible referrals.
 
-The approach is intended to be respectful, practical and long-term where the person wants continued coaching or support. It recognises that different people need different levels of engagement: focused advice, structured consulting or ongoing coaching.
+The work is organised around distinct areas: people, personal growth, professional growth, life, career, education, health awareness, wealth literacy, wellness, family, relationships and intimacy, business, real estate, leadership and entrepreneurship, and community.
 
-**Geographic outlook:** Bharat + Global World.
+The role of a **Coach** is to support ongoing development, accountability and progress. A **Consultant** analyses needs and problems and develops practical plans. An **Advisor** provides focused information, recommendations and decision support.
 
-This profile is a broad coordination and guidance identity, not a claim to hold every specialist qualification or licence.
+**Geographic reach:** Bharat • Worldwide.
+
+This profile is a broad coordination and guidance identity, not a claim to hold every specialist qualification or licence. Regulated or clinical services must be delivered by appropriately qualified and authorised professionals.
+
+The profile name is established; the final public tagline remains pending approval.
