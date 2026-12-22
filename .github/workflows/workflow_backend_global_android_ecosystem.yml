@@ -12,6 +12,7 @@ on:
       - "test/**/test_backend_global_android_ecosystem/**"
       - "backend/test/**/test_backend_global_android_ecosystem/**"
       - ".github/workflow/workflow_backend_global_android_ecosystem.yml"
+      - ".github/workflows/workflow_backend_global_android_ecosystem.yml"
       - "backend/.github/workflow/workflow_backend_global_android_ecosystem.yml"
   pull_request:
     branches: [main]
