@@ -2,7 +2,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
 SOURCE = REPO_ROOT / "backend/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem"
-TARGET = REPO_ROOT / "test/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem"
+TARGET = REPO_ROOT / "test/global_ecosystem/global_test_ecosystem/global_py_ecosystem"
 
 
 def test_backend_global_py_ecosystem_to_root_global_py_ecosystem_connected():

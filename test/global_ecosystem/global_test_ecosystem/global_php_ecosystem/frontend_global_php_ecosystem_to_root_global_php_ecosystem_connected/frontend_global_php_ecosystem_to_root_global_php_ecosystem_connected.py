@@ -2,7 +2,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
 SOURCE = REPO_ROOT / "frontend/test/global_ecosystem/global_test_ecosystem/global_php_ecosystem"
-TARGET = REPO_ROOT / "test/test/global_ecosystem/global_test_ecosystem/global_php_ecosystem"
+TARGET = REPO_ROOT / "test/global_ecosystem/global_test_ecosystem/global_php_ecosystem"
 
 
 def test_frontend_global_php_ecosystem_to_root_global_php_ecosystem_connected():

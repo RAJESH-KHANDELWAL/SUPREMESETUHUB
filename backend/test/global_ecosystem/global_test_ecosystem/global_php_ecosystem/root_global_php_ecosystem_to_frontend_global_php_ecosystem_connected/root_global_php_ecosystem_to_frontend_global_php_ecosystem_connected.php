@@ -1,7 +1,7 @@
 <?php
 
 $repoRoot = dirname(__DIR__, 6);
-$source = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "test/test/global_ecosystem/global_test_ecosystem/global_php_ecosystem");
+$source = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "test/global_ecosystem/global_test_ecosystem/global_php_ecosystem");
 $target = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/test/global_ecosystem/global_test_ecosystem/global_php_ecosystem");
 
 foreach ([$source, $target] as $directory) {

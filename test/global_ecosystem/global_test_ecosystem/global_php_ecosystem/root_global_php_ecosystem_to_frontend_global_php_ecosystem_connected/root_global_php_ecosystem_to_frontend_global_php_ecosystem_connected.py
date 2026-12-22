@@ -1,7 +1,7 @@
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[5]
-SOURCE = REPO_ROOT / "test/test/global_ecosystem/global_test_ecosystem/global_php_ecosystem"
+SOURCE = REPO_ROOT / "test/global_ecosystem/global_test_ecosystem/global_php_ecosystem"
 TARGET = REPO_ROOT / "frontend/test/global_ecosystem/global_test_ecosystem/global_php_ecosystem"
 
 

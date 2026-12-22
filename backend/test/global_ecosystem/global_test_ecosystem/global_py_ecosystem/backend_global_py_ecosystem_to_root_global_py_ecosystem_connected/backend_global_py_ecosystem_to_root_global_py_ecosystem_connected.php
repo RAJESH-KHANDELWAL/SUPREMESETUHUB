@@ -2,7 +2,7 @@
 
 $repoRoot = dirname(__DIR__, 6);
 $source = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem");
-$target = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "test/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem");
+$target = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "test/global_ecosystem/global_test_ecosystem/global_py_ecosystem");
 
 foreach ([$source, $target] as $directory) {
     if (!is_dir($directory)) {
