@@ -3,24 +3,28 @@ on:
   push:
     branches: [main]
     paths:
-      - 'frontend/foundation/**'
-      - 'frontend/infrastructure/**'
-      - 'frontend/continuous_integration/**'
-      - 'frontend/test/**'
-      - 'backend/foundation/**'
-      - 'backend/infrastructure/**'
-      - 'frontend/.github/workflows/frontend-layer-connections.yml'
+      - "frontend/foundation/**"
+      - "frontend/infrastructure/**"
+      - "frontend/continuous_integration/**"
+      - "frontend/test/test_frontend_layer_connections.*"
+      - "backend/foundation/**"
+      - "backend/infrastructure/**"
+      - "frontend/.github/workflows/frontend-layer-connections.yml"
   pull_request:
+    branches: [main]
     paths:
-      - 'frontend/foundation/**'
-      - 'frontend/infrastructure/**'
-      - 'frontend/continuous_integration/**'
-      - 'frontend/test/**'
-      - 'backend/foundation/**'
-      - 'backend/infrastructure/**'
+      - "frontend/foundation/**"
+      - "frontend/infrastructure/**"
+      - "frontend/continuous_integration/**"
+      - "frontend/test/test_frontend_layer_connections.*"
+      - "backend/foundation/**"
+      - "backend/infrastructure/**"
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: frontend-layer-connections-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   frontend-contracts:
     runs-on: ubuntu-latest
@@ -28,17 +32,23 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.3'
+          php-version: "8.3"
+          coverage: none
+      - name: Install backend runtime dependencies
+        run: python -m pip install -r backend/requirements.txt
       - name: Run frontend connection tests
-        run: python -m unittest frontend.test.test_frontend_layer_connections
-      - name: Run frontend connection CI
+        run: python -m unittest frontend.test.test_frontend_layer_connections -v
+      - name: Run frontend Python CI
         run: python frontend/continuous_integration/ci_layer_connections.py
-      - name: Run frontend PHP checks
+      - name: Run frontend PHP CI
+        run: php frontend/continuous_integration/ci_layer_connections.php
+      - name: Run frontend PHP test
         run: php frontend/test/test_frontend_layer_connections.php
-      - name: Check PHP syntax
+      - name: Check frontend PHP syntax
         run: |
           php -l frontend/foundation/manager.php
           php -l frontend/infrastructure/manager.php
+          php -l frontend/continuous_integration/ci_layer_connections.php

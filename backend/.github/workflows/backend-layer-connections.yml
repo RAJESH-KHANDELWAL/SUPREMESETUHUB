@@ -3,24 +3,28 @@ on:
   push:
     branches: [main]
     paths:
-      - 'backend/foundation/**'
-      - 'backend/infrastructure/**'
-      - 'backend/continuous_integration/**'
-      - 'backend/test/**'
-      - 'frontend/foundation/**'
-      - 'frontend/infrastructure/**'
-      - 'backend/.github/workflows/backend-layer-connections.yml'
+      - "backend/foundation/**"
+      - "backend/infrastructure/**"
+      - "backend/continuous_integration/**"
+      - "backend/test/test_backend_layer_connections.*"
+      - "frontend/foundation/**"
+      - "frontend/infrastructure/**"
+      - "backend/.github/workflows/backend-layer-connections.yml"
   pull_request:
+    branches: [main]
     paths:
-      - 'backend/foundation/**'
-      - 'backend/infrastructure/**'
-      - 'backend/continuous_integration/**'
-      - 'backend/test/**'
-      - 'frontend/foundation/**'
-      - 'frontend/infrastructure/**'
+      - "backend/foundation/**"
+      - "backend/infrastructure/**"
+      - "backend/continuous_integration/**"
+      - "backend/test/test_backend_layer_connections.*"
+      - "frontend/foundation/**"
+      - "frontend/infrastructure/**"
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: backend-layer-connections-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   backend-contracts:
     runs-on: ubuntu-latest
@@ -28,17 +32,23 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.3'
+          php-version: "8.3"
+          coverage: none
+      - name: Install backend runtime dependencies
+        run: python -m pip install -r backend/requirements.txt
       - name: Run backend connection tests
-        run: python -m unittest backend.test.test_backend_layer_connections
-      - name: Run backend connection CI
+        run: python -m unittest backend.test.test_backend_layer_connections -v
+      - name: Run backend Python CI
         run: python backend/continuous_integration/ci_layer_connections.py
-      - name: Run backend PHP checks
+      - name: Run backend PHP CI
+        run: php backend/continuous_integration/ci_layer_connections.php
+      - name: Run backend PHP test
         run: php backend/test/test_backend_layer_connections.php
-      - name: Check PHP syntax
+      - name: Check backend PHP syntax
         run: |
           php -l backend/foundation/manager.php
           php -l backend/infrastructure/manager.php
+          php -l backend/continuous_integration/ci_layer_connections.php

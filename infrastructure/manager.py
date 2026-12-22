@@ -1,11 +1,12 @@
-"""Repository-wide Infrastructure manager; validates layer boundaries."""
+"""Repository-wide Infrastructure manager; validates all layer adapters."""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+
 class RepositoryInfrastructureManager:
     NAME = "REPOSITORY INFRASTRUCTURE"
-    VERSION = "1.0.0"
+    VERSION = "1.0.1"
 
     def health(self):
         checks = {
@@ -17,14 +18,26 @@ class RepositoryInfrastructureManager:
             "frontend_infrastructure_python": (ROOT / "frontend/infrastructure/manager.py").is_file(),
             "frontend_infrastructure_php": (ROOT / "frontend/infrastructure/manager.php").is_file(),
             "backend_to_frontend_connector_py": (ROOT / "backend/infrastructure/backend_infrastructure_frontend_infrastructure_connect.py").is_file(),
+            "backend_to_frontend_connector_php": (ROOT / "backend/infrastructure/backend_infrastructure_frontend_infrastructure_connect.php").is_file(),
             "frontend_to_backend_connector_py": (ROOT / "frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.py").is_file(),
-            "repository_ci": (ROOT / "continuous_integration").is_dir(),
-            "repository_tests": (ROOT / "test").is_dir(),
+            "frontend_to_backend_connector_php": (ROOT / "frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.php").is_file(),
+            "repository_ci_python": (ROOT / "continuous_integration/ci_repository_layers.py").is_file(),
+            "repository_ci_php": (ROOT / "continuous_integration/ci_repository_layers.php").is_file(),
+            "backend_ci": (ROOT / "backend/continuous_integration/ci_layer_connections.py").is_file(),
+            "frontend_ci": (ROOT / "frontend/continuous_integration/ci_layer_connections.py").is_file(),
+            "repository_workflow": (ROOT / ".github/workflows/repository-layer-architecture.yml").is_file(),
+            "backend_workflow": (ROOT / "backend/.github/workflows/backend-layer-connections.yml").is_file(),
+            "frontend_workflow": (ROOT / "frontend/.github/workflows/frontend-layer-connections.yml").is_file(),
+            "repository_tests": (ROOT / "test/test_repository_architecture.py").is_file(),
         }
-        return {"name": self.NAME, "version": self.VERSION,
-                "status": "READY" if all(checks.values()) else "INCOMPLETE",
-                "checks": checks, "healthy": all(checks.values()),
-                "provider_operations_enabled": False}
+        healthy = all(checks.values())
+        return {
+            "name": self.NAME, "version": self.VERSION,
+            "status": "READY" if healthy else "INCOMPLETE",
+            "checks": checks, "healthy": healthy,
+            "provider_operations_enabled": False,
+        }
+
 
 def get_manager():
     return RepositoryInfrastructureManager()

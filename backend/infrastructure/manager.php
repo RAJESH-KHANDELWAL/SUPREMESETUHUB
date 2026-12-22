@@ -2,8 +2,8 @@
 /** Backend Infrastructure structural health manager. */
 final class BackendInfrastructureManager {
     public const NAME = 'BACKEND INFRASTRUCTURE';
-    public const VERSION = '1.3.0';
-    private const DOMAINS = ['backup','billing','containers','content_delivery_network','database','domain_name_system','domains','email','file_transfer_protocol','firewall','hosting','ip_address_management','load_balancer','model','monitoring','network','object_storage','security','server','transport_layer_security','storage'];
+    public const VERSION = '1.2.1';
+    private const DOMAINS = ['backup','billing','content_delivery_network','containers','database','domain_name_system','domains','email','file_transfer_protocol','firewall','hosting','ip_address_management','load_balancer','model','monitoring','network','object_storage','security','server','transport_layer_security','storage'];
     public function health(): array {
         $root = __DIR__;
         $ecosystem = $root . '/global_ecosystem/global_infrastructure_ecosystem';
@@ -23,8 +23,8 @@ final class BackendInfrastructureManager {
             $domainRoot = $ecosystem . '/' . $domain;
             $domainChecks[$domain] = is_dir($domainRoot) && is_file($domainRoot . '/__init__.py')
                 && is_file($domainRoot . '/global_ecosystem/__init__.py');
-            $package = $domainRoot . '/global_ecosystem/global_' . $domain . '_ecosystem';
             $checks['domain_' . $domain] = $domainChecks[$domain];
+            $package = $domainRoot . '/global_ecosystem/global_' . $domain . '_ecosystem';
             $checks['domain_package_' . $domain] = is_dir($package) && is_file($package . '/__init__.py');
         }
         $healthy = !in_array(false, $checks, true);

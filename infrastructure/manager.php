@@ -2,7 +2,7 @@
 /** Repository-wide Infrastructure structural manager. */
 final class RepositoryInfrastructureManager {
     public const NAME = 'REPOSITORY INFRASTRUCTURE';
-    public const VERSION = '1.0.0';
+    public const VERSION = '1.0.1';
     public function health(): array {
         $root = dirname(__DIR__);
         $checks = [
@@ -14,12 +14,21 @@ final class RepositoryInfrastructureManager {
             'frontend_infrastructure_python' => is_file($root.'/frontend/infrastructure/manager.py'),
             'frontend_infrastructure_php' => is_file($root.'/frontend/infrastructure/manager.php'),
             'backend_to_frontend_connector_py' => is_file($root.'/backend/infrastructure/backend_infrastructure_frontend_infrastructure_connect.py'),
+            'backend_to_frontend_connector_php' => is_file($root.'/backend/infrastructure/backend_infrastructure_frontend_infrastructure_connect.php'),
             'frontend_to_backend_connector_py' => is_file($root.'/frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.py'),
-            'repository_ci' => is_dir($root.'/continuous_integration'),
-            'repository_tests' => is_dir($root.'/test'),
+            'frontend_to_backend_connector_php' => is_file($root.'/frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.php'),
+            'repository_ci_python' => is_file($root.'/continuous_integration/ci_repository_layers.py'),
+            'repository_ci_php' => is_file($root.'/continuous_integration/ci_repository_layers.php'),
+            'backend_ci' => is_file($root.'/backend/continuous_integration/ci_layer_connections.py'),
+            'frontend_ci' => is_file($root.'/frontend/continuous_integration/ci_layer_connections.py'),
+            'repository_workflow' => is_file($root.'/.github/workflows/repository-layer-architecture.yml'),
+            'backend_workflow' => is_file($root.'/backend/.github/workflows/backend-layer-connections.yml'),
+            'frontend_workflow' => is_file($root.'/frontend/.github/workflows/frontend-layer-connections.yml'),
+            'repository_tests' => is_file($root.'/test/test_repository_architecture.py'),
         ];
         $healthy = !in_array(false, $checks, true);
-        return ['name'=>self::NAME, 'version'=>self::VERSION, 'status'=>$healthy?'READY':'INCOMPLETE',
-            'checks'=>$checks, 'healthy'=>$healthy, 'provider_operations_enabled'=>false];
+        return ['name'=>self::NAME, 'version'=>self::VERSION,
+            'status'=>$healthy?'READY':'INCOMPLETE', 'checks'=>$checks,
+            'healthy'=>$healthy, 'provider_operations_enabled'=>false];
     }
 }
