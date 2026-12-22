@@ -1,23 +1,36 @@
-"""Repository-level CI for all three architecture layers."""
+"""Canonical Repository CI orchestrating bidirectional Root/Backend/Frontend CI links."""
 from pathlib import Path
 import sys
+import importlib.util
+
 ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT))
-from foundation.manager import get_manager as get_foundation_manager
-from infrastructure.manager import get_manager as get_infrastructure_manager
-from backend.continuous_integration.ci_layer_connections import run as run_backend_ci
-from frontend.continuous_integration.ci_layer_connections import run as run_frontend_ci
+
+
+def _load(path, name):
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
 
 def run():
-    reports = [
-        get_foundation_manager().health(),
-        get_infrastructure_manager().health(),
-        run_backend_ci(),
-        run_frontend_ci(),
-    ]
-    healthy = all(report.get("healthy") for report in reports)
-    return {"name": "THREE-LAYER REPOSITORY ARCHITECTURE CI",
-            "status": "PASS" if healthy else "FAIL", "reports": reports, "healthy": healthy}
+    from foundation.manager import get_manager as get_foundation_manager
+    from infrastructure.manager import get_manager as get_infrastructure_manager
+
+    root_to_backend = _load(ROOT / "continuous_integration/root_continuous_integration_backend_continuous_integration_connect.py", "root_to_backend_ci").connect()
+    root_to_frontend = _load(ROOT / "continuous_integration/root_continuous_integration_frontend_continuous_integration_connect.py", "root_to_frontend_ci").connect()
+    reports = {
+        "repository_foundation": get_foundation_manager().health(),
+        "repository_infrastructure": get_infrastructure_manager().health(),
+        "root_to_backend_ci": root_to_backend,
+        "root_to_frontend_ci": root_to_frontend,
+    }
+    checks = {name: bool(report.get("healthy", report.get("connected", False))) for name, report in reports.items()}
+    healthy = all(checks.values())
+    return {"name":"THREE-LAYER REPOSITORY ARCHITECTURE CI","status":"PASS" if healthy else "FAIL",
+            "checks":checks,"reports":reports,"healthy":healthy}
+
 
 if __name__ == "__main__":
     import json
