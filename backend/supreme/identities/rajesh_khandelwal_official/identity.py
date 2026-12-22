@@ -5,7 +5,7 @@ IDENTITY = {
     "username": "RAJESHKHANDELWALOFFICIAL",
     "scope": "SUPREME",
     "status": "REGISTERED_METADATA",
-    "tagline": "REAL ESTATE COACH | RELATIONSHIP & INTIMACY COACH",
+    "tagline": "GLOBAL REAL ESTATE COACH | RELATIONSHIP & INTIMACY COACH",
 }
 
 def get_identity() -> dict:
