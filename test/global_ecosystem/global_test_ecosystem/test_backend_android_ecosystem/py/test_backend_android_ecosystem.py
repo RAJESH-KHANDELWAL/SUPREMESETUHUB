@@ -1,7 +1,14 @@
-"""Structural smoke test for ANDROID ALIAS ecosystem."""
+"""Functional checks for Backend Android ecosystem."""
 from pathlib import Path
+from backend.android import BackendAndroidEcosystemManager, get_manager
 
-def test_ci_python_and_php_entrypoints_exist():
-    root = Path.cwd()
-    assert (root / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/ci_backend_android_ecosystem.py").is_file()
-    assert (root / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/ci_backend_android_ecosystem.php").is_file()
+def test_backend_android_manager_contract():
+    manager=BackendAndroidEcosystemManager()
+    assert manager.status()["platform"]=="android"
+    assert manager.validate({"resource_id":"device-01","platform":"android"})["valid"] is True
+    assert get_manager().status()["status"]=="STRUCTURE_READY"
+
+def test_android_ci_entrypoints_exist():
+    root=Path.cwd(); base=root/"continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android/ci_backend_android"
+    assert (base/"ci_backend_android.py").is_file()
+    assert (base/"ci_backend_android.php").is_file()
