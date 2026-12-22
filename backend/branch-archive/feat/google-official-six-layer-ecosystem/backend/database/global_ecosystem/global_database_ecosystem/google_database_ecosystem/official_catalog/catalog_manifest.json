@@ -1,0 +1,14 @@
+{
+  "provider": "GOOGLE",
+  "layer": "DATABASE",
+  "package": "official_catalog",
+  "purpose": "Relational catalogue schemas, identifiers, repositories, migrations, indexes, transactions and adapter contracts.",
+  "official_sources": [
+    "https://cloud.google.com/products/databases",
+    "https://docs.cloud.google.com/products/databases"
+  ],
+  "source_snapshot_only": true,
+  "live_fetch_performed": false,
+  "live_connection_verified": false,
+  "credential_storage": false
+}

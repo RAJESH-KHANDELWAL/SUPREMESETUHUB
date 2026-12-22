@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Recommendations AI",
+    "slug": "google_recommendations_ai",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "AI Commerce Search / Retail API REST reference",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Recommendations AI migrated to the Retail API, now presented as AI Commerce Search (Retail Search, Browse and Recommendations). The legacy recommendationengine.googleapis.com API is no longer updated; use retail.googleapis.com."
+    },
+    {
+      "name": "AI Commerce Search servingConfigs REST resource",
+      "url": "https://docs.cloud.google.com/retail/docs/reference/rest/v2/projects.locations.catalogs.servingConfigs",
+      "source_owner": "Google",
+      "evidence": "Documents serving configurations, search and recommendation prediction methods, model selection and personalization settings."
+    },
+    {
+      "name": "AI Commerce Search userEvents REST resource",
+      "url": "https://docs.cloud.google.com/retail/docs/reference/rest/v2/projects.locations.catalogs.userEvents",
+      "source_owner": "Google",
+      "evidence": "Documents user-event collection, import, purge, rejoin and write methods used by retail search and recommendation systems."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official documentation is mapped only. Legacy/deprecated API versions must not be used for new work; product permissions, billing, OAuth and supported-version requirements remain external prerequisites."
+  }
+}

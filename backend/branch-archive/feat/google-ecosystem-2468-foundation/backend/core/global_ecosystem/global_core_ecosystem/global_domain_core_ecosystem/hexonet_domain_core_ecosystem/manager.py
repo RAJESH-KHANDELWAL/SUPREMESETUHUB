@@ -1,0 +1,6 @@
+"""Offline CORE facade: HEXONET."""
+PROVIDER_ID="hexonet"
+PROVIDER_NAME="HEXONET"
+CATEGORY="registrar_reseller"
+NETWORK_CALLS_ENABLED=False
+CREDENTIALS_CONFIGURED=False

@@ -1,0 +1,105 @@
+name: CI Backend Supreme Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/role/**"
+      - "backend/permission/**"
+      - "backend/organization/**"
+      - "backend/team/**"
+      - "backend/membership/**"
+      - "backend/department/**"
+      - "backend/business/**"
+      - "backend/project/**"
+      - "backend/access/**"
+      - "backend/test/test_singular_domain_services.py"
+      - "backend/continuous_integration/**/ci_backend_supreme*/**"
+      - "backend/continuous_integration/**/ci_rajeshkhandelwalofficial/**"
+      - "backend/continuous_integration/**/ci_rajeshkhandelwal/**"
+      - "backend/continuous_integration/**/ci_drrajeshkhandelwalibcofficial/**"
+      - "backend/continuous_integration/**/ci_drrajeshkhandelwalibc/**"
+      - "backend/py/global_ecosystem/ci_backend_supreme_ecosystem.py"
+      - "backend/php/global_ecosystem/ci_backend_supreme_ecosystem.php"
+      - "backend/test/global_test_ecosystem/test_backend_supreme_ci_ecosystem.py"
+      - "backend/test/global_test_ecosystem/test_role_access_ecosystem.py"
+      - ".github/workflows/ci-backend-supreme-ecosystem.yml"
+  pull_request:
+    paths:
+      - "backend/role/**"
+      - "backend/permission/**"
+      - "backend/organization/**"
+      - "backend/team/**"
+      - "backend/membership/**"
+      - "backend/department/**"
+      - "backend/business/**"
+      - "backend/project/**"
+      - "backend/access/**"
+      - "backend/test/test_singular_domain_services.py"
+      - "backend/continuous_integration/**/ci_backend_supreme*/**"
+      - "backend/py/global_ecosystem/ci_backend_supreme_ecosystem.py"
+      - "backend/php/global_ecosystem/ci_backend_supreme_ecosystem.php"
+      - "backend/test/global_test_ecosystem/test_backend_supreme_ci_ecosystem.py"
+      - "backend/test/global_test_ecosystem/test_role_access_ecosystem.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-backend-supreme-ecosystem-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  profile-contract:
+    name: Validate four Supreme Owner Admin profiles
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pytest
+      - name: Run role and access contract tests
+        run: python -m pytest -q backend/test/global_test_ecosystem/test_backend_supreme_ci_ecosystem.py backend/test/global_test_ecosystem/test_role_access_ecosystem.py
+      - name: Run singular domain service regression tests
+        env:
+          PYTHONPATH: .
+        run: python -m pytest -q backend/test/test_singular_domain_services.py
+      - name: Compile singular domain modules
+        run: python -m compileall -q backend/role backend/permission backend/organization backend/team backend/membership backend/department backend/business backend/project
+      - name: Compile Python CI modules
+        run: python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme/ci_backend_supreme.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme_ecosystem/ci_backend_supreme_ecosystem.py backend/py/global_ecosystem/ci_backend_supreme_ecosystem.py
+      - name: Run four individual profile contract tests
+        run: |
+          python -m pytest -q backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwalofficial/test/test_ci_rajeshkhandelwalofficial.py
+          python -m pytest -q backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwal/test/test_ci_rajeshkhandelwal.py
+          python -m pytest -q backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibcofficial/test/test_ci_drrajeshkhandelwalibcofficial.py
+          python -m pytest -q backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibc/test/test_ci_drrajeshkhandelwalibc.py
+      - name: Compile four individual profile Python modules
+        run: |
+          python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwalofficial/ci_rajeshkhandelwalofficial.py
+          python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwal/ci_rajeshkhandelwal.py
+          python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibcofficial/ci_drrajeshkhandelwalibcofficial.py
+          python -m py_compile backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibc/ci_drrajeshkhandelwalibc.py
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Run individual PHP profile contract tests
+        run: |
+          php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwalofficial/test/test_ci_rajeshkhandelwalofficial.php
+          php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwal/test/test_ci_rajeshkhandelwal.php
+          php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibcofficial/test/test_ci_drrajeshkhandelwalibcofficial.php
+          php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibc/test/test_ci_drrajeshkhandelwalibc.php
+      - name: Lint PHP CI modules
+        run: |
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme/ci_backend_supreme.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_supreme_ecosystem/ci_backend_supreme_ecosystem.php
+          php -l backend/php/global_ecosystem/ci_backend_supreme_ecosystem.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwalofficial/ci_rajeshkhandelwalofficial.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwal/ci_rajeshkhandelwal.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibcofficial/ci_drrajeshkhandelwalibcofficial.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibc/ci_drrajeshkhandelwalibc.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_rajeshkhandelwal/test/test_ci_rajeshkhandelwal.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibcofficial/test/test_ci_drrajeshkhandelwalibcofficial.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_drrajeshkhandelwalibc/test/test_ci_drrajeshkhandelwalibc.php

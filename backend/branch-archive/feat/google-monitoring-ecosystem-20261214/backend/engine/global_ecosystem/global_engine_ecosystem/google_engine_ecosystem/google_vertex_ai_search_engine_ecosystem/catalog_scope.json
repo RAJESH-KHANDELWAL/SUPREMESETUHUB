@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Vertex AI Search / Discovery Engine API",
+    "slug": "google_vertex_ai_search",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Mapping is limited to documented Discovery Engine resources used by Vertex AI Search/Agent Builder; it does not imply all Vertex AI platform services. No live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Cloud Discovery Engine API REST reference",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents data stores, engines, serving configurations, search/searchLite, answer, recommend, conversations, sessions, schemas, user events and analytics configuration."
+    },
+    {
+      "name": "Discovery Engine DataStores REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores",
+      "source_owner": "Google",
+      "evidence": "Documents DataStore create, delete, get, list, patch, IAM policy and site-search-engine operations."
+    },
+    {
+      "name": "Discovery Engine ServingConfigs REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores.servingConfigs",
+      "source_owner": "Google",
+      "evidence": "Documents serving configuration lifecycle and answer, recommend, search, searchLite and streaming-answer methods."
+    },
+    {
+      "name": "Discovery Engine Conversations REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores.conversations",
+      "source_owner": "Google",
+      "evidence": "Documents conversation creation, retrieval, listing, update, deletion and converse operations."
+    },
+    {
+      "name": "Discovery Engine Sessions REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.collections.engines.sessions",
+      "source_owner": "Google",
+      "evidence": "Documents engine session creation, retrieval, listing, update and deletion; related answer resources are also documented."
+    },
+    {
+      "name": "Discovery Engine Schemas REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores.schemas",
+      "source_owner": "Google",
+      "evidence": "Documents schema create, delete, get, list and patch operations."
+    },
+    {
+      "name": "Discovery Engine UserEvents REST resource",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.dataStores.userEvents",
+      "source_owner": "Google",
+      "evidence": "Documents user-event collect, import, purge and write operations."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

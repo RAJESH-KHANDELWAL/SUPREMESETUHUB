@@ -1,0 +1,12 @@
+{
+  "provider_id": "dnsmadeeasy",
+  "name": "DNS Made Easy",
+  "category": "managed_dns",
+  "layer": "CORE",
+  "documentation_url": "https://api-docs.dnsmadeeasy.com/",
+  "documentation_reference_status": "RECORDED_OFFICIAL_REFERENCE_NOT_INDEPENDENTLY_LIVE_VERIFIED",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false,
+  "network_calls_enabled": false
+}

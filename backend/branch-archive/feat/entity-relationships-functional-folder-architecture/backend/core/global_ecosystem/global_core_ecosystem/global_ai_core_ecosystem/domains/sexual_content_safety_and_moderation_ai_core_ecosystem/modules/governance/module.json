@@ -1,0 +1,22 @@
+{
+  "module_id": "governance",
+  "domain_id": "SEXUAL_CONTENT_SAFETY_AND_MODERATION_AI",
+  "domain_name": "Sexual Content Safety and Moderation AI",
+  "layer": "CORE",
+  "module_name": "Governance",
+  "purpose": "Risk, policy, privacy, consent, rights and audit controls.",
+  "status": "CATALOG_DEFINED",
+  "scope": "Domain-specific contract catalogue; extend only with reviewed, non-duplicate entries.",
+  "catalog_version": "1.0.0",
+  "controls": [
+    "lawful_use",
+    "privacy",
+    "security",
+    "human_oversight",
+    "auditability"
+  ],
+  "adult_only_domain": true,
+  "age_assurance_required": true,
+  "consent_and_rights_required": true,
+  "child_safety_prohibited_content_blocking": true
+}

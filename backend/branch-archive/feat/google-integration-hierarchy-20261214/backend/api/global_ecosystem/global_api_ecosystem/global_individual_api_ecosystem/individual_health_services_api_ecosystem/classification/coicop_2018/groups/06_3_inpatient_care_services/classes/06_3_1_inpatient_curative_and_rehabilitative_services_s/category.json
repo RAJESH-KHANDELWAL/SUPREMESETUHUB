@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "06.3.1",
+  "title": "Inpatient curative and rehabilitative services (S)",
+  "level": "class",
+  "parent_code": "06.3",
+  "children": [
+    {
+      "code": "06.3.1.0",
+      "title": "Inpatient curative and rehabilitative services (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

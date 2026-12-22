@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "ENTITY_RELATIONSHIP_API_CATEGORY_MANIFEST",
+  "ecosystem_id": "BRAND-TRADEMARK-RELATIONSHIPS-API-ECOSYSTEM",
+  "category_key": "brand_trademark_relationships",
+  "category_name": "Brand Trademark Relationships",
+  "parent_ecosystem_id": "GLOBAL-ENTITY-RELATIONSHIPS-API-ECOSYSTEM",
+  "core_package": "brand_trademark_relationships_core_ecosystem",
+  "package_directory": "brand_trademark_relationships_ecosystem",
+  "modules": [
+    "endpoints",
+    "schemas",
+    "auth",
+    "services",
+    "events",
+    "tests"
+  ],
+  "implemented_operations": [
+    "CATEGORY_STATUS_METADATA"
+  ],
+  "relationship_read_write": "READ_ONLY_SHARED_REGISTRY",
+  "write_api_enabled": false,
+  "authentication_middleware_connected": false,
+  "external_provider_adapter_configured": false,
+  "live_external_integration_verified": false,
+  "default_verification_status": "UNVERIFIED"
+}

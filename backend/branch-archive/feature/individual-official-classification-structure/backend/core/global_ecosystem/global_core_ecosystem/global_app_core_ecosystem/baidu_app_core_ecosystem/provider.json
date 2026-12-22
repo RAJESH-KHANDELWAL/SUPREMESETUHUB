@@ -1,0 +1,23 @@
+{
+  "provider_id": "baidu",
+  "provider_name": "Baidu",
+  "category": "regional_vendor",
+  "origin": "china",
+  "ecosystem_kind": "search_maps_ai_apps",
+  "application_examples": "Baidu App, Maps, Netdisk",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

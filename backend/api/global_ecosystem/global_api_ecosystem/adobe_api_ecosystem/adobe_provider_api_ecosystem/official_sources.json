@@ -1,0 +1,88 @@
+{
+  "provider": "Adobe",
+  "classification": "adobe_owned_public_api_catalog_metadata_only",
+  "catalog_scope": "Publicly documented Adobe APIs and developer services discoverable through Adobe's official developer properties. The catalog page is a human-facing directory; this is not a complete machine-readable inventory.",
+  "sources": [
+    {
+      "source_id": "adobe_developer_api_catalog",
+      "name": "Adobe Developer API Catalog",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/apis",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/apis-and-services",
+      "scope": "Official directory for exploring APIs offered by Adobe products and their documentation. Availability and access can vary by product, organization, license, project, and permissions."
+    },
+    {
+      "source_id": "adobe_developer_console_api_services",
+      "name": "Adobe Developer Console APIs and Services",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/apis-and-services",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/services/",
+      "scope": "Official guide describing API, event, SDK, and service discovery and project configuration in Adobe Developer Console."
+    },
+    {
+      "source_id": "adobe_experience_platform_api_reference",
+      "name": "Adobe Experience Platform API Reference",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/experience-platform-apis/",
+      "documentation_url": "https://developer.adobe.com/experience-platform-apis/",
+      "scope": "Official API reference collection for Adobe Experience Platform. It is one Adobe API family reference, not a catalog of every Adobe API."
+    },
+    {
+      "source_id": "adobe_authentication_guide",
+      "name": "Adobe Developer Console Authentication Guide",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/authentication/",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/",
+      "scope": "Official overview of user, server-to-server, API key, and admin authentication models. Requirements must be evaluated per API and project."
+    },
+    {
+      "source_id": "adobe_oauth_server_to_server",
+      "name": "Adobe OAuth Server-to-Server Authentication",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/",
+      "scope": "Official OAuth 2.0 server-to-server authentication guidance, including client-credentials flow and product-profile governed access."
+    },
+    {
+      "source_id": "adobe_user_oauth",
+      "name": "Adobe User OAuth Authentication",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/authentication/UserAuthentication/",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/UserAuthentication/",
+      "scope": "Official user-delegated OAuth guidance using authorization-code consent flows. Confirm the current credential type and scopes for each API."
+    },
+    {
+      "source_id": "adobe_api_key_authentication",
+      "name": "Adobe API Key Authentication",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/authentication/APIKeyAuthentication/",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/authentication/APIKeyAuthentication/",
+      "scope": "Official API-key credential guidance for Adobe services that support workflows without access tokens. An API key identifies an application; it does not itself authenticate a user or prove product entitlement."
+    },
+    {
+      "source_id": "adobe_developer_services_overview",
+      "name": "Adobe Developer Services Overview",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/developer-console/docs/guides/services/",
+      "documentation_url": "https://developer.adobe.com/developer-console/docs/guides/services/",
+      "scope": "Official overview of Adobe developer services and related capabilities. Include only API-relevant services in API-family inventories."
+    },
+    {
+      "source_id": "adobe_analytics_api_2_0",
+      "name": "Adobe Analytics API 2.0",
+      "owner": "Adobe",
+      "url": "https://developer.adobe.com/analytics-apis/docs/2.0/",
+      "documentation_url": "https://developer.adobe.com/analytics-apis/docs/2.0/guides/endpoints/",
+      "scope": "Official Analytics 2.0 REST API overview and endpoint guides. API groups include Discovery, Dimensions, Metrics, Reporting, Projects and additional component APIs; account access depends on Developer Console configuration and product-profile permissions."
+    }
+  ],
+  "evidence_rules": [
+    "Only Adobe-owned official developer properties substantiate Adobe provider facts.",
+    "Preserve the official source URL and the scope of each source; do not infer unsupported APIs from Adobe product names.",
+    "A catalog listing or documentation page is not proof of entitlement, credentials, API enablement, successful authentication, or live connectivity.",
+    "This registry is not a complete machine-readable inventory of every Adobe API.",
+    "Keep third-party repositories, GitHub metadata, and SUPREMESETUHUB-generated records out of Adobe provider-source evidence.",
+    "Record the verification date and source revision when extracting API endpoints, schemas, authentication requirements, scopes, or lifecycle status.",
+    "Separate documented capabilities, organization-specific availability, implemented code, and live-tested connectivity into distinct status fields."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "module_id": "webhooks",
+  "domain_id": "COMPUTER_VISION_AND_DOCUMENT_AI",
+  "domain_name": "Computer Vision and Document AI",
+  "layer": "API",
+  "module_name": "Webhooks",
+  "purpose": "Webhook event, signature-validation and delivery contracts.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "event_types": [],
+  "signature_verification_required": true,
+  "delivery_configured": false,
+  "replay_protection_required": true
+}

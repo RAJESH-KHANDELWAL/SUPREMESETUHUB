@@ -1,0 +1,15 @@
+{
+  "module_id": "knowledge",
+  "domain_id": "VIDEO_INTELLIGENCE_AND_GENERATION",
+  "domain_name": "Video Intelligence and Generation",
+  "layer": "CORE",
+  "module_name": "Knowledge",
+  "purpose": "Knowledge asset types, evidence provenance and source traceability.",
+  "status": "CATALOG_DEFINED",
+  "scope": "Domain-specific contract catalogue; extend only with reviewed, non-duplicate entries.",
+  "catalog_version": "1.0.0",
+  "knowledge_asset_types": [],
+  "source_register": [],
+  "provenance_required": true,
+  "source_verification": "REQUIRED"
+}

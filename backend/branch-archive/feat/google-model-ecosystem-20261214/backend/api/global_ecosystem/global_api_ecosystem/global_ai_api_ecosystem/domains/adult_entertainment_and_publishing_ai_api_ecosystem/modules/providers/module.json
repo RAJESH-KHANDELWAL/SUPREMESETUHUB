@@ -1,0 +1,15 @@
+{
+  "module_id": "providers",
+  "domain_id": "ADULT_ENTERTAINMENT_AND_PUBLISHING_AI",
+  "domain_name": "Adult Entertainment and Publishing AI",
+  "layer": "API",
+  "module_name": "Providers",
+  "purpose": "Provider identities and domain mappings backed by first-party API documentation.",
+  "status": "NOT_CONFIGURED",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "catalog_version": "1.0.0",
+  "provider_records": [],
+  "provider_mapping_status": "REQUIRES_VERIFIED_PROVIDER_MAPPING",
+  "official_first_party_documentation_required": true
+}

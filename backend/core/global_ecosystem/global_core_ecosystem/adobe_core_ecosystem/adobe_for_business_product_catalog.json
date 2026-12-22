@@ -1,0 +1,361 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "Adobe",
+  "catalog_scope": "adobe_for_business",
+  "source_url": "https://business.adobe.com/products",
+  "retrieved_on": "2026-12-18",
+  "displayed_result_count": 43,
+  "listed_name_count": 43,
+  "counting_note": "Displayed result count is the source page's result counter; named entries are transcribed from visible official catalog cards. A result count is not a guarantee of unique separately marketed SKUs.",
+  "source_policy": "Adobe first-party catalog only; partner listings are explicitly separated.",
+  "notes": [
+    "Names transcribed from Adobe for Business All Products listing for medium and large businesses.",
+    "Semrush is displayed by Adobe for Business but is a partner listing, not an Adobe-owned product; it is marked accordingly."
+  ],
+  "entries": [
+    {
+      "catalog_position": 1,
+      "name": "Acrobat Studio",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 2,
+      "name": "Adobe Acrobat Sign",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 3,
+      "name": "Adobe Analytics suite",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 4,
+      "name": "Adobe Express",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 5,
+      "name": "Advertising",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 6,
+      "name": "Brand Concierge",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 7,
+      "name": "Brand Intelligence",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 8,
+      "name": "Brand Visibility",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 9,
+      "name": "Campaign",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 10,
+      "name": "Commerce",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 11,
+      "name": "Commerce Optimizer",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 12,
+      "name": "Content Analytics",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 13,
+      "name": "Creative Cloud",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 14,
+      "name": "Customer Journey Analytics",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 15,
+      "name": "Customer Journey Analytics B2B Edition",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 16,
+      "name": "CX Enterprise Coworker",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 17,
+      "name": "Engagement Intelligence",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 18,
+      "name": "Experience Manager Assets",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 19,
+      "name": "Experience Manager Forms",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 20,
+      "name": "Experience Manager Guides",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 21,
+      "name": "Experience Manager Sites",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 22,
+      "name": "Experience Manager Sites Optimizer",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 23,
+      "name": "Firefly Creative Production",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 24,
+      "name": "Firefly Custom Models",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 25,
+      "name": "Firefly Enterprise Solutions",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 26,
+      "name": "Firefly Foundry",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 27,
+      "name": "Firefly Graph",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 28,
+      "name": "Frame.io",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 29,
+      "name": "GenStudio",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 30,
+      "name": "GenStudio for Commerce Media Networks",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 31,
+      "name": "GenStudio for Performance Marketing",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 32,
+      "name": "Journey Optimizer",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 33,
+      "name": "Journey Optimizer B2B Edition",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 34,
+      "name": "Learning Manager",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 35,
+      "name": "Marketing Campaign Analytics",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 36,
+      "name": "Marketo Engage",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 37,
+      "name": "Photoshop",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 38,
+      "name": "Premiere",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 39,
+      "name": "Real-Time CDP",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 40,
+      "name": "Semrush",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "partner_listing_not_adobe_owned",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 41,
+      "name": "Substance 3D",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 42,
+      "name": "Target",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    },
+    {
+      "catalog_position": 43,
+      "name": "Workfront",
+      "source_url": "https://business.adobe.com/products",
+      "record_type": "catalog_listing",
+      "lifecycle_status": "not_inferred",
+      "api_status": "not_assessed"
+    }
+  ]
+}

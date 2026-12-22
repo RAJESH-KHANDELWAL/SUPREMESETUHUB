@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product_id": "maps",
+  "product_name": "Google Maps",
+  "core_package": "google_maps_core_ecosystem",
+  "technical_domain": "maps_places_routes_and_geospatial_experience",
+  "related_ecosystems": [
+    "google_maps_api_ecosystem",
+    "google_engine_ecosystem",
+    "google_cloud_ecosystem"
+  ],
+  "official_product_directory": "https://about.google/products/",
+  "mapping_status": "official_product_listing_recorded_technical_capability_mapping_pending",
+  "live_connection_verified": false,
+  "security_note": "No location history, user location, API keys, or live Maps services are accessed by this metadata manager."
+}

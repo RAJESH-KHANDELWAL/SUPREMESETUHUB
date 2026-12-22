@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "11.2.0",
+  "title": "Accommodation services (S)",
+  "level": "class",
+  "parent_code": "11.2",
+  "children": [
+    {
+      "code": "11.2.0.1",
+      "title": "Hotels, motels, inns and similar accommodation services (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "11.2.0.2",
+      "title": "Holiday centres, camping sites, youth hostels and similar accommodation services (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "11.2.0.3",
+      "title": "Accommodation services of boarding schools, universities and other educational establishments (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "11.2.0.9",
+      "title": "Other accommodation services (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "CORE",
+  "status": "taxonomy_scaffold_only",
+  "contract": "Canonical classification and provider-neutral domain metadata; no live execution is implied."
+}

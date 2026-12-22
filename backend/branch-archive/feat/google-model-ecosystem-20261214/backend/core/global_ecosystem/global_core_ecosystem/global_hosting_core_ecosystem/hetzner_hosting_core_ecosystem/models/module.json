@@ -1,0 +1,11 @@
+{
+  "module": "models",
+  "provider_id": "hetzner",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

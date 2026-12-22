@@ -1,0 +1,11 @@
+{
+  "module": "authentication",
+  "provider_id": "global_fly_deploy",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

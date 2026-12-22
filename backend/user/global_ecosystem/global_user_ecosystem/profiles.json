@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id_format": "USR- followed by 16 uppercase hexadecimal characters",
+  "status": "RESERVED_PROFILE_IDS_NOT_REGISTERED_USER_ACCOUNTS",
+  "profiles": [
+    {
+      "username": "RAJESHKHANDELWALOFFICIAL",
+      "user_id": "USR-D8F77F36D3194FA5",
+      "status": "RESERVED",
+      "user_id_permanent": true,
+      "username_immutable": true,
+      "email_immutable": true
+    },
+    {
+      "username": "RAJESHKHANDELWAL",
+      "user_id": "USR-B7E009D3DA7E9D2A",
+      "status": "RESERVED",
+      "user_id_permanent": true,
+      "username_immutable": true,
+      "email_immutable": true
+    },
+    {
+      "username": "DRRAJESHKHANDELWALIBCOFFICIAL",
+      "user_id": "USR-3859A1C466C19F8F",
+      "status": "RESERVED",
+      "user_id_permanent": true,
+      "username_immutable": true,
+      "email_immutable": true
+    },
+    {
+      "username": "DRRAJESHKHANDELWALIBC",
+      "user_id": "USR-7AD11C3BDCCDB5F9",
+      "status": "RESERVED",
+      "user_id_permanent": true,
+      "username_immutable": true,
+      "email_immutable": true
+    }
+  ]
+}

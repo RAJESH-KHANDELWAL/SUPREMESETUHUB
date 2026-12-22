@@ -1,0 +1,10 @@
+{
+  "provider_id": "samsung",
+  "provider_name": "Samsung",
+  "layer": "CORE",
+  "module_id": "security",
+  "status": "CATALOG_DEFINED",
+  "responsibility": "Scopes, consent, privacy and security requirements.",
+  "network_calls": false,
+  "credential_storage": false
+}

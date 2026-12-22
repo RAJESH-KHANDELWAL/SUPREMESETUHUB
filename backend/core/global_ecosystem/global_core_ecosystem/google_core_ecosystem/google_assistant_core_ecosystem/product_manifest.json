@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product_id": "assistant",
+  "product_name": "Google Assistant",
+  "core_package": "google_assistant_core_ecosystem",
+  "technical_domain": "assistant_and_voice_interaction",
+  "official_product_directory": "https://about.google/products/",
+  "snapshot_date": "2026-12-04",
+  "directory_membership": "verified_in_snapshot",
+  "profile_status": "pending_product_specific_official_source_verification",
+  "core_responsibilities": [
+    "identity",
+    "registration",
+    "classification",
+    "capability_metadata",
+    "policy_metadata",
+    "lifecycle_metadata",
+    "readiness_metadata"
+  ],
+  "api_status": "not_assessed",
+  "live_connection_verified": false,
+  "security_note": "This metadata manifest does not access Google accounts, voice recordings, personal data, or device controls."
+}

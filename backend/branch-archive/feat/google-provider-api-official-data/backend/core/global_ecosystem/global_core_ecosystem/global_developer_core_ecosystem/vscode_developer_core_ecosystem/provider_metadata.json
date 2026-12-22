@@ -1,0 +1,10 @@
+{
+  "provider_id": "vscode",
+  "name": "Visual Studio Code",
+  "ecosystem": "GLOBAL_DEVELOPER",
+  "category": "developer_ide_and_coding_agents",
+  "documentation_url": "https://code.visualstudio.com/api",
+  "implementation_status": "METADATA_AND_CONTRACT_SCAFFOLD",
+  "live_connection_verified": false,
+  "credentials_configured": false
+}

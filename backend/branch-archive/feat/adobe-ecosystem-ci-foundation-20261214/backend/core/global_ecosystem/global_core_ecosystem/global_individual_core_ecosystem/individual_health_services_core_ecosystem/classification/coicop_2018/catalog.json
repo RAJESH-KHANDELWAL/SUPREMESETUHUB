@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "scope": "Household individual-consumption divisions 01–13",
+  "division": {
+    "code": "06",
+    "title": "HEALTH"
+  },
+  "counts": {
+    "groups": 4,
+    "classes": 11,
+    "subclasses": 19
+  },
+  "levels": [
+    "division",
+    "group",
+    "class",
+    "subclass"
+  ],
+  "categories": [
+    {
+      "code": "06.1",
+      "title": "MEDICINES AND HEALTH PRODUCTS",
+      "level": "group",
+      "parent_code": "06",
+      "relative_path": "groups/06_1_medicines_and_health_products"
+    },
+    {
+      "code": "06.1.1",
+      "title": "Medicines (ND)",
+      "level": "class",
+      "parent_code": "06.1",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_1_medicines_nd"
+    },
+    {
+      "code": "06.1.1.1",
+      "title": "Medicines, vaccines and other pharmaceutical preparations (ND)",
+      "level": "subclass",
+      "parent_code": "06.1.1",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_1_medicines_nd/subclasses/06_1_1_1_medicines_vaccines_and_other_pharmaceutical_preparations_nd"
+    },
+    {
+      "code": "06.1.1.2",
+      "title": "Herbal medicines and homeopathic products (ND)",
+      "level": "subclass",
+      "parent_code": "06.1.1",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_1_medicines_nd/subclasses/06_1_1_2_herbal_medicines_and_homeopathic_products_nd"
+    },
+    {
+      "code": "06.1.2",
+      "title": "Medical products (ND)",
+      "level": "class",
+      "parent_code": "06.1",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_2_medical_products_nd"
+    },
+    {
+      "code": "06.1.2.1",
+      "title": "Medical diagnostic products (ND)",
+      "level": "subclass",
+      "parent_code": "06.1.2",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_2_medical_products_nd/subclasses/06_1_2_1_medical_diagnostic_products_nd"
+    },
+    {
+      "code": "06.1.2.2",
+      "title": "Prevention and protective devices (ND)",
+      "level": "subclass",
+      "parent_code": "06.1.2",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_2_medical_products_nd/subclasses/06_1_2_2_prevention_and_protective_devices_nd"
+    },
+    {
+      "code": "06.1.2.3",
+      "title": "Treatment devices for personal use (ND)",
+      "level": "subclass",
+      "parent_code": "06.1.2",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_2_medical_products_nd/subclasses/06_1_2_3_treatment_devices_for_personal_use_nd"
+    },
+    {
+      "code": "06.1.3",
+      "title": "Assistive products (D)",
+      "level": "class",
+      "parent_code": "06.1",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_3_assistive_products_d"
+    },
+    {
+      "code": "06.1.3.1",
+      "title": "Assistive products for vision (D)",
+      "level": "subclass",
+      "parent_code": "06.1.3",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_3_assistive_products_d/subclasses/06_1_3_1_assistive_products_for_vision_d"
+    },
+    {
+      "code": "06.1.3.2",
+      "title": "Assistive products for hearing and communication (D)",
+      "level": "subclass",
+      "parent_code": "06.1.3",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_3_assistive_products_d/subclasses/06_1_3_2_assistive_products_for_hearing_and_communication_d"
+    },
+    {
+      "code": "06.1.3.3",
+      "title": "Assistive products for mobility and daily living (D)",
+      "level": "subclass",
+      "parent_code": "06.1.3",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_3_assistive_products_d/subclasses/06_1_3_3_assistive_products_for_mobility_and_daily_living_d"
+    },
+    {
+      "code": "06.1.4",
+      "title": "Repair, rental and maintenance of medical and assistive products (S)",
+      "level": "class",
+      "parent_code": "06.1",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_4_repair_rental_and_maintenance_of_medical_and_assistive_products_s"
+    },
+    {
+      "code": "06.1.4.0",
+      "title": "Repair, rental and maintenance of medical and assistive products (S)",
+      "level": "subclass",
+      "parent_code": "06.1.4",
+      "relative_path": "groups/06_1_medicines_and_health_products/classes/06_1_4_repair_rental_and_maintenance_of_medical_and_assistive_products_s/subclasses/06_1_4_0_repair_rental_and_maintenance_of_medical_and_assistive_products_s"
+    },
+    {
+      "code": "06.2",
+      "title": "OUTPATIENT CARE SERVICES",
+      "level": "group",
+      "parent_code": "06",
+      "relative_path": "groups/06_2_outpatient_care_services"
+    },
+    {
+      "code": "06.2.1",
+      "title": "Preventive care services (S)",
+      "level": "class",
+      "parent_code": "06.2",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_1_preventive_care_services_s"
+    },
+    {
+      "code": "06.2.1.1",
+      "title": "Immunization services (S)",
+      "level": "subclass",
+      "parent_code": "06.2.1",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_1_preventive_care_services_s/subclasses/06_2_1_1_immunization_services_s"
+    },
+    {
+      "code": "06.2.1.9",
+      "title": "Other preventive services (S)",
+      "level": "subclass",
+      "parent_code": "06.2.1",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_1_preventive_care_services_s/subclasses/06_2_1_9_other_preventive_services_s"
+    },
+    {
+      "code": "06.2.2",
+      "title": "Outpatient dental services (S)",
+      "level": "class",
+      "parent_code": "06.2",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_2_outpatient_dental_services_s"
+    },
+    {
+      "code": "06.2.2.1",
+      "title": "Dental preventive services (S)",
+      "level": "subclass",
+      "parent_code": "06.2.2",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_2_outpatient_dental_services_s/subclasses/06_2_2_1_dental_preventive_services_s"
+    },
+    {
+      "code": "06.2.2.9",
+      "title": "Other outpatient dental services (S)",
+      "level": "subclass",
+      "parent_code": "06.2.2",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_2_outpatient_dental_services_s/subclasses/06_2_2_9_other_outpatient_dental_services_s"
+    },
+    {
+      "code": "06.2.3",
+      "title": "Other outpatient care services (S)",
+      "level": "class",
+      "parent_code": "06.2",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_3_other_outpatient_care_services_s"
+    },
+    {
+      "code": "06.2.3.1",
+      "title": "Outpatient curative and rehabilitative services (S)",
+      "level": "subclass",
+      "parent_code": "06.2.3",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_3_other_outpatient_care_services_s/subclasses/06_2_3_1_outpatient_curative_and_rehabilitative_services_s"
+    },
+    {
+      "code": "06.2.3.2",
+      "title": "Outpatient long-term care services (S)",
+      "level": "subclass",
+      "parent_code": "06.2.3",
+      "relative_path": "groups/06_2_outpatient_care_services/classes/06_2_3_other_outpatient_care_services_s/subclasses/06_2_3_2_outpatient_long_term_care_services_s"
+    },
+    {
+      "code": "06.3",
+      "title": "INPATIENT CARE SERVICES",
+      "level": "group",
+      "parent_code": "06",
+      "relative_path": "groups/06_3_inpatient_care_services"
+    },
+    {
+      "code": "06.3.1",
+      "title": "Inpatient curative and rehabilitative services (S)",
+      "level": "class",
+      "parent_code": "06.3",
+      "relative_path": "groups/06_3_inpatient_care_services/classes/06_3_1_inpatient_curative_and_rehabilitative_services_s"
+    },
+    {
+      "code": "06.3.1.0",
+      "title": "Inpatient curative and rehabilitative services (S)",
+      "level": "subclass",
+      "parent_code": "06.3.1",
+      "relative_path": "groups/06_3_inpatient_care_services/classes/06_3_1_inpatient_curative_and_rehabilitative_services_s/subclasses/06_3_1_0_inpatient_curative_and_rehabilitative_services_s"
+    },
+    {
+      "code": "06.3.2",
+      "title": "Inpatient long-term care services (S)",
+      "level": "class",
+      "parent_code": "06.3",
+      "relative_path": "groups/06_3_inpatient_care_services/classes/06_3_2_inpatient_long_term_care_services_s"
+    },
+    {
+      "code": "06.3.2.0",
+      "title": "Inpatient long-term care services (S)",
+      "level": "subclass",
+      "parent_code": "06.3.2",
+      "relative_path": "groups/06_3_inpatient_care_services/classes/06_3_2_inpatient_long_term_care_services_s/subclasses/06_3_2_0_inpatient_long_term_care_services_s"
+    },
+    {
+      "code": "06.4",
+      "title": "OTHER HEALTH SERVICES",
+      "level": "group",
+      "parent_code": "06",
+      "relative_path": "groups/06_4_other_health_services"
+    },
+    {
+      "code": "06.4.1",
+      "title": "Diagnostic imaging services and medical laboratory services (S)",
+      "level": "class",
+      "parent_code": "06.4",
+      "relative_path": "groups/06_4_other_health_services/classes/06_4_1_diagnostic_imaging_services_and_medical_laboratory_services_s"
+    },
+    {
+      "code": "06.4.1.0",
+      "title": "Diagnostic imaging services and medical laboratory services (S)",
+      "level": "subclass",
+      "parent_code": "06.4.1",
+      "relative_path": "groups/06_4_other_health_services/classes/06_4_1_diagnostic_imaging_services_and_medical_laboratory_services_s/subclasses/06_4_1_0_diagnostic_imaging_services_and_medical_laboratory_services_s"
+    },
+    {
+      "code": "06.4.2",
+      "title": "Patient emergency transportation services and emergency rescue (S)",
+      "level": "class",
+      "parent_code": "06.4",
+      "relative_path": "groups/06_4_other_health_services/classes/06_4_2_patient_emergency_transportation_services_and_emergency_rescue_s"
+    },
+    {
+      "code": "06.4.2.0",
+      "title": "Patient emergency transportation services and emergency rescue (S)",
+      "level": "subclass",
+      "parent_code": "06.4.2",
+      "relative_path": "groups/06_4_other_health_services/classes/06_4_2_patient_emergency_transportation_services_and_emergency_rescue_s/subclasses/06_4_2_0_patient_emergency_transportation_services_and_emergency_rescue_s"
+    }
+  ],
+  "source": {
+    "publisher": "United Nations Statistics Division",
+    "url": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+    "manual": "https://digitallibrary.un.org/record/4005292/files/COICOP_2018.pdf"
+  },
+  "status": "taxonomy_scaffold_only",
+  "layer": "CORE"
+}

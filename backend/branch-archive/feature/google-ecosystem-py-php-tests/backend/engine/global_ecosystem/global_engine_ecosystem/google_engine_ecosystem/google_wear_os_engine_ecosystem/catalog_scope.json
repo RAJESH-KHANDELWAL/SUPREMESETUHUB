@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Wear OS by Google",
+    "slug": "wear_os",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Wear OS developer documentation and SDK references",
+      "url": "https://developer.android.com/wear",
+      "source_owner": "Google",
+      "evidence": "Official Android developer documentation covers Wear OS app APIs and platform SDKs, including Watch Face Format (required for watch faces as of January 2026) and Watch Face Push. This is an on-device SDK surface, not a unified Google REST API."
+    },
+    {
+      "name": "Create and run your first Wear OS app",
+      "url": "https://developer.android.com/training/wearables/get-started/creating",
+      "source_owner": "Google",
+      "evidence": "Documents Wear OS app project creation, emulator and physical-watch setup, standalone/hybrid app models, Compose for Wear OS, Data Layer synchronization, foreground services and watch-specific development workflow."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API/SDK documentation is mapped only. Workspace admin authorization, app SDK configuration, platform support and user permissions remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.1.0",
+  "ecosystem_id": "GLOBAL-WEBSETUHUB-ECOSYSTEM",
+  "product_name": "WebSetuHub",
+  "role": "Customer-facing domain, DNS, hosting, VPN, VPS, dedicated-server, deployment and website infrastructure platform for Bharat and global customers.",
+  "scope": "Bharat-first with global interoperability, subject to jurisdiction-specific laws, provider terms and security standards.",
+  "reference_model": "Independent SUPREMESETUHUB platform",
+  "implementation_status": "ARCHITECTURE_FOUNDATION",
+  "runtime_status": "NOT_DEPLOYED",
+  "api_status": "INQUIRY_CATALOG_ONLY",
+  "live_connection_verified": false,
+  "production_ready": false,
+  "plan_tiers": ["Normal", "Standard", "Professional", "Business", "Supreme"],
+  "capabilities": [
+    "domain search, registration, transfer and renewal",
+    "DNS zones, records, DNSSEC and domain security",
+    "shared, WordPress, cloud and managed hosting",
+    "managed and unmanaged VPS",
+    "dedicated servers and server administration",
+    "VPN and private-network setup",
+    "website deployment and staging environments",
+    "SSL/TLS, CDN and edge delivery",
+    "email integrations, backups, restore and monitoring",
+    "billing, subscriptions, migration and portability",
+    "restricted-content eligibility review before any acceptance"
+  ],
+  "content_acceptance_policy": {
+    "explicit_adult_or_pornographic_hosting": "NOT_OFFERED_PENDING_JURISDICTION_SPECIFIC_LEGAL_REVIEW_AND_WRITTEN_PROVIDER_APPROVAL",
+    "educational_relationship_or_sexual_wellness_content": "CASE_BY_CASE_REVIEW; MUST COMPLY WITH APPLICABLE LAW AND PROVIDER TERMS",
+    "prohibited_content": [
+      "child sexual abuse material or sexual content involving minors",
+      "non-consensual intimate imagery or deepfake sexual imagery",
+      "trafficking, coercion, exploitation or unlawful sexual content",
+      "content infringing copyright or other third-party rights"
+    ],
+    "required_controls": [
+      "documented ownership, model age and consent where applicable",
+      "age/access controls where legally required",
+      "abuse reporting, grievance and takedown procedures",
+      "written hosting-provider permission",
+      "jurisdiction-specific legal approval"
+    ]
+  },
+  "shared_services": [
+    "backend/global_ecosystem/global_domain_ecosystem (domain taxonomy)",
+    "backend/global_ecosystem/global_hosting_ecosystem (provider adapters)",
+    "backend/vpn (VPN provider registry)",
+    "backend/vps (VPS provider registry)",
+    "backend/cloud, backend/server, backend/storage and backend/database (shared infrastructure)",
+    "backend/dns, backend/website and backend/web (shared services)"
+  ],
+  "architecture_boundary": "WebSetuHub owns customer-facing domain/hosting orchestration; provider adapters and DNS/cloud/server/storage/VPN services remain separate. No live registration, VPN activation, server provisioning or hosting claims without verified providers.",
+  "non_goals": [
+    "Do not copy third-party code, branding, proprietary UI or protected assets.",
+    "Do not duplicate canonical shared domain, VPN, VPS or hosting services.",
+    "Do not claim live integrations, checkout or production readiness before verification.",
+    "Do not accept restricted content without legal and written provider approval."
+  ]
+}

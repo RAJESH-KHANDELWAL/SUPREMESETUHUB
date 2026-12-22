@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "product": "Google Workspace",
+  "layer": "CORE",
+  "evidence_basis": "Google Workspace official developer products documentation",
+  "domains": [
+    {
+      "id": "identity_and_admin",
+      "components": [
+        "Admin console",
+        "Admin SDK Directory API",
+        "Cloud Identity API",
+        "Groups Settings API",
+        "Enterprise License Manager API"
+      ],
+      "capabilities": [
+        "users and groups directory metadata",
+        "organization settings",
+        "device and identity administration",
+        "license and subscription administration"
+      ],
+      "execution_layer": "API/ENGINE",
+      "core_role": "catalogue capabilities and policy boundaries only"
+    },
+    {
+      "id": "communication",
+      "components": [
+        "Gmail",
+        "Google Chat",
+        "Google Meet"
+      ],
+      "capabilities": [
+        "email messages and settings",
+        "Chat apps and messaging",
+        "Meet meetings and meeting artifacts",
+        "Postmaster email performance resources"
+      ],
+      "execution_layer": "API/ENGINE",
+      "core_role": "product identity and capability metadata"
+    },
+    {
+      "id": "scheduling_and_tasks",
+      "components": [
+        "Google Calendar",
+        "Google Tasks"
+      ],
+      "capabilities": [
+        "calendar resources and events",
+        "task lists and tasks",
+        "CalDAV compatibility where documented"
+      ],
+      "execution_layer": "API/ENGINE",
+      "core_role": "component relationships and availability metadata"
+    },
+    {
+      "id": "documents_and_content",
+      "components": [
+        "Google Docs",
+        "Google Slides",
+        "Google Forms",
+        "Google Sites (Classic)",
+        "Google Keep"
+      ],
+      "capabilities": [
+        "document editing resources",
+        "presentation resources",
+        "forms and response resources",
+        "classic Sites content",
+        "Keep notes and lists"
+      ],
+      "execution_layer": "API/ENGINE",
+      "core_role": "catalogue documented surfaces; do not imply parity with consumer UI"
+    },
+    {
+      "id": "file_storage_and_discovery",
+      "components": [
+        "Google Drive",
+        "Google Picker",
+        "Google Drive Activity",
+        "Google Drive Labels",
+        "Google Cloud Search"
+      ],
+      "capabilities": [
+        "file and folder metadata",
+        "picker-based file selection",
+        "activity metadata",
+        "labels and structured metadata",
+        "search across indexed repositories"
+      ],
+      "execution_layer": "API/STORAGE/ENGINE",
+      "core_role": "link product packages; no file access in Core"
+    },
+    {
+      "id": "learning",
+      "components": [
+        "Google Classroom"
+      ],
+      "capabilities": [
+        "courses",
+        "course work",
+        "teachers and students",
+        "learning workflow resources"
+      ],
+      "execution_layer": "API/ENGINE",
+      "core_role": "record supported product scope"
+    },
+    {
+      "id": "automation_and_extensions",
+      "components": [
+        "Google Apps Script",
+        "Google Workspace add-ons",
+        "Google Chat apps"
+      ],
+      "capabilities": [
+        "script automation",
+        "contextual add-ons",
+        "Chat app integrations"
+      ],
+      "execution_layer": "ENGINE/API",
+      "core_role": "catalogue extension platforms; implementation belongs outside Core"
+    },
+    {
+      "id": "marketplace_and_commercial",
+      "components": [
+        "Google Workspace Marketplace",
+        "Reseller API",
+        "Marketplace API",
+        "Marketplace SDK"
+      ],
+      "capabilities": [
+        "app listing publication",
+        "licensing and billing metadata",
+        "reseller customer and subscription workflows"
+      ],
+      "execution_layer": "API/SERVER",
+      "core_role": "record eligibility and policy boundaries"
+    },
+    {
+      "id": "retention_and_compliance",
+      "components": [
+        "Google Vault"
+      ],
+      "capabilities": [
+        "retention and eDiscovery product surfaces",
+        "Vault API resources"
+      ],
+      "execution_layer": "API/DATABASE/STORAGE",
+      "core_role": "identify compliance-sensitive domain; no records are accessed"
+    }
+  ],
+  "exclusions": [
+    "Google Workspace UI features not represented by a documented developer surface are not to be invented as API capabilities.",
+    "A listed API does not imply the current tenant has enabled it or granted OAuth scopes."
+  ]
+}

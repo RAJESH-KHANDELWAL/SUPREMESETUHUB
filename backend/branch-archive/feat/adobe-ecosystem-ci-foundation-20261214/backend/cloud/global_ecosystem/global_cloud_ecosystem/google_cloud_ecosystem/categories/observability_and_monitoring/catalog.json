@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "provider": "Google Cloud",
+  "category_id": "observability_and_monitoring",
+  "category_name": "Observability and monitoring",
+  "source_url": "https://docs.cloud.google.com/docs/product-list",
+  "source_owner": "Google Cloud",
+  "source_page_last_updated": "2026-11-02",
+  "retrieval_date": "2026-12-04",
+  "product_count": 6,
+  "products": [
+    {
+      "id": "error_reporting",
+      "name": "Error Reporting",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "google_cloud_observability",
+      "name": "Google Cloud Observability",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "logging",
+      "name": "Logging",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "monitoring",
+      "name": "Monitoring",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "profiler",
+      "name": "Profiler",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    },
+    {
+      "id": "trace",
+      "name": "Trace",
+      "evidence_status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE"
+    }
+  ]
+}

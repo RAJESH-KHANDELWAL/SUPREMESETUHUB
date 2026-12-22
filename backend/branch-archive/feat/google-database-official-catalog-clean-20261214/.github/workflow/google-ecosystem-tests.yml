@@ -1,0 +1,112 @@
+name: GOOGLE ECOSYSTEM PYTHON PHP TESTS
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/test/test_google_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - ".github/workflows/google-ecosystem-tests.yml"
+      - ".github/workflow/google-ecosystem-tests.yml"
+      - "workflow/google-ecosystem-tests.yml"
+      - "backend/.github/workflows/google-ecosystem-tests.yml"
+      - "backend/.github/workflow/google-ecosystem-tests.yml"
+      - "backend/workflow/google-ecosystem-tests.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/global_ecosystem/google_ecosystem/**"
+      - "backend/test/test_google_ecosystem/**"
+      - "backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - ".github/workflows/google-ecosystem-tests.yml"
+      - ".github/workflow/google-ecosystem-tests.yml"
+      - "workflow/google-ecosystem-tests.yml"
+      - "backend/.github/workflows/google-ecosystem-tests.yml"
+      - "backend/.github/workflow/google-ecosystem-tests.yml"
+      - "backend/workflow/google-ecosystem-tests.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: google-ecosystem-tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  google-ecosystem-python:
+    name: Google Ecosystem Python regression tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install backend test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Run top-level Google Ecosystem Python suite
+        env:
+          PYTHONPATH: .
+        run: python backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py google
+
+  google-ecosystem-php:
+    name: Google Ecosystem PHP contract tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python for cross-language contract checks
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Validate Google Ecosystem PHP syntax
+        run: |
+          php -l backend/global_ecosystem/google_ecosystem/manager.php
+          php -l backend/global_ecosystem/google_ecosystem/google_ecosystem.php
+          php -l backend/test/test_google_ecosystem/php/test_google_ecosystem.php
+          php -l backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
+      - name: Run Google Ecosystem PHP contract suite
+        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
+
+  verify-google-ecosystem-workflow-mirrors:
+    name: Verify Google Ecosystem workflow mirrors
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Verify canonical workflow copies
+        shell: bash
+        run: |
+          set -euo pipefail
+          source=".github/workflows/google-ecosystem-tests.yml"
+          for copy in \
+            .github/workflow/google-ecosystem-tests.yml \
+            workflow/google-ecosystem-tests.yml \
+            backend/.github/workflows/google-ecosystem-tests.yml \
+            backend/.github/workflow/google-ecosystem-tests.yml \
+            backend/workflow/google-ecosystem-tests.yml; do
+            test -f "${copy}"
+            cmp "${source}" "${copy}"
+          done
+          ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' \
+            "${source}" \
+            .github/workflow/google-ecosystem-tests.yml \
+            workflow/google-ecosystem-tests.yml \
+            backend/.github/workflows/google-ecosystem-tests.yml \
+            backend/.github/workflow/google-ecosystem-tests.yml \
+            backend/workflow/google-ecosystem-tests.yml

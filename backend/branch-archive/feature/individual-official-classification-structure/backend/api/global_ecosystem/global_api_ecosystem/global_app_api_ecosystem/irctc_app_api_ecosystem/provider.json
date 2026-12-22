@@ -1,0 +1,26 @@
+{
+  "id": "irctc",
+  "name": "IRCTC",
+  "category": "indian_app_provider",
+  "origin": "india",
+  "ecosystem_kind": "travel_booking",
+  "application_examples": "Rail booking and travel services",
+  "api_documentation_status": "NOT_VERIFIED",
+  "official_documentation_url": null,
+  "access_status": "MAY_REQUIRE_APPROVAL_OR_PARTNER_ACCESS",
+  "integration_status": "NOT_CONFIGURED",
+  "live_connection_verified": false,
+  "verification_note": "No official API documentation URL verified in this pass; do not infer public API availability.",
+  "layer": "API",
+  "package_status": "NOT_CONFIGURED",
+  "module_ids": [
+    "providers",
+    "authentication",
+    "clients",
+    "endpoints",
+    "adapters",
+    "schemas",
+    "rate_limits",
+    "webhooks"
+  ]
+}

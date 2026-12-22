@@ -1,0 +1,11 @@
+{
+  "module": "security",
+  "provider_id": "namecheap",
+  "ecosystem": "hosting",
+  "layer": "core",
+  "status": "STRUCTURE_READY",
+  "entrypoints": [
+    "manager.py",
+    "manager.php"
+  ]
+}

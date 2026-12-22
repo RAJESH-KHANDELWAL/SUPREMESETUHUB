@@ -1,0 +1,261 @@
+{
+  "provider": "Adobe",
+  "product_family": "Adobe Stock API",
+  "audit_date": "2026-12-21",
+  "audit_scope": "Adobe-owned public REST API documentation; operation-level route and method enumeration",
+  "status": "PUBLIC_DOCUMENTATION_ENDPOINT_AUDIT_COMPLETED_ACCOUNT_ACCESS_NOT_VERIFIED",
+  "canonical_rest_namespace": "https://stock.adobe.io/Rest",
+  "download_host": "https://stock.adobe.com/Rest",
+  "official_reference_urls": [
+    "https://developer.adobe.com/stock/docs/api/",
+    "https://developer.adobe.com/stock/docs/api/11-search-reference",
+    "https://developer.adobe.com/stock/docs/api/19-bulk-metadata-files-reference",
+    "https://developer.adobe.com/stock/docs/api/17-categorytree",
+    "https://developer.adobe.com/stock/docs/api/12-licensing-reference",
+    "https://developer.adobe.com/stock/docs/api/13-license-history",
+    "https://developer.adobe.com/stock/docs/api/license-history-report-csv-api",
+    "https://developer.adobe.com/stock/docs/getting-started/",
+    "https://developer.adobe.com/stock/docs/api/10-headers-for-api-calls"
+  ],
+  "operations": [
+    {
+      "id": "search_files_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Media/1/Search/Files",
+      "operation": "Search, filter, sort and paginate Stock assets",
+      "authentication": "x-api-key and x-Product required; IMS bearer token optional; token enables licensed-state data",
+      "source_url": "https://developer.adobe.com/stock/docs/api/11-search-reference",
+      "verified": true,
+      "notes": [
+        "At least one search_parameters value is required.",
+        "Maximum 100 assets per request; use offset pagination.",
+        "Explicitly set premium filter to false, true or all to avoid pagination count inconsistencies."
+      ]
+    },
+    {
+      "id": "search_files_post",
+      "method": "POST",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Media/1/Search/Files",
+      "operation": "Visual-similarity search using uploaded image data",
+      "authentication": "x-api-key and x-Product required; IMS bearer token optional",
+      "source_url": "https://developer.adobe.com/stock/docs/api/11-search-reference",
+      "verified": true,
+      "notes": [
+        "POST is documented only when using similar_image multipart image data.",
+        "Requires search_parameters[similar_image]=1.",
+        "If similar_url is specified, uploaded similar_image data is ignored."
+      ]
+    },
+    {
+      "id": "files_metadata_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Media/1/Files",
+      "operation": "Retrieve metadata for one or multiple asset IDs",
+      "authentication": "x-api-key and x-Product required; Authorization optional except when requesting is_licensed",
+      "source_url": "https://developer.adobe.com/stock/docs/api/19-bulk-metadata-files-reference",
+      "verified": true,
+      "notes": [
+        "ids is a comma-separated list; maximum 110 IDs.",
+        "By default only id is returned; result_columns[] selects metadata fields."
+      ]
+    },
+    {
+      "id": "category_tree_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Media/1/Search/CategoryTree",
+      "operation": "Retrieve top-level categories or children for category_id",
+      "authentication": "x-api-key and x-Product required; Authorization not required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/17-categorytree",
+      "verified": true,
+      "notes": [
+        "Category hierarchy can be traversed by requesting child category_id values.",
+        "Adobe describes this API as primarily maintained for backward compatibility; keyword search is generally preferred."
+      ]
+    },
+    {
+      "id": "content_info_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Libraries/1/Content/Info",
+      "operation": "Read purchase/licensing state for an asset",
+      "authentication": "x-api-key, x-Product and IMS bearer token required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/12-licensing-reference",
+      "verified": true,
+      "notes": [
+        "Requires content_id; license may be supplied to query a specific license type."
+      ]
+    },
+    {
+      "id": "content_license_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Libraries/1/Content/License",
+      "operation": "License an asset and retrieve purchase/download details",
+      "authentication": "x-api-key, x-Product and IMS bearer token required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/12-licensing-reference",
+      "verified": true,
+      "notes": [
+        "This is a purchase/licensing action and may consume quota or credits.",
+        "Check Member/Profile and existing license state before invoking; never retry blindly."
+      ]
+    },
+    {
+      "id": "content_license_post",
+      "method": "POST",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Libraries/1/Content/License",
+      "operation": "License an asset with enterprise license-reference metadata",
+      "authentication": "x-api-key, x-Product and IMS bearer token required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/12-licensing-reference",
+      "verified": true,
+      "notes": [
+        "POST is used when the enterprise account requires or allows license references in a JSON body.",
+        "This is a non-idempotent licensing action; do not auto-retry."
+      ]
+    },
+    {
+      "id": "member_profile_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Libraries/1/Member/Profile",
+      "operation": "Read member/org licensing capability, quota and purchase options",
+      "authentication": "x-api-key, x-Product and IMS bearer token required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/12-licensing-reference",
+      "verified": true,
+      "notes": [
+        "Use before licensing to determine quota and purchase options."
+      ]
+    },
+    {
+      "id": "member_license_history_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/Libraries/1/Member/LicenseHistory",
+      "operation": "Retrieve previously licensed assets and download links",
+      "authentication": "x-api-key, x-Product and IMS bearer token required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/13-license-history",
+      "verified": true,
+      "notes": [
+        "Legacy history endpoint; supports pagination and optional all=true for organization-wide history.",
+        "Adobe recommends CSV API for larger exports."
+      ]
+    },
+    {
+      "id": "licensed_asset_download_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.com/Rest",
+      "path": "/Libraries/Download/{id}/{license}",
+      "operation": "Download an already licensed asset",
+      "authentication": "No auth headers; token query parameter required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/12-licensing-reference",
+      "verified": true,
+      "notes": [
+        "Use the exact download URL returned by Content/License; do not predict the license path integer.",
+        "Token is passed as query parameter, not Authorization header; auth header may break download.",
+        "Response may be a 302 redirect to a signed URL or a direct file response."
+      ]
+    },
+    {
+      "id": "enterprise_report_csv_create_post",
+      "method": "POST",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/1/Enterprise/ReportCsv/Reports",
+      "operation": "Create organization license-history CSV export job",
+      "authentication": "x-api-key, x-Product and IMS bearer token required; organization admin integration required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/license-history-report-csv-api",
+      "verified": true,
+      "notes": [
+        "Date range required; async default returns 201 and report ID; immediate mode can return 200.",
+        "Maximum date range 5 years; one active job per org; 4-hour active-job window."
+      ]
+    },
+    {
+      "id": "enterprise_report_csv_list_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/1/Enterprise/ReportCsv/Reports",
+      "operation": "List organization report jobs from the last 7 days",
+      "authentication": "x-api-key, x-Product and IMS bearer token required; organization admin integration required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/license-history-report-csv-api",
+      "verified": true,
+      "notes": [
+        "Returns non-expired jobs for the organization, newest first."
+      ]
+    },
+    {
+      "id": "enterprise_report_csv_details_get",
+      "method": "GET",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/1/Enterprise/ReportCsv/Reports/{enterprise_report_id}",
+      "operation": "Poll report job status and retrieve result download URLs",
+      "authentication": "x-api-key, x-Product and IMS bearer token required; organization admin integration required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/license-history-report-csv-api",
+      "verified": true,
+      "notes": [
+        "Presigned S3 result URLs are temporary output artifacts, not additional Adobe Stock API endpoints.",
+        "Job records and URLs are visible for 7 days."
+      ]
+    },
+    {
+      "id": "enterprise_report_csv_delete",
+      "method": "DELETE",
+      "base_url": "https://stock.adobe.io/Rest",
+      "path": "/1/Enterprise/ReportCsv/Reports/{enterprise_report_id}",
+      "operation": "Delete an organization report job record",
+      "authentication": "x-api-key, x-Product and IMS bearer token required; organization admin integration required",
+      "source_url": "https://developer.adobe.com/stock/docs/api/license-history-report-csv-api",
+      "verified": true,
+      "notes": [
+        "Deletes job record; does not represent deletion of underlying licensed assets."
+      ]
+    }
+  ],
+  "audit_summary": {
+    "documented_method_path_operations": 14,
+    "distinct_api_paths": 10,
+    "method_breakdown": {
+      "GET": 10,
+      "POST": 3,
+      "DELETE": 1
+    },
+    "includes_legacy_endpoint": true,
+    "includes_enterprise_only_report_csv": true,
+    "includes_download_delivery_endpoint": true,
+    "endpoint_enumeration": "All method/path operations exposed by the public Adobe Stock API reference pages reviewed in this audit; not a claim about private/undocumented endpoints.",
+    "public_documentation_audit_complete": true,
+    "account_entitlement_verified": false,
+    "credentials_verified": false,
+    "live_api_smoke_tested": false
+  },
+  "authentication_and_access": {
+    "required_identification_headers": [
+      "x-api-key",
+      "x-Product"
+    ],
+    "bearer_token_required_for": [
+      "Content/Info",
+      "Content/License",
+      "Member/Profile",
+      "Member/LicenseHistory",
+      "Enterprise Report CSV"
+    ],
+    "bearer_token_optional_for": [
+      "Search/Files",
+      "Media/Files",
+      "CategoryTree"
+    ],
+    "download_authentication": "token query parameter on the returned download URL; do not send Authorization header",
+    "access_gate": "Since November 2024 Adobe Stock API access is limited to Stock for Enterprise customers and approved Adobe Affiliates/program participants, subject to applicable approval and organization role requirements.",
+    "source_url": "https://developer.adobe.com/stock/docs/getting-started/"
+  },
+  "exclusions_and_caveats": [
+    "Do not include Adobe Stock Contributor sales analytics, top-seller data, upload, or contributor content-management endpoints; Adobe explicitly says these APIs are not available.",
+    "Do not count presigned S3 result URLs or thumbnail/content CDN URLs as Adobe Stock REST API endpoints.",
+    "Do not treat the Content/License GET/POST operation as safe to retry automatically.",
+    "The endpoint audit is documentation-level only; no account credentials, entitlement, token issuance, or live API call has been verified."
+  ]
+}

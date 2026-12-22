@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Play Books",
+    "slug": "google_play_books",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Books API v1 reference",
+      "url": "https://developers.google.com/books/docs/v1/reference",
+      "source_owner": "Google",
+      "evidence": "The public Google Books API provides volume search/retrieval and bookshelf resources, including authorized My Library methods. This does not expose the consumer Play Books storefront or purchase-management APIs."
+    },
+    {
+      "name": "Google Books APIs overview",
+      "url": "https://developers.google.com/books/docs/overview",
+      "source_owner": "Google",
+      "evidence": "Defines the Google Books API family as the Books API plus Embedded Viewer API and distinguishes programmatic volume/bookshelf operations from embedded book viewing. It does not establish a consumer Play Books purchase or storefront-management API."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. API key or instance-specific authentication, billing, authorization and product eligibility remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

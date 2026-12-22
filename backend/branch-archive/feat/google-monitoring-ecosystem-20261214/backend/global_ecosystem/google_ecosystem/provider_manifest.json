@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "provider": {
+    "id": "google",
+    "name": "Google",
+    "canonical_root": "backend/global_ecosystem/google_ecosystem"
+  },
+  "architecture": {
+    "name": "GOOGLE PROVIDER CANONICAL SEVEN-LAYER ARCHITECTURE",
+    "version": "1.0.0",
+    "status": "REPOSITORY_DEFINED_NOT_GOOGLE_PUBLISHED"
+  },
+  "layers": [
+    {
+      "order": 1,
+      "id": "core",
+      "name": "GOOGLE CORE ECOSYSTEM",
+      "path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem",
+      "owns": [
+        "provider_product_identity",
+        "canonical_ids",
+        "taxonomy",
+        "capabilities",
+        "contracts",
+        "policy",
+        "lifecycle_metadata"
+      ]
+    },
+    {
+      "order": 2,
+      "id": "api",
+      "name": "GOOGLE API ECOSYSTEM",
+      "path": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem",
+      "owns": [
+        "official_api_discovery",
+        "verified_api_contracts",
+        "authentication_boundaries",
+        "sdk_client_adapters",
+        "transport",
+        "quotas",
+        "api_errors"
+      ]
+    },
+    {
+      "order": 3,
+      "id": "database",
+      "name": "GOOGLE DATABASE ECOSYSTEM",
+      "path": "backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem",
+      "owns": [
+        "data_models",
+        "schemas",
+        "repositories",
+        "queries",
+        "indexes",
+        "transactions",
+        "migrations",
+        "consistency"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "storage",
+      "name": "GOOGLE STORAGE ECOSYSTEM",
+      "path": "backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem",
+      "owns": [
+        "durable_objects",
+        "files",
+        "blocks",
+        "snapshots",
+        "backups",
+        "replication",
+        "retention",
+        "storage_metadata"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "engine",
+      "name": "GOOGLE ENGINE ECOSYSTEM",
+      "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem",
+      "owns": [
+        "execution",
+        "compute",
+        "job_scheduling",
+        "processing",
+        "dispatch",
+        "query_execution",
+        "runtime_coordination"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "server",
+      "name": "GOOGLE SERVER ECOSYSTEM",
+      "path": "backend/server/global_ecosystem/global_server_ecosystem/google_server_ecosystem",
+      "owns": [
+        "hosting",
+        "infrastructure",
+        "deployment",
+        "networking",
+        "process_lifecycle",
+        "health",
+        "scaling",
+        "availability"
+      ]
+    },
+    {
+      "order": 7,
+      "id": "cloud",
+      "name": "GOOGLE CLOUD ECOSYSTEM",
+      "path": "backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem",
+      "owns": [
+        "cloud_product_catalogue",
+        "service_categories",
+        "cloud_integration_metadata"
+      ]
+    }
+  ],
+  "official_sources": [
+    {
+      "source_id": "google_products",
+      "url": "https://about.google/products/",
+      "scope": "Google products and services"
+    },
+    {
+      "source_id": "google_cloud_products",
+      "url": "https://cloud.google.com/products",
+      "scope": "Google Cloud commercial product catalogue"
+    },
+    {
+      "source_id": "google_cloud_documentation_product_list",
+      "url": "https://docs.cloud.google.com/docs/product-list",
+      "scope": "Google Cloud documentation product references"
+    },
+    {
+      "source_id": "google_developer_products",
+      "url": "https://developers.google.com/products",
+      "scope": "Google developer products"
+    },
+    {
+      "source_id": "google_api_discovery_directory",
+      "url": "https://www.googleapis.com/discovery/v1/apis",
+      "scope": "Published Google API discovery metadata"
+    },
+    {
+      "source_id": "google_workspace_developer_products",
+      "url": "https://developers.google.com/workspace/products",
+      "scope": "Google Workspace developer products"
+    }
+  ],
+  "evidence_policy": {
+    "separate_source_datasets": true,
+    "retain_source_url": true,
+    "retain_retrieval_date": true,
+    "do_not_sum_overlapping_catalogues": true,
+    "do_not_infer_api_or_live_connectivity": true
+  },
+  "security": {
+    "secrets_in_repository": false,
+    "live_google_connection_verified": false,
+    "least_privilege_required": true,
+    "consent_required_where_applicable": true
+  },
+  "mapping_rule": "Map each offering only to technically and officially evidenced applicable layers; do not force every product into every layer.",
+  "status": "ARCHITECTURE_REGISTERED_NOT_LIVE_CONNECTED"
+}

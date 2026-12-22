@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google reCAPTCHA Enterprise API",
+    "slug": "google_recaptcha",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; API mapping only. Related Accounts is Pre-GA and requires an Enterprise subscription; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "reCAPTCHA Enterprise REST reference",
+      "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents project keys, key metrics and policies, IP overrides, legacy key migration and related account group resources."
+    },
+    {
+      "name": "reCAPTCHA Enterprise Assessments REST resource",
+      "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest/v1/projects.assessments",
+      "source_owner": "Google",
+      "evidence": "Creates and annotates risk assessments for events; assessment responses include token properties and risk analysis."
+    },
+    {
+      "name": "reCAPTCHA Enterprise FirewallPolicies REST resource",
+      "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest/v1/projects.firewallpolicies",
+      "source_owner": "Google",
+      "evidence": "Creates, deletes, gets, lists, patches and reorders project firewall policies."
+    },
+    {
+      "name": "reCAPTCHA Enterprise RelatedAccountGroups REST resource",
+      "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest/v1/projects.relatedaccountgroups",
+      "source_owner": "Google",
+      "evidence": "Lists groups of related accounts; Google documents this Related Accounts feature as Enterprise-subscription and Pre-GA limited."
+    },
+    {
+      "name": "reCAPTCHA Enterprise RelatedAccountGroupMemberships REST resource",
+      "url": "https://docs.cloud.google.com/recaptcha/docs/reference/rest/v1/projects.relatedaccountgroups.memberships",
+      "source_owner": "Google",
+      "evidence": "Lists memberships within a related-account group; access is subject to Related Accounts feature availability."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official REST API evidence is mapped. Related Accounts is an Enterprise-subscription Pre-GA feature. No executable ENGINE adapter, OAuth authorization or live connection is claimed."
+  }
+}

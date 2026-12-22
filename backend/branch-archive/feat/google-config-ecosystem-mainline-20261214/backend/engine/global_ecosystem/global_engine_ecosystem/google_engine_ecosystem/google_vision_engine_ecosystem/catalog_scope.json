@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Cloud Vision",
+    "slug": "vision",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not Google's published taxonomy. Official API evidence supports capability mapping only; no live integration is implied.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Cloud Vision official REST API reference",
+      "url": "https://cloud.google.com/vision/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Official Cloud Vision API v1 REST reference documents image and file annotation methods, asynchronous batch processing, operations and product search resource groups."
+    },
+    {
+      "name": "Vision API Product Search REST reference",
+      "url": "https://docs.cloud.google.com/vision/product-search/docs/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents Product Search resources including product sets and product operations alongside Vision annotation resources."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No ENGINE component count asserted; API resource documentation is not a count of repository implementation components.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "This package is a metadata and contract scaffold. No Google internal engine, executable provider adapter, OAuth authorization or live connection is claimed."
+  }
+}

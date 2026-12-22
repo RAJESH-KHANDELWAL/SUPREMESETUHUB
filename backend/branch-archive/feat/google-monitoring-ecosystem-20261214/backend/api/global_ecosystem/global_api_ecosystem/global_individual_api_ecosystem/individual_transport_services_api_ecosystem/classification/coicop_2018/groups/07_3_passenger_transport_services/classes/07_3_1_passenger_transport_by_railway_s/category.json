@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "07.3.1",
+  "title": "Passenger transport by railway (S)",
+  "level": "class",
+  "parent_code": "07.3",
+  "children": [
+    {
+      "code": "07.3.1.1",
+      "title": "Passenger transport by train (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "07.3.1.2",
+      "title": "Passenger transport by rapid transit and tram (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "API",
+  "status": "taxonomy_scaffold_only",
+  "contract": "API transport contract not implemented by this taxonomy record."
+}

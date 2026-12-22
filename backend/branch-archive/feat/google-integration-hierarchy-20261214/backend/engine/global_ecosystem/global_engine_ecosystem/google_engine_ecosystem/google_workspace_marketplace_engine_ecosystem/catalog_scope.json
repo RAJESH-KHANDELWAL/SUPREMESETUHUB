@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Workspace Marketplace",
+    "slug": "google_workspace_marketplace",
+    "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "CORE/API/ENGINE/SERVER/STORAGE/DATABASE is a repository-defined technical view, not a Google-published taxonomy.",
+  "mapping_status": "OFFICIAL_TECHNICAL_EVIDENCE_FOUND",
+  "official_sources": [
+    {
+      "name": "Google Workspace Marketplace API REST reference",
+      "url": "https://developers.google.com/workspace/marketplace/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents licensing and billing integration resources for Workspace Marketplace applications, including customer and user license information. Deprecated install-tracking methods should not be treated as current."
+    },
+    {
+      "name": "Google Workspace Marketplace userLicense REST resource",
+      "url": "https://developers.google.com/workspace/marketplace/reference/rest/v2/userLicense",
+      "source_owner": "Google",
+      "evidence": "Documents user license state, enabled status and the userLicense.get method for determining whether a domain user may use a Marketplace app."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No product-specific ENGINE component count asserted.",
+  "execution_boundary": {
+    "adapter_status": "NOT_CONFIGURED",
+    "live_connection_verified": false,
+    "implementation_note": "Official API evidence is mapped only. Required marketplace licensing privileges or user consent/OAuth scopes and supported data types remain prerequisites; no ENGINE adapter or live connection is claimed."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "classification": "COICOP 2018",
+  "code": "13.3.0",
+  "title": "Social protection (S)",
+  "level": "class",
+  "parent_code": "13.3",
+  "children": [
+    {
+      "code": "13.3.0.1",
+      "title": "Child care services (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "13.3.0.2",
+      "title": "Non-medical retirement homes for elderly persons and non-medical residences for disabled persons (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "13.3.0.3",
+      "title": "Services to maintain persons in their private homes (S)",
+      "level": "subclass"
+    },
+    {
+      "code": "13.3.0.9",
+      "title": "Other social protection services (S)",
+      "level": "subclass"
+    }
+  ],
+  "source": "https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt",
+  "layer": "CORE",
+  "status": "taxonomy_scaffold_only",
+  "contract": "Canonical classification and provider-neutral domain metadata; no live execution is implied."
+}

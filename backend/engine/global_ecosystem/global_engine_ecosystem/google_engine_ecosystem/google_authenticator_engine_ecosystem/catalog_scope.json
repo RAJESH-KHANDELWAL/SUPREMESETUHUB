@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Authenticator",
+    "slug": "authenticator",
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+  },
+  "ecosystem": [
+    "engine"
+  ],
+  "classification_note": "Repository-defined technical view; not a Google-published taxonomy.",
+  "mapping_status": "NO_PUBLIC_API_DOCUMENTED",
+  "official_sources": [
+    {
+      "name": "Google Account Help — Google Authenticator setup",
+      "url": "https://support.google.com/accounts/answer/1066447?hl=en",
+      "source_owner": "Google",
+      "evidence": "Describes user-facing one-time-code generation and encrypted code synchronization. It does not document a public API for reading, exporting or administering authenticator secrets.",
+      "evidence_type": "HELP_CENTER_PRODUCT_DOCUMENTATION",
+      "evidence_role": "DISPOSITION_SUPPORT"
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No component count asserted; populate only from product-specific official technical documentation.",
+  "mapping_status_reason": "Google Authenticator is a user-facing TOTP authenticator app. No public Google Authenticator product API for reading or managing codes/accounts was found; do not infer access to authenticator secrets.",
+  "execution_boundary": {
+    "adapter_status": "NOT_APPLICABLE",
+    "live_connection_verified": false,
+    "implementation_note": "No public product-specific developer API was identified in the official documentation review. Do not create a speculative adapter or treat consumer product web endpoints as supported APIs."
+  }
+}

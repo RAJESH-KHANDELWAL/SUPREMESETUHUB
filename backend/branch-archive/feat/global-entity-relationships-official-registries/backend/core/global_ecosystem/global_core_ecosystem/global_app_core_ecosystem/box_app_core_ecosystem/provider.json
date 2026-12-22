@@ -1,0 +1,23 @@
+{
+  "provider_id": "box",
+  "provider_name": "Box",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "enterprise_content",
+  "application_examples": "Content management and collaboration",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

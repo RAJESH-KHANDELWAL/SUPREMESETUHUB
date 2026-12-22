@@ -1,0 +1,14 @@
+
+services:
+  - type: web
+    name: main-base-foundation-api
+    runtime: python
+    plan: free
+    branch: main
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: python -m backend.start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: SUPREME_CONTROL_TOKEN
+        sync: false

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "provider": "Google",
+  "layer": "CORE",
+  "classification": "official_public_source_register_for_repository_mapping",
+  "source_policy": "Use Google-owned public sources. Source listings support public capability mapping only; they do not prove private Google internals or live connectivity.",
+  "sources": [
+    {
+      "name": "Google Products",
+      "url": "https://about.google/products/",
+      "owner": "Google",
+      "purpose": "Google's public products and services directory; source categories can overlap."
+    },
+    {
+      "name": "Google Developers Products",
+      "url": "https://developers.google.com/products",
+      "owner": "Google",
+      "purpose": "Developer products, tools and platforms; distinguish products from tools and programs."
+    },
+    {
+      "name": "Google Workspace Developer Products",
+      "url": "https://developers.google.com/workspace/products",
+      "owner": "Google",
+      "purpose": "Workspace apps, APIs, add-ons and extensions; not every entry is a separate product."
+    }
+  ],
+  "evidence_rules": [
+    "Keep official source facts separate from repository-defined architecture labels.",
+    "Do not treat APIs, SDKs, methods, features or versions as separate products.",
+    "Record product-specific applicability as applicable, not_applicable or pending_verification.",
+    "Do not claim a live integration unless authentication and a real request have been verified."
+  ]
+}

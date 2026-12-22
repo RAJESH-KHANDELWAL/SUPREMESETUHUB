@@ -1,0 +1,23 @@
+{
+  "provider_id": "slack",
+  "provider_name": "Slack",
+  "category": "app_provider",
+  "origin": "global",
+  "ecosystem_kind": "communication",
+  "application_examples": "Team messaging and workflows",
+  "layer": "CORE",
+  "package_status": "CATALOG_ONLY",
+  "live_connection_verified": false,
+  "module_ids": [
+    "authentication",
+    "capabilities",
+    "docs",
+    "events",
+    "lifecycle",
+    "models",
+    "schemas",
+    "security",
+    "services",
+    "tests"
+  ]
+}

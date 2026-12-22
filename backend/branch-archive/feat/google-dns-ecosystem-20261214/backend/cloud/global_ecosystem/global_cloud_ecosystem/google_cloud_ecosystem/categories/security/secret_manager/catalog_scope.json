@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "provider": "Google Cloud",
+  "product": {
+    "name": "Secret Manager",
+    "slug": "secret_manager"
+  },
+  "category": {
+    "id": "security",
+    "name": "Security"
+  },
+  "evidence": {
+    "status": "LISTED_IN_OFFICIAL_GOOGLE_CLOUD_DOCUMENTATION_REFERENCE",
+    "source_name": "Google Cloud products at a glance",
+    "source_url": "https://docs.cloud.google.com/docs/product-list",
+    "source_page_last_updated": "2026-11-02",
+    "retrieved_on": "2026-12-04"
+  },
+  "implementation_status": "CATALOG_ONLY",
+  "technical_mapping_status": "NOT_YET_MAPPED",
+  "safety_note": "This metadata record is not proof of an enabled API, active subscription, project entitlement, deployed resource or live connection."
+}

@@ -1,0 +1,156 @@
+{
+  "provider": "adobe",
+  "family_id": "experience_platform",
+  "display_name": "Adobe Experience Platform APIs",
+  "status": "OFFICIAL_ENDPOINT_CATALOG_PARTIAL_ACCOUNT_ENTITLEMENT_PENDING",
+  "base_url_environment_variable": "ADOBE_EXPERIENCE_PLATFORM_BASE_URL",
+  "base_url_status": "MUST_BE_SET_FROM_CURRENT_OFFICIAL_PRODUCT_DOCUMENTATION",
+  "authentication": "Adobe OAuth; grant and scopes are product/account dependent",
+  "endpoint_catalog": [
+    {
+      "method": "GET",
+      "path": "/batches",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/list-objects",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/dataSetFiles",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/list-objects",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/dataSets",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/list-objects",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/{OBJECT_TYPE}/{OBJECT_ID}",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/look-up-object",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/dataSets",
+      "base_url": "https://platform.adobe.io/data/foundation/catalog",
+      "api_family": "Catalog Service",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/create-dataset",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "POST",
+      "path": "/batches",
+      "base_url": "https://platform.adobe.io/data/foundation/import",
+      "api_family": "Batch Ingestion",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/catalog/api/create-batch",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "PUT",
+      "path": "/batches/{BATCH_ID}/datasets/{DATASET_ID}/files/{FILE_NAME}",
+      "base_url": "https://platform.adobe.io/data/foundation/import",
+      "api_family": "Batch Ingestion",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/ingestion/batch/api-overview",
+      "verified_against_official_docs": true
+    },
+    {
+      "method": "GET",
+      "path": "/batches/{BATCH_ID}/files",
+      "base_url": "https://platform.adobe.io/data/foundation/export",
+      "api_family": "Data Access API (deprecated)",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/api",
+      "verified_against_official_docs": true,
+      "deprecated": true,
+      "lifecycle_status": "DEPRECATED_USE_DESTINATIONS_FOR_DATA_EXPORT"
+    },
+    {
+      "method": "GET",
+      "path": "/files/{FILE_ID}",
+      "base_url": "https://platform.adobe.io/data/foundation/export",
+      "api_family": "Data Access API (deprecated)",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/api",
+      "verified_against_official_docs": true,
+      "deprecated": true,
+      "lifecycle_status": "DEPRECATED_USE_DESTINATIONS_FOR_DATA_EXPORT"
+    },
+    {
+      "method": "GET",
+      "path": "/files/{FILE_ID}?path={FILE_NAME}",
+      "base_url": "https://platform.adobe.io/data/foundation/export",
+      "api_family": "Data Access API (deprecated)",
+      "source_url": "https://experienceleague.adobe.com/en/docs/experience-platform/data-access/api",
+      "verified_against_official_docs": true,
+      "deprecated": true,
+      "lifecycle_status": "DEPRECATED_USE_DESTINATIONS_FOR_DATA_EXPORT"
+    }
+  ],
+  "endpoint_catalog_status": "PARTIAL_OFFICIAL_CATALOG_SERVICE_BATCH_INGESTION_AND_DEPRECATED_DATA_ACCESS",
+  "live_connection_verified": false,
+  "entitlement_verified": false,
+  "notes": [
+    "Do not infer endpoint availability from the product name.",
+    "Use only documented endpoints enabled for the Adobe organization.",
+    "No credentials, tokens, or customer data belong in this file.",
+    "Official public documentation has been identified; this does not establish the user's subscription, Developer Console availability, product profile, quota, or live API access.",
+    "Do not hardcode endpoints, scopes, regions, versions, or credentials unless confirmed in the linked current official API reference and the user's Adobe project.",
+    "Adobe's official Experience Platform API reference is a collection of distinct API specifications. Select target API subfamilies before cataloging routes; no universal endpoint list is inferred.",
+    "Scope expanded to the full official Adobe Experience Platform API reference index; each subfamily must be enumerated from its own current Adobe API reference, including its own base path, version, methods, schemas and permissions. Do not collapse them into one guessed base URL.",
+    "Verified routes currently cover Catalog Service and Batch Ingestion. The generic Catalog lookup route uses {OBJECT_TYPE} values batches, dataSets, or dataSetFiles; it is not a dataset-only route. Data Access and all other indexed API subfamilies remain to be enumerated.",
+    "Data Access API routes are included only as legacy/deprecated reference entries. Adobe's current guide explicitly marks Data Access API deprecated and recommends Destinations for data export; do not select these routes for new integrations.",
+    "Data Access endpoints are legacy/deprecated only; Adobe's current guide (updated 2026-10-21) recommends Destinations for data export. They are retained for migration/compatibility visibility, not recommended for new builds.",
+    "The 27 indexed subfamilies are not equivalent to 27 completed endpoint catalogs. Catalog Service and Batch Ingestion are currently enumerated; each remaining API needs its own official reference, base URL, auth headers, schemas and permissions before routes are added."
+  ],
+  "official_documentation_url": "https://developer.adobe.com/experience-platform-apis/",
+  "official_authentication_or_setup_url": "https://developer.adobe.com/experience-platform-apis/",
+  "api_version_and_deployment": "Multiple API families; version and endpoint base URL must be taken from each linked API reference, not assigned one version to the whole platform.",
+  "entitlement_and_product_profile_status": "NOT_VERIFIED_FOR_USER_ORGANIZATION",
+  "entitlement_notes": "Experience Platform organization/environment, sandbox and product profile permissions must be confirmed per API.",
+  "api_subfamilies": [
+    "Access Control",
+    "Audit Query",
+    "Batch Ingestion",
+    "Catalog Service",
+    "Data Access",
+    "Data Distiller Authorization",
+    "Data Hygiene",
+    "Data Prep",
+    "Dataset Service",
+    "Destination Authoring (Destination SDK)",
+    "Flow Service - Sources",
+    "Flow Service - Destinations",
+    "Identity Service",
+    "MTLS Service",
+    "Observability Insights",
+    "Policy Service",
+    "Privacy Service",
+    "Query Service",
+    "Reactor",
+    "Real-Time Customer Profile",
+    "Sandbox",
+    "Schema Registry",
+    "Segmentation Service",
+    "Sensei Machine Learning",
+    "Streaming Ingestion",
+    "Unified Tags",
+    "Edge Network"
+  ],
+  "endpoint_catalog_count": 10,
+  "catalog_audit": {
+    "audit_scope": "official_public_documentation_only",
+    "audited_on": "2026-12-19",
+    "endpoint_count": 10,
+    "completeness": "PARTIAL_NOT_FULL_REFERENCE_ENUMERATION",
+    "account_entitlement_verified": false,
+    "live_connection_verified": false
+  }
+}
