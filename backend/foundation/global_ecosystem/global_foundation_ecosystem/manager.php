@@ -2,38 +2,36 @@
 /** Backend Global Foundation Ecosystem PHP manager */
 final class BackendGlobalFoundationEcosystemManager {
     public const NAME = 'BACKEND GLOBAL FOUNDATION ECOSYSTEM';
-    public const VERSION = '1.3.0';
+    public const VERSION = '1.4.0';
     private const FOUNDATION_DOMAINS = [
-        'android', 'os', 'backup', 'rebackup', 'recovery', 'rerecovery',
-        'database', 'redatabase', 'history', 'rehistory', 'storage',
-        'restorage', 'sync', 'resync',
+        'android', 'backup', 'database', 'history', 'operating_system',
+        'rebackup', 'recovery', 'redatabase', 'rehistory', 'rerecovery',
+        'restorage', 'resync', 'storage', 'sync',
     ];
-
     public function health(): array {
-        $p = __DIR__;
+        $root = __DIR__;
         $checks = [
-            '__init__.py' => is_file($p . '/__init__.py'),
-            'manager.py' => is_file($p . '/manager.py'),
-            'manager.php' => is_file($p . '/manager.php'),
+            '__init__.py' => is_file($root . '/__init__.py'),
+            'manager.py' => is_file($root . '/manager.py'),
+            'manager.php' => is_file($root . '/manager.php'),
         ];
-        $presentDomainCount = 0;
-
+        $present = 0;
         foreach (self::FOUNDATION_DOMAINS as $name) {
-            $package = $p . '/' . $name . '/global_ecosystem/global_' . $name . '_ecosystem';
-            $present = is_dir($package);
-            $checks['domain_' . $name] = $present;
-            if ($present) {
-                $presentDomainCount++;
+            $package = $root . '/' . $name . '/global_ecosystem/global_' . $name . '_ecosystem';
+            $exists = is_dir($package);
+            $present += $exists ? 1 : 0;
+            $checks['domain_' . $name] = $exists;
+            foreach (['__init__.py', 'manager.py', 'manager.php'] as $file) {
+                $checks['domain_' . $name . '_' . $file] = is_file($package . '/' . $file);
             }
         }
-
         return [
             'name' => self::NAME,
             'version' => self::VERSION,
             'status' => 'READY',
             'expected_domain_count' => count(self::FOUNDATION_DOMAINS),
-            'present_domain_count' => $presentDomainCount,
-            'implementation_status' => 'STRUCTURE_SCAFFOLD_ONLY',
+            'present_domain_count' => $present,
+            'implementation_status' => 'MIXED_INTEGRATION_AND_SCAFFOLD',
             'provider_operations_enabled' => false,
             'checks' => $checks,
             'healthy' => !in_array(false, $checks, true),

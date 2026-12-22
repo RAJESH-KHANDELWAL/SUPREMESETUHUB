@@ -2,16 +2,16 @@
 from pathlib import Path
 
 FOUNDATION_DOMAINS = (
-    "android", "os", "backup", "rebackup", "recovery", "rerecovery",
-    "database", "redatabase", "history", "rehistory", "storage",
-    "restorage", "sync", "resync",
+    "android", "backup", "database", "history", "operating_system",
+    "rebackup", "recovery", "redatabase", "rehistory", "rerecovery",
+    "restorage", "resync", "storage", "sync",
 )
 
 
 class GlobalFoundationEcosystemManager:
     NAME = "BACKEND GLOBAL FOUNDATION ECOSYSTEM"
-    VERSION = "1.3.0"
-    IMPLEMENTATION_STATUS = "STRUCTURE_SCAFFOLD_ONLY"
+    VERSION = "1.4.0"
+    IMPLEMENTATION_STATUS = "MIXED_INTEGRATION_AND_SCAFFOLD"
 
     def __init__(self):
         self.root = Path(__file__).resolve().parent
@@ -26,21 +26,24 @@ class GlobalFoundationEcosystemManager:
             name: (self.root / name).is_file()
             for name in ("__init__.py", "manager.py", "manager.php")
         }
+        domain_details = {}
         for name in FOUNDATION_DOMAINS:
             package = self.root / name / "global_ecosystem" / f"global_{name}_ecosystem"
+            files = {item: (package / item).is_file() for item in ("README.md", "__init__.py", "manager.py", "manager.php")}
+            domain_details[name] = files
             checks[f"domain_{name}"] = package.is_dir()
-
-        present_domain_count = sum(
-            checks[f"domain_{name}"] for name in FOUNDATION_DOMAINS
-        )
+            checks[f"domain_{name}_package_init"] = files["__init__.py"]
+            checks[f"domain_{name}_python_manager"] = files["manager.py"]
+            checks[f"domain_{name}_php_manager"] = files["manager.php"]
         return {
             "name": self.NAME,
             "version": self.VERSION,
             "status": self.status,
             "expected_domain_count": len(FOUNDATION_DOMAINS),
-            "present_domain_count": present_domain_count,
+            "present_domain_count": sum(checks[f"domain_{name}"] for name in FOUNDATION_DOMAINS),
             "implementation_status": self.IMPLEMENTATION_STATUS,
             "provider_operations_enabled": False,
+            "domain_files": domain_details,
             "checks": checks,
             "healthy": all(checks.values()),
         }
