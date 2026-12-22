@@ -3,7 +3,7 @@
 ## 🪪 PROFILE IDENTITY
 
 - **DISPLAY NAME:** 👑 RAJESH KHANDELWAL OFFICIAL 👑
-- **USERNAME — DISPLAY FORMAT:** `RAJESHKHANDELWALOFFICIAL`
+- **USERNAME — DISPLAY FORMAT:** `RAJESH KHANDELWAL OFFICIAL`
 - **USERNAME — SYSTEM FORMAT:** `rajeshkhandelwalofficial`
 - **DOMAIN:** `rajeshkhandelwalofficial.com`
 - **PROFILE URL:** https://rajeshkhandelwalofficial.com
