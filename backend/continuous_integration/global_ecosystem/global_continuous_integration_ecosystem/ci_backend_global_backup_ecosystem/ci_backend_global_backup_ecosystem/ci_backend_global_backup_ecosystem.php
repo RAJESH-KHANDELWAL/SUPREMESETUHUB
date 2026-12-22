@@ -1,18 +1,8 @@
 <?php
 declare(strict_types=1);
+$slug = basename(__DIR__); $component = substr($slug, strlen('ci_backend_global_'), -strlen('_ecosystem'));
 $root = __DIR__;
-while (!is_file($root.'/backend/test/test_backend_global_foundation_ecosystem.php') && dirname($root)!==$root) $root=dirname($root);
-if (!is_file($root.'/backend/test/test_backend_global_foundation_ecosystem.php')) { fwrite(STDERR,"Repository root not found\n"); exit(2); }
-$name=basename(dirname(__DIR__));
-if (!preg_match('/^ci_backend_(?:global_)?([a-z]+)(?:_ecosystem)?$/',$name,$m)) { fwrite(STDERR,"Invalid CI directory: {$name}\n"); exit(2); }
-$domain=$m[1];
-$package=$root.'/backend/foundation/global_ecosystem/global_foundation_ecosystem/'.$domain.'/global_ecosystem/global_'.$domain.'_ecosystem';
-if (!is_dir($package)) { fwrite(STDERR,"Missing domain ecosystem: {$package}\n"); exit(2); }
-$test=$root.'/backend/test/test_backend_global_foundation_ecosystem.php';
-$manager=$root.'/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php';
-foreach ([$test,$manager] as $file) {
- if (!is_file($file)) { fwrite(STDERR,"Missing CI file: {$file}\n"); exit(2); }
- $status=0; passthru(escapeshellarg(PHP_BINARY).' -l '.escapeshellarg($file),$status); if($status!==0) exit($status);
-}
-$status=0; passthru(escapeshellarg(PHP_BINARY).' '.escapeshellarg($test),$status); if($status!==0) exit($status);
-echo strtoupper($name).": PASS\n";
+while (!is_file($root . '/backend/infrastructure/manager.php')) { $parent = dirname($root); if ($parent === $root) { fwrite(STDERR, "Repository root not found.\n"); exit(2); } $root = $parent; }
+$test = $root . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_' . $component . '_ecosystem/test_backend_global_' . $component . '_ecosystem.php';
+if (!is_file($test)) { fwrite(STDERR, "PHP test missing: {$test}\n"); exit(2); }
+passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($test), $status); exit($status);

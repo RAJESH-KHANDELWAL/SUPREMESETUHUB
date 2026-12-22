@@ -1,77 +1,50 @@
 name: BACKEND GLOBAL INFRASTRUCTURE ECOSYSTEM
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "backend/infrastructure/global_ecosystem/**"
-      - "test/**"
-      - "backend/test/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
-      - ".github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
-      - ".github/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
-      - "workflow/workflow_backend_global_infrastructure_ecosystem.yml"
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_**/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/**"
       - "backend/.github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
       - "backend/.github/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
       - "backend/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
-      - "backend/infrastructure/global_ecosystem/**"
-      - "test/**"
-      - "backend/test/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
-      - ".github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
-      - ".github/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
-      - "workflow/workflow_backend_global_infrastructure_ecosystem.yml"
-      - "backend/.github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
-      - "backend/.github/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_infrastructure_ecosystem.yml"
-  workflow_dispatch:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_**/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/**"
 permissions:
   contents: read
 concurrency:
-  group: ci_backend_global_infrastructure_ecosystem-${{ github.ref }}
+  group: ci_backend_global_infrastructure_ecosystem_\u0024{{ github.ref }}
   cancel-in-progress: true
 jobs:
-  repo_python:
-    name: Repo Python tests
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python -m pip install "pytest>=8,<9"
-      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.py
-  repo_php:
-    name: Repo PHP tests
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.3"
-          coverage: none
-      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.php
   backend_python:
-    name: Backend Python tests
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        component: [android, backup, billing, cdn, containers, database, dns, domains, email, firewall, ftp, history, hosting, integrations, ios, ipam, load_balancer, model, modules, monitoring, network, object_storage, os, rebackup, recovery, redatabase, rehistory, rerecovery, restorage, resync, security, server, ssl, storage, sync]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.py
+      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_\u0024{{ matrix.component }}_ecosystem/ci_backend_global_\u0024{{ matrix.component }}_ecosystem.py
   backend_php:
-    name: Backend PHP tests
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        component: [android, backup, billing, cdn, containers, database, dns, domains, email, firewall, ftp, history, hosting, integrations, ios, ipam, load_balancer, model, modules, monitoring, network, object_storage, os, rebackup, recovery, redatabase, rehistory, rerecovery, restorage, resync, security, server, ssl, storage, sync]
     steps:
       - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
           coverage: none
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_ecosystem.php
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_\u0024{{ matrix.component }}_ecosystem/ci_backend_global_\u0024{{ matrix.component }}_ecosystem.php

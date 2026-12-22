@@ -1,24 +1,8 @@
 <?php
 declare(strict_types=1);
-
-/** ANDROID ecosystem PHP CI entry point. */
-$root = getcwd();
-$suite = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, 'backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_android_ecosystem/php');
-if (!is_dir($suite)) {
-    fwrite(STDERR, "PHP test suite missing: {$suite}\n");
-    exit(1);
-}
-$tests = glob($suite . DIRECTORY_SEPARATOR . '*.php') ?: [];
-sort($tests, SORT_STRING);
-if ($tests === []) {
-    fwrite(STDERR, "No PHP tests found in {$suite}\n");
-    exit(1);
-}
-$failures = 0;
-foreach ($tests as $file) {
-    passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($file), $lint);
-    if ($lint !== 0) { $failures++; continue; }
-    passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($file), $status);
-    if ($status !== 0) $failures++;
-}
-exit($failures === 0 ? 0 : 1);
+$slug = basename(__DIR__); $component = substr($slug, strlen('ci_backend_global_'), -strlen('_ecosystem'));
+$root = __DIR__;
+while (!is_file($root . '/backend/infrastructure/manager.php')) { $parent = dirname($root); if ($parent === $root) { fwrite(STDERR, "Repository root not found.\n"); exit(2); } $root = $parent; }
+$test = $root . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_' . $component . '_ecosystem/test_backend_global_' . $component . '_ecosystem.php';
+if (!is_file($test)) { fwrite(STDERR, "PHP test missing: {$test}\n"); exit(2); }
+passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($test), $status); exit($status);
