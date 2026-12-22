@@ -1,0 +1,44 @@
+name: Backend Layer Connections
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'backend/foundation/**'
+      - 'backend/infrastructure/**'
+      - 'backend/continuous_integration/**'
+      - 'backend/test/**'
+      - 'frontend/foundation/**'
+      - 'frontend/infrastructure/**'
+      - 'backend/.github/workflows/backend-layer-connections.yml'
+  pull_request:
+    paths:
+      - 'backend/foundation/**'
+      - 'backend/infrastructure/**'
+      - 'backend/continuous_integration/**'
+      - 'backend/test/**'
+      - 'frontend/foundation/**'
+      - 'frontend/infrastructure/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  backend-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+      - name: Run backend connection tests
+        run: python -m unittest backend.test.test_backend_layer_connections
+      - name: Run backend connection CI
+        run: python backend/continuous_integration/ci_layer_connections.py
+      - name: Run backend PHP checks
+        run: php backend/test/test_backend_layer_connections.php
+      - name: Check PHP syntax
+        run: |
+          php -l backend/foundation/manager.php
+          php -l backend/infrastructure/manager.php
