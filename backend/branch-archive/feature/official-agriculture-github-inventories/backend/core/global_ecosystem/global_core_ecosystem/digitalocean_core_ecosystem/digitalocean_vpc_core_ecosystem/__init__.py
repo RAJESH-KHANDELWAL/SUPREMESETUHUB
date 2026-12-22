@@ -1,1 +1,0 @@
-"""VPC DigitalOcean CORE package."""

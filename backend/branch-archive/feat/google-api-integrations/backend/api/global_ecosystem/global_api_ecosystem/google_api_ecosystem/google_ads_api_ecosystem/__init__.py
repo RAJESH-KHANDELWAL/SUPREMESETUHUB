@@ -1,1 +1,0 @@
-"""ADS API ecosystem package."""

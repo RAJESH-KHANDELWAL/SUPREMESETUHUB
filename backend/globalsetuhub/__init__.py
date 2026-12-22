@@ -1,1 +1,0 @@
-"""GlobalSetuHub backend platform package."""

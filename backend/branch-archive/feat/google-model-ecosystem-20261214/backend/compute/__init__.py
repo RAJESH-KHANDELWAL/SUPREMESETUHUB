@@ -1,1 +1,0 @@
-"""Backend compute ecosystem namespace."""

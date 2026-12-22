@@ -1,1 +1,0 @@
-"""WebSetuHub backend platform package."""

@@ -1,1 +1,0 @@
-"""CodeSetuHub backend platform package."""

@@ -1,6 +1,0 @@
-"""Offline CORE facade: GoDaddy."""
-PROVIDER_ID="godaddy"
-PROVIDER_NAME="GoDaddy"
-CATEGORY="registrar"
-NETWORK_CALLS_ENABLED=False
-CREDENTIALS_CONFIGURED=False

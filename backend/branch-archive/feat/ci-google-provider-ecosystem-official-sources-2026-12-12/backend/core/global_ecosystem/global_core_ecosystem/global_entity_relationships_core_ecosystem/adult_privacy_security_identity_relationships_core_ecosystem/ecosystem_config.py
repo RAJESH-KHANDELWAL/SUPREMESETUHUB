@@ -1,8 +1,0 @@
-"""Category configuration for Adult Privacy Security Identity Relationships."""
-CATEGORY_KEY = "adult_privacy_security_identity_relationships"
-CATEGORY_NAME = "Adult Privacy Security Identity Relationships"
-ECOSYSTEM_ID = "ADULT-PRIVACY-SECURITY-IDENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
-PARENT_ECOSYSTEM_ID = "GLOBAL-ENTITY-RELATIONSHIPS-CORE-ECOSYSTEM"
-IMPLEMENTATION_LEVEL = "REFERENCE_MODULES"
-PERSISTENCE_ENABLED = False
-LIVE_INTEGRATION_VERIFIED = False

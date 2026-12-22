@@ -1,7 +1,0 @@
-"""Structural smoke test for MODEL ALIAS ecosystem."""
-from pathlib import Path
-
-def test_ci_python_and_php_entrypoints_exist():
-    root = Path.cwd()
-    assert (root / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_model_ecosystem/ci_backend_model_ecosystem.py").is_file()
-    assert (root / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_model_ecosystem/ci_backend_model_ecosystem.php").is_file()

@@ -1,3 +1,0 @@
-<?php
-/** adapters metadata for Oracle Cloud Infrastructure Developer API. */
-function get_oracle_cloud_developer_api_adapters_metadata(): array { return ['schema_version' => '1.0.0', 'ecosystem_id' => 'GLOBAL-DEVELOPER-ORACLE_CLOUD-ADAPTERS-API', 'provider_id' => 'oracle_cloud', 'module_id' => 'adapters', 'layer' => 'API', 'responsibility' => 'adapters integration contract metadata for Oracle Cloud Infrastructure; provider-specific endpoints and schemas require verification.', 'implementation_status' => 'METADATA_ONLY', 'integration_status' => 'NOT_CONFIGURED', 'network_calls_enabled' => false]; }

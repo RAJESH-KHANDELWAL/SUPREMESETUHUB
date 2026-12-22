@@ -1,1 +1,0 @@
-"""Global Authentication Ecosystem package."""
