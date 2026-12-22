@@ -10,6 +10,8 @@ INFRASTRUCTURE_ECOSYSTEM_DOMAINS = (
     "history", "rehistory", "os", "storage", "restorage", "sync", "resync",
 )
 DOMAIN_REQUIRED_FILES = {
+    "android": ("__init__.py", "controller.py", "manager.py", "model.py", "service.py"),
+    "os": ("__init__.py", "controller.py", "manager.py", "model.py", "service.py"),
     "database": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py"),
     "ftp": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py", "profiles.py"),
     "model": ("__init__.py", "README.md", "resource.py"),
