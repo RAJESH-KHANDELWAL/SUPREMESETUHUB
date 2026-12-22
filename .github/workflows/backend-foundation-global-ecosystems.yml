@@ -5,6 +5,7 @@ on:
   push:
     branches: [main]
     paths:
+      - ".github/workflows/backend-foundation-global-ecosystems.yml"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/android/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_android_ecosystem/**"
@@ -64,6 +65,7 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - ".github/workflows/backend-foundation-global-ecosystems.yml"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/android/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_android_ecosystem/**"
