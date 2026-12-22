@@ -19,7 +19,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: ci_backend_global_infrastructure_ecosystem_\u0024{{ github.ref }}
+  group: ci_backend_global_infrastructure_ecosystem_${{ github.ref }}
   cancel-in-progress: true
 jobs:
   backend_python:
@@ -34,7 +34,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_\u0024{{ matrix.component }}_ecosystem/ci_backend_global_\u0024{{ matrix.component }}_ecosystem.py
+      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_${{ matrix.component }}_ecosystem/ci_backend_global_${{ matrix.component }}_ecosystem.py
   backend_php:
     runs-on: ubuntu-latest
     strategy:
@@ -47,4 +47,4 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_\u0024{{ matrix.component }}_ecosystem/ci_backend_global_\u0024{{ matrix.component }}_ecosystem.php
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_${{ matrix.component }}_ecosystem/ci_backend_global_${{ matrix.component }}_ecosystem.php
