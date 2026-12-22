@@ -15,7 +15,7 @@ IDENTITY = {
     "group_id": "supreme-group-rajesh_khandelwal",
     "scope": "SUPREME",
     "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
-    "tagline": "GLOBAL BUSINESS COACH | INDEPENDENT BUSINESS CONSULTANT",
+    "tagline": "GLOBAL HUMANITY COACH | GLOBAL HUMANITY CONSULTANT & ADVISOR",
 }
 
 def get_identity() -> dict:
