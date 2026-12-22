@@ -1,0 +1,19 @@
+"""Structural directory check: frontend/continuous_integration -> backend/continuous_integration."""
+from pathlib import Path
+
+
+def check_connection():
+    current = Path(__file__).resolve()
+    root = next((p for p in current.parents if (p / "continuous_integration").is_dir() and (p / "backend").is_dir() and (p / "frontend").is_dir()), None)
+    if root is None:
+        return {"status": "FAIL", "reason": "Repository root not found"}
+    source = root / "frontend/continuous_integration"
+    target = root / "backend/continuous_integration"
+    missing = [str(p.relative_to(root)) for p in (source, target) if not p.is_dir()]
+    return {"status": "PASS" if not missing else "FAIL", "source": "frontend/continuous_integration", "target": "backend/continuous_integration", "missing": missing}
+
+
+if __name__ == "__main__":
+    result = check_connection()
+    print(result)
+    raise SystemExit(0 if result["status"] == "PASS" else 1)
