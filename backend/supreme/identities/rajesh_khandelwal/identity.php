@@ -12,5 +12,5 @@ return [
     'username' => 'RAJESHKHANDELWAL',
     'scope' => 'SUPREME',
     'status' => 'REGISTERED_METADATA',
-    'tagline' => 'GLOBAL BUSINESS COACH | INDEPENDENT BUSINESS CONSULTANT',
+    'tagline' => 'GLOBAL HUMANITY COACH | GLOBAL HUMANITY CONSULTANT & ADVISOR',
 ];
