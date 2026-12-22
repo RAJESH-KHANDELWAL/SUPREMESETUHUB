@@ -7,8 +7,12 @@ on:
       - 'infrastructure/**'
       - 'backend/foundation/**'
       - 'backend/infrastructure/**'
+      - 'backend/continuous_integration/**'
+      - 'backend/test/**'
       - 'frontend/foundation/**'
       - 'frontend/infrastructure/**'
+      - 'frontend/continuous_integration/**'
+      - 'frontend/test/**'
       - 'continuous_integration/**'
       - 'test/**'
       - '.github/workflows/repository-architecture.yml'
@@ -18,8 +22,12 @@ on:
       - 'infrastructure/**'
       - 'backend/foundation/**'
       - 'backend/infrastructure/**'
+      - 'backend/continuous_integration/**'
+      - 'backend/test/**'
       - 'frontend/foundation/**'
       - 'frontend/infrastructure/**'
+      - 'frontend/continuous_integration/**'
+      - 'frontend/test/**'
       - 'continuous_integration/**'
       - 'test/**'
   workflow_dispatch:
@@ -36,14 +44,20 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.3'
-      - name: Run repository Python tests
-        run: python -m unittest test.test_repository_architecture
-      - name: Run repository Python CI
+      - name: Run all three-layer Python tests
+        run: python -m unittest test.test_repository_architecture backend.test.test_backend_layer_connections frontend.test.test_frontend_layer_connections
+      - name: Run all three-layer Python CI
         run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_repository_architecture/ci_repository_architecture.py
-      - name: Run repository PHP checks
+      - name: Run all three-layer PHP checks
         run: php test/test_repository_architecture.php
       - name: Check PHP syntax
         run: |
           php -l foundation/manager.php
           php -l infrastructure/manager.php
+          php -l backend/foundation/manager.php
+          php -l backend/infrastructure/manager.php
+          php -l backend/infrastructure/backend_infrastructure_frontend_infrastructure_connect.php
+          php -l frontend/foundation/manager.php
+          php -l frontend/infrastructure/manager.php
+          php -l frontend/infrastructure/frontend_infrastructure_backend_infrastructure_connect.php
           php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_repository_architecture/ci_repository_architecture.php
