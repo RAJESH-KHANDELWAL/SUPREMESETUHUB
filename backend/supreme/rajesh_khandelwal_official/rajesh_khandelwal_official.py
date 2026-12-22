@@ -13,7 +13,7 @@ DOMAIN_NAME = "rajeshkhandelwalofficial.com"
 WEBSITE_URL = "https://rajeshkhandelwalofficial.com/"
 GLOBAL_ECOSYSTEM_URL = "https://rajeshkhandelwalofficial.com/global-business-ecosystem/"
 WHATSAPP_URL = "https://wa.me/917611967229"
-TAGLINE = "🏡 GLOBAL REAL ESTATE COACH 🏡 | ❤️ RELATIONSHIP AND INTIMACY COACH ❤️"
+TAGLINE = "🏡 GLOBAL REAL ESTATE COACH 🏡 | ❤️ RELATIONSHIP & INTIMACY COACH ❤️"
 TAGLINE_ICONS = {
     "global_real_estate_coach": {"left": "🏡", "right": "🏡"},
     "relationship_and_intimacy_coach": {"left": "❤️", "right": "❤️"},
