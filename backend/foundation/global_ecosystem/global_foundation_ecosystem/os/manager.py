@@ -1,9 +1,30 @@
-"""Contract manager for the repository's native iOS Swift package."""
+"""Foundation contracts for general operating systems and the legacy iOS project adapter."""
 
 from pathlib import Path
 
 
+class OSFoundationManager:
+    """Platform-neutral OS contract; platform-specific behavior stays in child ecosystems."""
+
+    NAME = "OS FOUNDATION"
+    VERSION = "1.0.0"
+
+    def contract(self):
+        return {
+            "layer": "FOUNDATION",
+            "scope": "platform-neutral operating-system abstractions",
+            "supported_concerns": ("process", "runtime", "filesystem", "environment", "permissions", "capabilities"),
+            "android_implementation": "backend.foundation.global_ecosystem.global_foundation_ecosystem.android",
+            "device_management_enabled": False,
+        }
+
+    def status(self):
+        return {"name": self.NAME, "version": self.VERSION, "status": "STRUCTURE_READY", "contract": self.contract()}
+
+
 class IOSFoundationManager:
+    """Legacy iOS Swift package contract retained for compatibility."""
+
     NAME = "IOS FOUNDATION"
     VERSION = "1.0.0"
 
