@@ -1,5 +1,5 @@
 <?php
-/** 👑 RAJESH KHANDELWAL 👑 identity registry metadata. IDs are internal SUPREME registry IDs, not third-party platform IDs. */
+/** 👑 RAJESH KHANDELWAL 👑 — fourth-profile identity registry metadata. */
 declare(strict_types=1);
 return [
     'slug' => 'rajesh_khandelwal',
@@ -17,5 +17,10 @@ return [
     'group_id' => 'supreme-group-rajesh_khandelwal',
     'scope' => 'SUPREME',
     'status' => 'INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED',
-    'tagline' => 'GLOBAL HUMANITY COACH | GLOBAL HUMANITY CONSULTANT & ADVISOR',
+    'brand_domain' => 'GLOBAL HUMANITY',
+    'primary_role' => 'PEOPLE & LIFE COACH',
+    'supporting_roles' => ['CONSULTANT', 'ADVISOR'],
+    'core_brand_promise' => 'EMPOWERING PEOPLE, FAMILIES & BUSINESSES',
+    'geographic_reach' => 'BHARAT • WORLDWIDE',
+    'tagline_status' => 'PENDING_USER_APPROVAL',
 ];
