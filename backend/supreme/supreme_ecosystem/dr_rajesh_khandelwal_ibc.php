@@ -1,18 +1,12 @@
 <?php
-/** SUPREME ECOSYSTEM identity metadata; no credentials stored. */
+/** SUPREME ECOSYSTEM view of the canonical DR RAJESH KHANDELWAL IBC identity. */
 declare(strict_types=1);
+
+$canonicalIdentity = require __DIR__ . '/../dr_rajesh_khandelwal_ibc/dr_rajesh_khandelwal_ibc.php';
+$brandIdentity = require __DIR__ . '/brand_identity.php';
+
 return array_merge(
-    require __DIR__ . '/brand_identity.php',
-    [
-        'display_name' => '👑 DR RAJESH KHANDELWAL IBC 👑',
-        'brand_icons' => ['left' => '👑', 'right' => '👑'],
-        'tagline' => '🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠',
-        'tagline_icons' => [
-            'global_business_coach' => ['left' => '🌍', 'right' => '🌍'],
-            'independent_business_consultant' => ['left' => '🧠', 'right' => '🧠'],
-        ],
-        'slug' => 'dr_rajesh_khandelwal_ibc',
-        'scope' => 'SUPREME_ECOSYSTEM',
-        'status' => 'REGISTERED_METADATA',
-    ]
+    $canonicalIdentity,
+    $brandIdentity,
+    ['scope' => 'SUPREME_ECOSYSTEM']
 );
