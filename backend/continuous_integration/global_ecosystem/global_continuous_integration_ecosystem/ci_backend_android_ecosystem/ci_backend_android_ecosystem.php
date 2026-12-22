@@ -1,24 +1,17 @@
 <?php
 declare(strict_types=1);
 
-/** ANDROID ALIAS ecosystem PHP CI entry point. */
+/** Backend Android Ecosystem PHP CI entry point. */
 $root = getcwd();
-$suite = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, 'backend/test/global_ecosystem/global_test_ecosystem/test_backend_android_ecosystem/php');
-if (!is_dir($suite)) {
-    fwrite(STDERR, "PHP test suite missing: {$suite}\n");
-    exit(1);
-}
-$tests = glob($suite . DIRECTORY_SEPARATOR . '*.php') ?: [];
-sort($tests, SORT_STRING);
+$suite = $root . '/backend/test/global_ecosystem/global_test_ecosystem/test_backend_android_ecosystem/php';
+$tests = glob($suite . '/*.php') ?: [];
 if ($tests === []) {
-    fwrite(STDERR, "No PHP tests found in {$suite}\n");
-    exit(1);
+    fwrite(STDERR, "Backend Android PHP tests missing: {$suite}\n");
+    exit(2);
 }
-$failures = 0;
-foreach ($tests as $file) {
-    passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($file), $lint);
-    if ($lint !== 0) { $failures++; continue; }
-    passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($file), $status);
-    if ($status !== 0) $failures++;
+foreach ($tests as $test) {
+    passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($test), $status);
+    if ($status !== 0) exit($status);
+    passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($test), $status);
+    if ($status !== 0) exit($status);
 }
-exit($failures === 0 ? 0 : 1);

@@ -7,29 +7,39 @@ on:
       - "backend/android/**"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/android/**"
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/android/**"
-      - "continuous_integration/**/ci_backend_android/**"
-      - "backend/continuous_integration/**/ci_backend_android/**"
-      - "test/**/test_backend_android/**"
-      - "backend/test/**/test_backend_android/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/test_backend_android_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_android_ecosystem/**"
       - ".github/workflow/workflow_backend_android.yml"
+      - ".github/workflows/workflow_backend_android.yml"
+      - "workflow/workflow_backend_android.yml"
       - "backend/.github/workflow/workflow_backend_android.yml"
+      - "backend/.github/workflows/workflow_backend_android.yml"
+      - "backend/workflow/workflow_backend_android.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/android/**"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/android/**"
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/android/**"
-      - "continuous_integration/**/ci_backend_android/**"
-      - "backend/continuous_integration/**/ci_backend_android/**"
-      - "test/**/test_backend_android/**"
-      - "backend/test/**/test_backend_android/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/test_backend_android_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_android_ecosystem/**"
+      - ".github/workflow/workflow_backend_android.yml"
+      - ".github/workflows/workflow_backend_android.yml"
+      - "workflow/workflow_backend_android.yml"
+      - "backend/.github/workflow/workflow_backend_android.yml"
+      - "backend/.github/workflows/workflow_backend_android.yml"
+      - "backend/workflow/workflow_backend_android.yml"
 permissions:
   contents: read
 concurrency:
-  group: ci_backend_android-${{ github.ref }}
+  group: ci_backend_android_ecosystem_${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  python:
+  repo_python:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -37,8 +47,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android/ci_backend_android/ci_backend_android.py
-  php:
+      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/ci_backend_android_ecosystem.py
+  repo_php:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -46,4 +56,22 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android/ci_backend_android/ci_backend_android.php
+      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/ci_backend_android_ecosystem.php
+  backend_python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/ci_backend_android_ecosystem.py
+  backend_php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_android_ecosystem/ci_backend_android_ecosystem.php
