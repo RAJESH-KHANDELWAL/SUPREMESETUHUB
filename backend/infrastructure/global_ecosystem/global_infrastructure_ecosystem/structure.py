@@ -1,17 +1,17 @@
 """Canonical paths, ownership, and file contracts for Infrastructure."""
 INFRASTRUCTURE_MODULES = (
-    "android", "backup", "billing", "cdn", "containers", "database", "dns", "domains",
+    "backup", "billing", "cdn", "containers", "database", "dns", "domains",
     "email", "firewall", "ftp", "hosting", "ipam", "load_balancer", "model",
-    "monitoring", "network", "object_storage", "os", "security", "server", "ssl", "storage",
+    "monitoring", "network", "object_storage", "security", "server", "ssl", "storage",
 )
-# Per-domain ecosystem adapters are registered independently from core service modules.
+# Platform and continuity ecosystems have their own ecosystem packages; they are
+# not counted as the 21 Infrastructure service domains above.
 INFRASTRUCTURE_ECOSYSTEM_DOMAINS = (
-    "android", "backup", "rebackup", "recovery", "rerecovery", "database", "redatabase",
-    "history", "rehistory", "os", "storage", "restorage", "sync", "resync",
+    "android", "ios", "backup", "rebackup", "recovery", "rerecovery",
+    "database", "redatabase", "history", "rehistory", "os", "storage",
+    "restorage", "sync", "resync",
 )
 DOMAIN_REQUIRED_FILES = {
-    "android": ("__init__.py", "controller.py", "manager.py", "model.py", "service.py"),
-    "os": ("__init__.py", "controller.py", "manager.py", "model.py", "service.py"),
     "database": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py"),
     "ftp": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py", "profiles.py"),
     "model": ("__init__.py", "README.md", "resource.py"),
