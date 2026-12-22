@@ -7,7 +7,7 @@ on:
       - "backend/user_interface/**"
       - "backend/api/app.py"
       - "backend/api/dashboard.py"
-      - "frontend/global-dashboard/**"
+      - "frontend/dashboard/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_global_dashboard_user_interface_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_dashboard_user_interface_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_dashboard_user_interface_ecosystem/**"
@@ -66,4 +66,4 @@ jobs:
         with:
           node-version: "20"
       - name: Validate dashboard JavaScript
-        run: node --check frontend/global-dashboard/app.js
+        run: node --check frontend/dashboard/app.js
