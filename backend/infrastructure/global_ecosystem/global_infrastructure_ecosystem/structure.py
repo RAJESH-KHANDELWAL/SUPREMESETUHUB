@@ -1,17 +1,14 @@
 """Canonical paths, ownership, and file contracts for Infrastructure."""
 INFRASTRUCTURE_MODULES = (
-    "backup", "billing", "cdn", "containers", "database", "dns", "domains",
+    "android", "backup", "billing", "cdn", "containers", "database", "dns", "domains",
     "email", "firewall", "ftp", "hosting", "ipam", "load_balancer", "model",
-    "monitoring", "network", "object_storage", "security", "server", "ssl", "storage",
+    "monitoring", "network", "object_storage", "os", "security", "server", "ssl", "storage",
 )
-# Independent top-level foundation/infrastructure ecosystem domains.
+# Per-domain ecosystem adapters are registered independently from core service modules.
 INFRASTRUCTURE_ECOSYSTEM_DOMAINS = (
-    "backup", "rebackup", "recovery", "rerecovery", "database", "redatabase",
-    "history", "rehistory", "storage", "restorage", "sync", "resync",
+    "android", "backup", "rebackup", "recovery", "rerecovery", "database", "redatabase",
+    "history", "rehistory", "os", "storage", "restorage", "sync", "resync",
 )
-# Per-domain file contracts. Special domains keep their ownership boundaries:
-# database delegates persistence to backend.database; FTP delegates profile
-# definitions to profiles.py; model is a resource catalogue, not a CRUD domain.
 DOMAIN_REQUIRED_FILES = {
     "database": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py"),
     "ftp": ("__init__.py", "controller.py", "model.py", "service.py", "healthcheck.py", "profiles.py"),
@@ -48,7 +45,6 @@ def get_module_paths() -> dict[str, str]:
 
 
 def get_ecosystem_domain_paths() -> dict[str, str]:
-    # Preserve the legacy infrastructure service-module registry API.
     return dict(ECOSYSTEM_DOMAIN_PATHS)
 
 
