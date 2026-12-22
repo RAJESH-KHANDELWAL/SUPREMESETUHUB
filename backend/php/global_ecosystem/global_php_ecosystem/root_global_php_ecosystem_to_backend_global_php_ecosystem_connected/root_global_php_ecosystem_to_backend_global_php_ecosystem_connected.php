@@ -1,8 +1,8 @@
 <?php
 
-$repoRoot = dirname(__DIR__, 5);
-$source = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "test/global_ecosystem/global_test_ecosystem/global_php_ecosystem");
-$target = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/test/global_ecosystem/global_test_ecosystem/global_php_ecosystem");
+$repoRoot = dirname(__DIR__, 4);
+$source = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "php/global_ecosystem/global_php_ecosystem");
+$target = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/php/global_ecosystem/global_php_ecosystem");
 
 foreach ([$source, $target] as $directory) {
     if (!is_dir($directory)) {
