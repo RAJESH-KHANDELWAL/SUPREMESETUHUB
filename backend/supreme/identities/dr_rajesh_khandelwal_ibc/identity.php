@@ -17,5 +17,6 @@ return array_merge(
         'group_id' => 'supreme-group-dr_rajesh_khandelwal_ibc',
         'scope' => 'SUPREME',
         'status' => 'INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED',
+        'tagline' => 'GLOBAL BUSINESS COACH | INDEPENDENT BUSINESS CONSULTANT',
     ]
 );
