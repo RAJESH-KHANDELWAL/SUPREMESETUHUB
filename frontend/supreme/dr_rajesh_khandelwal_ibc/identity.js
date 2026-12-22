@@ -1,19 +1,37 @@
 "use strict";
-/* Mirrored from backend/supreme/dr_rajesh_khandelwal_ibc.py. IDs are internal SUPREME registry IDs, not third-party account IDs. */
+/* Browser-safe mirror of the canonical Backend SUPREME identity; scope identifies this frontend layer. */
 window.SUPREME_IDENTITY = {
   "slug": "dr_rajesh_khandelwal_ibc",
-  "display_name": "👑 DR RAJESH KHANDELWAL IBC 👑",
-  "username": "DRRAJESHKHANDELWALIBC",
-  "domain_name": "drrajeshkhandelwalibc.com",
-  "user_id": "supreme-user-dr_rajesh_khandelwal_ibc",
+  "user_id": "USR-7AD11C3BDCCDB5F9",
   "company_id": "supreme-company-khandelwal-group",
   "business_id": "supreme-business-khandelwal-group",
-  "profile_id": "supreme-profile-dr_rajesh_khandelwal_ibc",
+  "profile_id": "PRO-95004815D18BD372",
   "page_id": "supreme-page-dr_rajesh_khandelwal_ibc",
   "channel_id": "supreme-channel-dr_rajesh_khandelwal_ibc",
   "community_id": "supreme-community-dr_rajesh_khandelwal_ibc",
   "group_id": "supreme-group-dr_rajesh_khandelwal_ibc",
-  "scope": "SUPREME",
+  "domain_status": "CONFIGURED_METADATA_UNVERIFIED",
   "status": "INTERNAL_REGISTRY_ID_ASSIGNED_EXTERNAL_IDS_UNVERIFIED",
-  "tagline": "GLOBAL BUSINESS COACH | INDEPENDENT BUSINESS CONSULTANT"
+  "display_name": "👑 DR RAJESH KHANDELWAL IBC 👑",
+  "username_display": "DRRAJESH KHANDELWALIBC",
+  "username": "drrajeshkhandelwalibc",
+  "domain_name": "drrajeshkhandelwalibc.com",
+  "gmail_id_name": "DRRAJESHKHANDELWALIBC@GMAIL.COM",
+  "brand_icons": {
+    "left": "👑",
+    "right": "👑"
+  },
+  "tagline": "🌍 GLOBAL BUSINESS COACH 🌍 | 🧠 INDEPENDENT BUSINESS CONSULTANT 🧠",
+  "tagline_icons": {
+    "global_business_coach": {
+      "left": "🌍",
+      "right": "🌍"
+    },
+    "independent_business_consultant": {
+      "left": "🧠",
+      "right": "🧠"
+    }
+  },
+  "identity_source": "backend/supreme/dr_rajesh_khandelwal_ibc/dr_rajesh_khandelwal_ibc.py",
+  "scope": "SUPREME"
 };
