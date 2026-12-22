@@ -90,7 +90,7 @@ return [
     'website_url' => 'https://rajeshkhandelwalofficial.com/',
     'global_ecosystem_url' => 'https://rajeshkhandelwalofficial.com/global-business-ecosystem/',
     'whatsapp_url' => 'https://wa.me/917611967229',
-    'tagline' => '🏡 GLOBAL REAL ESTATE COACH 🏡 | ❤️ RELATIONSHIP AND INTIMACY COACH ❤️',
+    'tagline' => '🏡 GLOBAL REAL ESTATE COACH 🏡 | ❤️ RELATIONSHIP & INTIMACY COACH ❤️',
     'tagline_icons' => [
         'global_real_estate_coach' => ['left' => '🏡', 'right' => '🏡'],
         'relationship_and_intimacy_coach' => ['left' => '❤️', 'right' => '❤️'],
