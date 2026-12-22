@@ -1,0 +1,1 @@
+"""Global modules ecosystem package."""
