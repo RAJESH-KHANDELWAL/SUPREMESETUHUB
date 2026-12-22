@@ -31,6 +31,23 @@ Each uses the canonical pattern:
 
 Android and iOS (iPhone Operating System) expose metadata-only platform contracts. In documentation and display names, expand iOS as “iPhone Operating System”; keep the established technical folder identifiers `ios/` and `global_ios_ecosystem/` unchanged. Device discovery, remote management, build signing, and provider operations remain disabled until implemented and verified.
 
+
+## Full names for abbreviated platform and service labels
+The following labels are retained as short technical identifiers in Python imports and repository paths. Their full names are documented here; do not rename these path identifiers without migrating every import, workflow, test, registry entry, and external reference together.
+
+| Technical identifier | Full name |
+|---|---|
+| `CDN` / `cdn` | Content Delivery Network |
+| `DNS` / `dns` | Domain Name System |
+| `FTP` / `ftp` | File Transfer Protocol |
+| `IPAM` / `ipam` | IP Address Management |
+| `SSL` / `ssl` | Secure Sockets Layer (legacy name; modern secure transport uses Transport Layer Security, TLS) |
+| `OS` / `os` | Operating System |
+| `iOS` / `ios` | iPhone Operating System |
+| `API` | Application Programming Interface |
+
+Other labels such as `sync` (synchronization), `resync` (resynchronization), `rebackup` (repeat/recovery backup), and `redatabase` (database reinitialization/recovery domain label) are descriptive identifiers rather than standard acronyms. Keep their exact meaning tied to their implementation documentation; do not infer additional runtime capability from the name alone.
+
 ## Intentional domain boundaries
 - `database/` exposes a read-only Infrastructure controller and typed health-check contracts. Actual persistence and database ownership remain in `backend/database/`; Infrastructure does not create a second database engine or own migrations.
 - `ftp/` exposes a read-only controller over named FTPS profiles. The `FtpProfile` model remains defined in `profiles.py` and is re-exported from `model.py`. No upload, delete, rename, or permission-changing methods are exposed.
