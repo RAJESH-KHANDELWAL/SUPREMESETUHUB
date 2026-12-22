@@ -29,7 +29,7 @@ These 15 nested ecosystem packages are registered separately from the 21 service
 Each uses the canonical pattern:
 `<domain>/global_ecosystem/global_<domain>_ecosystem/`
 
-Android and iOS expose metadata-only platform contracts. Device discovery, remote management, build signing, and provider operations remain disabled until implemented and verified.
+Android and iOS (iPhone Operating System) expose metadata-only platform contracts. In documentation and display names, expand iOS as “iPhone Operating System”; keep the established technical folder identifiers `ios/` and `global_ios_ecosystem/` unchanged. Device discovery, remote management, build signing, and provider operations remain disabled until implemented and verified.
 
 ## Intentional domain boundaries
 - `database/` exposes a read-only Infrastructure controller and typed health-check contracts. Actual persistence and database ownership remain in `backend/database/`; Infrastructure does not create a second database engine or own migrations.
