@@ -1,4 +1,4 @@
-"""Recovery foundation ecosystem package."""
-from .manager import get_manager
+"""RECOVERY Foundation package exports."""
+from .manager import RecoveryFoundationManager, get_manager
 
-__all__ = ["get_manager"]
+__all__ = ["RecoveryFoundationManager", "get_manager"]

@@ -1,15 +1,17 @@
-"""Entry point for the RERECOVERY foundation ecosystem."""
-from .global_ecosystem.global_rerecovery_ecosystem.manager import get_manager as get_global_manager
+"""Foundation-level contract manager for RERECOVERY."""
 
-
-class RerecoveryFoundationEcosystemManager:
-    NAME = "RERECOVERY FOUNDATION ECOSYSTEM"
+class RerecoveryFoundationManager:
+    NAME = "RERECOVERY FOUNDATION"
     VERSION = "1.0.0"
+    COMPONENT_KEY = "rerecovery"
+    SCOPE = "recovery retry orchestration and post-recovery verification"
 
-    def health(self):
-        result = get_global_manager().health()
-        return {**result, "foundation_ecosystem": self.NAME}
+    def contract(self):
+        return {"layer": "FOUNDATION", "component_key": self.COMPONENT_KEY, "scope": self.SCOPE, "service_operations_enabled": False}
+
+    def status(self):
+        return {"name": self.NAME, "version": self.VERSION, "status": "STRUCTURE_READY", "contract": self.contract(), "service_operations_enabled": False}
 
 
 def get_manager():
-    return RerecoveryFoundationEcosystemManager()
+    return RerecoveryFoundationManager()

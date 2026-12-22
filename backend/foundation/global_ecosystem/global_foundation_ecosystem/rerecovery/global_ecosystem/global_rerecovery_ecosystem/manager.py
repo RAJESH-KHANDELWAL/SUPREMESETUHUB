@@ -1,38 +1,25 @@
-"""Structural manager for the global RERECOVERY ecosystem.
-
-This scaffold validates package structure only. It deliberately does not claim
-that provider operations or domain services are implemented.
-"""
-from pathlib import Path
-
+"""Global adapter integrating the RERECOVERY Foundation component."""
+from ... import RerecoveryFoundationManager
 
 class GlobalRerecoveryEcosystemManager:
     NAME = "GLOBAL RERECOVERY ECOSYSTEM"
     VERSION = "1.0.0"
     COMPONENT_KEY = "rerecovery"
 
-    def __init__(self):
-        self.root = Path(__file__).resolve().parent
+    def __init__(self, component=None):
+        self._component = component or RerecoveryFoundationManager()
+
+    def get_component(self):
+        return self._component
+
+    def contract(self):
+        return self._component.contract()
 
     def health(self):
-        checks = {
-            "package_init": (self.root / "__init__.py").is_file(),
-            "python_manager": (self.root / "manager.py").is_file(),
-            "php_manager": (self.root / "manager.php").is_file(),
-            "readme": (self.root / "README.md").is_file(),
-        }
-        ready = all(checks.values())
-        return {
-            "name": self.NAME,
-            "version": self.VERSION,
-            "component_key": self.COMPONENT_KEY,
-            "status": "SCAFFOLD_READY" if ready else "INCOMPLETE",
-            "checks": checks,
-            "implementation_ready": False,
-            "provider_operations_enabled": False,
-            "healthy": ready,
-        }
+        component_status = self._component.status()
+        healthy = component_status.get("status") == "STRUCTURE_READY"
+        return {"name": self.NAME, "version": self.VERSION, "ecosystem": "GLOBAL_RERECOVERY_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": component_status.get("status"), "contract": self.contract(), "implementation_ready": False, "provider_operations_enabled": False, "healthy": healthy}
 
 
 def get_manager():
-    return GlobalRerecoveryEcosystemManager()
+    return GlobalRerecoveryEcosystemManager(RerecoveryFoundationManager())

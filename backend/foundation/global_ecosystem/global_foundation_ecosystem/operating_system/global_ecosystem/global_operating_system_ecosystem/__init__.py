@@ -1,4 +1,3 @@
-"""Global OS ecosystem package."""
-from .manager import GlobalOSEcosystemManager, get_manager
-
-__all__ = ["GlobalOSEcosystemManager", "get_manager"]
+"""Global Operating System ecosystem exports."""
+from .manager import GlobalOperatingSystemEcosystemManager, get_manager
+__all__ = ["GlobalOperatingSystemEcosystemManager", "get_manager"]

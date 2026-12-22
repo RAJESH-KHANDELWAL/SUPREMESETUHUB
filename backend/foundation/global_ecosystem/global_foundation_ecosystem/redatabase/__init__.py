@@ -1,4 +1,4 @@
-"""Redatabase foundation ecosystem package."""
-from .manager import get_manager
+"""REDATABASE Foundation package exports."""
+from .manager import RedatabaseFoundationManager, get_manager
 
-__all__ = ["get_manager"]
+__all__ = ["RedatabaseFoundationManager", "get_manager"]

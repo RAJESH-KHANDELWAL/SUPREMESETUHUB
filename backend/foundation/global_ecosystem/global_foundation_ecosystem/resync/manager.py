@@ -1,15 +1,17 @@
-"""Entry point for the RESYNC foundation ecosystem."""
-from .global_ecosystem.global_resync_ecosystem.manager import get_manager as get_global_manager
+"""Foundation-level contract manager for RESYNC."""
 
-
-class ResyncFoundationEcosystemManager:
-    NAME = "RESYNC FOUNDATION ECOSYSTEM"
+class ResyncFoundationManager:
+    NAME = "RESYNC FOUNDATION"
     VERSION = "1.0.0"
+    COMPONENT_KEY = "resync"
+    SCOPE = "state reconciliation, drift detection and resynchronization planning"
 
-    def health(self):
-        result = get_global_manager().health()
-        return {**result, "foundation_ecosystem": self.NAME}
+    def contract(self):
+        return {"layer": "FOUNDATION", "component_key": self.COMPONENT_KEY, "scope": self.SCOPE, "service_operations_enabled": False}
+
+    def status(self):
+        return {"name": self.NAME, "version": self.VERSION, "status": "STRUCTURE_READY", "contract": self.contract(), "service_operations_enabled": False}
 
 
 def get_manager():
-    return ResyncFoundationEcosystemManager()
+    return ResyncFoundationManager()

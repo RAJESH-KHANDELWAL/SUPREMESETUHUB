@@ -1,4 +1,4 @@
-"""Global STORAGE ecosystem implementation package."""
+"""Global STORAGE ecosystem exports."""
 from .manager import GlobalStorageEcosystemManager, get_manager
 
 __all__ = ["GlobalStorageEcosystemManager", "get_manager"]

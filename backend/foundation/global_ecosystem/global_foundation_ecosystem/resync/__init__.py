@@ -1,4 +1,4 @@
-"""Resync foundation ecosystem package."""
-from .manager import get_manager
+"""RESYNC Foundation package exports."""
+from .manager import ResyncFoundationManager, get_manager
 
-__all__ = ["get_manager"]
+__all__ = ["ResyncFoundationManager", "get_manager"]

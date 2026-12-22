@@ -1,4 +1,4 @@
-"""Rehistory foundation ecosystem package."""
-from .manager import get_manager
+"""REHISTORY Foundation package exports."""
+from .manager import RehistoryFoundationManager, get_manager
 
-__all__ = ["get_manager"]
+__all__ = ["RehistoryFoundationManager", "get_manager"]

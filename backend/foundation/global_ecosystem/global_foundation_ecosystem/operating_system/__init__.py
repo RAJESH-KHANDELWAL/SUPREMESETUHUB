@@ -1,5 +1,4 @@
-"""OS Foundation exports, including the platform-neutral OS ecosystem."""
+"""Operating System Foundation exports."""
 from .manager import IOSFoundationManager, OSFoundationManager
-from .global_ecosystem.global_os_ecosystem import GlobalOSEcosystemManager
-
-__all__ = ["IOSFoundationManager", "OSFoundationManager", "GlobalOSEcosystemManager"]
+from .global_ecosystem.global_operating_system_ecosystem.manager import GlobalOperatingSystemEcosystemManager
+__all__ = ["IOSFoundationManager", "OSFoundationManager", "GlobalOperatingSystemEcosystemManager"]

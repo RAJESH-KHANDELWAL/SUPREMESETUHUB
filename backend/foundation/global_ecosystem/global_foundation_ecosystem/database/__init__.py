@@ -1,4 +1,4 @@
-"""Database foundation ecosystem package."""
-from .manager import get_manager
+"""DATABASE Foundation package exports."""
+from .manager import DatabaseFoundationManager, get_manager
 
-__all__ = ["get_manager"]
+__all__ = ["DatabaseFoundationManager", "get_manager"]

@@ -1,0 +1,39 @@
+name: Backend Global OperatingSystem Foundation Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/operating_system/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_operating_system_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_operating_system_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_operating_system_ecosystem/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/operating_system/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_operating_system_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_operating_system_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_operating_system_ecosystem/**"
+
+permissions:
+  contents: read
+
+jobs:
+  foundation-operating_system-ecosystem:
+    name: Validate Global OperatingSystem Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Python Foundation CI
+        run: PYTHONPATH=. python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_operating_system_ecosystem/ci_backend_global_operating_system_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Run PHP Foundation CI
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_operating_system_ecosystem/ci_backend_global_operating_system_ecosystem.php

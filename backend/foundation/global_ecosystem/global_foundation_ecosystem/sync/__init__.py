@@ -1,4 +1,4 @@
-"""Sync foundation ecosystem package."""
-from .manager import get_manager
+"""SYNC Foundation package exports."""
+from .manager import SyncFoundationManager, get_manager
 
-__all__ = ["get_manager"]
+__all__ = ["SyncFoundationManager", "get_manager"]

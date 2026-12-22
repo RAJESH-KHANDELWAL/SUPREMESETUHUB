@@ -1,27 +1,17 @@
-"""Operating-system-neutral Foundation ecosystem adapter."""
-
+"""Platform-neutral global Operating System ecosystem adapter."""
 from ... import OSFoundationManager
 
-
-class GlobalOSEcosystemManager:
-    NAME = "GLOBAL OS ECOSYSTEM"
+class GlobalOperatingSystemEcosystemManager:
+    NAME = "GLOBAL OPERATING SYSTEM ECOSYSTEM"
     VERSION = "1.0.0"
-
-    def __init__(self, component=None):
-        self._component = component or OSFoundationManager()
-
-    def contract(self):
-        return self._component.contract()
-
+    COMPONENT_KEY = "operating_system"
+    def __init__(self, component=None): self._component = component or OSFoundationManager()
+    def get_component(self): return self._component
+    def contract(self): return self._component.contract()
     def health(self):
-        return {
-            "name": self.NAME,
-            "version": self.VERSION,
-            "status": "STRUCTURE_READY",
-            "contract": self.contract(),
-            "healthy": True,
-        }
+        status = self._component.status()
+        healthy = status.get("status") == "STRUCTURE_READY"
+        return {"name": self.NAME, "version": self.VERSION, "ecosystem": "GLOBAL_OPERATING_SYSTEM_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": status.get("status"), "contract": self.contract(), "implementation_ready": False, "provider_operations_enabled": False, "healthy": healthy}
 
-
-def get_manager():
-    return GlobalOSEcosystemManager()
+def get_manager(): return GlobalOperatingSystemEcosystemManager(OSFoundationManager())
+GlobalOSEcosystemManager = GlobalOperatingSystemEcosystemManager

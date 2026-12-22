@@ -1,4 +1,4 @@
-"""History foundation ecosystem package."""
-from .manager import get_manager
+"""HISTORY Foundation package exports."""
+from .manager import HistoryFoundationManager, get_manager
 
-__all__ = ["get_manager"]
+__all__ = ["HistoryFoundationManager", "get_manager"]
