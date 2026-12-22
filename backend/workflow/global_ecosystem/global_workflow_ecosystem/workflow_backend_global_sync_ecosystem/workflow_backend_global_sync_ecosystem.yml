@@ -1,12 +1,26 @@
-# Workflow: Global Sync Foundation Ecosystem
+name: Backend Global Sync Foundation Ecosystem
 
-## Scope
-Validate the canonical Foundation component and its global ecosystem adapter.
+on:
+  workflow_dispatch:
 
-## Execution
-- Python: `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_sync_ecosystem/ci_backend_global_sync_ecosystem/ci_backend_global_sync_ecosystem.py`
-- PHP: `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_sync_ecosystem/ci_backend_global_sync_ecosystem/ci_backend_global_sync_ecosystem.php`
-- Python contract test: `backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_sync_ecosystem/test_backend_global_sync_ecosystem.py`
-- PHP structure test: `backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_sync_ecosystem/test_backend_global_sync_ecosystem.php`
+permissions:
+  contents: read
 
-The workflow validates package integration and structural health. It does not claim that provider or device operations are enabled.
+jobs:
+  foundation-sync:
+    name: Validate Global Sync Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - name: Run Python Foundation CI
+        run: PYTHONPATH=. python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_sync_ecosystem/ci_backend_global_sync_ecosystem/ci_backend_global_sync_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Run PHP Foundation CI
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_sync_ecosystem/ci_backend_global_sync_ecosystem/ci_backend_global_sync_ecosystem.php
