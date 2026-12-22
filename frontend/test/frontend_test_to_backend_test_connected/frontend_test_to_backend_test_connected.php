@@ -1,5 +1,5 @@
 <?php
-/** Filesystem architecture check: frontend test package to backend test package. */
+/** Filesystem architecture check: frontend test -> backend test. */
 $repositoryRoot = realpath(dirname(__DIR__, 3));
 if ($repositoryRoot === false) {
     throw new RuntimeException('Repository root could not be resolved.');
