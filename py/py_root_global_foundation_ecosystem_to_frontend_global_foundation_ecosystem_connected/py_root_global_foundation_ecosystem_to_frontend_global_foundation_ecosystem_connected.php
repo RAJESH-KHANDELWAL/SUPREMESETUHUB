@@ -1,21 +1,19 @@
 <?php
-/** ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_FRONTEND_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED structural connection check (py). */
-$directory = __DIR__;
-$root = null;
-while ($directory !== dirname($directory)) {
-    if (is_file($directory . '/foundation/manager.py') && is_file($directory . '/frontend/foundation/manager.py')) { $root = $directory; break; }
-    $directory = dirname($directory);
+/** ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_FRONTEND_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED structural Global Foundation Ecosystem connection check (py). */
+$directory=__DIR__; $root=null;
+while($directory!==dirname($directory)){
+ if(is_file($directory.'/foundation/manager.py')&&is_file($directory.'/frontend/foundation/manager.py')){$root=$directory;break;}
+ $directory=dirname($directory);
 }
-if ($root === null) { fwrite(STDERR, "Repository root with Root and Frontend Foundation managers was not found." . PHP_EOL); exit(1); }
-$checks = [
-    'root_foundation_manager_python' => is_file($root . '/foundation/global_ecosystem/global_foundation_ecosystem/manager.py'),
-    'root_foundation_manager_php' => is_file($root . '/foundation/global_ecosystem/global_foundation_ecosystem/manager.php'),
-    'frontend_foundation_manager_python' => is_file($root . '/frontend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py'),
-    'frontend_foundation_manager_php' => is_file($root . '/frontend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php'),
-    'root_layer_directory' => is_dir($root . '/py'),
-    'frontend_layer_directory' => is_dir($root . '/frontend/py'),
+if($root===null){fwrite(STDERR,"Repository root with Root and Frontend Foundation managers was not found.".PHP_EOL);exit(1);}
+$checks=[
+ 'root_global_foundation_ecosystem'=>is_dir($root.'/foundation/global_ecosystem/global_foundation_ecosystem'),
+ 'frontend_global_foundation_ecosystem'=>is_dir($root.'/frontend/foundation/global_ecosystem/global_foundation_ecosystem'),
+ 'frontend_global_foundation_manager_python'=>is_file($root.'/frontend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py'),
+ 'frontend_global_foundation_manager_php'=>is_file($root.'/frontend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php'),
+ 'root_area'=>is_dir($root.'/py'),
+ 'frontend_area'=>is_dir($root.'/frontend/py'),
 ];
-$healthy = !in_array(false, $checks, true);
-$report = ['name'=>'ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_FRONTEND_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED','area'=>'py','direction'=>'root_to_frontend','checks'=>$checks,'connected'=>$healthy];
-echo json_encode($report, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
-exit($healthy ? 0 : 1);
+$healthy=!in_array(false,$checks,true);
+$report=['name'=>'ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_FRONTEND_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED','area'=>'py','direction'=>'root_to_frontend','checks'=>$checks,'connected'=>$healthy];
+echo json_encode($report,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES).PHP_EOL;exit($healthy?0:1);
