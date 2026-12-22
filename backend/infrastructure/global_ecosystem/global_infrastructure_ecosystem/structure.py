@@ -8,7 +8,7 @@ INFRASTRUCTURE_MODULES = (
 # not counted as the 21 Infrastructure service domains above.
 INFRASTRUCTURE_ECOSYSTEM_DOMAINS = (
     "android", "ios", "backup", "rebackup", "recovery", "rerecovery",
-    "database", "redatabase", "history", "rehistory", "os", "storage",
+    "database", "redatabase", "history", "rehistory", "operating_system", "storage",
     "restorage", "sync", "resync",
 )
 DOMAIN_REQUIRED_FILES = {

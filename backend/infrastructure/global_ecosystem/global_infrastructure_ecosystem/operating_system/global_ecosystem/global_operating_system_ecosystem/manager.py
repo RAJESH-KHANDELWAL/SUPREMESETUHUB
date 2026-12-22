@@ -1,9 +1,9 @@
-"""Global OS Infrastructure ecosystem adapter."""
+"""Global Operating System Infrastructure ecosystem adapter."""
 from ...manager import OSInfrastructureManager
 
 
 class GlobalOSEcosystemManager:
-    NAME = "GLOBAL OS ECOSYSTEM"
+    NAME = "GLOBAL OPERATING SYSTEM ECOSYSTEM"
     VERSION = "1.0.0"
 
     def __init__(self, component=None):
@@ -11,7 +11,7 @@ class GlobalOSEcosystemManager:
 
     def status(self) -> dict:
         return {
-            "ecosystem": "GLOBAL_OS_ECOSYSTEM",
+            "ecosystem": "GLOBAL_OPERATING_SYSTEM_ECOSYSTEM",
             "layer": "INFRASTRUCTURE",
             "component": self.component.status(),
         }
@@ -21,7 +21,7 @@ class GlobalOSEcosystemManager:
         return {
             "name": self.NAME,
             "version": self.VERSION,
-            "ecosystem_id": "global-os-ecosystem",
+            "ecosystem_id": "global-operating-system-ecosystem",
             "status": "READY" if component_health["healthy"] else "INCOMPLETE",
             "healthy": component_health["healthy"],
             "component_health": component_health,

@@ -1,10 +1,10 @@
-"""Metadata-only OS infrastructure service; no host probing or mutation."""
+"""Metadata-only Operating System infrastructure service; no host probing or mutation."""
 
 
 class OSService:
     def status(self) -> dict:
         return {
-            "domain": "os",
+            "domain": "operating_system",
             "status": "STRUCTURE_READY",
             "platform_neutral": True,
             "host_probing_enabled": False,

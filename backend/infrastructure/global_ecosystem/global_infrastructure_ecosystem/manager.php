@@ -4,7 +4,7 @@ final class BackendGlobalInfrastructureEcosystemManager {
     public const NAME = 'BACKEND GLOBAL INFRASTRUCTURE ECOSYSTEM';
     public const VERSION = '1.4.0';
     private const DOMAINS = ['backup','billing','cdn','containers','database','dns','domains','email','firewall','ftp','hosting','ipam','load_balancer','model','monitoring','network','object_storage','security','server','ssl','storage'];
-    private const ECOSYSTEM_DOMAINS = ['android','ios','backup','rebackup','recovery','rerecovery','database','redatabase','history','rehistory','os','storage','restorage','sync','resync'];
+    private const ECOSYSTEM_DOMAINS = ['android','ios','backup','rebackup','recovery','rerecovery','database','redatabase','history','rehistory','operating_system','storage','restorage','sync','resync'];
     private const DOMAIN_REQUIRED_FILES = [
         'database' => ['__init__.py','controller.py','model.py','service.py','healthcheck.py'],
         'ftp' => ['__init__.py','controller.py','model.py','service.py','healthcheck.py','profiles.py'],

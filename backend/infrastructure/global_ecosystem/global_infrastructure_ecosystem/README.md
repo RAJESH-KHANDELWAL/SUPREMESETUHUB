@@ -21,7 +21,7 @@ Most service domains expose `controller.py`, `model.py`, and `service.py`. The s
 
 ## Platform and continuity ecosystem adapters
 These 15 nested ecosystem packages are registered separately from the 21 service-domain count:
-- `android/`, `ios/`, `os/`
+- `android/`, `ios/`, `operating_system/`
 - `backup/`, `rebackup/`, `recovery/`, `rerecovery/`
 - `database/`, `redatabase/`, `history/`, `rehistory/`
 - `storage/`, `restorage/`, `sync/`, `resync/`
@@ -30,7 +30,6 @@ Each uses the canonical pattern:
 `<domain>/global_ecosystem/global_<domain>_ecosystem/`
 
 Android and iOS (iPhone Operating System) expose metadata-only platform contracts. In documentation and display names, expand iOS as “iPhone Operating System”; keep the established technical folder identifiers `ios/` and `global_ios_ecosystem/` unchanged. Device discovery, remote management, build signing, and provider operations remain disabled until implemented and verified.
-
 
 ## Full names for abbreviated platform and service labels
 The following labels are retained as short technical identifiers in Python imports and repository paths. Their full names are documented here; do not rename these path identifiers without migrating every import, workflow, test, registry entry, and external reference together.
@@ -42,7 +41,7 @@ The following labels are retained as short technical identifiers in Python impor
 | `FTP` / `ftp` | File Transfer Protocol |
 | `IPAM` / `ipam` | IP Address Management |
 | `SSL` / `ssl` | Secure Sockets Layer (legacy name; modern secure transport uses Transport Layer Security, TLS) |
-| `OS` / `os` | Operating System |
+| `operating_system` | Operating System |
 | `iOS` / `ios` | iPhone Operating System |
 | `API` | Application Programming Interface |
 
