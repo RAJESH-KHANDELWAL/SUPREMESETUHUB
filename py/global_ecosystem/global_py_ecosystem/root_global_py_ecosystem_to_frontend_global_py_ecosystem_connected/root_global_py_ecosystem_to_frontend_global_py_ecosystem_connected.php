@@ -1,9 +1,8 @@
 <?php
 /** Generic Root <-> Frontend layer connection verifier. */
 $connectionName = basename(__DIR__);
-$parts = explode('_', $connectionName, 2);
-$prefix = isset($parts[0]) ? $parts[0] : '';
-$remainder = isset($parts[1]) ? $parts[1] : '';
+$prefix = 'py';
+$remainder = $connectionName;
 $layerDirs = array('ci'=>'continuous_integration','workflow'=>'workflow','test'=>'test','py'=>'py','php'=>'php');
 $globalDirs = array('ci'=>'global_continuous_integration_ecosystem','workflow'=>'global_workflow_ecosystem','test'=>'global_test_ecosystem','py'=>'global_py_ecosystem','php'=>'global_php_ecosystem');
 
