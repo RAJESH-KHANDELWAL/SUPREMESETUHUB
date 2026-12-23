@@ -21,6 +21,14 @@ return [
     'username_max_length' => 280,
     'brand_icons' => ['left' => '👑', 'right' => '👑'],
     'username' => 'drrajeshkhandelwalibc',
+    'profile_photo' => [
+        'url' => 'https://drrajeshkhandelwalibc.com/wp-content/uploads/2026/07/DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg',
+        'source' => 'WORDPRESS_MEDIA_LIBRARY',
+        'media_id' => 6616,
+        'file' => 'DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg',
+        'width' => 1291,
+        'height' => 1474,
+    ],
     'profile_links' => [
         ['title' => '🌐 OFFICIAL WEBSITE', 'url' => 'https://drrajeshkhandelwalibc.com'],
         ['title' => '💼 GLOBAL BUSINESS ECOSYSTEM', 'url' => 'https://rajeshkhandelwalofficial.com/global-business-ecosystem/'],
