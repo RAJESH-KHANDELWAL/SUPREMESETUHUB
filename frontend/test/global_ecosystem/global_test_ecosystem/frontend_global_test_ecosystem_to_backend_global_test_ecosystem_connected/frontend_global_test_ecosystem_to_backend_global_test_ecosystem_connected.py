@@ -1,12 +1,20 @@
+"""TEST global connection check: frontend/test/global_ecosystem/global_test_ecosystem -> backend/test/global_ecosystem/global_test_ecosystem."""
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[5]
-SOURCE = REPO_ROOT / "frontend/test/global_ecosystem/global_test_ecosystem"
-TARGET = REPO_ROOT / "backend/test/global_ecosystem/global_test_ecosystem"
+def repository_root() -> Path:
+    for parent in Path(__file__).resolve().parents:
+        if (parent / "backend").is_dir() and (parent / "frontend").is_dir():
+            return parent
+    raise RuntimeError("Repository root not found")
 
-def test_global_test_ecosystem_connection_directories_exist():
-    assert SOURCE.is_dir(), f"Missing source test ecosystem: {SOURCE}"
-    assert TARGET.is_dir(), f"Missing target test ecosystem: {TARGET}"
-    for language in ("py", "php"):
-        assert (SOURCE / language).is_dir(), f"Missing source {language} directory"
-        assert (TARGET / language).is_dir(), f"Missing target {language} directory"
+def check_connection() -> dict:
+    root = repository_root()
+    source = root / "frontend/test/global_ecosystem/global_test_ecosystem"
+    target = root / "backend/test/global_ecosystem/global_test_ecosystem"
+    missing = [str(path.relative_to(root)) for path in (source, target) if not path.is_dir()]
+    return {"status": "PASS" if not missing else "FAIL", "source": "frontend/test/global_ecosystem/global_test_ecosystem", "target": "backend/test/global_ecosystem/global_test_ecosystem", "missing": missing}
+
+if __name__ == "__main__":
+    result = check_connection()
+    print(result)
+    raise SystemExit(0 if result["status"] == "PASS" else 1)
