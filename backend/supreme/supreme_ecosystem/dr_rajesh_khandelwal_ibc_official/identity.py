@@ -1,6 +1,29 @@
 """👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑 identity registry metadata; IDs are internal SUPREME registry IDs, not third-party platform IDs."""
+PROFILE_IMAGES = [
+    {
+        "media_id": 6616,
+        "url": "https://drrajeshkhandelwalibc.com/wp-content/uploads/2026/07/DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg",
+        "role": "primary"
+    },
+    {
+        "media_id": 3119,
+        "url": "https://rajeshkhandelwalofficial.com/wp-content/uploads/2026/05/DR-RAJESH-KHANDELWAL-IBC-K1.jpg",
+        "role": "additional"
+    },
+    {
+        "media_id": 3014,
+        "url": "https://rajeshkhandelwalofficial.com/wp-content/uploads/2026/04/DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg",
+        "role": "additional"
+    },
+    {
+        "media_id": 1882,
+        "url": "https://drrajeshkhandelwalibc.com/wp-content/uploads/2026/03/DR-RAJESH-KHANDELWAL-IBC-K1-3.jpg",
+        "role": "additional"
+    }
+]
 IDENTITY = {
     "slug": "dr_rajesh_khandelwal_ibc_official",
+    "profile_images": PROFILE_IMAGES,
     "display_name": "👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑",
     "username": "DRRAJESHKHANDELWALIBCOFFICIAL",
     "domain_name": "drrajeshkhandelwalibc.com",
