@@ -16,6 +16,14 @@ window.SUPREME_IDENTITY = {
   "username_display": "DRRAJESH KHANDELWALIBC",
   "username": "drrajeshkhandelwalibc",
   "domain_name": "drrajeshkhandelwalibc.com",
+  "profile_photo": {
+    "url": "https://drrajeshkhandelwalibc.com/wp-content/uploads/2026/07/DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg",
+    "source": "WORDPRESS_MEDIA_LIBRARY",
+    "media_id": 6616,
+    "file": "DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg",
+    "width": 1291,
+    "height": 1474
+  },
   "gmail_id_name": "DRRAJESHKHANDELWALIBC@GMAIL.COM",
   "brand_icons": {
     "left": "👑",
