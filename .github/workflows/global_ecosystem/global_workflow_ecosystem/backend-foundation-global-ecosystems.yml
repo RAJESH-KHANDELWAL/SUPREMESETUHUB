@@ -1,0 +1,339 @@
+name: BACKEND FOUNDATION GLOBAL ECOSYSTEMS
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/backend-foundation-global-ecosystems.yml"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/android/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_android_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_android_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/backup/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_backup_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_backup_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_backup_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/database/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_database_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_database_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_database_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/history/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_history_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_history_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_history_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/operating_system/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_operating_system_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_operating_system_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_operating_system_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/rebackup/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_rebackup_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rebackup_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rebackup_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/recovery/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_recovery_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_recovery_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_recovery_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/redatabase/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_redatabase_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_redatabase_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_redatabase_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/rehistory/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_rehistory_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rehistory_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rehistory_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/rerecovery/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_rerecovery_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rerecovery_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rerecovery_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/restorage/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_restorage_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_restorage_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_restorage_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/resync/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_resync_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_resync_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_resync_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/storage/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_storage_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_storage_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_storage_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/sync/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_sync_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_sync_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_sync_ecosystem/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/workflows/backend-foundation-global-ecosystems.yml"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/android/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_android_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_android_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_android_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/backup/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_backup_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_backup_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_backup_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/database/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_database_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_database_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_database_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/history/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_history_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_history_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_history_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/operating_system/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_operating_system_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_operating_system_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_operating_system_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/rebackup/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_rebackup_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rebackup_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rebackup_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/recovery/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_recovery_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_recovery_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_recovery_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/redatabase/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_redatabase_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_redatabase_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_redatabase_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/rehistory/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_rehistory_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rehistory_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rehistory_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/rerecovery/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_rerecovery_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rerecovery_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rerecovery_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/restorage/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_restorage_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_restorage_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_restorage_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/resync/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_resync_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_resync_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_resync_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/storage/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_storage_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_storage_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_storage_ecosystem/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/sync/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_sync_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_sync_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_sync_ecosystem/**"
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    name: Validate Android Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_android_ecosystem/test_backend_global_android_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_android_ecosystem/test_backend_global_android_ecosystem.php
+  backup:
+    name: Validate Backup Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_backup_ecosystem/test_backend_global_backup_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_backup_ecosystem/test_backend_global_backup_ecosystem.php
+  database:
+    name: Validate Database Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_database_ecosystem/test_backend_global_database_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_database_ecosystem/test_backend_global_database_ecosystem.php
+  history:
+    name: Validate History Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_history_ecosystem/test_backend_global_history_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_history_ecosystem/test_backend_global_history_ecosystem.php
+  operating-system:
+    name: Validate OperatingSystem Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_operating_system_ecosystem/test_backend_global_operating_system_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_operating_system_ecosystem/test_backend_global_operating_system_ecosystem.php
+  rebackup:
+    name: Validate Rebackup Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rebackup_ecosystem/test_backend_global_rebackup_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rebackup_ecosystem/test_backend_global_rebackup_ecosystem.php
+  recovery:
+    name: Validate Recovery Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_recovery_ecosystem/test_backend_global_recovery_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_recovery_ecosystem/test_backend_global_recovery_ecosystem.php
+  redatabase:
+    name: Validate Redatabase Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_redatabase_ecosystem/test_backend_global_redatabase_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_redatabase_ecosystem/test_backend_global_redatabase_ecosystem.php
+  rehistory:
+    name: Validate Rehistory Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rehistory_ecosystem/test_backend_global_rehistory_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rehistory_ecosystem/test_backend_global_rehistory_ecosystem.php
+  rerecovery:
+    name: Validate Rerecovery Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_rerecovery_ecosystem/test_backend_global_rerecovery_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_rerecovery_ecosystem/test_backend_global_rerecovery_ecosystem.php
+  restorage:
+    name: Validate Restorage Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_restorage_ecosystem/test_backend_global_restorage_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_restorage_ecosystem/test_backend_global_restorage_ecosystem.php
+  resync:
+    name: Validate Resync Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_resync_ecosystem/test_backend_global_resync_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_resync_ecosystem/test_backend_global_resync_ecosystem.php
+  storage:
+    name: Validate Storage Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_storage_ecosystem/test_backend_global_storage_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_storage_ecosystem/test_backend_global_storage_ecosystem.php
+  sync:
+    name: Validate Sync Foundation Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "pytest>=8,<9"
+      - run: PYTHONPATH=. python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_sync_ecosystem/test_backend_global_sync_ecosystem.py
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_sync_ecosystem/test_backend_global_sync_ecosystem.php
