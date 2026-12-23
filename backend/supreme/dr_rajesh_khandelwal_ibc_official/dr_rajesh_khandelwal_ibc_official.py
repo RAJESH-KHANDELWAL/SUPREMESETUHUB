@@ -1,6 +1,29 @@
 """Canonical self-contained SUPREME identity for 👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑."""
 from copy import deepcopy
 
+PROFILE_IMAGES = [
+    {
+        "media_id": 6616,
+        "url": "https://drrajeshkhandelwalibc.com/wp-content/uploads/2026/07/DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg",
+        "role": "primary"
+    },
+    {
+        "media_id": 3119,
+        "url": "https://rajeshkhandelwalofficial.com/wp-content/uploads/2026/05/DR-RAJESH-KHANDELWAL-IBC-K1.jpg",
+        "role": "additional"
+    },
+    {
+        "media_id": 3014,
+        "url": "https://rajeshkhandelwalofficial.com/wp-content/uploads/2026/04/DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg",
+        "role": "additional"
+    },
+    {
+        "media_id": 1882,
+        "url": "https://drrajeshkhandelwalibc.com/wp-content/uploads/2026/03/DR-RAJESH-KHANDELWAL-IBC-K1-3.jpg",
+        "role": "additional"
+    }
+]
+
 DISPLAY_NAME = "👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑"
 DISPLAY_NAME_MAX_LENGTH = 280
 USERNAME_MAX_LENGTH = 280
@@ -917,6 +940,7 @@ IDENTITY = {
     "display_name": DISPLAY_NAME,
     "bio": "🌍 GLOBAL BUSINESS ADVISOR 🌍 | 🏢 FOUNDER & CEO 🏢 | 🇮🇳 BHARAT | 🌍 GLOBAL WORLD | 🤝 COLLABORATION OPEN | 🔗 PARTNERSHIP OPEN | 📩 DM OPEN",
     "profile_photo_url": "",
+    "profile_images": PROFILE_IMAGES,
     "profile_photo_status": "ASSET_NOT_PROVIDED",
     "cover_photo_url": "",
     "cover_photo_display": "FULL_WIDTH",
