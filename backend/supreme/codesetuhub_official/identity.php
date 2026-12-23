@@ -1,10 +1,10 @@
 <?php
-/** CODESETUHUB OFFICIAL brand identity. */
+/** Code Setu Hub Official brand identity. */
 return [
     'slug' => "codesetuhub_official",
-    'name' => "CODESETUHUB OFFICIAL",
+    'name' => "Code Setu Hub Official",
     'tagline' => "Empowering Your Global Vision 2026.",
-    'scope' => "Official brand identity for the CodeSetuHub coding and software development ecosystem",
+    'scope' => "Official brand identity for the Code Setu Hub coding and software development ecosystem",
     'category' => "official coding and software development brand",
     'positioning' => 'Bharat-first, global-oriented',
     'status' => 'brand_identity',
