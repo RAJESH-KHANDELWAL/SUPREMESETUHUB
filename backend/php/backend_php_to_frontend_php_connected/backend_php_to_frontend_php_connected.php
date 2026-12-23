@@ -1,24 +1,10 @@
 <?php
-
-$directory = __DIR__;
-$repoRoot = null;
-while ($directory !== dirname($directory)) {
-    if (is_dir($directory . DIRECTORY_SEPARATOR . 'test') && is_dir($directory . DIRECTORY_SEPARATOR . 'backend') && is_dir($directory . DIRECTORY_SEPARATOR . 'frontend')) {
-        $repoRoot = $directory;
-        break;
-    }
-    $directory = dirname($directory);
-}
-if ($repoRoot === null) {
-    fwrite(STDERR, "Could not locate repository root." . PHP_EOL);
-    exit(1);
-}
-$source = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/test/global_ecosystem/global_test_ecosystem");
-$target = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/test/global_ecosystem/global_test_ecosystem");
-foreach ([$source, $target, $source . DIRECTORY_SEPARATOR . 'php', $target . DIRECTORY_SEPARATOR . 'php'] as $path) {
-    if (!is_dir($path)) {
-        fwrite(STDERR, "Missing PHP test directory: " . $path . PHP_EOL);
-        exit(1);
-    }
-}
-echo "PHP test connection directories verified." . PHP_EOL;
+/** PHP root connection check: backend/php -> frontend/php. */
+$root = dirname(__DIR__, 3);
+$source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/php");
+$target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/php");
+$missing = [];
+foreach ([$source, $target] as $path) { if (!is_dir($path)) { $missing[] = $path; } }
+$result = ['status' => count($missing) === 0 ? 'PASS' : 'FAIL', 'source' => "backend/php", 'target' => "frontend/php", 'missing' => $missing];
+echo json_encode($result, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
+exit($result['status'] === 'PASS' ? 0 : 1);
