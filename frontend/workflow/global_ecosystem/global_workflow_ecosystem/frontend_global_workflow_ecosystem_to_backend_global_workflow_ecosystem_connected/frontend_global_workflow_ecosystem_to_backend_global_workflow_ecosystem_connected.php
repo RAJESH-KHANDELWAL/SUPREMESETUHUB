@@ -1,14 +1,42 @@
 <?php
-/** Structural check for frontend -> backend; does not synchronize or execute workflows. */
-$root = __DIR__;
-while (!(is_dir($root . '/backend') && is_dir($root . '/frontend'))) {
-    $parent = dirname($root);
-    if ($parent === $root) { fwrite(STDERR, "Repository root not found" . PHP_EOL); exit(1); }
-    $root = $parent;
+/** frontend global_workflow_ecosystem -> backend global_workflow_ecosystem structural connection check. */
+
+$repositoryRoot = null;
+$current = __DIR__;
+while (true) {
+    if (is_dir($current . '/.github/workflows/global_ecosystem/global_workflow_ecosystem') && is_dir($current . '/backend/.github/workflows/global_ecosystem/global_workflow_ecosystem')) {
+        $repositoryRoot = $current;
+        break;
+    }
+    $parent = dirname($current);
+    if ($parent === $current) {
+        break;
+    }
+    $current = $parent;
 }
-$source = $root . '/' . "frontend/workflow/global_workflow_ecosystem";
-$target = $root . '/' . "backend/workflow/global_workflow_ecosystem";
-$missing = [];
-foreach ([$source, $target] as $path) { if (!is_dir($path)) $missing[] = substr($path, strlen($root) + 1); }
-if ($missing !== []) { fwrite(STDERR, "Global workflow ecosystem connection check failed; missing: " . implode(', ', $missing) . PHP_EOL); exit(1); }
-echo "Global workflow ecosystem connection exists: frontend -> backend" . PHP_EOL;
+if ($repositoryRoot === null) {
+    fwrite(STDERR, "Repository root with root and backend global_workflow_ecosystem directories was not found\n");
+    exit(1);
+}
+$directories = [
+    'root' => $repositoryRoot . '/.github/workflows/global_ecosystem/global_workflow_ecosystem',
+    'backend' => $repositoryRoot . '/backend/.github/workflows/global_ecosystem/global_workflow_ecosystem',
+    'frontend' => $repositoryRoot . '/frontend/.github/workflows/global_ecosystem/global_workflow_ecosystem',
+];
+$source = $directories['frontend'];
+$target = $directories['backend'];
+$checks = [
+    'source_global_workflow_ecosystem_exists' => is_dir($source),
+    'target_global_workflow_ecosystem_exists' => is_dir($target),
+];
+$connected = !in_array(false, $checks, true);
+$report = [
+    'name' => 'FRONTEND_GLOBAL_WORKFLOW_ECOSYSTEM_TO_BACKEND_GLOBAL_WORKFLOW_ECOSYSTEM',
+    'source' => str_replace($repositoryRoot . '/', '', $source),
+    'target' => str_replace($repositoryRoot . '/', '', $target),
+    'checks' => $checks,
+    'connected' => $connected,
+    'status' => $connected ? 'PASS' : 'FAIL',
+];
+echo json_encode($report, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
+exit($connected ? 0 : 1);

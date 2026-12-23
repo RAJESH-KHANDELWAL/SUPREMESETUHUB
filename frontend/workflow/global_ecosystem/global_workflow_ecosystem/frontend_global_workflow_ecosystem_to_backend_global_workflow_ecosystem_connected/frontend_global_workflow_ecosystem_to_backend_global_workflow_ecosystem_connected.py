@@ -1,24 +1,42 @@
+"""frontend global_workflow_ecosystem -> backend global_workflow_ecosystem structural connection check."""
 from pathlib import Path
+import json
 
 
-def find_repository_root() -> Path:
+def find_repository_root():
     for candidate in Path(__file__).resolve().parents:
-        if (candidate / "backend").is_dir() and (candidate / "frontend").is_dir():
+        if (candidate / ".github/workflows/global_ecosystem/global_workflow_ecosystem").is_dir() and (candidate / "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem").is_dir():
             return candidate
-    raise RuntimeError("Repository root not found")
+    raise RuntimeError("Repository root with root and backend global_workflow_ecosystem directories was not found")
 
 
-def main() -> int:
-    root = find_repository_root()
-    source = root / "frontend/workflow/global_workflow_ecosystem"
-    target = root / "backend/workflow/global_workflow_ecosystem"
-    missing = [str(path.relative_to(root)) for path in (source, target) if not path.is_dir()]
-    if missing:
-        print("Global workflow ecosystem connection check failed; missing: " + ", ".join(missing))
-        return 1
-    print("Global workflow ecosystem connection exists: frontend -> backend")
-    return 0
+REPOSITORY_ROOT = find_repository_root()
+DIRECTORIES = {
+    "root": REPOSITORY_ROOT / ".github/workflows/global_ecosystem/global_workflow_ecosystem",
+    "backend": REPOSITORY_ROOT / "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem",
+    "frontend": REPOSITORY_ROOT / "frontend/.github/workflows/global_ecosystem/global_workflow_ecosystem",
+}
+
+
+def connect():
+    source = DIRECTORIES["frontend"]
+    target = DIRECTORIES["backend"]
+    checks = {
+        "source_global_workflow_ecosystem_exists": source.is_dir(),
+        "target_global_workflow_ecosystem_exists": target.is_dir(),
+    }
+    connected = all(checks.values())
+    return {
+        "name": "FRONTEND_GLOBAL_WORKFLOW_ECOSYSTEM_TO_BACKEND_GLOBAL_WORKFLOW_ECOSYSTEM",
+        "source": str(source.relative_to(REPOSITORY_ROOT)),
+        "target": str(target.relative_to(REPOSITORY_ROOT)),
+        "checks": checks,
+        "connected": connected,
+        "status": "PASS" if connected else "FAIL",
+    }
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    report = connect()
+    print(json.dumps(report, indent=2))
+    raise SystemExit(0 if report["connected"] else 1)
