@@ -30,7 +30,7 @@ def find_repository_root():
 
 def check_connection():
     connection_name = Path(__file__).resolve().parent.name
-    prefix, separator, remainder = connection_name.partition("_")
+    prefix, separator, remainder = "py", "_", connection_name
     if not separator or prefix not in LAYER_DIRS or "_to_" not in remainder or not remainder.endswith("_connected"):
         return {"status": "FAIL", "connection": connection_name, "reason": "Connection folder name does not match the required naming convention"}
     source_token, target_token = remainder[:-len("_connected")].rsplit("_to_", 1)

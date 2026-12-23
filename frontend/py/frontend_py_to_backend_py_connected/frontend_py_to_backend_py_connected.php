@@ -1,24 +1,36 @@
 <?php
-
+/** Frontend PY -> Backend PY connection plus retained global-test checks. */
+$repositoryRoot = null;
 $directory = __DIR__;
-$repoRoot = null;
-while ($directory !== dirname($directory)) {
-    if (is_dir($directory . DIRECTORY_SEPARATOR . 'test') && is_dir($directory . DIRECTORY_SEPARATOR . 'backend') && is_dir($directory . DIRECTORY_SEPARATOR . 'frontend')) {
-        $repoRoot = $directory;
+while (true) {
+    if (is_dir($directory . '/backend') && is_dir($directory . '/frontend') && is_dir($directory . '/test')) {
+        $repositoryRoot = $directory;
         break;
     }
-    $directory = dirname($directory);
+    $parent = dirname($directory);
+    if ($parent === $directory) { break; }
+    $directory = $parent;
 }
-if ($repoRoot === null) {
-    fwrite(STDERR, "Could not locate repository root." . PHP_EOL);
+if ($repositoryRoot === null) {
+    fwrite(STDERR, "Repository root not found." . PHP_EOL);
     exit(1);
 }
-$source = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/test/global_ecosystem/global_test_ecosystem");
-$target = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/test/global_ecosystem/global_test_ecosystem");
-foreach ([$source, $target, $source . DIRECTORY_SEPARATOR . 'php', $target . DIRECTORY_SEPARATOR . 'php'] as $path) {
-    if (!is_dir($path)) {
-        fwrite(STDERR, "Missing PHP test directory: " . $path . PHP_EOL);
-        exit(1);
-    }
+$source = $repositoryRoot . '/frontend/py';
+$target = $repositoryRoot . '/backend/py';
+$testSource = $repositoryRoot . '/frontend/test/global_ecosystem/global_test_ecosystem';
+$testTarget = $repositoryRoot . '/backend/test/global_ecosystem/global_test_ecosystem';
+$required = [$source, $target, $testSource, $testTarget, $testSource . '/php', $testTarget . '/php'];
+$missing = [];
+foreach ($required as $path) {
+    if (!is_dir($path)) { $missing[] = str_replace($repositoryRoot . '/', '', $path); }
 }
-echo "PHP test connection directories verified." . PHP_EOL;
+$result = [
+    'status' => empty($missing) ? 'PASS' : 'FAIL',
+    'source' => 'frontend/py',
+    'target' => 'backend/py',
+    'global_test_source' => 'frontend/test/global_ecosystem/global_test_ecosystem',
+    'global_test_target' => 'backend/test/global_ecosystem/global_test_ecosystem',
+    'missing' => $missing
+];
+echo json_encode($result, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
+exit(empty($missing) ? 0 : 1);
