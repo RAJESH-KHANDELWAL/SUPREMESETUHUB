@@ -1,6 +1,6 @@
 <?php
 /** PY root connection check: frontend/py -> backend/py. */
-$root = dirname(__DIR__, 2);
+$root = dirname(__DIR__, 3);
 $source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/py");
 $target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/py");
 $missing = [];

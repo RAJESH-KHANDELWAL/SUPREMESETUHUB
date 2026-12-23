@@ -1,6 +1,6 @@
 <?php
 /** PHP global connection check: frontend/php/global_ecosystem/global_php_ecosystem -> backend/php/global_ecosystem/global_php_ecosystem. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 5);
 $source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/php/global_ecosystem/global_php_ecosystem");
 $target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/php/global_ecosystem/global_php_ecosystem");
 $missing = [];

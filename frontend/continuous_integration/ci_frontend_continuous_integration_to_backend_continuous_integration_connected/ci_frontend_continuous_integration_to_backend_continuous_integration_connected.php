@@ -1,6 +1,6 @@
 <?php
 /** CI root connection check: frontend/continuous_integration -> backend/continuous_integration. */
-$root = dirname(__DIR__, 2);
+$root = dirname(__DIR__, 3);
 $source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/continuous_integration");
 $target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/continuous_integration");
 $missing = [];

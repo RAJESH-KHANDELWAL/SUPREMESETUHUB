@@ -1,6 +1,6 @@
 <?php
 /** PHP root connection check: backend/php -> frontend/php. */
-$root = dirname(__DIR__, 2);
+$root = dirname(__DIR__, 3);
 $source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/php");
 $target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/php");
 $missing = [];

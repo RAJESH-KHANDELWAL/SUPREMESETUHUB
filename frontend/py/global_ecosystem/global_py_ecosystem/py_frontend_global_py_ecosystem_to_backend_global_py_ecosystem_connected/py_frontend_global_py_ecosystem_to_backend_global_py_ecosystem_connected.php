@@ -1,6 +1,6 @@
 <?php
 /** PY global connection check: frontend/py/global_ecosystem/global_py_ecosystem -> backend/py/global_ecosystem/global_py_ecosystem. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 5);
 $source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/py/global_ecosystem/global_py_ecosystem");
 $target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/py/global_ecosystem/global_py_ecosystem");
 $missing = [];

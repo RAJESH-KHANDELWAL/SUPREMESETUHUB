@@ -1,6 +1,6 @@
 <?php
 /** WORKFLOW root connection check: frontend/workflow -> backend/workflow. */
-$root = dirname(__DIR__, 2);
+$root = dirname(__DIR__, 3);
 $source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/workflow");
 $target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/workflow");
 $missing = [];

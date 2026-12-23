@@ -1,6 +1,6 @@
 <?php
 /** WORKFLOW global connection check: frontend/workflow/global_ecosystem/global_workflow_ecosystem -> backend/workflow/global_ecosystem/global_workflow_ecosystem. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 5);
 $source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/workflow/global_ecosystem/global_workflow_ecosystem");
 $target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/workflow/global_ecosystem/global_workflow_ecosystem");
 $missing = [];
