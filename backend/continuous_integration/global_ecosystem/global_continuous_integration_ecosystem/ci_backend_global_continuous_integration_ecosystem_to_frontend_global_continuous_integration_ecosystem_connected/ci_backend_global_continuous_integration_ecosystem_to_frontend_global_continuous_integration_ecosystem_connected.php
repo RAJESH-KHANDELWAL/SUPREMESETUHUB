@@ -1,6 +1,6 @@
 <?php
 /** CI global connection check: backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem -> frontend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem. */
-$root = dirname(__DIR__, 4);
+$root = dirname(__DIR__, 5);
 $source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem");
 $target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem");
 $missing = [];
