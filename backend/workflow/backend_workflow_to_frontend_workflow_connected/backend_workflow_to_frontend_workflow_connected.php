@@ -1,12 +1,10 @@
 <?php
-/* Structural directory check: backend -> frontend; no execution or synchronization. */
-$root = __DIR__;
-while (!(is_dir($root . '/backend') && is_dir($root . '/frontend'))) {
-    $parent = dirname($root);
-    if ($parent === $root) { fwrite(STDERR, "Repository root not found\n"); exit(1); }
-    $root = $parent;
-}
+/** WORKFLOW root connection check: backend/workflow -> frontend/workflow. */
+$root = dirname(__DIR__, 3);
+$source = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "backend/workflow");
+$target = $root . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, "frontend/workflow");
 $missing = [];
-foreach (["backend","frontend"] as $name) { if (!is_dir($root . '/' . $name)) $missing[] = $name; }
-if ($missing) { fwrite(STDERR, "Missing workflow endpoint(s): " . implode(', ', $missing) . "\n"); exit(1); }
-echo "Workflow directory connection exists: backend -> frontend" . PHP_EOL;
+foreach ([$source, $target] as $path) { if (!is_dir($path)) { $missing[] = $path; } }
+$result = ['status' => count($missing) === 0 ? 'PASS' : 'FAIL', 'source' => "backend/workflow", 'target' => "frontend/workflow", 'missing' => $missing];
+echo json_encode($result, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
+exit($result['status'] === 'PASS' ? 0 : 1);
