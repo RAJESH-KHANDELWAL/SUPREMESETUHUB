@@ -2,26 +2,34 @@
 
 **PLATFORM:** LinkedIn
 **SURFACE:** Personal Profile
-**FIELD:** Professional Headline
+**FIELD:** About (Profile BIO)
 **MASTER:** `bio.md` (reference only — do not modify)
-**PLATFORM LIMIT:** 220 characters
 **STATUS:** Ready for review and publishing — not published
 
 ## LinkedIn Profile Name
 
 DR RAJESH KHANDELWAL IBC
 
-## Publishable Headline
+## Publishable BIO
 
-🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍 | ♟️ STRATEGY ♟️ | ⚖️ ADVISORY ⚖️ | 👑 LEADERSHIP 👑 | 🧠 BUSINESS INTELLIGENCE 🧠 | 📈 GROWTH 📈 | 🔄 TRANSFORMATION 🔄 | 🌐 EXPANSION 🌐 | 🇮🇳 BHARAT • 🌍 GLOBAL WORLD
+🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍
 
-**CHARACTER COUNT:** 211 UTF-16 code units; within the 220-character headline limit.
+♟️ STRATEGY ♟️ | ⚖️ ADVISORY ⚖️ | 👑 LEADERSHIP 👑
+🧠 BUSINESS INTELLIGENCE 🧠 | 📈 GROWTH 📈
+🔄 TRANSFORMATION 🔄 | 🌐 EXPANSION 🌐
+
+🇮🇳 BHARAT 🇮🇳 | 🌍 GLOBAL WORLD 🌍
+
+🤝 STRATEGIC PARTNERSHIPS OPEN 🤝
+🌐 GLOBAL COLLABORATIONS OPEN 🌐
+📩 BUSINESS ENQUIRIES OPEN 📩
+🔗 PROFESSIONAL NETWORKING OPEN 🔗
+💬 DIRECT MESSAGES OPEN 💬
 
 ## Profile Setup Notes
 
-- Keep the brand name in LinkedIn's separate **Name** field, not repeated in the headline.
-- Retain the complete professional role from the Main Official BIO.
-- Retain all seven expertise keywords from the Main Official BIO; do not shorten the LinkedIn headline to Instagram's 150-character format.
-- Frame the professional role and each expertise keyword with matching icons, following the visual treatment used for Instagram.
-- Retain the Bharat and Global World positioning.
+- This is the LinkedIn Personal Profile **About (BIO)** content, not the Professional Headline.
+- Keep the brand name in LinkedIn's separate **Name** field.
+- Retain the complete professional role, all seven expertise keywords, Bharat–Global World positioning, and all five invitation categories from the Main Official BIO.
+- Use separate lines and matching icons at both ends of each major phrase, following Instagram's visual presentation without shortening the LinkedIn BIO to Instagram's character limit.
 - This file is specific to the LinkedIn Personal Profile. The Main Official BIO and other platform BIO files are unchanged.
