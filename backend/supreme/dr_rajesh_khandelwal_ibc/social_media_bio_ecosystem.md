@@ -3,7 +3,7 @@
 **MASTER SOURCE:** `bio.md` — Main Official BIO  
 **WORKING LOCATION:** `backend/supreme/dr_rajesh_khandelwal_ibc/`  
 **BRANCH:** `main`  
-**RULE:** The Main Official BIO is the identity source. Adapt each platform BIO to its actual field, audience, purpose, and character limit. Do not copy one platform's BIO blindly. Do not modify `bio.md` without explicit approval.
+**NON--NEGOTIABLE RULE:** Every platform, account, page, group, channel, company, showcase page, and other distinct identity gets its own separate BIO file and its own content. Never combine two platforms or two identities into one BIO. The Main Official BIO (`bio.md`) is only the master reference/source; it is not a replacement for platform-specific BIOs. Adapt each separate BIO to its actual field, audience, purpose, and character limit. Do not modify `bio.md` without explicit approval.
 
 ## 1. Existing platform BIO drafts
 
@@ -18,11 +18,11 @@
 | LinkedIn surface | Planned BIO file | Status |
 |---|---|---|
 | Personal Profile | `linkedin_personal_profile_bio.md` | Pending |
-| Company Page | `linkedin_company_page_bio.md` | Pending |
+| Each individual Company Page | One separate file per company, e.g. `linkedin_company_<company_slug>_page_bio.md` | Pending |
 | Group | `linkedin_group_bio.md` | Pending |
-| Showcase Page | `linkedin_showcase_page_bio.md` | Pending |
+| Each individual Showcase Page | One separate file per Showcase Page, e.g. `linkedin_showcase_<showcase_slug>_bio.md` | Pending |
 
-Personal profile, company identity, community identity, and showcase-page identity must remain distinct. Do not include a LinkedIn company username in the personal-profile BIO.
+Personal profile, every individual company identity, Group identity, and every individual Showcase Page identity must each have a separate BIO file and separate content. Do not include a LinkedIn company username in the personal-profile BIO.
 
 ## 3. YouTube
 
@@ -33,7 +33,7 @@ Personal profile, company identity, community identity, and showcase-page identi
 | Free Training — Volume 1 | `youtube_free_training_volume_1_bio.md` | Pending |
 | Advanced Masterclass — Volume 2 | `youtube_advanced_masterclass_volume_2_bio.md` | Pending |
 
-First verify which destinations are separate channels versus playlists, series, or channel sections. Do not create duplicate channel identities for playlists or series.
+Each actual YouTube channel gets its own separate BIO file. First verify which destinations are separate channels versus playlists, series, or channel sections. A playlist/series may get its own separate descriptive copy if needed, but must not be misrepresented as a separate channel BIO.
 
 ## 4. Other social platforms
 
@@ -57,7 +57,7 @@ First verify which destinations are separate channels versus playlists, series, 
 2. Preserve the approved professional identity: **GLOBAL BUSINESS COACH & CONSULTANT**.
 3. Preserve the seven core expertise keywords where the platform field allows: Strategy, Advisory, Leadership, Business Intelligence, Growth, Transformation, Expansion.
 4. Use the platform's actual field name and current character limit; distinguish short BIO, headline, About, channel description, group description, and company overview.
-5. Keep personal, company, group/community, and content-channel identities separate.
+5. Keep every individual personal, company, group/community, page, channel, and platform identity in its own BIO file; never merge them.
 6. Do not invent services, credentials, guarantees, audience size, or business outcomes.
 7. Mark every draft as **Working draft — review pending** until the user approves it.
 8. Do not publish to social platforms; repository drafts are not publication.
