@@ -4,14 +4,20 @@ Canonical path:
 `backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/`
 
 Purpose:
-- Centralize backend foundation-related workflow definitions and connection folders.
-- Keep backend workflow organization aligned with the repository-level global workflow ecosystem.
-- Preserve existing backend-specific workflow definitions.
+- Organize backend-side workflow definitions and connection folders.
+- Keep the backend directory structure aligned with the repository-level global workflow ecosystem.
+- Preserve backend-specific workflow implementations and configuration.
+
+Connection-folder placement:
+- Keep all eight Foundation and Infrastructure connection folders at this directory's top level, matching the repository-level structure.
+- Keep the Backend-to-Frontend and Frontend-to-Backend global workflow ecosystem connection folders at this same level.
+- Do not nest a standalone Foundation or Infrastructure connection folder inside a Global Foundation or Global Infrastructure connection folder.
+- Each PHP and Python implementation file stays inside its matching connection folder.
 
 GitHub Actions execution rule:
-- The eight YAML files copied here are reference/mirror copies only.
-- Their active originals remain in `backend/.github/workflows/`, where GitHub Actions discovers workflows for this backend repository path when configured as part of the repository.
-- The non-standard `backend/.github/workflow/` mirror and custom `backend/workflow/` source location no longer retain duplicate foundation YAML files.
-- The four backend foundation connection folders from `backend/workflow/` are now organized here.
+- The eight YAML files stored here are reference/mirror copies only.
+- Their active workflow originals remain in `backend/.github/workflows/`, where GitHub Actions discovers workflow files.
+- YAML files stored in this nested ecosystem directory are not active GitHub Actions workflows.
+- The non-standard `backend/.github/workflow/` mirror and custom `backend/workflow/` source location are not the active execution locations for these mirrored YAML files.
 
-Nested YAML files in this ecosystem directory are not active GitHub Actions workflows.
+This directory is an organizational mirror for backend workflow ecosystem assets; it does not replace the active workflow directory.
