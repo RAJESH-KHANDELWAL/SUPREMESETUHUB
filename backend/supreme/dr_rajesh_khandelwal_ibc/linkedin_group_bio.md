@@ -1,34 +1,28 @@
 # LinkedIn Group BIO
 
 **PLATFORM:** LinkedIn
-**SURFACE:** Group — separate from Personal Profile, Company Pages, and Showcase Pages
-**MASTER SOURCE:** `bio.md`
-**STATUS:** Working draft — review pending
+**SURFACE:** Group
+**MASTER:** `bio.md`
+**STATUS:** Working draft — not published
 
-## Group identity and BIO draft
+## Publishable BIO
 
-👑 DR RAJESH KHANDELWAL IBC 👑
+👑 **DR RAJESH KHANDELWAL IBC** 👑
 
-🌍 GLOBAL BUSINESS COACH 🌍
-🧠 INDEPENDENT BUSINESS CONSULTANT 🧠
+🌍 **GLOBAL BUSINESS COACH & CONSULTANT** 🌍
 
-🌍 GLOBAL BUSINESS & ENTREPRENEURSHIP COMMUNITY 🌍
-🌍 OPEN TO ALL | FOCUSED ON BUSINESS & ENTREPRENEURSHIP 🌍
+🌍 **GLOBAL BUSINESS & ENTREPRENEURSHIP COMMUNITY** 🌍
 
-♟️ STRATEGY ♟️ | ⚖️ ADVISORY ⚖️ | 👑 LEADERSHIP 👑
-🧠 BUSINESS INTELLIGENCE 🧠 | 📈 GROWTH 📈
-🔄 TRANSFORMATION 🔄 | 🌐 EXPANSION 🌐
+♟️ **STRATEGY** ♟️ | ⚖️ **ADVISORY** ⚖️ | 👑 **LEADERSHIP** 👑
 
-🇮🇳 BHARAT 🇮🇳 | 🌍 GLOBAL WORLD 🌍
+🧠 **BUSINESS INTELLIGENCE** 🧠 | 📈 **GROWTH** 📈
 
-🤝 STRATEGIC PARTNERSHIPS OPEN 🤝
-🌐 GLOBAL COLLABORATIONS OPEN 🌐
-💼 BUSINESS OPPORTUNITIES OPEN 💼
-🔗 PROFESSIONAL NETWORKING OPEN 🔗
+🔄 **TRANSFORMATION** 🔄 | 🌐 **EXPANSION** 🌐
 
-## Field mapping
-- Group name and group URL: verify the actual LinkedIn Group settings.
-- Use the text above only in the applicable group description/about field; verify current editor limits.
-- This is not the LinkedIn Personal Profile headline or a Company Page BIO.
+🇮🇳 **BHARAT** 🇮🇳 | 🌍 **GLOBAL WORLD** 🌍
 
-**PUBLISHING STATUS:** Not published. Confirm group name and field limit before approval.
+🤝 **STRATEGIC PARTNERSHIPS OPEN** 🤝
+
+🌐 **GLOBAL COLLABORATIONS OPEN** 🌐
+
+🔗 **PROFESSIONAL NETWORKING OPEN** 🔗
