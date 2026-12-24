@@ -6,8 +6,7 @@ class BackendGlobalInfrastructureFrontendGlobalFoundationConnector:
     """Check the global ecosystem scaffold; this is not a runtime bridge."""
 
     def __init__(self):
-        self.infrastructure_root = Path(__file__).resolve().parent.parent
-        # infrastructure_root is four directory levels below the repository root.
+        self.infrastructure_root = Path(__file__).resolve().parents[1]
         self.repository_root = self.infrastructure_root.parents[3]
         self.foundation_root = (
             self.repository_root / "frontend" / "foundation" / "global_ecosystem"
