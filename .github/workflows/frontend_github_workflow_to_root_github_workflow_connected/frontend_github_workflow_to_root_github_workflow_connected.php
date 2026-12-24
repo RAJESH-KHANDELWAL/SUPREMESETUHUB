@@ -1,17 +1,17 @@
 <?php
-/** frontend .github/workflows -> root .github/workflows structural connection check. */
+/** frontend .github/workflow -> root .github/workflow structural connection check. */
 
 $repositoryRoot = dirname(__DIR__, 3);
 $directories = [
-    'root' => $repositoryRoot . DIRECTORY_SEPARATOR . '.github' . DIRECTORY_SEPARATOR . 'workflows',
-    'backend' => $repositoryRoot . DIRECTORY_SEPARATOR . 'backend' . DIRECTORY_SEPARATOR . '.github' . DIRECTORY_SEPARATOR . 'workflows',
-    'frontend' => $repositoryRoot . DIRECTORY_SEPARATOR . 'frontend' . DIRECTORY_SEPARATOR . '.github' . DIRECTORY_SEPARATOR . 'workflows',
+    'root' => $repositoryRoot . DIRECTORY_SEPARATOR . '.github' . DIRECTORY_SEPARATOR . 'workflow',
+    'backend' => $repositoryRoot . DIRECTORY_SEPARATOR . 'backend' . DIRECTORY_SEPARATOR . '.github' . DIRECTORY_SEPARATOR . 'workflow',
+    'frontend' => $repositoryRoot . DIRECTORY_SEPARATOR . 'frontend' . DIRECTORY_SEPARATOR . '.github' . DIRECTORY_SEPARATOR . 'workflow',
 ];
 $source = $directories['frontend'];
 $target = $directories['root'];
 $checks = [
-    'source_workflows_directory_exists' => is_dir($source),
-    'target_workflows_directory_exists' => is_dir($target),
+    'source_workflow_directory_exists' => is_dir($source),
+    'target_workflow_directory_exists' => is_dir($target),
 ];
 $connected = !in_array(false, $checks, true);
 $report = [

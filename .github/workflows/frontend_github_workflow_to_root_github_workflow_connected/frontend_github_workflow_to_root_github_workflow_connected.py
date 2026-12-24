@@ -1,25 +1,25 @@
-"""backend .github/workflows -> root .github/workflows structural connection check."""
+"""frontend .github/workflow -> root .github/workflow structural connection check."""
 from pathlib import Path
 import json
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[3]
 DIRECTORIES = {
-    "root": REPOSITORY_ROOT / ".github" / "workflows",
-    "backend": REPOSITORY_ROOT / "backend" / ".github" / "workflows",
-    "frontend": REPOSITORY_ROOT / "frontend" / ".github" / "workflows",
+    "root": REPOSITORY_ROOT / ".github" / "workflow",
+    "backend": REPOSITORY_ROOT / "backend" / ".github" / "workflow",
+    "frontend": REPOSITORY_ROOT / "frontend" / ".github" / "workflow",
 }
 
 
 def connect():
-    source = DIRECTORIES["backend"]
+    source = DIRECTORIES["frontend"]
     target = DIRECTORIES["root"]
     checks = {
-        "source_workflows_directory_exists": source.is_dir(),
-        "target_workflows_directory_exists": target.is_dir(),
+        "source_workflow_directory_exists": source.is_dir(),
+        "target_workflow_directory_exists": target.is_dir(),
     }
     connected = all(checks.values())
     return {
-        "name": "BACKEND_GITHUB_WORKFLOW_TO_ROOT_GITHUB_WORKFLOW",
+        "name": "FRONTEND_GITHUB_WORKFLOWS_TO_ROOT_GITHUB_WORKFLOWS",
         "source": str(source.relative_to(REPOSITORY_ROOT)),
         "target": str(target.relative_to(REPOSITORY_ROOT)),
         "checks": checks,
