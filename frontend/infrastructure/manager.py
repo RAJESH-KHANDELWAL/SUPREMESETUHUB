@@ -1,10 +1,10 @@
-"""Frontend Infrastructure structural manager (adapter scaffold only)."""
+"""Frontend Infrastructure structural manager."""
 from pathlib import Path
 
 
 class FrontendInfrastructureManager:
     NAME = "FRONTEND INFRASTRUCTURE"
-    VERSION = "1.0.1"
+    VERSION = "1.1.0"
 
     def __init__(self):
         self.root = Path(__file__).resolve().parent
@@ -13,13 +13,13 @@ class FrontendInfrastructureManager:
         return self.health()
 
     def health(self):
-        required = (
+        required_files = (
             "__init__.py", "manager.py", "manager.php",
-            "frontend_infrastructure_backend_infrastructure_connect.py",
-            "frontend_infrastructure_backend_infrastructure_connect.php",
-            "global_ecosystem",
+            "frontend_infrastructure_to_backend_infrastructure_connected/frontend_infrastructure_to_backend_infrastructure_connected.py",
+            "frontend_infrastructure_to_backend_infrastructure_connected/frontend_infrastructure_to_backend_infrastructure_connected.php",
         )
-        checks = {name: (self.root / name).exists() for name in required}
+        checks = {name: (self.root / name).is_file() for name in required_files}
+        checks["global_ecosystem"] = (self.root / "global_ecosystem").is_dir()
         healthy = all(checks.values())
         return {
             "name": self.NAME, "version": self.VERSION,
