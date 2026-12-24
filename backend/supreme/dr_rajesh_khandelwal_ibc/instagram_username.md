@@ -2,9 +2,10 @@
 
 **PLATFORM:** Instagram  
 **FIELD:** Username  
-**VALUE:** @DRRAJESHKHANDELWALIBCOFFICIAL
+**VALUE:** @drrajeshkhandelwalibcofficial
 
 **SYSTEM FORMAT:** `drrajeshkhandelwalibcofficial`  
 **PROFILE URL:** https://www.instagram.com/drrajeshkhandelwalibcofficial/
 
-**NOTE:** Username availability and current account ownership must be verified in Instagram before treating this as a live handle.
+**LIMIT:** Instagram usernames can contain up to 30 characters.  
+**NOTE:** The handle is the configured identity value; live availability and account ownership must be verified in Instagram.
