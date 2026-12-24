@@ -22,8 +22,8 @@ DR RAJESH KHANDELWAL IBC
 ## Profile Setup Notes
 
 - Keep the brand name in Instagram's separate **Name** field, not in the BIO text.
-- The professional role and all seven official expertise keywords are retained.
+- The professional role and all seven official expertise keywords are retained, with matching emojis on both sides.
 - Global positioning is conveyed by **GLOBAL** in the professional role.
 - Use the website in the profile **Links** field.
 - Use Instagram's contact and message options for business enquiries and direct messages.
-- This file is specific to Instagram. The Main Official BIO file is unchanged.
+- This file is specific to Instagram. The Main Official BIO and Facebook BIO files are unchanged.
