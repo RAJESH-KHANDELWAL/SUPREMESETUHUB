@@ -2,68 +2,69 @@
 
 **MASTER SOURCE:** `bio.md` — Main Official BIO  
 **WORKING LOCATION:** `backend/supreme/dr_rajesh_khandelwal_ibc/`  
-**BRANCH:** `main`  
-**NON--NEGOTIABLE RULE:** Every platform, account, page, group, channel, company, showcase page, and other distinct identity gets its own separate BIO file and its own content. Never combine two platforms or two identities into one BIO. The Main Official BIO (`bio.md`) is only the master reference/source; it is not a replacement for platform-specific BIOs. Adapt each separate BIO to its actual field, audience, purpose, and character limit. Do not modify `bio.md` without explicit approval.
+**BRANCH:** `main`
 
-## 1. Existing platform BIO drafts
+## Governing rules
+- Every platform, profile, Page, Group, company, Showcase Page, channel, and server identity has its own separate BIO file and content.
+- `bio.md` remains the unchanged master reference; never modify it without explicit approval.
+- Preserve the master professional identity and seven keywords where field limits allow.
+- Distinguish actual BIO fields from headlines, About fields, descriptions, and channel/Group fields.
+- Verify account existence, exact username/URL, field name, and live character limit before publishing.
+- All files in this inventory are repository drafts only; nothing is published to social platforms.
+- Company Pages and Showcase Pages require one file per confirmed company/showcase identity.
+- YouTube destinations must be verified as separate channels versus playlists/series before being treated as channel BIOs.
 
-| Platform / profile type | File | Status |
+## A. Facebook
+| Surface | File | Status |
 |---|---|---|
+| Main Official BIO | `bio.md` | Master — unchanged |
 | Facebook Page | `facebook_page_bio.md` | Working draft — review pending |
 | Facebook Group | `facebook_group_bio.md` | Working draft — review pending |
+
+## B. Instagram
+| Surface | File | Status |
+|---|---|---|
 | Instagram Profile | `instagram_bio.md` | Working draft — review pending |
 
-## 2. LinkedIn — all requested profile types
-
-| LinkedIn surface | Planned BIO file | Status |
+## C. LinkedIn
+| Surface | File | Status |
 |---|---|---|
-| Personal Profile | `linkedin_personal_profile_bio.md` | Pending |
-| Each individual Company Page | One separate file per company, e.g. `linkedin_company_<company_slug>_page_bio.md` | Pending |
-| Group | `linkedin_group_bio.md` | Pending |
-| Each individual Showcase Page | One separate file per Showcase Page, e.g. `linkedin_showcase_<showcase_slug>_bio.md` | Pending |
+| Personal Profile | `linkedin_personal_profile_bio.md` | Working draft — review pending |
+| Group | `linkedin_group_bio.md` | Working draft — review pending |
+| Each individual Company Page | `linkedin_company_<company_slug>_page_bio.md` | Pending exact company list |
+| Each individual Showcase Page | `linkedin_showcase_<showcase_slug>_bio.md` | Pending exact Showcase Page list |
 
-Personal profile, every individual company identity, Group identity, and every individual Showcase Page identity must each have a separate BIO file and separate content. Do not include a LinkedIn company username in the personal-profile BIO.
-
-## 3. YouTube
-
-| YouTube surface | Planned BIO file | Status |
+## D. YouTube
+| Destination | File | Status |
 |---|---|---|
-| Main Channel — About / channel description | `youtube_main_channel_bio.md` | Pending |
-| Live Business Strategy channel/surface | `youtube_live_business_strategy_bio.md` | Pending |
-| Free Training — Volume 1 | `youtube_free_training_volume_1_bio.md` | Pending |
-| Advanced Masterclass — Volume 2 | `youtube_advanced_masterclass_volume_2_bio.md` | Pending |
+| Main Channel | `youtube_main_channel_bio.md` | Conditional draft — verify channel URL/type |
+| Live Business Strategy | `youtube_live_business_strategy_bio.md` | Conditional draft — verify channel vs playlist/section |
+| Free Training Volume 1 | `youtube_free_training_volume_1_bio.md` | Conditional draft — verify channel vs playlist/series |
+| Advanced Masterclass Volume 2 | `youtube_advanced_masterclass_volume_2_bio.md` | Conditional draft — verify channel vs playlist/series |
 
-Each actual YouTube channel gets its own separate BIO file. First verify which destinations are separate channels versus playlists, series, or channel sections. A playlist/series may get its own separate descriptive copy if needed, but must not be misrepresented as a separate channel BIO.
-
-## 4. Other social platforms
-
-| Platform / surface | Planned BIO file | Status |
+## E. Other social platforms
+| Surface | File | Status |
 |---|---|---|
-| Threads Profile | `threads_bio.md` | Pending |
-| X Profile | `x_bio.md` | Pending |
-| Pinterest Profile | `pinterest_bio.md` | Pending |
-| Telegram Profile | `telegram_profile_bio.md` | Pending |
-| Telegram Channel | `telegram_channel_bio.md` | Pending |
-| Telegram Group | `telegram_group_bio.md` | Pending |
-| WhatsApp Business Profile | `whatsapp_business_bio.md` | Pending |
-| TikTok Profile | `tiktok_bio.md` | Pending |
-| Snapchat Public Profile | `snapchat_public_profile_bio.md` | Pending |
-| Reddit Profile | `reddit_profile_bio.md` | Pending |
-| Discord Server | `discord_server_bio.md` | Pending |
+| Threads Profile | `threads_bio.md` | Working draft — review pending |
+| X Profile | `x_bio.md` | Working draft — review pending |
+| Pinterest Profile | `pinterest_bio.md` | Working draft — review pending |
+| Telegram Personal Profile | `telegram_profile_bio.md` | Working draft — review pending |
+| Telegram Channel | `telegram_channel_bio.md` | Working draft — verify channel exists |
+| Telegram Group | `telegram_group_bio.md` | Working draft — verify group exists |
+| WhatsApp Business Profile | `whatsapp_business_bio.md` | Working draft — verify business profile |
+| TikTok Profile | `tiktok_bio.md` | Working draft — review pending |
+| Snapchat Public Profile | `snapchat_public_profile_bio.md` | Working draft — verify availability |
+| Reddit Profile | `reddit_profile_bio.md` | Working draft — review pending |
+| Discord Server | `discord_server_bio.md` | Working draft — verify server exists |
 
-## 5. Build and approval rules
+## F. Remaining inputs needed for exact identity-level completion
+1. Exact names of every LinkedIn Company Page and Showcase Page, so each receives its own independent file.
+2. Actual URLs/handles for the named YouTube destinations, to classify channels versus playlists/series.
+3. Actual account existence and usernames for any other listed platform surface not yet confirmed.
 
-1. Keep the Main Official BIO as the single source of truth.
-2. Preserve the approved professional identity: **GLOBAL BUSINESS COACH & CONSULTANT**.
-3. Preserve the seven core expertise keywords where the platform field allows: Strategy, Advisory, Leadership, Business Intelligence, Growth, Transformation, Expansion.
-4. Use the platform's actual field name and current character limit; distinguish short BIO, headline, About, channel description, group description, and company overview.
-5. Keep every individual personal, company, group/community, page, channel, and platform identity in its own BIO file; never merge them.
-6. Do not invent services, credentials, guarantees, audience size, or business outcomes.
-7. Mark every draft as **Working draft — review pending** until the user approves it.
-8. Do not publish to social platforms; repository drafts are not publication.
-9. Complete and approve all BIOs before beginning Description, About, rules, or other long-form copy.
-10. Confirm whether each named YouTube destination is a separate channel or a playlist/series before assigning its own channel BIO.
-
-## 6. Current scope
-
-This inventory is the working coverage list, not a claim that the user owns or actively uses every listed platform. Add or remove platform surfaces after confirming the user's actual accounts and requirements.
+## G. Approval and publishing workflow
+1. Review each file independently against `bio.md`.
+2. Correct platform-specific field mapping and character limits.
+3. Obtain user's approval for each distinct identity.
+4. Only after all BIOs are approved, begin separate Description/About/rules content.
+5. Do not claim social publishing; GitHub is the working draft repository.
