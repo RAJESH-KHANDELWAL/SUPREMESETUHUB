@@ -1,11 +1,12 @@
 # Facebook Page BIO
 
-**PLATFORM:** Facebook Page (not personal Facebook Profile)  
-**FIELD:** Page BIO / Intro — confirm the exact field label in the Page editor  
+**PLATFORM:** Facebook Page — separate from a personal Facebook Profile  
+**FIELD:** Expanded Page BIO / Intro draft  
 **SOURCE:** `bio.md` — Main Official BIO  
-**STATUS:** Expanded working draft — review pending
+**STATUS:** Expanded working draft — user review pending  
+**BRANCH:** `main`
 
-## Expanded Page BIO draft
+## Expanded Facebook Page BIO
 
 👑 DR RAJESH KHANDELWAL IBC 👑
 🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍
@@ -15,17 +16,18 @@
 🇮🇳 BHARAT | 🌍 GLOBAL WORLD
 🤝 PARTNERSHIPS • COLLABORATIONS • BUSINESS ENQUIRIES
 
-**CHARACTER COUNT:** 254 Unicode code points including line breaks; 267 UTF-16 code units. Emoji and line-break counting may vary in Facebook's editor.
+**DRAFT LENGTH:** 254 Unicode code points including line breaks; 267 UTF-16 code units. The live Facebook Page editor's counter and save behavior must decide whether this exact text fits the selected BIO/Intro field.
 
-## Important field distinction
+## Field distinction — important
 
-- This is an expanded draft intended for the Facebook **Page**, not the 101-character personal-profile Intro.
-- Meta's Page Graph API reference documents the Page `about` field as mapping to the Description setting in Edit Page Info, with a 100-character limit. Other Page editors and longer information fields may be separate; third-party references report different limits for Page BIO/Intro fields.
-- Therefore, do not force this full draft into the 100-character Description field. Paste it into the actual Page BIO/Intro field and follow the live character counter. If the field accepts less, we will tailor it to that exact field.
-- The longer Page Description / About information is a separate deliverable and will not be merged into this BIO.
+- This is written for the **Facebook Page**, not the personal Facebook Profile.
+- Do not apply the personal-profile Intro limit automatically to a Facebook Page.
+- Meta's Page Graph API reference documents the `about` field as mapping to the Page Description setting with a 100-character limit. That does not establish the limit for every separate Page BIO/Intro field.
+- Paste this expanded draft into the actual Page BIO/Intro field. If the editor accepts it, retain it. If not, use the editor's exact counter to adjust only that field.
+- The longer Page Description / About content is a separate BIO-related deliverable and will not be merged into this short/expanded BIO draft.
 
 ## Source mapping
 
-Keeps the approved Page identity, combined professional title, all seven core keywords, Bharat/Global scope, and concise connection invitations. The Main Official BIO remains unchanged.
+Preserves the Page's approved order: personal brand name, combined professional identity, all seven core expertise keywords, Bharat/Global scope, and connection invitations. This is a platform-specific Facebook Page draft; it is not the Main Official BIO and does not replace the personal-profile BIO.
 
-**PUBLISHING STATUS:** Not published. This is a GitHub working draft pending review.
+**PUBLISHING STATUS:** Not published. GitHub draft only; user will review later.
