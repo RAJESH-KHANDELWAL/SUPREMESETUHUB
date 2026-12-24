@@ -1,41 +1,30 @@
 # Facebook Page BIO
 
-**PLATFORM:** Facebook Page — separate from a personal Facebook Profile  
-**FIELD:** Facebook Page BIO  
-**SOURCE:** `bio.md` — Main Official BIO  
-**STATUS:** Corrected expanded working draft — review pending  
-**BRANCH:** `main`
+**PLATFORM:** Facebook Page
+**FIELD:** Page BIO
+**MASTER:** `bio.md`
+**STATUS:** Working draft — not published
 
-## Facebook Page BIO
+## Publishable BIO
 
-👑 DR RAJESH KHANDELWAL IBC 👑
+👑 **DR RAJESH KHANDELWAL IBC** 👑
 
-🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍
+🌍 **GLOBAL BUSINESS COACH & CONSULTANT** 🌍
 
-♟️ STRATEGY ♟️ | ⚖️ ADVISORY ⚖️ | 👑 LEADERSHIP 👑
-🧠 BUSINESS INTELLIGENCE 🧠 | 📈 GROWTH 📈
-🔄 TRANSFORMATION 🔄 | 🌐 EXPANSION 🌐
+♟️ **STRATEGY** ♟️ | ⚖️ **ADVISORY** ⚖️ | 👑 **LEADERSHIP** 👑
 
-🇮🇳 BHARAT 🇮🇳 | 🌍 GLOBAL WORLD 🌍
+🧠 **BUSINESS INTELLIGENCE** 🧠 | 📈 **GROWTH** 📈
 
-🤝 STRATEGIC PARTNERSHIPS OPEN 🤝
-🌐 GLOBAL COLLABORATIONS OPEN 🌐
-📩 BUSINESS ENQUIRIES OPEN 📩
-🔗 PROFESSIONAL NETWORKING OPEN 🔗
-💬 DIRECT MESSAGES OPEN 💬
+🔄 **TRANSFORMATION** 🔄 | 🌐 **EXPANSION** 🌐
 
-## Corrections made against the Main Official BIO
+🇮🇳 **BHARAT** 🇮🇳 | 🌍 **GLOBAL WORLD** 🌍
 
-- Restored the approved icon framing around each expertise keyword instead of using plain pipe-separated labels.
-- Preserved all seven official keywords with their exact wording.
-- Restored the full Bharat and Global World identity line with the official icon framing.
-- Restored all five connection invitations individually and with their approved wording; no generic combined invitation.
-- Kept the Facebook Page BIO distinct from the personal Facebook Profile BIO and Facebook Group BIO.
-- Kept the approved combined platform professional identity: **GLOBAL BUSINESS COACH & CONSULTANT**.
-- Kept the Main Official BIO unchanged.
+🤝 **STRATEGIC PARTNERSHIPS OPEN** 🤝
 
-## Facebook Page field note
+🌐 **GLOBAL COLLABORATIONS OPEN** 🌐
 
-Meta's Page setup guidance identifies an optional Page BIO during Page creation. The exact character limit for the BIO field should be checked in the live Page editor; do not assume the personal-profile Intro limit applies to a Page. The Page Description / About section is a separate field and will be handled separately.
+📩 **BUSINESS ENQUIRIES OPEN** 📩
 
-**PUBLISHING STATUS:** Not published. This is a GitHub working draft for user review.
+🔗 **PROFESSIONAL NETWORKING OPEN** 🔗
+
+💬 **DIRECT MESSAGES OPEN** 💬
