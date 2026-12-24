@@ -1,26 +1,28 @@
 # LinkedIn Personal Profile BIO
 
 **PLATFORM:** LinkedIn  
-**SURFACE:** Personal Profile  
+**SURFACE:** Personal Profile — not a Company Page, Group, or Showcase Page  
 **FIELD:** Professional Headline  
 **SOURCE:** `bio.md` — Main Official BIO  
-**STATUS:** Working draft — review pending
+**STATUS:** Updated working draft — review pending  
+**BRANCH:** `main`
 
-## Proposed Headline
+## LinkedIn Personal Profile — publishable headline
 
 🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍 | ♟️ STRATEGY | ⚖️ ADVISORY | 👑 LEADERSHIP | 🧠 BUSINESS INTELLIGENCE | 📈 GROWTH | 🔄 TRANSFORMATION | 🌐 EXPANSION
 
-## Profile identity mapping
+## Separate profile-field setup
 
 - **Name field:** DR RAJESH KHANDELWAL IBC
-- **Professional headline:** Use the proposed headline above.
-- **Personal profile URL:** Keep the user's existing personal LinkedIn profile URL; do not replace it with a company-page username.
-- **About section:** Not drafted here. It is a separate long-form field and will be handled only after all BIOs are reviewed and approved.
+- **Headline field:** Use only the publishable headline above.
+- **Profile URL:** Retain the existing personal LinkedIn profile URL; do not substitute a Company Page username.
+- **About section:** Not included in this file. It is a separate long-form field and will be handled only after all BIOs are reviewed and approved.
 
-## Source mapping
+## Internal source mapping — not part of the headline
 
-Preserves the approved combined professional identity and all seven core expertise keywords. The headline is written for the personal profile; it does not describe a company page or LinkedIn Group.
+- Preserves the approved combined platform identity: **GLOBAL BUSINESS COACH & CONSULTANT**.
+- Preserves all seven expertise keywords from the Main Official BIO.
+- This file applies only to the LinkedIn Personal Profile. Each LinkedIn Company Page, Group, and Showcase Page must have its own separate BIO file.
+- The Main Official BIO at `bio.md` remains unchanged.
 
-## Publishing note
-
-This is a repository draft only. Verify the live LinkedIn editor's current field counter and approve the wording before publishing.
+**PUBLISHING STATUS:** Not published. This is a GitHub working draft for review; verify the live LinkedIn headline counter before publishing.
