@@ -1,16 +1,15 @@
-# Instagram Bio
+# Instagram BIO
 
-**PLATFORM:** Instagram  
-**FIELD:** Bio  
-**SOURCE:** `bio.md` — main DR RAJESH KHANDELWAL IBC identity BIO  
-**LIMIT:** 150 characters
+**PLATFORM:** Instagram
+**FIELD:** Bio
+**SOURCE:** `bio.md` — Main Official BIO
+**STATUS:** Working draft based on approved decisions
+**PLATFORM LIMIT:** 150 characters
 
-🌍 Global Business Coach
-🧠 Independent Business Consultant
-♟️ Strategy • Advisory • Leadership
-📈 Growth • Transformation • Expansion
-🇮🇳 Bharat • Global
+🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍
+♟️ STRATEGY • ⚖️ ADVISORY • 👑 LEADERSHIP
+🧠 BUSINESS INTELLIGENCE • 📈 GROWTH • 🔄 TRANSFORMATION • 🌐 EXPANSION
 
-**CHARACTER COUNT:** 150 Unicode code points. Instagram may count certain emoji sequences differently; confirm in the Instagram profile editor before publishing.
+**CHARACTER COUNT:** 147 Unicode code points including line breaks. Instagram may count certain emoji sequences differently; verify in the Instagram profile editor before publishing.
 
-**SOURCE MAPPING:** Preserves the two professional identity titles, Strategy, Advisory, Leadership, Growth, Transformation, Expansion, and Bharat/Global outlook from the main BIO. Partnership, collaboration, enquiry and DM invitations are omitted here because of the 150-character limit.
+**SOURCE MAPPING:** Prioritizes the approved combined professional identity and preserves all seven core keywords. The personal name, Bharat/Global line, and connection invitations are omitted because the 150-character BIO field is too constrained; use the profile name and link/contact features for those details.
