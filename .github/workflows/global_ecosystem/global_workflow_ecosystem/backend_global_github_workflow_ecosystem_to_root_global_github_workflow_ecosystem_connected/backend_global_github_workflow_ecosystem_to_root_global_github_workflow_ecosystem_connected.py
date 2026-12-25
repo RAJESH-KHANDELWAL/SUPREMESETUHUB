@@ -1,20 +1,19 @@
-"""backend global_github_workflow_ecosystem -> root global_github_workflow_ecosystem structural connection check."""
+"""backend global_workflow_ecosystem -> root global_workflow_ecosystem structural connection check."""
 from pathlib import Path
 import json
 
 
 def find_repository_root():
     for candidate in Path(__file__).resolve().parents:
-        if (candidate / ".github/workflows/global_ecosystem/global_github_workflow_ecosystem").is_dir() and (candidate / "backend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem").is_dir():
+        if (candidate / ".github/workflows/global_ecosystem/global_workflow_ecosystem").is_dir() and (candidate / "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem").is_dir():
             return candidate
-    raise RuntimeError("Repository root with root and backend global_github_workflow_ecosystem directories was not found")
+    raise RuntimeError("Repository root with root and backend global_workflow_ecosystem directories was not found")
 
 
 REPOSITORY_ROOT = find_repository_root()
 DIRECTORIES = {
-    "root": REPOSITORY_ROOT / ".github/workflows/global_ecosystem/global_github_workflow_ecosystem",
-    "backend": REPOSITORY_ROOT / "backend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem",
-    "frontend": REPOSITORY_ROOT / "frontend/.github/workflows/global_github_workflow_ecosystem",
+    "root": REPOSITORY_ROOT / ".github/workflows/global_ecosystem/global_workflow_ecosystem",
+    "backend": REPOSITORY_ROOT / "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem",
 }
 
 
@@ -22,8 +21,8 @@ def connect():
     source = DIRECTORIES["backend"]
     target = DIRECTORIES["root"]
     checks = {
-        "source_global_github_workflow_ecosystem_exists": source.is_dir(),
-        "target_global_github_workflow_ecosystem_exists": target.is_dir(),
+        "source_global_workflow_ecosystem_exists": source.is_dir(),
+        "target_global_workflow_ecosystem_exists": target.is_dir(),
     }
     connected = all(checks.values())
     return {
