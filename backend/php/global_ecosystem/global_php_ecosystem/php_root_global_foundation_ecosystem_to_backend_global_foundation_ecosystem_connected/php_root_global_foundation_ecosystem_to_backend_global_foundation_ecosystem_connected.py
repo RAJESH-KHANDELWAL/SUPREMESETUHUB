@@ -1,8 +1,25 @@
 #!/usr/bin/env python3
+"""php root global foundation ecosystem to backend global foundation ecosystem connected connection check."""
 from pathlib import Path
-import json,sys
-AREA="php/global_ecosystem/global_php_ecosystem";DIRECTION="root_to_backend"
-h=Path(__file__).resolve();r=next((p for p in h.parents if (p/"foundation/global_ecosystem/global_foundation_ecosystem").is_dir() and (p/"backend/foundation/global_ecosystem/global_foundation_ecosystem").is_dir()),None)
-if r is None: print(json.dumps({"connected":False,"error":"Repository or Global Foundation Ecosystem path not found"},indent=2));sys.exit(1)
-c={"root_global_foundation_ecosystem":(r/"foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),"backend_global_foundation_ecosystem":(r/"backend/foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),"backend_manager_py":(r/"backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py").is_file(),"backend_manager_php":(r/"backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php").is_file(),"root_area":(r/AREA).is_dir(),"backend_area":(r/"backend"/AREA).is_dir()}
-x={"direction":DIRECTION,"area":AREA,"checks":c,"connected":all(c.values())};print(json.dumps(x,indent=2));sys.exit(0 if x["connected"] else 1)
+import json
+def repository_root():
+    for parent in Path(__file__).resolve().parents:
+        if (parent / "backend").is_dir() and (parent / "frontend").is_dir():
+            return parent
+    raise RuntimeError("Repository root not found")
+def check():
+    root = repository_root()
+    paths = {
+        "root_category_directory": root / "foundation/global_ecosystem/global_foundation_ecosystem",
+        "root_manager_py": root / "foundation/global_ecosystem/global_foundation_ecosystem/manager.py",
+        "root_manager_php": root / "foundation/global_ecosystem/global_foundation_ecosystem/manager.php",
+        "backend_category_directory": root / "backend/foundation/global_ecosystem/global_foundation_ecosystem",
+        "backend_manager_py": root / "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py",
+        "backend_manager_php": root / "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php",
+    }
+    checks = {name: (path.is_dir() if name.endswith('_directory') else path.is_file()) for name, path in paths.items()}
+    return {'name': 'PHP_ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_BACKEND_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED', 'direction': 'root_to_backend', 'checks': checks, 'connected': all(checks.values())}
+if __name__ == '__main__':
+    result = check()
+    print(json.dumps(result, indent=2))
+    raise SystemExit(0 if result['connected'] else 1)

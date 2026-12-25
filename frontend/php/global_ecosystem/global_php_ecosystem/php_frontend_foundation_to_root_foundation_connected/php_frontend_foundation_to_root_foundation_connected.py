@@ -1,26 +1,25 @@
-"""FRONTEND_FOUNDATION_TO_ROOT_FOUNDATION_CONNECTED structural connection check (php)."""
+#!/usr/bin/env python3
+"""php frontend foundation to root foundation connected connection check."""
 from pathlib import Path
 import json
-AREA = "php"
-NAME = "FRONTEND_FOUNDATION_TO_ROOT_FOUNDATION_CONNECTED"
-DIRECTION = "frontend_to_root"
 def repository_root():
     for parent in Path(__file__).resolve().parents:
-        if (parent / "foundation/manager.py").is_file() and (parent / "frontend/foundation/manager.py").is_file():
+        if (parent / "backend").is_dir() and (parent / "frontend").is_dir():
             return parent
-    raise RuntimeError("Repository root with Root and Frontend Foundation managers was not found")
-def connect():
+    raise RuntimeError("Repository root not found")
+def check():
     root = repository_root()
-    checks = {
-        "root_foundation_manager_python": (root / "foundation/manager.py").is_file(),
-        "root_foundation_manager_php": (root / "foundation/manager.php").is_file(),
-        "frontend_foundation_manager_python": (root / "frontend/foundation/manager.py").is_file(),
-        "frontend_foundation_manager_php": (root / "frontend/foundation/manager.php").is_file(),
-        "root_layer_directory": (root / "php").is_dir(),
-        "frontend_layer_directory": (root / "frontend/php").is_dir(),
+    paths = {
+        "frontend_category_directory": root / "frontend/foundation",
+        "frontend_manager_py": root / "frontend/foundation/manager.py",
+        "frontend_manager_php": root / "frontend/foundation/manager.php",
+        "root_category_directory": root / "foundation",
+        "root_manager_py": root / "foundation/manager.py",
+        "root_manager_php": root / "foundation/manager.php",
     }
-    return {"name": NAME, "area": AREA, "direction": DIRECTION, "checks": checks, "connected": all(checks.values())}
-if __name__ == "__main__":
-    report = connect()
-    print(json.dumps(report, indent=2))
-    raise SystemExit(0 if report["connected"] else 1)
+    checks = {name: (path.is_dir() if name.endswith('_directory') else path.is_file()) for name, path in paths.items()}
+    return {'name': 'PHP_FRONTEND_FOUNDATION_TO_ROOT_FOUNDATION_CONNECTED', 'direction': 'frontend_to_root', 'checks': checks, 'connected': all(checks.values())}
+if __name__ == '__main__':
+    result = check()
+    print(json.dumps(result, indent=2))
+    raise SystemExit(0 if result['connected'] else 1)

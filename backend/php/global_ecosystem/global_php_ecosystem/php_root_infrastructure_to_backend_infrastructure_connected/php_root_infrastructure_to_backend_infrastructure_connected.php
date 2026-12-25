@@ -1,9 +1,18 @@
 <?php
-/** ROOT Infrastructure to BACKEND Infrastructure connection check (php). */
-$directory=__DIR__; $root=null;
-while($directory!==dirname($directory)){if(is_file($directory.'/infrastructure/manager.py')&&is_file($directory.'/backend/infrastructure/manager.py')){$root=$directory;break;}$directory=dirname($directory);}
-if($root===null){fwrite(STDERR,"Repository root with both Infrastructure managers was not found.".PHP_EOL);exit(1);}
-$paths=['root_infrastructure_python'=>[$root.'/infrastructure/manager.py',true],'root_infrastructure_php'=>[$root.'/infrastructure/manager.php',true],'backend_infrastructure_python'=>[$root.'/backend/infrastructure/manager.py',true],'backend_infrastructure_php'=>[$root.'/backend/infrastructure/manager.php',true],'root_category'=>[$root.'/php',false],'backend_category'=>[$root.'/backend/php',false]];
-$checks=[];foreach($paths as $name=>[$path,$isFile]){$checks[$name]=$isFile?is_file($path):is_dir($path);}
-$healthy=!in_array(false,$checks,true);$report=['name'=>'ROOT_INFRASTRUCTURE_TO_BACKEND_INFRASTRUCTURE','area'=>'php','category'=>'php','direction'=>'root_to_backend','checks'=>$checks,'connected'=>$healthy];
-echo json_encode($report,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES).PHP_EOL;exit($healthy?0:1);
+declare(strict_types=1);
+$directory = __DIR__; $root = null;
+while ($directory !== dirname($directory)) {
+    if (is_dir($directory . '/backend') && is_dir($directory . '/frontend')) { $root = $directory; break; }
+    $directory = dirname($directory);
+}
+if ($root === null) { fwrite(STDERR, 'Repository root not found.' . PHP_EOL); exit(1); }
+$checks = [];
+$checks['root_category_directory'] = is_dir($root . '/infrastructure');
+$checks['root_manager_py'] = is_file($root . '/infrastructure/manager.py');
+$checks['root_manager_php'] = is_file($root . '/infrastructure/manager.php');
+$checks['backend_category_directory'] = is_dir($root . '/backend/infrastructure');
+$checks['backend_manager_py'] = is_file($root . '/backend/infrastructure/manager.py');
+$checks['backend_manager_php'] = is_file($root . '/backend/infrastructure/manager.php');
+$connected = !in_array(false, $checks, true);
+echo json_encode(['name' => 'PHP_ROOT_INFRASTRUCTURE_TO_BACKEND_INFRASTRUCTURE_CONNECTED', 'direction' => 'root_to_backend', 'checks' => $checks, 'connected' => $connected], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
+exit($connected ? 0 : 1);
