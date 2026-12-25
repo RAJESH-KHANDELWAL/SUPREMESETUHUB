@@ -3,16 +3,16 @@
 **PLATFORM:** Telegram
 **SURFACE:** Channel — separate from personal Profile and Group
 **MASTER SOURCE:** `bio.md`
-**STATUS:** Working draft — review pending
+**STATUS:** Approved BIO draft — ready for channel use after checking the channel name, username, and Telegram field limit; not published externally.
 
 ## Channel identity
 - **Channel name:** 👑 DR RAJESH KHANDELWAL IBC 👑 — proposed; confirm before use.
-- **Public username/link:** Not supplied; verify before publishing.
-- **About field:** Confirm current editor limit.
+- **Public username/link:** Verify the actual public channel username and link before publishing.
 
-## Telegram Channel BIO draft
-🌍 GLOBAL BUSINESS COACH 🌍
-🧠 INDEPENDENT BUSINESS CONSULTANT 🧠
+## Approved Telegram Channel BIO
+👑 DR RAJESH KHANDELWAL IBC 👑
+
+🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍
 
 ♟️ STRATEGY ♟️ | ⚖️ ADVISORY ⚖️ | 👑 LEADERSHIP 👑
 🧠 BUSINESS INTELLIGENCE 🧠 | 📈 GROWTH 📈
@@ -23,5 +23,7 @@
 🤝 STRATEGIC PARTNERSHIPS OPEN 🤝
 🌐 GLOBAL COLLABORATIONS OPEN 🌐
 📩 BUSINESS ENQUIRIES OPEN 📩
+🔗 PROFESSIONAL NETWORKING OPEN 🔗
+💬 DIRECT MESSAGES OPEN 💬
 
-**PUBLISHING STATUS:** Not published. Verify channel existence, name, username, and field limit.
+**PUBLISHING STATUS:** GitHub BIO file updated. Telegram channel itself has not been changed.
