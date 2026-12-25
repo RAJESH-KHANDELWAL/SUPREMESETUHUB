@@ -1,0 +1,5 @@
+# workflow_root_infrastructure_to_backend_infrastructure_connected
+
+Frontend global workflow directional connection folder.
+
+Canonical path: `frontend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_root_infrastructure_to_backend_infrastructure_connected/`
