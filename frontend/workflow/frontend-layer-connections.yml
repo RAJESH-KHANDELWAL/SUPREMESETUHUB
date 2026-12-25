@@ -1,0 +1,45 @@
+name: Frontend Layer Connections
+on:
+  push:
+    branches: [main]
+    paths:
+      - "frontend/foundation/**"
+      - "frontend/infrastructure/**"
+      - "frontend/continuous_integration/**"
+      - "frontend/test/test_frontend_layer_connections.*"
+      - "frontend/workflow/frontend-layer-connections.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "frontend/foundation/**"
+      - "frontend/infrastructure/**"
+      - "frontend/continuous_integration/**"
+      - "frontend/test/test_frontend_layer_connections.*"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: frontend-layer-connections-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  frontend-contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Check frontend Python syntax
+        run: python -m compileall -q frontend/foundation frontend/infrastructure frontend/continuous_integration
+      - name: Run frontend PHP connection test
+        run: php frontend/test/test_frontend_layer_connections.php
+      - name: Check frontend PHP syntax
+        run: |
+          php -l frontend/foundation/manager.php
+          php -l frontend/infrastructure/manager.php
+          php -l frontend/continuous_integration/continuous_integration.php
+          php -l frontend/test/test_frontend_layer_connections.php
