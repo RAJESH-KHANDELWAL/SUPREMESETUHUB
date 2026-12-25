@@ -1,7 +1,7 @@
 <?php
 /** Backend CI -> Root CI connection (PHP), without recursive CI invocation. */
 function backend_continuous_integration_root_continuous_integration_connect(): array {
-    $root = dirname(__DIR__);
+    $root = dirname(__DIR__, 2);
     $required = [
         'root_ci_python' => $root.'/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_repository_architecture/ci_repository_architecture.py',
         'root_ci_php' => $root.'/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_repository_architecture/ci_repository_architecture.php',
