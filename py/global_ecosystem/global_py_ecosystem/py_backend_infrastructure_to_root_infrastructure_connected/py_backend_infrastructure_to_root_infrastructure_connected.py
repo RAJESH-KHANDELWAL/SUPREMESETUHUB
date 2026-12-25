@@ -1,0 +1,9 @@
+from pathlib import Path
+import json
+root = next((p for p in Path(__file__).resolve().parents if (p / 'backend').is_dir() and (p / 'frontend').is_dir()), None)
+if root is None:
+    raise RuntimeError('Repository root not found')
+checks = {'from_directory': (root / 'backend/infrastructure').is_dir(), 'to_directory': (root / 'infrastructure').is_dir()}
+result = {'direction': 'backend_to_root', 'checks': checks, 'connected': all(checks.values())}
+print(json.dumps(result, indent=2))
+raise SystemExit(0 if result['connected'] else 1)
