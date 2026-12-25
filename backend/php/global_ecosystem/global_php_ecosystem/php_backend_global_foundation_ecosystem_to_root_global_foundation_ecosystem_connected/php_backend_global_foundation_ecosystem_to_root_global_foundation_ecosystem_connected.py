@@ -1,23 +1,8 @@
-"""BACKEND GLOBAL FOUNDATION ECOSYSTEM TO ROOT GLOBAL FOUNDATION ECOSYSTEM connection check (backend/php)."""
+#!/usr/bin/env python3
 from pathlib import Path
-import json
-AREA="backend/php"
-DIRECTION="backend_to_root"
-NAME="BACKEND_GLOBAL_FOUNDATION_ECOSYSTEM_TO_ROOT_GLOBAL_FOUNDATION_ECOSYSTEM"
-def repository_root():
-    for parent in Path(__file__).resolve().parents:
-        if (parent/"foundation/global_ecosystem/global_foundation_ecosystem").is_dir() and (parent/"backend/foundation/global_ecosystem/global_foundation_ecosystem").is_dir(): return parent
-    raise RuntimeError("Repository root containing both Global Foundation Ecosystems was not found")
-def connect():
-    root=repository_root()
-    checks={
-      "root_global_foundation_ecosystem":(root/"foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),
-      "backend_global_foundation_ecosystem":(root/"backend/foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),
-      "backend_global_foundation_manager_python":(root/"backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py").is_file(),
-      "backend_global_foundation_manager_php":(root/"backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php").is_file(),
-      "root_area":(root/"backend/php").is_dir(),
-      "backend_area":(root/"backend"/"backend/php").is_dir(),
-    }
-    return {"name":NAME,"area":AREA,"direction":DIRECTION,"checks":checks,"connected":all(checks.values())}
-if __name__=="__main__":
-    report=connect(); print(json.dumps(report,indent=2)); raise SystemExit(0 if report["connected"] else 1)
+import json,sys
+AREA="php/global_ecosystem/global_php_ecosystem";DIRECTION="backend_to_root"
+h=Path(__file__).resolve();r=next((p for p in h.parents if (p/"foundation/global_ecosystem/global_foundation_ecosystem").is_dir() and (p/"backend/foundation/global_ecosystem/global_foundation_ecosystem").is_dir()),None)
+if r is None: print(json.dumps({"connected":False,"error":"Repository or Global Foundation Ecosystem path not found"},indent=2));sys.exit(1)
+c={"root_global_foundation_ecosystem":(r/"foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),"backend_global_foundation_ecosystem":(r/"backend/foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),"backend_manager_py":(r/"backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py").is_file(),"backend_manager_php":(r/"backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php").is_file(),"root_area":(r/AREA).is_dir(),"backend_area":(r/"backend"/AREA).is_dir()}
+x={"direction":DIRECTION,"area":AREA,"checks":c,"connected":all(c.values())};print(json.dumps(x,indent=2));sys.exit(0 if x["connected"] else 1)
