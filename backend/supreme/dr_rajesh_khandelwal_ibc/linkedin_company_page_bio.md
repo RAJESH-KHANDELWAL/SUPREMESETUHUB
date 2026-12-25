@@ -3,7 +3,7 @@
 **PLATFORM:** LinkedIn
 **SURFACE:** Company Page
 **MASTER:** `bio.md` (reference only — do not modify)
-**STATUS:** Ready for review and publishing — not published
+**STATUS:** Updated in repository — not published on LinkedIn
 
 ## Publishable BIO
 
@@ -34,4 +34,4 @@
 - This file is specifically for the LinkedIn Company Page BIO.
 - The BIO retains the professional role, all seven expertise keywords, Bharat–Global World positioning, and all five invitation categories from the Main Official BIO.
 - The Main Official BIO remains unchanged.
-- This file is ready for review; it has not been published on LinkedIn.
+- This file is updated in the repository; it has not been published on LinkedIn.
