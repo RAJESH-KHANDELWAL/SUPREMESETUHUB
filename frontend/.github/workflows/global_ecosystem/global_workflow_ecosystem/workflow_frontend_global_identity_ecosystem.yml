@@ -1,0 +1,4 @@
+name: workflow_frontend_global_identity_ecosystem
+layer: frontend
+scope: global_identity_ecosystem
+execution: reference_only

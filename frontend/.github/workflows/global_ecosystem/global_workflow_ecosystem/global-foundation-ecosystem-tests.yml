@@ -1,0 +1,5 @@
+# Frontend global foundation ecosystem test reference.
+name: global-foundation-ecosystem-tests
+layer: frontend
+scope: global_foundation_ecosystem
+execution: reference_only

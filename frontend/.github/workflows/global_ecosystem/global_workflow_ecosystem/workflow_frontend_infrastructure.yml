@@ -1,0 +1,4 @@
+name: workflow_frontend_infrastructure
+layer: frontend
+scope: infrastructure
+execution: reference_only

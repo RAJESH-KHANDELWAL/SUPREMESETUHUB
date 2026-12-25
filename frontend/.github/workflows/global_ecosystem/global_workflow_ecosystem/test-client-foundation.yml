@@ -1,0 +1,5 @@
+# Frontend client foundation test reference.
+name: test-client-foundation
+layer: frontend
+scope: client_foundation
+execution: reference_only

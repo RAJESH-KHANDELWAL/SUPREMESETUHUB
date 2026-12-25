@@ -1,0 +1,4 @@
+name: workflow_infrastructure_ecosystem
+layer: shared
+scope: infrastructure_ecosystem
+execution: reference_only

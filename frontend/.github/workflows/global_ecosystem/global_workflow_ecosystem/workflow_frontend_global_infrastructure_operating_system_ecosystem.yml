@@ -1,0 +1,4 @@
+name: workflow_frontend_global_infrastructure_operating_system_ecosystem
+layer: frontend
+scope: global_infrastructure_operating_system_ecosystem
+execution: reference_only

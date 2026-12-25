@@ -1,0 +1,4 @@
+name: workflow_global_foundation_ecosystem
+layer: shared
+scope: global_foundation_ecosystem
+execution: reference_only

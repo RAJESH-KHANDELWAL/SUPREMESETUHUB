@@ -1,0 +1,5 @@
+# Frontend foundation ecosystem reference index.
+name: frontend-foundation-ecosystems
+layer: frontend
+scope: foundation
+execution: reference_only

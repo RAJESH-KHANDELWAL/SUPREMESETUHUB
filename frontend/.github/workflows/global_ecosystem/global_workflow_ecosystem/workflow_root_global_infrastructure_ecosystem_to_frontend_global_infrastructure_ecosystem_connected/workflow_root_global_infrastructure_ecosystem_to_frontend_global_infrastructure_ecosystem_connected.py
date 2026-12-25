@@ -1,0 +1,4 @@
+"""workflow_root_global_infrastructure_ecosystem_to_frontend_global_infrastructure_ecosystem_connected: frontend/root layer connection reference."""
+CONNECTION = "workflow_root_global_infrastructure_ecosystem_to_frontend_global_infrastructure_ecosystem_connected"
+LAYER = "frontend"
+SCOPE = "global_workflow_ecosystem"

@@ -1,0 +1,4 @@
+name: workflow_frontend_foundation_ecosystem
+layer: frontend
+scope: foundation_ecosystem
+execution: reference_only

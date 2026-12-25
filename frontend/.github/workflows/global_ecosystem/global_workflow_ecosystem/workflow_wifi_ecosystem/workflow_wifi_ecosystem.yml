@@ -1,0 +1,7 @@
+# workflow_wifi_ecosystem
+# Frontend global workflow ecosystem reference manifest.
+name: workflow_wifi_ecosystem
+layer: frontend
+scope: global_workflow_ecosystem
+status: reference
+execution: not_discovered_as_a_github_actions_workflow
