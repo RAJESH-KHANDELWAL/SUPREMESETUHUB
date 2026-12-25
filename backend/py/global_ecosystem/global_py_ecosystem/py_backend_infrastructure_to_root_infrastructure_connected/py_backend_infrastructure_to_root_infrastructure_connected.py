@@ -1,8 +1,8 @@
-"""Backend Infrastructure to Root Infrastructure connection check (php)."""
+"""Backend Infrastructure to Root Infrastructure connection check (py)."""
 from pathlib import Path
 
-AREA = "php"
-CATEGORY = "php"
+AREA = "py"
+CATEGORY = "py"
 def repository_root():
     for parent in Path(__file__).resolve().parents:
         if (parent / "infrastructure/manager.py").is_file() and (parent / "backend/infrastructure/manager.py").is_file(): return parent
@@ -14,8 +14,8 @@ def connect():
     "root_infrastructure_php": root / "infrastructure" / "manager.php",
     "backend_infrastructure_python": root / "backend" / "infrastructure" / "manager.py",
     "backend_infrastructure_php": root / "backend" / "infrastructure" / "manager.php",
-    "root_category": root / "php",
-    "backend_category": root / "backend/php",
+    "root_category": root / "py",
+    "backend_category": root / "backend/py",
     }
     checks = {name: path.is_file() if name.endswith(("python", "php")) else path.is_dir() for name, path in paths.items()}
     return {"name":"BACKEND_INFRASTRUCTURE_TO_ROOT_INFRASTRUCTURE","area":AREA,"category":CATEGORY,"direction":"backend_to_root","checks":checks,"connected":all(checks.values())}
