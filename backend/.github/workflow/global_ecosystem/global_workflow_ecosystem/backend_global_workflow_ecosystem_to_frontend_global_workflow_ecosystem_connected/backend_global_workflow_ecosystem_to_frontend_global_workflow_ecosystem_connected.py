@@ -1,20 +1,20 @@
-"""backend global_workflow_ecosystem -> frontend global_workflow_ecosystem structural connection check."""
+"""backend global workflow ecosystem -> frontend global workflow ecosystem structural connection check."""
 from pathlib import Path
 import json
 
 
 def find_repository_root():
     for candidate in Path(__file__).resolve().parents:
-        if (candidate / ".github/workflows/global_ecosystem/global_workflow_ecosystem").is_dir() and (candidate / "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem").is_dir():
+        if (candidate / ".github/workflow/global_ecosystem/global_workflow_ecosystem").is_dir() and (candidate / "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem").is_dir() and (candidate / "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem").is_dir():
             return candidate
-    raise RuntimeError("Repository root with root and backend global_workflow_ecosystem directories was not found")
+    raise RuntimeError("Repository root with root, backend, and frontend global workflow ecosystem directories was not found")
 
 
 REPOSITORY_ROOT = find_repository_root()
 DIRECTORIES = {
-    "root": REPOSITORY_ROOT / ".github/workflows/global_ecosystem/global_workflow_ecosystem",
-    "backend": REPOSITORY_ROOT / "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem",
-    "frontend": REPOSITORY_ROOT / "frontend/.github/workflows/global_workflow_ecosystem",
+    "root": REPOSITORY_ROOT / ".github/workflow/global_ecosystem/global_workflow_ecosystem",
+    "backend": REPOSITORY_ROOT / "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem",
+    "frontend": REPOSITORY_ROOT / "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem",
 }
 
 
