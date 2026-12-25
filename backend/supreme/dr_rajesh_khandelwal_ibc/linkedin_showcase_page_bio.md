@@ -2,8 +2,10 @@
 
 **PLATFORM:** LinkedIn
 **SURFACE:** Showcase Page
-**MASTER:** `bio.md`
-**STATUS:** Working draft — newly created; not published
+**PARENT:** LinkedIn Company Page — DR RAJESH KHANDELWAL IBC
+**MASTER:** `bio.md` (reference only — do not modify)
+**REFERENCE:** `linkedin_company_page_bio.md`
+**STATUS:** Ready for review and publishing — not published
 
 ## Publishable BIO
 
@@ -17,4 +19,22 @@
 
 🔄 **TRANSFORMATION** 🔄 | 🌐 **EXPANSION** 🌐
 
-🌐 **GLOBAL BUSINESS KNOWLEDGE & COLLABORATION** 🌐
+🇮🇳 **BHARAT** 🇮🇳 | 🌍 **GLOBAL WORLD** 🌍
+
+🤝 **STRATEGIC PARTNERSHIPS OPEN** 🤝
+
+🌐 **GLOBAL COLLABORATIONS OPEN** 🌐
+
+📩 **BUSINESS ENQUIRIES OPEN** 📩
+
+🔗 **PROFESSIONAL NETWORKING OPEN** 🔗
+
+💬 **DIRECT MESSAGES OPEN** 💬
+
+## Profile Setup Notes
+
+- This Showcase Page BIO follows the same company identity and publishable BIO as the LinkedIn Company Page.
+- The parent Company Page is DR RAJESH KHANDELWAL IBC.
+- All seven expertise keywords, Bharat–Global World positioning, and all five invitation categories are retained.
+- The Main Official BIO and LinkedIn Company Page BIO remain unchanged.
+- This file is ready for review; it has not been published on LinkedIn.
