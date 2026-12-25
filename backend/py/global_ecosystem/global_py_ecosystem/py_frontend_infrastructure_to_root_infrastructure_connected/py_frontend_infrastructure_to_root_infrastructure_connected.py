@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""php frontend infrastructure to root infrastructure connected connection check."""
+"""py frontend infrastructure to root infrastructure connected connection check."""
 from pathlib import Path
 import json
 def repository_root():
@@ -18,7 +18,7 @@ def check():
         "root_manager_php": root / "infrastructure/manager.php",
     }
     checks = {name: (path.is_dir() if name.endswith('_directory') else path.is_file()) for name, path in paths.items()}
-    return {'name': 'PHP_FRONTEND_INFRASTRUCTURE_TO_ROOT_INFRASTRUCTURE_CONNECTED', 'direction': 'frontend_to_root', 'checks': checks, 'connected': all(checks.values())}
+    return {'name': 'PY_FRONTEND_INFRASTRUCTURE_TO_ROOT_INFRASTRUCTURE_CONNECTED', 'direction': 'frontend_to_root', 'checks': checks, 'connected': all(checks.values())}
 if __name__ == '__main__':
     result = check()
     print(json.dumps(result, indent=2))
