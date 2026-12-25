@@ -3,24 +3,23 @@
 **PLATFORM:** Telegram
 **SURFACE:** Group — separate from personal Profile and Channel
 **MASTER SOURCE:** `bio.md`
-**STATUS:** Working draft — review pending
+**STATUS:** Approved BIO draft — ready for group use after confirming the group name, public link, and Telegram field limit; not published externally.
 
 ## Group identity
-- **Group name:** 🌍 GLOBAL BUSINESS & ENTREPRENEURSHIP COMMUNITY 🌍 — proposed; confirm before use.
-- **Public link:** Not supplied; verify before publishing.
-- **Description field:** Confirm current editor limit.
+- **Group name:** Confirm the actual Telegram group name before publishing.
+- **Public link:** Verify the actual public group link before publishing.
 
-## Telegram Group BIO draft
+## Approved Telegram Group BIO
 👑 DR RAJESH KHANDELWAL IBC 👑
-🌍 GLOBAL BUSINESS & ENTREPRENEURSHIP COMMUNITY 🌍
-🌍 OPEN TO ALL | FOCUSED ON BUSINESS & ENTREPRENEURSHIP 🌍
 
-📈 LEARN | CONNECT | PARTICIPATE | COLLABORATE | GROW 📈
+🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍
 
-♟️ STRATEGY ♟️ | ⚖️ ADVISORY ⚖️ | 👑 LEADERSHIP 👑
-🧠 BUSINESS INTELLIGENCE 🧠 | 📈 GROWTH 📈
-🔄 TRANSFORMATION 🔄 | 🌐 EXPANSION 🌐
+♟️ STRATEGY ♟️ | ⚖️ ADVISORY ♟️ | 👑 LEADERSHIP 👑
+📈 BUSINESS GROWTH 📈 | 🌐 GLOBAL EXPANSION 🌐
 
 🇮🇳 BHARAT 🇮🇳 | 🌍 GLOBAL WORLD 🌍
 
-**PUBLISHING STATUS:** Not published. Confirm actual group and live field limit.
+🤝 BUSINESS NETWORKING OPEN 🤝
+🌐 GLOBAL COLLABORATIONS OPEN 🌐
+
+**PUBLISHING STATUS:** GitHub BIO file updated. Telegram group itself has not been changed.
