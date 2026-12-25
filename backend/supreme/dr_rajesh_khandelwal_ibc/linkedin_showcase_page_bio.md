@@ -5,7 +5,7 @@
 **PARENT:** LinkedIn Company Page — DR RAJESH KHANDELWAL IBC
 **MASTER:** `bio.md` (reference only — do not modify)
 **REFERENCE:** `linkedin_company_page_bio.md`
-**STATUS:** Ready for review and publishing — not published
+**STATUS:** Updated in repository — not published on LinkedIn
 
 ## Publishable BIO
 
@@ -37,4 +37,4 @@
 - The parent Company Page is DR RAJESH KHANDELWAL IBC.
 - All seven expertise keywords, Bharat–Global World positioning, and all five invitation categories are retained.
 - The Main Official BIO and LinkedIn Company Page BIO remain unchanged.
-- This file is ready for review; it has not been published on LinkedIn.
+- This file is updated in the repository; it has not been published on LinkedIn.
