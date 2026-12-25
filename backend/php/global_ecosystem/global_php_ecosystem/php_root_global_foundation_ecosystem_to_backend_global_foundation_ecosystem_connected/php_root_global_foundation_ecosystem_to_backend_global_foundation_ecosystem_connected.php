@@ -1,18 +1,4 @@
 <?php
 declare(strict_types=1);
-$directory = __DIR__; $root = null;
-while ($directory !== dirname($directory)) {
-    if (is_dir($directory . '/backend') && is_dir($directory . '/frontend')) { $root = $directory; break; }
-    $directory = dirname($directory);
-}
-if ($root === null) { fwrite(STDERR, 'Repository root not found.' . PHP_EOL); exit(1); }
-$checks = [];
-$checks['root_category_directory'] = is_dir($root . '/foundation/global_ecosystem/global_foundation_ecosystem');
-$checks['root_manager_py'] = is_file($root . '/foundation/global_ecosystem/global_foundation_ecosystem/manager.py');
-$checks['root_manager_php'] = is_file($root . '/foundation/global_ecosystem/global_foundation_ecosystem/manager.php');
-$checks['backend_category_directory'] = is_dir($root . '/backend/foundation/global_ecosystem/global_foundation_ecosystem');
-$checks['backend_manager_py'] = is_file($root . '/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py');
-$checks['backend_manager_php'] = is_file($root . '/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php');
-$connected = !in_array(false, $checks, true);
-echo json_encode(['name' => 'PHP_ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_BACKEND_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED', 'direction' => 'root_to_backend', 'checks' => $checks, 'connected' => $connected], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
-exit($connected ? 0 : 1);
+$area="php/global_ecosystem/global_php_ecosystem";$direction="root_to_backend";$cur=__DIR__;$root=null;while(true){if(is_dir($cur.'/foundation/global_ecosystem/global_foundation_ecosystem')&&is_dir($cur.'/backend/foundation/global_ecosystem/global_foundation_ecosystem')){$root=$cur;break;}$par=dirname($cur);if($par===$cur)break;$cur=$par;}if($root===null){echo json_encode(['connected'=>false,'error'=>'Repository or Global Foundation Ecosystem path not found'],JSON_PRETTY_PRINT).PHP_EOL;exit(1);}
+$c=['root_global_foundation_ecosystem'=>is_dir($root.'/foundation/global_ecosystem/global_foundation_ecosystem'),'backend_global_foundation_ecosystem'=>is_dir($root.'/backend/foundation/global_ecosystem/global_foundation_ecosystem'),'backend_manager_py'=>is_file($root.'/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py'),'backend_manager_php'=>is_file($root.'/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php'),'root_area'=>is_dir($root.'/'.$area),'backend_area'=>is_dir($root.'/backend/'.$area)];$ok=!in_array(false,$c,true);echo json_encode(['direction'=>$direction,'area'=>$area,'checks'=>$c,'connected'=>$ok],JSON_PRETTY_PRINT).PHP_EOL;exit($ok?0:1);

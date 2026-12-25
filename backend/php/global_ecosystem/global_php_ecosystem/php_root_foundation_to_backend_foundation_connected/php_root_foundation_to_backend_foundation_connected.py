@@ -1,25 +1,23 @@
-#!/usr/bin/env python3
-"""php root foundation to backend foundation connected connection check."""
+"""Root Foundation to Backend Foundation connection check (php)."""
 from pathlib import Path
-import json
+AREA="backend/php"
+CATEGORY="php"
 def repository_root():
     for parent in Path(__file__).resolve().parents:
-        if (parent / "backend").is_dir() and (parent / "frontend").is_dir():
-            return parent
-    raise RuntimeError("Repository root not found")
-def check():
-    root = repository_root()
-    paths = {
-        "root_category_directory": root / "foundation",
-        "root_manager_py": root / "foundation/manager.py",
-        "root_manager_php": root / "foundation/manager.php",
-        "backend_category_directory": root / "backend/foundation",
-        "backend_manager_py": root / "backend/foundation/manager.py",
-        "backend_manager_php": root / "backend/foundation/manager.php",
+        if (parent/"foundation/manager.py").is_file() and (parent/"backend/foundation/manager.py").is_file(): return parent
+    raise RuntimeError("Repository root with both Foundation managers was not found")
+def connect():
+    root=repository_root()
+    paths={
+    "root_foundation_python": root / "foundation" / "manager.py",
+    "root_foundation_php": root / "foundation" / "manager.php",
+    "backend_foundation_python": root / "backend" / "foundation" / "manager.py",
+    "backend_foundation_php": root / "backend" / "foundation" / "manager.php",
+    "root_category": root / "php",
+    "backend_category": root / "backend/php",
     }
-    checks = {name: (path.is_dir() if name.endswith('_directory') else path.is_file()) for name, path in paths.items()}
-    return {'name': 'PHP_ROOT_FOUNDATION_TO_BACKEND_FOUNDATION_CONNECTED', 'direction': 'root_to_backend', 'checks': checks, 'connected': all(checks.values())}
-if __name__ == '__main__':
-    result = check()
-    print(json.dumps(result, indent=2))
-    raise SystemExit(0 if result['connected'] else 1)
+    checks={name:path.is_file() if name.endswith(("python","php")) else path.is_dir() for name,path in paths.items()}
+    return {"name":"ROOT_FOUNDATION_TO_BACKEND_FOUNDATION","area":AREA,"category":CATEGORY,"direction":"root_to_backend","checks":checks,"connected":all(checks.values())}
+if __name__=="__main__":
+    import json
+    report=connect();print(json.dumps(report,indent=2));raise SystemExit(0 if report["connected"] else 1)
