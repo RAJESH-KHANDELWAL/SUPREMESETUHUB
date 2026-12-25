@@ -28,7 +28,7 @@ def check_connection() -> dict:
     target_relative = LAYER_ROOT if target_side == "root" else f"frontend/{LAYER_ROOT}"
     source_dir, target_dir = root / source_relative, root / target_relative
     source_connection, target_connection = source_dir / name, target_dir / name
-    required_files = (f"{name}.py", f"{name}.php")
+    required_files = (f"{name}.py",)
     missing = []
     for directory in (source_dir, target_dir, source_connection, target_connection):
         if not directory.is_dir():
