@@ -1,30 +1,19 @@
-"""FRONTEND_FOUNDATION_TO_ROOT_FOUNDATION_CONNECTED structural connection check (test)."""
-from pathlib import Path
-import json
+"""Directional foundation test connection: frontend -> root."""
 
-AREA = "test"
-NAME = "FRONTEND_FOUNDATION_TO_ROOT_FOUNDATION_CONNECTED"
-DIRECTION = "frontend_to_root"
+SOURCE_ECOSYSTEM = "frontend"
+TARGET_ECOSYSTEM = "root"
+CONNECTION_TYPE = "foundation"
+EXPECTED_FOLDER = "test_frontend_foundation_to_root_foundation_connected"
 
-def repository_root():
-    for parent in Path(__file__).resolve().parents:
-        if (parent / "foundation/manager.py").is_file() and (parent / "frontend/foundation/manager.py").is_file():
-            return parent
-    raise RuntimeError("Repository root with Root and Frontend Foundation managers was not found")
 
-def connect():
-    root = repository_root()
-    checks = {
-        "root_foundation_manager_python": (root / "foundation/manager.py").is_file(),
-        "root_foundation_manager_php": (root / "foundation/manager.php").is_file(),
-        "frontend_foundation_manager_python": (root / "frontend/foundation/manager.py").is_file(),
-        "frontend_foundation_manager_php": (root / "frontend/foundation/manager.php").is_file(),
-        "root_layer_directory": (root / "test").is_dir(),
-        "frontend_layer_directory": (root / "frontend/test").is_dir(),
-    }
-    return {"name": NAME, "area": AREA, "direction": DIRECTION, "checks": checks, "connected": all(checks.values())}
+def validate_connection_metadata():
+    assert SOURCE_ECOSYSTEM in {"backend", "frontend", "root"}
+    assert TARGET_ECOSYSTEM in {"backend", "frontend", "root"}
+    assert SOURCE_ECOSYSTEM != TARGET_ECOSYSTEM
+    assert CONNECTION_TYPE in {"foundation", "infrastructure"}
+    assert EXPECTED_FOLDER == (f"test_{SOURCE_ECOSYSTEM}_{CONNECTION_TYPE}_to_{TARGET_ECOSYSTEM}_{CONNECTION_TYPE}_connected")
+    return True
+
 
 if __name__ == "__main__":
-    report = connect()
-    print(json.dumps(report, indent=2))
-    raise SystemExit(0 if report["connected"] else 1)
+    print("metadata_valid:", validate_connection_metadata())

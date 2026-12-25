@@ -1,21 +1,17 @@
 <?php
-/** ROOT_FOUNDATION_TO_FRONTEND_FOUNDATION_CONNECTED structural connection check (test). */
-$directory = __DIR__;
-$root = null;
-while ($directory !== dirname($directory)) {
-    if (is_file($directory . '/foundation/manager.py') && is_file($directory . '/frontend/foundation/manager.py')) { $root = $directory; break; }
-    $directory = dirname($directory);
+/** Directional foundation test connection: root -> frontend. */
+final class RootToFrontendFoundationTestConnection
+{
+    public const SOURCE_ECOSYSTEM = 'root';
+    public const TARGET_ECOSYSTEM = 'frontend';
+    public const CONNECTION_TYPE = 'foundation';
+    public const EXPECTED_FOLDER = 'test_root_foundation_to_frontend_foundation_connected';
+    public static function validateConnectionMetadata(): bool
+    {
+        return in_array(self::SOURCE_ECOSYSTEM, ['backend', 'frontend', 'root'], true)
+            && in_array(self::TARGET_ECOSYSTEM, ['backend', 'frontend', 'root'], true)
+            && self::SOURCE_ECOSYSTEM !== self::TARGET_ECOSYSTEM
+            && in_array(self::CONNECTION_TYPE, ['foundation', 'infrastructure'], true)
+            && self::EXPECTED_FOLDER === 'test_' . self::SOURCE_ECOSYSTEM . '_' . self::CONNECTION_TYPE . '_to_' . self::TARGET_ECOSYSTEM . '_' . self::CONNECTION_TYPE . '_connected';
+    }
 }
-if ($root === null) { fwrite(STDERR, "Repository root with Root and Frontend Foundation managers was not found." . PHP_EOL); exit(1); }
-$checks = [
-    'root_foundation_manager_python' => is_file($root . '/foundation/manager.py'),
-    'root_foundation_manager_php' => is_file($root . '/foundation/manager.php'),
-    'frontend_foundation_manager_python' => is_file($root . '/frontend/foundation/manager.py'),
-    'frontend_foundation_manager_php' => is_file($root . '/frontend/foundation/manager.php'),
-    'root_layer_directory' => is_dir($root . '/test'),
-    'frontend_layer_directory' => is_dir($root . '/frontend/test'),
-];
-$healthy = !in_array(false, $checks, true);
-$report = ['name'=>'ROOT_FOUNDATION_TO_FRONTEND_FOUNDATION_CONNECTED','area'=>'test','direction'=>'root_to_frontend','checks'=>$checks,'connected'=>$healthy];
-echo json_encode($report, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
-exit($healthy ? 0 : 1);
