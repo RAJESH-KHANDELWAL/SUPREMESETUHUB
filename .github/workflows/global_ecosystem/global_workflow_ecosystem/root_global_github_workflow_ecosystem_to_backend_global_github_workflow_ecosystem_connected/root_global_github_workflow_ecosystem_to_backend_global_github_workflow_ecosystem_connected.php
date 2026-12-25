@@ -1,10 +1,10 @@
 <?php
-/** root global_github_workflow_ecosystem -> backend global_github_workflow_ecosystem structural connection check. */
+/** root global_workflow_ecosystem -> backend global_workflow_ecosystem structural connection check. */
 
 $repositoryRoot = null;
 $current = __DIR__;
 while (true) {
-    if (is_dir($current . '/.github/workflows/global_ecosystem/global_github_workflow_ecosystem') && is_dir($current . '/backend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem')) {
+    if (is_dir($current . '/.github/workflows/global_ecosystem/global_workflow_ecosystem') && is_dir($current . '/backend/.github/workflows/global_ecosystem/global_workflow_ecosystem')) {
         $repositoryRoot = $current;
         break;
     }
@@ -15,19 +15,18 @@ while (true) {
     $current = $parent;
 }
 if ($repositoryRoot === null) {
-    fwrite(STDERR, "Repository root with root and backend global_github_workflow_ecosystem directories was not found\n");
+    fwrite(STDERR, "Repository root with root and backend global_workflow_ecosystem directories was not found\n");
     exit(1);
 }
 $directories = [
-    'root' => $repositoryRoot . '/.github/workflows/global_ecosystem/global_github_workflow_ecosystem',
-    'backend' => $repositoryRoot . '/backend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem',
-    'frontend' => $repositoryRoot . '/frontend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem',
+    'root' => $repositoryRoot . '/.github/workflows/global_ecosystem/global_workflow_ecosystem',
+    'backend' => $repositoryRoot . '/backend/.github/workflows/global_ecosystem/global_workflow_ecosystem',
 ];
 $source = $directories['root'];
 $target = $directories['backend'];
 $checks = [
-    'source_global_github_workflow_ecosystem_exists' => is_dir($source),
-    'target_global_github_workflow_ecosystem_exists' => is_dir($target),
+    'source_global_workflow_ecosystem_exists' => is_dir($source),
+    'target_global_workflow_ecosystem_exists' => is_dir($target),
 ];
 $connected = !in_array(false, $checks, true);
 $report = [
