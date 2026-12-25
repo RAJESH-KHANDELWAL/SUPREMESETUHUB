@@ -1,27 +1,25 @@
 <?php
-/** backend global_workflow_ecosystem -> frontend global_workflow_ecosystem structural connection check. */
+/** backend global workflow ecosystem -> frontend global workflow ecosystem structural connection check. */
 
 $repositoryRoot = null;
 $current = __DIR__;
 while (true) {
-    if (is_dir($current . '/.github/workflows/global_ecosystem/global_workflow_ecosystem') && is_dir($current . '/backend/.github/workflows/global_ecosystem/global_workflow_ecosystem')) {
+    if (is_dir($current . '/.github/workflow/global_ecosystem/global_workflow_ecosystem') && is_dir($current . '/backend/.github/workflow/global_ecosystem/global_workflow_ecosystem') && is_dir($current . '/frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem')) {
         $repositoryRoot = $current;
         break;
     }
     $parent = dirname($current);
-    if ($parent === $current) {
-        break;
-    }
+    if ($parent === $current) break;
     $current = $parent;
 }
 if ($repositoryRoot === null) {
-    fwrite(STDERR, "Repository root with root and backend global_workflow_ecosystem directories was not found\n");
+    fwrite(STDERR, "Repository root with root, backend, and frontend global workflow ecosystem directories was not found\\n");
     exit(1);
 }
 $directories = [
-    'root' => $repositoryRoot . '/.github/workflows/global_ecosystem/global_workflow_ecosystem',
-    'backend' => $repositoryRoot . '/backend/.github/workflows/global_ecosystem/global_workflow_ecosystem',
-    'frontend' => $repositoryRoot . '/frontend/.github/workflows/global_ecosystem/global_workflow_ecosystem',
+    'root' => $repositoryRoot . '/.github/workflow/global_ecosystem/global_workflow_ecosystem',
+    'backend' => $repositoryRoot . '/backend/.github/workflow/global_ecosystem/global_workflow_ecosystem',
+    'frontend' => $repositoryRoot . '/frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem',
 ];
 $source = $directories['backend'];
 $target = $directories['frontend'];
