@@ -11,6 +11,13 @@
 - **Profile link:** Verify the actual public profile link, if available.
 
 ## Approved Telegram Profile BIO
-🌍 GLOBAL BUSINESS COACH & CONSULTANT | 🇮🇳 BHARAT | 🌍 GLOBAL WORLD
+👑 DR RAJESH KHANDELWAL IBC 👑
+
+🌍 GLOBAL BUSINESS COACH & CONSULTANT 🌍
+
+🇮🇳 BHARAT 🇮🇳 | 🌍 GLOBAL WORLD 🌍
+
+🤝 STRATEGIC PARTNERSHIPS OPEN 🤝
+💬 DIRECT MESSAGES OPEN 💬
 
 **PUBLISHING STATUS:** GitHub BIO file updated. Telegram profile itself has not been changed.
