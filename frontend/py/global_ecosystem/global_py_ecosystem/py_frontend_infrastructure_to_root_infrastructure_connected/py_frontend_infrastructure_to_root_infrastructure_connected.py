@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+"""py frontend infrastructure to root infrastructure connected connection check."""
+from pathlib import Path
+import json
+def repository_root():
+    for parent in Path(__file__).resolve().parents:
+        if (parent / "backend").is_dir() and (parent / "frontend").is_dir():
+            return parent
+    raise RuntimeError("Repository root not found")
+def check():
+    root = repository_root()
+    paths = {
+        "frontend_category_directory": root / "frontend/infrastructure",
+        "frontend_manager_py": root / "frontend/infrastructure/manager.py",
+        "frontend_manager_php": root / "frontend/infrastructure/manager.php",
+        "root_category_directory": root / "infrastructure",
+        "root_manager_py": root / "infrastructure/manager.py",
+        "root_manager_php": root / "infrastructure/manager.php",
+    }
+    checks = {name: (path.is_dir() if name.endswith('_directory') else path.is_file()) for name, path in paths.items()}
+    return {'name': 'PY_FRONTEND_INFRASTRUCTURE_TO_ROOT_INFRASTRUCTURE_CONNECTED', 'direction': 'frontend_to_root', 'checks': checks, 'connected': all(checks.values())}
+if __name__ == '__main__':
+    result = check()
+    print(json.dumps(result, indent=2))
+    raise SystemExit(0 if result['connected'] else 1)
