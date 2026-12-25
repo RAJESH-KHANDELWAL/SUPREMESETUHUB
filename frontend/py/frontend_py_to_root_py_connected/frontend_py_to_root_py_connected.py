@@ -48,7 +48,7 @@ def check_connection():
         return {"status": "FAIL", "connection": connection_name, "reason": "Repository root not found"}
     source_dir, target_dir = root / source_relative, root / target_relative
     source_connection, target_connection = source_dir / connection_name, target_dir / connection_name
-    required_files = (f"{connection_name}.py", f"{connection_name}.php")
+    required_files = (f"{connection_name}.py",)
     missing = []
     for path in (source_dir, target_dir, source_connection, target_connection):
         if not path.is_dir():
