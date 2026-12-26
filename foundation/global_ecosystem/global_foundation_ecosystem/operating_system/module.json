@@ -1,0 +1,30 @@
+{
+  "module_id": "operating_system",
+  "module_version": "1.0.0",
+  "layer": "global_foundation",
+  "scope": "global",
+  "title": "Global Foundation — operating system",
+  "purpose": "Define and govern the global operating system standards, contracts and boundaries shared across the ecosystem.",
+  "responsibilities": [
+    "Supported operating-system matrix and capability contracts",
+    "OS abstraction, permission and portability requirements",
+    "Platform support and deprecation policy"
+  ],
+  "exclusions": [
+    "Owning application-level workflows",
+    "Bypassing platform security controls"
+  ],
+  "counterpart": "infrastructure/global_ecosystem/global_infrastructure_ecosystem/operating_system/module.json",
+  "ownership_rules": [
+    "This module owns only the responsibilities listed in this manifest.",
+    "Other modules may consume its published interfaces but must not duplicate its ownership.",
+    "Cross-module assistance does not transfer ownership.",
+    "Global scope coordinates shared standards or services; it does not replace backend or frontend layer-specific adapters."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "responsibility_defined_existing_code_requires_alignment_review"
+}

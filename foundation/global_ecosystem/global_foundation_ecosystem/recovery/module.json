@@ -1,0 +1,30 @@
+{
+  "module_id": "recovery",
+  "module_version": "1.0.0",
+  "layer": "global_foundation",
+  "scope": "global",
+  "title": "Global Foundation — recovery",
+  "purpose": "Define and govern the global recovery standards, contracts and boundaries shared across the ecosystem.",
+  "responsibilities": [
+    "Recovery objectives, priorities and restore-point selection policy",
+    "Approval, checkpoint and success criteria for restoration",
+    "Data-loss tolerance and recovery boundary definitions"
+  ],
+  "exclusions": [
+    "Defining backup retention policy",
+    "Changing recovery objectives without approval"
+  ],
+  "counterpart": "infrastructure/global_ecosystem/global_infrastructure_ecosystem/recovery/module.json",
+  "ownership_rules": [
+    "This module owns only the responsibilities listed in this manifest.",
+    "Other modules may consume its published interfaces but must not duplicate its ownership.",
+    "Cross-module assistance does not transfer ownership.",
+    "Global scope coordinates shared standards or services; it does not replace backend or frontend layer-specific adapters."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "responsibility_defined_existing_code_requires_alignment_review"
+}

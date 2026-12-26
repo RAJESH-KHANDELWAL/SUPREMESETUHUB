@@ -1,0 +1,30 @@
+{
+  "module_id": "rehistory",
+  "module_version": "1.0.0",
+  "layer": "global_foundation",
+  "scope": "global",
+  "title": "Global Foundation — rehistory",
+  "purpose": "Define and govern the global rehistory standards, contracts and boundaries shared across the ecosystem.",
+  "responsibilities": [
+    "History correction eligibility and reconciliation policy",
+    "Rules for preserving original events and correction provenance",
+    "Index rebuild and duplicate-detection acceptance criteria"
+  ],
+  "exclusions": [
+    "Editing or deleting immutable audit evidence",
+    "Replacing normal history capture"
+  ],
+  "counterpart": "infrastructure/global_ecosystem/global_infrastructure_ecosystem/rehistory/module.json",
+  "ownership_rules": [
+    "This module owns only the responsibilities listed in this manifest.",
+    "Other modules may consume its published interfaces but must not duplicate its ownership.",
+    "Cross-module assistance does not transfer ownership.",
+    "Global scope coordinates shared standards or services; it does not replace backend or frontend layer-specific adapters."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "responsibility_defined_existing_code_requires_alignment_review"
+}

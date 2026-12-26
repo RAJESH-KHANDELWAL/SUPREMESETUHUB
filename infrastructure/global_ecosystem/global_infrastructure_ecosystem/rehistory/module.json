@@ -1,0 +1,30 @@
+{
+  "module_id": "rehistory",
+  "module_version": "1.0.0",
+  "layer": "global_infrastructure",
+  "scope": "global",
+  "title": "Global Infrastructure — rehistory",
+  "purpose": "Provide the global technical execution and operational capabilities for rehistory within the approved Foundation contracts.",
+  "responsibilities": [
+    "Detect missing, duplicate or inconsistent history projections",
+    "Rebuild history indexes and reconcile derived records",
+    "Preserve original evidence and log every correction"
+  ],
+  "exclusions": [
+    "Editing or deleting immutable audit evidence",
+    "Replacing normal history capture"
+  ],
+  "counterpart": "foundation/global_ecosystem/global_foundation_ecosystem/rehistory/module.json",
+  "ownership_rules": [
+    "This module owns only the responsibilities listed in this manifest.",
+    "Other modules may consume its published interfaces but must not duplicate its ownership.",
+    "Cross-module assistance does not transfer ownership.",
+    "Global scope coordinates shared standards or services; it does not replace backend or frontend layer-specific adapters."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "responsibility_defined_existing_code_requires_alignment_review"
+}

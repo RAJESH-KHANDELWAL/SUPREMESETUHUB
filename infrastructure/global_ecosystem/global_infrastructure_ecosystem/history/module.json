@@ -1,0 +1,30 @@
+{
+  "module_id": "history",
+  "module_version": "1.0.0",
+  "layer": "global_infrastructure",
+  "scope": "global",
+  "title": "Global Infrastructure — history",
+  "purpose": "Provide the global technical execution and operational capabilities for history within the approved Foundation contracts.",
+  "responsibilities": [
+    "Append and retrieve chronological history records",
+    "Build history indexes and filtered queries",
+    "Expose history retrieval adapters"
+  ],
+  "exclusions": [
+    "Replacing audit evidence",
+    "Correcting or reconciling damaged history (rehistory)"
+  ],
+  "counterpart": "foundation/global_ecosystem/global_foundation_ecosystem/history/module.json",
+  "ownership_rules": [
+    "This module owns only the responsibilities listed in this manifest.",
+    "Other modules may consume its published interfaces but must not duplicate its ownership.",
+    "Cross-module assistance does not transfer ownership.",
+    "Global scope coordinates shared standards or services; it does not replace backend or frontend layer-specific adapters."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "responsibility_defined_existing_code_requires_alignment_review"
+}

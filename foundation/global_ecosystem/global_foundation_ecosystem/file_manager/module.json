@@ -1,0 +1,30 @@
+{
+  "module_id": "file_manager",
+  "module_version": "1.0.0",
+  "layer": "global_foundation",
+  "scope": "global",
+  "title": "Global Foundation — file manager",
+  "purpose": "Define and govern the global file manager standards, contracts and boundaries shared across the ecosystem.",
+  "responsibilities": [
+    "Canonical path, file metadata and naming contracts",
+    "File access and operation policy requirements",
+    "Rules for safe file lifecycle and ownership"
+  ],
+  "exclusions": [
+    "Owning storage backend policy",
+    "Bypassing security authorization"
+  ],
+  "counterpart": "infrastructure/global_ecosystem/global_infrastructure_ecosystem/file_manager/module.json",
+  "ownership_rules": [
+    "This module owns only the responsibilities listed in this manifest.",
+    "Other modules may consume its published interfaces but must not duplicate its ownership.",
+    "Cross-module assistance does not transfer ownership.",
+    "Global scope coordinates shared standards or services; it does not replace backend or frontend layer-specific adapters."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "responsibility_defined_existing_code_requires_alignment_review"
+}

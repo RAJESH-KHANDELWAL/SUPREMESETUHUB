@@ -1,0 +1,30 @@
+{
+  "module_id": "backup",
+  "module_version": "1.0.0",
+  "layer": "global_infrastructure",
+  "scope": "global",
+  "title": "Global Infrastructure — backup",
+  "purpose": "Provide the global technical execution and operational capabilities for backup within the approved Foundation contracts.",
+  "responsibilities": [
+    "Execute scheduled and on-demand backups",
+    "Create and verify backup artifacts and manifests",
+    "Apply retention and report backup execution outcomes"
+  ],
+  "exclusions": [
+    "Repairing damaged backups (rebackup)",
+    "Executing full system restoration (recovery)"
+  ],
+  "counterpart": "foundation/global_ecosystem/global_foundation_ecosystem/backup/module.json",
+  "ownership_rules": [
+    "This module owns only the responsibilities listed in this manifest.",
+    "Other modules may consume its published interfaces but must not duplicate its ownership.",
+    "Cross-module assistance does not transfer ownership.",
+    "Global scope coordinates shared standards or services; it does not replace backend or frontend layer-specific adapters."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "responsibility_defined_existing_code_requires_alignment_review"
+}
