@@ -1,25 +1,52 @@
-"""Global adapter integrating the SYNC Foundation component."""
-from ... import SyncFoundationManager
+"""Backend Sync Global Foundation Ecosystem manager."""
+from pathlib import Path
+import json
 
-class GlobalSyncEcosystemManager:
-    NAME = "GLOBAL SYNC ECOSYSTEM"
-    VERSION = "1.0.0"
-    COMPONENT_KEY = "sync"
 
-    def __init__(self, component=None):
-        self._component = component or SyncFoundationManager()
+class BackendSyncGlobalFoundationEcosystemManager:
+    NAME = "BACKEND SYNC GLOBAL FOUNDATION ECOSYSTEM"
+    VERSION = "1.1.0"
+    COMPONENT = "sync"
 
-    def get_component(self):
-        return self._component
+    def __init__(self):
+        self.package_root = Path(__file__).resolve().parent
+        self.repository_root = self._find_repository_root()
 
-    def contract(self):
-        return self._component.contract()
+    def _find_repository_root(self):
+        for parent in self.package_root.parents:
+            if (parent / "foundation/global_ecosystem/global_foundation_ecosystem/sync/module.json").is_file():
+                return parent
+        raise RuntimeError("Repository root for Backend Sync Ecosystem could not be located")
 
-    def health(self):
-        component_status = self._component.status()
-        healthy = component_status.get("status") == "STRUCTURE_READY"
-        return {"name": self.NAME, "version": self.VERSION, "ecosystem": "GLOBAL_SYNC_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": component_status.get("status"), "contract": self.contract(), "implementation_ready": False, "provider_operations_enabled": False, "healthy": healthy}
+    def status(self):
+        backend_path = self.repository_root / "backend/foundation/global_ecosystem/global_foundation_ecosystem/sync/module.json"
+        root_path = self.repository_root / "foundation/global_ecosystem/global_foundation_ecosystem/sync/module.json"
+        try:
+            backend = json.loads(backend_path.read_text(encoding="utf-8"))
+            root = json.loads(root_path.read_text(encoding="utf-8"))
+            valid = (
+                backend.get("module_id") == self.COMPONENT
+                and backend.get("layer") == "backend_foundation"
+                and backend.get("scope") == "backend"
+                and backend.get("root_contract") == "foundation/global_ecosystem/global_foundation_ecosystem/sync/module.json"
+                and root.get("module_id") == self.COMPONENT
+                and bool(backend.get("responsibilities"))
+                and bool(backend.get("ownership_rules"))
+                and isinstance(backend.get("safety"), dict)
+            )
+        except (OSError, json.JSONDecodeError):
+            valid = False
+        return {
+            "name": self.NAME,
+            "version": self.VERSION,
+            "status": "CONTRACT_VALIDATED" if valid else "INCOMPLETE",
+            "layer": "backend",
+            "component": self.COMPONENT,
+            "implementation_operations_enabled": False,
+            "implementation_status": "CONTRACT_AND_INTEGRATION_SCAFFOLD",
+            "root_contract": "foundation/global_ecosystem/global_foundation_ecosystem/sync/module.json",
+        }
 
 
 def get_manager():
-    return GlobalSyncEcosystemManager(SyncFoundationManager())
+    return BackendSyncGlobalFoundationEcosystemManager()
