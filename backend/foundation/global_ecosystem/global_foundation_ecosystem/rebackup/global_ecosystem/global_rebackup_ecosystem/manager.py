@@ -1,9 +1,10 @@
-"""Global adapter integrating the REBACKUP Foundation component."""
+"""Global Rebackup ecosystem contract adapter."""
 from ... import RebackupFoundationManager
+
 
 class GlobalRebackupEcosystemManager:
     NAME = "GLOBAL REBACKUP ECOSYSTEM"
-    VERSION = "1.0.0"
+    VERSION = "1.1.0"
     COMPONENT_KEY = "rebackup"
 
     def __init__(self, component=None):
@@ -17,8 +18,18 @@ class GlobalRebackupEcosystemManager:
 
     def health(self):
         component_status = self._component.status()
-        healthy = component_status.get("status") == "STRUCTURE_READY"
-        return {"name": self.NAME, "version": self.VERSION, "ecosystem": "GLOBAL_REBACKUP_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": component_status.get("status"), "contract": self.contract(), "implementation_ready": False, "provider_operations_enabled": False, "healthy": healthy}
+        healthy = component_status.get("status") == "CONTRACT_VALIDATED"
+        return {
+            "name": self.NAME,
+            "version": self.VERSION,
+            "ecosystem": "GLOBAL_REBACKUP_ECOSYSTEM",
+            "component_key": self.COMPONENT_KEY,
+            "component_status": component_status.get("status"),
+            "contract": component_status.get("contract"),
+            "implementation_ready": False,
+            "provider_operations_enabled": False,
+            "healthy": healthy,
+        }
 
 
 def get_manager():
