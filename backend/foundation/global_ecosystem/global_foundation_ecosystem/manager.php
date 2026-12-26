@@ -45,7 +45,6 @@ final class BackendGlobalFoundationEcosystemManager {
                 && ($safety['destructive_operations_require_explicit_approval'] ?? null) === true;
             $responsibilities = is_array($manifest) ? ($manifest['responsibilities'] ?? null) : null;
             $ownershipRules = is_array($manifest) ? ($manifest['ownership_rules'] ?? null) : null;
-            $safety = is_array($manifest) ? ($manifest['safety'] ?? null) : null;
             $manifestValid = is_array($manifest)
                 && ($manifest['module_id'] ?? null) === $name
                 && ($manifest['layer'] ?? null) === 'backend_foundation'
