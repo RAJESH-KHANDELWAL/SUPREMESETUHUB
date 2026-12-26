@@ -1,5 +1,5 @@
 {
-  "contract_version": "1.4.0",
+  "contract_version": "1.5.0",
   "layer": "backend",
   "owner": "backend/",
   "parent_contract": "foundation/architecture_contract.json",
@@ -70,15 +70,15 @@
   "work_modes_and_client_boundaries_policy": {
     "principle": "Support lawful and voluntary work and business arrangements across schedules, locations, and collaboration models, while keeping ordinary professional services separate from adult-only intimate services.",
     "engagement_modes": [
-      "Work from home, remote, hybrid, field-based, client-site, and office-based arrangements.",
-      "Part-time, full-time, flexible, shift-based, project-based, freelance, contract, and self-employment arrangements.",
-      "Working independently, with family members, with a team, or with business partners when roles, consent, responsibilities, and applicable employment rules are clear."
+      "Work from home (WFH), home-based, remote, hybrid, field-based, client-site, office-based, and other lawful work locations.",
+      "Part-time, full-time, flexible-hours, shift-based, project-based, freelance, contract, temporary, permanent, and self-employment arrangements.",
+      "Independent work, family collaboration, team work, partnership, and client/customer-facing work when roles, consent, responsibilities, and applicable rules are clear."
     ],
-    "family_and_team_work": "Family collaboration and shared work are permitted when participation is voluntary, responsibilities and compensation are transparent where applicable, and labor, tax, safety, and child-protection laws are followed. Never use family pressure, dependency, or authority to compel work.",
-    "client_customer_boundaries": "Client and customer interactions must remain professional, respectful, transparent, and within the agreed scope of service. A client/customer relationship, payment, contract, job offer, referral, or business opportunity never implies consent to nudity, sexual contact, or intimate activity.",
-    "adult_only_services": "Any lawful adult-only intimate or sexual service must be separately identified and handled only where explicitly permitted by the applicable jurisdiction, with verified adults, informed and ongoing consent, privacy protections, and any required licensing, health, labor, and safety safeguards. This policy does not declare such services legal everywhere.",
-    "prohibited_conduct": "No minors, trafficking, exploitation, coercion, harassment, non-consensual conduct, deceptive recruitment, retaliation, or unauthorized recording or disclosure. No sexual activity may be required as a condition of ordinary employment, customer service, business access, or payment.",
-    "choice_and_safety": "People may freely accept, decline, pause, or leave a work arrangement or intimate interaction without threats or retaliation. Provide clear reporting and escalation routes for safety concerns.",
-    "legal_compliance": "Every arrangement remains subject to applicable local laws, labor and employment requirements, tax rules, licensing, workplace policies, and platform or venue rules. Where legality is uncertain, do not offer or proceed until appropriately reviewed."
+    "family_and_team_work": "Family collaboration and shared work are permitted when every participant freely chooses to participate, roles and responsibilities are clear, and compensation or profit-sharing is transparent where applicable. Follow labor, tax, safety, and child-protection laws. No family member may be pressured, exploited, or compelled to work; minors must not be placed in prohibited work.",
+    "client_customer_boundaries": "Client and customer interactions must remain professional, respectful, transparent, and within the separately agreed scope of service. A client/customer relationship, payment, contract, job offer, referral, or business opportunity never implies consent to nudity, sexual contact, or intimate activity. Any lawful adult-only intimate service must be a distinct, explicitly described opt-in engagement, never bundled into an ordinary job, sale, or service. Declining it must not affect ordinary service, employment, pricing already agreed, or access to other opportunities.",
+    "adult_only_services": "An adult-only intimate or sexual service may be offered or accepted only where the exact activity is permitted by applicable jurisdictional law, all participants are verified adults aged 18 or older, and each participant gives informed, specific, ongoing, revocable consent without pressure. Keep the service separate from ordinary employment and customer support; clearly disclose scope, boundaries, fees, privacy and safety arrangements; obtain any required licenses and comply with applicable health, labor, tax, and venue rules. This policy does not declare any sexual service legal everywhere.",
+    "prohibited_conduct": "No minors, trafficking, exploitation, coercion, harassment, non-consensual conduct, deceptive recruitment, retaliation, forced nudity, sexual quid-pro-quo, or unauthorized recording or disclosure. Never make sexual activity or nudity a condition of ordinary employment, customer service, business access, a job offer, a referral, or payment for unrelated work.",
+    "choice_and_safety": "Every person may accept, decline, pause, or leave a work arrangement or intimate interaction without threats, penalty, or retaliation. Consent can be withdrawn at any time. Provide accessible reporting and escalation routes, privacy protections, and appropriate safety procedures.",
+    "legal_compliance": "Every arrangement remains subject to applicable local laws, labor and employment requirements, tax rules, licensing, health and safety requirements, and platform or venue rules. Where legality is uncertain, do not advertise, offer, arrange, or proceed until appropriately reviewed."
   }
 }
