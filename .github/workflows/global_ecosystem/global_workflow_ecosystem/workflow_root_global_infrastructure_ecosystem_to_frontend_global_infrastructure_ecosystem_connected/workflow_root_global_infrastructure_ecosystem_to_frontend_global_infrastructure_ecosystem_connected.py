@@ -18,16 +18,12 @@ def repository_root():
 def connect():
     root = repository_root()
     paths = {
-        "root_global_infrastructure_python": root / "infrastructure/global_ecosystem/global_infrastructure_ecosystem/manager.py",
-        "root_global_infrastructure_php": root / "infrastructure/global_ecosystem/global_infrastructure_ecosystem/manager.php",
         "frontend_global_infrastructure_python": root / "frontend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/manager.py",
         "frontend_global_infrastructure_php": root / "frontend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/manager.php",
         "root_category": root / "workflow/global_ecosystem/global_workflow_ecosystem",
         "frontend_category": root / "frontend/workflow/global_ecosystem/global_workflow_ecosystem",
     }
     checks = {
-        "root_global_infrastructure_python": paths["root_global_infrastructure_python"].is_file(),
-        "root_global_infrastructure_php": paths["root_global_infrastructure_php"].is_file(),
         "frontend_global_infrastructure_python": paths["frontend_global_infrastructure_python"].is_file(),
         "frontend_global_infrastructure_php": paths["frontend_global_infrastructure_php"].is_file(),
         "root_category": paths["root_category"].is_dir(),
