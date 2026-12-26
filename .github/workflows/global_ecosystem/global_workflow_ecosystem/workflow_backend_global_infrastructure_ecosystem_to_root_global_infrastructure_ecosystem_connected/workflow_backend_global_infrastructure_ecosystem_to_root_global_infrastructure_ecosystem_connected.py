@@ -19,6 +19,7 @@ def connect():
         "backend_category": root / "backend/workflow/global_ecosystem/global_workflow_ecosystem",
     }
     checks = {
+        "root_global_infrastructure_ecosystem": (root / "infrastructure/global_ecosystem/global_infrastructure_ecosystem").is_dir(),
         "backend_global_infrastructure_python": paths["backend_global_infrastructure_python"].is_file(),
         "backend_global_infrastructure_php": paths["backend_global_infrastructure_php"].is_file(),
         "root_category": paths["root_category"].is_dir(),
