@@ -8,6 +8,7 @@ while ($directory !== dirname($directory)) {
 }
 if ($root === null) { fwrite(STDERR, "Repository root with Root and Frontend Infrastructure managers was not found." . PHP_EOL); exit(1); }
 $paths = [
+    'root_global_infrastructure_ecosystem' => [$root . '/infrastructure/global_ecosystem/global_infrastructure_ecosystem', false],
     'frontend_global_infrastructure_python' => [$root . '/frontend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/manager.py', true],
     'frontend_global_infrastructure_php' => [$root . '/frontend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/manager.php', true],
     'root_category' => [$root . '/workflow/global_ecosystem/global_workflow_ecosystem', false],
