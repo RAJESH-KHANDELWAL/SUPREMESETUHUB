@@ -3,7 +3,7 @@ MAIN BASE FOUNDATION
 Identity Package
 """
 
-from foundation.identity.identity import (
+from .identity import (
     Identity,
     IdentityManager,
     identity_manager,

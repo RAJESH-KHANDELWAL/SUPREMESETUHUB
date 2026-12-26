@@ -129,30 +129,20 @@ class IdentityManager:
     ) -> None:
         """Validate an identity before persistence."""
 
-        if not identity.entity_id:
-            raise ValueError(
-                "entity_id is required."
-            )
+        if not isinstance(identity.entity_id, str) or not identity.entity_id.strip():
+            raise ValueError("entity_id must be a non-empty string.")
 
-        if not identity.small:
-            raise ValueError(
-                "small identity is required."
-            )
+        if not isinstance(identity.small, str) or not identity.small.strip():
+            raise ValueError("small identity must be a non-empty string.")
 
-        if not identity.capital:
-            raise ValueError(
-                "capital identity is required."
-            )
+        if not isinstance(identity.capital, str) or not identity.capital.strip():
+            raise ValueError("capital identity must be a non-empty string.")
 
-        if not identity.bold:
-            raise ValueError(
-                "bold identity is required."
-            )
+        if not isinstance(identity.bold, str) or not identity.bold.strip():
+            raise ValueError("bold identity must be a non-empty string.")
 
-        if not identity.icon_emoji:
-            raise ValueError(
-                "icon_emoji identity is required."
-            )
+        if not isinstance(identity.icon_emoji, str) or not identity.icon_emoji.strip():
+            raise ValueError("icon_emoji identity must be a non-empty string.")
 
     # ==========================================================
     # REGISTER
@@ -315,9 +305,9 @@ class IdentityManager:
 
                 value = changes[field]
 
-                if not value:
+                if not isinstance(value, str) or not value.strip():
                     raise ValueError(
-                        f"{field} cannot be empty."
+                        f"{field} must be a non-empty string."
                     )
 
                 assignments.append(
@@ -356,13 +346,18 @@ class IdentityManager:
     def remove(
         self,
         entity_id: str,
+        *,
+        confirmation: Optional[str] = None,
     ) -> bool:
-        """Remove an identity mapping."""
+        """Remove one identity only after an exact confirmation phrase.
 
-        self.require(
-            entity_id
-        )
+        This guards against accidental calls; it is not authentication or
+        authorization. Callers must enforce permissions independently.
+        """
+        if confirmation != f"REMOVE:IDENTITY:{entity_id}":
+            raise PermissionError("Explicit identity removal confirmation required.")
 
+        self.require(entity_id)
         self.database.execute(
             f"""
             DELETE FROM {self.TABLE_NAME}
@@ -370,7 +365,6 @@ class IdentityManager:
             """,
             (entity_id,),
         )
-
         return True
 
     # ==========================================================
@@ -492,15 +486,19 @@ class IdentityManager:
     # CLEAR
     # ==========================================================
 
-    def clear(self) -> None:
-        """Clear all identity mappings."""
+    def clear(self, *, confirmation: Optional[str] = None) -> None:
+        """Clear all identities only after explicit layer-specific confirmation.
+
+        This is an accidental-operation guard, not an authorization system.
+        """
+        if confirmation != "CLEAR:ALL:INFRASTRUCTURE:IDENTITY":
+            raise PermissionError("Explicit identity clear confirmation required.")
 
         self.database.execute(
             f"""
             DELETE FROM {self.TABLE_NAME}
             """
         )
-
 
 identity_manager = IdentityManager()
 
