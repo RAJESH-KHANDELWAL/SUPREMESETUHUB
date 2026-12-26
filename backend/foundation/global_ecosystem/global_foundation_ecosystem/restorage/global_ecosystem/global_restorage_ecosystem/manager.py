@@ -1,9 +1,9 @@
-"""Global adapter integrating the RESTORAGE Foundation component."""
+"""Backend RESTORAGE global ecosystem adapter."""
 from ... import RestorageFoundationManager
 
 class GlobalRestorageEcosystemManager:
-    NAME = "GLOBAL RESTORAGE ECOSYSTEM"
-    VERSION = "1.0.0"
+    NAME = "BACKEND RESTORAGE GLOBAL ECOSYSTEM"
+    VERSION = "1.1.0"
     COMPONENT_KEY = "restorage"
 
     def __init__(self, component=None):
@@ -17,9 +17,19 @@ class GlobalRestorageEcosystemManager:
 
     def health(self):
         component_status = self._component.status()
-        healthy = component_status.get("status") == "STRUCTURE_READY"
-        return {"name": self.NAME, "version": self.VERSION, "ecosystem": "GLOBAL_RESTORAGE_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": component_status.get("status"), "contract": self.contract(), "implementation_ready": False, "provider_operations_enabled": False, "healthy": healthy}
-
+        valid = component_status.get("status") == "CONTRACT_VALIDATED"
+        return {
+            "name": self.NAME,
+            "version": self.VERSION,
+            "ecosystem": "BACKEND_RESTORAGE_ECOSYSTEM",
+            "component_key": self.COMPONENT_KEY,
+            "component_status": component_status.get("status"),
+            "status": "CONTRACT_VALIDATED" if valid else "INCOMPLETE",
+            "contract": self.contract(),
+            "implementation_ready": False,
+            "provider_operations_enabled": False,
+            "healthy": valid,
+        }
 
 def get_manager():
     return GlobalRestorageEcosystemManager(RestorageFoundationManager())
