@@ -1,9 +1,9 @@
-"""Global adapter integrating the RESYNC Foundation component."""
+"""Backend RESYNC global ecosystem adapter."""
 from ... import ResyncFoundationManager
 
 class GlobalResyncEcosystemManager:
-    NAME = "GLOBAL RESYNC ECOSYSTEM"
-    VERSION = "1.0.0"
+    NAME = "BACKEND RESYNC GLOBAL ECOSYSTEM"
+    VERSION = "1.1.0"
     COMPONENT_KEY = "resync"
 
     def __init__(self, component=None):
@@ -17,9 +17,19 @@ class GlobalResyncEcosystemManager:
 
     def health(self):
         component_status = self._component.status()
-        healthy = component_status.get("status") == "STRUCTURE_READY"
-        return {"name": self.NAME, "version": self.VERSION, "ecosystem": "GLOBAL_RESYNC_ECOSYSTEM", "component_key": self.COMPONENT_KEY, "component_status": component_status.get("status"), "contract": self.contract(), "implementation_ready": False, "provider_operations_enabled": False, "healthy": healthy}
-
+        valid = component_status.get("status") == "CONTRACT_VALIDATED"
+        return {
+            "name": self.NAME,
+            "version": self.VERSION,
+            "ecosystem": "BACKEND_RESYNC_ECOSYSTEM",
+            "component_key": self.COMPONENT_KEY,
+            "component_status": component_status.get("status"),
+            "status": "CONTRACT_VALIDATED" if valid else "INCOMPLETE",
+            "contract": self.contract(),
+            "implementation_ready": False,
+            "provider_operations_enabled": False,
+            "healthy": valid,
+        }
 
 def get_manager():
     return GlobalResyncEcosystemManager(ResyncFoundationManager())
