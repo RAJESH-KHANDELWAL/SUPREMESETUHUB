@@ -1,0 +1,3 @@
+# test_backend_infrastructure_global_modules_ecosystem
+
+Backend Infrastructure TEST ecosystem package.
