@@ -18,18 +18,42 @@ class SyncEngine:
     def __init__(self, root: str):
         self.root = Path(root).resolve()
 
+    def _resolve(self, path: str) -> Path:
+        """Resolve a path and reject paths outside this synchronization root."""
+        candidate = Path(path)
+        if not candidate.is_absolute():
+            candidate = self.root / candidate
+
+        resolved = candidate.resolve()
+        try:
+            resolved.relative_to(self.root)
+        except ValueError as error:
+            raise ValueError(
+                f"Path is outside foundation root: {path}"
+            ) from error
+
+        return resolved
+
+    def _relative(self, path: Path) -> str:
+        """Return a normalized path relative to this synchronization root."""
+        return path.relative_to(self.root).as_posix()
+
     @staticmethod
     def _raise_scan_error(error: OSError) -> None:
         """Abort synchronization rather than treating a partial scan as complete."""
         raise error
 
     def scan_filesystem(self) -> dict[str, str]:
-        """Return all readable files and folders under the configured root."""
+        """Return readable files and folders under the configured root."""
         if not self.root.exists():
-            raise FileNotFoundError(f"Foundation root does not exist: {self.root}")
+            raise FileNotFoundError(
+                f"Foundation root does not exist: {self.root}"
+            )
 
         if not self.root.is_dir():
-            raise NotADirectoryError(f"Foundation root is not a directory: {self.root}")
+            raise NotADirectoryError(
+                f"Foundation root is not a directory: {self.root}"
+            )
 
         items: dict[str, str] = {}
 
@@ -40,7 +64,6 @@ class SyncEngine:
             followlinks=False,
         ):
             current_path = Path(current_root)
-
             directories[:] = sorted(
                 name
                 for name in directories
@@ -50,18 +73,14 @@ class SyncEngine:
 
             for name in directories:
                 path = current_path / name
-                relative = path.relative_to(self.root).as_posix()
-                items[relative] = "folder"
+                items[self._relative(path)] = "folder"
 
             for name in sorted(files):
                 path = current_path / name
-
                 if path.is_symlink():
                     continue
-
-                relative = path.relative_to(self.root).as_posix()
                 if path.is_file():
-                    items[relative] = "file"
+                    items[self._relative(path)] = "file"
 
         return items
 
@@ -83,7 +102,6 @@ class SyncEngine:
 
         filesystem_paths = set(filesystem)
         registered_paths = set(registry_by_path)
-
         registered = 0
         updated = 0
         missing = 0
@@ -106,7 +124,6 @@ class SyncEngine:
 
             if entry.get("status") != "active":
                 changes["status"] = "active"
-
             if entry.get("entity_type") != filesystem[path]:
                 changes["entity_type"] = filesystem[path]
 
@@ -116,14 +133,9 @@ class SyncEngine:
 
         for path in sorted(registered_paths - filesystem_paths):
             entry = registry_by_path[path]
-
             if entry.get("status") != "missing":
-                registry.update(
-                    entry["entity_id"],
-                    status="missing",
-                )
+                registry.update(entry["entity_id"], status="missing")
                 updated += 1
-
             missing += 1
 
         return {
