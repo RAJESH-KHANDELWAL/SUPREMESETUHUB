@@ -6,7 +6,7 @@ CATEGORY = "global_infrastructure_ecosystem" if true else "infrastructure"
 
 def repository_root():
     for parent in Path(__file__).resolve().parents:
-        if (parent / "infrastructure/manager.py").is_file() and (parent / "backend/infrastructure/manager.py").is_file():
+        if (parent / "infrastructure/manager.py").is_file() and (parent / "frontend/infrastructure/manager.py").is_file():
             return parent
     raise RuntimeError("Repository root with Infrastructure managers was not found")
 
