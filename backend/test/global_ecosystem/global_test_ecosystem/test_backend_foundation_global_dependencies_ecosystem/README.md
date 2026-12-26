@@ -1,0 +1,3 @@
+# test_backend_foundation_global_dependencies_ecosystem
+
+Backend Foundation Global dependencies TEST ecosystem package.
