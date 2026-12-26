@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - ".github/workflows/workflow_backend_global_infrastructure_operating_system_ecosystem.yml"
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/operating_system/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_operating_system_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem/py_backend_global_infrastructure_operating_system_ecosystem/test_backend_global_infrastructure_operating_system_ecosystem.py"
@@ -12,6 +13,8 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - "backend/workflow/workflow_backend_global_infrastructure_operating_system_ecosystem.yml"
+      - ".github/workflows/workflow_backend_global_infrastructure_operating_system_ecosystem.yml"
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/operating_system/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_operating_system_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem/py_backend_global_infrastructure_operating_system_ecosystem/test_backend_global_infrastructure_operating_system_ecosystem.py"
