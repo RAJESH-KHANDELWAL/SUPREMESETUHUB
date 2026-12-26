@@ -1,0 +1,33 @@
+{
+  "contract_version": "1.0.0",
+  "principle": "One repository architecture with three explicitly owned layers; Python and PHP are parallel structural interfaces, not separate sources of truth.",
+  "layers": {
+    "repository": {
+      "owner": "repository root",
+      "responsibility": "Shared architecture, cross-layer contracts, repository governance, CI orchestration and common infrastructure interfaces.",
+      "paths": ["infrastructure/", "infrastructure/", "continuous_integration/", "workflow/", "test/"]
+    },
+    "backend": {
+      "owner": "backend/",
+      "responsibility": "Server-side business logic, data access, APIs, backend services and backend infrastructure adapters.",
+      "paths": ["backend/infrastructure/", "backend/infrastructure/", "backend/continuous_integration/", "backend/workflow/", "backend/test/"]
+    },
+    "frontend": {
+      "owner": "frontend/",
+      "responsibility": "User interface, presentation state, browser integration and frontend infrastructure adapters; no direct ownership of backend provider mutations.",
+      "paths": ["frontend/infrastructure/", "frontend/infrastructure/", "frontend/continuous_integration/", "frontend/workflow/", "frontend/test/"]
+    }
+  },
+  "connection_rules": [
+    "Repository Foundation defines shared contracts; Backend and Frontend Foundation implement their layer-specific contracts.",
+    "Repository Infrastructure defines shared infrastructure interfaces; Backend Infrastructure owns server-side execution and provider adapters.",
+    "Frontend Infrastructure consumes approved Backend interfaces and must not perform privileged provider mutations.",
+    "Python and PHP managers must report equivalent structural health and must not claim runtime connectivity from file-presence checks alone.",
+    "CI validates structure and tests; workflows invoke CI. Duplicate workflows must not become independent sources of truth."
+  ],
+  "safety": {
+    "provider_operations_enabled_by_default": false,
+    "secrets_in_repository": false,
+    "destructive_migration_requires_review": true
+  }
+}
