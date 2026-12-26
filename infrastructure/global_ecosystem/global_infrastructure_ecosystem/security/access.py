@@ -1,5 +1,5 @@
 """
-MAIN BASE FOUNDATION
+MAIN BASE INFRASTRUCTURE
 Central Security and Access Control
 
 Central authorization policy for all infrastructure
@@ -46,6 +46,18 @@ class AccessController:
     def __init__(self):
         self._permissions: dict[str, set[str]] = {}
 
+    @staticmethod
+    def _validate_subject_id(subject_id: str) -> str:
+        """Require a stable, non-empty subject identifier."""
+        if (
+            not isinstance(subject_id, str)
+            or not subject_id
+            or subject_id != subject_id.strip()
+            or any(ord(char) < 32 or ord(char) == 127 for char in subject_id)
+        ):
+            raise ValueError("subject_id must be a non-empty trimmed string without control characters.")
+        return subject_id
+
     # ==========================================================
     # PERMISSION MANAGEMENT
     # ==========================================================
@@ -57,25 +69,14 @@ class AccessController:
     ) -> None:
         """Assign allowed operations to a subject."""
 
-        if not subject_id:
-            raise ValueError(
-                "subject_id is required."
-            )
-
-        unknown = (
-            set(operations)
-            - self.ALLOWED_OPERATIONS
-        )
-
-        if unknown:
-            raise ValueError(
-                f"Unknown operations: "
-                f"{sorted(unknown)}"
-            )
-
-        self._permissions[subject_id] = set(
-            operations
-        )
+        subject_id = self._validate_subject_id(subject_id)
+        if not isinstance(operations, (set, frozenset, list, tuple)):
+            raise TypeError("operations must be a set, frozenset, list or tuple.")
+        validated_operations = set()
+        for operation in operations:
+            self._validate_operation(operation)
+            validated_operations.add(operation)
+        self._permissions[subject_id] = validated_operations
 
     def add_permission(
         self,
@@ -84,6 +85,7 @@ class AccessController:
     ) -> None:
         """Add one permission to a subject."""
 
+        subject_id = self._validate_subject_id(subject_id)
         self._validate_operation(operation)
 
         permissions = self._permissions.setdefault(
@@ -100,6 +102,7 @@ class AccessController:
     ) -> None:
         """Remove one permission from a subject."""
 
+        subject_id = self._validate_subject_id(subject_id)
         self._validate_operation(operation)
 
         permissions = self._permissions.get(
@@ -115,12 +118,8 @@ class AccessController:
     ) -> set[str]:
         """Return a copy of subject permissions."""
 
-        return set(
-            self._permissions.get(
-                subject_id,
-                set(),
-            )
-        )
+        subject_id = self._validate_subject_id(subject_id)
+        return set(self._permissions.get(subject_id, set()))
 
     # ==========================================================
     # OPERATION VALIDATION
@@ -132,10 +131,8 @@ class AccessController:
     ) -> None:
         """Validate that an operation is supported."""
 
-        if operation not in self.ALLOWED_OPERATIONS:
-            raise ValueError(
-                f"Unknown operation: {operation}"
-            )
+        if not isinstance(operation, str) or operation not in self.ALLOWED_OPERATIONS:
+            raise ValueError(f"Unknown operation: {operation!r}")
 
     def has_permission(
         self,
@@ -144,13 +141,16 @@ class AccessController:
     ) -> bool:
         """Check whether a subject has an operation permission."""
 
-        if operation not in self.ALLOWED_OPERATIONS:
+        if (
+            not isinstance(subject_id, str)
+            or not subject_id
+            or subject_id != subject_id.strip()
+            or any(ord(char) < 32 or ord(char) == 127 for char in subject_id)
+            or not isinstance(operation, str)
+            or operation not in self.ALLOWED_OPERATIONS
+        ):
             return False
-
-        return operation in self._permissions.get(
-            subject_id,
-            set(),
-        )
+        return operation in self._permissions.get(subject_id, set())
 
     # ==========================================================
     # BASIC AUTHORIZATION
@@ -165,10 +165,10 @@ class AccessController:
 
         self._validate_operation(operation)
 
-        if not subject_id:
-            raise AccessDeniedError(
-                "subject_id is required."
-            )
+        try:
+            subject_id = self._validate_subject_id(subject_id)
+        except ValueError as exc:
+            raise AccessDeniedError(str(exc)) from exc
 
         if not self.has_permission(
             subject_id,
@@ -189,23 +189,15 @@ class AccessController:
     ) -> str:
         """Normalize a filesystem path for policy checks."""
 
-        if path is None:
-            return ""
-
-        normalized = str(path).replace(
-            "\\",
-            "/",
-        ).strip()
-
-        normalized = normalized.strip("/")
-
-        while "//" in normalized:
-            normalized = normalized.replace(
-                "//",
-                "/",
-            )
-
-        return normalized
+        if not isinstance(path, str):
+            raise TypeError("path must be a string.")
+        if "\x00" in path:
+            raise ValueError("path cannot contain NUL characters.")
+        normalized = path.replace("\\", "/").strip()
+        parts = [part for part in normalized.split("/") if part not in ("", ".")]
+        if ".." in parts:
+            raise ValueError("path traversal is not allowed.")
+        return "/".join(parts)
 
     def is_protected_path(
         self,
@@ -282,6 +274,10 @@ class AccessController:
             operation=operation,
             path=destination,
         )
+        if operation == "copy" and self.is_protected_path(destination):
+            raise AccessDeniedError(
+                f"Protected destination cannot be modified: {destination}"
+            )
 
     # ==========================================================
     # POLICY INFORMATION
