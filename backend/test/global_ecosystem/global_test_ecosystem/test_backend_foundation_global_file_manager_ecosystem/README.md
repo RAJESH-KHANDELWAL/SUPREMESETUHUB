@@ -1,0 +1,3 @@
+# test_backend_foundation_global_file_manager_ecosystem
+
+Backend Foundation Global file_manager TEST ecosystem package.
