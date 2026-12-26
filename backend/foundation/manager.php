@@ -1,24 +1,54 @@
 <?php
 /** Backend Foundation PHP manager with six directional connection checks. */
 final class BackendFoundationManager {
- public const NAME='BACKEND FOUNDATION'; public const VERSION='1.2.0';
+ public const NAME='BACKEND FOUNDATION';
+ public const VERSION='1.3.0';
+
  public function health(): array {
-  $root=dirname(__DIR__,2); $foundation=$root.'/backend/foundation'; $cp=$foundation.'/architecture_contract.json';
-  $contract=is_file($cp)?json_decode((string)file_get_contents($cp),true):null;
+  $root=dirname(__DIR__,2);
+  $foundation=$root.'/backend/foundation';
+  $contractPath=$foundation.'/architecture_contract.json';
+  $contract=is_file($contractPath)?json_decode((string)file_get_contents($contractPath),true):null;
+  $policy=is_array($contract)?($contract['work_assignment_policy']??[]):[];
+  $rules=is_array($policy)?($policy['assignment_rules']??[]):[];
+  $expectations=is_array($policy)?($policy['execution_expectations']??[]):[];
   $checks=[
    'foundation_package'=>is_file($foundation.'/__init__.py'),
    'foundation_manager_python'=>is_file($foundation.'/manager.py'),
    'foundation_manager_php'=>is_file($foundation.'/manager.php'),
-   'architecture_contract'=>is_file($cp),
+   'architecture_contract'=>is_file($contractPath),
    'architecture_contract_valid'=>is_array($contract)&&($contract['layer']??null)==='backend',
+   'work_assignment_policy_valid'=>is_array($policy)
+    && !empty($policy['principle'])
+    && is_array($rules)&&count($rules)>0
+    && is_array($expectations)&&count($expectations)>0
+    && !empty($policy['voluntary_support']),
    'global_ecosystem'=>is_dir($foundation.'/global_ecosystem'),
    'root_foundation_manager_python'=>is_file($root.'/foundation/manager.py'),
    'root_foundation_manager_php'=>is_file($root.'/foundation/manager.php'),
    'frontend_foundation_manager_python'=>is_file($root.'/frontend/foundation/manager.py'),
    'frontend_foundation_manager_php'=>is_file($root.'/frontend/foundation/manager.php')];
-  $directions=["backend_foundation_to_root_foundation_connected","root_foundation_to_backend_foundation_connected","backend_foundation_to_frontend_foundation_connected","frontend_foundation_to_backend_foundation_connected","frontend_foundation_to_root_foundation_connected","root_foundation_to_frontend_foundation_connected"];
-  foreach($directions as $folder){$p=$foundation.'/'.$folder;$checks[$folder.'_folder']=is_dir($p);$checks[$folder.'_python']=is_file($p.'/'.$folder.'.py');$checks[$folder.'_php']=is_file($p.'/'.$folder.'.php');}
+  $directions=[
+   'backend_foundation_to_root_foundation_connected',
+   'root_foundation_to_backend_foundation_connected',
+   'backend_foundation_to_frontend_foundation_connected',
+   'frontend_foundation_to_backend_foundation_connected',
+   'frontend_foundation_to_root_foundation_connected',
+   'root_foundation_to_frontend_foundation_connected'];
+  foreach($directions as $folder){
+   $path=$foundation.'/'.$folder;
+   $checks[$folder.'_folder']=is_dir($path);
+   $checks[$folder.'_python']=is_file($path.'/'.$folder.'.py');
+   $checks[$folder.'_php']=is_file($path.'/'.$folder.'.php');
+  }
   $healthy=!in_array(false,$checks,true);
-  return ['name'=>self::NAME,'version'=>self::VERSION,'status'=>$healthy?'READY':'INCOMPLETE','checks'=>$checks,'healthy'=>$healthy,'contract'=>$contract?:[]];
+  return [
+   'name'=>self::NAME,
+   'version'=>self::VERSION,
+   'status'=>$healthy?'READY':'INCOMPLETE',
+   'checks'=>$checks,
+   'healthy'=>$healthy,
+   'contract'=>is_array($contract)?$contract:[]
+  ];
  }
 }
