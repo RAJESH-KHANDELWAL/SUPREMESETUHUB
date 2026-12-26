@@ -16,7 +16,7 @@ CONNECTIONS = [
 
 class BackendFoundationManager:
     NAME = "BACKEND FOUNDATION"
-    VERSION = "1.5.0"
+    VERSION = "1.6.0"
 
     def initialize(self):
         return self.health()
@@ -66,6 +66,10 @@ class BackendFoundationManager:
                 and bool(work_policy.get("voluntary_support"))
             ),
             "global_ecosystem": (FOUNDATION / "global_ecosystem").is_dir(),
+            "global_ecosystem_manager_python": (FOUNDATION / "global_ecosystem/manager.py").is_file(),
+            "global_ecosystem_manager_php": (FOUNDATION / "global_ecosystem/manager.php").is_file(),
+            "global_foundation_ecosystem_manager_python": (FOUNDATION / "global_ecosystem/global_foundation_ecosystem/manager.py").is_file(),
+            "global_foundation_ecosystem_manager_php": (FOUNDATION / "global_ecosystem/global_foundation_ecosystem/manager.php").is_file(),
             "root_foundation_manager_python": (ROOT / "foundation/manager.py").is_file(),
             "root_foundation_manager_php": (ROOT / "foundation/manager.php").is_file(),
             "frontend_foundation_manager_python": (ROOT / "frontend/foundation/manager.py").is_file(),
