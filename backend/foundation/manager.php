@@ -2,13 +2,17 @@
 /** Backend Foundation PHP manager with six directional connection checks. */
 final class BackendFoundationManager {
  public const NAME='BACKEND FOUNDATION';
- public const VERSION='1.3.0';
+ public const VERSION='1.4.0';
 
  public function health(): array {
   $root=dirname(__DIR__,2);
   $foundation=$root.'/backend/foundation';
   $contractPath=$foundation.'/architecture_contract.json';
   $contract=is_file($contractPath)?json_decode((string)file_get_contents($contractPath),true):null;
+  $adultPolicy=is_array($contract)?($contract['adult_personal_freedom_and_workplace_policy']??[]):[];
+  $adultPolicyKeys=['principle','adult_only','consent','nudity_and_privacy','workplace_boundaries','equality','lawful_scope','enforcement'];
+  $adultPolicyValid=is_array($adultPolicy);
+  foreach($adultPolicyKeys as $key){if(empty($adultPolicy[$key])){$adultPolicyValid=false;}}
   $policy=is_array($contract)?($contract['work_assignment_policy']??[]):[];
   $rules=is_array($policy)?($policy['assignment_rules']??[]):[];
   $expectations=is_array($policy)?($policy['execution_expectations']??[]):[];
@@ -18,6 +22,7 @@ final class BackendFoundationManager {
    'foundation_manager_php'=>is_file($foundation.'/manager.php'),
    'architecture_contract'=>is_file($contractPath),
    'architecture_contract_valid'=>is_array($contract)&&($contract['layer']??null)==='backend',
+   'adult_personal_freedom_policy_valid'=>$adultPolicyValid,
    'work_assignment_policy_valid'=>is_array($policy)
     && !empty($policy['principle'])
     && is_array($rules)&&count($rules)>0
