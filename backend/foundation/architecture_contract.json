@@ -1,5 +1,5 @@
 {
-  "contract_version": "1.0.0",
+  "contract_version": "1.1.0",
   "layer": "backend",
   "owner": "backend/",
   "parent_contract": "foundation/architecture_contract.json",
@@ -20,17 +20,18 @@
     "backend/foundation/manager.php"
   ],
   "connections": {
-    "root_to_backend": "backend/foundation/root_foundation_to_backend_foundation_connected/",
     "backend_to_root": "backend/foundation/backend_foundation_to_root_foundation_connected/",
+    "root_to_backend": "backend/foundation/root_foundation_to_backend_foundation_connected/",
     "backend_to_frontend": "backend/foundation/backend_foundation_to_frontend_foundation_connected/",
-    "frontend_to_backend": "backend/foundation/frontend_foundation_to_backend_foundation_connected/"
+    "frontend_to_backend": "backend/foundation/frontend_foundation_to_backend_foundation_connected/",
+    "frontend_to_root": "backend/foundation/frontend_foundation_to_root_foundation_connected/",
+    "root_to_frontend": "backend/foundation/root_foundation_to_frontend_foundation_connected/"
   },
   "rules": [
-    "The repository-level Foundation contract is authoritative for shared architecture.",
-    "Backend owns server-side execution, APIs, business logic, data access, and provider adapters.",
-    "Backend exposes approved interfaces to Frontend; Frontend must not perform privileged backend provider mutations.",
-    "Python and PHP managers must report equivalent structural health.",
-    "Connection checks verify required paths and files; they do not claim live runtime connectivity."
+    "Repository Foundation is authoritative for shared architecture.",
+    "Backend Foundation contains six directional structural connection folders covering all three layers.",
+    "Frontend consumes approved Backend interfaces and does not perform privileged Backend provider mutations.",
+    "Python and PHP managers validate structural presence, not live runtime connectivity."
   ],
   "safety": {
     "provider_operations_enabled_by_default": false,

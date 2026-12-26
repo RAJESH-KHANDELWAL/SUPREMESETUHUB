@@ -1,29 +1,53 @@
 {
-  "contract_version": "1.0.0",
+  "contract_version": "1.1.0",
   "principle": "One repository architecture with three explicitly owned layers; Python and PHP are parallel structural interfaces, not separate sources of truth.",
   "layers": {
     "repository": {
       "owner": "repository root",
       "responsibility": "Shared architecture, cross-layer contracts, repository governance, CI orchestration and common infrastructure interfaces.",
-      "paths": ["foundation/", "infrastructure/", "continuous_integration/", "workflow/", "test/"]
+      "paths": [
+        "foundation/",
+        "infrastructure/",
+        "continuous_integration/",
+        "workflow/",
+        "test/"
+      ]
     },
     "backend": {
       "owner": "backend/",
       "responsibility": "Server-side business logic, data access, APIs, backend services and backend infrastructure adapters.",
-      "paths": ["backend/foundation/", "backend/infrastructure/", "backend/continuous_integration/", "backend/workflow/", "backend/test/"]
+      "paths": [
+        "backend/foundation/",
+        "backend/infrastructure/",
+        "backend/continuous_integration/",
+        "backend/workflow/",
+        "backend/test/"
+      ]
     },
     "frontend": {
       "owner": "frontend/",
       "responsibility": "User interface, presentation state, browser integration and frontend infrastructure adapters; no direct ownership of backend provider mutations.",
-      "paths": ["frontend/foundation/", "frontend/infrastructure/", "frontend/continuous_integration/", "frontend/workflow/", "frontend/test/"]
+      "paths": [
+        "frontend/foundation/",
+        "frontend/infrastructure/",
+        "frontend/continuous_integration/",
+        "frontend/workflow/",
+        "frontend/test/"
+      ]
     }
   },
+  "connections": {
+    "backend_to_root": "foundation/backend_foundation_to_root_foundation_connected/",
+    "root_to_backend": "foundation/root_foundation_to_backend_foundation_connected/",
+    "frontend_to_root": "foundation/frontend_foundation_to_root_foundation_connected/",
+    "root_to_frontend": "foundation/root_foundation_to_frontend_foundation_connected/",
+    "backend_to_frontend": "foundation/backend_foundation_to_frontend_foundation_connected/",
+    "frontend_to_backend": "foundation/frontend_foundation_to_backend_foundation_connected/"
+  },
   "connection_rules": [
-    "Repository Foundation defines shared contracts; Backend and Frontend Foundation implement their layer-specific contracts.",
-    "Repository Infrastructure defines shared infrastructure interfaces; Backend Infrastructure owns server-side execution and provider adapters.",
-    "Frontend Infrastructure consumes approved Backend interfaces and must not perform privileged provider mutations.",
-    "Python and PHP managers must report equivalent structural health and must not claim runtime connectivity from file-presence checks alone.",
-    "CI validates structure and tests; workflows invoke CI. Duplicate workflows must not become independent sources of truth."
+    "Foundation defines six directional structural connections: Backend↔Root, Frontend↔Root, and Backend↔Frontend.",
+    "Python and PHP managers validate structural presence; these checks do not claim live runtime connectivity.",
+    "Backend owns server-side execution and privileged provider operations; Frontend consumes approved Backend interfaces."
   ],
   "safety": {
     "provider_operations_enabled_by_default": false,
