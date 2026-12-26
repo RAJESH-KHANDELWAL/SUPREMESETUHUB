@@ -1,9 +1,8 @@
 """Backend Global Ecosystem manager after foundation consolidation."""
 from pathlib import Path
 
-# These are legacy folders that must not be duplicated at the foundation
-# package root. "sync" is intentionally excluded because it is now one of
-# the 12 canonical, independent foundation ecosystem domains.
+# These legacy domain folders must not be duplicated beside the canonical
+# global_foundation_ecosystem package. The canonical package itself owns them.
 CONSOLIDATED_DOMAIN_FOLDERS = (
     "audit", "core", "dependencies", "file_manager",
     "identity", "registry", "security",
@@ -12,7 +11,7 @@ CONSOLIDATED_DOMAIN_FOLDERS = (
 
 class GlobalEcosystemManager:
     NAME = "BACKEND GLOBAL ECOSYSTEM"
-    VERSION = "1.3.0"
+    VERSION = "1.4.0"
 
     def __init__(self):
         self.root = Path(__file__).resolve().parent
@@ -20,26 +19,30 @@ class GlobalEcosystemManager:
 
     def initialize(self):
         self.status = "RUNNING"
-        return self.health()
+        result = self.health()
+        self.status = result["status"]
+        return result
 
     def health(self):
         foundation = self.root / "global_foundation_ecosystem"
         checks = {
             "package_init": (self.root / "__init__.py").is_file(),
-            "manager": (self.root / "manager.py").is_file(),
-            "php_bridge": (self.root / "manager.php").is_file(),
+            "manager_python": (self.root / "manager.py").is_file(),
+            "manager_php": (self.root / "manager.php").is_file(),
             "global_foundation_ecosystem": foundation.is_dir(),
             "foundation_domains_consolidated": all(
-                not (foundation / name).exists()
+                not (self.root / name).exists()
                 for name in CONSOLIDATED_DOMAIN_FOLDERS
             ),
         }
+        healthy = all(checks.values())
+        self.status = "READY" if healthy else "INCOMPLETE"
         return {
             "name": self.NAME,
             "version": self.VERSION,
             "status": self.status,
             "checks": checks,
-            "healthy": all(checks.values()),
+            "healthy": healthy,
         }
 
     def get_global_foundation_manager(self):
