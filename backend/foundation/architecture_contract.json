@@ -1,5 +1,5 @@
 {
-  "contract_version": "1.2.0",
+  "contract_version": "1.3.0",
   "layer": "backend",
   "owner": "backend/",
   "parent_contract": "foundation/architecture_contract.json",
@@ -56,5 +56,15 @@
     ],
     "ownership": "The assigned person owns the agreed task; the relevant domain lead provides clarity, resources, and support.",
     "voluntary_support": "Cross-domain support is opt-in and must not silently replace the person's primary responsibilities."
+  },
+  "adult_personal_freedom_and_workplace_policy": {
+    "principle": "Respect the personal freedom, dignity, privacy, and equal opportunity of every adult, regardless of gender. Work, business, employment, education, relationships, and lawful adult personal choices must be treated as distinct domains with clear boundaries.",
+    "adult_only": "Sexual activity, sexual services, explicit sexual material, and nudity-related participation are strictly limited to consenting adults aged 18 or older, and must comply with applicable local law and platform or venue rules. No minor may be involved, exposed, recruited, or given access.",
+    "consent": "Every intimate or sexual interaction must be voluntary, informed, specific, ongoing, and revocable at any time. Silence, employment status, payment, authority, relationship status, or prior consent never substitutes for current consent.",
+    "nudity_and_privacy": "Nudity is a personal choice only in lawful, designated private or explicitly consenting settings. Never require nudity for a job, business opportunity, service, benefit, promotion, or participation. Prevent recording, photography, sharing, or exposure without explicit consent.",
+    "workplace_boundaries": "Ordinary jobs and business activities must remain professional and non-sexual unless a lawful adult-only role is explicitly defined, all participants freely opt in, and appropriate safeguards are in place. No sexual pressure, harassment, retaliation, coercion, exploitation, or quid-pro-quo.",
+    "equality": "Provide equal access to work, business, jobs, learning, leadership, and opportunity without gender-based discrimination. Respect each person's skills, interests, boundaries, comfort, and choice.",
+    "lawful_scope": "The system does not authorize illegal conduct, trafficking, exploitation, non-consensual acts, public exposure that violates law, or activity that violates another person's rights.",
+    "enforcement": "When consent, age, legality, privacy, or workplace boundaries are uncertain, pause the activity, protect affected people, and escalate for appropriate human review."
   }
 }
