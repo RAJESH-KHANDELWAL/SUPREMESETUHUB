@@ -37,5 +37,24 @@
     "provider_operations_enabled_by_default": false,
     "secrets_in_repository": false,
     "destructive_migration_requires_review": true
+  },
+  "work_assignment_policy": {
+    "principle": "Assign each person work that matches their demonstrated knowledge, skills, experience, role, interest, availability, and willingness. Do not assign unrelated work merely to keep a person occupied.",
+    "assignment_rules": [
+      "Match the task to the person's relevant capability and agreed responsibility.",
+      "Provide a clear outcome, scope, detailed requirements, acceptance criteria, dependencies, and the support needed to complete the task properly.",
+      "Allow the person to complete their assigned work deeply and carefully, without unnecessary interruptions or unrelated task switching.",
+      "Cross-domain or another person's work may be taken on as additional support only when the person is willing and has the required capability or agreed learning support.",
+      "Do not force unrelated work or treat voluntary assistance as a permanent responsibility.",
+      "Consider workload, capacity, wellbeing, and the person's willingness before assigning or expanding work.",
+      "Measure completion by correctness, usefulness, quality, and agreed outcomes; pursue speed without sacrificing quality or wellbeing."
+    ],
+    "execution_expectations": [
+      "Work should be sufficiently detailed, properly completed, and supported by clear guidance and resources.",
+      "The work environment should promote satisfaction, confidence, happiness, and peace of mind.",
+      "Provide timely help and cooperation when a person requests support or voluntarily supports another domain."
+    ],
+    "ownership": "The assigned person owns the agreed task; the relevant domain lead provides clarity, resources, and support.",
+    "voluntary_support": "Cross-domain support is opt-in and must not silently replace the person's primary responsibilities."
   }
 }
