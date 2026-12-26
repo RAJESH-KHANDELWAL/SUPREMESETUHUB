@@ -1,0 +1,50 @@
+{
+  "contract_version": "1.0.0",
+  "layer": "backend",
+  "owner": "backend/",
+  "parent_contract": "infrastructure/architecture_contract.json",
+  "responsibility": "Backend-owned infrastructure execution, runtime adapters, server and network operations, hosting integrations, storage and database infrastructure, backup and recovery, security, monitoring, and deployment support.",
+  "required_paths": [
+    "backend/infrastructure/",
+    "backend/continuous_integration/",
+    "backend/workflow/",
+    "backend/test/",
+    "backend/py/",
+    "backend/php/"
+  ],
+  "infrastructure_files": [
+    "backend/infrastructure/__init__.py",
+    "backend/infrastructure/architecture_contract.json",
+    "backend/infrastructure/manager.py",
+    "backend/infrastructure/manager.php"
+  ],
+  "canonical_modules": [
+    "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/modules/__init__.py",
+    "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/modules/controller.py",
+    "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/modules/repository.py",
+    "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/modules/service.py",
+    "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/modules/hostinger_catalog.py"
+  ],
+  "connections": {
+    "backend_to_root": "backend/infrastructure/backend_infrastructure_to_root_infrastructure_connected/",
+    "root_to_backend": "backend/infrastructure/root_infrastructure_to_backend_infrastructure_connected/",
+    "frontend_to_root": "backend/infrastructure/frontend_infrastructure_to_root_infrastructure_connected/",
+    "root_to_frontend": "backend/infrastructure/root_infrastructure_to_frontend_infrastructure_connected/",
+    "backend_to_frontend": "backend/infrastructure/backend_infrastructure_to_frontend_infrastructure_connected/",
+    "frontend_to_backend": "backend/infrastructure/frontend_infrastructure_to_backend_infrastructure_connected/"
+  },
+  "rules": [
+    "Repository Infrastructure defines shared architecture and cross-layer infrastructure contracts.",
+    "Backend Infrastructure owns backend-side execution and provider adapters.",
+    "Frontend Infrastructure consumes approved Backend interfaces and does not perform privileged provider mutations.",
+    "The six directional connection folders are structural checks; file presence does not prove live connectivity.",
+    "Python and PHP managers must report equivalent structural health.",
+    "Python files belong in Python paths and PHP files belong in PHP paths; language-specific repository roots are backend/py/ and backend/php/.",
+    "Do not duplicate the Root Infrastructure contract or implementation inside Backend; reference the parent contract and own backend execution."
+  ],
+  "safety": {
+    "provider_operations_enabled_by_default": false,
+    "secrets_in_repository": false,
+    "destructive_migration_requires_review": true
+  }
+}
