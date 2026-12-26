@@ -2,7 +2,7 @@
 /** Backend Global Foundation Ecosystem PHP manager */
 final class BackendGlobalFoundationEcosystemManager {
     public const NAME = 'BACKEND GLOBAL FOUNDATION ECOSYSTEM';
-    public const VERSION = '1.5.0';
+    public const VERSION = '1.6.0';
     private const FOUNDATION_DOMAINS = [
         'android', 'audit', 'backup', 'core', 'database', 'dependencies',
         'file_manager', 'history', 'identity', 'operating_system',
@@ -13,6 +13,7 @@ final class BackendGlobalFoundationEcosystemManager {
 
     public function health(): array {
         $root = __DIR__;
+        $repositoryRoot = dirname(__DIR__, 4);
         $checks = [
             '__init__.py' => is_file($root . '/__init__.py'),
             'manager.py' => is_file($root . '/manager.py'),
@@ -22,7 +23,28 @@ final class BackendGlobalFoundationEcosystemManager {
         $present = 0;
 
         foreach (self::FOUNDATION_DOMAINS as $name) {
-            $package = $root . '/' . $name . '/global_ecosystem/global_' . $name . '_ecosystem';
+            $domainRoot = $root . '/' . $name;
+            $manifestPath = $domainRoot . '/module.json';
+            $manifest = is_file($manifestPath)
+                ? json_decode((string) file_get_contents($manifestPath), true)
+                : null;
+            $rootContract = is_array($manifest) ? ($manifest['root_contract'] ?? '') : '';
+            $rootContractExists = is_string($rootContract)
+                && $rootContract !== ''
+                && is_file($repositoryRoot . '/' . $rootContract);
+            $responsibilities = is_array($manifest) ? ($manifest['responsibilities'] ?? null) : null;
+            $ownershipRules = is_array($manifest) ? ($manifest['ownership_rules'] ?? null) : null;
+            $safety = is_array($manifest) ? ($manifest['safety'] ?? null) : null;
+            $manifestValid = is_array($manifest)
+                && ($manifest['module_id'] ?? null) === $name
+                && ($manifest['layer'] ?? null) === 'backend_foundation'
+                && ($manifest['scope'] ?? null) === 'backend'
+                && $rootContractExists
+                && is_array($responsibilities) && count($responsibilities) > 0
+                && is_array($ownershipRules) && count($ownershipRules) > 0
+                && is_array($safety);
+
+            $package = $domainRoot . '/global_ecosystem/global_' . $name . '_ecosystem';
             $exists = is_dir($package);
             $present += $exists ? 1 : 0;
             $files = [
@@ -31,8 +53,15 @@ final class BackendGlobalFoundationEcosystemManager {
                 'manager.py' => is_file($package . '/manager.py'),
                 'manager.php' => is_file($package . '/manager.php'),
             ];
-            $domainDetails[$name] = $files;
+            $domainDetails[$name] = [
+                'module_manifest' => is_file($manifestPath),
+                'module_manifest_valid' => $manifestValid,
+                'root_contract_exists' => $rootContractExists,
+            ] + $files;
+
             $checks['domain_' . $name] = $exists;
+            $checks['domain_' . $name . '_module_manifest'] = is_file($manifestPath);
+            $checks['domain_' . $name . '_module_manifest_valid'] = $manifestValid;
             $checks['domain_' . $name . '_package_init'] = $files['__init__.py'];
             $checks['domain_' . $name . '_python_manager'] = $files['manager.py'];
             $checks['domain_' . $name . '_php_manager'] = $files['manager.php'];
