@@ -20,7 +20,7 @@ if ($repositoryRoot === null) {
 }
 $directories = [
     'root' => $repositoryRoot . '/.github/workflows/global_ecosystem/global_github_workflow_ecosystem',
-    'backend' => $repositoryRoot . '/frontend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem',
+    'backend' => $repositoryRoot . '/backend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem',
     'frontend' => $repositoryRoot . '/frontend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem',
 ];
 $source = $directories['frontend'];
