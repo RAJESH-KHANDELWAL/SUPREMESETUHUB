@@ -1,7 +1,7 @@
 # SUPREMESETUHUB Backend Infrastructure
 
 ## Canonical ownership
-The canonical Infrastructure control-plane implementation is owned by the Global Infrastructure Ecosystem:
+The canonical Infrastructure control-plane implementation is owned by:
 
 `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/modules/`
 
@@ -11,15 +11,35 @@ Canonical modules:
 - `service.py` — validation and resource service layer
 - `hostinger_catalog.py` — Hostinger service catalog/readiness metadata
 
-`controller.py`, `repository.py` and `service.py` at this package root are thin compatibility shims. `hostinger_catalog.py` has one canonical implementation under `global_ecosystem/global_infrastructure_ecosystem/modules/` and no root-level shim. No duplicate implementation is maintained at the package root.
+The root-level `controller.py`, `repository.py` and `service.py` files are thin compatibility shims. `hostinger_catalog.py` has one canonical implementation under the modules directory.
+
+## Six direct Infrastructure connections
+Each direction has a same-named `.py` and `.php` structural checker.
+
+| Direction | Folder |
+|---|---|
+| Backend → Root | `backend_infrastructure_to_root_infrastructure_connected/` |
+| Root → Backend | `root_infrastructure_to_backend_infrastructure_connected/` |
+| Frontend → Root | `frontend_infrastructure_to_root_infrastructure_connected/` |
+| Root → Frontend | `root_infrastructure_to_frontend_infrastructure_connected/` |
+| Backend → Frontend | `backend_infrastructure_to_frontend_infrastructure_connected/` |
+| Frontend → Backend | `frontend_infrastructure_to_backend_infrastructure_connected/` |
+
+The separate `backend_infrastructure_to_frontend_foundation_connected/` directory is a cross-layer Foundation connector, not one of these six Infrastructure-to-Infrastructure connections. It is retained and excluded from the six-connection count.
 
 ## Other ecosystem modules
 - `backend/global_ecosystem/global_hosting_ecosystem/hostinger_api.py`: read-only Hostinger inventory API client.
 - `backend/global_ecosystem/nsfwinfra_ecosystem/nsfwinfra.py`: NSFWInfra API helper; connection is not verified.
-- `global_ecosystem/global_infrastructure_ecosystem/`: 21 domain packages, their ecosystem support modules, integrations, catalog, managers and structure metadata.
+- `global_ecosystem/global_infrastructure_ecosystem/`: 21 domain packages, ecosystem support modules, integrations, catalog, managers and structure metadata.
 
 ## Managers
-The Python and PHP root managers verify canonical module presence, package compatibility entry point, Backend Global Ecosystem Hostinger API and NSFWinfra helper files, and the Global Infrastructure Ecosystem manager. Structural health is not proof of runtime tests or provider connectivity.
+Python and PHP managers verify canonical modules, compatibility entry points, Backend Global Ecosystem helper files, all six direct connection folders and their twelve files, and the domain structure. Structural health does not prove runtime tests or provider connectivity.
+
+Run from the repository root:
+```bash
+python -m backend.infrastructure.manager
+php backend/infrastructure/manager.php
+```
 
 ## Cross-layer ownership
 - CORE and identity/policy: `backend.core`

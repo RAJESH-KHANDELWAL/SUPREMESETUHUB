@@ -1,34 +1,22 @@
 <?php
-/** ROOT_INFRASTRUCTURE_TO_BACKEND_INFRASTRUCTURE_CONNECTED direct Infrastructure connection check (php). */
-$directory = __DIR__;
-$root = null;
-while ($directory !== dirname($directory)) {
-    if (is_file($directory.'/infrastructure/manager.py') && is_file($directory.'/infrastructure/manager.php')) { $root = $directory; break; }
-    $directory = dirname($directory);
+/** ROOT_INFRASTRUCTURE_TO_BACKEND_INFRASTRUCTURE_CONNECTED direct Infrastructure structure check. */
+$directory=__DIR__; $root=null;
+while ($directory!==dirname($directory)) {
+    if (is_file($directory.'/infrastructure/manager.py')) { $root=$directory; break; }
+    $directory=dirname($directory);
 }
-if ($root === null) { fwrite(STDERR, "Repository root with Infrastructure managers was not found.".PHP_EOL); exit(1); }
-$checks = [
-    'root_infrastructure_manager_python' => is_file($root.'/infrastructure/manager.py'),
-    'root_infrastructure_manager_php' => is_file($root.'/infrastructure/manager.php'),
-    'backend_infrastructure_manager_python' => is_file($root.'/backend/infrastructure/manager.py'),
-    'backend_infrastructure_manager_php' => is_file($root.'/backend/infrastructure/manager.php'),
-    'frontend_infrastructure_manager_python' => is_file($root.'/frontend/infrastructure/manager.py'),
-    'frontend_infrastructure_manager_php' => is_file($root.'/frontend/infrastructure/manager.php'),
-    'root_area' => is_dir($root.'/php'),
-    'backend_area' => is_dir($root.'/backend/php'),
-    'frontend_area' => is_dir($root.'/frontend/php'),
-];
-$direction = 'root_to_backend';
-if ($direction === 'backend_to_root' || $direction === 'root_to_backend') {
-    $selected = ['root_infrastructure_manager_python','root_infrastructure_manager_php','backend_infrastructure_manager_python','backend_infrastructure_manager_php','root_area','backend_area'];
-} elseif ($direction === 'frontend_to_root' || $direction === 'root_to_frontend') {
-    $selected = ['root_infrastructure_manager_python','root_infrastructure_manager_php','frontend_infrastructure_manager_python','frontend_infrastructure_manager_php','root_area','frontend_area'];
-} else {
-    $selected = ['backend_infrastructure_manager_python','backend_infrastructure_manager_php','frontend_infrastructure_manager_python','frontend_infrastructure_manager_php','backend_area','frontend_area'];
+if ($root===null) { fwrite(STDERR,"Repository root with Infrastructure manager was not found.".PHP_EOL); exit(1); }
+$layers=['root'=>$root.'/infrastructure','backend'=>$root.'/backend/infrastructure','frontend'=>$root.'/frontend/infrastructure'];
+$checks=[];
+foreach (['root','backend'] as $layer) {
+    $base=$layers[$layer]; $category=$layer==='root'?$root:$root.'/'.$layer;
+    $checks[$layer.'_infrastructure_directory']=is_dir($base);
+    $checks[$layer.'_infrastructure_manager_python']=is_file($base.'/manager.py');
+    $checks[$layer.'_infrastructure_manager_php']=is_file($base.'/manager.php');
+    $checks[$layer.'_python_category']=is_dir($category.'/py');
+    $checks[$layer.'_php_category']=is_dir($category.'/php');
 }
-$selectedChecks = [];
-foreach ($selected as $key) { $selectedChecks[$key] = $checks[$key]; }
-$healthy = !in_array(false, $selectedChecks, true);
-$report = ['name'=>'ROOT_INFRASTRUCTURE_TO_BACKEND_INFRASTRUCTURE_CONNECTED','area'=>'php','direction'=>$direction,'checks'=>$selectedChecks,'connected'=>$healthy];
-echo json_encode($report, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES).PHP_EOL;
-exit($healthy ? 0 : 1);
+$healthy=!in_array(false,$checks,true);
+$report=['name'=>'ROOT_INFRASTRUCTURE_TO_BACKEND_INFRASTRUCTURE_CONNECTED','direction'=>'root_to_backend','checks'=>$checks,'connected'=>$healthy];
+echo json_encode($report,JSON_PRETTY_PRINT|JSON_UNESCAPED_SLASHES).PHP_EOL;
+exit($healthy?0:1);
