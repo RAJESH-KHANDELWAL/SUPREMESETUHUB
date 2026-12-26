@@ -13,7 +13,7 @@ FOUNDATION_DOMAINS = (
 
 class GlobalFoundationEcosystemManager:
     NAME = "BACKEND GLOBAL FOUNDATION ECOSYSTEM"
-    VERSION = "1.6.0"
+    VERSION = "1.7.0"
     IMPLEMENTATION_STATUS = "MIXED_INTEGRATION_AND_SCAFFOLD"
 
     def __init__(self):
@@ -39,14 +39,31 @@ class GlobalFoundationEcosystemManager:
                 manifest = {}
 
             root_contract = manifest.get("root_contract", "")
-            root_contract_exists = bool(root_contract) and (
-                self.repository_root / root_contract
-            ).is_file()
+            root_contract_path = self.repository_root / root_contract if isinstance(root_contract, str) and root_contract else None
+            root_contract_exists = root_contract_path is not None and root_contract_path.is_file()
+            try:
+                root_manifest = json.loads(root_contract_path.read_text(encoding="utf-8")) if root_contract_exists else {}
+            except (OSError, json.JSONDecodeError):
+                root_manifest = {}
+            root_contract_valid = (
+                root_manifest.get("module_id") == name
+                and root_manifest.get("layer") == "global_foundation"
+                and root_manifest.get("scope") == "global"
+            )
+            safety = manifest.get("safety", {})
+            safety_valid = (
+                isinstance(safety, dict)
+                and safety.get("secrets_in_repository") is False
+                and safety.get("privileged_operations_require_authorization") is True
+                and safety.get("destructive_operations_require_explicit_approval") is True
+            )
             manifest_valid = (
                 manifest.get("module_id") == name
                 and manifest.get("layer") == "backend_foundation"
                 and manifest.get("scope") == "backend"
                 and root_contract_exists
+                and root_contract_valid
+                and safety_valid
                 and isinstance(manifest.get("responsibilities"), list)
                 and bool(manifest.get("responsibilities"))
                 and isinstance(manifest.get("ownership_rules"), list)
@@ -63,11 +80,15 @@ class GlobalFoundationEcosystemManager:
                 "module_manifest": manifest_path.is_file(),
                 "module_manifest_valid": manifest_valid,
                 "root_contract_exists": root_contract_exists,
+                "root_contract_valid": root_contract_valid,
+                "safety_valid": safety_valid,
                 **files,
             }
             checks[f"domain_{name}"] = package.is_dir()
             checks[f"domain_{name}_module_manifest"] = manifest_path.is_file()
             checks[f"domain_{name}_module_manifest_valid"] = manifest_valid
+            checks[f"domain_{name}_root_contract_valid"] = root_contract_valid
+            checks[f"domain_{name}_safety_valid"] = safety_valid
             checks[f"domain_{name}_package_init"] = files["__init__.py"]
             checks[f"domain_{name}_python_manager"] = files["manager.py"]
             checks[f"domain_{name}_php_manager"] = files["manager.php"]
