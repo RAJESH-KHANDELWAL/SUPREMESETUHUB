@@ -1,12 +1,49 @@
 <?php
-declare(strict_types=1);
-/** PHP structural health adapter for Global RECOVERY Ecosystem. */
-final class GlobalRecoveryEcosystemManager {
-    public const NAME = 'GLOBAL RECOVERY ECOSYSTEM';
-    public const VERSION = '1.0.0';
-    public function health(): array {
-        $checks = ['package_init' => is_file(__DIR__ . '/__init__.py'), 'python_manager' => is_file(__DIR__ . '/manager.py'), 'php_manager' => is_file(__FILE__), 'readme' => is_file(__DIR__ . '/README.md')];
-        $healthy = !in_array(false, $checks, true);
-        return ['name' => self::NAME, 'version' => self::VERSION, 'component_key' => 'recovery', 'status' => $healthy ? 'STRUCTURE_READY' : 'INCOMPLETE', 'checks' => $checks, 'implementation_ready' => false, 'provider_operations_enabled' => false, 'healthy' => $healthy];
+/** Backend Recovery Global Foundation Ecosystem manager. */
+final class BackendRecoveryGlobalFoundationEcosystemManager {
+    public const NAME = 'BACKEND RECOVERY GLOBAL FOUNDATION ECOSYSTEM';
+    public const VERSION = '1.1.0';
+    private const COMPONENT = 'recovery';
+    private const ROOT_CONTRACT = 'foundation/global_ecosystem/global_foundation_ecosystem/recovery/module.json';
+
+    private function repositoryRoot(): ?string {
+        $directory = __DIR__;
+        while ($directory !== dirname($directory)) {
+            if (is_file($directory.'/'.self::ROOT_CONTRACT)) {
+                return $directory;
+            }
+            $directory = dirname($directory);
+        }
+        return null;
+    }
+
+    public function status(): array {
+        $repositoryRoot = $this->repositoryRoot();
+        if ($repositoryRoot === null) {
+            return ['name'=>self::NAME, 'version'=>self::VERSION, 'status'=>'INCOMPLETE', 'component'=>self::COMPONENT, 'implementation_operations_enabled'=>false, 'reason'=>'repository_root_not_found'];
+        }
+        $backendPath = $repositoryRoot.'/backend/foundation/global_ecosystem/global_foundation_ecosystem/recovery/module.json';
+        $rootPath = $repositoryRoot.'/'.self::ROOT_CONTRACT;
+        $backend = is_file($backendPath) ? json_decode((string)file_get_contents($backendPath), true) : null;
+        $root = is_file($rootPath) ? json_decode((string)file_get_contents($rootPath), true) : null;
+        $valid = is_array($backend) && is_array($root)
+            && ($backend['module_id'] ?? null) === self::COMPONENT
+            && ($backend['layer'] ?? null) === 'backend_foundation'
+            && ($backend['scope'] ?? null) === 'backend'
+            && ($backend['root_contract'] ?? null) === self::ROOT_CONTRACT
+            && ($root['module_id'] ?? null) === self::COMPONENT
+            && !empty($backend['responsibilities'])
+            && !empty($backend['ownership_rules'])
+            && is_array($backend['safety'] ?? null);
+        return [
+            'name'=>self::NAME,
+            'version'=>self::VERSION,
+            'status'=>$valid ? 'CONTRACT_VALIDATED' : 'INCOMPLETE',
+            'layer'=>'backend',
+            'component'=>self::COMPONENT,
+            'implementation_operations_enabled'=>false,
+            'implementation_status'=>'CONTRACT_AND_INTEGRATION_SCAFFOLD',
+            'root_contract'=>$rootPath,
+        ];
     }
 }
