@@ -16,7 +16,7 @@ CONNECTIONS = [
 
 class BackendFoundationManager:
     NAME = "BACKEND FOUNDATION"
-    VERSION = "1.4.0"
+    VERSION = "1.5.0"
 
     def initialize(self):
         return self.health()
@@ -28,6 +28,7 @@ class BackendFoundationManager:
         except (OSError, json.JSONDecodeError):
             contract = {}
 
+        work_modes_policy = contract.get("work_modes_and_client_boundaries_policy", {})
         adult_policy = contract.get("adult_personal_freedom_and_workplace_policy", {})
         work_policy = contract.get("work_assignment_policy", {})
         assignment_rules = work_policy.get("assignment_rules", [])
@@ -38,6 +39,16 @@ class BackendFoundationManager:
             "foundation_manager_php": (FOUNDATION / "manager.php").is_file(),
             "architecture_contract": contract_path.is_file(),
             "architecture_contract_valid": contract.get("layer") == "backend",
+            "work_modes_and_client_boundaries_policy_valid": (
+                isinstance(work_modes_policy, dict)
+                and all(bool(work_modes_policy.get(key)) for key in (
+                    "principle", "engagement_modes", "family_and_team_work",
+                    "client_customer_boundaries", "adult_only_services",
+                    "prohibited_conduct", "choice_and_safety", "legal_compliance"
+                ))
+                and isinstance(work_modes_policy.get("engagement_modes"), list)
+                and bool(work_modes_policy.get("engagement_modes"))
+            ),
             "adult_personal_freedom_policy_valid": (
                 isinstance(adult_policy, dict)
                 and all(bool(adult_policy.get(key)) for key in (
