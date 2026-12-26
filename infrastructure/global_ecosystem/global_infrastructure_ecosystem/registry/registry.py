@@ -301,7 +301,7 @@ class FoundationRegistry:
 
         self.database.execute(
             f"""
-            DELETE FROM {this.TABLE_NAME}
+            DELETE FROM {self.TABLE_NAME}
             WHERE entity_id = ?
             """,
             (entity_id,),
@@ -405,7 +405,7 @@ class FoundationRegistry:
 
         self.database.execute(
             f"""
-            DELETE FROM {this.TABLE_NAME}
+            DELETE FROM {self.TABLE_NAME}
             """
         )
 
