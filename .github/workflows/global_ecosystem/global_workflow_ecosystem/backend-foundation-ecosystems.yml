@@ -8,7 +8,7 @@ on:
       - "backend/monitoring/**"
       - "backend/network/**"
       - "backend/hardware/**"
-      - "backend/os/**"
+      - "backend/operating_system/**"
       - "backend/py/**"
       - "backend/php/**"
       - "backend/test/global_test_ecosystem/test_global_compute_ecosystem.py"
