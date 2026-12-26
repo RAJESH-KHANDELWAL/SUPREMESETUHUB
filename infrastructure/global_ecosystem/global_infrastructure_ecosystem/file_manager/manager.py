@@ -68,6 +68,20 @@ class FileManager:
             path=path,
         )
 
+    def _authorize_destination(
+        self,
+        subject_id: str,
+        operation: str,
+        destination: str,
+    ) -> None:
+        """Authorize an operation against its destination path."""
+
+        access_controller.authorize_destination(
+            subject_id=subject_id,
+            operation=operation,
+            destination=destination,
+        )
+
     def _audit(
         self,
         operation: str,
@@ -386,7 +400,7 @@ class FileManager:
             old_path,
         )
 
-        self._authorize(
+        self._authorize_destination(
             subject_id,
             "rename",
             destination,
@@ -469,7 +483,7 @@ class FileManager:
             old_path,
         )
 
-        self._authorize(
+        self._authorize_destination(
             subject_id,
             "move",
             destination,
@@ -557,7 +571,7 @@ class FileManager:
             source_path_value,
         )
 
-        self._authorize(
+        self._authorize_destination(
             subject_id,
             "copy",
             destination,
