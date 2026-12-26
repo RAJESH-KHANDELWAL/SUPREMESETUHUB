@@ -1,0 +1,7 @@
+<?php
+/** Root infrastructure PHP ecosystem module descriptor. */
+final class PhpRootInfrastructureSecurityEcosystem
+{
+ public const NAME='php_root_infrastructure_security_ecosystem'; public const LAYER='infrastructure'; public const SCOPE='root'; public const LANGUAGE='php';
+ public static function manifest(): array { return ['name'=>self::NAME,'layer'=>self::LAYER,'scope'=>self::SCOPE,'language'=>self::LANGUAGE,'directory'=>__DIR__,'entry_file'=>__FILE__,'ready'=>is_dir(__DIR__)]; }
+}
