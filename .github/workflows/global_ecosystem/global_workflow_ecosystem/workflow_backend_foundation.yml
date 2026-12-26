@@ -4,30 +4,20 @@ on:
     branches: [main]
     paths:
       - "backend/foundation/**"
-      - "test/**"
       - "backend/test/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/**"
       - ".github/workflows/workflow_backend_foundation.yml"
-      - ".github/workflow/workflow_backend_foundation.yml"
-      - "workflow/workflow_backend_foundation.yml"
       - "backend/.github/workflows/workflow_backend_foundation.yml"
-      - "backend/.github/workflow/workflow_backend_foundation.yml"
-      - "backend/workflow/workflow_backend_foundation.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/foundation/**"
-      - "test/**"
       - "backend/test/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_ecosystem/**"
       - ".github/workflows/workflow_backend_foundation.yml"
-      - ".github/workflow/workflow_backend_foundation.yml"
-      - "workflow/workflow_backend_foundation.yml"
       - "backend/.github/workflows/workflow_backend_foundation.yml"
-      - "backend/.github/workflow/workflow_backend_foundation.yml"
-      - "backend/workflow/workflow_backend_foundation.yml"
   workflow_dispatch:
 permissions:
   contents: read
