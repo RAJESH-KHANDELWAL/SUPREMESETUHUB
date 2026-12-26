@@ -2,7 +2,7 @@
 from pathlib import Path
 
 AREA = "workflow"
-CATEGORY = "global_infrastructure_ecosystem" if true else "infrastructure"
+CATEGORY = "global_infrastructure_ecosystem"
 
 def repository_root():
     for parent in Path(__file__).resolve().parents:
@@ -21,12 +21,12 @@ def connect():
         "backend_category": root / "backend/workflow/global_ecosystem/global_workflow_ecosystem",
     }
     checks = {
-        "root_global_infrastructure_python": paths["root_global_infrastructure_python"].is_file() if true else paths["root_global_infrastructure_python"].is_dir(),
-        "root_global_infrastructure_php": paths["root_global_infrastructure_php"].is_file() if true else paths["root_global_infrastructure_php"].is_dir(),
-        "backend_global_infrastructure_python": paths["backend_global_infrastructure_python"].is_file() if true else paths["backend_global_infrastructure_python"].is_dir(),
-        "backend_global_infrastructure_php": paths["backend_global_infrastructure_php"].is_file() if true else paths["backend_global_infrastructure_php"].is_dir(),
-        "root_category": paths["root_category"].is_file() if false else paths["root_category"].is_dir(),
-        "backend_category": paths["backend_category"].is_file() if false else paths["backend_category"].is_dir()
+        "root_global_infrastructure_python": paths["root_global_infrastructure_python"].is_file(),
+        "root_global_infrastructure_php": paths["root_global_infrastructure_php"].is_file(),
+        "backend_global_infrastructure_python": paths["backend_global_infrastructure_python"].is_file(),
+        "backend_global_infrastructure_php": paths["backend_global_infrastructure_php"].is_file(),
+        "root_category": paths["root_category"].is_dir(),
+        "backend_category": paths["backend_category"].is_dir()
     }
     return {"name": "WORKFLOW_BACKEND_GLOBAL_INFRASTRUCTURE_ECOSYSTEM_TO_ROOT_GLOBAL_INFRASTRUCTURE_ECOSYSTEM_CONNECTED", "area": AREA, "category": CATEGORY, "direction": "backend_to_root", "checks": checks, "connected": all(checks.values())}
 
