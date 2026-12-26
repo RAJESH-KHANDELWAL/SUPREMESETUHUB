@@ -1,0 +1,29 @@
+{
+  "module_id": "core",
+  "module_version": "1.0.0",
+  "layer": "backend_foundation",
+  "scope": "backend",
+  "title": "Backend Foundation — core",
+  "purpose": "Backend module lifecycle, bootstrap and orchestration contracts.",
+  "responsibilities": [
+    "Define backend module lifecycle",
+    "Coordinate backend foundation components",
+    "Enforce compatibility and dependency boundaries"
+  ],
+  "exclusions": [
+    "Replacing Root architecture authority",
+    "Owning domain business logic"
+  ],
+  "root_contract": "foundation/global_ecosystem/global_foundation_ecosystem/core/module.json",
+  "ownership_rules": [
+    "This module owns only its declared Backend-specific responsibilities.",
+    "Root Foundation owns canonical shared standards; this module provides Backend adapters and enforcement boundaries.",
+    "Cross-module assistance does not transfer ownership."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "contract_scaffold_requires_implementation_and_runtime_review"
+}

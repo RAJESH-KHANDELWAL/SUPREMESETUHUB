@@ -1,0 +1,29 @@
+{
+  "module_id": "file_manager",
+  "module_version": "1.0.0",
+  "layer": "backend_foundation",
+  "scope": "backend",
+  "title": "Backend Foundation — file_manager",
+  "purpose": "Backend file-operation authorization and filesystem boundaries.",
+  "responsibilities": [
+    "Define allowed file operations",
+    "Require source and destination authorization",
+    "Enforce path containment and protected-path policies"
+  ],
+  "exclusions": [
+    "Bypassing authorization",
+    "Destructive operations during health checks"
+  ],
+  "root_contract": "foundation/global_ecosystem/global_foundation_ecosystem/file_manager/module.json",
+  "ownership_rules": [
+    "This module owns only its declared Backend-specific responsibilities.",
+    "Root Foundation owns canonical shared standards; this module provides Backend adapters and enforcement boundaries.",
+    "Cross-module assistance does not transfer ownership."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "contract_scaffold_requires_implementation_and_runtime_review"
+}

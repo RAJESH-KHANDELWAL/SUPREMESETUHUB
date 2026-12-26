@@ -1,0 +1,29 @@
+{
+  "module_id": "resecurity",
+  "module_version": "1.0.0",
+  "layer": "backend_foundation",
+  "scope": "backend",
+  "title": "Backend Foundation — resecurity",
+  "purpose": "Backend security recovery and revalidation contracts.",
+  "responsibilities": [
+    "Define security-state revalidation boundaries",
+    "Coordinate controlled session revocation workflows",
+    "Require authorization and audit evidence"
+  ],
+  "exclusions": [
+    "Weakening security policy during recovery",
+    "Privileged recovery without authorization"
+  ],
+  "root_contract": "foundation/global_ecosystem/global_foundation_ecosystem/resecurity/module.json",
+  "ownership_rules": [
+    "This module owns only its declared Backend-specific responsibilities.",
+    "Root Foundation owns canonical shared standards; this module provides Backend adapters and enforcement boundaries.",
+    "Cross-module assistance does not transfer ownership."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "contract_scaffold_requires_implementation_and_runtime_review"
+}

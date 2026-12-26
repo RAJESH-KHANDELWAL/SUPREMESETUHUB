@@ -2,9 +2,11 @@
 from pathlib import Path
 
 FOUNDATION_DOMAINS = (
-    "android", "backup", "database", "history", "operating_system",
-    "rebackup", "recovery", "redatabase", "rehistory", "rerecovery",
-    "restorage", "resync", "storage", "sync",
+    "android", "audit", "backup", "core", "database", "dependencies",
+    "file_manager", "history", "identity", "operating_system",
+    "rebackup", "recovery", "redatabase", "registry", "rehistory",
+    "rerecovery", "resecurity", "restorage", "resync", "security",
+    "storage", "sync",
 )
 
 
