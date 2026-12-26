@@ -1,0 +1,3 @@
+# test_backend_infrastructure_global_email_ecosystem
+
+Backend Infrastructure TEST ecosystem package.
