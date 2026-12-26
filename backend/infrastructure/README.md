@@ -21,7 +21,7 @@ The canonical implementation modules are maintained under:
 - `service.py`
 - `hostinger_catalog.py`
 
-The root-level `controller.py`, `repository.py` and `service.py` remain compatibility shims. Do not create a second implementation in those files.
+No duplicate controller, repository or service shim is maintained at the Backend Infrastructure root.
 
 ## Six direct Infrastructure connections
 
@@ -36,13 +36,13 @@ Each direction has one same-named Python checker and one same-named PHP checker.
 | Backend → Frontend | `backend_infrastructure_to_frontend_infrastructure_connected/` |
 | Frontend → Backend | `frontend_infrastructure_to_backend_infrastructure_connected/` |
 
-The separate `backend_infrastructure_to_frontend_foundation_connected/` folder is a cross-layer Foundation connector, not one of the six Infrastructure-to-Infrastructure directions. It is retained and excluded from the six-connection count.
+These six folders are the only direct Infrastructure-to-Infrastructure connection folders at this level. Foundation-to-Infrastructure cross-connections do not belong here.
 
 ## Language ownership
 
-The repository language roots are `py/` and `php/`; the backend language roots are `backend/py/` and `backend/php/`. Python and PHP files must remain in their respective language paths. The direct Infrastructure connection folders retain their established paired `.py` and `.php` checkers for parity with Repository Root Infrastructure.
+The repository language roots are `py/` and `php/`; the backend language roots are `backend/py/` and `backend/php/`. Python and PHP files must remain in their respective language paths. The six direct Infrastructure connection folders retain their established paired `.py` and `.php` checkers for parity with Repository Root Infrastructure.
 
-The nested `backend/infrastructure/py/` and `backend/infrastructure/php/` trees are legacy duplicates under review; they are not canonical language roots. They are intentionally not used by the Infrastructure manager.
+No duplicate `py/`, `php/`, `continuous_integration/`, `test/` or `workflow/` trees are maintained directly under `backend/infrastructure/`. Their corresponding repository/backend-wide systems remain in their owning top-level paths and global ecosystem structure.
 
 ## Global Infrastructure Ecosystem
 
@@ -50,7 +50,7 @@ The backend-owned implementation is maintained under:
 
 `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/`
 
-It contains the domain packages, ecosystem integrations, catalogs, schemas, managers and canonical modules. Root Global Infrastructure remains the shared structural layer; backend-specific runtime implementation is not copied into the root.
+It contains backend-specific domain packages, ecosystem integrations, catalogs, schemas, managers and canonical modules. Root Global Infrastructure remains the shared structural layer; backend-specific runtime implementation is not copied into the root.
 
 ## Managers and validation
 
