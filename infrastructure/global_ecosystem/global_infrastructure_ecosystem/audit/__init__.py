@@ -3,7 +3,7 @@ MAIN BASE FOUNDATION
 Audit Package
 """
 
-from infrastructure.audit.audit import (
+from .audit import (
     AuditRecord,
     AuditLog,
     audit_log,

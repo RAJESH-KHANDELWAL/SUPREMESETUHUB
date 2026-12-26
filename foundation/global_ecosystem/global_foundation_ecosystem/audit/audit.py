@@ -297,18 +297,14 @@ class AuditLog:
         return int(row["total"])
 
     def clear(self) -> None:
-        """
-        Clear all audit records.
+        """Reject deletion: audit history is append-only through this API.
 
-        Intended only for controlled maintenance/testing.
+        Retention, export, and archival must be handled by a separately
+        controlled maintenance process with an independent backup.
         """
-
-        self.database.execute(
-            f"""
-            DELETE FROM {self.TABLE_NAME}
-            """
+        raise PermissionError(
+            "Audit history is append-only; clearing is disabled."
         )
-
 
 audit_log = AuditLog()
 
