@@ -1,0 +1,3 @@
+# test_backend_infrastructure_global_sync_ecosystem
+
+Backend Infrastructure TEST ecosystem package.
