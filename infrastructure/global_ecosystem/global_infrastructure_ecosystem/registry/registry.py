@@ -279,14 +279,29 @@ class FoundationRegistry:
     def remove(
         self,
         entity_id: str,
+        *,
+        confirmation: Optional[str] = None,
     ) -> bool:
-        """Remove an entity from the registry."""
+        """Remove only a missing entity after explicit confirmation.
 
-        self.require(entity_id)
+        This is an accidental-operation guard, not an identity or
+        authorization system. Callers must enforce authorization separately.
+        """
+        expected = f"REMOVE:{entity_id}"
+        if confirmation != expected:
+            raise PermissionError(
+                f"Explicit confirmation required: {expected}"
+            )
+
+        entry = self.require(entity_id)
+        if entry.status != "missing":
+            raise PermissionError(
+                "Only entries marked 'missing' may be removed."
+            )
 
         self.database.execute(
             f"""
-            DELETE FROM {self.TABLE_NAME}
+            DELETE FROM {this.TABLE_NAME}
             WHERE entity_id = ?
             """,
             (entity_id,),
@@ -372,16 +387,25 @@ class FoundationRegistry:
 
         return int(row["total"])
 
-    def clear(self) -> None:
-        """
-        Clear the registry.
+    def clear(
+        self,
+        *,
+        confirmation: Optional[str] = None,
+    ) -> None:
+        """Clear the registry only after an explicit typed confirmation.
 
-        Intended for controlled maintenance/testing operations.
+        This is an accidental-operation guard, not an identity or
+        authorization system. Callers must enforce authorization separately.
         """
+        expected = "CLEAR:ALL:INFRASTRUCTURE:REGISTRY"
+        if confirmation != expected:
+            raise PermissionError(
+                f"Explicit confirmation required: {expected}"
+            )
 
         self.database.execute(
             f"""
-            DELETE FROM {self.TABLE_NAME}
+            DELETE FROM {this.TABLE_NAME}
             """
         )
 
