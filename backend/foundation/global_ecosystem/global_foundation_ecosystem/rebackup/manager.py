@@ -7,7 +7,7 @@ class RebackupFoundationManager:
     """Validate Backend rebackup adapters against the canonical Root contract."""
 
     NAME = "REBACKUP FOUNDATION"
-    VERSION = "1.1.0"
+    VERSION = "1.2.0"
     COMPONENT_KEY = "rebackup"
     ROOT_CONTRACT = "foundation/global_ecosystem/global_foundation_ecosystem/rebackup/module.json"
 
@@ -18,19 +18,16 @@ class RebackupFoundationManager:
 
     @staticmethod
     def _read_manifest(path):
-        if not path.is_file():
-            raise FileNotFoundError(f"Rebackup manifest not found: {path}")
+        """Return a manifest object, or None when missing, unreadable, or invalid."""
         try:
             manifest = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError) as exc:
-            raise ValueError(f"Invalid Rebackup manifest: {path}") from exc
-        if not isinstance(manifest, dict):
-            raise ValueError(f"Rebackup manifest must be a JSON object: {path}")
-        return manifest
+        except (OSError, json.JSONDecodeError, UnicodeDecodeError):
+            return None
+        return manifest if isinstance(manifest, dict) else None
 
     @staticmethod
     def _valid_safety(manifest):
-        safety = manifest.get("safety")
+        safety = manifest.get("safety") if isinstance(manifest, dict) else None
         return (
             isinstance(safety, dict)
             and safety.get("secrets_in_repository") is False
@@ -41,7 +38,11 @@ class RebackupFoundationManager:
     def contract(self):
         backend = self._read_manifest(self.backend_manifest)
         root = self._read_manifest(self.root_manifest)
+        backend = backend or {}
+        root = root or {}
         checks = {
+            "backend_manifest_exists_and_valid": bool(backend),
+            "root_manifest_exists_and_valid": bool(root),
             "backend_module_id": backend.get("module_id") == self.COMPONENT_KEY,
             "backend_layer": backend.get("layer") == "backend_foundation",
             "backend_scope": backend.get("scope") == "backend",
