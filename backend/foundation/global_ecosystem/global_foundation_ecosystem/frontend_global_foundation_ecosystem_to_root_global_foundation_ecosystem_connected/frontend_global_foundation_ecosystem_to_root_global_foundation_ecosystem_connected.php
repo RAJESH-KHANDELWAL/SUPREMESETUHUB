@@ -1,0 +1,23 @@
+<?php
+/** frontend_global_foundation_ecosystem_to_root_global_foundation_ecosystem_connected structural connection check; not a runtime bridge. */
+$directory = __DIR__;
+$root = null;
+while ($directory !== dirname($directory)) {
+    if (is_file($directory . '/foundation/manager.py') && is_file($directory . '/backend/foundation/manager.py')) {
+        $root = $directory;
+        break;
+    }
+    $directory = dirname($directory);
+}
+if ($root === null) {
+    fwrite(STDERR, "Repository root was not found." . PHP_EOL);
+    exit(1);
+}
+$checks = [
+        'source_ecosystem' => is_dir($root . '/frontend/foundation/global_ecosystem/global_foundation_ecosystem'),
+        'target_ecosystem' => is_dir($root . '/foundation/global_ecosystem/global_foundation_ecosystem'),
+];
+$healthy = !in_array(false, $checks, true);
+$report = ['name' => 'FRONTEND_GLOBAL_FOUNDATION_ECOSYSTEM_TO_ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_CONNECTED', 'direction' => 'frontend_to_root', 'checks' => $checks, 'connected' => $healthy, 'connection_type' => 'filesystem structure check; not a runtime bridge'];
+echo json_encode($report, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . PHP_EOL;
+exit($healthy ? 0 : 1);
