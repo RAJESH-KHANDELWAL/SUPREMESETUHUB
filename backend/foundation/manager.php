@@ -2,7 +2,7 @@
 /** Backend Foundation PHP manager with six directional connection checks. */
 final class BackendFoundationManager {
  public const NAME='BACKEND FOUNDATION';
- public const VERSION='1.5.0';
+ public const VERSION='1.6.0';
 
  public function health(): array {
   $root=dirname(__DIR__,2);
@@ -35,6 +35,10 @@ final class BackendFoundationManager {
     && is_array($expectations)&&count($expectations)>0
     && !empty($policy['voluntary_support']),
    'global_ecosystem'=>is_dir($foundation.'/global_ecosystem'),
+   'global_ecosystem_manager_python'=>is_file($foundation.'/global_ecosystem/manager.py'),
+   'global_ecosystem_manager_php'=>is_file($foundation.'/global_ecosystem/manager.php'),
+   'global_foundation_ecosystem_manager_python'=>is_file($foundation.'/global_ecosystem/global_foundation_ecosystem/manager.py'),
+   'global_foundation_ecosystem_manager_php'=>is_file($foundation.'/global_ecosystem/global_foundation_ecosystem/manager.php'),
    'root_foundation_manager_python'=>is_file($root.'/foundation/manager.py'),
    'root_foundation_manager_php'=>is_file($root.'/foundation/manager.php'),
    'frontend_foundation_manager_python'=>is_file($root.'/frontend/foundation/manager.py'),
