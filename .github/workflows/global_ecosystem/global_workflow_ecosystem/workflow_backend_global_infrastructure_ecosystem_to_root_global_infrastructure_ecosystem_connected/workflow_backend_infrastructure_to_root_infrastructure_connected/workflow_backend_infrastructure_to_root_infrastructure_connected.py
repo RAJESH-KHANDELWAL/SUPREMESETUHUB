@@ -2,7 +2,7 @@
 from pathlib import Path
 
 AREA = "workflow"
-CATEGORY = "global_infrastructure_ecosystem" if false else "infrastructure"
+CATEGORY = "infrastructure"
 
 def repository_root():
     for parent in Path(__file__).resolve().parents:
@@ -21,12 +21,12 @@ def connect():
         "backend_category": root / "backend/workflow",
     }
     checks = {
-        "root_infrastructure_python": paths["root_infrastructure_python"].is_file() if true else paths["root_infrastructure_python"].is_dir(),
-        "root_infrastructure_php": paths["root_infrastructure_php"].is_file() if true else paths["root_infrastructure_php"].is_dir(),
-        "backend_infrastructure_python": paths["backend_infrastructure_python"].is_file() if true else paths["backend_infrastructure_python"].is_dir(),
-        "backend_infrastructure_php": paths["backend_infrastructure_php"].is_file() if true else paths["backend_infrastructure_php"].is_dir(),
-        "root_category": paths["root_category"].is_file() if false else paths["root_category"].is_dir(),
-        "backend_category": paths["backend_category"].is_file() if false else paths["backend_category"].is_dir()
+        "root_infrastructure_python": paths["root_infrastructure_python"].is_file(),
+        "root_infrastructure_php": paths["root_infrastructure_php"].is_file(),
+        "backend_infrastructure_python": paths["backend_infrastructure_python"].is_file(),
+        "backend_infrastructure_php": paths["backend_infrastructure_php"].is_file(),
+        "root_category": paths["root_category"].is_dir(),
+        "backend_category": paths["backend_category"].is_dir()
     }
     return {"name": "WORKFLOW_BACKEND_INFRASTRUCTURE_TO_ROOT_INFRASTRUCTURE_CONNECTED", "area": AREA, "category": CATEGORY, "direction": "backend_to_root", "checks": checks, "connected": all(checks.values())}
 
