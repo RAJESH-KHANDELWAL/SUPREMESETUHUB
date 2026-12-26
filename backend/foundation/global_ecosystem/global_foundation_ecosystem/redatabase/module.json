@@ -1,0 +1,34 @@
+{
+  "module_id": "redatabase",
+  "module_version": "1.0.0",
+  "layer": "backend_foundation",
+  "scope": "backend",
+  "title": "Backend Foundation — redatabase",
+  "purpose": "Provide Backend-specific adapters and enforcement for the canonical Root Foundation redatabase contract without taking ownership of shared global standards.",
+  "responsibilities": [
+    "Implement Backend adapters and enforcement for: Database repair eligibility and consistency acceptance rules",
+    "Implement Backend adapters and enforcement for: Schema reconciliation and data-integrity repair standards",
+    "Implement Backend adapters and enforcement for: Required safeguards for repair transactions",
+    "Expose stable Backend interfaces for this domain.",
+    "Validate backend inputs, authorization boundaries, and operation outcomes against the Root contract."
+  ],
+  "exclusions": [
+    "Routine database query execution",
+    "Changing canonical data contracts",
+    "Owning or redefining the canonical shared Root Foundation contract."
+  ],
+  "counterpart": "infrastructure/global_ecosystem/global_infrastructure_ecosystem/redatabase/module.json",
+  "ownership_rules": [
+    "This module owns only its declared Backend-specific adapter and enforcement responsibilities.",
+    "Root Foundation owns canonical shared standards; this module implements Backend-specific integration.",
+    "Cross-module assistance does not transfer ownership.",
+    "Backend implementation must not bypass Root contracts or expose privileged operations without authorization."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "contract_scaffold_requires_implementation_and_runtime_review",
+  "root_contract": "foundation/global_ecosystem/global_foundation_ecosystem/redatabase/module.json"
+}
