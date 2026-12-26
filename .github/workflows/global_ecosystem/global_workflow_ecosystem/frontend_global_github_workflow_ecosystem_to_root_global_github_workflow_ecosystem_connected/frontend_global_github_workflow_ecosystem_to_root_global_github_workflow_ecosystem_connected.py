@@ -13,7 +13,7 @@ def find_repository_root():
 REPOSITORY_ROOT = find_repository_root()
 DIRECTORIES = {
     "root": REPOSITORY_ROOT / ".github/workflows/global_ecosystem/global_github_workflow_ecosystem",
-    "backend": REPOSITORY_ROOT / "frontend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem",
+    "backend": REPOSITORY_ROOT / "backend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem",
     "frontend": REPOSITORY_ROOT / "frontend/.github/workflows/global_github_workflow_ecosystem",
 }
 
