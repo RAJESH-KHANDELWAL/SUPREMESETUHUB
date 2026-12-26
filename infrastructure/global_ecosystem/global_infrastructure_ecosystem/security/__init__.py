@@ -1,9 +1,9 @@
 """
-MAIN BASE FOUNDATION
+MAIN BASE INFRASTRUCTURE
 Security Package
 """
 
-from infrastructure.security.access import (
+from .access import (
     AccessController,
     AccessDeniedError,
     access_controller,

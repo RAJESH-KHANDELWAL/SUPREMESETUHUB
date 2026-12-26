@@ -3,7 +3,7 @@ MAIN BASE FOUNDATION
 Security Package
 """
 
-from foundation.security.access import (
+from .access import (
     AccessController,
     AccessDeniedError,
     access_controller,
