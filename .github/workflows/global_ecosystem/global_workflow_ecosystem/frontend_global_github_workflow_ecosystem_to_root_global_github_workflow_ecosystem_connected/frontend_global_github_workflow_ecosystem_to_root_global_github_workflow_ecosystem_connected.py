@@ -5,15 +5,15 @@ import json
 
 def find_repository_root():
     for candidate in Path(__file__).resolve().parents:
-        if (candidate / ".github/workflows/global_ecosystem/global_github_workflow_ecosystem").is_dir() and (candidate / "backend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem").is_dir():
+        if (candidate / ".github/workflows/global_ecosystem/global_github_workflow_ecosystem").is_dir() and (candidate / "frontend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem").is_dir():
             return candidate
-    raise RuntimeError("Repository root with root and backend global_github_workflow_ecosystem directories was not found")
+    raise RuntimeError("Repository root with root and frontend global_github_workflow_ecosystem directories was not found")
 
 
 REPOSITORY_ROOT = find_repository_root()
 DIRECTORIES = {
     "root": REPOSITORY_ROOT / ".github/workflows/global_ecosystem/global_github_workflow_ecosystem",
-    "backend": REPOSITORY_ROOT / "backend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem",
+    "backend": REPOSITORY_ROOT / "frontend/.github/workflows/global_ecosystem/global_github_workflow_ecosystem",
     "frontend": REPOSITORY_ROOT / "frontend/.github/workflows/global_github_workflow_ecosystem",
 }
 
