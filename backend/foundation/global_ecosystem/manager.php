@@ -2,7 +2,7 @@
 /** Backend Global Ecosystem PHP bridge with matching structural health checks. */
 final class BackendGlobalEcosystemManager {
  public const NAME='BACKEND GLOBAL ECOSYSTEM';
- public const VERSION='1.2.0';
+ public const VERSION='1.4.0';
 
  public function health(): array {
   $p=__DIR__;
