@@ -3,7 +3,7 @@
 $directory = __DIR__;
 $root = null;
 while ($directory !== dirname($directory)) {
-    if (is_file($directory . '/infrastructure/manager.py') && is_file($directory . '/backend/infrastructure/manager.py')) { $root = $directory; break; }
+    if (is_file($directory . '/infrastructure/manager.py') && is_file($directory . '/frontend/infrastructure/manager.py')) { $root = $directory; break; }
     $directory = dirname($directory);
 }
 if ($root === null) { fwrite(STDERR, "Repository root with Infrastructure managers was not found." . PHP_EOL); exit(1); }
