@@ -1,0 +1,35 @@
+name: Backend Infrastructure Global Registry Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/registry.py"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_registry_ecosystem/workflow_backend_infrastructure_global_registry_ecosystem.yml"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/registry.py"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_registry_ecosystem/workflow_backend_infrastructure_global_registry_ecosystem.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-infrastructure-global-registry-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-registry:
+    name: Validate Registry Module
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile registry module
+        run: python -m py_compile backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/registry.py
