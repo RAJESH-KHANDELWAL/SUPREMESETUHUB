@@ -8,6 +8,7 @@ Audit and Integrity systems.
 """
 
 from infrastructure.audit.audit import audit_log
+from infrastructure.core.infrastructure import infrastructure
 from infrastructure.core.integrity import integrity
 from infrastructure.dependencies.index import dependency_index
 from infrastructure.identity.identity import identity_manager
@@ -55,13 +56,13 @@ class FoundationOrchestrator:
         """
 
         return {
-            "infrastructure": "active",
-            "identity": "active",
-            "registry": "active",
-            "dependencies": "active",
-            "security": "active",
-            "audit": "active",
-            "integrity": "active",
+            "infrastructure": infrastructure.status,
+            "identity": "loaded",
+            "registry": "loaded",
+            "dependencies": "loaded",
+            "security": "loaded",
+            "audit": "loaded",
+            "integrity": "loaded",
             "file_manager": (
                 "connected"
                 if self.file_manager is not None
