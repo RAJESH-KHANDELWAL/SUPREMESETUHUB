@@ -34,7 +34,7 @@ class TestDatabaseEngineEcosystemManager(unittest.TestCase):
         self.assertFalse(result["database_persistence_verified"])
 
     def test_domain_manager_exposes_ecosystem(self):
-        from ..manager import DatabaseEngineManager
+        from ...manager import DatabaseEngineManager
 
         manager = DatabaseEngineManager()
         result = manager.status()
