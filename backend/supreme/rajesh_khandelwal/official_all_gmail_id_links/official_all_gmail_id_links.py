@@ -1,4 +1,4 @@
-"""Official Gmail and email links for 👑 RAJESH KHANDELWAL 👑."""
+"""Official Gmail and email links for RAJESH KHANDELWAL."""
 
 OFFICIAL_GMAIL_ID_LINKS = [
     {"email": "DRRAJESHKHANDELWALIBC@gmail.com", "type": "Official Gmail ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=DRRAJESHKHANDELWALIBC%40gmail.com", "mailto_url": "mailto:DRRAJESHKHANDELWALIBC@gmail.com"},
