@@ -209,6 +209,20 @@ class FoundationRegistry:
         """Atomically update multiple registry paths after collision checks."""
         if not updates:
             return []
+
+        normalized_updates = {}
+        for entity_id, path in updates.items():
+            normalized = str(path or "").replace("\\", "/")
+            parts = normalized.split("/")
+            if (
+                not normalized
+                or normalized.startswith("/")
+                or any(part in {"", ".", ".."} for part in parts)
+            ):
+                raise ValueError("Registry paths must be safe relative paths.")
+            normalized_updates[entity_id] = normalized
+        updates = normalized_updates
+
         if len(set(updates.values())) != len(updates):
             raise ValueError("Duplicate destination paths are not allowed.")
 
