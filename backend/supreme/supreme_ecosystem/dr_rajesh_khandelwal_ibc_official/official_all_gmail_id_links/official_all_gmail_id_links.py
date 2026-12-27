@@ -1,10 +1,11 @@
 """Official Gmail and email links for DR RAJESH KHANDELWAL IBC OFFICIAL."""
 
 OFFICIAL_GMAIL_ID_LINKS = [
-    {"email": "DRRAJESHKHANDELWALIBC@gmail.com", "type": "Official Gmail ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=DRRAJESHKHANDELWALIBC%40gmail.com", "mailto_url": "mailto:DRRAJESHKHANDELWALIBC@gmail.com"},
-    {"email": "DR@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=DR%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:DR@DRRAJESHKHANDELWALIBC.COM"},
-    {"email": "IBC@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=IBC%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:IBC@DRRAJESHKHANDELWALIBC.COM"},
-    {"email": "COACH@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=COACH%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:COACH@DRRAJESHKHANDELWALIBC.COM"},
-    {"email": "INFO@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=INFO%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:INFO@DRRAJESHKHANDELWALIBC.COM"},
-    {"email": "SUPPORT@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=SUPPORT%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:SUPPORT@DRRAJESHKHANDELWALIBC.COM"},
+    {"email": "DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM", "type": "Official Gmail ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=DRRAJESHKHANDELWALIBCOFFICIAL%40GMAIL.COM", "mailto_url": "mailto:DRRAJESHKHANDELWALIBCOFFICIAL@GMAIL.COM"},
+    {"email": "DR@DRRAJESHKHANDELWALIBCOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=DR%40DRRAJESHKHANDELWALIBCOFFICIAL.COM", "mailto_url": "mailto:DR@DRRAJESHKHANDELWALIBCOFFICIAL.COM"},
+    {"email": "IBC@DRRAJESHKHANDELWALIBCOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=IBC%40DRRAJESHKHANDELWALIBCOFFICIAL.COM", "mailto_url": "mailto:IBC@DRRAJESHKHANDELWALIBCOFFICIAL.COM"},
+    {"email": "BA@DRRAJESHKHANDELWALIBCOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=BA%40DRRAJESHKHANDELWALIBCOFFICIAL.COM", "mailto_url": "mailto:BA@DRRAJESHKHANDELWALIBCOFFICIAL.COM"},
+    {"email": "COACH@DRRAJESHKHANDELWALIBCOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=COACH%40DRRAJESHKHANDELWALIBCOFFICIAL.COM", "mailto_url": "mailto:COACH@DRRAJESHKHANDELWALIBCOFFICIAL.COM"},
+    {"email": "INFO@DRRAJESHKANDELWALIBCOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=INFO%40DRRAJESHKANDELWALIBCOFFICIAL.COM", "mailto_url": "mailto:INFO@DRRAJESHKANDELWALIBCOFFICIAL.COM"},
+    {"email": "SUPPORT@DRRAJESHKANDELWALIBCOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=SUPPORT%40DRRAJESHKANDELWALIBCOFFICIAL.COM", "mailto_url": "mailto:SUPPORT@DRRAJESHKANDELWALIBCOFFICIAL.COM"},
 ]
