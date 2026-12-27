@@ -508,8 +508,8 @@ class FileManager:
                             destination_path.rename(source_path)
                     except Exception as rollback_error:
                         raise RuntimeError(
-                            "Registry update failed and filesystem rollback also failed; "
-                            "manual reconciliation is required."
+                            f"Registry update failed ({registry_error}) and filesystem rollback "
+                            "also failed; manual reconciliation is required."
                         ) from rollback_error
                 raise
 
