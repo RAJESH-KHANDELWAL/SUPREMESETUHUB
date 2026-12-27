@@ -14,9 +14,9 @@ on:
       - "backend/test/test_backup_storage_identifier_integrity.py"
       - "backend/test/test_rebackup_metadata_orchestration.py"
       - "backend/test/test_global_infrastructure_core_foundation.py"
-      - ".github/workflows/workflow_infrastructure_ecosystem.yml"
-      - "backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py"
-      - "backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.php"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_infrastructure_ecosystem.yml"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.php"
   pull_request:
     branches: [main]
     paths:
@@ -31,9 +31,9 @@ on:
       - "backend/test/test_backup_storage_identifier_integrity.py"
       - "backend/test/test_rebackup_metadata_orchestration.py"
       - "backend/test/test_global_infrastructure_core_foundation.py"
-      - "backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py"
-      - "backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.php"
-      - ".github/workflows/workflow_infrastructure_ecosystem.yml"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.php"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_infrastructure_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
@@ -55,7 +55,7 @@ jobs:
       - name: Install test runner
         run: python -m pip install -r backend/requirements.txt
       - name: Run Infrastructure Ecosystem CI
-        run: python backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.py
 
   php:
     name: PHP contract and syntax checks
@@ -67,4 +67,4 @@ jobs:
           php-version: "8.3"
           coverage: none
       - name: Run Infrastructure Ecosystem CI PHP checks
-        run: php backend/continuous_integration/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_infrastructure_ecosystem/ci_global_infrastructure_ecosystem/ci_global_infrastructure_ecosystem.php
