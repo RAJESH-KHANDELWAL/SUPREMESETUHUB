@@ -10,7 +10,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import Optional
 
-from backend.engine.database.manager import DatabaseEngine
+from backend.database.engine import DatabaseEngine
 
 
 @dataclass
@@ -205,6 +205,73 @@ class FoundationRegistry:
 
         return entry
 
+    def update_paths(self, updates: dict[str, str]) -> list[RegistryEntry]:
+        """Atomically update multiple registry paths after collision checks."""
+        if not updates:
+            return []
+        if len(set(updates.values())) != len(updates):
+            raise ValueError("Duplicate destination paths are not allowed.")
+
+        existing_entries = {item["entity_id"]: item for item in self.list_all()}
+        missing_ids = set(updates) - set(existing_entries)
+        if missing_ids:
+            raise KeyError(f"Registry entities not found: {sorted(missing_ids)}")
+
+        affected_ids = set(updates)
+        occupied = {
+            item["path"]: item["entity_id"]
+            for item in existing_entries.values()
+            if item["entity_id"] not in affected_ids
+        }
+        collisions = {
+            path: occupied[path]
+            for path in updates.values()
+            if path in occupied
+        }
+        if collisions:
+            raise ValueError(f"Destination paths already registered: {collisions}")
+
+        updated_at = datetime.now(timezone.utc).isoformat()
+        with self.database.transaction():
+            for entity_id, path in updates.items():
+                self.database.execute(
+                    f"""
+                    UPDATE {self.TABLE_NAME}
+                    SET path = ?, updated_at = ?
+                    WHERE entity_id = ?
+                    """,
+                    (path, updated_at, entity_id),
+                )
+
+        return [self.require(entity_id) for entity_id in updates]
+
+    def update_subtree_paths(
+        self,
+        entity_id: str,
+        old_path: str,
+        new_path: str,
+    ) -> list[RegistryEntry]:
+        """Atomically update a directory entry and its registered descendants."""
+        root_entry = self.require(entity_id)
+        if root_entry.path != old_path:
+            raise ValueError(
+                f"Registry path changed for {entity_id}: expected {old_path!r}, "
+                f"found {root_entry.path!r}"
+            )
+        if not new_path or new_path.startswith("/"):
+            raise ValueError("Destination path must be a non-empty relative path.")
+
+        normalized_old = old_path.rstrip("/")
+        prefix = normalized_old + "/"
+        updates = {entity_id: new_path}
+        for item in self.list_all():
+            item_path = item["path"]
+            if item["entity_id"] != entity_id and item_path.startswith(prefix):
+                updates[item["entity_id"]] = (
+                    new_path.rstrip("/") + item_path[len(normalized_old):]
+                )
+        return self.update_paths(updates)
+
     def update(
         self,
         entity_id: str,
@@ -308,6 +375,48 @@ class FoundationRegistry:
         )
 
         return True
+
+    def remove_subtree(
+        self,
+        entity_id: str,
+        root_path: str,
+        *,
+        confirmation: Optional[str] = None,
+    ) -> list[str]:
+        """Atomically remove a registered entity and all path descendants."""
+        expected = f"REMOVE_SUBTREE:{entity_id}"
+        if confirmation != expected:
+            raise PermissionError(
+                f"Explicit confirmation required: {expected}"
+            )
+
+        root_entry = self.require(entity_id)
+        if root_entry.path != root_path:
+            raise ValueError(
+                f"Registry path changed for {entity_id}: expected {root_path!r}, "
+                f"found {root_entry.path!r}"
+            )
+
+        normalized_root = root_path.rstrip("/")
+        prefix = normalized_root + "/"
+        entity_ids = [entity_id]
+        for item in self.list_all():
+            if item["entity_id"] != entity_id and item["path"].startswith(prefix):
+                entity_ids.append(item["entity_id"])
+
+        with self.database.transaction():
+            placeholders = ", ".join("?" for _ in entity_ids)
+            self.database.execute(
+                f"UPDATE {self.TABLE_NAME} SET status = 'missing' "
+                f"WHERE entity_id IN ({placeholders})",
+                tuple(entity_ids),
+            )
+            self.database.execute(
+                f"DELETE FROM {self.TABLE_NAME} "
+                f"WHERE entity_id IN ({placeholders})",
+                tuple(entity_ids),
+            )
+        return entity_ids
 
     def find_by_path(
         self,
