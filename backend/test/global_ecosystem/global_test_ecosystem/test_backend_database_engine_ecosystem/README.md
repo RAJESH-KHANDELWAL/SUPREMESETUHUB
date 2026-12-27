@@ -6,9 +6,10 @@ Canonical path:
 Purpose:
 - Organize tests for the Backend Database Engine.
 - Backend target: `backend/database/engine.py`
-- Related existing test coverage: backend/test/test_database_engine.py
+- Canonical executable coverage: `test_database_engine.py` in this directory.
+- Coverage includes SQLite connection setup, foreign-key enforcement, query/fetch operations, health checks, unsupported-driver reporting, disconnect behavior, and transaction lifecycle.
 
 Test organization note:
-- This folder is a test-ecosystem grouping location.
-- Existing executable test modules remain at their current paths until they are deliberately moved or wired into the test runner.
-- Do not treat this README as evidence that the listed tests have been executed or passed.
+- The engine test module has been moved from `backend/test/test_database_engine.py` into this canonical directory.
+- Imports use the absolute `backend.database.engine` package path.
+- Test results must be reported only after the module is executed.
