@@ -1,0 +1,43 @@
+name: Backend Infrastructure Global Rerecovery Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/rerecovery/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_rerecovery_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/rerecovery/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_rerecovery_ecosystem/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-infrastructure-global-rerecovery-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-rerecovery:
+    name: Validate Backend Global Rerecovery Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python sources
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/rerecovery
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+
+      - name: Lint Rerecovery manager
+        run: php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/rerecovery/global_ecosystem/global_rerecovery_ecosystem/manager.php
