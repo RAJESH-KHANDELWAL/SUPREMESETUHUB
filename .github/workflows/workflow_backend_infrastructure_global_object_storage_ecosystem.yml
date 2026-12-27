@@ -1,0 +1,54 @@
+name: Backend Infrastructure Global Object Storage Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/object_storage/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_object_storage_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/object_storage/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_object_storage_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-object-storage:
+    name: Validate Object Storage Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python source
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/object_storage
+
+      - name: Verify ecosystem structure
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          root = Path("backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/object_storage")
+          required = [
+              "__init__.py",
+              "controller.py",
+              "model.py",
+              "service.py",
+              "global_ecosystem/__init__.py",
+              "global_ecosystem/global_object_storage_ecosystem/README.md",
+              "global_ecosystem/global_object_storage_ecosystem/__init__.py",
+              "global_ecosystem/global_object_storage_ecosystem/manager.py",
+              "global_ecosystem/global_object_storage_ecosystem/manager.php",
+          ]
+          missing = [item for item in required if not (root / item).is_file()]
+          if missing:
+              raise SystemExit(f"Missing required Object Storage files: {missing}")
+          print(f"Object Storage ecosystem structure verified: {len(required)} files.")
+          PY
