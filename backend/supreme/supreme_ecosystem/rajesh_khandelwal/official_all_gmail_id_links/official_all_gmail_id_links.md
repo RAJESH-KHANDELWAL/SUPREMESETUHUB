@@ -14,16 +14,16 @@
    - Gmail compose: [Open Gmail compose](https://mail.google.com/mail/?view=cm&to=IBC%40DRRAJESHKHANDELWALIBC.COM)
    - Direct email: [Send email](mailto:IBC@DRRAJESHKHANDELWALIBC.COM)
 
-4. **COACH@DRRAJESHKANDELWALIBC.COM** — Official Email ID
-   - Gmail compose: [Open Gmail compose](https://mail.google.com/mail/?view=cm&to=COACH%40DRRAJESHKANDELWALIBC.COM)
-   - Direct email: [Send email](mailto:COACH@DRRAJESHKANDELWALIBC.COM)
+4. **COACH@DRRAJESHKHANDELWALIBC.COM** — Official Email ID
+   - Gmail compose: [Open Gmail compose](https://mail.google.com/mail/?view=cm&to=COACH%40DRRAJESHKHANDELWALIBC.COM)
+   - Direct email: [Send email](mailto:COACH@DRRAJESHKHANDELWALIBC.COM)
 
-5. **INFO@DRRAJESHKANDELWALIBC.COM** — Official Email ID
-   - Gmail compose: [Open Gmail compose](https://mail.google.com/mail/?view=cm&to=INFO%40DRRAJESHKANDELWALIBC.COM)
-   - Direct email: [Send email](mailto:INFO@DRRAJESHKANDELWALIBC.COM)
+5. **INFO@DRRAJESHKHANDELWALIBC.COM** — Official Email ID
+   - Gmail compose: [Open Gmail compose](https://mail.google.com/mail/?view=cm&to=INFO%40DRRAJESHKHANDELWALIBC.COM)
+   - Direct email: [Send email](mailto:INFO@DRRAJESHKHANDELWALIBC.COM)
 
-6. **SUPPORT@DRRAJESHKANDELWALIBC.COM** — Official Email ID
-   - Gmail compose: [Open Gmail compose](https://mail.google.com/mail/?view=cm&to=SUPPORT%40DRRAJESHKANDELWALIBC.COM)
-   - Direct email: [Send email](mailto:SUPPORT@DRRAJESHKANDELWALIBC.COM)
+6. **SUPPORT@DRRAJESHKHANDELWALIBC.COM** — Official Email ID
+   - Gmail compose: [Open Gmail compose](https://mail.google.com/mail/?view=cm&to=SUPPORT%40DRRAJESHKHANDELWALIBC.COM)
+   - Direct email: [Send email](mailto:SUPPORT@DRRAJESHKHANDELWALIBC.COM)
 
-**Note:** Only the `@gmail.com` address is a Gmail-address entry. The five custom-domain addresses are email IDs; Gmail compose links only open a compose window and do not confirm mailbox hosting.
+**Note:** Only the `@gmail.com` address is a Gmail-address entry. The five custom-domain addresses are email IDs. A Gmail compose link does not confirm which provider hosts a custom-domain mailbox.
