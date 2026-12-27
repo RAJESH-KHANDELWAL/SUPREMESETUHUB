@@ -9,6 +9,7 @@ from pathlib import Path
 
 ENGINE_ROOT = "backend/engine/global_ecosystem/global_engine_ecosystem"
 TEST_PATHS = (
+    "backend/test/test_global_engine_ecosystem.py",
     "backend/test/test_global_engine_provider_hierarchy.py",
     "backend/test/test_global_supreme_ecosystem_catalog.py",
 )
@@ -52,7 +53,7 @@ def main() -> int:
     command = [sys.executable, "-m", "pytest", "-q", *TEST_PATHS]
     print("BACKEND GLOBAL ENGINE ECOSYSTEM CI")
     print(f"Repository: {root}")
-    print("Coverage: provider hierarchy, package completeness, layer isolation, master catalog")
+    print("Coverage: engine catalog, provider hierarchy, package completeness, layer isolation, master catalog")
     print("Command:", " ".join(command))
     result = subprocess.run(command, cwd=root, check=False)
     if result.returncode:
