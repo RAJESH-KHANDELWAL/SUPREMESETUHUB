@@ -11,6 +11,7 @@ from .model import (
     DatabaseSchemaInfo,
 )
 from .service import DatabaseService
+from .engine import DatabaseEngine
 from .wordpress_registry import WordPressDatabaseRegistry
 from .cultural_knowledge_repository import CulturalKnowledgeRepository
 
@@ -22,6 +23,7 @@ __all__ = [
     "DatabaseTableInfo",
     "DatabaseSchemaInfo",
     "DatabaseService",
+    "DatabaseEngine",
     "WordPressDatabaseRegistry",
     "WordPressDatabaseConnection",
     "CulturalKnowledgeRepository",
