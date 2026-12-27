@@ -1,0 +1,57 @@
+name: Backend Infrastructure Global Monitoring Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/monitoring/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_monitoring_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/monitoring/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_monitoring_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-monitoring-structure:
+    name: Validate Monitoring structural scaffold
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Monitoring Python package
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/monitoring
+
+      - name: Verify required Monitoring ecosystem structure
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          root = Path("backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/monitoring")
+          ecosystem = root / "global_ecosystem"
+          package = ecosystem / "global_monitoring_ecosystem"
+          required = [
+              root / "__init__.py",
+              root / "controller.py",
+              root / "model.py",
+              root / "probes.py",
+              root / "service.py",
+              ecosystem / "__init__.py",
+              package / "README.md",
+              package / "__init__.py",
+              package / "manager.py",
+              package / "manager.php",
+          ]
+          missing = [str(path) for path in required if not path.is_file()]
+          if missing:
+              raise SystemExit("Missing required structure: " + ", ".join(missing))
+          print(f"Monitoring structure verified: {len(required)} required files.")
+          PY
