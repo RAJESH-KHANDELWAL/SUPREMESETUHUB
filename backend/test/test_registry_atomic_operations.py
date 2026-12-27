@@ -144,3 +144,64 @@ def test_subtree_removal_rolls_back_all_metadata_on_database_failure(
         assert registry.require("child").status == "active"
     finally:
         database.disconnect()
+
+
+
+@pytest.mark.parametrize(
+    ("registry_class", "entry_class"),
+    [
+        (RootRegistry, RootRegistryEntry),
+        (InfrastructureRegistry, InfrastructureRegistryEntry),
+    ],
+)
+def test_batch_path_update_rolls_back_partial_database_failure(
+    registry_class, entry_class, monkeypatch
+):
+    database = DatabaseEngine("sqlite:///:memory:")
+    registry = registry_class(database=database)
+    try:
+        registry.register(entry_class("one", "file", "one.txt", "owner"))
+        registry.register(entry_class("two", "file", "two.txt", "owner"))
+
+        original_execute = database.execute
+        update_count = 0
+
+        def fail_second_update(query, parameters=()):
+            nonlocal update_count
+            if query.lstrip().upper().startswith("UPDATE"):
+                update_count += 1
+                if update_count == 2:
+                    raise RuntimeError("simulated second-row failure")
+            return original_execute(query, parameters)
+
+        monkeypatch.setattr(database, "execute", fail_second_update)
+        with pytest.raises(RuntimeError, match="second-row failure"):
+            registry.update_paths({"one": "renamed/one.txt", "two": "renamed/two.txt"})
+
+        assert registry.require("one").path == "one.txt"
+        assert registry.require("two").path == "two.txt"
+    finally:
+        database.disconnect()
+
+
+@pytest.mark.parametrize(
+    ("registry_class", "entry_class"),
+    [
+        (RootRegistry, RootRegistryEntry),
+        (InfrastructureRegistry, InfrastructureRegistryEntry),
+    ],
+)
+def test_batch_path_update_rejects_absolute_and_traversal_paths(
+    registry_class, entry_class
+):
+    database = DatabaseEngine("sqlite:///:memory:")
+    registry = registry_class(database=database)
+    try:
+        registry.register(entry_class("one", "file", "one.txt", "owner"))
+        with pytest.raises(ValueError, match="safe relative"):
+            registry.update_paths({"one": "../outside.txt"})
+        with pytest.raises(ValueError, match="safe relative"):
+            registry.update_paths({"one": "/outside.txt"})
+        assert registry.require("one").path == "one.txt"
+    finally:
+        database.disconnect()
