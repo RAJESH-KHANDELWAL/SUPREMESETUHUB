@@ -142,7 +142,7 @@ class DatabaseEngine:
                 connection.commit()
             self.last_check = self._now()
             return cursor
-        except sqlite3.Error:
+        except Exception:
             if self._transaction_active or connection.in_transaction:
                 connection.rollback()
                 self._transaction_active = False
@@ -162,7 +162,7 @@ class DatabaseEngine:
                 connection.commit()
             self.last_check = self._now()
             return cursor
-        except sqlite3.Error:
+        except Exception:
             if self._transaction_active or connection.in_transaction:
                 connection.rollback()
                 self._transaction_active = False
@@ -186,7 +186,7 @@ class DatabaseEngine:
             raise RuntimeError("No active database transaction to commit.")
         try:
             connection.commit()
-        except sqlite3.Error:
+        except Exception:
             connection.rollback()
             self._transaction_active = False
             self.last_check = self._now()
