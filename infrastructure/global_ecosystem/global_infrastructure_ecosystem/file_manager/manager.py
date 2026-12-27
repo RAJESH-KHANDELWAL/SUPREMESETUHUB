@@ -102,6 +102,48 @@ class FileManager:
             details=details,
         )
 
+    def _update_registry_subtree_paths(
+        self,
+        entity_id: str,
+        old_path: str,
+        new_path: str,
+    ) -> None:
+        """Update a moved entity and all registered descendants."""
+        prefix = old_path.rstrip("/") + "/"
+        updates = [
+            (entity_id, old_path, new_path),
+        ]
+
+        for item in registry.list_all():
+            item_path = item["path"]
+            if item_path.startswith(prefix):
+                updates.append(
+                    (
+                        item["entity_id"],
+                        item_path,
+                        new_path.rstrip("/")
+                        + item_path[len(old_path.rstrip("/")):],
+                    )
+                )
+
+        updated = []
+        try:
+            for descendant_id, previous_path, next_path in updates:
+                registry.update_path(
+                    descendant_id,
+                    next_path,
+                )
+                updated.append(
+                    (descendant_id, previous_path)
+                )
+        except Exception:
+            for updated_id, previous_path in reversed(updated):
+                registry.update_path(
+                    updated_id,
+                    previous_path,
+                )
+            raise
+
     # ==========================================================
     # CREATE
     # ==========================================================
@@ -433,10 +475,22 @@ class FileManager:
                 destination_path
             )
 
-            registry.update_path(
-                entity_id,
-                relative_path,
-            )
+            try:
+                self._update_registry_subtree_paths(
+                    entity_id,
+                    old_path,
+                    relative_path,
+                )
+            except Exception:
+                if destination_path.exists() and not source_path.exists():
+                    if source_path.is_dir():
+                        shutil.move(
+                            str(destination_path),
+                            str(source_path),
+                        )
+                    else:
+                        destination_path.rename(source_path)
+                raise
 
             self._audit(
                 "rename",
@@ -517,10 +571,22 @@ class FileManager:
                 destination_path
             )
 
-            registry.update_path(
-                entity_id,
-                relative_path,
-            )
+            try:
+                self._update_registry_subtree_paths(
+                    entity_id,
+                    old_path,
+                    relative_path,
+                )
+            except Exception:
+                if destination_path.exists() and not source_path.exists():
+                    if source_path.is_dir():
+                        shutil.move(
+                            str(destination_path),
+                            str(source_path),
+                        )
+                    else:
+                        destination_path.rename(source_path)
+                raise
 
             self._audit(
                 "move",
