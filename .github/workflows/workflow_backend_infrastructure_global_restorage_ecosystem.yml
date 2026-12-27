@@ -1,0 +1,43 @@
+name: Backend Infrastructure Global Restorage Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/restorage/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_restorage_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/restorage/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_restorage_ecosystem/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-infrastructure-global-restorage-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-restorage:
+    name: Validate Backend Global Restorage Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python sources
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/restorage
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+
+      - name: Lint restorage manager
+        run: php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/restorage/global_ecosystem/global_restorage_ecosystem/manager.php
