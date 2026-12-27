@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Run the Foundation ecosystem's canonical Python contract test."""
+"""BACKEND GLOBAL DATABASE ECOSYSTEM CI entry point."""
 from pathlib import Path
-import subprocess, sys
-root = next((p for p in Path(__file__).resolve().parents if (p / "backend/foundation/manager.py").is_file()), None)
-if root is None: raise SystemExit("Repository root not found: backend/foundation/manager.py")
-test = root / "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_database_ecosystem/test_backend_global_database_ecosystem.py"
-if not test.is_file(): raise SystemExit(f"Python Foundation test missing: {test}")
-raise SystemExit(subprocess.call([sys.executable, "-m", "pytest", "-q", str(test)], cwd=root))
+import subprocess
+import sys
+
+RUNNER = Path(__file__).resolve().parent / "ci_backend_global_database_ecosystem" / "ci_backend_global_database_ecosystem.py"
+if not RUNNER.is_file():
+    raise SystemExit(f"Nested CI runner missing: {RUNNER}")
+raise SystemExit(subprocess.call([sys.executable, str(RUNNER)]))
