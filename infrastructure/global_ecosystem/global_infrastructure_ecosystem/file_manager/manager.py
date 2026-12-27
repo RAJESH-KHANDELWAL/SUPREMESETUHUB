@@ -9,12 +9,12 @@ persistent registry and audit integration.
 from pathlib import Path
 import shutil
 
-from infrastructure.audit.audit import audit_log
-from infrastructure.registry.registry import (
+from infrastructure.global_ecosystem.global_infrastructure_ecosystem.audit.audit import audit_log
+from infrastructure.global_ecosystem.global_infrastructure_ecosystem.registry.registry import (
     RegistryEntry,
     registry,
 )
-from infrastructure.security.access import (
+from infrastructure.global_ecosystem.global_infrastructure_ecosystem.security.access import (
     access_controller,
 )
 
@@ -108,41 +108,12 @@ class FileManager:
         old_path: str,
         new_path: str,
     ) -> None:
-        """Update a moved entity and all registered descendants."""
-        prefix = old_path.rstrip("/") + "/"
-        updates = [
-            (entity_id, old_path, new_path),
-        ]
-
-        for item in registry.list_all():
-            item_path = item["path"]
-            if item_path.startswith(prefix):
-                updates.append(
-                    (
-                        item["entity_id"],
-                        item_path,
-                        new_path.rstrip("/")
-                        + item_path[len(old_path.rstrip("/")):],
-                    )
-                )
-
-        updated = []
-        try:
-            for descendant_id, previous_path, next_path in updates:
-                registry.update_path(
-                    descendant_id,
-                    next_path,
-                )
-                updated.append(
-                    (descendant_id, previous_path)
-                )
-        except Exception:
-            for updated_id, previous_path in reversed(updated):
-                registry.update_path(
-                    updated_id,
-                    previous_path,
-                )
-            raise
+        """Atomically update the registered entity and all descendants."""
+        registry.update_subtree_paths(
+            entity_id,
+            old_path,
+            new_path,
+        )
 
     def _missing_parent_directories(self, parent: Path) -> list:
         """Return missing parent directories from nearest to farthest."""
@@ -834,36 +805,11 @@ class FileManager:
             else:
                 target.unlink()
 
-            # Mark the primary entity missing before guarded removal.
-            registry.update(
+            registry.remove_subtree(
                 entity_id,
-                status="missing",
+                original_path,
+                confirmation=f"REMOVE_SUBTREE:{entity_id}",
             )
-            registry.remove(
-                entity_id,
-                confirmation=f"REMOVE:{entity_id}",
-            )
-
-            # Remove registered descendants when a directory
-            # is deleted, using the registry's explicit guard.
-            prefix = (
-                original_path.rstrip("/")
-                + "/"
-            )
-
-            for item in registry.list_all():
-                item_path = item["path"]
-
-                if item_path.startswith(prefix):
-                    descendant_id = item["entity_id"]
-                    registry.update(
-                        descendant_id,
-                        status="missing",
-                    )
-                    registry.remove(
-                        descendant_id,
-                        confirmation=f"REMOVE:{descendant_id}",
-                    )
 
             self._audit(
                 "delete",
