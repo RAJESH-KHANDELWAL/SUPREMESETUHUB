@@ -1,17 +1,26 @@
 <?php
 declare(strict_types=1);
-/** BACKEND GLOBAL ENGINE ECOSYSTEM PHP syntax and contract checks. */
+
+/** Delegate BACKEND GLOBAL ENGINE PHP CI to the canonical backend-owned runner. */
 $root = __DIR__;
-while (!is_file($root . '/backend/__init__.py')) { $parent = dirname($root); if ($parent === $root) { fwrite(STDERR, "Repository root not found.\n"); exit(2); } $root = $parent; }
-$sources = [];
-$tests = [];
-$count = 0;
-foreach (array_merge($sources, $tests) as $relative) {
-    $file = $root . '/' . $relative;
-    if (!is_file($file)) { fwrite(STDERR, "Required PHP target missing: {$relative}\n"); exit(2); }
-    if (in_array($relative, $sources, true)) { passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($file), $status); }
-    else { passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($file), $status); }
-    if ($status !== 0) exit($status);
-    $count++;
+while (!is_file($root . '/backend/__init__.py')) {
+    $parent = dirname($root);
+    if ($parent === $root) {
+        fwrite(STDERR, "Repository root not found.\n");
+        exit(2);
+    }
+    $root = $parent;
 }
-echo $count ? "BACKEND GLOBAL ENGINE ECOSYSTEM PHP CI: PASS\n" : "BACKEND GLOBAL ENGINE ECOSYSTEM PHP CI: NO PHP CONTRACT TARGET CONFIGURED; PYTHON CI IS AUTHORITATIVE\n";
+
+$runner = $root
+    . '/backend/continuous_integration/global_ecosystem'
+    . '/global_continuous_integration_ecosystem/ci_global_engine_ecosystem'
+    . '/ci_global_engine_ecosystem.php';
+
+if (!is_file($runner)) {
+    fwrite(STDERR, "Canonical GLOBAL ENGINE PHP CI runner missing: {$runner}\n");
+    exit(2);
+}
+
+passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($runner), $status);
+exit($status);
