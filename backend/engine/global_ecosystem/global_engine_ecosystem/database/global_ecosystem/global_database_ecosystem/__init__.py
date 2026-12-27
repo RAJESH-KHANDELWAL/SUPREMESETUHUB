@@ -1,7 +1,12 @@
 """Backend Engine Global Database Ecosystem package."""
 from .manager import DatabaseEngineEcosystemManager, get_manager
 
-ECOSYSTEM_ID = "global-database-ecosystem"
-STATUS = "STRUCTURE_SCAFFOLD_ONLY"
+ECOSYSTEM_ID = "GLOBAL-ENGINE-DATABASE-ECOSYSTEM"
+STATUS = "ORCHESTRATION_BOUNDARY"
 
-__all__ = ["ECOSYSTEM_ID", "STATUS", "DatabaseEngineEcosystemManager", "get_manager"]
+__all__ = [
+    "ECOSYSTEM_ID",
+    "STATUS",
+    "DatabaseEngineEcosystemManager",
+    "get_manager",
+]
