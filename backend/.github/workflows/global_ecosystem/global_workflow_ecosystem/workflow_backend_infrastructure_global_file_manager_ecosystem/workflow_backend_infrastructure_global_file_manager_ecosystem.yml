@@ -1,0 +1,39 @@
+name: Backend Infrastructure Global File Manager Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/file_manager/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_file_manager_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/file_manager/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_file_manager_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-file-manager-structure:
+    name: Validate File Manager structural scaffold
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python package
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/file_manager
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
+
+      - name: Lint PHP manager
+        run: php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/file_manager/global_ecosystem/global_file_manager_ecosystem/manager.php
