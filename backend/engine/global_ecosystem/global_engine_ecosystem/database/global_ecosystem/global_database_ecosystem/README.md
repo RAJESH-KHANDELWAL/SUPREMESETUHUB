@@ -1,22 +1,24 @@
 # Backend Engine — Global Database Ecosystem
 
-This package is the Backend Engine layer's database ecosystem boundary.
+This package is the Backend Engine orchestration boundary for database providers.
 
 ## Responsibilities
 
-- Coordinate database-engine provider orchestration.
-- Expose provider lifecycle and structural readiness.
-- Keep provider execution separate from canonical database persistence.
+- Discover provider adapters registered by the canonical DATABASE ecosystem.
+- Resolve a provider by its stable provider ID for an Engine workflow.
+- Return safe provider descriptors and orchestration readiness.
+- Keep provider selection separate from connection establishment and persistence.
 
 ## Ownership boundaries
 
-- Canonical database implementation and persistent data remain under `backend/database/`.
+- Canonical database implementation, schema, migrations, and persistent data remain under `backend/database/`.
+- The DATABASE Global Database Ecosystem owns provider adapter definitions and provider discovery.
 - Foundation owns database contracts and shared standards.
-- Infrastructure owns operational connectivity, health checks, and related adapters.
-- Engine owns provider orchestration and execution boundaries.
+- Infrastructure owns operational connectivity, health checks, credentials integration, and operational adapters.
+- Engine owns provider resolution and orchestration boundaries only.
 
-This ecosystem must not create a second canonical database or independently own persistent database files.
+## Safety and status
 
-## Status
+Provider discovery and resolution do not establish network connections. The manager does not read credentials, open provider connections, execute migrations, or claim that persistence is durable. Its health result is structural/orchestration health, not live database health.
 
-The structural scaffold is established. Provider runtime integration and end-to-end execution require separate implementation and verification.
+The Python manager exposes `provider_catalog()`, `get_provider()`, `resolve_provider()`, `status()`, and `health()`.
