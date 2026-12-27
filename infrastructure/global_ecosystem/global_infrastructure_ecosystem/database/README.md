@@ -1,10 +1,11 @@
-# Backend Foundation: database
+# Root Infrastructure: database
 
-This directory defines the repository-level infrastructure contract for the database ecosystem.
+This directory defines the repository-level Infrastructure contract for the database ecosystem.
 
-- Repository scope: shared interfaces, conventions, and integration boundaries.
-- Backend scope: implementation belongs in the matching `backend/infrastructure/database/` directory.
-- Global scope: shared global components belong in `infrastructure/global_ecosystem/global_infrastructure_ecosystem/database/` and the matching backend global infrastructure path.
-- CI and tests: use the existing component-specific CI, Python, PHP, and workflow entry points; do not create duplicate runners.
+- Repository scope: database execution interfaces, conventions, and operational boundaries under approved Foundation contracts.
+- Backend scope: Backend Infrastructure adapters belong in `backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/database/`.
+- Global scope: shared Infrastructure components belong in this directory and its dedicated `global_ecosystem/global_database_ecosystem/` subtree.
+- Foundation counterpart: `foundation/global_ecosystem/global_foundation_ecosystem/database/`.
+- CI and tests: use existing component-specific CI, Python, PHP, and workflow entry points; do not create duplicate runners.
 
-Status: structure documentation; implementation must be verified separately.
+Status: contract and structure documentation; implementation must be verified separately.
