@@ -124,6 +124,7 @@ class FoundationBootstrap:
         """
 
         self.started = False
+        foundation.status = "inactive"
 
         return {
             "foundation": foundation.info(),
