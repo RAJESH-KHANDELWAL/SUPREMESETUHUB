@@ -8,6 +8,7 @@ persistent registry and audit integration.
 
 from pathlib import Path
 import shutil
+from uuid import uuid4
 
 from foundation.global_ecosystem.global_foundation_ecosystem.audit.audit import audit_log
 from foundation.global_ecosystem.global_foundation_ecosystem.registry.registry import (
@@ -811,29 +812,13 @@ class FileManager:
                 f"{original_path}"
             )
 
+        staged_target = target.with_name(
+            f".{target.name}.delete-{uuid4().hex}"
+        )
+
         try:
-            if target.is_dir():
-                shutil.rmtree(target)
-            else:
-                target.unlink()
-
-            registry.remove_subtree(
-                entity_id,
-                original_path,
-                confirmation=f"REMOVE_SUBTREE:{entity_id}",
-            )
-
-            self._audit(
-                "delete",
-                entity_id,
-                original_path,
-                subject_id,
-                "success",
-                "Entity deleted.",
-            )
-
-            return True
-
+            # Stage the filesystem item first so a registry failure can restore it.
+            target.rename(staged_target)
         except Exception as error:
             self._audit(
                 "delete",
@@ -843,8 +828,50 @@ class FileManager:
                 "failed",
                 str(error),
             )
-
             raise
+
+        try:
+            registry.remove_subtree(
+                entity_id,
+                original_path,
+                confirmation=f"REMOVE_SUBTREE:{entity_id}",
+            )
+        except Exception as registry_error:
+            try:
+                staged_target.rename(target)
+            except Exception as rollback_error:
+                raise RuntimeError(
+                    "Registry deletion failed and filesystem restoration also failed; "
+                    f"quarantined item remains at {staged_target.name}."
+                ) from rollback_error
+            raise registry_error
+
+        try:
+            if staged_target.is_dir():
+                shutil.rmtree(staged_target)
+            else:
+                staged_target.unlink()
+        except OSError as cleanup_error:
+            self._audit(
+                "delete",
+                entity_id,
+                original_path,
+                subject_id,
+                "cleanup_pending",
+                f"Registry removal committed; staged filesystem cleanup remains at "
+                f"{staged_target.name}: {cleanup_error}",
+            )
+            return True
+
+        self._audit(
+            "delete",
+            entity_id,
+            original_path,
+            subject_id,
+            "success",
+            "Entity and registered descendants deleted.",
+        )
+        return True
 
     # ==========================================================
     # LIST
