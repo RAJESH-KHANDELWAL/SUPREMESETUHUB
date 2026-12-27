@@ -119,5 +119,20 @@ class GlobalDatabaseEcosystemManager:
         from .google_database_ecosystem.official_catalog import GoogleOfficialCatalogDatabaseManager
         return GoogleOfficialCatalogDatabaseManager().status()
 
+    
+    def engine_global_ecosystem_status(self) -> dict[str, Any]:
+        """Expose the DATABASE-owned Engine integration boundary."""
+        from .engine.global_ecosystem.global_engine_ecosystem.manager import (
+            DatabaseEngineGlobalEcosystemManager,
+        )
+        return DatabaseEngineGlobalEcosystemManager().status()
+
+    def engine_global_ecosystem_health(self) -> dict[str, Any]:
+        """Return structural health for the DATABASE-to-ENGINE boundary."""
+        from .engine.global_ecosystem.global_engine_ecosystem.manager import (
+            DatabaseEngineGlobalEcosystemManager,
+        )
+        return DatabaseEngineGlobalEcosystemManager().health()
+
 
 EcosystemManager = GlobalDatabaseEcosystemManager
