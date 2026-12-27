@@ -69,6 +69,13 @@ class DatabaseEngineEcosystemManager:
             "connection_attempted": False,
         }
 
+    def database_engine_boundary_status(self) -> dict[str, Any]:
+        """Read the DATABASE-owned Engine integration contract."""
+        from backend.database.global_ecosystem.global_database_ecosystem.engine.global_ecosystem.global_engine_ecosystem.manager import (
+            DatabaseEngineGlobalEcosystemManager,
+        )
+        return DatabaseEngineGlobalEcosystemManager().status()
+
     def status(self) -> dict[str, Any]:
         """Report contract and provider-discovery readiness, not live DB health."""
         manifest_path = self.domain_root / "module.json"
@@ -80,7 +87,12 @@ class DatabaseEngineEcosystemManager:
         }
         ecosystem = self._database_ecosystem.status()
         providers = self.provider_catalog()
-        contract_valid = all(required.values()) and ecosystem.get("success", False)
+        database_engine_boundary = self.database_engine_boundary_status()
+        contract_valid = (
+            all(required.values())
+            and ecosystem.get("success", False)
+            and database_engine_boundary.get("status") == "INTEGRATION_READY"
+        )
         return {
             "name": self.NAME,
             "version": self.VERSION,
@@ -90,6 +102,7 @@ class DatabaseEngineEcosystemManager:
             "component": "database",
             "checks": required,
             "database_ecosystem": ecosystem,
+            "database_engine_boundary": database_engine_boundary,
             "provider_count": providers["count"],
             "provider_discovery": "AVAILABLE" if providers["success"] else "UNAVAILABLE",
             "canonical_database_path": "backend/database/",
