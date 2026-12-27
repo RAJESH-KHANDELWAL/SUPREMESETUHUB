@@ -1,0 +1,40 @@
+name: Backend Infrastructure Global Content Delivery Network Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/content_delivery_network/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_content_delivery_network_ecosystem/**"
+
+jobs:
+  content-delivery-network-structure-validation:
+    name: Validate Content Delivery Network Component Structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Content Delivery Network Python modules
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/content_delivery_network
+
+      - name: Check required ecosystem files
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/content_delivery_network"
+          test -f "$base/__init__.py"
+          test -f "$base/controller.py"
+          test -f "$base/model.py"
+          test -f "$base/service.py"
+          test -f "$base/global_ecosystem/__init__.py"
+          ecosystem="$base/global_ecosystem/global_content_delivery_network_ecosystem"
+          test -f "$ecosystem/README.md"
+          test -f "$ecosystem/__init__.py"
+          test -f "$ecosystem/manager.py"
+          test -f "$ecosystem/manager.php"
