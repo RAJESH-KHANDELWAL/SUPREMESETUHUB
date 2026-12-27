@@ -19,7 +19,7 @@ class DatabaseEngineGlobalEcosystemManager:
     def __init__(self) -> None:
         self.root = Path(__file__).resolve().parent
         self.database_ecosystem_root = self.root.parents[2]
-        self.backend_root = self.root.parents[6]
+        self.backend_root = self.root.parents[5]
 
     @staticmethod
     def _timestamp() -> str:
