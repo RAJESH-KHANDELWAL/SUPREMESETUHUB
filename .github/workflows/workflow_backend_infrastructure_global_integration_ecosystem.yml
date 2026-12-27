@@ -1,0 +1,52 @@
+name: Backend Infrastructure Global Integration Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/integration/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_integration_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/integration/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_integration_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-integration-structure:
+    name: Validate Integration structural scaffold
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python package
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/integration
+
+      - name: Verify required ecosystem structure
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          root = Path("backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/integration")
+          required = [
+              root / "__init__.py",
+              root / "core" / "__init__.py",
+              root / "global_core_ecosystem" / "__init__.py",
+              root / "global_ecosystem" / "README.md",
+              root / "global_ecosystem" / "__init__.py",
+              root / "global_ecosystem" / "global_integration_ecosystem" / "README.md",
+              root / "global_ecosystem" / "global_integration_ecosystem" / "__init__.py",
+          ]
+          missing = [str(path) for path in required if not path.is_file()]
+          if missing:
+              raise SystemExit("Missing required structure: " + ", ".join(missing))
+          print(f"Integration structure verified: {len(required)} required files.")
+          PY
