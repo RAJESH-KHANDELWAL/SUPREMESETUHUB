@@ -23,9 +23,11 @@ class DatabaseFoundationManager:
     def contract(self):
         backend_path = self.domain_root / "module.json"
         root_path = self.repository_root / self.ROOT_CONTRACT
+        counterpart_path = self.repository_root / self.COUNTERPART
         try:
             backend = json.loads(backend_path.read_text(encoding="utf-8"))
             root = json.loads(root_path.read_text(encoding="utf-8"))
+            counterpart_exists = counterpart_path.is_file()
             root_valid = (
                 root.get("module_id") == self.COMPONENT_KEY
                 and root.get("layer") == "global_foundation"
@@ -43,14 +45,16 @@ class DatabaseFoundationManager:
                 and bool(backend.get("responsibilities"))
                 and bool(backend.get("ownership_rules"))
                 and isinstance(backend.get("safety"), dict)
+                and counterpart_exists
             )
             valid = backend_valid and root_valid
         except (OSError, json.JSONDecodeError):
-            backend, root, valid, root_valid = {}, {}, False, False
+            backend, root, valid, root_valid, counterpart_exists = {}, {}, False, False, False
         return {
             "component_key": self.COMPONENT_KEY,
             "backend_manifest_valid": valid,
             "root_contract_valid": root_valid,
+            "counterpart_manifest_exists": counterpart_exists,
             "root_contract": self.ROOT_CONTRACT,
             "responsibilities": backend.get("responsibilities", []),
             "ownership_rules": backend.get("ownership_rules", []),
