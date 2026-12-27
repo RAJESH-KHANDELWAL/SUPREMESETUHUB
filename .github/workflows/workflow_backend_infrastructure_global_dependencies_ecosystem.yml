@@ -1,0 +1,39 @@
+name: Backend Infrastructure Global Dependencies Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/dependencies/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_dependencies_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/dependencies/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_dependencies_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-dependencies-structure:
+    name: Validate Dependencies structural scaffold
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python package
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/dependencies
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
+
+      - name: Lint PHP manager
+        run: php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/dependencies/global_ecosystem/global_dependencies_ecosystem/manager.php
