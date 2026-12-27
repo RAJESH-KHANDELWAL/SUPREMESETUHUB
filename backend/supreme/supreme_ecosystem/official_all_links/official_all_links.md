@@ -1,35 +1,41 @@
 # 👑 OFFICIAL ALL LINKS 👑
 
-## 👑 SUPREMESETUHUB 👑
-[👑 SUPREMESETUHUB 👑](https://wa.me/917611967229)
+## 👑 OFFICIAL WEBSITES 👑
 
-[💬 WhatsApp DM NOW 📲](https://wa.me/917611967229)
+### 👑 RAJESH KHANDELWAL 👑
+[👑 RAJESH KHANDELWAL 👑](https://rajeshkhandelwal.com/)
 
-## FOUR PRIMARY PROFILES
+### 👑 RAJESH KHANDELWAL OFFICIAL 👑
+[👑 RAJESH KHANDELWAL OFFICIAL 👑](https://rajeshkhandelwalofficial.com/)
 
 ### 👑 DR RAJESH KHANDELWAL IBC 👑
-[👑 DR RAJESH KHANDELWAL IBC 👑](https://wa.me/917611967229)
-
-[💬 WhatsApp DM NOW 📲](https://wa.me/917611967229)
+[👑 DR RAJESH KHANDELWAL IBC 👑](https://drrajeshkhandelwalibc.com/)
 
 ### 👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑
-[👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑](https://wa.me/917611967229)
+[👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑](https://drrajeshkhandelwalibcofficial.com/)
+
+## 👑 FOUR OFFICIAL PROFILES 👑
+
+### 👑 RAJESH KHANDELWAL 👑
+[👑 RAJESH KHANDELWAL 👑](https://rajeshkhandelwal.com/)
 
 [💬 WhatsApp DM NOW 📲](https://wa.me/917611967229)
 
 ### 👑 RAJESH KHANDELWAL OFFICIAL 👑
-[👑 RAJESH KHANDELWAL OFFICIAL 👑](https://wa.me/917611967229)
+[👑 RAJESH KHANDELWAL OFFICIAL 👑](https://rajeshkhandelwalofficial.com/)
 
 [💬 WhatsApp DM NOW 📲](https://wa.me/917611967229)
 
-### 👑 RAJESH KHANDELWAL 👑
-[👑 RAJESH KHANDELWAL 👑](https://wa.me/917611967229)
+### 👑 DR RAJESH KHANDELWAL IBC 👑
+[👑 DR RAJESH KHANDELWAL IBC 👑](https://drrajeshkhandelwalibc.com/)
 
 [💬 WhatsApp DM NOW 📲](https://wa.me/917611967229)
 
-## LINK FORMAT
-- WhatsApp destination: https://wa.me/917611967229
-- The same owner-provided WhatsApp destination is used for the brand and all four profile entries.
-- The profile headings remain separate; do not merge profile identities.
-- "WhatsApp DM NOW" is a click-to-chat call to action. The visitor must send their message in WhatsApp.
+### 👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑
+[👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑](https://drrajeshkhandelwalibcofficial.com/)
 
+[💬 WhatsApp DM NOW 📲](https://wa.me/917611967229)
+
+## WHATSAPP CONTACT
+
+[💬 WhatsApp DM NOW 📲](https://wa.me/917611967229)
