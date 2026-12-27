@@ -1,0 +1,50 @@
+name: Backend Infrastructure Global Domain Name System Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/domain_name_system/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_domain_name_system_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-domain-name-system:
+    name: Validate Domain Name System Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python sources
+        run: |
+          python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/domain_name_system
+
+      - name: Verify ecosystem structure
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/domain_name_system"
+          required_files=(
+            "$base/__init__.py"
+            "$base/controller.py"
+            "$base/healthcheck.py"
+            "$base/model.py"
+            "$base/service.py"
+            "$base/global_ecosystem/__init__.py"
+            "$base/global_ecosystem/global_domain_name_system_ecosystem/README.md"
+            "$base/global_ecosystem/global_domain_name_system_ecosystem/__init__.py"
+            "$base/global_ecosystem/global_domain_name_system_ecosystem/manager.py"
+            "$base/global_ecosystem/global_domain_name_system_ecosystem/manager.php"
+          )
+          for file in "${required_files[@]}"; do
+            test -s "$file" || { echo "Missing or empty required file: $file"; exit 1; }
+          done
+          echo "Domain Name System ecosystem structure verified."
