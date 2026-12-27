@@ -1,0 +1,36 @@
+{
+  "module_id": "database",
+  "module_version": "1.0.0",
+  "layer": "backend_infrastructure",
+  "scope": "backend",
+  "title": "Backend Infrastructure — database",
+  "purpose": "Provide Backend Infrastructure health and operational adapters for the canonical Root Infrastructure database contract without owning persistence, schema policy, or migrations.",
+  "responsibilities": [
+    "Expose read-only health checks for configured database services.",
+    "Provide typed health-report and controller interfaces.",
+    "Integrate with canonical backend.database implementations without duplicating database engines or connection ownership.",
+    "Keep network checks opt-in and avoid implicit schema, file, or record mutations."
+  ],
+  "exclusions": [
+    "Defining canonical database schema and data contracts owned by Root Foundation.",
+    "Owning the canonical database engine or persistence implementation in backend.database.",
+    "Owning backup and recovery policy.",
+    "Running migrations or destructive database operations."
+  ],
+  "counterpart": "foundation/global_ecosystem/global_foundation_ecosystem/database/module.json",
+  "ownership_rules": [
+    "This module owns only Backend Infrastructure adapters and health-check integration.",
+    "Root Foundation owns shared data and schema contracts; Root Infrastructure owns shared execution standards.",
+    "Canonical database implementation remains in backend.database.",
+    "Cross-module assistance does not transfer ownership.",
+    "Health checks must remain read-only and must not create or mutate database contents."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true,
+    "health_checks_read_only": true
+  },
+  "implementation_status": "read_only_adapters_present_contract_alignment_added",
+  "root_contract": "infrastructure/global_ecosystem/global_infrastructure_ecosystem/database/module.json"
+}
