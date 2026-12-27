@@ -6,10 +6,11 @@ Canonical path:
 Purpose:
 - Organize tests for the Backend Engine Global Database orchestration boundary.
 - Backend target: `backend/engine/global_ecosystem/global_engine_ecosystem/database/global_ecosystem/global_database_ecosystem/manager.py`
-- Existing executable coverage: `backend/engine/global_ecosystem/global_engine_ecosystem/database/global_ecosystem/global_database_ecosystem/test_manager.py`
-- Related DATABASE-owned provider coverage: `backend/database/global_ecosystem/global_database_ecosystem/test_manager.py` and `test_registry.py`.
+- Related domain manager: `backend/engine/global_ecosystem/global_engine_ecosystem/database/manager.py`
+- Canonical executable coverage: `test_backend_engine_global_database_ecosystem.py` in this directory.
+- The tests cover provider discovery, non-connecting provider resolution, unknown-provider handling, structural health, and domain-manager exposure.
 
 Test organization note:
-- This folder is the canonical grouping location for this test ecosystem.
-- The executable test module listed above remains at its current path until it is deliberately moved here.
-- Do not treat this README as evidence that tests have been executed or passed.
+- The Engine-owned Database Global Ecosystem test module has been moved into this canonical test directory.
+- Imports use absolute `backend.engine.global_ecosystem.global_engine_ecosystem.database` package paths.
+- Test results must be reported only after the module is executed.
