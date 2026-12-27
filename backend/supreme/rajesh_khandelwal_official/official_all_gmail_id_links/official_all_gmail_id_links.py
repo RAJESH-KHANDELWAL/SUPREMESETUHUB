@@ -1,10 +1,8 @@
 """Official Gmail and email links for RAJESH KHANDELWAL OFFICIAL."""
 
 OFFICIAL_GMAIL_ID_LINKS = [
-    {"email": "DRRAJESHKHANDELWALIBC@gmail.com", "type": "Official Gmail ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=DRRAJESHKHANDELWALIBC%40gmail.com", "mailto_url": "mailto:DRRAJESHKHANDELWALIBC@gmail.com"},
-    {"email": "DR@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=DR%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:DR@DRRAJESHKHANDELWALIBC.COM"},
-    {"email": "IBC@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=IBC%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:IBC@DRRAJESHKHANDELWALIBC.COM"},
-    {"email": "COACH@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=COACH%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:COACH@DRRAJESHKHANDELWALIBC.COM"},
-    {"email": "INFO@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=INFO%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:INFO@DRRAJESHKHANDELWALIBC.COM"},
-    {"email": "SUPPORT@DRRAJESHKHANDELWALIBC.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=SUPPORT%40DRRAJESHKHANDELWALIBC.COM", "mailto_url": "mailto:SUPPORT@DRRAJESHKHANDELWALIBC.COM"},
+    {"email": "RAJESHKHANDELWALOFFICIAL@GMAIL.COM", "type": "Official Gmail ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=RAJESHKHANDELWALOFFICIAL%40GMAIL.COM", "mailto_url": "mailto:RAJESHKHANDELWALOFFICIAL@GMAIL.COM"},
+    {"email": "COACH@RAJESHKHANDELWALOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=COACH%40RAJESHKHANDELWALOFFICIAL.COM", "mailto_url": "mailto:COACH@RAJESHKHANDELWALOFFICIAL.COM"},
+    {"email": "INFO@RAJESHKHANDELWALOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=INFO%40RAJESHKHANDELWALOFFICIAL.COM", "mailto_url": "mailto:INFO@RAJESHKHANDELWALOFFICIAL.COM"},
+    {"email": "SUPPORT@RAJESHKHANDELWALOFFICIAL.COM", "type": "Official Email ID", "gmail_compose_url": "https://mail.google.com/mail/?view=cm&to=SUPPORT%40RAJESHKHANDELWALOFFICIAL.COM", "mailto_url": "mailto:SUPPORT@RAJESHKHANDELWALOFFICIAL.COM"},
 ]
