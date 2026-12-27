@@ -495,15 +495,21 @@ class FileManager:
                     old_path,
                     relative_path,
                 )
-            except Exception:
+            except Exception as registry_error:
                 if destination_path.exists() and not source_path.exists():
-                    if source_path.is_dir():
-                        shutil.move(
-                            str(destination_path),
-                            str(source_path),
-                        )
-                    else:
-                        destination_path.rename(source_path)
+                    try:
+                        if source_path.is_dir():
+                            shutil.move(
+                                str(destination_path),
+                                str(source_path),
+                            )
+                        else:
+                            destination_path.rename(source_path)
+                    except Exception as rollback_error:
+                        raise RuntimeError(
+                            "Registry update failed and filesystem rollback also failed; "
+                            "manual reconciliation is required."
+                        ) from rollback_error
                 raise
 
             self._audit(
@@ -600,15 +606,21 @@ class FileManager:
                     old_path,
                     relative_path,
                 )
-            except Exception:
+            except Exception as registry_error:
                 if destination_path.exists() and not source_path.exists():
-                    if source_path.is_dir():
-                        shutil.move(
-                            str(destination_path),
-                            str(source_path),
-                        )
-                    else:
-                        destination_path.rename(source_path)
+                    try:
+                        if source_path.is_dir():
+                            shutil.move(
+                                str(destination_path),
+                                str(source_path),
+                            )
+                        else:
+                            destination_path.rename(source_path)
+                    except Exception as rollback_error:
+                        raise RuntimeError(
+                            "Registry update failed and filesystem rollback also failed; "
+                            "manual reconciliation is required."
+                        ) from rollback_error
                 raise
 
             self._audit(
