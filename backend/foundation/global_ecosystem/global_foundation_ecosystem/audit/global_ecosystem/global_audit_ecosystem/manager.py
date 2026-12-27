@@ -5,8 +5,15 @@ import json
 
 class BackendAuditGlobalFoundationEcosystemManager:
     NAME = "BACKEND AUDIT GLOBAL FOUNDATION ECOSYSTEM"
-    VERSION = "1.1.0"
+    VERSION = "1.2.0"
     COMPONENT = "audit"
+    ROOT_CONTRACT = "foundation/global_ecosystem/global_foundation_ecosystem/audit/module.json"
+    ROOT_COUNTERPART = "infrastructure/global_ecosystem/global_infrastructure_ecosystem/audit/module.json"
+    REQUIRED_SAFETY = {
+        "secrets_in_repository": False,
+        "privileged_operations_require_authorization": True,
+        "destructive_operations_require_explicit_approval": True,
+    }
 
     def __init__(self):
         self.package_root = Path(__file__).resolve().parent
@@ -14,37 +21,70 @@ class BackendAuditGlobalFoundationEcosystemManager:
 
     def _find_repository_root(self):
         for parent in self.package_root.parents:
-            if (parent / "foundation/global_ecosystem/global_foundation_ecosystem/audit/module.json").is_file():
+            if (parent / self.ROOT_CONTRACT).is_file():
                 return parent
-        raise RuntimeError("Repository root for Backend Audit Ecosystem could not be located")
+        return None
+
+    @staticmethod
+    def _read_manifest(path):
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError, json.JSONDecodeError):
+            return None
+
+    @staticmethod
+    def _has_required_safety(manifest):
+        safety = manifest.get("safety")
+        return (
+            isinstance(safety, dict)
+            and all(safety.get(key) is value
+                    for key, value in BackendAuditGlobalFoundationEcosystemManager.REQUIRED_SAFETY.items())
+        )
 
     def status(self):
-        backend_path = self.repository_root / "backend/foundation/global_ecosystem/global_foundation_ecosystem/audit/module.json"
-        root_path = self.repository_root / "foundation/global_ecosystem/global_foundation_ecosystem/audit/module.json"
-        try:
-            backend = json.loads(backend_path.read_text(encoding="utf-8"))
-            root = json.loads(root_path.read_text(encoding="utf-8"))
-            valid = (
-                backend.get("module_id") == self.COMPONENT
-                and backend.get("layer") == "backend_foundation"
-                and backend.get("scope") == "backend"
-                and backend.get("root_contract") == "foundation/global_ecosystem/global_foundation_ecosystem/audit/module.json"
-                and root.get("module_id") == self.COMPONENT
-                and bool(backend.get("responsibilities"))
-                and bool(backend.get("ownership_rules"))
-                and isinstance(backend.get("safety"), dict)
-            )
-        except (OSError, json.JSONDecodeError):
-            valid = False
+        root = self._read_manifest(
+            self.repository_root / self.ROOT_CONTRACT
+            if self.repository_root is not None else self.package_root / "__missing_root_contract__"
+        )
+        backend = self._read_manifest(
+            self.repository_root / "backend/foundation/global_ecosystem/global_foundation_ecosystem/audit/module.json"
+            if self.repository_root is not None else self.package_root / "__missing_backend_manifest__"
+        )
+        backend_valid = bool(
+            isinstance(backend, dict)
+            and backend.get("module_id") == self.COMPONENT
+            and backend.get("layer") == "backend_foundation"
+            and backend.get("scope") == "backend"
+            and backend.get("root_contract") == self.ROOT_CONTRACT
+            and isinstance(backend.get("responsibilities"), list)
+            and bool(backend.get("responsibilities"))
+            and isinstance(backend.get("ownership_rules"), list)
+            and bool(backend.get("ownership_rules"))
+            and self._has_required_safety(backend)
+        )
+        root_valid = bool(
+            isinstance(root, dict)
+            and root.get("module_id") == self.COMPONENT
+            and root.get("layer") == "global_foundation"
+            and root.get("scope") == "global"
+            and root.get("counterpart") == self.ROOT_COUNTERPART
+            and isinstance(root.get("responsibilities"), list)
+            and bool(root.get("responsibilities"))
+            and isinstance(root.get("ownership_rules"), list)
+            and bool(root.get("ownership_rules"))
+            and self._has_required_safety(root)
+        )
         return {
             "name": self.NAME,
             "version": self.VERSION,
-            "status": "CONTRACT_VALIDATED" if valid else "INCOMPLETE",
+            "status": "CONTRACT_VALIDATED" if backend_valid and root_valid else "INCOMPLETE",
             "layer": "backend",
             "component": self.COMPONENT,
+            "backend_manifest_valid": backend_valid,
+            "root_contract_valid": root_valid,
             "implementation_operations_enabled": False,
             "implementation_status": "CONTRACT_AND_INTEGRATION_SCAFFOLD",
-            "root_contract": "foundation/global_ecosystem/global_foundation_ecosystem/audit/module.json",
+            "root_contract": self.ROOT_CONTRACT,
         }
 
 
