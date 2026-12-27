@@ -3,7 +3,7 @@ MAIN BASE FOUNDATION
 Registry Package
 """
 
-from infrastructure.registry.registry import (
+from infrastructure.global_ecosystem.global_infrastructure_ecosystem.registry.registry import (
     RegistryEntry,
     FoundationRegistry,
     registry,
