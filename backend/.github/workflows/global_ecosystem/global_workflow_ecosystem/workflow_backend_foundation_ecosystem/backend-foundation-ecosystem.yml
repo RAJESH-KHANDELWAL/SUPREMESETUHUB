@@ -1,0 +1,66 @@
+name: BACKEND FOUNDATION ECOSYSTEMS
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/compute/**"
+      - "backend/monitoring/**"
+      - "backend/network/**"
+      - "backend/hardware/**"
+      - "backend/os/**"
+      - "backend/py/**"
+      - "backend/php/**"
+      - "backend/test/global_test_ecosystem/test_global_compute_ecosystem.py"
+      - "backend/test/global_test_ecosystem/test_global_monitoring_ecosystem.py"
+      - "backend/test/global_test_ecosystem/test_global_network_ecosystem.py"
+      - "backend/test/global_test_ecosystem/test_google_network_ecosystem.py"
+      - "backend/test/global_test_ecosystem/test_google_hardware_ecosystem.py"
+      - "backend/test/global_test_ecosystem/test_google_os_ecosystem.py"
+      - "backend/test/global_test_ecosystem/global_py_ecosystem/test_google_py_ecosystem.py"
+      - "backend/test/global_test_ecosystem/global_php_ecosystem/test_google_php_ecosystem.php"
+      - "backend/test/test_global_hardware_ecosystem.py"
+      - ".github/workflows/backend-foundation-ecosystems.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python-foundations:
+    name: Python foundation ecosystem regression
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: python -m pip install "pytest>=8,<9"
+      - name: Run compute, monitoring, network, hardware and OS tests
+        env:
+          PYTHONPATH: .
+        run: |
+          python -m pytest -q \
+            backend/test/global_test_ecosystem/test_global_compute_ecosystem.py \
+            backend/test/global_test_ecosystem/test_global_monitoring_ecosystem.py \
+            backend/test/global_test_ecosystem/test_global_network_ecosystem.py \
+            backend/test/global_test_ecosystem/test_google_network_ecosystem.py \
+            backend/test/global_test_ecosystem/test_google_hardware_ecosystem.py \
+            backend/test/global_test_ecosystem/test_google_os_ecosystem.py \
+            backend/test/test_global_hardware_ecosystem.py \
+            backend/test/global_test_ecosystem/global_py_ecosystem/test_google_py_ecosystem.py
+
+  php-foundations:
+    name: PHP foundation ecosystem regression
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Lint Google PHP ecosystem adapter
+        run: php -l backend/php/global_ecosystem/global_php_ecosystem/google_php_ecosystem/GooglePhpEcosystemManager.php
+      - name: Run Google PHP ecosystem contract
+        run: php backend/test/global_test_ecosystem/global_php_ecosystem/test_google_php_ecosystem.php
