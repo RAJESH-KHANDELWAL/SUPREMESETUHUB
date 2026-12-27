@@ -1,0 +1,38 @@
+{
+  "module_id": "database",
+  "module_version": "1.0.0",
+  "layer": "backend_engine",
+  "scope": "backend",
+  "title": "Backend Engine — database",
+  "purpose": "Provide Backend Engine-specific database engine orchestration and provider execution integration while delegating canonical persistence, database contracts, and operational infrastructure to their owning layers.",
+  "responsibilities": [
+    "Coordinate database engine providers and their execution lifecycle.",
+    "Resolve configured database engine adapters through the Engine ecosystem.",
+    "Expose stable Backend Engine interfaces for database engine orchestration.",
+    "Delegate canonical persistence and connection ownership to backend/database/.",
+    "Respect Foundation contracts and Infrastructure operational boundaries."
+  ],
+  "exclusions": [
+    "Owning a second canonical application database or persistent database files.",
+    "Redefining Foundation database schemas, contracts, or transaction standards.",
+    "Replacing backend/database/DatabaseEngine or DatabaseService.",
+    "Owning Infrastructure connectivity, health checks, migrations, backups, or recovery."
+  ],
+  "counterparts": [
+    "backend/foundation/global_ecosystem/global_foundation_ecosystem/database/module.json",
+    "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/database/"
+  ],
+  "ownership_rules": [
+    "backend/database/ remains the canonical application database implementation.",
+    "Backend Foundation owns database contract enforcement.",
+    "Backend Infrastructure owns database operational adapters and health checks.",
+    "Backend Engine owns database engine orchestration and provider execution boundaries only.",
+    "Cross-layer assistance does not transfer ownership."
+  ],
+  "safety": {
+    "secrets_in_repository": false,
+    "privileged_operations_require_authorization": true,
+    "destructive_operations_require_explicit_approval": true
+  },
+  "implementation_status": "domain_scaffold_created_engine_provider_runtime_requires_verification"
+}
