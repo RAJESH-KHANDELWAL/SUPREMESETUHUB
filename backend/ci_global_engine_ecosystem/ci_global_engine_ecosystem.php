@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-/** Mirrored standalone GLOBAL ENGINE CI entry point. */
+/** Backend-owned standalone GLOBAL ENGINE CI entry point. */
 function fail(string $message, int $code = 2): void
 {
     fwrite(STDERR, "GLOBAL ENGINE CI ERROR: {$message}\n");
@@ -32,7 +32,7 @@ $pythonRunner = __DIR__ . DIRECTORY_SEPARATOR . 'ci_global_engine_ecosystem.py';
 if (!is_file($pythonRunner)) fail('Python CI runner is missing: ' . $pythonRunner);
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 
-echo "GLOBAL ENGINE CI: Python regression suite\n";
+echo "BACKEND GLOBAL ENGINE CI: Python regression suite\n";
 $pythonExit = runCommand([$python, $pythonRunner], $repoRoot);
 if ($pythonExit !== 0) fail('Python regression suite failed.', $pythonExit);
 
@@ -52,5 +52,5 @@ foreach ($phpFiles as $file) {
     $exitCode = runCommand([PHP_BINARY, '-l', $file], $repoRoot);
     if ($exitCode !== 0) fail('PHP syntax check failed: ' . $file, $exitCode);
 }
-echo "GLOBAL ENGINE ECOSYSTEM CI RESULT: PASS (Python tests + compilation + PHP syntax)\n";
+echo "BACKEND GLOBAL ENGINE ECOSYSTEM CI RESULT: PASS (Python tests + compilation + PHP syntax)\n";
 exit(0);
