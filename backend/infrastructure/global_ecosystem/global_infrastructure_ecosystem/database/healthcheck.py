@@ -17,21 +17,34 @@ class DatabaseInfrastructureService:
     """Check configured database connectivity without changing database contents."""
 
     def __init__(self, sqlite_service: Any | None = None) -> None:
-        # Inject the application's existing DatabaseService when its status is needed.
-        # Do not instantiate it here: DatabaseService.connect() can create a new file.
+        # Inject the application's existing DatabaseService. Check its current
+        # connection state before calling health(), because DatabaseService.health()
+        # can open SQLite and create the configured file when disconnected.
         self.sqlite_service = sqlite_service
 
     def check_sqlite_runtime(self) -> dict[str, Any]:
-        """Check an already-created SQLite service; never create one implicitly."""
+        """Check an already-connected SQLite service; never open it implicitly."""
         if self.sqlite_service is None:
             return {
                 "success": False,
                 "status": "NOT_CHECKED",
                 "engine": "SQLITE",
-                "reason": "Inject the existing DatabaseService instance to check it.",
+                "reason": "Inject the existing connected DatabaseService instance to check it.",
+                "connection_attempted": False,
                 "mutations_performed": False,
             }
         try:
+            service_status = self.sqlite_service.status()
+            if not bool(service_status.get("connected")):
+                return {
+                    "success": False,
+                    "status": "NOT_CONNECTED",
+                    "engine": "SQLITE",
+                    "reason": "The injected DatabaseService is not currently connected; no connection was opened.",
+                    "connection_attempted": False,
+                    "mutations_performed": False,
+                }
+
             result = self.sqlite_service.health()
             healthy = bool(result.get("healthy"))
             return {
@@ -39,6 +52,7 @@ class DatabaseInfrastructureService:
                 "status": "HEALTHY" if healthy else "UNHEALTHY",
                 "engine": "SQLITE",
                 "details": result,
+                "connection_attempted": True,
                 "mutations_performed": False,
             }
         except Exception as exc:
@@ -47,6 +61,7 @@ class DatabaseInfrastructureService:
                 "status": "CHECK_FAILED",
                 "engine": "SQLITE",
                 "error_type": type(exc).__name__,
+                "connection_attempted": False,
                 "mutations_performed": False,
             }
 
