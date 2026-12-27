@@ -1,0 +1,66 @@
+name: Backend Infrastructure Global Transport Layer Security Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_transport_layer_security_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_transport_layer_security_ecosystem/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-infrastructure-global-transport_layer_security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-transport_layer_security:
+    name: Validate Backend Global transport_layer_security Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python sources
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+
+      - name: Lint PHP manager
+        run: php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/global_ecosystem/global_transport_layer_security_ecosystem/manager.php
+
+      - name: Validate required ecosystem files
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          required = [
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/controller.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/healthcheck.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/model.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/service.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/global_ecosystem/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/global_ecosystem/global_transport_layer_security_ecosystem/README.md",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/global_ecosystem/global_transport_layer_security_ecosystem/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/global_ecosystem/global_transport_layer_security_ecosystem/manager.php",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/transport_layer_security/global_ecosystem/global_transport_layer_security_ecosystem/manager.py"
+          ]
+          missing = [path for path in required if not Path(path).is_file()]
+          if missing:
+              raise SystemExit("Missing required files:\n" + "\n".join(missing))
+          print(f"Validated {len(required)} required files.")
+          PY
