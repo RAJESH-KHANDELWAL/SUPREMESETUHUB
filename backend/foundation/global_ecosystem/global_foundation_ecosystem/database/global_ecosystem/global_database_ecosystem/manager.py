@@ -23,6 +23,7 @@ class BackendDatabaseGlobalFoundationEcosystemManager:
     def status(self):
         backend_path = self.repository_root / "backend/foundation/global_ecosystem/global_foundation_ecosystem/database/module.json"
         root_path = self.repository_root / self.ROOT_CONTRACT
+        counterpart_path = self.repository_root / self.COUNTERPART
         try:
             backend = json.loads(backend_path.read_text(encoding="utf-8"))
             root = json.loads(root_path.read_text(encoding="utf-8"))
@@ -41,6 +42,7 @@ class BackendDatabaseGlobalFoundationEcosystemManager:
                 and bool(root.get("responsibilities"))
                 and bool(root.get("ownership_rules"))
                 and isinstance(root.get("safety"), dict)
+                and counterpart_path.is_file()
             )
         except (OSError, json.JSONDecodeError):
             valid = False
