@@ -1,0 +1,49 @@
+name: BACKEND FOUNDATION GLOBAL RESECURITY ECOSYSTEM
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/resecurity/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_global_resecurity_ecosystem/workflow_backend_foundation_global_resecurity_ecosystem.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/resecurity/**"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py"
+      - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_global_resecurity_ecosystem/workflow_backend_foundation_global_resecurity_ecosystem.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-foundation-global-resecurity-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python_validation:
+    name: resecurity Python validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile resecurity foundation modules
+        run: python -m compileall -q backend/foundation/global_ecosystem/global_foundation_ecosystem/resecurity backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py
+
+  php_validation:
+    name: resecurity PHP validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Validate global foundation PHP manager
+        run: php -l backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php

@@ -1,0 +1,62 @@
+name: BACKEND FOUNDATION GLOBAL CORE ECOSYSTEM
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backend/foundation/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_global_core_ecosystem/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/foundation/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_foundation_global_core_ecosystem/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-foundation-global-core-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python_core_validation:
+    name: Backend foundation Python validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile backend foundation Python files
+        run: python -m compileall -q backend/foundation
+
+  php_core_validation:
+    name: Backend foundation PHP validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - name: Validate backend foundation PHP files
+        run: php -l backend/foundation/manager.php
+
+  foundation_contract_validation:
+    name: Backend foundation contract validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate architecture contract JSON
+        run: python -c "import json; from pathlib import Path; json.loads(Path('backend/foundation/architecture_contract.json').read_text(encoding='utf-8'))"
