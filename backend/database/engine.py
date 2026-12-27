@@ -7,11 +7,12 @@ Other database URL schemes are reported as unsupported until drivers
 and their lifecycle/transaction behavior are implemented.
 """
 
+from contextlib import contextmanager
 from datetime import datetime, timezone
 import os
 from pathlib import Path
 import sqlite3
-from typing import Optional
+from typing import Iterator, Optional
 
 from backend.database.service import DatabaseService
 
@@ -35,6 +36,7 @@ class DatabaseEngine:
         self.last_check = self._now()
         self.connection: Optional[sqlite3.Connection] = None
         self._database_service: Optional[DatabaseService] = None
+        self._transaction_active = False
 
     def _now(self) -> str:
         """Return current UTC timestamp."""
@@ -109,6 +111,9 @@ class DatabaseEngine:
 
     def disconnect(self) -> dict:
         """Disconnect the database engine."""
+        if self.connection is not None and self._transaction_active:
+            self.connection.rollback()
+            self._transaction_active = False
         if self._database_service is not None:
             self._database_service.close()
             self._database_service = None
@@ -129,12 +134,20 @@ class DatabaseEngine:
         return self.connection
 
     def execute(self, query: str, parameters: tuple = ()) -> sqlite3.Cursor:
-        """Execute a SQL statement and commit it."""
+        """Execute SQL; commit automatically only outside explicit transactions."""
         connection = self.ensure_connected()
-        cursor = connection.execute(query, parameters)
-        connection.commit()
-        self.last_check = self._now()
-        return cursor
+        try:
+            cursor = connection.execute(query, parameters)
+            if not self._transaction_active:
+                connection.commit()
+            self.last_check = self._now()
+            return cursor
+        except sqlite3.Error:
+            if self._transaction_active or connection.in_transaction:
+                connection.rollback()
+                self._transaction_active = False
+            self.last_check = self._now()
+            raise
 
     def executemany(
         self,
@@ -143,10 +156,68 @@ class DatabaseEngine:
     ) -> sqlite3.Cursor:
         """Execute a SQL statement against multiple parameter sets."""
         connection = self.ensure_connected()
-        cursor = connection.executemany(query, parameters)
-        connection.commit()
+        try:
+            cursor = connection.executemany(query, parameters)
+            if not self._transaction_active:
+                connection.commit()
+            self.last_check = self._now()
+            return cursor
+        except sqlite3.Error:
+            if self._transaction_active or connection.in_transaction:
+                connection.rollback()
+                self._transaction_active = False
+            self.last_check = self._now()
+            raise
+
+    def begin(self) -> dict:
+        """Begin an explicit transaction; reject accidental nested BEGIN calls."""
+        connection = self.ensure_connected()
+        if self._transaction_active or connection.in_transaction:
+            raise RuntimeError("A database transaction is already active.")
+        connection.execute("BEGIN")
+        self._transaction_active = True
         self.last_check = self._now()
-        return cursor
+        return {"success": True, "transaction_active": True}
+
+    def commit(self) -> dict:
+        """Commit the active transaction; fail clearly when none is active."""
+        connection = self.ensure_connected()
+        if not self._transaction_active:
+            raise RuntimeError("No active database transaction to commit.")
+        try:
+            connection.commit()
+        except sqlite3.Error:
+            connection.rollback()
+            self._transaction_active = False
+            self.last_check = self._now()
+            raise
+        self._transaction_active = False
+        self.last_check = self._now()
+        return {"success": True, "transaction_active": False}
+
+    def rollback(self) -> dict:
+        """Roll back the active transaction; fail clearly when none is active."""
+        connection = self.ensure_connected()
+        if not self._transaction_active:
+            raise RuntimeError("No active database transaction to roll back.")
+        connection.rollback()
+        self._transaction_active = False
+        self.last_check = self._now()
+        return {"success": True, "transaction_active": False}
+
+    @contextmanager
+    def transaction(self) -> Iterator[sqlite3.Connection]:
+        """Provide an atomic transaction scope with automatic commit/rollback."""
+        self.begin()
+        try:
+            yield self.ensure_connected()
+            self.commit()
+        except Exception:
+            if self.connection is not None and self._transaction_active:
+                self.connection.rollback()
+                self._transaction_active = False
+                self.last_check = self._now()
+            raise
 
     def fetch_one(
         self,
@@ -198,6 +269,7 @@ class DatabaseEngine:
             "database": "MAIN BASE FOUNDATION",
             "status": self._status,
             "connected": self.connected,
+            "transaction_active": self._transaction_active,
             "database_url": self._safe_database_url(),
             "last_check": self.last_check,
         }
