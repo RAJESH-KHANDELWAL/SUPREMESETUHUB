@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the repository-wide offline ENGINE ecosystem regression suite."""
+"""Run the backend-owned offline ENGINE ecosystem regression suite."""
 from __future__ import annotations
 
 import argparse
@@ -32,26 +32,9 @@ def main() -> int:
         print(f"GLOBAL ENGINE CI ERROR: {exc}", file=sys.stderr)
         return 2
 
-    mirrors = (
-        ("ci_global_engine_ecosystem/ci_global_engine_ecosystem.py",
-         "backend/ci_global_engine_ecosystem/ci_global_engine_ecosystem.py"),
-        ("ci_global_engine_ecosystem/ci_global_engine_ecosystem.php",
-         "backend/ci_global_engine_ecosystem/ci_global_engine_ecosystem.php"),
-        ("ci_global_engine_ecosystem/README.md",
-         "backend/ci_global_engine_ecosystem/README.md"),
-    )
-    for first, second in mirrors:
-        a, b = root / first, root / second
-        if not a.is_file() or not b.is_file():
-            print(f"GLOBAL ENGINE CI ERROR: Missing mirrored file: {first} / {second}", file=sys.stderr)
-            return 2
-        if a.read_bytes() != b.read_bytes():
-            print(f"GLOBAL ENGINE CI ERROR: Mirrored files differ: {first} / {second}", file=sys.stderr)
-            return 2
-
     missing = [p for p in TEST_PATHS if not (root / p).is_file()]
     if missing:
-        print("GLOBAL ENGINE CI ERROR: Required test files are missing:", file=sys.stderr)
+        print("GLOBAL ENGINE CI ERROR: Required backend test files are missing:", file=sys.stderr)
         for path in missing:
             print(f"  - {path}", file=sys.stderr)
         return 2
@@ -67,13 +50,13 @@ def main() -> int:
             return install.returncode
 
     command = [sys.executable, "-m", "pytest", "-q", *TEST_PATHS]
-    print("GLOBAL ENGINE ECOSYSTEM CI")
+    print("BACKEND GLOBAL ENGINE ECOSYSTEM CI")
     print(f"Repository: {root}")
     print("Coverage: provider hierarchy, package completeness, layer isolation, master catalog")
     print("Command:", " ".join(command))
     result = subprocess.run(command, cwd=root, check=False)
     if result.returncode:
-        print(f"GLOBAL ENGINE ECOSYSTEM CI RESULT: FAIL (exit code {result.returncode})")
+        print(f"BACKEND GLOBAL ENGINE ECOSYSTEM CI RESULT: FAIL (exit code {result.returncode})")
         return result.returncode
 
     compile_result = subprocess.run(
@@ -81,9 +64,9 @@ def main() -> int:
         cwd=root, check=False,
     )
     if compile_result.returncode:
-        print("GLOBAL ENGINE ECOSYSTEM CI RESULT: FAIL (Python compilation)", file=sys.stderr)
+        print("BACKEND GLOBAL ENGINE ECOSYSTEM CI RESULT: FAIL (Python compilation)", file=sys.stderr)
         return compile_result.returncode
-    print("GLOBAL ENGINE ECOSYSTEM CI RESULT: PASS (pytest + Python compilation)")
+    print("BACKEND GLOBAL ENGINE ECOSYSTEM CI RESULT: PASS (pytest + Python compilation)")
     return 0
 
 
