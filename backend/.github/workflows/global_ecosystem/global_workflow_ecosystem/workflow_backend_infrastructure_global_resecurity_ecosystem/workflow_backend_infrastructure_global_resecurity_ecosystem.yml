@@ -1,0 +1,38 @@
+name: Backend Infrastructure Global Resecurity Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/resecurity/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_resecurity_ecosystem/workflow_backend_infrastructure_global_resecurity_ecosystem.yml"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/resecurity/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_resecurity_ecosystem/workflow_backend_infrastructure_global_resecurity_ecosystem.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-infrastructure-global-resecurity-ecosystem
+  cancel-in-progress: true
+
+jobs:
+  validate-resecurity-scaffold:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
+      - name: Compile Python scaffold
+        run: python -m py_compile backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/resecurity/global_ecosystem/global_resecurity_ecosystem/manager.py
+      - name: Lint PHP scaffold
+        run: php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/resecurity/global_ecosystem/global_resecurity_ecosystem/manager.php
