@@ -1,0 +1,40 @@
+name: Backend Infrastructure Global Billing Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/billing/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_billing_ecosystem/**"
+
+jobs:
+  billing-structure-validation:
+    name: Validate Billing Component Structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Billing Python modules
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/billing
+
+      - name: Check required ecosystem files
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/billing"
+          test -f "$base/__init__.py"
+          test -f "$base/controller.py"
+          test -f "$base/model.py"
+          test -f "$base/service.py"
+          test -f "$base/global_ecosystem/__init__.py"
+          ecosystem="$base/global_ecosystem/global_billing_ecosystem"
+          test -f "$ecosystem/README.md"
+          test -f "$ecosystem/__init__.py"
+          test -f "$ecosystem/manager.py"
+          test -f "$ecosystem/manager.php"
