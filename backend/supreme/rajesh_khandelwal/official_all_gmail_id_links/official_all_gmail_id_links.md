@@ -26,4 +26,4 @@
    - Gmail compose: [Open Gmail compose](https://mail.google.com/mail/?view=cm&to=SUPPORT%40DRRAJESHKHANDELWALIBC.COM)
    - Direct email: [Send email](mailto:SUPPORT@DRRAJESHKHANDELWALIBC.COM)
 
-**Note:** Only the `@gmail.com` address is a Gmail-address entry. The five custom-domain addresses are email IDs; Gmail compose links do not confirm mailbox hosting.
+**Note:** Only the `@gmail.com` address is a Gmail-address entry. The five custom-domain addresses are email IDs. A Gmail compose link does not confirm which provider hosts a custom-domain mailbox.
