@@ -1,0 +1,54 @@
+name: Backend Infrastructure Global Email Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/email/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_email_ecosystem/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-email-ecosystem:
+    name: Validate Email Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile email ecosystem Python files
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/email
+
+      - name: Verify email ecosystem structure
+        shell: python
+        run: |
+          from pathlib import Path
+
+          root = Path("backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/email")
+          required_files = [
+              "__init__.py",
+              "connector_registry.py",
+              "controller.py",
+              "model.py",
+              "provider_connector.py",
+              "providers.py",
+              "service.py",
+              "global_ecosystem/__init__.py",
+              "global_ecosystem/global_email_ecosystem/README.md",
+              "global_ecosystem/global_email_ecosystem/__init__.py",
+              "global_ecosystem/global_email_ecosystem/manager.py",
+              "global_ecosystem/global_email_ecosystem/manager.php",
+          ]
+
+          missing = [relative for relative in required_files if not (root / relative).is_file()]
+          if missing:
+              raise SystemExit("Missing required email ecosystem files: " + ", ".join(missing))
+
+          print(f"Email ecosystem structure verified: {len(required_files)} required files found.")
