@@ -9,7 +9,7 @@ Purpose:
 - Preserve existing backend workflow definitions while their placement and dependencies are audited.
 
 GitHub Actions execution rule:
-- The eight YAML files copied here are reference/mirror copies only.
+- The twelve YAML files copied here are reference/mirror copies only.
 - Their active originals remain in the `backend/.github/workflows/` directory, where GitHub Actions discovers and executes backend workflows.
 - The non-standard `backend/.github/workflow/` mirror and the custom `backend/workflow/` source location no longer retain duplicate foundation YAML files.
 - The eight non-global Foundation and Infrastructure connection folders are organized at this directory's top level, alongside their corresponding Global Foundation and Global Infrastructure connection folders.
