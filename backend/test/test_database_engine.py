@@ -113,7 +113,7 @@ def test_transaction_rejects_nested_begin_and_cleans_up_failed_write(tmp_path):
         with pytest.raises(RuntimeError, match="already active"):
             engine.begin()
 
-        with pytest.raises(sqlite3.IntegrityError):
+        with pytest.raises(sqlite3.OperationalError):
             engine.execute("INSERT INTO missing_table (value) VALUES (?)", ("x",))
 
         assert engine.status()["transaction_active"] is False
