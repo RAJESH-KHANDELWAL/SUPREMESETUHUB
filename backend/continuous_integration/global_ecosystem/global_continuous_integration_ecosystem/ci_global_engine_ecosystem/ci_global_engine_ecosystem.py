@@ -9,8 +9,8 @@ from pathlib import Path
 
 ENGINE_ROOT = "backend/engine/global_ecosystem/global_engine_ecosystem"
 TEST_PATHS = (
-    "backend/test/test_global_engine_ecosystem.py",
-    "backend/test/test_global_engine_provider_hierarchy.py",
+    "backend/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem/test_global_engine_ecosystem.py",
+    "backend/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem/test_global_provider_engine_ecosystem.py",
     "backend/test/test_global_supreme_ecosystem_catalog.py",
 )
 
