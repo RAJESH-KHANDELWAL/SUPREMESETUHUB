@@ -36,6 +36,18 @@ echo "BACKEND GLOBAL ENGINE CI: Python regression suite\n";
 $pythonExit = runCommand([$python, $pythonRunner], $repoRoot);
 if ($pythonExit !== 0) fail('Python regression suite failed.', $pythonExit);
 
+$phpTestPaths = [
+    'backend/test/global_ecosystem/global_test_ecosystem/test_global_engine_ecosystem/test_global_engine_ecosystem.php',
+    'backend/test/global_ecosystem/global_test_ecosystem/test_global_provider_engine_ecosystem/test_global_provider_engine_ecosystem.php',
+];
+echo "BACKEND GLOBAL ENGINE CI: PHP structural regression tests\\n";
+foreach ($phpTestPaths as $testPath) {
+    $absoluteTestPath = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $testPath);
+    if (!is_file($absoluteTestPath)) fail('Required PHP test file is missing: ' . $testPath);
+    $testExit = runCommand([PHP_BINARY, $absoluteTestPath], $repoRoot);
+    if ($testExit !== 0) fail('PHP structural regression test failed: ' . $testPath, $testExit);
+}
+
 $scanRoot = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $engineRelative);
 $iterator = new RecursiveIteratorIterator(
     new RecursiveDirectoryIterator($scanRoot, FilesystemIterator::SKIP_DOTS)
