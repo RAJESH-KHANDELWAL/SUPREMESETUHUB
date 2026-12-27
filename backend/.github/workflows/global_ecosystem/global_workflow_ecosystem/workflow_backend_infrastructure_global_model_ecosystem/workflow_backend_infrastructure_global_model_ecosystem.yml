@@ -1,0 +1,77 @@
+name: Backend Infrastructure Global Model Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_model_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_model_ecosystem/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-infrastructure-global-model-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-model:
+    name: Validate Backend Global Model Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python sources
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+
+      - name: Lint PHP sources
+        run: |
+          php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/catalog.php
+          php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/relationships.php
+          php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/resources.php
+          php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/schemas.php
+          php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/validation.php
+
+      - name: Validate required ecosystem files
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          required = [
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/README.md",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/resource.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/README.md",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/catalog.php",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/catalog.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/relationships.php",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/relationships.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/resources.php",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/resources.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/schemas.php",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/schemas.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/validation.php",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/model/global_ecosystem/global_model_ecosystem/validation.py"
+          ]
+          missing = [path for path in required if not Path(path).is_file()]
+          if missing:
+              raise SystemExit("Missing required files:\n" + "\n".join(missing))
+          print(f"Validated {len(required)} required files.")
+          PY
