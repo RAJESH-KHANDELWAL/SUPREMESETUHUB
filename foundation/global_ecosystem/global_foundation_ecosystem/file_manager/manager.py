@@ -144,6 +144,25 @@ class FileManager:
                 )
             raise
 
+    def _missing_parent_directories(self, parent: Path) -> list:
+        """Return missing parent directories from nearest to farthest."""
+        missing = []
+        current = parent
+
+        while current != self.root and not current.exists():
+            missing.append(current)
+            current = current.parent
+
+        return missing
+
+    def _cleanup_created_directories(self, directories: list) -> None:
+        """Remove only newly-created empty directories, deepest first."""
+        for directory in directories:
+            try:
+                directory.rmdir()
+            except OSError:
+                pass
+
     # ==========================================================
     # CREATE
     # ==========================================================
@@ -170,6 +189,10 @@ class FileManager:
                 f"Item already exists: {path}"
             )
 
+        created_parents = self._missing_parent_directories(
+            target.parent
+        )
+
         try:
             target.mkdir(
                 parents=True,
@@ -187,17 +210,6 @@ class FileManager:
                 )
             )
 
-            self._audit(
-                "create",
-                entity_id,
-                relative_path,
-                subject_id,
-                "success",
-                "Directory created.",
-            )
-
-            return relative_path
-
         except Exception as error:
             if target.exists():
                 try:
@@ -205,6 +217,9 @@ class FileManager:
                 except OSError:
                     pass
 
+            self._cleanup_created_directories(
+                created_parents
+            )
             self._audit(
                 "create",
                 entity_id,
@@ -213,8 +228,20 @@ class FileManager:
                 "failed",
                 str(error),
             )
-
             raise
+
+        # Audit is deliberately outside the mutation rollback block:
+        # an audit outage must not delete an already-registered directory.
+        self._audit(
+            "create",
+            entity_id,
+            relative_path,
+            subject_id,
+            "success",
+            "Directory created.",
+        )
+
+        return relative_path
 
     def create_file(
         self,
@@ -239,6 +266,10 @@ class FileManager:
                 f"Item already exists: {path}"
             )
 
+        created_parents = self._missing_parent_directories(
+            target.parent
+        )
+
         try:
             target.parent.mkdir(
                 parents=True,
@@ -261,17 +292,6 @@ class FileManager:
                 )
             )
 
-            self._audit(
-                "create",
-                entity_id,
-                relative_path,
-                subject_id,
-                "success",
-                "File created.",
-            )
-
-            return relative_path
-
         except Exception as error:
             if target.exists():
                 try:
@@ -279,6 +299,9 @@ class FileManager:
                 except OSError:
                     pass
 
+            self._cleanup_created_directories(
+                created_parents
+            )
             self._audit(
                 "create",
                 entity_id,
@@ -287,8 +310,19 @@ class FileManager:
                 "failed",
                 str(error),
             )
-
             raise
+
+        # Audit failure is reported without rolling back committed data.
+        self._audit(
+            "create",
+            entity_id,
+            relative_path,
+            subject_id,
+            "success",
+            "File created.",
+        )
+
+        return relative_path
 
     # ==========================================================
     # READ
@@ -623,7 +657,11 @@ class FileManager:
         identity_id,
         subject_id,
     ) -> str:
-        """Copy an entity and register the new entity."""
+        """Copy an entity and register the copied root entity.
+
+        A directory copy is represented by one registry entry for its
+        root. Descendant paths are not independently registered here.
+        """
 
         source_entry = registry.require(
             source_entity_id
@@ -663,6 +701,10 @@ class FileManager:
                 f"{destination}"
             )
 
+        created_parents = self._missing_parent_directories(
+            destination_path.parent
+        )
+
         try:
             destination_path.parent.mkdir(
                 parents=True,
@@ -675,7 +717,6 @@ class FileManager:
                     destination_path,
                 )
                 entity_type = "directory"
-
             else:
                 shutil.copy2(
                     source_path,
@@ -696,29 +737,19 @@ class FileManager:
                 )
             )
 
-            self._audit(
-                "copy",
-                entity_id,
-                relative_path,
-                subject_id,
-                "success",
-                f"Copied from {source_path_value}.",
-            )
-
-            return relative_path
-
         except Exception as error:
             if destination_path.exists():
                 try:
                     if destination_path.is_dir():
-                        shutil.rmtree(
-                            destination_path
-                        )
+                        shutil.rmtree(destination_path)
                     else:
                         destination_path.unlink()
                 except OSError:
                     pass
 
+            self._cleanup_created_directories(
+                created_parents
+            )
             self._audit(
                 "copy",
                 entity_id,
@@ -727,8 +758,20 @@ class FileManager:
                 "failed",
                 str(error),
             )
-
             raise
+
+        # Keep audit outside rollback: the copy and registry entry
+        # are already committed at this point.
+        self._audit(
+            "copy",
+            entity_id,
+            relative_path,
+            subject_id,
+            "success",
+            f"Copied from {source_path_value}.",
+        )
+
+        return relative_path
 
     # ==========================================================
     # DELETE
