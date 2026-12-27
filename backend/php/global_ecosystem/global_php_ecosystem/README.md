@@ -22,6 +22,10 @@ The `php_backend_infrastructure_*_ecosystem/` directories provide the Backend PH
 
 Each module contains a same-name PHP descriptor file with its module name, layer, scope, language, and manifest metadata.
 
+## Database and engine modules
+
+The `php_backend_database_*`, `php_backend_engine_*`, and combined database/engine directories define the Backend PHP database and engine module boundaries, including their global counterparts. Each module contains a same-name PHP descriptor with its module name, scope, language, and manifest metadata.
+
 ## Connections
 
 The `*_connected/` directories define the directional PHP connection boundaries between Backend, Frontend, and Root at foundation, infrastructure, and global ecosystem levels. These connection directories are kept separate from the module directories.
