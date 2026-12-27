@@ -1,0 +1,66 @@
+name: Backend Infrastructure Global Load Balancer Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_load_balancer_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_load_balancer_ecosystem/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-infrastructure-global-load_balancer-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-load_balancer:
+    name: Validate Backend Global Load Balancer Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python sources
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+
+      - name: Lint PHP sources
+        run: |
+          php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/global_ecosystem/global_load_balancer_ecosystem/manager.php
+
+      - name: Validate required ecosystem files
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          required = [
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/controller.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/model.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/service.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/global_ecosystem/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/global_ecosystem/global_load_balancer_ecosystem/README.md",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/global_ecosystem/global_load_balancer_ecosystem/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/global_ecosystem/global_load_balancer_ecosystem/manager.php",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/load_balancer/global_ecosystem/global_load_balancer_ecosystem/manager.py"
+          ]
+          missing = [path for path in required if not Path(path).is_file()]
+          if missing:
+              raise SystemExit("Missing required files:\n" + "\n".join(missing))
+          print(f"Validated {len(required)} required files.")
+          PY
