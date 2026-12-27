@@ -495,6 +495,15 @@ class FileManager:
                 f"Destination already exists: {destination}"
             )
 
+        if (
+            source_path.is_dir()
+            and source_path in destination_path.parents
+        ):
+            raise ValueError(
+                "A directory cannot be moved or renamed "
+                "inside itself."
+            )
+
         try:
             destination_path.parent.mkdir(
                 parents=True,
@@ -588,6 +597,15 @@ class FileManager:
         if destination_path.exists():
             raise FileExistsError(
                 f"Destination already exists: {destination}"
+            )
+
+        if (
+            source_path.is_dir()
+            and source_path in destination_path.parents
+        ):
+            raise ValueError(
+                "A directory cannot be moved or renamed "
+                "inside itself."
             )
 
         try:
