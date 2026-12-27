@@ -1,0 +1,56 @@
+name: Backend Infrastructure Global Network Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/network/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_network_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/network/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_network_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-network-structure:
+    name: Validate Network structural scaffold
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Network Python package
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/network
+
+      - name: Verify required Network ecosystem structure
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          root = Path("backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/network")
+          ecosystem = root / "global_ecosystem"
+          package = ecosystem / "global_network_ecosystem"
+          required = [
+              root / "__init__.py",
+              root / "controller.py",
+              root / "model.py",
+              root / "service.py",
+              ecosystem / "__init__.py",
+              package / "README.md",
+              package / "__init__.py",
+              package / "manager.py",
+              package / "manager.php",
+          ]
+          missing = [str(path) for path in required if not path.is_file()]
+          if missing:
+              raise SystemExit("Missing required structure: " + ", ".join(missing))
+          print(f"Network structure verified: {len(required)} required files.")
+          PY
