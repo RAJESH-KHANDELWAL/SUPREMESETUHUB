@@ -18,7 +18,7 @@ class Foundation:
     def __init__(self):
         self.name = self.SYSTEM_NAME
         self.version = self.SYSTEM_VERSION
-        self.status = "active"
+        self.status = "inactive"
 
     def info(self) -> dict:
         """
