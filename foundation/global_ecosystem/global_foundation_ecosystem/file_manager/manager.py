@@ -707,11 +707,18 @@ class FileManager:
             else:
                 target.unlink()
 
-            # Remove the primary registry entity.
-            registry.remove(entity_id)
+            # Mark the primary entity missing before guarded removal.
+            registry.update(
+                entity_id,
+                status="missing",
+            )
+            registry.remove(
+                entity_id,
+                confirmation=f"REMOVE:{entity_id}",
+            )
 
             # Remove registered descendants when a directory
-            # is deleted.
+            # is deleted, using the registry's explicit guard.
             prefix = (
                 original_path.rstrip("/")
                 + "/"
@@ -721,12 +728,15 @@ class FileManager:
                 item_path = item["path"]
 
                 if item_path.startswith(prefix):
-                    try:
-                        registry.remove(
-                            item["entity_id"]
-                        )
-                    except KeyError:
-                        pass
+                    descendant_id = item["entity_id"]
+                    registry.update(
+                        descendant_id,
+                        status="missing",
+                    )
+                    registry.remove(
+                        descendant_id,
+                        confirmation=f"REMOVE:{descendant_id}",
+                    )
 
             self._audit(
                 "delete",
