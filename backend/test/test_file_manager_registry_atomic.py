@@ -1,8 +1,6 @@
 from __future__ import annotations
 
 import importlib
-from pathlib import Path
-
 import pytest
 
 from backend.database.engine import DatabaseEngine
@@ -167,5 +165,36 @@ def test_file_manager_reports_filesystem_rollback_failure(
         # The failure is explicit; the staged path remains available for reconciliation.
         assert (tmp_path / "renamed").is_dir()
         assert registry.require("root").path == "docs"
+    finally:
+        database.disconnect()
+
+
+
+@pytest.mark.parametrize("module_name,registry_class,entry_class", CASES)
+def test_file_manager_move_updates_entire_registered_subtree(
+    tmp_path, monkeypatch, module_name, registry_class, entry_class
+):
+    module = importlib.import_module(module_name)
+    database = DatabaseEngine("sqlite:///:memory:")
+    registry = registry_class(database=database)
+    monkeypatch.setattr(module, "registry", registry)
+    monkeypatch.setattr(module, "access_controller", AllowAllAccess())
+    monkeypatch.setattr(module, "audit_log", NoopAudit())
+
+    try:
+        nested = tmp_path / "source" / "nested"
+        nested.mkdir(parents=True)
+        (nested / "item.txt").write_text("data", encoding="utf-8")
+        registry.register(entry_class("root", "directory", "source", "owner"))
+        registry.register(entry_class("nested", "directory", "source/nested", "owner"))
+        registry.register(entry_class("item", "file", "source/nested/item.txt", "owner"))
+
+        manager = module.FileManager(str(tmp_path))
+        assert manager.move("root", "destination/source", "subject") == "destination/source"
+
+        assert (tmp_path / "destination" / "source" / "nested" / "item.txt").is_file()
+        assert registry.require("root").path == "destination/source"
+        assert registry.require("nested").path == "destination/source/nested"
+        assert registry.require("item").path == "destination/source/nested/item.txt"
     finally:
         database.disconnect()
