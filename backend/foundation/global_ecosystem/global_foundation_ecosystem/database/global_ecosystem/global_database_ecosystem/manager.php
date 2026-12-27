@@ -43,7 +43,7 @@ final class BackendDatabaseGlobalFoundationEcosystemManager {
             'component'=>self::COMPONENT,
             'implementation_operations_enabled'=>false,
             'implementation_status'=>'CONTRACT_AND_INTEGRATION_SCAFFOLD',
-            'root_contract'=>$rootPath,
+            'root_contract'=>self::ROOT_CONTRACT,
         ];
     }
 }
