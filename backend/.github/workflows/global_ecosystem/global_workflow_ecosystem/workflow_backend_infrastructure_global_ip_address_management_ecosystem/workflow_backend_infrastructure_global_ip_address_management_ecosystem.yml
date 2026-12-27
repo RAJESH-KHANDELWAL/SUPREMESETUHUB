@@ -1,0 +1,66 @@
+name: Backend Infrastructure Global IP Address Management Ecosystem
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_ip_address_management_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_ip_address_management_ecosystem/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-infrastructure-global-ip_address_management-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-ip_address_management:
+    name: Validate Backend Global IP Address Management Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python sources
+        run: python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+
+      - name: Lint PHP sources
+        run: |
+          php -l backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/global_ecosystem/global_ip_address_management_ecosystem/manager.php
+
+      - name: Validate required ecosystem files
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          required = [
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/controller.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/model.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/service.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/global_ecosystem/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/global_ecosystem/global_ip_address_management_ecosystem/README.md",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/global_ecosystem/global_ip_address_management_ecosystem/__init__.py",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/global_ecosystem/global_ip_address_management_ecosystem/manager.php",
+          "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/global_ecosystem/global_ip_address_management_ecosystem/manager.py"
+          ]
+          missing = [path for path in required if not Path(path).is_file()]
+          if missing:
+              raise SystemExit("Missing required files:\n" + "\n".join(missing))
+          print(f"Validated {len(required)} required files.")
+          PY
