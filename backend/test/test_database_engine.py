@@ -4,7 +4,7 @@ import sqlite3
 
 import pytest
 
-from backend.engine.database import DatabaseEngine
+from backend.database.engine import DatabaseEngine
 
 
 def test_connect_enables_foreign_keys_and_supports_in_memory_database():
@@ -57,3 +57,83 @@ def test_disconnect_is_idempotent(tmp_path):
     engine.connect()
     assert engine.disconnect()["connected"] is False
     assert engine.disconnect()["connected"] is False
+
+
+
+def test_explicit_transaction_commit_and_rollback(tmp_path):
+    engine = DatabaseEngine(f"sqlite:///{tmp_path / 'atomic.db'}")
+    try:
+        engine.execute("CREATE TABLE sample (value TEXT NOT NULL)")
+
+        engine.begin()
+        engine.execute("INSERT INTO sample (value) VALUES (?)", ("committed",))
+        assert engine.status()["transaction_active"] is True
+        engine.commit()
+        assert engine.status()["transaction_active"] is False
+
+        engine.begin()
+        engine.executemany(
+            "INSERT INTO sample (value) VALUES (?)",
+            [("rolled-back-one",), ("rolled-back-two",)],
+        )
+        engine.rollback()
+
+        rows = engine.fetch_all("SELECT value FROM sample ORDER BY value")
+        assert rows == [{"value": "committed"}]
+    finally:
+        engine.disconnect()
+
+
+def test_transaction_context_commits_on_success_and_rolls_back_on_error(tmp_path):
+    engine = DatabaseEngine(f"sqlite:///{tmp_path / 'context.db'}")
+    try:
+        engine.execute("CREATE TABLE sample (value TEXT NOT NULL)")
+
+        with engine.transaction():
+            engine.execute("INSERT INTO sample (value) VALUES (?)", ("kept",))
+
+        assert engine.fetch_all("SELECT value FROM sample") == [{"value": "kept"}]
+
+        with pytest.raises(RuntimeError):
+            with engine.transaction():
+                engine.execute("INSERT INTO sample (value) VALUES (?)", ("discarded",))
+                raise RuntimeError("force rollback")
+
+        assert engine.fetch_all("SELECT value FROM sample") == [{"value": "kept"}]
+        assert engine.status()["transaction_active"] is False
+    finally:
+        engine.disconnect()
+
+
+def test_transaction_rejects_nested_begin_and_cleans_up_failed_write(tmp_path):
+    engine = DatabaseEngine(f"sqlite:///{tmp_path / 'failure.db'}")
+    try:
+        engine.execute("CREATE TABLE sample (value TEXT NOT NULL)")
+        engine.begin()
+        with pytest.raises(RuntimeError, match="already active"):
+            engine.begin()
+
+        with pytest.raises(sqlite3.IntegrityError):
+            engine.execute("INSERT INTO missing_table (value) VALUES (?)", ("x",))
+
+        assert engine.status()["transaction_active"] is False
+        assert engine.fetch_all("SELECT value FROM sample") == []
+        with pytest.raises(RuntimeError, match="No active"):
+            engine.commit()
+    finally:
+        engine.disconnect()
+
+
+def test_disconnect_rolls_back_an_uncommitted_transaction(tmp_path):
+    database_path = tmp_path / "disconnect-rollback.db"
+    engine = DatabaseEngine(f"sqlite:///{database_path}")
+    engine.execute("CREATE TABLE sample (value TEXT NOT NULL)")
+    engine.begin()
+    engine.execute("INSERT INTO sample (value) VALUES (?)", ("uncommitted",))
+    engine.disconnect()
+
+    reopened = DatabaseEngine(f"sqlite:///{database_path}")
+    try:
+        assert reopened.fetch_all("SELECT value FROM sample") == []
+    finally:
+        reopened.disconnect()
