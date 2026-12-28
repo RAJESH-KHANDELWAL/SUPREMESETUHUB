@@ -971,4 +971,12 @@ IDENTITY = {
 
 def get_identity() -> dict:
     """Return an isolated copy of the canonical identity registry."""
-    return deepcopy(IDENTITY)
+    identity = deepcopy(IDENTITY)
+    identity["bada_business_referrals"] = get_bada_business_referrals()
+    return identity
+
+
+def get_bada_business_referrals():
+    """Return canonical owner-only Bada Business referral records."""
+    from backend.global_ecosystem.bada_business_ecosystem.referrals import list_owner_referrals
+    return list_owner_referrals()
