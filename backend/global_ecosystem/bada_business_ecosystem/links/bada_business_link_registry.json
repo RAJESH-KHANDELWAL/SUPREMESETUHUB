@@ -1505,7 +1505,70 @@
           "category": "community_course",
           "course_id": 3,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Low-investment entrepreneurship education course",
+            "audience": "Aspiring entrepreneurs with limited capital, side-hustle seekers, students and recent graduates",
+            "description": "A guide to 25 business ideas with a stated initial investment below INR 300000, covering market potential, setup and lean startup methods.",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 2399,
+              "displayed_original_price": 15000,
+              "displayed_discount_percent": 85,
+              "calculated_discount_percent": 84.0066666667,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Explore 25 low-investment business ideas across sectors",
+              "Assess market potential, target audiences and setup requirements",
+              "Apply lean startup methods to reduce costs",
+              "Conduct market research and basic financial planning",
+              "Understand initial legal considerations",
+              "Explore services, retail and digital product opportunities"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 305
+              },
+              {
+                "name": "Evaluating a Business Idea - Hit or Flop?",
+                "duration_seconds": 722
+              },
+              {
+                "name": "Tiffin Service",
+                "duration_seconds": 495
+              },
+              {
+                "name": "Independent Business Consultant (IBC) - Bada Business",
+                "duration_seconds": 773
+              },
+              {
+                "name": "Opening a Bakery",
+                "duration_seconds": 540
+              },
+              {
+                "name": "Papad Making Business",
+                "duration_seconds": 589
+              },
+              {
+                "name": "Photography",
+                "duration_seconds": 706
+              },
+              {
+                "name": "Soft Toys Manufacturing",
+                "duration_seconds": 430
+              }
+            ],
+            "visible_modules_duration_seconds": 4560,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_51_goal_based_financial_planning",
