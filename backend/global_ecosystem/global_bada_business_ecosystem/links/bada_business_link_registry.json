@@ -1059,7 +1059,79 @@
           "category": "community_course",
           "course_id": 105,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Stock market education course",
+            "audience": "Beginners included",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 1600,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 84,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Entering the stock market",
+              "Stocks versus fixed deposits",
+              "Investing in stocks",
+              "Market entry timing",
+              "Share and financial markets",
+              "Online trading",
+              "Futures, options and derivatives",
+              "NSE/BSE, Nifty 50 and Sensex",
+              "Trading styles",
+              "ETFs and commodities",
+              "Mutual funds",
+              "Trading and investing",
+              "Company analysis",
+              "Portfolio diversification"
+            ],
+            "included_in_combo_course_ids": [
+              158
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 424
+              },
+              {
+                "name": "Share Market and Financial Market",
+                "duration_seconds": 872
+              },
+              {
+                "name": "Equity",
+                "duration_seconds": 641
+              },
+              {
+                "name": "Stocks Vs FD",
+                "duration_seconds": 570
+              },
+              {
+                "name": "NSE/BSE, Nifty 50, & Sensex",
+                "duration_seconds": 837
+              },
+              {
+                "name": "Online Trading",
+                "duration_seconds": 662
+              },
+              {
+                "name": "Company Analysis",
+                "duration_seconds": 578
+              },
+              {
+                "name": "Company Strength Analysis",
+                "duration_seconds": 775
+              }
+            ],
+            "visible_modules_duration_seconds": 5359,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_104_solopreneurship",
