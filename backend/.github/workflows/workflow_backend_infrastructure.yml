@@ -6,7 +6,6 @@ on:
       - "backend/infrastructure/**"
       - "test/**"
       - "backend/test/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure_ecosystem/**"
       - ".github/workflows/workflow_backend_infrastructure.yml"
       - ".github/workflow/workflow_backend_infrastructure.yml"
       - "workflow/workflow_backend_infrastructure.yml"
@@ -19,7 +18,6 @@ on:
       - "backend/infrastructure/**"
       - "test/**"
       - "backend/test/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure_ecosystem/**"
       - ".github/workflows/workflow_backend_infrastructure.yml"
       - ".github/workflow/workflow_backend_infrastructure.yml"
       - "workflow/workflow_backend_infrastructure.yml"
@@ -62,7 +60,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure_ecosystem/ci_backend_infrastructure/ci_backend_infrastructure.py
+      - run: python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/global_py_ecosystem/py_backend_infrastructure/test_backend_infrastructure_ecosystem.py
   backend_php:
     name: Backend PHP tests
     runs-on: ubuntu-latest
@@ -72,4 +70,4 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure_ecosystem/ci_backend_infrastructure/ci_backend_infrastructure.php
+      - run: php backend/test/global_ecosystem/global_test_ecosystem/global_php_ecosystem/php_backend_infrastructure/test_backend_infrastructure_ecosystem.php
