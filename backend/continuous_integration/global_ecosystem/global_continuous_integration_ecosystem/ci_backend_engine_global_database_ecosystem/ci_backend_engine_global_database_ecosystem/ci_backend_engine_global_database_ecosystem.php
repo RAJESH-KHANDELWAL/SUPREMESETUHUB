@@ -4,7 +4,7 @@ declare(strict_types=1);
 $root = __DIR__;
 while (!is_file($root . '/backend/__init__.py')) { $parent = dirname($root); if ($parent === $root) { fwrite(STDERR, "Repository root not found.\n"); exit(2); } $root = $parent; }
 $sources = ["backend/engine/global_ecosystem/global_engine_ecosystem/database/global_ecosystem/global_database_ecosystem/manager.php"];
-$tests = [];
+$tests = ["backend/test/global_ecosystem/global_test_ecosystem/test_backend_engine_global_database_ecosystem/test_backend_engine_global_database_ecosystem.php"];
 $count = 0;
 foreach (array_merge($sources, $tests) as $relative) {
     $file = $root . '/' . $relative;
