@@ -5,10 +5,11 @@ on:
     paths:
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/rerecovery/**"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.*"
-      - "backend/test/test_backend_global_foundation_ecosystem*"
+      - "foundation/global_ecosystem/global_foundation_ecosystem/rerecovery/module.json"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_foundation_ecosystem/test_backend_global_foundation_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_foundation_ecosystem/test_backend_global_foundation_ecosystem.php"
       - "backend/test/test_frontend_global_foundation_ecosystem.py"
-      - "continuous_integration/ci_backend_rerecovery/**"
-      - "backend/continuous_integration/ci_backend_rerecovery/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_rerecovery/**"
       - ".github/workflows/workflow_backend_rerecovery.yml"
       - ".github/workflow/workflow_backend_rerecovery.yml"
       - "workflow/workflow_backend_rerecovery.yml"
@@ -20,10 +21,11 @@ on:
     paths:
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/rerecovery/**"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.*"
-      - "backend/test/test_backend_global_foundation_ecosystem*"
+      - "foundation/global_ecosystem/global_foundation_ecosystem/rerecovery/module.json"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_foundation_ecosystem/test_backend_global_foundation_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_foundation_ecosystem/test_backend_global_foundation_ecosystem.php"
       - "backend/test/test_frontend_global_foundation_ecosystem.py"
-      - "continuous_integration/ci_backend_rerecovery/**"
-      - "backend/continuous_integration/ci_backend_rerecovery/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_rerecovery/**"
       - ".github/workflows/workflow_backend_rerecovery.yml"
       - ".github/workflow/workflow_backend_rerecovery.yml"
       - "workflow/workflow_backend_rerecovery.yml"
@@ -45,7 +47,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python continuous_integration/ci_backend_rerecovery/ci_backend_rerecovery/ci_backend_rerecovery.py
+      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_rerecovery/ci_backend_rerecovery/ci_backend_rerecovery.py
   php:
     runs-on: ubuntu-latest
     steps:
@@ -54,4 +56,4 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php continuous_integration/ci_backend_rerecovery/ci_backend_rerecovery/ci_backend_rerecovery.php
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_rerecovery/ci_backend_rerecovery/ci_backend_rerecovery.php
