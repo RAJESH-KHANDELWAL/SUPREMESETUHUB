@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "ecosystem_id": "BADA_BUSINESS_LINK_REGISTRY",
   "provider": "Bada Business",
-  "generated_from": "Official-domain URL discovery plus existing owner-provided repository link records plus owner-provided 60-course community list supplied 2026-12-01",
-  "updated_on": "2026-12-01",
+  "generated_from": "Official-domain URL discovery plus existing owner-provided repository link records plus owner-provided 60-course community list supplied 2026-12-01; owner-provided course links supplied 2026-12-28",
+  "updated_on": "2026-12-28",
   "status": "LINK_CATALOG_ONLY",
   "verification_policy": "A URL being listed does not prove that a page is currently active, a program is available, a user is entitled to access it, or an official public API exists. Verify each destination with the provider before relying on availability.",
   "groups": [
@@ -900,6 +900,457 @@
           "category": "community_course",
           "course_id": 49,
           "source": "owner_provided_course_directory_2026_12_01",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_158_the_stock_market_masterclass",
+          "name": "The Stock Market Masterclass",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/158",
+          "category": "community_course",
+          "course_id": 158,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Stock Market Combo",
+            "sub_courses": [
+              {
+                "course_id": 105,
+                "name": "STOCK MARKET MASTERY"
+              },
+              {
+                "course_id": 112,
+                "name": "The Stock Market Mantra - Technical Analysis Simplified"
+              }
+            ],
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 5000,
+              "displayed_original_price": 25000,
+              "displayed_discount_percent": 80,
+              "coupon_supported": true
+            },
+            "technical_analysis_topics": [
+              "Different Types of Trading",
+              "Types of Income",
+              "Types of Markets & Instruments",
+              "Market Trade Analysis",
+              "Types of Charts",
+              "Different Types of Exit Strategies",
+              "Support or Resistance Trading",
+              "GFS Strategy",
+              "Wealth Creation Strategy",
+              "Online Resources for Stock Market"
+            ],
+            "stock_market_outcomes": [
+              "Entering the stock market",
+              "Stocks versus fixed deposits",
+              "Investing in stocks",
+              "Market entry timing",
+              "Share and financial markets",
+              "Online trading",
+              "Futures, options and derivatives",
+              "NSE/BSE, Nifty 50 and Sensex",
+              "Trading styles",
+              "ETFs and commodities",
+              "Mutual funds",
+              "Trading and investing",
+              "Company analysis",
+              "Portfolio diversification"
+            ],
+            "audience": "Beginners included",
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
+        },
+        {
+          "id": "community_2_15_business_ideas_under_20_lakhs",
+          "name": "15 Business Ideas under 20 Lakhs",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/2",
+          "category": "community_course",
+          "course_id": 2,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Business ideas course",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 3000,
+              "displayed_original_price": 20000,
+              "displayed_discount_percent": 85,
+              "coupon_supported": true
+            },
+            "business_ideas": [
+              "Theme-Based Restaurant",
+              "Virtual Kirana Store",
+              "Play School",
+              "Toy Shop",
+              "Laundry Business",
+              "Personalised Jewellery Business",
+              "Reiki Healing Business",
+              "Portable Furniture Business",
+              "Chemist Shop",
+              "Ayurvedic Wellness Centre",
+              "Bada Business Channel Partner",
+              "Car Accessories Business",
+              "PG Hostel",
+              "Salon",
+              "Hydroponic Farming & Live Salad Bar"
+            ],
+            "learning_topics": [
+              "Market research",
+              "Infrastructure requirements",
+              "Location requirements",
+              "ROI",
+              "Business mentoring"
+            ],
+            "advertised_investment_ceiling_inr": 2000000,
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 272
+              },
+              {
+                "name": "Importance of Business Mentoring",
+                "duration_seconds": 633
+              },
+              {
+                "name": "Play School",
+                "duration_seconds": 1131
+              },
+              {
+                "name": "Hydroponic Farming & Live Salad Bar",
+                "duration_seconds": 512
+              },
+              {
+                "name": "Portable Furniture Business",
+                "duration_seconds": 747
+              },
+              {
+                "name": "Theme-Based Restaurant",
+                "duration_seconds": 1123
+              },
+              {
+                "name": "Opening a Toyshop",
+                "duration_seconds": 1100
+              },
+              {
+                "name": "Ayurvedic Wellness Centre",
+                "duration_seconds": 513
+              }
+            ],
+            "visible_modules_duration_seconds": 6031,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
+        },
+        {
+          "id": "community_105_stock_market_mastery",
+          "name": "STOCK MARKET MASTERY",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/105",
+          "category": "community_course",
+          "course_id": 105,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Stock market education course",
+            "audience": "Beginners included",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 1600,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 84,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Entering the stock market",
+              "Stocks versus fixed deposits",
+              "Investing in stocks",
+              "Market entry timing",
+              "Share and financial markets",
+              "Online trading",
+              "Futures, options and derivatives",
+              "NSE/BSE, Nifty 50 and Sensex",
+              "Trading styles",
+              "ETFs and commodities",
+              "Mutual funds",
+              "Trading and investing",
+              "Company analysis",
+              "Portfolio diversification"
+            ],
+            "included_in_combo_course_ids": [
+              158
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 424
+              },
+              {
+                "name": "Share Market and Financial Market",
+                "duration_seconds": 872
+              },
+              {
+                "name": "Equity",
+                "duration_seconds": 641
+              },
+              {
+                "name": "Stocks Vs FD",
+                "duration_seconds": 570
+              },
+              {
+                "name": "NSE/BSE, Nifty 50, & Sensex",
+                "duration_seconds": 837
+              },
+              {
+                "name": "Online Trading",
+                "duration_seconds": 662
+              },
+              {
+                "name": "Company Analysis",
+                "duration_seconds": 578
+              },
+              {
+                "name": "Company Strength Analysis",
+                "duration_seconds": 775
+              }
+            ],
+            "visible_modules_duration_seconds": 5359,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
+        },
+        {
+          "id": "community_104_solopreneurship",
+          "name": "SOLOPRENEURSHIP",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/104",
+          "category": "community_course",
+          "course_id": 104,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Solopreneurship and freelancing course",
+            "audience": "Solopreneurs, freelancers and aspiring small business owners",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 2600,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 74,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Types of freelancing opportunities",
+              "Skills required for solopreneurship",
+              "Starting a solopreneurship business",
+              "Office setup",
+              "50+ freelancing professions",
+              "Building client portfolios and managing websites",
+              "Client acquisition for project work",
+              "Pricing and negotiation strategies",
+              "Business scaling"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 622
+              },
+              {
+                "name": "Types of Solopreneurs",
+                "duration_seconds": 645
+              },
+              {
+                "name": "Skills to be a Solopreneur",
+                "duration_seconds": 722
+              },
+              {
+                "name": "50+ Freelance Professions",
+                "duration_seconds": 986
+              },
+              {
+                "name": "Starting as a Solopreneur",
+                "duration_seconds": 503
+              },
+              {
+                "name": "Solopreneur - Office Setup",
+                "duration_seconds": 660
+              },
+              {
+                "name": "How to Get Clients?",
+                "duration_seconds": 1180
+              },
+              {
+                "name": "How to Build a Client Portfolio?",
+                "duration_seconds": 558
+              }
+            ],
+            "visible_modules_duration_seconds": 5876,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
+        },
+        {
+          "id": "community_91_how_to_manage_finance",
+          "name": "How to Manage Finance",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/91",
+          "category": "community_course",
+          "course_id": 91,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Personal finance education course",
+            "audience": "People seeking to manage personal finances",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 1000,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 90,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Personal finance concepts and categories",
+              "Money management",
+              "Expense management",
+              "Credit card usage",
+              "Interest earnings",
+              "Personal finance tools",
+              "Children's higher education planning",
+              "Taxation process",
+              "Family insurance policy selection",
+              "Personal finance applications",
+              "Savings and investments"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 439
+              },
+              {
+                "name": "Personal Finance and its Management",
+                "duration_seconds": 486
+              },
+              {
+                "name": "How to Manage Your Expenses?",
+                "duration_seconds": 495
+              },
+              {
+                "name": "House - Buying Vs. Renting",
+                "duration_seconds": 770
+              },
+              {
+                "name": "Whether to Buy a Car or Not?",
+                "duration_seconds": 593
+              },
+              {
+                "name": "Higher Education Planning for Your Children",
+                "duration_seconds": 459
+              },
+              {
+                "name": "How to Overcome Debt Trap?",
+                "duration_seconds": 475
+              },
+              {
+                "name": "Taxes Imposed on an Individual",
+                "duration_seconds": 654
+              }
+            ],
+            "visible_modules_duration_seconds": 4371,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
+        },
+        {
+          "id": "community_28_debt_management",
+          "name": "DEBT MANAGEMENT",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/28",
+          "category": "community_course",
+          "course_id": 28,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_7_all_about_mutual_funds",
+          "name": "ALL ABOUT MUTUAL FUNDS",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/7",
+          "category": "community_course",
+          "course_id": 7,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_35_dropshipping",
+          "name": "DROPSHIPPING",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/35",
+          "category": "community_course",
+          "course_id": 35,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_3_25_business_ideas_under_3_lakhs",
+          "name": "25 Business Ideas Under 3 Lakhs",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/3",
+          "category": "community_course",
+          "course_id": 3,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_51_goal_based_financial_planning",
+          "name": "GOAL BASED FINANCIAL PLANNING",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/51",
+          "category": "community_course",
+          "course_id": 51,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_47_raising_capital_the_complete_guide_for_entrepreneurs",
+          "name": "Raising Capital: The Complete Guide for Entrepreneurs",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/47",
+          "category": "community_course",
+          "course_id": 47,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_45_finance_for_non_finance",
+          "name": "FINANCE FOR NON FINANCE",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/45",
+          "category": "community_course",
+          "course_id": 45,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_112_the_stock_market_mantra_technical_analysis_simplified",
+          "name": "The Stock Market Mantra - Technical Analysis Simplified",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/112",
+          "category": "community_course",
+          "course_id": 112,
+          "source": "owner_provided_course_directory_2026_12_28",
           "verification_status": "owner_provided_url_access_not_verified"
         }
       ]
