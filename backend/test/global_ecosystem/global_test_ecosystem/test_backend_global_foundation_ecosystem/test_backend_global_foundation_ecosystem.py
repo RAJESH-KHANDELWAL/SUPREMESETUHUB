@@ -12,7 +12,7 @@ class BackendGlobalFoundationEcosystemTests(unittest.TestCase):
         self.assertEqual(report["name"],"BACKEND GLOBAL FOUNDATION ECOSYSTEM")
         self.assertEqual(report["expected_domain_count"],14)
         self.assertEqual(report["present_domain_count"],14)
-        self.assertEqual(report["implementation_status"],"STRUCTURE_SCAFFOLD_ONLY")
+        self.assertEqual(report["implementation_status"],"MIXED_INTEGRATION_AND_SCAFFOLD")
         self.assertFalse(report["provider_operations_enabled"])
     def test_global_foundation_php_bridge_exists(self):
         package=next(p / "backend/foundation" for p in Path(__file__).resolve().parents if (p / "backend/foundation/manager.py").is_file())/"global_ecosystem"/"global_foundation_ecosystem"
@@ -23,8 +23,8 @@ def test_manager_contract():
     report = get_manager().health()
     assert report["name"] == "BACKEND GLOBAL FOUNDATION ECOSYSTEM"
     assert isinstance(report.get("checks"), dict)
-    assert report["expected_domain_count"] == 14
-    assert report["present_domain_count"] == 14
+    assert report["expected_domain_count"] == 22
+    assert report["present_domain_count"] == 22
     assert report["provider_operations_enabled"] is False
 
 from backend.test.test_frontend_global_foundation_ecosystem import FrontendGlobalFoundationEcosystemTests
