@@ -1433,7 +1433,70 @@
           "category": "community_course",
           "course_id": 35,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Dropshipping business education course",
+            "audience": "Aspiring e-commerce entrepreneurs",
+            "description": "How to start an online store selling products supplied by other businesses without holding physical inventory.",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 2000,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 80,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Steps to start a dropshipping business",
+              "Product research",
+              "Website design",
+              "Online store creation",
+              "Adding and customising products",
+              "Generating sales",
+              "Facebook advertising"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 562
+              },
+              {
+                "name": "How to Start a Dropshipping Business?",
+                "duration_seconds": 474
+              },
+              {
+                "name": "How to Create an Online Store?",
+                "duration_seconds": 905
+              },
+              {
+                "name": "Designing Website for Dropshipping",
+                "duration_seconds": 1456
+              },
+              {
+                "name": "Adding & Customising Products",
+                "duration_seconds": 1041
+              },
+              {
+                "name": "Product Research for Dropshipping Business",
+                "duration_seconds": 481
+              },
+              {
+                "name": "Generating Sales in Dropshipping",
+                "duration_seconds": 368
+              },
+              {
+                "name": "How to Advertise on Facebook for Dropshipping?",
+                "duration_seconds": 1116
+              }
+            ],
+            "visible_modules_duration_seconds": 6403,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_3_25_business_ideas_under_3_lakhs",
