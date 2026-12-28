@@ -973,7 +973,84 @@
           "category": "community_course",
           "course_id": 2,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Business ideas course",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 3000,
+              "displayed_original_price": 20000,
+              "displayed_discount_percent": 85,
+              "coupon_supported": true
+            },
+            "business_ideas": [
+              "Theme-Based Restaurant",
+              "Virtual Kirana Store",
+              "Play School",
+              "Toy Shop",
+              "Laundry Business",
+              "Personalised Jewellery Business",
+              "Reiki Healing Business",
+              "Portable Furniture Business",
+              "Chemist Shop",
+              "Ayurvedic Wellness Centre",
+              "Bada Business Channel Partner",
+              "Car Accessories Business",
+              "PG Hostel",
+              "Salon",
+              "Hydroponic Farming & Live Salad Bar"
+            ],
+            "learning_topics": [
+              "Market research",
+              "Infrastructure requirements",
+              "Location requirements",
+              "ROI",
+              "Business mentoring"
+            ],
+            "advertised_investment_ceiling_inr": 2000000,
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 272
+              },
+              {
+                "name": "Importance of Business Mentoring",
+                "duration_seconds": 633
+              },
+              {
+                "name": "Play School",
+                "duration_seconds": 1131
+              },
+              {
+                "name": "Hydroponic Farming & Live Salad Bar",
+                "duration_seconds": 512
+              },
+              {
+                "name": "Portable Furniture Business",
+                "duration_seconds": 747
+              },
+              {
+                "name": "Theme-Based Restaurant",
+                "duration_seconds": 1123
+              },
+              {
+                "name": "Opening a Toyshop",
+                "duration_seconds": 1100
+              },
+              {
+                "name": "Ayurvedic Wellness Centre",
+                "duration_seconds": 513
+              }
+            ],
+            "visible_modules_duration_seconds": 6031,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_105_stock_market_mastery",
