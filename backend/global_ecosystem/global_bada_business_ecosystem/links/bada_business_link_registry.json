@@ -909,7 +909,62 @@
           "category": "community_course",
           "course_id": 158,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Stock Market Combo",
+            "sub_courses": [
+              {
+                "course_id": 105,
+                "name": "STOCK MARKET MASTERY"
+              },
+              {
+                "course_id": 112,
+                "name": "The Stock Market Mantra - Technical Analysis Simplified"
+              }
+            ],
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 5000,
+              "displayed_original_price": 25000,
+              "displayed_discount_percent": 80,
+              "coupon_supported": true
+            },
+            "technical_analysis_topics": [
+              "Different Types of Trading",
+              "Types of Income",
+              "Types of Markets & Instruments",
+              "Market Trade Analysis",
+              "Types of Charts",
+              "Different Types of Exit Strategies",
+              "Support or Resistance Trading",
+              "GFS Strategy",
+              "Wealth Creation Strategy",
+              "Online Resources for Stock Market"
+            ],
+            "stock_market_outcomes": [
+              "Entering the stock market",
+              "Stocks versus fixed deposits",
+              "Investing in stocks",
+              "Market entry timing",
+              "Share and financial markets",
+              "Online trading",
+              "Futures, options and derivatives",
+              "NSE/BSE, Nifty 50 and Sensex",
+              "Trading styles",
+              "ETFs and commodities",
+              "Mutual funds",
+              "Trading and investing",
+              "Company analysis",
+              "Portfolio diversification"
+            ],
+            "audience": "Beginners included",
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_2_15_business_ideas_under_20_lakhs",
