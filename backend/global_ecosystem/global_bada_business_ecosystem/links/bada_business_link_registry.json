@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "ecosystem_id": "BADA_BUSINESS_LINK_REGISTRY",
   "provider": "Bada Business",
-  "generated_from": "Official-domain URL discovery plus existing owner-provided repository link records plus owner-provided 60-course community list supplied 2026-12-01",
-  "updated_on": "2026-12-01",
+  "generated_from": "Official-domain URL discovery plus existing owner-provided repository link records plus owner-provided 60-course community list supplied 2026-12-01; owner-provided course links supplied 2026-12-28",
+  "updated_on": "2026-12-28",
   "status": "LINK_CATALOG_ONLY",
   "verification_policy": "A URL being listed does not prove that a page is currently active, a program is available, a user is entitled to access it, or an official public API exists. Verify each destination with the provider before relying on availability.",
   "groups": [
@@ -900,6 +900,123 @@
           "category": "community_course",
           "course_id": 49,
           "source": "owner_provided_course_directory_2026_12_01",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_158_the_stock_market_masterclass",
+          "name": "The Stock Market Masterclass",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/158",
+          "category": "community_course",
+          "course_id": 158,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_2_15_business_ideas_under_20_lakhs",
+          "name": "15 Business Ideas under 20 Lakhs",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/2",
+          "category": "community_course",
+          "course_id": 2,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_105_stock_market_mastery",
+          "name": "STOCK MARKET MASTERY",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/105",
+          "category": "community_course",
+          "course_id": 105,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_104_solopreneurship",
+          "name": "SOLOPRENEURSHIP",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/104",
+          "category": "community_course",
+          "course_id": 104,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_91_how_to_manage_finance",
+          "name": "How to Manage Finance",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/91",
+          "category": "community_course",
+          "course_id": 91,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_28_debt_management",
+          "name": "DEBT MANAGEMENT",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/28",
+          "category": "community_course",
+          "course_id": 28,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_7_all_about_mutual_funds",
+          "name": "ALL ABOUT MUTUAL FUNDS",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/7",
+          "category": "community_course",
+          "course_id": 7,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_35_dropshipping",
+          "name": "DROPSHIPPING",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/35",
+          "category": "community_course",
+          "course_id": 35,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_3_25_business_ideas_under_3_lakhs",
+          "name": "25 Business Ideas Under 3 Lakhs",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/3",
+          "category": "community_course",
+          "course_id": 3,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_51_goal_based_financial_planning",
+          "name": "GOAL BASED FINANCIAL PLANNING",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/51",
+          "category": "community_course",
+          "course_id": 51,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_47_raising_capital_the_complete_guide_for_entrepreneurs",
+          "name": "Raising Capital: The Complete Guide for Entrepreneurs",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/47",
+          "category": "community_course",
+          "course_id": 47,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_45_finance_for_non_finance",
+          "name": "FINANCE FOR NON FINANCE",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/45",
+          "category": "community_course",
+          "course_id": 45,
+          "source": "owner_provided_course_directory_2026_12_28",
+          "verification_status": "owner_provided_url_access_not_verified"
+        },
+        {
+          "id": "community_112_the_stock_market_mantra_technical_analysis_simplified",
+          "name": "The Stock Market Mantra - Technical Analysis Simplified",
+          "url": "https://badabusinesscommunity.akamai.net.in/new-courses/112",
+          "category": "community_course",
+          "course_id": 112,
+          "source": "owner_provided_course_directory_2026_12_28",
           "verification_status": "owner_provided_url_access_not_verified"
         }
       ]
