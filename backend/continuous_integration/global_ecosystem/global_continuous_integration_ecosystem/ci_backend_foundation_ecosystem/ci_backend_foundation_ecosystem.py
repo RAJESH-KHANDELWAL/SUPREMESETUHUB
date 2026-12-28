@@ -2,7 +2,7 @@
 """BACKEND FOUNDATION ECOSYSTEM PY CI entry point."""
 from pathlib import Path
 import subprocess, sys
-TEST = "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_foundation/test_backend_foundation_ecosystem.py"
+TEST = "backend/test/global_ecosystem/global_test_ecosystem/test_backend_foundation_ecosystem/test_backend_foundation_ecosystem.py"
 def main():
     root = next((p for p in (Path(__file__).resolve().parent, *Path(__file__).resolve().parents) if (p / "backend/infrastructure/manager.py").is_file()), None)
     if root is None or not (root / TEST).is_file():
