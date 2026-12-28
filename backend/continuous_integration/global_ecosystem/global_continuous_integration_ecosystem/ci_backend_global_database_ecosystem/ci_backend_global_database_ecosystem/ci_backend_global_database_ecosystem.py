@@ -25,6 +25,8 @@ def main() -> int:
         "print('BACKEND GLOBAL DATABASE ECOSYSTEM structural check: PASS')"
     )
     result = subprocess.run([sys.executable, "-c", check], cwd=ROOT, check=False)
+    if result.returncode == 0:
+        result = subprocess.run([sys.executable, "-m", "pytest", "-q", "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_database_ecosystem/test_global_database_manager.py", "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_database_ecosystem/test_global_database_registry.py"], cwd=ROOT, check=False)
     print("BACKEND GLOBAL DATABASE ECOSYSTEM PYTHON CI: " + ("PASS" if result.returncode == 0 else "FAIL"))
     return result.returncode
 
