@@ -1140,7 +1140,71 @@
           "category": "community_course",
           "course_id": 104,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Solopreneurship and freelancing course",
+            "audience": "Solopreneurs, freelancers and aspiring small business owners",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 2600,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 74,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Types of freelancing opportunities",
+              "Skills required for solopreneurship",
+              "Starting a solopreneurship business",
+              "Office setup",
+              "50+ freelancing professions",
+              "Building client portfolios and managing websites",
+              "Client acquisition for project work",
+              "Pricing and negotiation strategies",
+              "Business scaling"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 622
+              },
+              {
+                "name": "Types of Solopreneurs",
+                "duration_seconds": 645
+              },
+              {
+                "name": "Skills to be a Solopreneur",
+                "duration_seconds": 722
+              },
+              {
+                "name": "50+ Freelance Professions",
+                "duration_seconds": 986
+              },
+              {
+                "name": "Starting as a Solopreneur",
+                "duration_seconds": 503
+              },
+              {
+                "name": "Solopreneur - Office Setup",
+                "duration_seconds": 660
+              },
+              {
+                "name": "How to Get Clients?",
+                "duration_seconds": 1180
+              },
+              {
+                "name": "How to Build a Client Portfolio?",
+                "duration_seconds": 558
+              }
+            ],
+            "visible_modules_duration_seconds": 5876,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_91_how_to_manage_finance",
