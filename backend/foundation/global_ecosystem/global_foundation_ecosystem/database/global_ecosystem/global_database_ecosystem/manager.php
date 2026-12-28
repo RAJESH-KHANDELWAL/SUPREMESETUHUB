@@ -10,7 +10,7 @@ final class BackendDatabaseGlobalFoundationEcosystemManager {
     private function repositoryRoot(): ?string {
         $directory = __DIR__;
         while ($directory !== dirname($directory)) {
-            if (is_file($directory.'/'.self::ROOT_CONTRACT)) {
+            if (is_file($directory.'/backend/'.self::ROOT_CONTRACT) && is_file($directory.'/'.self::ROOT_CONTRACT)) {
                 return $directory;
             }
             $directory = dirname($directory);

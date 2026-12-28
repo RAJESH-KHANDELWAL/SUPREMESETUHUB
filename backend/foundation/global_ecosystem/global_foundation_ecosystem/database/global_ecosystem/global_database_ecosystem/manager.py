@@ -16,7 +16,7 @@ class BackendDatabaseGlobalFoundationEcosystemManager:
 
     def _find_repository_root(self):
         for parent in self.package_root.parents:
-            if (parent / self.ROOT_CONTRACT).is_file():
+            if (parent / "backend" / self.ROOT_CONTRACT).is_file() and (parent / self.ROOT_CONTRACT).is_file():
                 return parent
         raise RuntimeError("Repository root for Backend Database Ecosystem could not be located")
 
