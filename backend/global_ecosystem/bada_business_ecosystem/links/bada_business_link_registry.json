@@ -1288,7 +1288,71 @@
           "category": "community_course",
           "course_id": 28,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Debt management education course",
+            "audience": "Entrepreneurs and solopreneurs",
+            "description": "Strategies and frameworks for managing business debt and loans effectively, including debt structuring and avoiding debt traps.",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 2000,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 80,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Meaning of debt",
+              "Debt instruments and schemes",
+              "Debt raising processes and steps",
+              "Maintaining a high credit score",
+              "Debt financing",
+              "Debt settlement",
+              "Debt management",
+              "Debt consolidation"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 315
+              },
+              {
+                "name": "Debt",
+                "duration_seconds": 768
+              },
+              {
+                "name": "Debt Instruments",
+                "duration_seconds": 852
+              },
+              {
+                "name": "Debt Schemes",
+                "duration_seconds": 708
+              },
+              {
+                "name": "Government Schemes",
+                "duration_seconds": 754
+              },
+              {
+                "name": "Debt Raising - Processes & Steps",
+                "duration_seconds": 613
+              },
+              {
+                "name": "Bank Loan",
+                "duration_seconds": 759
+              },
+              {
+                "name": "Sanction Letter for Loan",
+                "duration_seconds": 741
+              }
+            ],
+            "visible_modules_duration_seconds": 5510,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_7_all_about_mutual_funds",
@@ -1297,7 +1361,70 @@
           "category": "community_course",
           "course_id": 7,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Mutual fund education course",
+            "audience": "People learning about mutual fund investing",
+            "description": "Introduction to pursuing financial goals through mutual funds, diversification and investment options.",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 3000,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 70,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Mutual funds and how to invest",
+              "Factors to consider when investing",
+              "Regular versus direct plans",
+              "Mutual fund categories",
+              "Mutual fund facilities",
+              "Hybrid fund categories",
+              "Systematic Investment Plans (SIP)"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 476
+              },
+              {
+                "name": "Mutual Funds - Meaning and Benefits",
+                "duration_seconds": 852
+              },
+              {
+                "name": "Ways to Invest in Mutual Funds",
+                "duration_seconds": 797
+              },
+              {
+                "name": "Direct Vs Regular Plans",
+                "duration_seconds": 627
+              },
+              {
+                "name": "Growth Vs Dividend Options",
+                "duration_seconds": 530
+              },
+              {
+                "name": "How to Choose a Mutual Fund?",
+                "duration_seconds": 465
+              },
+              {
+                "name": "Categories of Mutual Funds",
+                "duration_seconds": 483
+              },
+              {
+                "name": "Types of Equity Mutual Funds",
+                "duration_seconds": 761
+              }
+            ],
+            "visible_modules_duration_seconds": 4991,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_35_dropshipping",
