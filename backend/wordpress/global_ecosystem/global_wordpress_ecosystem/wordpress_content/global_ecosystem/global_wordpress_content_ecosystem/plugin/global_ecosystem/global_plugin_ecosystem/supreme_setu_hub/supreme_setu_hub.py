@@ -4,7 +4,7 @@ from __future__ import annotations
 HUB_NAME = "SUPREMESETUHUB"
 HUB_LABEL = "👑 SUPREMESETUHUB 👑"
 HUB_BRAND = "👑 DR RAJESH KHANDELWAL IBC 👑"
-WORDPRESS_ENTRYPOINT = "supremesetuhub.php"
+WORDPRESS_ENTRYPOINT = "supreme_setu_hub.php"
 WORDPRESS_MENU = {
     "type": "top_level",
     "slug": "supremesetuhub",
@@ -12,7 +12,7 @@ WORDPRESS_MENU = {
     "capability": "manage_options",
     "icon": "custom-crown-svg-base64",
     "version": "1.3.4",
-    "integrated_connector": "supremesetuhub_api_catalog_connector.php",
+    "integrated_connector": "supreme_setu_hub.php",
     "legacy_standalone_connector": False,
     "dashboard_slug": "supremesetuhub-dashboard",
     "dashboard_label": "👑 Dashboard 👑",
@@ -39,4 +39,23 @@ def hub_manifest() -> dict:
         "wordpress_menu": WORDPRESS_MENU,
         "companion_plugin": COMPANION_PLUGIN,
         "plugins": PLUGINS,
+    }
+
+
+"""Python companion manifest for the SUPREMESETUHUB WordPress connector.
+
+WordPress executes the PHP connector. This module is intended for the Python
+backend and does not run inside WordPress.
+"""
+HUB_NAME = "SUPREMESETUHUB"
+CONNECTOR_NAME = "WordPress"
+STATUS_ENDPOINT = "/wp-json/supremesetuhub/v1/connector-status"
+
+def connector_manifest() -> dict:
+    return {
+        "hub": HUB_NAME,
+        "connector": CONNECTOR_NAME,
+        "php_runtime_file": "supreme_setu_hub.php",
+        "status_endpoint": STATUS_ENDPOINT,
+        "wordpress_runtime": "PHP",
     }

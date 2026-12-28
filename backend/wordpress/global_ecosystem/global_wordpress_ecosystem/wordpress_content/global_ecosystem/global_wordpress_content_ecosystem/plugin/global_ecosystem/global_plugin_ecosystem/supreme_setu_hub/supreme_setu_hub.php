@@ -1,5 +1,103 @@
 <?php
 /**
+ * Plugin Name: SUPREMESETUHUB
+ * Description: Central WordPress integration hub for SUPREME and the DR RAJESH KHANDELWAL IBC plugin.
+ * Version: 1.3.7
+ * Author: 👑 DR RAJESH KHANDELWAL IBC 👑
+ * Text Domain: supremesetuhub
+ */
+if (!defined('ABSPATH')) { exit; }
+
+define('SUPREMESETUHUB_VERSION', '1.3.7');
+define('SUPREMESETUHUB_DIR', plugin_dir_path(__FILE__));
+define('SUPREMESETUHUB_URL', plugin_dir_url(__FILE__));
+
+if (!function_exists('supremesetuhub_core_manifest')) {
+    function supremesetuhub_core_manifest() {
+        return array(
+            'hub' => 'SUPREMESETUHUB',
+            'brand' => 'DR RAJESH KHANDELWAL IBC',
+            'integration_contract' => 'supremesetuhub-wordpress-v1',
+            'wordpress_plugins' => array(
+                'supremesetuhub/supremesetuhub.php',
+                'dr-rajesh-khandelwal-ibc/dr-rajesh-khandelwal-ibc.php',
+            ),
+            'modules' => array(
+                'supreme' => 'SUPREME by SUPREMESETUHUB',
+                'supreme_ecosystem' => 'SUPREME ECOSYSTEM by SUPREMESETUHUB',
+            ),
+        );
+    }
+}
+
+/**
+ * SUPREMESETUHUB WordPress integration registry.
+ * Detects the two separately installed first-party plugins without coupling their load order.
+ */
+if (!defined('ABSPATH')) { exit; }
+
+if (!function_exists('supremesetuhub_wordpress_connector_status')) {
+    function supremesetuhub_wordpress_connector_status() {
+        $active_plugins = (array) get_option('active_plugins', array());
+        $network_active = (array) get_site_option('active_sitewide_plugins', array());
+
+        $plugin_registry = array(
+            'supremesetuhub_core' => array(
+                'name' => 'SUPREMESETUHUB',
+                'plugin_basename' => 'supremesetuhub/supremesetuhub.php',
+            ),
+            'dr_rajesh_khandelwal_ibc' => array(
+                'name' => 'DR RAJESH KHANDELWAL IBC',
+                'plugin_basename' => 'dr-rajesh-khandelwal-ibc/dr-rajesh-khandelwal-ibc.php',
+            ),
+        );
+
+        foreach ($plugin_registry as $key => $plugin) {
+            $basename = $plugin['plugin_basename'];
+            $plugin_registry[$key]['active'] = in_array($basename, $active_plugins, true)
+                || isset($network_active[$basename]);
+        }
+
+        // Retain the legacy module map for clients that already consume this endpoint.
+        $ibc_active = $plugin_registry['dr_rajesh_khandelwal_ibc']['active'];
+
+        return array(
+            'success' => true,
+            'hub' => 'SUPREMESETUHUB',
+            'brand' => 'DR RAJESH KHANDELWAL IBC',
+            'connector' => 'WordPress',
+            'integration_contract' => 'supremesetuhub-wordpress-v1',
+            'wordpress_plugins' => $plugin_registry,
+            'companion_plugins' => array(
+                'supreme' => array(
+                    'brand' => 'SUPREME by SUPREMESETUHUB',
+                    'active' => $ibc_active,
+                    'plugin_basename' => 'dr-rajesh-khandelwal-ibc/dr-rajesh-khandelwal-ibc.php',
+                    'note' => 'SUPREME is a module inside the IBC plugin, not a separate WordPress plugin.',
+                ),
+                'supreme_ecosystem' => array(
+                    'brand' => 'SUPREME ECOSYSTEM by SUPREMESETUHUB',
+                    'active' => $ibc_active,
+                    'plugin_basename' => 'dr-rajesh-khandelwal-ibc/dr-rajesh-khandelwal-ibc.php',
+                    'note' => 'SUPREME ECOSYSTEM is a module inside the IBC plugin, not a separate WordPress plugin.',
+                ),
+            ),
+        );
+    }
+}
+
+add_action('rest_api_init', function () {
+    register_rest_route('supremesetuhub/v1', '/connector-status', array(
+        'methods' => WP_REST_Server::READABLE,
+        'callback' => function () {
+            return rest_ensure_response(supremesetuhub_wordpress_connector_status());
+        },
+        'permission_callback' => '__return_true',
+    ));
+});
+
+require_once SUPREMESETUHUB_DIR . 'supreme_setu_hub_control_plane.php';
+/**
  * Integrated SUPREMESETUHUB API, catalog and ecosystem connector module.
  * Loaded by supremesetuhub.php; this is not a standalone WordPress plugin.
  */
@@ -348,3 +446,277 @@ final class SUPREMESETUHUB_Core_Connector {
 }
 
 SUPREMESETUHUB_Core_Connector::init();
+
+/**
+ * First-party updater client for the SUPREME UPDATE SERVER.
+ * The API server publishes packages; GitHub is not used for update delivery.
+ */
+if (!defined('ABSPATH')) { exit; }
+
+if (!function_exists('supremesetuhub_update_server_url')) {
+    function supremesetuhub_update_server_url() {
+        $default = 'https://supremesetuhub-3v4e.onrender.com';
+        if (defined('SUPREME_UPDATE_SERVER_URL') && SUPREME_UPDATE_SERVER_URL) {
+            $default = SUPREME_UPDATE_SERVER_URL;
+        }
+        return untrailingslashit(esc_url_raw(apply_filters('supremesetuhub_update_server_url', $default)));
+    }
+}
+
+if (!function_exists('supremesetuhub_update_catalog')) {
+    function supremesetuhub_update_catalog() {
+        return array(
+            'supremesetuhub/supremesetuhub.php' => array(
+                'slug' => 'supremesetuhub',
+                'name' => 'SUPREMESETUHUB',
+            ),
+            'dr-rajesh-khandelwal-ibc/dr-rajesh-khandelwal-ibc.php' => array(
+                'slug' => 'dr-rajesh-khandelwal-ibc',
+                'name' => 'DR RAJESH KHANDELWAL IBC',
+            ),
+        );
+    }
+}
+
+if (!function_exists('supremesetuhub_update_metadata')) {
+    function supremesetuhub_update_metadata($plugin_file, $installed_version) {
+        $catalog = supremesetuhub_update_catalog();
+        if (!isset($catalog[$plugin_file])) { return null; }
+
+        $slug = $catalog[$plugin_file]['slug'];
+        $url = add_query_arg(
+            array('installed_version' => $installed_version),
+            supremesetuhub_update_server_url() . '/api/v1/supreme-updates/check/' . rawurlencode($slug)
+        );
+        $response = wp_remote_get($url, array(
+            'timeout' => 20,
+            'redirection' => 2,
+            'headers' => array('Accept' => 'application/json', 'User-Agent' => 'SUPREMESETUHUB-WordPress-Updater'),
+        ));
+        if (is_wp_error($response) || 200 !== wp_remote_retrieve_response_code($response)) {
+            return null;
+        }
+        $data = json_decode(wp_remote_retrieve_body($response), true);
+        if (!is_array($data) || empty($data['success']) || empty($data['latest_version'])) {
+            return null;
+        }
+        if (empty($data['package']) || empty($data['sha256']) || !preg_match('/^[a-f0-9]{64}$/i', $data['sha256'])) {
+            return null;
+        }
+        $data['package'] = (0 === strpos($data['package'], 'https://') || 0 === strpos($data['package'], 'http://'))
+            ? $data['package']
+            : supremesetuhub_update_server_url() . '/' . ltrim($data['package'], '/');
+        $data['_plugin_name'] = $catalog[$plugin_file]['name'];
+        return $data;
+    }
+}
+
+add_filter('pre_set_site_transient_update_plugins', function ($transient) {
+    if (!is_object($transient) || empty($transient->checked)) { return $transient; }
+    if (!isset($transient->response) || !is_array($transient->response)) { $transient->response = array(); }
+    if (!isset($transient->no_update) || !is_array($transient->no_update)) { $transient->no_update = array(); }
+
+    foreach (supremesetuhub_update_catalog() as $plugin_file => $config) {
+        if (!isset($transient->checked[$plugin_file])) { continue; }
+        $installed = (string) $transient->checked[$plugin_file];
+        $metadata = supremesetuhub_update_metadata($plugin_file, $installed);
+        if (!$metadata) { continue; }
+
+        if (version_compare($metadata['latest_version'], $installed, '>') && !empty($metadata['update_available'])) {
+            $package_url = esc_url_raw($metadata['package']);
+            set_site_transient(
+                'supreme_update_sha256_' . md5($package_url),
+                strtolower($metadata['sha256']),
+                2 * DAY_IN_SECONDS
+            );
+            $transient->response[$plugin_file] = (object) array(
+                'id' => supremesetuhub_update_server_url(),
+                'slug' => $config['slug'],
+                'plugin' => $plugin_file,
+                'new_version' => sanitize_text_field($metadata['latest_version']),
+                'url' => esc_url_raw($metadata['homepage'] ?? ''),
+                'package' => $package_url,
+                'tested' => sanitize_text_field($metadata['tested'] ?? ''),
+                'requires' => sanitize_text_field($metadata['requires'] ?? '5.8'),
+                'requires_php' => sanitize_text_field($metadata['requires_php'] ?? '7.4'),
+            );
+            unset($transient->no_update[$plugin_file]);
+        } else {
+            $transient->no_update[$plugin_file] = (object) array(
+                'id' => supremesetuhub_update_server_url(),
+                'slug' => $config['slug'],
+                'plugin' => $plugin_file,
+                'new_version' => $installed,
+                'url' => '',
+                'package' => '',
+            );
+            unset($transient->response[$plugin_file]);
+        }
+    }
+    return $transient;
+});
+
+add_filter('plugins_api', function ($result, $action, $args) {
+    if ('plugin_information' !== $action || empty($args->slug)) { return $result; }
+    foreach (supremesetuhub_update_catalog() as $plugin_file => $config) {
+        if ($config['slug'] !== $args->slug) { continue; }
+        $installed = '';
+        if (!function_exists('get_plugins')) {
+            require_once ABSPATH . 'wp-admin/includes/plugin.php';
+        }
+        $plugins = get_plugins();
+        if (isset($plugins[$plugin_file]['Version'])) {
+            $installed = $plugins[$plugin_file]['Version'];
+        }
+        $metadata = supremesetuhub_update_metadata($plugin_file, $installed);
+        if (!$metadata) { return $result; }
+        return (object) array(
+            'name' => $config['name'],
+            'slug' => $config['slug'],
+            'version' => sanitize_text_field($metadata['latest_version']),
+            'author' => 'DR RAJESH KHANDELWAL IBC',
+            'homepage' => esc_url_raw($metadata['homepage'] ?? ''),
+            'download_link' => esc_url_raw($metadata['package']),
+            'sections' => array(
+                'description' => esc_html($config['name']) . ' — official first-party plugin.',
+                'changelog' => wp_kses_post(nl2br(esc_html($metadata['notes'] ?? ''))),
+            ),
+        );
+    }
+    return $result;
+}, 20, 3);
+
+/** Verify the package SHA-256 before WordPress installs it. */
+add_filter('upgrader_pre_download', function ($reply, $package, $upgrader, $hook_extra) {
+    $server = supremesetuhub_update_server_url();
+    if (0 !== strpos((string) $package, $server . '/')) { return $reply; }
+
+    $expected = get_site_transient('supreme_update_sha256_' . md5((string) $package));
+    if (!is_string($expected) || !preg_match('/^[a-f0-9]{64}$/', $expected)) {
+        return new WP_Error('supreme_update_checksum_missing', 'SUPREME UPDATE SERVER checksum metadata is missing. Please check for updates again.');
+    }
+
+    require_once ABSPATH . 'wp-admin/includes/file.php';
+    $downloaded = download_url($package, 300);
+    if (is_wp_error($downloaded)) { return $downloaded; }
+
+    $actual = hash_file('sha256', $downloaded);
+    if (!is_string($actual) || !hash_equals($expected, strtolower($actual))) {
+        @unlink($downloaded);
+        return new WP_Error('supreme_update_checksum_failed', 'SUPREME UPDATE SERVER package SHA-256 verification failed. The plugin was not installed.');
+    }
+    delete_site_transient('supreme_update_sha256_' . md5((string) $package));
+    return $downloaded;
+}, 10, 4);
+
+/** Enable WordPress automatic updates for both first-party plugins. */
+add_filter('auto_update_plugin', function ($update, $item) {
+    $plugin_file = isset($item->plugin) ? $item->plugin : '';
+    return isset(supremesetuhub_update_catalog()[$plugin_file]) ? true : $update;
+}, 20, 2);
+
+
+register_activation_hook(__FILE__, function () {
+    update_option('supremesetuhub_plugin_version', SUPREMESETUHUB_VERSION);
+});
+
+add_action('admin_menu', function () {
+    add_submenu_page(
+        'supremesetuhub',
+        '🧩 First-party Plugins',
+        '🧩 Plugins',
+        'manage_options',
+        'supremesetuhub-plugins',
+        function () {
+            if (!current_user_can('manage_options')) { return; }
+            if (!function_exists('get_plugins')) { require_once ABSPATH . 'wp-admin/includes/plugin.php'; }
+            $plugins = get_plugins();
+            $targets = array(
+                'supremesetuhub/supremesetuhub.php' => 'SUPREMESETUHUB',
+                'dr-rajesh-khandelwal-ibc/dr-rajesh-khandelwal-ibc.php' => 'DR RAJESH KHANDELWAL IBC',
+            );
+            $active = (array) get_option('active_plugins', array());
+            $network = is_multisite() ? (array) get_site_option('active_sitewide_plugins', array()) : array();
+            echo '<div class="wrap"><h1>👑 SUPREMESETUHUB 👑</h1><h2>🧩 FIRST-PARTY PLUGINS</h2>';
+            echo '<table class="widefat striped"><thead><tr><th>Plugin</th><th>Plugin file</th><th>Installation</th><th>Activation</th></tr></thead><tbody>';
+            foreach ($targets as $file => $label) {
+                $installed = isset($plugins[$file]);
+                $enabled = in_array($file, $active, true) || isset($network[$file]);
+                echo '<tr><td>👑 ' . esc_html($label) . ' 👑</td><td><code>' . esc_html($file) . '</code></td><td>' . ($installed ? 'Installed' : 'Not installed') . '</td><td>' . ($enabled ? 'Active' : 'Inactive') . '</td></tr>';
+            }
+            echo '</tbody></table></div>';
+        }
+    );
+}, 99);
+
+add_action('admin_menu', function () {
+    add_menu_page(
+        '👑 SUPREMESETUHUB 👑',
+        '👑 SUPREMESETUHUB 👑',
+        'manage_options',
+        'supremesetuhub',
+        function () {
+            if (!current_user_can('manage_options')) { return; }
+
+            $status = supremesetuhub_wordpress_connector_status();
+            echo '<div class="wrap"><h1>👑 SUPREMESETUHUB 👑</h1>';
+            echo '<h2>👑 DR RAJESH KHANDELWAL IBC 👑</h2>';
+            echo '<p>Unified WordPress integration registry</p>';
+            echo '<table class="widefat striped"><thead><tr><th>Plugin</th><th>Plugin path</th><th>Status</th></tr></thead><tbody>';
+
+            foreach ($status['wordpress_plugins'] as $plugin) {
+                echo '<tr><td>' . esc_html($plugin['name']) . '</td>';
+                echo '<td><code>' . esc_html($plugin['plugin_basename']) . '</code></td>';
+                echo '<td>' . esc_html($plugin['active'] ? 'Active' : 'Inactive') . '</td></tr>';
+            }
+
+            echo '</tbody></table>';
+            echo '<p><strong>Integration contract:</strong> <code>supremesetuhub-wordpress-v1</code></p>';
+            echo '<h2>👑 FOUR BRAND IDENTITIES 👑</h2>';
+            echo '<table class="widefat striped"><thead><tr><th>Brand Identity</th><th>Identity ID</th><th>Type</th></tr></thead><tbody>';
+            $identities = array(
+                array('RAJESH KHANDELWAL', 'RAJESHKHANDELWAL', 'Primary brand identity'),
+                array('RAJESH KHANDELWAL OFFICIAL', 'RAJESHKHANDELWALOFFICIAL', 'Official brand identity'),
+                array('DR RAJESH KHANDELWAL IBC', 'DRRAJESHKHANDELWALIBC', 'IBC brand identity'),
+                array('DR RAJESH KHANDELWAL IBC OFFICIAL', 'DRRAJESHKHANDELWALIBCOFFICIAL', 'Official IBC identity'),
+            );
+            foreach ($identities as $identity) {
+                echo '<tr><td>👑 ' . esc_html($identity[0]) . ' 👑</td><td><code>' . esc_html($identity[1]) . '</code></td><td>' . esc_html($identity[2]) . '</td></tr>';
+            }
+            echo '</tbody></table>';
+            echo '<p>SUPREME and SUPREME ECOSYSTEM remain modules inside the DR RAJESH KHANDELWAL IBC plugin.</p>';
+            echo '<p>REST status: <code>/wp-json/supremesetuhub/v1/connector-status</code></p></div>';
+        },
+        'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHBhdGggZmlsbD0iI0Q0QUYzNyIgZD0iTTUgMTdsMTQgMTJMMzEgNmwxMyAyMyAxNS0xMi02IDM0SDExTDUgMTd6bTggMzloMzh2NEgxM3oiLz48L3N2Zz4='
+    );
+});
+
+
+/** Explicit dashboard entry for the SUPREMESETUHUB plugin. */
+if (!function_exists('supremesetuhub_render_dashboard')) {
+    function supremesetuhub_render_dashboard() {
+        if (!current_user_can('manage_options')) { return; }
+        $status = supremesetuhub_wordpress_connector_status();
+        echo '<div class="wrap"><h1>👑 SUPREMESETUHUB DASHBOARD 👑</h1>';
+        echo '<p>Central control and integration overview for the first-party WordPress plugins.</p>';
+        echo '<h2>Plugin status</h2><table class="widefat striped"><thead><tr><th>Plugin</th><th>Plugin file</th><th>Status</th></tr></thead><tbody>';
+        foreach ($status['wordpress_plugins'] as $plugin) {
+            echo '<tr><td>' . esc_html($plugin['name']) . '</td><td><code>' . esc_html($plugin['plugin_basename']) . '</code></td><td>' . esc_html($plugin['active'] ? 'Active' : 'Inactive') . '</td></tr>';
+        }
+        echo '</tbody></table>';
+        echo '<h2>Available areas</h2><ul><li>First-party Plugins</li><li>WordPress Connector</li><li>Shared Database &amp; FTP Control Plane</li><li>SUPREME and SUPREME ECOSYSTEM modules (managed by the IBC plugin)</li></ul>';
+        echo '<p><a class="button button-primary" href="' . esc_url(admin_url('admin.php?page=supremesetuhub-plugins')) . '">Open First-party Plugins</a></p>';
+        echo '<p class="description">This dashboard reports WordPress plugin activation state. It does not claim that external databases, FTP servers, APIs, or providers are connected or healthy.</p></div>';
+    }
+}
+
+add_action('admin_menu', function () {
+    add_submenu_page(
+        'supremesetuhub',
+        '👑 SUPREMESETUHUB DASHBOARD 👑',
+        '👑 Dashboard 👑',
+        'manage_options',
+        'supremesetuhub-dashboard',
+        'supremesetuhub_render_dashboard'
+    );
+}, 99);
