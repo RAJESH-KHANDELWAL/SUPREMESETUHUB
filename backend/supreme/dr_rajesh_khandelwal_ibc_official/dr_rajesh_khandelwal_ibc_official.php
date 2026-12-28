@@ -2,7 +2,10 @@
 /** Self-contained canonical SUPREME identity for 👑 DR RAJESH KHANDELWAL IBC OFFICIAL 👑. */
 declare(strict_types=1);
 
+require_once dirname(__DIR__, 2) . '/global_ecosystem/bada_business_ecosystem/links/platform_links.php';
+
 return [
+    'bada_business_referrals' => bada_business_list_platform_links(),
     'profile_images' => [
         ['media_id' => 6616, 'url' => 'https://drrajeshkhandelwalibc.com/wp-content/uploads/2026/07/DR-RAJESH-KHANDELWAL-IBC-K1-1.jpg', 'role' => 'primary'],
         ['media_id' => 3119, 'url' => 'https://rajeshkhandelwalofficial.com/wp-content/uploads/2026/05/DR-RAJESH-KHANDELWAL-IBC-K1.jpg', 'role' => 'additional'],
