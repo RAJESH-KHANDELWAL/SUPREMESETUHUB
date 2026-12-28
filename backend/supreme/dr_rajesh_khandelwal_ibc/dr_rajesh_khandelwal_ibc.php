@@ -2,7 +2,10 @@
 /** Self-contained canonical SUPREME identity for 👑 DR RAJESH KHANDELWAL IBC 👑. */
 declare(strict_types=1);
 
+require_once dirname(__DIR__, 2) . '/global_ecosystem/bada_business_ecosystem/links/platform_links.php';
+
 return [
+    'bada_business_referrals' => bada_business_list_platform_links(),
     'slug' => 'dr_rajesh_khandelwal_ibc',
     'user_id' => 'USR-7AD11C3BDCCDB5F9',
     'company_id' => 'supreme-company-khandelwal-group',
