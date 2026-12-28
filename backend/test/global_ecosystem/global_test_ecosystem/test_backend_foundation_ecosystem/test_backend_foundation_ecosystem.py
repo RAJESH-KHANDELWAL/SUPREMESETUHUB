@@ -10,10 +10,23 @@ class BackendFoundationTests(unittest.TestCase):
         report = get_manager().health()
         self.assertTrue(report["healthy"], report)
         self.assertEqual(report["name"], "BACKEND FOUNDATION")
-        self.assertEqual(
-            set(report["checks"]),
-            {"__init__.py", "manager.py", "manager.php", "global_ecosystem"},
-        )
+        expected = {
+            "foundation_package", "foundation_manager_python", "foundation_manager_php",
+            "architecture_contract", "architecture_contract_valid", "global_ecosystem",
+            "work_modes_and_client_boundaries_policy_valid",
+            "adult_personal_freedom_policy_valid", "work_assignment_policy_valid",
+        }
+        for manager in ("global_ecosystem", "global_foundation_ecosystem",
+                        "root_foundation", "frontend_foundation"):
+            expected.update(f"{manager}_manager_{lang}" for lang in ("python", "php"))
+        layers = ("root", "backend", "frontend")
+        for source in layers:
+            for target in layers:
+                if source != target:
+                    direction = f"{source}_foundation_to_{target}_foundation_connected"
+                    expected.update(f"{direction}_{part}" for part in ("folder", "python", "php"))
+        self.assertEqual(set(report["checks"]), expected)
+        self.assertTrue(all(report["checks"].values()), report["checks"])
 
     def test_foundation_resolves_global_ecosystem_manager(self):
         manager = get_manager().get_global_ecosystem_manager()
