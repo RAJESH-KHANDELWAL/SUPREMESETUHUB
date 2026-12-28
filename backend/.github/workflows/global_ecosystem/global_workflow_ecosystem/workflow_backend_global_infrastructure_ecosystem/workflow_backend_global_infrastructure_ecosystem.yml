@@ -5,15 +5,18 @@ on:
     branches: [main]
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_**/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_infrastructure_ecosystem/**"
       - "backend/test/test_global_infrastructure_ecosystem.py"
       - "backend/test/global_test_ecosystem/global_php_ecosystem/infrastructure_manager_test.php"
       - ".github/workflows/workflow_backend_global_infrastructure_ecosystem.yml"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_infrastructure_ecosystem/workflow_backend_global_infrastructure_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_**/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_infrastructure_ecosystem/**"
       - "backend/test/test_global_infrastructure_ecosystem.py"
       - "backend/test/global_test_ecosystem/global_php_ecosystem/infrastructure_manager_test.php"
 permissions:
