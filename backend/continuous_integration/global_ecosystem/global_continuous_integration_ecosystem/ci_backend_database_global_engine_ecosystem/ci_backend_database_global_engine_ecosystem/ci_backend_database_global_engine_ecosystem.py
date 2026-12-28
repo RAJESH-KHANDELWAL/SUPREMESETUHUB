@@ -8,7 +8,7 @@ TARGETS = [
     "backend/database/global_ecosystem/global_database_ecosystem/engine/global_ecosystem/global_engine_ecosystem/manager.py"
 ]
 TESTS = [
-    "backend/database/global_ecosystem/global_database_ecosystem/engine/global_ecosystem/global_engine_ecosystem/test_manager.py"
+    "backend/test/global_ecosystem/global_test_ecosystem/test_backend_database_global_engine_ecosystem/test_backend_database_global_engine_ecosystem.py"
 ]
 ROOT = next((p for p in Path(__file__).resolve().parents if (p / "backend/__init__.py").is_file()), None)
 
