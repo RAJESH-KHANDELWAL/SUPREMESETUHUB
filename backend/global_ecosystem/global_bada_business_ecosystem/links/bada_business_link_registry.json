@@ -1213,7 +1213,73 @@
           "category": "community_course",
           "course_id": 91,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-28",
+            "source": "owner_provided_page_capture",
+            "product_type": "Personal finance education course",
+            "audience": "People seeking to manage personal finances",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 1000,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 90,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Personal finance concepts and categories",
+              "Money management",
+              "Expense management",
+              "Credit card usage",
+              "Interest earnings",
+              "Personal finance tools",
+              "Children's higher education planning",
+              "Taxation process",
+              "Family insurance policy selection",
+              "Personal finance applications",
+              "Savings and investments"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 439
+              },
+              {
+                "name": "Personal Finance and its Management",
+                "duration_seconds": 486
+              },
+              {
+                "name": "How to Manage Your Expenses?",
+                "duration_seconds": 495
+              },
+              {
+                "name": "House - Buying Vs. Renting",
+                "duration_seconds": 770
+              },
+              {
+                "name": "Whether to Buy a Car or Not?",
+                "duration_seconds": 593
+              },
+              {
+                "name": "Higher Education Planning for Your Children",
+                "duration_seconds": 459
+              },
+              {
+                "name": "How to Overcome Debt Trap?",
+                "duration_seconds": 475
+              },
+              {
+                "name": "Taxes Imposed on an Individual",
+                "duration_seconds": 654
+              }
+            ],
+            "visible_modules_duration_seconds": 4371,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_28_debt_management",
