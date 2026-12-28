@@ -30,6 +30,12 @@ class SupremeEcosystem:
     access_policy: Final[str] = ACCESS_POLICY
     core_modules: Final[tuple[str, ...]] = CORE_MODULES
 
+    @staticmethod
+    def get_bada_business_referrals() -> list[dict[str, str]]:
+        """Return canonical owner-only referral records."""
+        from backend.global_ecosystem.bada_business_ecosystem.referrals import list_owner_referrals
+        return list_owner_referrals()
+
     @classmethod
     def status(cls) -> dict[str, object]:
         """Return ecosystem metadata without implying integrations are live."""
