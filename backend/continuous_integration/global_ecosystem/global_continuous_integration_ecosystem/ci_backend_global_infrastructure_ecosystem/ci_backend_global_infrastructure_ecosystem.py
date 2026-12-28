@@ -17,7 +17,7 @@ def main():
         print("Repository root or test file missing: " + TEST, file=sys.stderr)
         return 2
     result = subprocess.run(
-        [sys.executable, "-m", "pytest", "-q", str(root / TEST)], cwd=root
+        [sys.executable, "-m", "pytest", "-q", str(root / TEST), str(root / "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_infrastructure_ecosystem/test_backend_global_infrastructure_ecosystem.py")], cwd=root
     )
     print("BACKEND GLOBAL INFRASTRUCTURE ECOSYSTEM PYTHON CI: " +
           ("PASS" if result.returncode == 0 else "FAIL"))
