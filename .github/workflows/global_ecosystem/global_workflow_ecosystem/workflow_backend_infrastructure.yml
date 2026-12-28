@@ -5,8 +5,9 @@ on:
     paths:
       - "backend/infrastructure/**"
       - "backend/test/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure/**"
+      - "test/global_ecosystem/global_test_ecosystem/global_php_ecosystem/php_backend_infrastructure/test_backend_infrastructure_ecosystem.php"
+      - "test/global_ecosystem/global_test_ecosystem/global_py_ecosystem/py_backend_infrastructure/test_backend_infrastructure_ecosystem.py"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure_ecosystem/**"
       - ".github/workflows/workflow_backend_infrastructure.yml"
       - "backend/.github/workflows/workflow_backend_infrastructure.yml"
   pull_request:
@@ -14,8 +15,9 @@ on:
     paths:
       - "backend/infrastructure/**"
       - "backend/test/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure/**"
+      - "test/global_ecosystem/global_test_ecosystem/global_php_ecosystem/php_backend_infrastructure/test_backend_infrastructure_ecosystem.php"
+      - "test/global_ecosystem/global_test_ecosystem/global_py_ecosystem/py_backend_infrastructure/test_backend_infrastructure_ecosystem.py"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure_ecosystem/**"
       - ".github/workflows/workflow_backend_infrastructure.yml"
       - "backend/.github/workflows/workflow_backend_infrastructure.yml"
   workflow_dispatch:
@@ -34,7 +36,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure/ci_backend_infrastructure/ci_backend_infrastructure.py
+      - run: python -m pytest -q test/global_ecosystem/global_test_ecosystem/global_py_ecosystem/py_backend_infrastructure/test_backend_infrastructure_ecosystem.py
   repo_php:
     name: Repo PHP tests
     runs-on: ubuntu-latest
@@ -44,7 +46,7 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure/ci_backend_infrastructure/ci_backend_infrastructure.php
+      - run: php test/global_ecosystem/global_test_ecosystem/global_php_ecosystem/php_backend_infrastructure/test_backend_infrastructure_ecosystem.php
   backend_python:
     name: Backend Python tests
     runs-on: ubuntu-latest
@@ -54,7 +56,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure/ci_backend_infrastructure/ci_backend_infrastructure.py
+      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure_ecosystem/ci_backend_infrastructure/ci_backend_infrastructure.py
   backend_php:
     name: Backend PHP tests
     runs-on: ubuntu-latest
@@ -64,4 +66,4 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure/ci_backend_infrastructure/ci_backend_infrastructure.php
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_infrastructure_ecosystem/ci_backend_infrastructure/ci_backend_infrastructure.php
