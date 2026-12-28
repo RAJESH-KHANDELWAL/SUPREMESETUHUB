@@ -8,7 +8,9 @@ if (!defined('SUPREME_MODULE_VERSION')) {
 }
 if (!function_exists('supreme_module_manifest')) {
     function supreme_module_manifest() {
+        require_once dirname(__DIR__) . '/global_ecosystem/bada_business_ecosystem/links/platform_links.php';
         return array(
+            'bada_business_referrals' => bada_business_list_platform_links(),
             'name' => 'SUPREME',
             'display_name' => 'SUPREME by SUPREMESETUHUB',
             'parent_plugin' => 'DR RAJESH KHANDELWAL IBC',
