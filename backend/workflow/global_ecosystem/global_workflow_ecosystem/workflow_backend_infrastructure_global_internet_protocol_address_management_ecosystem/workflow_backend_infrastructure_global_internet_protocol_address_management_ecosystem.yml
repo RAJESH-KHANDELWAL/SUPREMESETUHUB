@@ -5,11 +5,11 @@ on:
   push:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/**"
-      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_ip_address_management_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_internet_protocol_address_management_ecosystem/**"
   pull_request:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ip_address_management/**"
-      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_ip_address_management_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_internet_protocol_address_management_ecosystem/**"
 
 permissions:
   contents: read

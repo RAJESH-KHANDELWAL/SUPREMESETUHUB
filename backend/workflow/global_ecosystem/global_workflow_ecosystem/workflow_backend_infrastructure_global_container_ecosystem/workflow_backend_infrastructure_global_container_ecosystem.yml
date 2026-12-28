@@ -5,7 +5,7 @@ on:
   push:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/containers/**"
-      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_containers_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_container_ecosystem/**"
 
 jobs:
   containers-structure-validation:

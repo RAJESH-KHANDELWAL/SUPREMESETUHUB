@@ -4,7 +4,7 @@ on:
   push:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/domains/**"
-      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_domains_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_domain_ecosystem/**"
   workflow_dispatch:
 
 permissions:

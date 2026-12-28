@@ -4,11 +4,11 @@ on:
   push:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ios/**"
-      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_ios_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_iphone_operating_system_ecosystem/**"
   pull_request:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ios/**"
-      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_ios_ecosystem/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_iphone_operating_system_ecosystem/**"
   workflow_dispatch:
 
 permissions:

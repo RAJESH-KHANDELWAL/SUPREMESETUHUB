@@ -1,0 +1,56 @@
+name: Backend Infrastructure Global IOS Ecosystem
+
+on:
+  push:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ios/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_iphone_operating_system_ecosystem/**"
+  pull_request:
+    paths:
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ios/**"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_iphone_operating_system_ecosystem/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-ios:
+    name: Validate IOS Ecosystem
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python sources
+        run: |
+          python -m compileall -q backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ios
+
+      - name: Verify ecosystem structure
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/ios"
+          required_files=(
+            "$base/README.md"
+            "$base/__init__.py"
+            "$base/controller.py"
+            "$base/manager.py"
+            "$base/model.py"
+            "$base/service.py"
+            "$base/global_ecosystem/README.md"
+            "$base/global_ecosystem/__init__.py"
+            "$base/global_ecosystem/global_ios_ecosystem/README.md"
+            "$base/global_ecosystem/global_ios_ecosystem/__init__.py"
+            "$base/global_ecosystem/global_ios_ecosystem/manager.php"
+            "$base/global_ecosystem/global_ios_ecosystem/manager.py"
+          )
+          for file in "${required_files[@]}"; do
+            test -s "$file" || { echo "Missing or empty required file: $file"; exit 1; }
+          done
+          echo "IOS ecosystem structure verified."
