@@ -1778,7 +1778,73 @@
           "category": "community_course",
           "course_id": 112,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-29",
+            "source": "owner_provided_page_capture",
+            "product_type": "Stock market technical analysis education course",
+            "audience": null,
+            "description": "Introduces stock market technical analysis concepts and strategies for identifying potential trading opportunities using price trends and chart patterns.",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 1700,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 83,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Different types of trading",
+              "Types of income",
+              "Markets and instruments",
+              "Market trade analysis",
+              "Chart types",
+              "Exit strategies",
+              "Support and resistance trading",
+              "GFS strategy",
+              "Wealth creation strategy",
+              "Online stock market resources"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 609
+              },
+              {
+                "name": "Types of Markets and Instruments",
+                "duration_seconds": 324
+              },
+              {
+                "name": "Fundamental Vs. Technical Analysis",
+                "duration_seconds": 466
+              },
+              {
+                "name": "Different Types of Income",
+                "duration_seconds": 642
+              },
+              {
+                "name": "Types of Trading",
+                "duration_seconds": 819
+              },
+              {
+                "name": "Types of Charts",
+                "duration_seconds": 593
+              },
+              {
+                "name": "Support and Resistance Trading",
+                "duration_seconds": 443
+              },
+              {
+                "name": "Oscillators and Indicators",
+                "duration_seconds": 661
+              }
+            ],
+            "visible_modules_duration_seconds": 4557,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         }
       ]
     },
