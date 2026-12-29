@@ -231,12 +231,72 @@
       "links": [
         {
           "id": "community_172_10x_growth",
-          "name": "10X Growth",
+          "name": "10x Growth with Bada Business",
           "url": "https://badabusinesscommunity.akamai.net.in/new-courses/172",
           "category": "community_course",
           "course_id": 172,
           "source": "owner_provided_course_directory_2026_11_09",
-          "verification_status": "url_recorded_access_not_verified"
+          "verification_status": "url_recorded_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-29",
+            "source": "owner_provided_page_capture",
+            "product_type": "Sales training course",
+            "audience": null,
+            "description": null,
+            "content_tabs": [
+              "Modules",
+              "Live"
+            ],
+            "displayed_cta": "Join Now",
+            "pricing": {
+              "currency": null,
+              "displayed_price": null,
+              "displayed_original_price": null,
+              "displayed_discount_percent": null,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [],
+            "visible_modules": [
+              {
+                "name": "Straight Line Sales-03 July 2025",
+                "duration_seconds": 1217
+              },
+              {
+                "name": "Straight Line Sales-02 July 2025",
+                "duration_seconds": 1581
+              },
+              {
+                "name": "Straight Line Sales-01 July 2025",
+                "duration_seconds": 2600
+              },
+              {
+                "name": "Straight Line Sales-08 July 2025",
+                "duration_seconds": 2888
+              },
+              {
+                "name": "Straight Line Sales-09 July 2025",
+                "duration_seconds": 2902
+              },
+              {
+                "name": "Straight Line Sales Day-5 19 May 2025",
+                "duration_seconds": 3538
+              },
+              {
+                "name": "Straight Line Sales Day-7 22 May 2025",
+                "duration_seconds": 2623
+              },
+              {
+                "name": "Straight Line Sales Day-6 20 May 2025",
+                "duration_seconds": 3394
+              }
+            ],
+            "visible_modules_duration_seconds": 20743,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_148_tycoons_of_india",
