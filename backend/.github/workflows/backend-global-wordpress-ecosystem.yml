@@ -5,13 +5,13 @@ on:
     branches: [main]
     paths:
       - "backend/wordpress/global_ecosystem/**"
-      - "backend/test/test_backend_global_wordpress_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_wordpress_ecosystem/test_backend_global_wordpress_ecosystem.py"
       - ".github/workflows/backend-global-wordpress-ecosystem.yml"
   push:
     branches: [main]
     paths:
       - "backend/wordpress/global_ecosystem/**"
-      - "backend/test/test_backend_global_wordpress_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_wordpress_ecosystem/test_backend_global_wordpress_ecosystem.py"
       - ".github/workflows/backend-global-wordpress-ecosystem.yml"
   workflow_dispatch:
 
@@ -43,7 +43,7 @@ jobs:
           PYTHONPATH: .
         run: |
           python -m pytest -q \
-            backend/test/test_backend_global_wordpress_ecosystem.py
+            backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_wordpress_ecosystem/test_backend_global_wordpress_ecosystem.py
 
       - name: Lint Global WordPress Ecosystem PHP files when present
         shell: bash
