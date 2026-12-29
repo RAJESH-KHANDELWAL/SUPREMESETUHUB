@@ -6,14 +6,14 @@ on:
     paths:
       - "backend/wordpress/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_wordpress_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_global_wordpress_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_wordpress_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
       - "backend/wordpress/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_wordpress_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_global_wordpress_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_global_ecosystem/workflow_backend_global_wordpress_ecosystem/**"
   workflow_dispatch:
 
