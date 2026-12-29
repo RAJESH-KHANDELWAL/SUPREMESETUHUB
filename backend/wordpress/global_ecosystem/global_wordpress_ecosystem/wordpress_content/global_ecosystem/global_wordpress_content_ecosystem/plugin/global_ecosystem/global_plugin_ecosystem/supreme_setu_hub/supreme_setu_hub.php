@@ -6,7 +6,9 @@
  * Author: 👑 DR RAJESH KHANDELWAL IBC 👑
  * Text Domain: supremesetuhub
  */
-if (!defined('ABSPATH')) { exit; }
+if (!defined('ABSPATH')) {
+    exit;
+}
 
 define('SUPREMESETUHUB_VERSION', '1.3.7');
 define('SUPREMESETUHUB_DIR', plugin_dir_path(__FILE__));
@@ -34,7 +36,6 @@ if (!function_exists('supremesetuhub_core_manifest')) {
  * SUPREMESETUHUB WordPress integration registry.
  * Detects the two separately installed first-party plugins without coupling their load order.
  */
-if (!defined('ABSPATH')) { exit; }
 
 if (!function_exists('supremesetuhub_wordpress_connector_status')) {
     function supremesetuhub_wordpress_connector_status() {
@@ -102,9 +103,6 @@ require_once SUPREMESETUHUB_DIR . 'supreme_setu_hub_control_plane.php';
  * Loaded by supremesetuhub.php; this is not a standalone WordPress plugin.
  */
 
-if (!defined('ABSPATH')) {
-    exit;
-}
 
 final class SUPREMESETUHUB_Core_Connector {
     const OPTION = 'supremesetuhub_connector_options';
@@ -159,7 +157,7 @@ final class SUPREMESETUHUB_Core_Connector {
             }
         }
 
-        $response = wp_remote_get($base . $path, array(
+        $response = wp_safe_remote_get($base . $path, array(
             'timeout' => 8,
             'redirection' => 2,
             'headers' => array('Accept' => 'application/json'),
@@ -451,7 +449,6 @@ SUPREMESETUHUB_Core_Connector::init();
  * First-party updater client for the SUPREME UPDATE SERVER.
  * The API server publishes packages; GitHub is not used for update delivery.
  */
-if (!defined('ABSPATH')) { exit; }
 
 if (!function_exists('supremesetuhub_update_server_url')) {
     function supremesetuhub_update_server_url() {
@@ -488,7 +485,7 @@ if (!function_exists('supremesetuhub_update_metadata')) {
             array('installed_version' => $installed_version),
             supremesetuhub_update_server_url() . '/api/v1/supreme-updates/check/' . rawurlencode($slug)
         );
-        $response = wp_remote_get($url, array(
+        $response = wp_safe_remote_get($url, array(
             'timeout' => 20,
             'redirection' => 2,
             'headers' => array('Accept' => 'application/json', 'User-Agent' => 'SUPREMESETUHUB-WordPress-Updater'),
