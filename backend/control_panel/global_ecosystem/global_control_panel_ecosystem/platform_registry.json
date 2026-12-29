@@ -1,0 +1,47 @@
+{
+  "platforms": [
+    {
+      "id": "ssh",
+      "name": "SUPREME SETU HUB",
+      "admin": "ssh_admin",
+      "access": "ssh_access",
+      "enabled": false
+    },
+    {
+      "id": "webpress",
+      "name": "WEBPRESS",
+      "admin": "webpress_admin",
+      "access": "webpress_access",
+      "enabled": false
+    },
+    {
+      "id": "wordpress",
+      "name": "WORDPRESS",
+      "admin": "wordpress_admin",
+      "access": "wordpress_access",
+      "enabled": false
+    },
+    {
+      "id": "gsh",
+      "name": "GLOBAL SETU HUB",
+      "admin": "gsh_admin",
+      "access": "gsh_access",
+      "enabled": false
+    },
+    {
+      "id": "csh",
+      "name": "CODE SETU HUB",
+      "admin": "csh_admin",
+      "access": "csh_access",
+      "enabled": false
+    },
+    {
+      "id": "wsh",
+      "name": "WEB SETU HUB",
+      "admin": "wsh_admin",
+      "access": "wsh_access",
+      "enabled": false
+    }
+  ],
+  "authorization_required": true
+}
