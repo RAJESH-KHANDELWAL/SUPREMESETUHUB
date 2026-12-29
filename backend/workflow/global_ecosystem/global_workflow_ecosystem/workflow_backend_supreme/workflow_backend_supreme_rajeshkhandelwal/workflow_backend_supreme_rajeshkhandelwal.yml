@@ -1,0 +1,33 @@
+name: WORKFLOW BACKEND SUPREME RAJESHKHANDELWAL
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/supreme/rajesh_khandelwal/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_supreme/workflow_backend_supreme_rajeshkhandelwal/workflow_backend_supreme_rajeshkhandelwal.yml"
+  pull_request:
+    paths:
+      - "backend/supreme/rajesh_khandelwal/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_supreme/workflow_backend_supreme_rajeshkhandelwal/workflow_backend_supreme_rajeshkhandelwal.yml"
+permissions:
+  contents: read
+jobs:
+  validate-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Compile profile Python modules
+        run: python -m compileall -q "backend/supreme/rajesh_khandelwal"
+      - name: Lint profile PHP modules
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f "backend/supreme/rajesh_khandelwal/rajesh_khandelwal.php"
+          test -f "backend/supreme/rajesh_khandelwal/rajesh_khandelwal.py"
+          find "backend/supreme/rajesh_khandelwal" -type f -name '*.php' -print0 | xargs -0 -r -n 1 php -l

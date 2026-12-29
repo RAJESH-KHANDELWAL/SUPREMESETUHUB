@@ -1,0 +1,33 @@
+name: WORKFLOW BACKEND SUPREME ECOSYSTEM DRRAJESHKHANDELWALIBCOFFICIAL
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "backend/supreme/supreme_ecosystem/dr_rajesh_khandelwal_ibc_official/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_supreme_ecosystem/workflow_backend_supreme_ecosystem_drrajeshkhandelwalibcofficial/workflow_backend_supreme_ecosystem_drrajeshkhandelwalibcofficial.yml"
+  pull_request:
+    paths:
+      - "backend/supreme/supreme_ecosystem/dr_rajesh_khandelwal_ibc_official/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_supreme_ecosystem/workflow_backend_supreme_ecosystem_drrajeshkhandelwalibcofficial/workflow_backend_supreme_ecosystem_drrajeshkhandelwalibcofficial.yml"
+permissions:
+  contents: read
+jobs:
+  validate-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Compile profile Python modules
+        run: python -m compileall -q "backend/supreme/supreme_ecosystem/dr_rajesh_khandelwal_ibc_official"
+      - name: Lint profile PHP modules
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f "backend/supreme/supreme_ecosystem/dr_rajesh_khandelwal_ibc_official/dr_rajesh_khandelwal_ibc_official.php"
+          test -f "backend/supreme/supreme_ecosystem/dr_rajesh_khandelwal_ibc_official/dr_rajesh_khandelwal_ibc_official.py"
+          find "backend/supreme/supreme_ecosystem/dr_rajesh_khandelwal_ibc_official" -type f -name '*.php' -print0 | xargs -0 -r -n 1 php -l
