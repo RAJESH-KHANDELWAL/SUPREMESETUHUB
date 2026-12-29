@@ -1,1 +1,0 @@
-"""Sizes DigitalOcean API package."""

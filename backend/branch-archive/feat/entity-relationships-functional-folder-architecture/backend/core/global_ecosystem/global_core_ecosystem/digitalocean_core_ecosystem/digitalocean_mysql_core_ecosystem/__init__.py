@@ -1,1 +1,0 @@
-"""MySQL DigitalOcean CORE package."""

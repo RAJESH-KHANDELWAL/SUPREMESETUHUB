@@ -1,3 +1,0 @@
-<?php
-/** adapters metadata for Mistral AI Developer API. */
-function get_mistral_developer_api_adapters_metadata(): array { return ['schema_version' => '1.0.0', 'ecosystem_id' => 'GLOBAL-DEVELOPER-MISTRAL-ADAPTERS-API', 'provider_id' => 'mistral', 'module_id' => 'adapters', 'layer' => 'API', 'responsibility' => 'adapters integration contract metadata for Mistral AI; provider-specific endpoints and schemas require verification.', 'implementation_status' => 'METADATA_ONLY', 'integration_status' => 'NOT_CONFIGURED', 'network_calls_enabled' => false]; }

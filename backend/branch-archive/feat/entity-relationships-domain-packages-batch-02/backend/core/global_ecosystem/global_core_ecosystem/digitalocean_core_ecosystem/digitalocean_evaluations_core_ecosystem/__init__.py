@@ -1,1 +1,0 @@
-"""Evaluations DigitalOcean CORE package."""

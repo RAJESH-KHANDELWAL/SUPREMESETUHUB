@@ -1,9 +1,0 @@
-# 11.2.0.2 — Holiday centres, camping sites, youth hostels and similar accommodation services (S)
-
-- Level: subclass
-- Parent: 11.2.0
-- Direct child categories: 0
-- Layer: API
-- Status: taxonomy scaffold only; no live endpoint is implied.
-
-Official source: https://unstats.un.org/unsd/classifications/Econ/Download/In%20Text/COICOP_2018_English_Structure_2018_12_26.txt

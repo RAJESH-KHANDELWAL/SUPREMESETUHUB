@@ -1,1 +1,0 @@
-"""Regions DigitalOcean API package."""

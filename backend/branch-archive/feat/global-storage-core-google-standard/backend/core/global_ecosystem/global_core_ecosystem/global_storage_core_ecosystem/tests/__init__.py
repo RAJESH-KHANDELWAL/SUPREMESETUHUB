@@ -1,1 +1,0 @@
-"""Global Storage CORE tests."""

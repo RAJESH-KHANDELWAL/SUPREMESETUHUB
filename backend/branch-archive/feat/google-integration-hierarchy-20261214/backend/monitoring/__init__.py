@@ -1,1 +1,0 @@
-"""Backend monitoring ecosystem namespace."""

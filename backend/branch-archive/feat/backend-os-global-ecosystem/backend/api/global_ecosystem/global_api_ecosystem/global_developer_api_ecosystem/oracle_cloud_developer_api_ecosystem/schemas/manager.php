@@ -1,3 +1,0 @@
-<?php
-/** schemas metadata for Oracle Cloud Infrastructure Developer API. */
-function get_oracle_cloud_developer_api_schemas_metadata(): array { return ['schema_version' => '1.0.0', 'ecosystem_id' => 'GLOBAL-DEVELOPER-ORACLE_CLOUD-SCHEMAS-API', 'provider_id' => 'oracle_cloud', 'module_id' => 'schemas', 'layer' => 'API', 'responsibility' => 'schemas integration contract metadata for Oracle Cloud Infrastructure; provider-specific endpoints and schemas require verification.', 'implementation_status' => 'METADATA_ONLY', 'integration_status' => 'NOT_CONFIGURED', 'network_calls_enabled' => false]; }

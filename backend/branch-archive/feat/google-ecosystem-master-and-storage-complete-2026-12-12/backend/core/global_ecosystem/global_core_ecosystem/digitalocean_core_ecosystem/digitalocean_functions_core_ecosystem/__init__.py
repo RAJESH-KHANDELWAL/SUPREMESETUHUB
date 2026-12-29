@@ -1,1 +1,0 @@
-"""Functions DigitalOcean CORE package."""

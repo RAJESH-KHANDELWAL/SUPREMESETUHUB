@@ -1,5 +1,0 @@
-"""lifecycle CORE contract for IANA; offline only."""
-PROVIDER_ID="iana"
-MODULE="lifecycle"
-STATUS="CONTRACT_SCAFFOLD"
-NETWORK_CALLS_ENABLED=False
