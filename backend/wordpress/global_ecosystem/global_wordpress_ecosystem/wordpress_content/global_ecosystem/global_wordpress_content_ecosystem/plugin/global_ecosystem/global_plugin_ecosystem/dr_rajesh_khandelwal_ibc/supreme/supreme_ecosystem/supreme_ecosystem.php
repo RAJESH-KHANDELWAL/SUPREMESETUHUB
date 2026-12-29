@@ -25,3 +25,6 @@ foreach (array('dr_rajesh_khandelwal_ibc', 'dr_rajesh_khandelwal_ibc_official', 
 
 // Load the SUPREME Dashboard Ecosystem submodule.
 require_once __DIR__ . '/supreme_dashboard_ecosystem/supreme_dashboard_ecosystem.php';
+
+// Load the authorized control panel module.
+require_once __DIR__ . '/supreme_control_panel_ecosystem/supreme_control_panel_ecosystem.php';
