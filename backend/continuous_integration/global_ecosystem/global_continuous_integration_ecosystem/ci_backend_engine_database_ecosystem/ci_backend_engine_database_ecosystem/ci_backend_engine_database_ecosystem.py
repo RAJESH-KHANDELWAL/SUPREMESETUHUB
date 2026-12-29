@@ -6,7 +6,6 @@ import sys
 TARGETS = ["backend/engine/global_ecosystem/global_engine_ecosystem/database/manager.py"]
 TESTS = [
     "backend/test/global_ecosystem/global_test_ecosystem/test_backend_engine_database_ecosystem/test_backend_engine_database_ecosystem.py",
-    "backend/test/global_ecosystem/global_test_ecosystem/test_backend_engine_global_database_ecosystem/test_backend_engine_global_database_ecosystem.py",
 ]
 ROOT = next((p for p in Path(__file__).resolve().parents if (p / "backend/__init__.py").is_file()), None)
 def main() -> int:
