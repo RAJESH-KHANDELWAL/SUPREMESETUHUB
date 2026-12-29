@@ -47,7 +47,6 @@ def hub_manifest() -> dict:
 WordPress executes the PHP connector. This module is intended for the Python
 backend and does not run inside WordPress.
 """
-HUB_NAME = "SUPREMESETUHUB"
 CONNECTOR_NAME = "WordPress"
 STATUS_ENDPOINT = "/wp-json/supremesetuhub/v1/connector-status"
 
