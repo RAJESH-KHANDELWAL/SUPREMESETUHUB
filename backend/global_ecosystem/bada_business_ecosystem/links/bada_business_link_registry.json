@@ -122,14 +122,6 @@
           "verification_status": "official_domain_url_discovered"
         },
         {
-          "id": "idea_to_ipo_page",
-          "name": "Idea to IPO",
-          "url": "https://www.badabusiness.com/ideatoipo?ref_code=webdmt_IPO",
-          "category": "event_or_program",
-          "source": "official_bada_business_domain",
-          "verification_status": "schedule_not_currently_verified"
-        },
-        {
           "id": "business_multiplier",
           "name": "Business Multiplier",
           "url": "https://www.badabusiness.com/businessmultiplier",
