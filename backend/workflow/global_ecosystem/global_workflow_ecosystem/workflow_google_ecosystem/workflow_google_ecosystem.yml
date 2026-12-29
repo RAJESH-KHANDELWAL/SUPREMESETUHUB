@@ -5,15 +5,15 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/workflow_google_ecosystem.yml"
-      - "backend/.github/workflows/workflow_google_ecosystem.yml"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_ecosystem.yml"
       - ".github/workflows/workflow_google_*_ecosystem.yml"
-      - "backend/.github/workflows/workflow_google_*_ecosystem.yml"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
-      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_ecosystem.yml"
   workflow_dispatch:
   workflow_call:
 
@@ -55,7 +55,7 @@ jobs:
           for ecosystem in core api engine provider storage server cloud database; do
             filename="workflow_google_${ecosystem}_ecosystem.yml"
             top_source=".github/workflows/${filename}"
-            backend_source="backend/.github/workflows/${filename}"
+            backend_source="backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/${filename%.yml}/${filename}"
             package="${canonical}/${filename%.yml}/${filename}"
             test -f "${top_source}"
             test -f "${backend_source}"
@@ -74,7 +74,7 @@ jobs:
           set -euo pipefail
           files=(
             .github/workflows/workflow_google_ecosystem.yml
-            backend/.github/workflows/workflow_google_ecosystem.yml
+            backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_ecosystem.yml
             .github/workflows/workflow_google_core_ecosystem.yml
             .github/workflows/workflow_google_api_ecosystem.yml
             .github/workflows/workflow_google_engine_ecosystem.yml
