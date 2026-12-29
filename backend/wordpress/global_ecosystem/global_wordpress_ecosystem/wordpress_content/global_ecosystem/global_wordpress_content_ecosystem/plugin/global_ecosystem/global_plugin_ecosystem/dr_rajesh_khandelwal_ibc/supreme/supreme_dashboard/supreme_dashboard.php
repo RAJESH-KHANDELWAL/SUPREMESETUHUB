@@ -9,7 +9,7 @@ if (!function_exists('supreme_dashboard_manifest')) {
     function supreme_dashboard_manifest() {
         return array(
             'module' => 'SUPREME DASHBOARD',
-            'parent' => 'DR RAJESH KHANDELWAL IBC',
+            'parent' => 'SUPREME',
             'parent_brand' => 'DR RAJESH KHANDELWAL IBC',
         );
     }
