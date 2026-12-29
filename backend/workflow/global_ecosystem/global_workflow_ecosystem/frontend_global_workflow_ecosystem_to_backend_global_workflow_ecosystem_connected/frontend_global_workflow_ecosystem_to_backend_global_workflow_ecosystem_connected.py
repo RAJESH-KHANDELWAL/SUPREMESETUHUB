@@ -1,5 +1,5 @@
+"""Structural connection check; does not synchronize or execute workflows."""
 from pathlib import Path
-
 
 def find_repository_root() -> Path:
     for candidate in Path(__file__).resolve().parents:
@@ -7,18 +7,19 @@ def find_repository_root() -> Path:
             return candidate
     raise RuntimeError("Repository root not found")
 
+repository_root = find_repository_root
+
+def check_connection() -> dict:
+    root = find_repository_root()
+    source = root / "frontend/workflow/global_ecosystem/global_workflow_ecosystem"
+    target = root / "backend/workflow/global_ecosystem/global_workflow_ecosystem"
+    missing = [str(path.relative_to(root)) for path in (source, target) if not path.is_dir()]
+    return {"status": "PASS" if not missing else "FAIL", "source": str(source.relative_to(root)), "target": str(target.relative_to(root)), "missing": missing}
 
 def main() -> int:
-    root = find_repository_root()
-    source = root / "frontend/workflow/global_workflow_ecosystem"
-    target = root / "backend/workflow/global_workflow_ecosystem"
-    missing = [str(path.relative_to(root)) for path in (source, target) if not path.is_dir()]
-    if missing:
-        print("Global workflow ecosystem connection check failed; missing: " + ", ".join(missing))
-        return 1
-    print("Global workflow ecosystem connection exists: frontend -> backend")
-    return 0
-
+    result = check_connection()
+    print(result)
+    return 0 if result["status"] == "PASS" else 1
 
 if __name__ == "__main__":
     raise SystemExit(main())
