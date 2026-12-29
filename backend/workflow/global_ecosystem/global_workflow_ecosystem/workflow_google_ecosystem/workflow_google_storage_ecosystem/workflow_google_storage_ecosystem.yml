@@ -23,6 +23,12 @@ on:
       - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
       - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "backend/requirements.txt"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/*/*_google_storage_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -45,6 +51,12 @@ on:
       - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
       - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/**"
+      - "backend/requirements.txt"
+      - "ci_google_ecosystem/**"
+      - "backend/ci_google_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/*/*_google_storage_ecosystem/**"
   workflow_dispatch:
 
 permissions:
@@ -95,27 +107,58 @@ jobs:
           cmp "${root}/README.md" "${backend}/README.md"
           grep -q 'backend.*ci_google_storage_ecosystem' "${root}/ci_google_storage_ecosystem.py"
           grep -q 'backend.*ci_google_storage_ecosystem' "${root}/ci_google_storage_ecosystem.php"
-      - name: Verify six workflow mirrors and all eight package folders
+      - name: Verify root Storage mirrors and backend Storage jobs
         shell: bash
         run: |
           set -euo pipefail
           source=".github/workflows/workflow_google_storage_ecosystem.yml"
-          for copy in \
-            .github/workflow/workflow_google_storage_ecosystem.yml \
-            workflow/workflow_google_storage_ecosystem.yml \
-            backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
-            backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml \
-            backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml; do
-            test -f "${copy}"
-            cmp "${source}" "${copy}"
+          cmp "$source" "workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml"
+          grep -q '^  google-storage-ci:' "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml"
+          grep -q '^  google-storage-ci:' "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml"
+          cmp "$source" ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml"
+          cmp "$source" ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml"
+          grep -q '^  google-storage-ci:' "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml"
+          grep -q '^  test-google-storage:' "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem/workflow_google_storage_ecosystem.yml"
+
+  test-google-storage:
+    name: Google Storage complete CI
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r backend/requirements.txt
+      - name: Run shared Google Storage backend regression suite
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py storage
+      - name: Run root Google Storage CI entry point independently
+        env:
+          PYTHON: python
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Run backend Google Storage CI entry point independently
+        env:
+          PYTHON: python
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/ci_google_storage_ecosystem.php
+      - name: Verify shared regression runners and README
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem"
+          for file in ci_google_storage_extended_regression.py ci_google_storage_extended_regression.php README.md; do
+            cmp "$root/$file" "backend/$root/$file"
           done
-          for package in \
-            .github/workflows/workflow_google_ecosystem/workflow_google_storage_ecosystem \
-            .github/workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem \
-            workflow/workflow_google_ecosystem/workflow_google_storage_ecosystem \
-            backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem \
-            backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem \
-            backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_storage_ecosystem; do
-            test -f "${package}/workflow_google_storage_ecosystem.yml"
-            cmp "${source}" "${package}/workflow_google_storage_ecosystem.yml"
+          for ext in py php; do
+            test -s "backend/$root/ci_google_storage_ecosystem.$ext"
+            grep -Fq "ci_google_storage_ecosystem.$ext" "$root/ci_google_storage_ecosystem.$ext"
           done
