@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 PLUGIN_NAME = "DR RAJESH KHANDELWAL IBC"
+PLUGIN_VERSION = "1.3.7"
 PLUGIN_LABEL = "👑 DR RAJESH KHANDELWAL IBC 👑"
 WORDPRESS_ENTRYPOINT = "dr-rajesh-khandelwal-ibc.php"
 WORDPRESS_MENU = {
@@ -40,6 +41,7 @@ SUBMENUS = {
 def plugin_manifest() -> dict:
     return {
         "plugin": PLUGIN_NAME,
+        "version": PLUGIN_VERSION,
         "label": PLUGIN_LABEL,
         "wordpress_entrypoint": WORDPRESS_ENTRYPOINT,
         "wordpress_menu": WORDPRESS_MENU,
