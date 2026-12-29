@@ -305,7 +305,54 @@
           "category": "community_course",
           "course_id": 148,
           "source": "owner_provided_course_directory_2026_11_09",
-          "verification_status": "url_recorded_access_not_verified"
+          "verification_status": "url_recorded_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-29",
+            "source": "owner_provided_page_capture",
+            "product_type": "Business case study series",
+            "audience": null,
+            "description": "Tycoons Of India",
+            "content_tabs": [
+              "Modules"
+            ],
+            "displayed_cta": "View in App",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": null,
+              "displayed_original_price": null,
+              "displayed_discount_percent": null,
+              "coupon_supported": null
+            },
+            "learning_outcomes": [],
+            "visible_modules": [
+              {
+                "name": "Business Strategies of Anand Mahindra | Tycoons Of India | Case Study | Dr Vivek Bindra",
+                "published_at": "2024-08-24T17:24:00",
+                "duration_seconds": null
+              },
+              {
+                "name": "Azim Premji | गांव से निकली Wipro, आज 66 देशों में कर रही कारोबार |Tycoons Of India| Dr Vivek Bindra",
+                "published_at": "2024-08-25T21:21:00",
+                "duration_seconds": null
+              },
+              {
+                "name": "Success Strategies of Indra Nooyi | Tycoons Of India | Case Study by Dr Vivek Bindra",
+                "published_at": "2024-09-09T10:07:00",
+                "duration_seconds": null
+              },
+              {
+                "name": "Success Strategies of Arcelor Laxmi Mittal | Case Study |Tycoons of India| Dr Vivek Bindra",
+                "published_at": "2024-09-09T10:07:00",
+                "duration_seconds": null
+              }
+            ],
+            "visible_modules_duration_seconds": null,
+            "module_list_complete": null,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_147_10_day_mba",
