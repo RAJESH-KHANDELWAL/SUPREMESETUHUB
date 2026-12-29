@@ -4,10 +4,14 @@ on:
   push:
     paths:
       - "backend/supreme/rajesh_khandelwal_official/**"
+      - "backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/**"
+      - "backend/php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_supreme/workflow_backend_supreme_rajeshkhandelwalofficial/workflow_backend_supreme_rajeshkhandelwalofficial.yml"
   pull_request:
     paths:
       - "backend/supreme/rajesh_khandelwal_official/**"
+      - "backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/**"
+      - "backend/php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_supreme/workflow_backend_supreme_rajeshkhandelwalofficial/workflow_backend_supreme_rajeshkhandelwalofficial.yml"
 permissions:
   contents: read
@@ -31,3 +35,34 @@ jobs:
           test -f "backend/supreme/rajesh_khandelwal_official/rajesh_khandelwal_official.php"
           test -f "backend/supreme/rajesh_khandelwal_official/rajesh_khandelwal_official.py"
           find "backend/supreme/rajesh_khandelwal_official" -type f -name '*.php' -print0 | xargs -0 -r -n 1 php -l
+      - name: Test reserved Python profile
+        shell: python
+        run: |
+          import json
+          import runpy
+          from pathlib import Path
+
+          name = "rajeshkhandelwalofficial"
+          py_dir = Path("backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial")
+          expected = json.loads((py_dir / "profile.json").read_text(encoding="utf-8"))
+          if (expected["username"] != name.upper()
+                  or not expected["user_id"].startswith("USR-")
+                  or expected["role_id"] != "SUPREME_OWNER_ADMIN"
+                  or expected["status"] != "PENDING_ACCOUNT_VERIFICATION"):
+              raise SystemExit("Unexpected reserved profile metadata")
+
+          python_profile = runpy.run_path(str(py_dir / f"{name}.py"))["get_profile"]()
+          if python_profile != expected:
+              raise SystemExit("Python profile does not match profile.json")
+      - name: Lint and test reserved PHP profile
+        shell: bash
+        run: |
+          set -euo pipefail
+          php -l "backend/php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/rajeshkhandelwalofficial.php"
+          php -r '
+            $expected = json_decode(file_get_contents($argv[1]), true, 512, JSON_THROW_ON_ERROR);
+            $profile = require $argv[2];
+            if ($profile !== $expected) {
+                throw new RuntimeException("PHP profile does not match profile.json");
+            }
+          ' "backend/py/global_ecosystem/global_py_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/profile.json" "backend/php/global_ecosystem/global_php_ecosystem/supreme_owner_admin_profiles/rajeshkhandelwalofficial/rajeshkhandelwalofficial.php"
