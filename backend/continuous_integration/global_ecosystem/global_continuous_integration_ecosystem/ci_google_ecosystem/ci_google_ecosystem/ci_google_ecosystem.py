@@ -22,8 +22,10 @@ TESTS["database"] += ["backend/test/test_database_core_ecosystem.py", "backend/t
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("ecosystem", choices=(*CATEGORIES, "google", "new", "all"), nargs="?", default="all")
+    parser.add_argument("ecosystem", choices=(*CATEGORIES, "configuration", "google", "new", "all"), nargs="?", default="all")
     selected_arg = parser.parse_args().ecosystem
+    if selected_arg == "configuration":
+        selected_arg = "config"
     if selected_arg in ("all", "google"):
         tests = sorted(TEST_ROOT.rglob("test_*.py"))
         selected = ["all 13 Google categories + central contracts"]
