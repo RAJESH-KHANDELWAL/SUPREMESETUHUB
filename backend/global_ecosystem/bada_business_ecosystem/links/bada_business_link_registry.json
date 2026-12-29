@@ -152,14 +152,6 @@
           "category": "event_or_program",
           "source": "official_bada_business_domain",
           "verification_status": "event_schedule_not_currently_verified"
-        },
-        {
-          "id": "digital_dukan_public_example",
-          "name": "Digital Dukan (public page example)",
-          "url": "https://www.badabusiness.com/digitaldukan/BIAY052023",
-          "category": "digital_store",
-          "source": "official_bada_business_domain",
-          "verification_status": "official_domain_url_discovered"
         }
       ]
     },
