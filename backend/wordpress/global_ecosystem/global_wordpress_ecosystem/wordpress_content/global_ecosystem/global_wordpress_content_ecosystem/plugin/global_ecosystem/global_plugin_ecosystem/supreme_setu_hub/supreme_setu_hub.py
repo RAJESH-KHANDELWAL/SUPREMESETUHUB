@@ -11,7 +11,7 @@ WORDPRESS_MENU = {
     "label": HUB_LABEL,
     "capability": "manage_options",
     "icon": "custom-crown-svg-base64",
-    "version": "1.3.4",
+    "version": "1.3.7",
     "integrated_connector": "supreme_setu_hub.php",
     "legacy_standalone_connector": False,
     "dashboard_slug": "supremesetuhub-dashboard",
