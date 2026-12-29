@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 9);
+$repoRoot = dirname(__DIR__, 8);
 require_once $repoRoot . '/backend/config/global_ecosystem/global_config_ecosystem/google_config_ecosystem/manager.php';
 
 function expectGoogleConfig(bool $condition, string $message): void { if (!$condition) throw new RuntimeException($message); }

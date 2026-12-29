@@ -1,7 +1,6 @@
 from pathlib import Path
 
-REPOSITORY_ROOT = Path(__file__).resolve().parents[7]
-SOURCE = REPOSITORY_ROOT / "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_config_ecosystem/test_google_config_ecosystem.py"
+SOURCE = Path(__file__).resolve().parents[1] / "legacy_transfer/py_google_config_ecosystem/test_google_config_ecosystem.py"
 if not SOURCE.is_file():
     raise FileNotFoundError(f"Canonical Google CONFIG tests are missing: {SOURCE}")
 _WRAPPER_FILE = __file__
