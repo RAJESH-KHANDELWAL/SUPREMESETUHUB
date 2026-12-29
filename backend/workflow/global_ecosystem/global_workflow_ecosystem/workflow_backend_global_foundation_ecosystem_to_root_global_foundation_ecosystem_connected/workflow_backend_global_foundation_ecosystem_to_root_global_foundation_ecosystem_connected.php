@@ -17,13 +17,13 @@ $checks = [
     'backend_global_foundation_ecosystem' => is_dir($root . '/backend/foundation/global_ecosystem/global_foundation_ecosystem'),
     'backend_global_foundation_manager_python' => is_file($root . '/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py'),
     'backend_global_foundation_manager_php' => is_file($root . '/backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php'),
-    'root_area' => is_dir($root . '/' . "workflow"),
-    'backend_area' => is_dir($root . '/backend/' . "workflow"),
+    'root_area' => is_dir($root . '/' . "workflow/global_ecosystem/global_workflow_ecosystem"),
+    'backend_area' => is_dir($root . '/backend/' . "workflow/global_ecosystem/global_workflow_ecosystem"),
 ];
 $healthy = !in_array(false, $checks, true);
 $report = [
     'name' => "BACKEND_GLOBAL_FOUNDATION_ECOSYSTEM_TO_ROOT_GLOBAL_FOUNDATION_ECOSYSTEM",
-    'area' => "workflow",
+    'area' => "workflow/global_ecosystem/global_workflow_ecosystem",
     'direction' => "backend_to_root",
     'checks' => $checks,
     'connected' => $healthy,

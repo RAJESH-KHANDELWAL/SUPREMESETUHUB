@@ -2,7 +2,7 @@
 from pathlib import Path
 import json
 
-AREA = "workflow"
+AREA = "workflow/global_ecosystem/global_workflow_ecosystem"
 DIRECTION = "root_to_backend"
 NAME = "ROOT_GLOBAL_FOUNDATION_ECOSYSTEM_TO_BACKEND_GLOBAL_FOUNDATION_ECOSYSTEM"
 
@@ -21,8 +21,8 @@ def connect():
         "backend_global_foundation_ecosystem": (root / "backend/foundation/global_ecosystem/global_foundation_ecosystem").is_dir(),
         "backend_global_foundation_manager_python": (root / "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py").is_file(),
         "backend_global_foundation_manager_php": (root / "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php").is_file(),
-        "root_area": (root / "workflow").is_dir(),
-        "backend_area": (root / "backend" / "workflow").is_dir(),
+        "root_area": (root / AREA).is_dir(),
+        "backend_area": (root / "backend" / AREA).is_dir(),
     }
     return {"name": NAME, "area": AREA, "direction": DIRECTION, "checks": checks, "connected": all(checks.values())}
 
