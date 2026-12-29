@@ -10,7 +10,7 @@ TARGETS = [
     "backend/database/service.py"
 ]
 TESTS = [
-    "backend/test/global_ecosystem/global_test_ecosystem/test_backend_database_engine_ecosystem/test_database_engine.py",
+    "backend/test/global_ecosystem/global_test_ecosystem/test_backend_database_engine_ecosystem/test_backend_database_engine_ecosystem.py",
     "backend/test/global_ecosystem/global_test_ecosystem/test_backend_database_ecosystem/test_backend_database_ecosystem.py"
 ]
 ROOT = next((p for p in Path(__file__).resolve().parents if (p / "backend/__init__.py").is_file()), None)
