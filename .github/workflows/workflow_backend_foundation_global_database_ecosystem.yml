@@ -5,6 +5,8 @@ on:
   push:
     branches: [main]
     paths:
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_global_database_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_database_ecosystem/**"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/database/**"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php"
@@ -19,6 +21,8 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_global_database_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_database_ecosystem/**"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/database/**"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py"
       - "backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.php"
@@ -49,12 +53,12 @@ jobs:
           python-version: "3.12"
       - name: Compile database foundation modules
         run: python -m compileall -q backend/foundation/global_ecosystem/global_foundation_ecosystem/database backend/foundation/global_ecosystem/global_foundation_ecosystem/manager.py
-      - name: Run database foundation contracts
-        run: |
-          python -m pip install pytest
-          python -m pytest -q \
-            backend/test/global_ecosystem/global_test_ecosystem/test_backend_foundation_database_ecosystem/test_backend_foundation_database_ecosystem.py \
-            backend/test/global_ecosystem/global_test_ecosystem/test_backend_foundation_global_database_ecosystem/test_backend_foundation_global_database_ecosystem.py
+      - name: Install pytest
+        run: python -m pip install pytest
+      - name: Run database foundation contract
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_database_ecosystem/ci_backend_foundation_database_ecosystem/ci_backend_foundation_database_ecosystem.py
+      - name: Run global database foundation contract
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_global_database_ecosystem/ci_backend_foundation_global_database_ecosystem/ci_backend_foundation_global_database_ecosystem.py
 
   php_validation:
     name: database PHP validation
@@ -72,6 +76,6 @@ jobs:
       - name: Validate global database PHP manager
         run: php -l backend/foundation/global_ecosystem/global_foundation_ecosystem/database/global_ecosystem/global_database_ecosystem/manager.php
       - name: Run database foundation contract
-        run: php backend/test/global_ecosystem/global_test_ecosystem/test_backend_foundation_database_ecosystem/test_backend_foundation_database_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_database_ecosystem/ci_backend_foundation_database_ecosystem/ci_backend_foundation_database_ecosystem.php
       - name: Run global database foundation contract
-        run: php backend/test/global_ecosystem/global_test_ecosystem/test_backend_foundation_global_database_ecosystem/test_backend_foundation_global_database_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_foundation_global_database_ecosystem/ci_backend_foundation_global_database_ecosystem/ci_backend_foundation_global_database_ecosystem.php
