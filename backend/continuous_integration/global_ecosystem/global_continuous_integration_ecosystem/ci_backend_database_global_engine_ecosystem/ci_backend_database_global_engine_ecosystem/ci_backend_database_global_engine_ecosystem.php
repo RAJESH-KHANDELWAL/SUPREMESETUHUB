@@ -10,7 +10,9 @@ while (!is_file($root . '/backend/__init__.py')) {
 $sources = [
     "backend/database/database.php"
 ];
-$tests = [];
+$tests = [
+    "backend/test/global_ecosystem/global_test_ecosystem/test_backend_database_global_engine_ecosystem/test_backend_database_global_engine_ecosystem.php",
+];
 $checked = 0;
 foreach ($sources as $relative) {
     $file = $root . '/' . $relative;

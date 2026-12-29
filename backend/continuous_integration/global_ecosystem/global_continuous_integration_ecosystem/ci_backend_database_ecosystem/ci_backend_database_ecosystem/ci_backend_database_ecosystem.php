@@ -11,7 +11,9 @@ $sources = [
     "backend/database/database.php",
     "backend/database/config.php"
 ];
-$tests = [];
+$tests = [
+    "backend/test/global_ecosystem/global_test_ecosystem/test_backend_database_ecosystem/test_backend_database_ecosystem.php",
+];
 $checked = 0;
 foreach ($sources as $relative) {
     $file = $root . '/' . $relative;

@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-/** Run PHP syntax checks for the BACKEND GLOBAL DATABASE ECOSYSTEM. */
+/** Run PHP syntax and contract checks for the BACKEND GLOBAL DATABASE ECOSYSTEM. */
 $root = __DIR__;
 while (!is_file($root . '/backend/__init__.py')) {
     $parent = dirname($root);
@@ -24,4 +24,13 @@ foreach ($sources as $relative) {
         exit($status);
     }
 }
-echo "BACKEND GLOBAL DATABASE ECOSYSTEM PHP CI: PASS (syntax checks only; dedicated PHP test was removed)." . PHP_EOL;
+$test = $root . '/backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_database_ecosystem/test_backend_global_database_ecosystem.php';
+if (!is_file($test)) {
+    fwrite(STDERR, "Required PHP test missing: {$test}\n");
+    exit(2);
+}
+passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($test), $status);
+if ($status !== 0) {
+    exit($status);
+}
+echo "BACKEND GLOBAL DATABASE ECOSYSTEM PHP CI: PASS" . PHP_EOL;
