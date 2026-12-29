@@ -3,7 +3,7 @@
   "ecosystem_id": "BADA_BUSINESS_LINK_REGISTRY",
   "provider": "Bada Business",
   "generated_from": "Official-domain URL discovery plus existing owner-provided repository link records plus owner-provided 60-course community list supplied 2026-12-01; owner-provided course links supplied 2026-12-28",
-  "updated_on": "2026-12-28",
+  "updated_on": "2026-12-29",
   "status": "LINK_CATALOG_ONLY",
   "verification_policy": "A URL being listed does not prove that a page is currently active, a program is available, a user is entitled to access it, or an official public API exists. Verify each destination with the provider before relying on availability.",
   "groups": [
@@ -1577,7 +1577,69 @@
           "category": "community_course",
           "course_id": 51,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-29",
+            "source": "owner_provided_page_capture",
+            "product_type": "Goal-based financial planning education course",
+            "audience": "Solopreneurs, entrepreneurs and working professionals",
+            "description": "The course covers how to use savings, investment strategies and financial instruments to plan for short-, medium- and long-term goals.",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 2000,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 80,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Distinguish saving from investing",
+              "Plan and manage an investment portfolio",
+              "Apply risk management techniques",
+              "Use mutual funds to plan for financial goals",
+              "Identify short-, medium- and long-term financial goals",
+              "Plan for retirement"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 360
+              },
+              {
+                "name": "What is Goal-based Financial Planning?",
+                "duration_seconds": 772
+              },
+              {
+                "name": "How to Manage Risk?",
+                "duration_seconds": 570
+              },
+              {
+                "name": "Portfolio Planning Approach",
+                "duration_seconds": 349
+              },
+              {
+                "name": "How to Make an Equity based Portfolio?",
+                "duration_seconds": 498
+              },
+              {
+                "name": "Financial Planning Through Mutual Funds",
+                "duration_seconds": 568
+              },
+              {
+                "name": "How to Plan Short-Term Financial Goals?",
+                "duration_seconds": 622
+              },
+              {
+                "name": "How to Plan Medium-Term Financial Goals?",
+                "duration_seconds": 617
+              }
+            ],
+            "visible_modules_duration_seconds": 4356,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_47_raising_capital_the_complete_guide_for_entrepreneurs",
