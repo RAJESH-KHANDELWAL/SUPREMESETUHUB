@@ -6,14 +6,12 @@ on:
     branches: [main]
     paths:
       - "backend/wordpress/**"
-      - "backend/test/test_wordpress_connection.py"
-      - "backend/test/test_backend_wordpress.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_wordpress_ecosystem/test_backend_wordpress_ecosystem.py"
   pull_request:
     branches: [main]
     paths:
       - "backend/wordpress/**"
-      - "backend/test/test_wordpress_connection.py"
-      - "backend/test/test_backend_wordpress.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_wordpress_ecosystem/test_backend_wordpress_ecosystem.py"
 
 permissions:
   contents: read
@@ -36,7 +34,7 @@ jobs:
         env:
           PYTHONPATH: .
         run: |
-          python -m pytest -q backend/test/test_wordpress_connection.py backend/test/test_backend_wordpress.py
+          python -m pytest -q backend/test/global_ecosystem/global_test_ecosystem/test_backend_wordpress_ecosystem/test_backend_wordpress_ecosystem.py
       - name: Lint backend WordPress PHP files when present
         shell: bash
         run: |
