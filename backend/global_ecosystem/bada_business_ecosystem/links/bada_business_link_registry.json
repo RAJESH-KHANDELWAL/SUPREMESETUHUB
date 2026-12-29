@@ -1705,7 +1705,71 @@
           "category": "community_course",
           "course_id": 45,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-29",
+            "source": "owner_provided_page_capture",
+            "product_type": "Business finance education course",
+            "audience": "Business owners, women entrepreneurs, students and anyone interested in finance",
+            "description": "Introduces business finance concepts and financial statements for non-finance learners, including data-driven operating decisions and insolvency prevention.",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 3000,
+              "displayed_original_price": 9999,
+              "displayed_discount_percent": 70,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Financial terminology",
+              "Financial ratios and business impact",
+              "Data-driven operating decisions",
+              "Profit and loss accounts",
+              "Balance sheets",
+              "Long-term and short-term liabilities",
+              "Business dashboards",
+              "Insolvency prevention"
+            ],
+            "visible_modules": [
+              {
+                "name": "धंधे में Finance की सूझबूझ- Introduction",
+                "duration_seconds": 172
+              },
+              {
+                "name": "खर्चे बढ़ रहे हैं या कमाई ? Part-1",
+                "duration_seconds": 519
+              },
+              {
+                "name": "क्या मेरा धंधा सही दिशा में जा रहा है ?",
+                "duration_seconds": 673
+              },
+              {
+                "name": "खर्चे बढ़ रहे हैं या कमाई ? Part- 2",
+                "duration_seconds": 1007
+              },
+              {
+                "name": "मेरा बिज़नेस प्लस में चल रहा है या माइनस में?",
+                "duration_seconds": 643
+              },
+              {
+                "name": "कैसे करें पगार का जुगाड़?",
+                "duration_seconds": 539
+              },
+              {
+                "name": "क्या हैं Fixed Assets के फायदे?",
+                "duration_seconds": 542
+              },
+              {
+                "name": "बिज़नेस में Current Assets का क्या है असर?",
+                "duration_seconds": 561
+              }
+            ],
+            "visible_modules_duration_seconds": 4656,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_112_the_stock_market_mantra_technical_analysis_simplified",
