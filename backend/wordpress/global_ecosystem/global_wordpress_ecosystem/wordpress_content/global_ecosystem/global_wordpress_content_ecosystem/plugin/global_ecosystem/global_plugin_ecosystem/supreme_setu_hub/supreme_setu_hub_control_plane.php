@@ -15,7 +15,7 @@ if (!function_exists('supremesetuhub_control_plane_request')) {
         }
         $scheme = wp_parse_url($base, PHP_URL_SCHEME);
         $host = wp_parse_url($base, PHP_URL_HOST);
-        if (!$host || ($scheme !== 'https' && !in_array($host, array('localhost', '127.0.0.1'), true))) {
+        if (!$host || $scheme !== 'https' || !wp_http_validate_url($base)) {
             return array('success' => false, 'status' => 'HTTPS_API_URL_REQUIRED');
         }
         $args = array(
@@ -31,7 +31,7 @@ if (!function_exists('supremesetuhub_control_plane_request')) {
             $args['headers']['Content-Type'] = 'application/json';
             $args['body'] = wp_json_encode($body);
         }
-        $response = wp_remote_request($base . $path, $args);
+        $response = wp_safe_remote_request($base . $path, $args);
         if (is_wp_error($response)) {
             return array('success' => false, 'status' => 'BACKEND_UNREACHABLE', 'message' => $response->get_error_message());
         }
@@ -51,9 +51,9 @@ if (!function_exists('supremesetuhub_control_plane_save_settings')) {
     function supremesetuhub_control_plane_save_settings() {
         if (!current_user_can('manage_options')) { wp_die('Administrator access required.'); }
         check_admin_referer('supremesetuhub_control_plane_settings');
-        $base = isset($_POST['api_base_url']) ? esc_url_raw(trim(wp_unslash($_POST['api_base_url']))) : '';
+        $base = isset($_POST['api_base_url']) ? esc_url_raw(trim(wp_unslash($_POST['api_base_url'])), array('https')) : '';
         $token = isset($_POST['api_token']) ? trim(wp_unslash($_POST['api_token'])) : '';
-        if ($base !== '' && !wp_parse_url($base, PHP_URL_HOST)) {
+        if ((isset($_POST['api_base_url']) && trim(wp_unslash($_POST['api_base_url'])) !== '' && $base === '') || ($base !== '' && (wp_parse_url($base, PHP_URL_SCHEME) !== 'https' || !wp_http_validate_url($base)))) {
             wp_safe_redirect(add_query_arg('control_plane_notice', 'invalid_url', wp_get_referer()));
             exit;
         }
@@ -88,6 +88,8 @@ if (!function_exists('supremesetuhub_render_control_plane_panel')) {
         echo '<div class="wrap"><h1>' . esc_html($title) . '</h1>';
         if (isset($_GET['control_plane_notice']) && $_GET['control_plane_notice'] === 'saved') {
             echo '<div class="notice notice-success"><p>Backend connection settings saved.</p></div>';
+        } elseif (isset($_GET['control_plane_notice']) && $_GET['control_plane_notice'] === 'invalid_url') {
+            echo '<div class="notice notice-error"><p>Enter a valid public HTTPS backend API URL.</p></div>';
         }
         echo '<h2>Backend API Connection</h2><form method="post" action="' . esc_url(admin_url('admin-post.php')) . '">';
         echo '<input type="hidden" name="action" value="supremesetuhub_save_control_plane">';
