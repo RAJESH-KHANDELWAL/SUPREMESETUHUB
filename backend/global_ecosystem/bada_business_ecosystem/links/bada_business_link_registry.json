@@ -1632,7 +1632,71 @@
           "category": "community_course",
           "course_id": 47,
           "source": "owner_provided_course_directory_2026_12_28",
-          "verification_status": "owner_provided_url_access_not_verified"
+          "verification_status": "owner_provided_url_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-29",
+            "source": "owner_provided_page_capture",
+            "product_type": "Fundraising education course",
+            "audience": "Entrepreneurs and startup founders",
+            "description": "Strategies and frameworks for raising capital, growing a company and working with suitable investors.",
+            "pricing": {
+              "currency": "INR",
+              "displayed_price": 3000,
+              "displayed_original_price": 25000,
+              "displayed_discount_percent": 88,
+              "coupon_supported": true
+            },
+            "learning_outcomes": [
+              "Startup fundraising",
+              "Effective pitch decks",
+              "Bootstrapping",
+              "Company valuation by investors",
+              "Angel investment",
+              "Venture capital fundraising",
+              "Preparing for venture capitalist meetings",
+              "Issuing an IPO"
+            ],
+            "visible_modules": [
+              {
+                "name": "Introduction",
+                "duration_seconds": 300
+              },
+              {
+                "name": "Fundraising for Startups",
+                "duration_seconds": 736
+              },
+              {
+                "name": "Fundraising Goals",
+                "duration_seconds": 787
+              },
+              {
+                "name": "Budget Sheet",
+                "duration_seconds": 634
+              },
+              {
+                "name": "Fundraising Stages",
+                "duration_seconds": 660
+              },
+              {
+                "name": "Investment Types",
+                "duration_seconds": 589
+              },
+              {
+                "name": "Sources of Funding-Part 1",
+                "duration_seconds": 774
+              },
+              {
+                "name": "Sources of Funding-Part 2",
+                "duration_seconds": 924
+              }
+            ],
+            "visible_modules_duration_seconds": 5404,
+            "module_list_complete": false,
+            "trainer": null,
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_45_finance_for_non_finance",
