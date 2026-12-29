@@ -30,10 +30,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run Python Foundation CI
-        run: PYTHONPATH=. python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_database_ecosystem/ci_backend_global_database_ecosystem.py
+        run: PYTHONPATH=. python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_database_ecosystem/ci_backend_global_database_ecosystem/ci_backend_global_database_ecosystem.py
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"
           coverage: none
       - name: Run PHP Foundation CI
-        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_database_ecosystem/ci_backend_global_database_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_database_ecosystem/ci_backend_global_database_ecosystem/ci_backend_global_database_ecosystem.php
