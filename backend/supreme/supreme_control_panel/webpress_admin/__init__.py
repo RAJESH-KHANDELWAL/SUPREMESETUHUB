@@ -1,0 +1,1 @@
+"""WEBPRESS admin package."""
