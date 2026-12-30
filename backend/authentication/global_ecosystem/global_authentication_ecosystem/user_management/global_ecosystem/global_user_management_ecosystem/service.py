@@ -11,7 +11,7 @@ from typing import Optional
 
 from backend.database.service import DatabaseService
 from backend.identity.generator import IdentityGenerator
-from backend.authentication.user_management.model import User
+from .model import User
 
 
 class UserService:

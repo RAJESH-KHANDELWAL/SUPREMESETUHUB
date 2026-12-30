@@ -12,7 +12,7 @@ Own the canonical person identity lifecycle and permanent USR ID.
 - Personal, business, professional, and organisation account/workspace data remain separate from the person identity.
 
 ## Canonical implementation
-- USR ID generation and persistence remain in `backend/users/`.
+- USR ID generation and persistence remain in `backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/`.
 - This package exposes that canonical service through `service.py`; it does not create a second user table or USR ID generator.
 - Direct changes to username/email through the generic `update_user` method are rejected.
 - `update_verified_identifiers` fails closed unless a contact-verification receipt validator is injected. The validator must check user binding, intended new values, channel proof, expiry, one-time use, and must not log or expose the receipt.
@@ -28,4 +28,4 @@ Own the canonical person identity lifecycle and permanent USR ID.
 - Security and Audit own their respective controls and event records.
 
 ## Current implementation status
-USR ID generation/persistence already exists in `backend/users/`. The identity service facade and fail-closed verified-change contract are now present. The actual contact-verification receipt issuer/validator, API endpoints, identifier-change audit events, database-level username uniqueness migration, and end-to-end tests are not yet connected. Identifier changes therefore remain disabled until the verification service is integrated.
+USR ID generation/persistence already exists in `backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/`. The identity service facade and fail-closed verified-change contract are now present. The actual contact-verification receipt issuer/validator, API endpoints, identifier-change audit events, database-level username uniqueness migration, and end-to-end tests are not yet connected. Identifier changes therefore remain disabled until the verification service is integrated.

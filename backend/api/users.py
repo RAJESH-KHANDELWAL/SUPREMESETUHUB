@@ -8,7 +8,7 @@ from typing import Optional
 
 from fastapi import APIRouter, HTTPException
 
-from backend.users.controller import UserController
+from backend.authentication import UserController
 from backend.schemas.user import PasswordVerifyRequest, UserCreateRequest, UserUpdateRequest
 
 

@@ -21,7 +21,7 @@ def main() -> int:
 
     required = [
         root / "backend/identity/generator.py",
-        root / "backend/users/service.py",
+        root / "backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/service.py",
         root / "backend/identity/global_ecosystem/global_identity_ecosystem/service.py",
         root / "backend/identity/global_ecosystem/global_user_identity_ecosystem/service.py",
     ]

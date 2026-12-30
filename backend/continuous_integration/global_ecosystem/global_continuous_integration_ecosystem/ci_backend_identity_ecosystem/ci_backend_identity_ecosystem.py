@@ -23,7 +23,7 @@ def main() -> int:
         root / "backend/identity/generator.py",
         root / "backend/identity/service.py",
         root / "backend/identity/validator.py",
-        root / "backend/users/service.py",
+        root / "backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/service.py",
         root / "backend/api/identity.py",
     ]
     missing = [str(path.relative_to(root)) for path in required if not path.is_file()]

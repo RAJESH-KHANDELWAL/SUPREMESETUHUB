@@ -9,6 +9,24 @@ from backend.identity.global_ecosystem.global_identity_ecosystem.service import 
 from backend.identity.global_ecosystem.global_user_identity_ecosystem.service import UserIdentityService
 
 
+def test_user_management_exports_share_one_implementation():
+    from backend.authentication import User, UserController, UserService
+    from backend.authentication.global_ecosystem.global_authentication_ecosystem.user_management.global_ecosystem.global_user_management_ecosystem import (
+        User as ManagedUser,
+        UserController as ManagedController,
+        UserService as ManagedService,
+    )
+    from backend.user.global_ecosystem.global_user_ecosystem import (
+        User as GlobalUser,
+        UserService as GlobalService,
+    )
+
+    assert User is ManagedUser is GlobalUser
+    assert UserService is ManagedService is GlobalService
+    assert UserController is ManagedController
+    assert issubclass(UserIdentityService, ManagedService)
+
+
 def test_global_identity_service_is_canonical_identity_service_facade():
     from backend.identity.service import IdentityService as CanonicalIdentityService
     assert IdentityService is CanonicalIdentityService

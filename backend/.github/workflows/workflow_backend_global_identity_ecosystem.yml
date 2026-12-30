@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths:
       - "backend/identity/**"
-      - "backend/users/**"
+      - "backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/**"
+      - "backend/authentication/__init__.py"
+      - "backend/user/global_ecosystem/global_user_ecosystem/**"
       - "backend/api/identity.py"
       - "backend/test/test_identity.py"
       - "backend/test/test_identity_gate.py"
@@ -43,7 +45,9 @@ on:
     branches: [main]
     paths:
       - "backend/identity/**"
-      - "backend/users/**"
+      - "backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/**"
+      - "backend/authentication/__init__.py"
+      - "backend/user/global_ecosystem/global_user_ecosystem/**"
       - "backend/api/identity.py"
       - "backend/test/test_identity.py"
       - "backend/test/test_identity_gate.py"
@@ -95,8 +99,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install pytest
-        run: python -m pip install "pytest>=8,<9"
+      - name: Install test dependencies
+        run: python -m pip install "pytest>=8,<9" "PyMySQL>=1.1,<2"
       - name: Run Python identity CI
         env:
           PYTHONPATH: .
@@ -110,8 +114,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install pytest for PHP-launched suite
-        run: python -m pip install "pytest>=8,<9"
+      - name: Install test dependencies for PHP-launched suite
+        run: python -m pip install "pytest>=8,<9" "PyMySQL>=1.1,<2"
       - uses: shivammathur/setup-php@v2
         with:
           php-version: "8.3"

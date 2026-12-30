@@ -1,11 +1,11 @@
 """Canonical user identity service facade.
 
-USR IDs and user records remain owned by backend.authentication.user_management.UserService.
+USR IDs and user records remain owned by backend.authentication.UserService.
 The contact-verification service is injected explicitly. Both services share
 one DatabaseService instance so one-time receipt consumption and identity
 updates are atomic.
 """
-from backend.authentication.user_management.service import UserService
+from backend.authentication import UserService
 
 
 class UserIdentityService(UserService):

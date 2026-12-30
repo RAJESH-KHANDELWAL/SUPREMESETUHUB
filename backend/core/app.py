@@ -2,11 +2,10 @@ from backend.logger.service import LoggerService
 from backend.config.service import ConfigService
 from backend.database.service import DatabaseService
 from backend.identity.service import IdentityService
-from backend.auth.service import AuthenticationService
+from backend.authentication import AuthenticationService, UserService
 from backend.status.service import StatusService
 from backend.storage.service import StorageService
 from backend.security.service import SecurityService
-from backend.users.service import UserService
 from backend.organizations.service import OrganizationService
 from backend.roles.service import RoleService
 

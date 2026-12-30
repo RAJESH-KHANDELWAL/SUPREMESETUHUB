@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 from backend.authentication.auth_model import AuthenticationInfo
 from backend.database.service import DatabaseService
 from backend.identity.service import IdentityService
-from backend.authentication.user_management.service import UserService
+from .global_ecosystem.global_authentication_ecosystem.user_management.global_ecosystem.global_user_management_ecosystem import UserService
 
 
 class AuthenticationService:

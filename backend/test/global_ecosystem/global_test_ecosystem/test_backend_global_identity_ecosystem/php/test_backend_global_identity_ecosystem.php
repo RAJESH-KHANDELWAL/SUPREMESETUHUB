@@ -5,7 +5,7 @@ declare(strict_types=1);
 $root = dirname(__DIR__, 6);
 $required = [
     $root . '/backend/identity/generator.py',
-    $root . '/backend/users/service.py',
+    $root . '/backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/service.py',
     $root . '/backend/identity/global_ecosystem/global_identity_ecosystem/service.py',
     $root . '/backend/identity/global_ecosystem/global_user_identity_ecosystem/service.py',
     $root . '/backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_identity_ecosystem/py/test_backend_global_identity_ecosystem.py',

@@ -1,6 +1,6 @@
 """User controller layer inside the unified authentication package."""
 
-from backend.authentication.user_management.service import UserService
+from .service import UserService
 
 
 class UserController:

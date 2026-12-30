@@ -4,7 +4,7 @@
 `continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_identity_ecosystem/`
 
 ## Purpose
-Validate the global identity layer: permanent person identity, USR ID ownership through backend/users, verified identifier-change boundaries, and global identity integration contracts.
+Validate the global identity layer: permanent person identity, USR ID ownership through `backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/`, verified identifier-change boundaries, and global identity integration contracts.
 
 ## Ownership rules
 - A person has exactly one permanent `USR-...` identifier.

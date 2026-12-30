@@ -6,8 +6,7 @@ from typing import Any
 
 from fastapi import Depends, Header, HTTPException
 
-from backend.auth.service import AuthenticationService
-from backend.users.controller import UserController
+from backend.authentication import AuthenticationService, UserController
 
 _authentication_service = AuthenticationService()
 _user_controller = UserController()
