@@ -23,3 +23,13 @@ This README establishes the ecosystem boundary and folder location. It does not 
 ## Canonical authentication naming
 
 Use SIGN UP, SIGN IN and SIGN OUT in user-facing interfaces. Use `sign_up`, `sign_in`, and `sign_out` for Python/PHP identifiers and `/sign-up`, `/sign-in`, and `/sign-out` for new API routes. Apply this convention to backend, frontend, WordPress, tests, CI and workflows. Existing login, logout, register, signin and signout interfaces remain compatibility aliases until callers and tests have been migrated and verified. Do not remove compatibility routes or change authentication security semantics as part of a naming-only migration.
+
+## Multi-method authentication architecture (planned)
+
+Canonical operations: SIGN UP, SIGN IN, SIGN OUT. One verified account and master identity may link multiple independently verified credentials. Never link accounts solely on matching email or phone claims.
+
+- Password, email OTP, SMS OTP, authenticator TOTP, QR challenge, hardware security key and WebAuthn passkeys (device-local face/fingerprint; no raw biometrics).
+- WhatsApp authentication message OTP and Telegram authentication or verification delivery, subject to official provider eligibility.
+- Provider adapters: Google, Apple, Microsoft, Facebook, Instagram, WhatsApp, Telegram, LinkedIn, GitHub, X, Discord, Snapchat, TikTok, Reddit, Pinterest, Yahoo and future eligible providers. Enable only supported, approved authentication flows; OAuth authorization alone is not proof of identity.
+- Require verified account linking, replay protection, OTP expiry and attempt limits, OAuth state/PKCE and OIDC nonce where applicable, secure session revocation and audited recovery. Master ID alone is never a credential.
+- Keep provider secrets outside the repository. All new providers default disabled until configured and tested. These are planned capabilities, not implemented integrations.
