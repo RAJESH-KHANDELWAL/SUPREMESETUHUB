@@ -3,11 +3,11 @@ declare(strict_types=1);
 
 /** storage category entry point; executes the shared User Identification CI suite. */
 $root = __DIR__;
-while (!is_file($root . '/backend/users/service.py') && dirname($root) !== $root) {
+while (!is_file($root . '/backend/authentication/__init__.py') && dirname($root) !== $root) {
     $root = dirname($root);
 }
-if (!is_file($root . '/backend/users/service.py')) {
-    fwrite(STDERR, "Repository root not found (backend/users/service.py).\n");
+if (!is_file($root . '/backend/authentication/__init__.py')) {
+    fwrite(STDERR, "Repository root not found (backend/authentication/__init__.py).\n");
     exit(2);
 }
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');

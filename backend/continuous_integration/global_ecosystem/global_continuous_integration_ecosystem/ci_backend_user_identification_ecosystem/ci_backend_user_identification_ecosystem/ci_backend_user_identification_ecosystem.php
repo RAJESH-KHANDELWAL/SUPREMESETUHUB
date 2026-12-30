@@ -3,11 +3,11 @@ declare(strict_types=1);
 
 /** Canonical nested PHP entry point for Backend User Identification CI. */
 $root = __DIR__;
-while (!is_file($root . '/backend/users/service.py') && dirname($root) !== $root) {
+while (!is_file($root . '/backend/authentication/__init__.py') && dirname($root) !== $root) {
     $root = dirname($root);
 }
-if (!is_file($root . '/backend/users/service.py')) {
-    fwrite(STDERR, "Repository root not found (backend/users/service.py).\n");
+if (!is_file($root . '/backend/authentication/__init__.py')) {
+    fwrite(STDERR, "Repository root not found (backend/authentication/__init__.py).\n");
     exit(2);
 }
 $runner = $root . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.php';

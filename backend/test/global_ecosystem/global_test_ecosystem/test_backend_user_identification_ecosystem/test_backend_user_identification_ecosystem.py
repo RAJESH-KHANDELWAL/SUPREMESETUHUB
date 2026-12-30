@@ -4,7 +4,7 @@ import re
 
 from backend.identity.generator import IdentityGenerator
 from backend.user.global_ecosystem.global_user_ecosystem.service import UserService
-from backend.users.model import User
+from backend.authentication import User
 
 
 def test_user_id_generator_uses_one_permanent_usr_format():
@@ -13,7 +13,7 @@ def test_user_id_generator_uses_one_permanent_usr_format():
 
 
 def test_global_user_service_is_canonical_service_export():
-    assert UserService.__module__ == "backend.users.service"
+    assert UserService.__module__ == "backend.authentication.global_ecosystem.global_authentication_ecosystem.user_management.global_ecosystem.global_user_management_ecosystem.service"
 
 
 def test_user_model_keeps_user_id_as_single_primary_identity():
@@ -31,7 +31,7 @@ def test_user_model_keeps_user_id_as_single_primary_identity():
 
 
 def test_user_service_source_rejects_invalid_or_reassigned_user_ids():
-    source = Path("backend/users/service.py").read_text(encoding="utf-8")
+    source = Path("backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/service.py").read_text(encoding="utf-8")
     assert 'r"USR-[0-9A-F]{16}"' in source
     assert "User ID already exists." in source
     assert "IdentityGenerator.generate_user_id()" in source

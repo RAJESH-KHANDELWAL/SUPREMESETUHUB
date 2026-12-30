@@ -5,11 +5,11 @@ on:
     branches: [main]
     paths:
       - "backend/user/**"
-      - "backend/users/**"
+      - "backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/**"
+      - "backend/authentication/__init__.py"
       - "backend/identity/generator.py"
       - "backend/database/service.py"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_user_identification_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_user_identification_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_user_identification_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/**"
       - ".github/workflows/workflow_backend_user_identification_ecosystem.yml"
       - ".github/workflow/workflow_backend_user_identification_ecosystem.yml"
@@ -21,11 +21,11 @@ on:
     branches: [main]
     paths:
       - "backend/user/**"
-      - "backend/users/**"
+      - "backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/**"
+      - "backend/authentication/__init__.py"
       - "backend/identity/generator.py"
       - "backend/database/service.py"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_user_identification_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_user_identification_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_user_identification_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/**"
       - ".github/workflows/workflow_backend_user_identification_ecosystem.yml"
       - ".github/workflow/workflow_backend_user_identification_ecosystem.yml"
@@ -74,10 +74,10 @@ jobs:
           coverage: none
       - name: Validate PHP syntax
         run: |
-          php -l backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_user_identification_ecosystem/test_backend_user_identification_ecosystem.php
+          php -l backend/test/global_ecosystem/global_test_ecosystem/test_backend_user_identification_ecosystem/test_backend_user_identification_ecosystem.php
           php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_user_identification_ecosystem/ci_backend_user_identification_ecosystem.php
       - name: Run PHP structural checks
-        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_user_identification_ecosystem/test_backend_user_identification_ecosystem.php
+        run: php backend/test/global_ecosystem/global_test_ecosystem/test_backend_user_identification_ecosystem/test_backend_user_identification_ecosystem.php
       - name: Run PHP CI launcher
         env:
           PYTHON: python

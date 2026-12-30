@@ -8,7 +8,7 @@ import sys
 def find_repository_root() -> Path | None:
     return next(
         (parent for parent in Path(__file__).resolve().parents
-         if (parent / "backend/users/service.py").is_file()
+         if (parent / "backend/authentication/__init__.py").is_file()
          and (parent / "backend/identity/generator.py").is_file()),
         None,
     )
@@ -17,14 +17,14 @@ def find_repository_root() -> Path | None:
 def main() -> int:
     root = find_repository_root()
     if root is None:
-        print("Repository root not found (backend/users/service.py).", file=sys.stderr)
+        print("Repository root not found (backend/authentication/__init__.py).", file=sys.stderr)
         return 2
 
     required = [
         root / "backend/user/global_ecosystem/global_user_ecosystem/service.py",
         root / "backend/user/global_ecosystem/global_user_ecosystem/model.py",
-        root / "backend/users/service.py",
-        root / "backend/users/model.py",
+        root / "backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/service.py",
+        root / "backend/authentication/global_ecosystem/global_authentication_ecosystem/user_management/global_ecosystem/global_user_management_ecosystem/model.py",
         root / "backend/identity/generator.py",
         root / "backend/database/service.py",
     ]
@@ -42,7 +42,7 @@ def main() -> int:
         return compile_result.returncode
 
     tests = [
-        root / "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_user_identification_ecosystem/test_backend_user_identification_ecosystem.py",
+        root / "backend/test/global_ecosystem/global_test_ecosystem/test_backend_user_identification_ecosystem/test_backend_user_identification_ecosystem.py",
     ]
     missing_tests = [str(path.relative_to(root)) for path in tests if not path.is_file()]
     if missing_tests:
