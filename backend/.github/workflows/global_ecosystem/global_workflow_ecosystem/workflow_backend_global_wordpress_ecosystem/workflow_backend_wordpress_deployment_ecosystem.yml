@@ -1,6 +1,7 @@
 # Backend workflow descriptor; GitHub Actions discovers only root workflows.
 name: BACKEND WORDPRESS DEPLOYMENT VALIDATION
-execution_gate: .github/workflows/workflow_backend_wordpress_deployment_ecosystem.yml
+execution_gate: null
 backend_action: backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_wordpress_ecosystem/wordpress_deployment/action.yml
-trigger: manual
+trigger: manual_backend_only
+# No root GitHub Actions entry point is configured.
 remote_deployment: false
