@@ -12,7 +12,7 @@ from __future__ import annotations
 from threading import RLock
 from typing import Dict, Optional
 
-from .models import Credential
+from .model import Credential
 
 
 class AuthenticationManager:
