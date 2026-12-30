@@ -19,3 +19,7 @@ The account model, controller, database connection and service live in `user_man
 
 ## Implementation status
 This README establishes the ecosystem boundary and folder location. It does not claim that production endpoints, database migrations, external providers, or live verification are implemented.
+
+## Canonical authentication naming
+
+Use SIGN UP, SIGN IN and SIGN OUT in user-facing interfaces. Use `sign_up`, `sign_in`, and `sign_out` for Python/PHP identifiers and `/sign-up`, `/sign-in`, and `/sign-out` for new API routes. Apply this convention to backend, frontend, WordPress, tests, CI and workflows. Existing login, logout, register, signin and signout interfaces remain compatibility aliases until callers and tests have been migrated and verified. Do not remove compatibility routes or change authentication security semantics as part of a naming-only migration.
