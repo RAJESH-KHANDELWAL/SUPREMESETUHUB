@@ -3,7 +3,7 @@
   "ecosystem_id": "BADA_BUSINESS_LINK_REGISTRY",
   "provider": "Bada Business",
   "generated_from": "Official-domain URL discovery plus existing owner-provided repository link records plus owner-provided 60-course community list supplied 2026-12-01; owner-provided course links supplied 2026-12-28",
-  "updated_on": "2026-12-29",
+  "updated_on": "2026-12-30",
   "status": "LINK_CATALOG_ONLY",
   "verification_policy": "A URL being listed does not prove that a page is currently active, a program is available, a user is entitled to access it, or an official public API exists. Verify each destination with the provider before relying on availability.",
   "groups": [
@@ -361,7 +361,84 @@
           "category": "community_course",
           "course_id": 147,
           "source": "owner_provided_course_directory_2026_11_09",
-          "verification_status": "url_recorded_access_not_verified"
+          "verification_status": "url_recorded_access_not_verified",
+          "details": {
+            "captured_on": "2026-12-29",
+            "source": "owner_provided_page_capture",
+            "public_listing_checked_on": "2026-12-30",
+            "product_type": "Business management crash course",
+            "audience": "Entrepreneurs, working professionals and students",
+            "description": "The course page describes My Business Association as a free, ten-day introduction to business management.",
+            "content_tabs": [
+              "Modules"
+            ],
+            "displayed_cta": "Join Now",
+            "displayed_like_count": 402,
+            "pricing": {
+              "currency": null,
+              "displayed_price": null,
+              "displayed_original_price": null,
+              "displayed_discount_percent": null,
+              "coupon_supported": true
+            },
+            "learning_topics": [
+              "Marketing",
+              "Strategy & Execution",
+              "Communication",
+              "Sales",
+              "Manpower Management",
+              "Business Operations",
+              "Business Expansion"
+            ],
+            "visible_modules": [
+              {
+                "name": "10 DAY MBA - DAY 1",
+                "duration_seconds": 5134,
+                "view_pdf_button_shown": true
+              },
+              {
+                "name": "10 DAY MBA - DAY 2",
+                "duration_seconds": 5335,
+                "view_pdf_button_shown": true
+              },
+              {
+                "name": "10 DAY MBA - DAY 3",
+                "duration_seconds": 6704,
+                "view_pdf_button_shown": true
+              },
+              {
+                "name": "10 DAY MBA - DAY 4",
+                "duration_seconds": 6117,
+                "view_pdf_button_shown": true
+              },
+              {
+                "name": "10 DAY MBA - DAY 5",
+                "duration_seconds": 5795,
+                "view_pdf_button_shown": true
+              },
+              {
+                "name": "10 DAY MBA - DAY 6",
+                "duration_seconds": 6284,
+                "view_pdf_button_shown": false
+              },
+              {
+                "name": "10 DAY MBA - DAY 7",
+                "duration_seconds": 8543,
+                "view_pdf_button_shown": true
+              },
+              {
+                "name": "10 DAY MBA - DAY 8",
+                "duration_seconds": 4692,
+                "view_pdf_button_shown": true
+              }
+            ],
+            "visible_modules_duration_seconds": 48604,
+            "module_list_complete": false,
+            "trainer": "Dr Vivek Bindra",
+            "duration": null,
+            "referral_commission_verified": false,
+            "live_price_verified": false
+          }
         },
         {
           "id": "community_149_gita_in_action",
