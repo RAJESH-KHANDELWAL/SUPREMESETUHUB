@@ -1,16 +1,4 @@
-"""MAIN BASE FOUNDATION authentication models."""
+"""Compatibility import for the canonical authentication model."""
+from .global_ecosystem.global_authentication_ecosystem.models import Credential
 
-from dataclasses import dataclass
-from typing import Optional
-
-
-@dataclass
-class Credential:
-    """Represent an authentication credential reference."""
-
-    credential_id: str
-    owner_id: str
-    credential_type: str
-    provider_id: Optional[str] = None
-    status: str = "REGISTERED"
-    enabled: bool = True
+__all__ = ["Credential"]
