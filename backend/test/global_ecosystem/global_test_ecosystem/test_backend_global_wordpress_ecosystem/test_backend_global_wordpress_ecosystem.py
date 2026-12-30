@@ -40,7 +40,7 @@ def test_get_manager_returns_shared_instance():
 
 
 def test_ci_python_and_php_entrypoints_exist():
-    root = Path.cwd()
+    root = ROOT
     assert (root / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_global_wordpress_ecosystem.py").is_file()
     assert (root / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_global_wordpress_ecosystem.php").is_file()
 
@@ -48,7 +48,7 @@ import importlib.util
 from pathlib import Path
 import re
 
-ROOT = next(p for p in Path(__file__).resolve().parents if (p / ".github").is_dir())
+ROOT = next(p for p in Path(__file__).resolve().parents if (p / "backend/wordpress").is_dir())
 SOURCE = ROOT / "backend/wordpress/global_ecosystem/global_wordpress_ecosystem/deployment/global_ecosystem/global_deployment_ecosystem" / "wordpress_deployment.py"
 spec = importlib.util.spec_from_file_location("wordpress_deployment", SOURCE)
 module = importlib.util.module_from_spec(spec)
@@ -80,6 +80,8 @@ def test_stage(tmp_path):
     for relative, digest in manifest["files"].items():
         assert hashlib.sha256((dest / "SUPREMESETUHUB" / relative).read_bytes()).hexdigest() == digest
     for gate in ("supremesetuhub/supremesetuhub.php", "dr-rajesh-khandelwal-ibc/dr-rajesh-khandelwal-ibc.php"):
-        assert (dest / "wordpress-gates" / gate).is_file()
+        content = (dest / "wordpress-gates" / gate).read_text()
+        assert " * Version: " in content
+        assert "_GATE_FILE', __FILE__)" in content
     with pytest.raises(FileExistsError):
         stage(ROOT, dest)

@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import tempfile
 from pathlib import Path
@@ -50,13 +51,19 @@ def stage(repo_root: Path, destination: Path):
             target.parent.mkdir(parents=True, exist_ok=True)
             entry = config["source_root"] + "/" + plugin["source"] + "/" + plugin["entry"]
             name = "SUPREME SETU HUB" if plugin["source"] == "supreme_setu_hub" else "DR RAJESH KHANDELWAL IBC"
+            header = (mirror / entry).read_text(encoding="utf-8")[:8192]
+            version = re.search(r"(?m)^\s*\* Version: ([A-Za-z0-9.+_-]+)", header)
+            if not version:
+                raise ValueError("Missing plugin version: " + entry)
+            gate_constant = plugin["source"].upper() + "_GATE_FILE"
             target.write_text(
-                "<?php\n/**\n * Plugin Name: " + name + "\n */\n"
+                "<?php\n/**\n * Plugin Name: " + name + "\n * Version: " + version.group(1) + "\n * Requires PHP: 8.0\n * Update URI: false\n */\n"
                 "if (!defined('ABSPATH')) { exit; }\n"
                 "if (!defined('SUPREME_MIRROR_ROOT')) { return; }\n"
                 "$root = realpath(SUPREME_MIRROR_ROOT);\n"
                 "$entry = $root === false ? false : realpath($root . '/" + entry + "');\n"
                 "if ($entry === false || !str_starts_with($entry, $root . DIRECTORY_SEPARATOR) || !is_readable($entry)) { return; }\n"
+                "define('" + gate_constant + "', __FILE__);\n"
                 "require_once $entry;\n", encoding="utf-8")
         (staging / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
         # Exclusive creation prevents overwriting an existing destination.

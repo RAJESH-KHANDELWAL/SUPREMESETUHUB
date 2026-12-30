@@ -9,7 +9,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 if (!defined('DR_RAJESH_KHANDELWAL_IBC_ROOT_FILE')) {
-    define('DR_RAJESH_KHANDELWAL_IBC_ROOT_FILE', __FILE__);
+    define('DR_RAJESH_KHANDELWAL_IBC_ROOT_FILE', defined('DR_RAJESH_KHANDELWAL_IBC_GATE_FILE') ? DR_RAJESH_KHANDELWAL_IBC_GATE_FILE : __FILE__);
 }
 if (!defined('DR_RAJESH_KHANDELWAL_IBC_ROOT_DIR')) {
     define('DR_RAJESH_KHANDELWAL_IBC_ROOT_DIR', plugin_dir_path(__FILE__));
@@ -112,8 +112,8 @@ add_action('admin_menu', function () {
 }, 99);
 
 
-register_activation_hook(__FILE__, 'dr_rajesh_khandelwal_ibc_activate');
-register_deactivation_hook(__FILE__, 'dr_rajesh_khandelwal_ibc_deactivate');
+register_activation_hook(DR_RAJESH_KHANDELWAL_IBC_ROOT_FILE, 'dr_rajesh_khandelwal_ibc_activate');
+register_deactivation_hook(DR_RAJESH_KHANDELWAL_IBC_ROOT_FILE, 'dr_rajesh_khandelwal_ibc_deactivate');
 
 
 /** Explicit Dashboard submenu for the IBC parent plugin. */

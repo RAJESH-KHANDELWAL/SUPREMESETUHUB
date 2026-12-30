@@ -462,6 +462,8 @@ if (!function_exists('supremesetuhub_update_server_url')) {
 
 if (!function_exists('supremesetuhub_update_catalog')) {
     function supremesetuhub_update_catalog() {
+        // Mirror releases replace both gates together, outside the standalone updater.
+        if (defined('SUPREME_SETU_HUB_GATE_FILE')) { return array(); }
         return array(
             'supremesetuhub/supremesetuhub.php' => array(
                 'slug' => 'supremesetuhub',
@@ -613,7 +615,7 @@ add_filter('auto_update_plugin', function ($update, $item) {
 }, 20, 2);
 
 
-register_activation_hook(__FILE__, function () {
+register_activation_hook(defined('SUPREME_SETU_HUB_GATE_FILE') ? SUPREME_SETU_HUB_GATE_FILE : __FILE__, function () {
     update_option('supremesetuhub_plugin_version', SUPREMESETUHUB_VERSION);
 });
 
