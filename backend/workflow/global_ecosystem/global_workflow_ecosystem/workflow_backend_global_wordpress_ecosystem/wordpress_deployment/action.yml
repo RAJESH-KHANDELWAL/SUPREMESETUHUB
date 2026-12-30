@@ -13,6 +13,6 @@ runs:
     - shell: bash
       run: python -m pip install pytest
     - shell: bash
-      run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_wordpress_deployment_ecosystem.py
+      run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_global_wordpress_ecosystem.py
     - shell: bash
-      run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_wordpress_deployment_ecosystem.php
+      run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_global_wordpress_ecosystem.php
