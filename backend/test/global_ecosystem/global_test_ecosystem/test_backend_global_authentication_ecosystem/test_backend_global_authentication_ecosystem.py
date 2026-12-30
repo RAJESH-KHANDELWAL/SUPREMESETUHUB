@@ -7,8 +7,9 @@ from types import SimpleNamespace
 from unittest.mock import Mock, patch
 from datetime import datetime, timedelta, timezone
 
-from fastapi import HTTPException
-from backend.schemas.auth import AuthenticateRequest, SignInRequest, TokenRequest
+from fastapi import FastAPI, HTTPException
+from fastapi.testclient import TestClient
+from backend.schemas.auth import AuthenticateRequest, SignInRequest
 
 from backend.authentication.global_ecosystem.global_authentication_ecosystem.authentication_service import AuthenticationService
 
@@ -37,6 +38,20 @@ class AuthenticationSecurityTest(unittest.TestCase):
         update = self.service.database_service.execute.call_args.args[1]
         self.assertEqual(update[0], "EXPIRED")
         self.assertEqual(update[-1], self.service.hash_token("test-token"))
+
+    def test_inactive_identity_cannot_create_session(self):
+        self.service.user_service.search_user_by_username.return_value = SimpleNamespace(
+            status="ACTIVE", full_name="Test User", username="test-user",
+            email="tester@example.org", phone="",
+        )
+        self.service.user_service.verify_user_password.return_value = True
+        self.service.identity_service.search_identity.return_value = SimpleNamespace(
+            status="DISABLED", master_id="test-id", identity_id="test-identity", supreme_id=""
+        )
+        result = self.service.sign_in_with_password("test-user", "test-password")
+        self.assertIsInstance(result, dict)
+        self.assertFalse(result["authenticated"])
+        self.service.database_service.execute.assert_not_called()
 
     def test_inactive_user_token_denied(self):
         self.service.user_service.search_user_by_username.return_value = SimpleNamespace(status="DISABLED")
@@ -70,31 +85,73 @@ class AuthenticationApiTest(unittest.TestCase):
         self.assertEqual(error.exception.detail, "PASSWORD_SIGNIN_REQUIRED")
 
     def test_password_session_and_logout(self):
-        from backend.api.auth import controller, signin, signout, validate_token
+        from backend.api.auth import controller, router
+        from backend.authentication import UserController
+        from backend.security import dependencies
 
         with TemporaryDirectory() as directory, patch.dict(
             os.environ, SUPREME_DB_PATH=str(Path(directory) / "sessions.db")
-        ), patch.object(controller, "service", AuthenticationService()) as service:
+        ), patch.object(controller, "service", AuthenticationService()) as service, patch.object(
+            dependencies, "_authentication_service", service
+        ), patch.object(dependencies, "_user_controller", UserController()):
             users = service.user_service
             users.save_user(users.create_user(
                 "Test User", username="tester", email="tester@example.org", password="test-password"
             ))
-            with self.assertRaises(HTTPException) as error:
-                signin(SignInRequest(username="tester", password="incorrect"))
-            self.assertEqual(error.exception.status_code, 401)
+            app = FastAPI()
+            app.include_router(router)
+            with TestClient(app) as client:
+                credentials = {"username": "tester", "password": "test-password"}
+                wrong = client.post("/auth/sign-in", json={**credentials, "password": "incorrect"})
+                self.assertEqual(wrong.status_code, 401)
+                self.assertEqual(client.post("/auth/sign-in", json={
+                    "master_id": "public-or-guessed-id"
+                }).status_code, 403)
 
-            login = signin(SignInRequest(username="tester", password="test-password"))
-            request = TokenRequest(token=login["token"])
-            current = validate_token(request)
-            self.assertTrue(current["authenticated"])
-            self.assertEqual(current["session_id"], login["session_id"])
-            bearer = "Bearer " + login["token"]
-            with self.assertRaises(HTTPException) as error:
-                signout(TokenRequest(session_id="another-session"), bearer, current)
-            self.assertEqual(error.exception.status_code, 403)
-            self.assertTrue(validate_token(request)["authenticated"])
-            signout(request, bearer, current)
-            self.assertFalse(validate_token(request)["authenticated"])
+                login = client.post("/auth/sign-in", json=credentials)
+                self.assertEqual(login.status_code, 200)
+                self.assertTrue(login.json()["authenticated"])
+                token = login.json()["token"]
+                session_id = login.json()["session_id"]
+                headers = {"Authorization": "Bearer " + token}
+                request = {"token": token}
+
+                def validate(value):
+                    response = client.post("/auth/validate", json={"token": value})
+                    self.assertEqual(response.status_code, 200)
+                    return response.json()
+
+                current = validate(token)
+                self.assertTrue(current["authenticated"])
+                self.assertEqual(current["session_id"], session_id)
+
+                # A real second session must survive any attempt to revoke it
+                # using the first session's Bearer token.
+                other = client.post("/auth/sign-in", json=credentials)
+                self.assertEqual(other.status_code, 200)
+                other_token = other.json()["token"]
+                other_id = other.json()["session_id"]
+                self.assertNotEqual(session_id, other_id)
+                self.assertTrue(validate(other_token)["authenticated"])
+
+                self.assertEqual(client.post("/auth/sign-out", json=request).status_code, 401)
+                self.assertEqual(client.post(
+                    "/auth/sign-out", headers=headers, json={"session_id": other_id}
+                ).status_code, 403)
+                self.assertEqual(client.post(
+                    "/auth/sign-out", headers=headers, json={"token": other_token}
+                ).status_code, 403)
+                self.assertTrue(validate(token)["authenticated"])
+                self.assertTrue(validate(other_token)["authenticated"])
+
+                self.assertEqual(client.post(
+                    "/auth/sign-out", headers=headers, json=request
+                ).status_code, 200)
+                self.assertFalse(validate(token)["authenticated"])
+                self.assertTrue(validate(other_token)["authenticated"])
+                self.assertEqual(client.post(
+                    "/auth/sign-out", headers=headers, json=request
+                ).status_code, 401)
 
 
 if __name__ == "__main__":

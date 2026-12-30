@@ -108,6 +108,11 @@ class AuthenticationService:
         identity = self.identity_service.search_identity(
             username
         )
+        if identity is not None and identity.status != "ACTIVE":
+            return {
+                "authenticated": False,
+                "message": "Identity is not active",
+            }
 
         now = datetime.now(timezone.utc)
 

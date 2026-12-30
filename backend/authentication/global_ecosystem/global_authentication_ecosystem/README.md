@@ -18,7 +18,9 @@ This ecosystem lives directly under `backend/authentication/global_ecosystem/glo
 The account model, controller, database connection and service live in `user_management/global_ecosystem/global_user_management_ecosystem/`. Other backend packages can import `User`, `UserController` and `UserService` from `backend.authentication`.
 
 ## Implementation status
-This README establishes the ecosystem boundary and folder location. It does not claim that production endpoints, database migrations, external providers, or live verification are implemented.
+The Python service owns password verification, session creation, token validation and sign-out. The corresponding API routes call the Python service. The authentication CI exercises the service and HTTP routes using an isolated database. PHP authentication source and PHP tests do not exist in this ecosystem, so the placeholder PHP CI files have been removed. Introduce PHP-specific CI if a real PHP authentication component is implemented.
+
+The backend workflow definitions are stored under the three existing backend workflow paths. GitHub Actions requires an entrypoint under the repository's top-level `.github/workflows/` directory to execute them automatically. No dedicated top-level authentication workflow is currently configured. The backend Python CI entrypoint can be run directly.
 
 ## Canonical authentication naming
 
