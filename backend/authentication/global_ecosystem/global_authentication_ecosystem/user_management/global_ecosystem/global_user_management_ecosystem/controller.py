@@ -12,12 +12,15 @@ class UserController:
     def initialize(self):
         return self.service.initialize()
 
-    def signup(self, **kwargs):
+    def sign_up(self, **kwargs):
         user = self.service.create_user(**kwargs)
         return self.service.save_user(user)
 
+    def signup(self, **kwargs):
+        return self.sign_up(**kwargs)
+
     def register(self, **kwargs):
-        return self.signup(**kwargs)
+        return self.sign_up(**kwargs)
 
     def get(self, user_id):
         return self.service.get_user(user_id)
