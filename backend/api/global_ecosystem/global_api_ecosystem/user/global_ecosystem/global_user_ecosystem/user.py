@@ -39,13 +39,14 @@ def search_user(username: str):
     }
 
 
-@router.post("/signup", status_code=201)
+@router.post("/sign-up", status_code=201)
+@router.post("/signup", status_code=201, include_in_schema=False)
 @router.post("/register", status_code=201, include_in_schema=False)
 def signup_user(payload: UserCreateRequest):
     """Sign up for an account using full name, Gmail, and password."""
 
     try:
-        user = controller.signup(
+        user = controller.sign_up(
             full_name=payload.full_name,
             email=str(payload.email),
             password=payload.password,
