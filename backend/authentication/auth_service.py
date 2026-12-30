@@ -97,7 +97,7 @@ class AuthenticationService:
             status=identity.status,
         )
 
-    def signin_with_password(
+    def sign_in_with_password(
         self,
         username: str,
         password: str,
@@ -213,11 +213,14 @@ class AuthenticationService:
             updated_at=created_at,
         )
 
+    def signin_with_password(self, username: str, password: str):
+        return self.sign_in_with_password(username, password)
+
     # Backward-compatible alias for older internal callers.
     def login_with_password(self, username: str, password: str):
-        return self.signin_with_password(username, password)
+        return self.sign_in_with_password(username, password)
 
-    def signin(
+    def sign_in(
         self,
         master_id=None,
         username=None,
@@ -244,9 +247,12 @@ class AuthenticationService:
             "message": "Authentication credentials required",
         }
 
+    def signin(self, master_id=None, username=None, password=None):
+        return self.sign_in(master_id=master_id, username=username, password=password)
+
     # Backward-compatible alias for existing internal callers.
     def login(self, master_id=None, username=None, password=None):
-        return self.signin(
+        return self.sign_in(
             master_id=master_id,
             username=username,
             password=password,
@@ -346,7 +352,7 @@ class AuthenticationService:
             "expires_at": session["expires_at"],
         }
 
-    def signout(
+    def sign_out(
         self,
         token: str | None = None,
         session_id: str | None = None,
@@ -435,9 +441,12 @@ class AuthenticationService:
             "message": "Signout successful",
         }
 
+    def signout(self, token: str | None = None, session_id: str | None = None):
+        return self.sign_out(token=token, session_id=session_id)
+
     # Backward-compatible alias for existing internal callers.
     def logout(self, token: str | None = None, session_id: str | None = None):
-        return self.signout(token=token, session_id=session_id)
+        return self.sign_out(token=token, session_id=session_id)
 
     def initialize(self):
         """Return authentication subsystem status."""
