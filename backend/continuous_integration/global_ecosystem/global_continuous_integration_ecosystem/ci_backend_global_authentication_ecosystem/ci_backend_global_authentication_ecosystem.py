@@ -15,8 +15,8 @@ def main() -> int:
     source = root / "backend/authentication/global_ecosystem/global_authentication_ecosystem"
     tests = root / "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_authentication_ecosystem"
     required = [source / name for name in (
-        "auth_connection.py", "auth_controller.py", "auth_manager.py",
-        "auth_model.py", "auth_service.py", "manager.py", "models.py")]
+        "authentication_connection.py", "authentication_controller.py", "authentication_manager.py",
+        "authentication_model.py", "authentication_service.py", "manager.py", "model.py")]
     required.append(tests / "test_backend_global_authentication_ecosystem.py")
     missing = [str(p.relative_to(root)) for p in required if not p.is_file()]
     if missing:
