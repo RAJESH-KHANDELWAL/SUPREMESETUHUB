@@ -8,6 +8,8 @@ if (!is_dir($suite)) {
     fwrite(STDERR, "PHP test suite missing: {$suite}\n");
     exit(1);
 }
+passthru(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($root . '/backend/wordpress/global_ecosystem/global_wordpress_ecosystem/deployment/global_ecosystem/global_deployment_ecosystem/wordpress_deployment.php'), $lint);
+if ($lint !== 0) { exit($lint); }
 $tests = glob($suite . DIRECTORY_SEPARATOR . 'test_*.php') ?: [];
 sort($tests, SORT_STRING);
 if ($tests === []) {
