@@ -11,13 +11,4 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.3"
-          coverage: none
-      - run: python -m pip install pytest
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_wordpress_deployment_ecosystem.py
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_wordpress_ecosystem/ci_backend_wordpress_deployment_ecosystem.php
+      - uses: ./backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_wordpress_ecosystem/wordpress_deployment
