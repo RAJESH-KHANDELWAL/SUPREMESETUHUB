@@ -10,7 +10,7 @@ on:
       - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_billing_ecosystem/test_backend_global_billing_ecosystem.php"
       - "backend/.github/workflows/workflow_backend_global_billing_ecosystem.yml"
       - "backend/.github/workflow/workflow_backend_global_billing_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_billing_ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_billing_ecosystem/workflow_backend_global_billing_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:

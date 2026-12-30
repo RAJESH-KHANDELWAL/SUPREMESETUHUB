@@ -1,36 +1,36 @@
-name: BACKEND GLOBAL BACKUP INFRASTRUCTURE ECOSYSTEM
+name: BACKEND GLOBAL ANDROID INFRASTRUCTURE ECOSYSTEM
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/backup/**"
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/android/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_domain.py"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_domain.php"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_infrastructure_ecosystem/test_backend_global_infrastructure_domain.py"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_infrastructure_ecosystem/test_backend_global_infrastructure_domain.php"
-      - ".github/workflows/workflow_backend_global_backup_ecosystem.yml"
-      - "workflow/workflow_backend_global_backup_ecosystem.yml"
-      - "backend/.github/workflows/workflow_backend_global_backup_ecosystem.yml"
-      - "backend/.github/workflow/workflow_backend_global_backup_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_backup_ecosystem.yml"
+      - ".github/workflows/workflow_backend_global_android_ecosystem.yml"
+      - "workflow/workflow_backend_global_android_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_android_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_android_ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_android_ecosystem/workflow_backend_global_android_ecosystem_infrastructure.yml"
   pull_request:
     branches: [main]
     paths:
-      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/backup/**"
+      - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/android/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_domain.py"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_domain.php"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_infrastructure_ecosystem/test_backend_global_infrastructure_domain.py"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_infrastructure_ecosystem/test_backend_global_infrastructure_domain.php"
-      - ".github/workflows/workflow_backend_global_backup_ecosystem.yml"
-      - "workflow/workflow_backend_global_backup_ecosystem.yml"
-      - "backend/.github/workflows/workflow_backend_global_backup_ecosystem.yml"
-      - "backend/.github/workflow/workflow_backend_global_backup_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_backup_ecosystem.yml"
+      - ".github/workflows/workflow_backend_global_android_ecosystem.yml"
+      - "workflow/workflow_backend_global_android_ecosystem.yml"
+      - "backend/.github/workflows/workflow_backend_global_android_ecosystem.yml"
+      - "backend/.github/workflow/workflow_backend_global_android_ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_android_ecosystem/workflow_backend_global_android_ecosystem_infrastructure.yml"
 permissions:
   contents: read
 concurrency:
-  group: ci_backend_global_backup_ecosystem_${{ github.ref }}
+  group: ci_backend_global_android_ecosystem_${{ github.ref }}
   cancel-in-progress: true
 jobs:
   backend_python:
@@ -41,7 +41,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "pytest>=8,<9"
-      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_domain.py backup
+      - run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_domain.py android
   backend_php:
     runs-on: ubuntu-latest
     steps:
@@ -50,4 +50,4 @@ jobs:
         with:
           php-version: "8.3"
           coverage: none
-      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_domain.php backup
+      - run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_infrastructure_ecosystem/ci_backend_global_infrastructure_domain.php android
