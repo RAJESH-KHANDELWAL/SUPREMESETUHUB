@@ -28,7 +28,7 @@ import pytest
 
 
 sys.path.insert(0, str(ROOT / "backend/wordpress/global_ecosystem/global_wordpress_ecosystem/deployment/global_ecosystem/global_deployment_ecosystem"))
-from wordpress_mirror_staging import stage
+stage = module.stage
 
 def test_stage(tmp_path):
     dest = tmp_path / "stage"
