@@ -4,7 +4,7 @@ from types import SimpleNamespace
 from unittest.mock import Mock
 from datetime import datetime, timedelta, timezone
 
-from backend.authentication.global_ecosystem.global_authentication_ecosystem.auth_service import AuthenticationService
+from backend.authentication.global_ecosystem.global_authentication_ecosystem.authentication_service import AuthenticationService
 
 
 class AuthenticationSecurityTest(unittest.TestCase):
