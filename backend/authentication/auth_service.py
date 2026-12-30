@@ -58,44 +58,11 @@ class AuthenticationService:
         ).hexdigest()
 
     def authenticate(self, master_id: str):
-        """Authenticate an existing master identity."""
-        identity = self.identity_service.get_identity(
-            master_id
-        )
-
-        if identity is None:
-            return {
-                "authenticated": False,
-                "message": "Identity Not Found",
-            }
-
-        if identity.status != "ACTIVE":
-            return {
-                "authenticated": False,
-                "message": "Identity is not active",
-            }
-
-        user = self.user_service.search_user_by_username(
-            identity.username
-        )
-
-        if user is not None and user.status != "ACTIVE":
-            return {
-                "authenticated": False,
-                "message": "User account is not active",
-            }
-
-        return AuthenticationInfo(
-            master_id=identity.master_id,
-            identity_id=identity.identity_id,
-            supreme_id=identity.supreme_id,
-            full_name=identity.full_name,
-            username=identity.username,
-            email=identity.email,
-            phone=identity.phone,
-            authenticated=True,
-            status=identity.status,
-        )
+        """A master ID identifies an account but is not a credential."""
+        return {
+            "authenticated": False,
+            "message": "Authentication credentials required",
+        }
 
     def sign_in_with_password(
         self,
@@ -328,9 +295,21 @@ class AuthenticationService:
                 "message": "Authentication session has expired",
             }
 
+        user = self.user_service.search_user_by_username(session["username"])
+        if user is None or user.status != "ACTIVE":
+            return {
+                "authenticated": False,
+                "message": "User account is not active",
+            }
+
         identity = self.identity_service.search_identity(
             session["username"]
         )
+        if identity is not None and identity.status != "ACTIVE":
+            return {
+                "authenticated": False,
+                "message": "Identity is not active",
+            }
 
         return {
             "authenticated": True,
