@@ -1,0 +1,28 @@
+{
+  "repository": "RAJESH-KHANDELWAL/SUPREMESETUHUB",
+  "branch": "main",
+  "source_root": "backend/wordpress/global_ecosystem/global_wordpress_ecosystem/wordpress_content/global_ecosystem/global_wordpress_content_ecosystem/plugin/global_ecosystem/global_plugin_ecosystem",
+  "mirror_root": "SUPREMESETUHUB",
+  "preserve_directory_structure": true,
+  "backup_required": true,
+  "automatic_deployment": false,
+  "plugins": [
+    {
+      "source": "supreme_setu_hub",
+      "entry": "supreme_setu_hub.php",
+      "wordpress_gate": "supremesetuhub/supremesetuhub.php"
+    },
+    {
+      "source": "dr_rajesh_khandelwal_ibc",
+      "entry": "dr-rajesh-khandelwal-ibc.php",
+      "wordpress_gate": "dr-rajesh-khandelwal-ibc/dr-rajesh-khandelwal-ibc.php"
+    }
+  ],
+  "websites": {
+    "rajeshkhandelwalofficial.com": true,
+    "drrajeshkhandelwalibc.com": true,
+    "rajeshkhandelwal.com": false,
+    "drrajeshkhandelwalibcofficial.com": false
+  },
+  "remote_paths_verified": false
+}
