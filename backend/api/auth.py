@@ -25,7 +25,8 @@ def initialize():
     return controller.initialize()
 
 
-@router.post("/signin")
+@router.post("/sign-in")
+@router.post("/signin", include_in_schema=False)
 def signin(request: SignInRequest):
     # A master ID identifies an account; it cannot authenticate without a password.
     if not request.username or not request.password:
@@ -69,7 +70,8 @@ def validate_token(request: TokenRequest):
     )
 
 
-@router.post("/signout")
+@router.post("/sign-out")
+@router.post("/signout", include_in_schema=False)
 @router.post("/logout", include_in_schema=False)
 def signout(
     request: TokenRequest,
