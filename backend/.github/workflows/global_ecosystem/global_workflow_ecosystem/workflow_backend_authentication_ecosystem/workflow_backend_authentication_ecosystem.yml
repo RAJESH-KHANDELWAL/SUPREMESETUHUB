@@ -1,0 +1,14 @@
+name: workflow backend authentication ecosystem
+on:
+  workflow_dispatch:
+  workflow_call:
+jobs:
+  authentication:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run authentication CI
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_authentication_ecosystem/ci_backend_authentication_ecosystem.py
