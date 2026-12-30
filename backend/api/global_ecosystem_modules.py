@@ -8,7 +8,7 @@ from typing import Any
 
 MODULES: tuple[dict[str, Any], ...] = (
     {"module_id": "AUTH", "name": "AUTH API", "path": "backend.api.auth"},
-    {"module_id": "USERS", "name": "USERS API", "path": "backend.api.users"},
+    {"module_id": "USERS", "name": "USERS API", "path": "backend.api.global_ecosystem.global_api_ecosystem.user.global_ecosystem.global_user_ecosystem.user"},
     {"module_id": "IDENTITY", "name": "IDENTITY API", "path": "backend.api.identity"},
     {"module_id": "PROFILES", "name": "PROFILES API", "path": "backend.api.profiles"},
     {"module_id": "BUSINESSES", "name": "BUSINESSES API", "path": "backend.api.businesses"},

@@ -1,10 +1,9 @@
 
-"""User API routes for MAIN-BASE-FOUNDATION."""
+"""User account routes for the Global API Ecosystem."""
 
 from __future__ import annotations
 
 import sqlite3
-from typing import Optional
 
 from fastapi import APIRouter, HTTPException
 
@@ -117,8 +116,6 @@ def update_user(
         user = controller.update(
             user_id=user_id,
             full_name=payload.full_name,
-            username=payload.username,
-            email=str(payload.email) if payload.email else None,
             phone=payload.phone,
             phone_no=payload.phone_no,
             mobile_no=payload.mobile_no,

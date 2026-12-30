@@ -40,7 +40,7 @@ from backend.api.supreme_personal_ai import router as supreme_personal_ai_router
 from backend.api.supreme_ecosystem import router as supreme_ecosystem_router
 from backend.api.supreme_work_income import router as supreme_work_income_router
 from backend.api.supreme_whatsapp_ai import router as supreme_whatsapp_ai_router
-from backend.api.users import router as users_router
+from backend.api.global_ecosystem.global_api_ecosystem.user.global_ecosystem.global_user_ecosystem import router as users_router
 from backend.api.organizations import router as organizations_router
 from backend.api.user_hub import router as user_hub_router
 from backend.api.ai import router as ai_router
