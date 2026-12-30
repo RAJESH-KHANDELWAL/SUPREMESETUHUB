@@ -6,7 +6,7 @@ import secrets
 
 from fastapi import APIRouter, Depends, Header, HTTPException
 
-from backend.auth.controller import AuthenticationController
+from backend.authentication import AuthenticationController
 from backend.security.dependencies import get_current_user
 from backend.schemas.auth import AuthenticateRequest, SignInRequest, TokenRequest
 

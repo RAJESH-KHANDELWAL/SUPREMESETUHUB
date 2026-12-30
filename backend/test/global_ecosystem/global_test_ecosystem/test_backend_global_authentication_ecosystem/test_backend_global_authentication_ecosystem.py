@@ -24,6 +24,14 @@ class AuthenticationSecurityTest(unittest.TestCase):
         self.assertFalse(self.service.authenticate("test-id")["authenticated"])
         self.assertFalse(self.service.sign_in(master_id="test-id")["authenticated"])
 
+    def test_expired_session_denied(self):
+        session = self.service.database_service.fetchone.return_value
+        session["expires_at"] = (datetime.now(timezone.utc) - timedelta(minutes=1)).isoformat()
+        self.assertFalse(self.service.validate_token("test-token")["authenticated"])
+        update = self.service.database_service.execute.call_args.args[1]
+        self.assertEqual(update[0], "EXPIRED")
+        self.assertEqual(update[-1], self.service.hash_token("test-token"))
+
     def test_inactive_user_token_denied(self):
         self.service.user_service.search_user_by_username.return_value = SimpleNamespace(status="DISABLED")
         self.assertFalse(self.service.validate_token("test-token")["authenticated"])
