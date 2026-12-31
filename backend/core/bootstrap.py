@@ -39,11 +39,13 @@ class Bootstrap:
         self.register_engines()
         self.engine_manager.start_all()
 
+        statuses = self.engine_manager.engine_status()
+        foundation_status = statuses.get("foundation")
         return {
             "foundation": "MAIN BASE FOUNDATION",
             "version": "1.0.0",
-            "status": "RUNNING",
-            "engines": self.engine_manager.engine_status(),
+            "status": "STARTED_NOT_VERIFIED" if foundation_status == "RUNNING" else "DEGRADED",
+            "engines": statuses,
             "modules": [
                 "Core",
                 "Config",

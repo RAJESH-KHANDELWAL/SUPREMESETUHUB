@@ -29,7 +29,7 @@ class FoundationEngine(BaseEngine):
         """
 
         self.foundation = foundation
-        self.status = "READY"
+        self.status = "READY" if foundation is not None else "NOT_CONFIGURED"
 
         return {
             "engine": self.NAME,
@@ -45,7 +45,7 @@ class FoundationEngine(BaseEngine):
         Start Foundation Engine.
         """
 
-        self.status = "RUNNING"
+        self.status = "RUNNING" if self.foundation is not None else "NOT_CONFIGURED"
 
         return {
             "engine": self.NAME,
