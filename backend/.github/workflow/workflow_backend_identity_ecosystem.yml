@@ -27,7 +27,7 @@ on:
       - "backend/.github/workflow/workflow_backend_identity_ecosystem.yml"
       - "backend/.github/workflow/workflow_backend_global_identity_ecosystem.yml"
       - "backend/workflow/workflow_backend_identity_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_identity_ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_identity_ecosystem/workflow_backend_global_identity_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
@@ -54,7 +54,7 @@ on:
       - "backend/.github/workflow/workflow_backend_identity_ecosystem.yml"
       - "backend/.github/workflow/workflow_backend_global_identity_ecosystem.yml"
       - "backend/workflow/workflow_backend_identity_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_identity_ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_global_identity_ecosystem/workflow_backend_global_identity_ecosystem.yml"
   workflow_dispatch:
 
 permissions:

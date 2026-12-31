@@ -13,7 +13,7 @@ on:
       - "workflow/workflow_backend_global_history_ecosystem.yml"
       - "backend/.github/workflows/workflow_backend_global_history_ecosystem.yml"
       - "backend/.github/workflow/workflow_backend_global_history_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_history_ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_history_ecosystem/workflow_backend_global_history_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
@@ -26,7 +26,7 @@ on:
       - "workflow/workflow_backend_global_history_ecosystem.yml"
       - "backend/.github/workflows/workflow_backend_global_history_ecosystem.yml"
       - "backend/.github/workflow/workflow_backend_global_history_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_history_ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_history_ecosystem/workflow_backend_global_history_ecosystem.yml"
 permissions:
   contents: read
 concurrency:
