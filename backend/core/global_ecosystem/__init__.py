@@ -2,8 +2,8 @@
 from importlib import import_module
 
 _EXPORTS = {
-    "EcosystemIdentity": "models",
-    "GlobalEcosystemIdentity": "models",
+    "EcosystemIdentity": "model",
+    "GlobalEcosystemIdentity": "model",
     "EcosystemManager": "manager",
     "GlobalEcosystemManager": "manager",
     "EcosystemRegistry": "registry",

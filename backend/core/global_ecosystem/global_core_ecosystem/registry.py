@@ -1,16 +1,10 @@
 """GLOBAL CORE ECOSYSTEM registry."""
 from __future__ import annotations
 
-from datetime import datetime, timezone
 from threading import RLock
 from typing import Any
 
-from .models import GlobalEcosystemIdentity
-
-
-def utc_now() -> str:
-    """Return the current UTC timestamp."""
-    return datetime.now(timezone.utc).isoformat()
+from .model import GlobalEcosystemIdentity, utc_now
 
 
 class GlobalEcosystemRegistry:

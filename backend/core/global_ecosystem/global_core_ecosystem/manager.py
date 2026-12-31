@@ -1812,7 +1812,7 @@ def get_registration_catalog() -> list[dict[str, Any]]:
     return [_normalize_record(record) for record in records]
 
 
-from .models import GlobalEcosystemIdentity
+from .model import GlobalEcosystemIdentity
 from .registry import GlobalEcosystemRegistry
 
 
