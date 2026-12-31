@@ -1,2 +1,2 @@
 <?php
-return ['product_id'=>'assistant','product_name'=>'Google Assistant','category'=>'ASSISTANT','source'=>'https://about.google/products/','source_status'=>'OFFICIAL_DIRECTORY_LISTED','api_status'=>'NOT_ASSESSED'];
+return ['product_id'=>'google_assistant','product_name'=>'Google Assistant','category'=>'ASSISTANT','source'=>'https://about.google/products/','source_status'=>'OFFICIAL_DIRECTORY_LISTED','api_status'=>'NOT_ASSESSED'];
