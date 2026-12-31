@@ -1,4 +1,4 @@
-name: BACKEND GLOBAL DOMAINS INFRASTRUCTURE ECOSYSTEM
+name: BACKEND GLOBAL DOMAIN INFRASTRUCTURE ECOSYSTEM
 on:
   workflow_dispatch:
   push:
@@ -6,18 +6,18 @@ on:
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/domains/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_domains_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_domains_ecosystem/test_backend_global_domains_ecosystem.py"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_domains_ecosystem/test_backend_global_domains_ecosystem.php"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_infrastructure_global_domain_ecosystem/test_backend_infrastructure_global_domain_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_infrastructure_global_domain_ecosystem/test_backend_infrastructure_global_domain_ecosystem.php"
       - "backend/.github/workflows/workflow_backend_global_domains_ecosystem.yml"
       - "backend/.github/workflow/workflow_backend_global_domains_ecosystem.yml"
-      - "backend/workflow/workflow_backend_global_domains_ecosystem.yml"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_backend_infrastructure_global_domain_ecosystem/workflow_backend_global_domain_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/domains/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_backend_global_domains_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_backend_global_domains_ecosystem/test_backend_global_domains_ecosystem.py"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_backend_global_domains_ecosystem/test_backend_global_domains_ecosystem.php"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_infrastructure_global_domain_ecosystem/test_backend_infrastructure_global_domain_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_infrastructure_global_domain_ecosystem/test_backend_infrastructure_global_domain_ecosystem.php"
 permissions:
   contents: read
 concurrency:
