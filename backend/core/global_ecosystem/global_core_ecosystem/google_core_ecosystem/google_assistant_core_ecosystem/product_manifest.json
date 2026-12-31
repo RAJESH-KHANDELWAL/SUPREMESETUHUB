@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "Google",
-  "product_id": "assistant",
+  "product_id": "google_assistant",
   "product_name": "Google Assistant",
   "core_package": "google_assistant_core_ecosystem",
   "technical_domain": "assistant_and_voice_interaction",
