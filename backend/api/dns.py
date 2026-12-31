@@ -5,7 +5,7 @@ from typing import Optional
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
-from backend.infrastructure.dns.controller import DNSController
+from backend.infrastructure.global_ecosystem.global_infrastructure_ecosystem.domain_name_system.controller import DNSController
 
 
 router = APIRouter(

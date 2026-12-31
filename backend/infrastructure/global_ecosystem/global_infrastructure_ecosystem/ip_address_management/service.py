@@ -12,7 +12,7 @@ import json
 from typing import Any, Dict, List, Optional
 
 from backend.database.service import DatabaseService
-from backend.infrastructure.ipam.model import IPAddressInfo
+from .model import IPAddressInfo
 
 
 class IPAMService:

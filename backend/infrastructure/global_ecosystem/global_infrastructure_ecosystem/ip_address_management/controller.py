@@ -7,7 +7,7 @@ Controller layer for IP Address Management.
 
 from typing import Any, Dict, List, Optional
 
-from backend.infrastructure.ipam.service import IPAMService
+from .service import IPAMService
 
 
 class IPAMController:

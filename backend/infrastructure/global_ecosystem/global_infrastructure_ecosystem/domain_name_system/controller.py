@@ -7,7 +7,7 @@ Controller layer for DNS infrastructure management.
 
 from typing import Any, Dict, List, Optional
 
-from backend.infrastructure.dns.service import DNSService
+from .service import DNSService
 
 
 class DNSController:
