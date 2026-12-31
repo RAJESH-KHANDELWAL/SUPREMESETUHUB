@@ -1,7 +1,6 @@
 <?php
 declare(strict_types=1);
-$slug = basename(__DIR__);
-$component = substr($slug, strlen('php_backend_global_'), -strlen('_ecosystem'));
+$component = 'domain_name_system';
 $root = __DIR__;
 while (!is_file($root . '/backend/infrastructure/manager.php')) { $parent = dirname($root); if ($parent === $root) { fwrite(STDERR, "Repository root not found.\n"); exit(2); } $root = $parent; }
 $target = $root . '/backend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/' . $component;
