@@ -5,7 +5,7 @@ from typing import Optional
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
-from backend.projects.controller import ProjectController
+from backend.project.controller import ProjectController
 
 
 router = APIRouter(

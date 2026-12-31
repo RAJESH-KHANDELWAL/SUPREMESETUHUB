@@ -7,12 +7,11 @@ import os
 from fastapi import APIRouter, Depends, Header, HTTPException, Request
 from pydantic import BaseModel, EmailStr, Field, field_validator
 
-from backend.auth.service import AuthenticationService
+from backend.authentication import AuthenticationService, UserService
 from backend.core.global_ecosystem.global_core_ecosystem.partner_programs import get_partner_program_catalog
 from backend.supreme.capability_registry import get_capability_catalog
 from backend.supreme.control import SupremeControlService
 from backend.supreme.controller import SupremeController
-from backend.users.service import UserService
 from backend.supreme.config import USERNAME as SUPREME_OWNER_USERNAME
 from backend.supreme.supreme_ecosystem.supreme_business_ecosystem import status as business_ecosystem_status
 from backend.supreme.supreme_ecosystem.supreme_ai_ecosystem import status as ai_ecosystem_status

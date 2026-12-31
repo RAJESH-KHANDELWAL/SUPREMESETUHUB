@@ -28,8 +28,8 @@ class BackendGlobalInfrastructureEcosystemManager:
         checks = {f"root_file_{name}": (self.root / name).is_file() for name in required_files}
         module_files = ("__init__.py", "controller.py", "repository.py", "service.py", "hostinger_catalog.py")
         checks.update({f"canonical_module_{name}": (self.root / "modules" / name).is_file() for name in module_files})
-        checks["core_integration_adapter"] = (self.root / "integrations" / "core" / "__init__.py").is_file()
-        checks["global_core_integration_adapter"] = (self.root / "integrations" / "global_core_ecosystem" / "__init__.py").is_file()
+        checks["core_integration_adapter"] = (self.root / "integration" / "core" / "__init__.py").is_file()
+        checks["global_core_integration_adapter"] = (self.root / "integration" / "global_core_ecosystem" / "__init__.py").is_file()
 
         domain_file_checks = {}
         for name in INFRASTRUCTURE_MODULES:

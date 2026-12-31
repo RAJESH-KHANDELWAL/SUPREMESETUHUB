@@ -9,7 +9,7 @@ from typing import Optional
 
 from fastapi import APIRouter, Header, HTTPException
 
-from backend.auth.service import AuthenticationService
+from backend.authentication import AuthenticationService
 from backend.supreme.config import USERNAME as SUPREME_OWNER_USERNAME
 from backend.wordpress.bootstrap import create_wordpress_service
 

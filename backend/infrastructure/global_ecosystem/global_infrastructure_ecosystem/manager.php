@@ -21,8 +21,8 @@ final class BackendGlobalInfrastructureEcosystemManager {
         foreach (['__init__.py','controller.py','repository.py','service.py','hostinger_catalog.py'] as $name) {
             $checks['canonical_module_' . $name] = is_file($root . '/modules/' . $name);
         }
-        $checks['core_integration_adapter'] = is_file($root . '/integrations/core/__init__.py');
-        $checks['global_core_integration_adapter'] = is_file($root . '/integrations/global_core_ecosystem/__init__.py');
+        $checks['core_integration_adapter'] = is_file($root . '/integration/core/__init__.py');
+        $checks['global_core_integration_adapter'] = is_file($root . '/integration/global_core_ecosystem/__init__.py');
 
         foreach (self::DOMAINS as $domain) {
             $domainRoot = $root . '/' . $domain;

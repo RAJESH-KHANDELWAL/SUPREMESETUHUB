@@ -8,7 +8,7 @@ from fastapi.responses import StreamingResponse
 from starlette.background import BackgroundTask
 from pydantic import BaseModel
 
-from backend.auth.service import AuthenticationService
+from backend.authentication import AuthenticationService
 from backend.gallary_woult.object_store import UploadTooLargeError
 from backend.gallary_woult.service import GalleryWoultService
 

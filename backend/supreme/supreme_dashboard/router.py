@@ -12,7 +12,7 @@ from backend.supreme.config import (
     USERNAME,
 )
 
-from backend.auth.service import AuthenticationService
+from backend.authentication import AuthenticationService
 from backend.supreme.capability_registry import get_capability_catalog
 from backend.supreme.control import SupremeControlService
 from backend.supreme.controller import SupremeController
