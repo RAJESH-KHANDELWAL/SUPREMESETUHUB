@@ -1,6 +1,6 @@
 """SUPREME ECOSYSTEM package and public connector interface."""
 from .brand_identity import DR_RAJESH_KHANDELWAL_IBC_BRAND
-from .brand_identity_official import DR_RAJESH_KHANDELWAL_IBC_OFFICIAL_BRAND
+from .brand_identity_official import IDENTITY as DR_RAJESH_KHANDELWAL_IBC_OFFICIAL_BRAND
 from .rajesh_khandelwal_official_identity import RAJESH_KHANDELWAL_OFFICIAL_BRAND
 from .rajesh_khandelwal_personal_identity import RAJESH_KHANDELWAL_PERSONAL_BRAND
 from .identities.registry import IDENTITIES as SUPREME_ECOSYSTEM_IDENTITIES
