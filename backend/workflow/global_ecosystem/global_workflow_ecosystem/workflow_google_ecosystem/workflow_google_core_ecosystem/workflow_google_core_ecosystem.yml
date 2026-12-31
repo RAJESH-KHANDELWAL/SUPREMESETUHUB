@@ -9,6 +9,8 @@ on:
       - "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/product_catalog.py"
       - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/product_ecosystem_index.json"
       - ".github/workflows/workflow_google_core_ecosystem.yml"
+      - ".github/workflows/workflow_google_*_governance_core_ecosystem.yml"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.yml"
       - "backend/php/global_ecosystem/global_php_ecosystem/google_php_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/**"
@@ -21,6 +23,8 @@ on:
       - "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/product_catalog.py"
       - "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/product_ecosystem_index.json"
       - ".github/workflows/workflow_google_core_ecosystem.yml"
+      - ".github/workflows/workflow_google_*_governance_core_ecosystem.yml"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.yml"
       - "backend/php/global_ecosystem/global_php_ecosystem/google_php_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/**"
@@ -31,6 +35,12 @@ permissions:
   contents: read
 
 jobs:
+  google-master-governance-core:
+    uses: ./.github/workflows/workflow_google_master_governance_core_ecosystem.yml
+
+  google-provider-governance-core:
+    uses: ./.github/workflows/workflow_google_provider_governance_core_ecosystem.yml
+
   google-core-ci:
     name: Google CORE Python and PHP regression checks
     runs-on: ubuntu-latest

@@ -5,15 +5,13 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/workflow_google_ecosystem.yml"
-      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_ecosystem.yml"
       - ".github/workflows/workflow_google_*_ecosystem.yml"
       - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
-      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
+      - "workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem/**"
       - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
-      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_ecosystem.yml"
   workflow_dispatch:
   workflow_call:
 
@@ -21,10 +19,16 @@ permissions:
   contents: read
 
 concurrency:
-  group: google-ecosystem-workflow-structure-${{ github.event.pull_request.number || github.ref }}
+  group: google-ecosystem-workflow-structure-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
+  google-master-governance-core:
+    uses: ./.github/workflows/workflow_google_master_governance_core_ecosystem.yml
+
+  google-provider-governance-core:
+    uses: ./.github/workflows/workflow_google_provider_governance_core_ecosystem.yml
+
   verify-google-workflow-structure:
     name: Verify Google ecosystem workflow packages and mirrors
     runs-on: ubuntu-latest
@@ -38,19 +42,23 @@ jobs:
           locations=(
             ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
             ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
-            "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
+            "workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem"
             "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
             "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
             "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
           )
           canonical="${locations[0]}"
-          test -f "${canonical}/workflow_google_ecosystem.yml"
+          cmp .github/workflows/workflow_google_ecosystem.yml "${canonical}/workflow_google_ecosystem.yml"
           test -f "${canonical}/google-ecosystem-master.yml"
           for location in "${locations[@]}"; do
             test -f "${location}/workflow_google_ecosystem.yml"
             cmp "${canonical}/workflow_google_ecosystem.yml" "${location}/workflow_google_ecosystem.yml"
             test -f "${location}/google-ecosystem-master.yml"
             cmp "${canonical}/google-ecosystem-master.yml" "${location}/google-ecosystem-master.yml"
+          done
+          for scope in master provider; do
+            package="workflow_google_${scope}_governance_core_ecosystem"
+            test -s ".github/workflows/$package.yml"
           done
           for ecosystem in core api engine provider storage server cloud database; do
             filename="workflow_google_${ecosystem}_ecosystem.yml"
@@ -76,6 +84,8 @@ jobs:
             .github/workflows/workflow_google_ecosystem.yml
             backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_ecosystem.yml
             .github/workflows/workflow_google_core_ecosystem.yml
+            .github/workflows/workflow_google_master_governance_core_ecosystem.yml
+            .github/workflows/workflow_google_provider_governance_core_ecosystem.yml
             .github/workflows/workflow_google_api_ecosystem.yml
             .github/workflows/workflow_google_engine_ecosystem.yml
             .github/workflows/workflow_google_provider_ecosystem.yml

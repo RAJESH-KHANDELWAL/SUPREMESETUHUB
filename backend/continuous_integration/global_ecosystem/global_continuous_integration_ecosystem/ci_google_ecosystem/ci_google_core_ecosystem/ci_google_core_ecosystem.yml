@@ -5,6 +5,12 @@ on:
 permissions:
   contents: read
 jobs:
+  google-master-governance-core:
+    uses: ./.github/workflows/workflow_google_master_governance_core_ecosystem.yml
+
+  google-provider-governance-core:
+    uses: ./.github/workflows/workflow_google_provider_governance_core_ecosystem.yml
+
   google-core-ci:
     runs-on: ubuntu-latest
     steps:
