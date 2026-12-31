@@ -1,6 +1,7 @@
 """Public facade for the Bada Business CORE service."""
 from __future__ import annotations
 from typing import Any
+from .links.manager import BadaBusinessLinksCoreManager as BadaBusinessLinksCoreManager
 from .service import BadaBusinessCoreService
 
 class BadaBusinessCoreManager:

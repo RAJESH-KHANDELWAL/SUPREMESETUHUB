@@ -1,6 +1,7 @@
 """Product-level Bada Business API manager; official API remains unverified."""
 from __future__ import annotations
 from typing import Any
+from .links.manager import BadaBusinessLinksAPIManager as BadaBusinessLinksAPIManager
 from backend.core.global_ecosystem.global_core_ecosystem.bada_business_core_ecosystem.manager import BadaBusinessProductCoreManager
 
 API = {
@@ -30,4 +31,4 @@ class BadaBusinessProductAPIManager:
 def get_manager() -> BadaBusinessProductAPIManager:
     return BadaBusinessProductAPIManager()
 
-__all__ = ["BadaBusinessProductAPIManager", "get_manager", "API"]
+__all__ = ["BadaBusinessProductAPIManager", "BadaBusinessLinksAPIManager", "get_manager", "API"]

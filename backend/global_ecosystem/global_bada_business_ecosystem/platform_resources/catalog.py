@@ -6,10 +6,17 @@ availability. Verify commercial terms directly with the provider.
 """
 from __future__ import annotations
 from typing import Any
-from ..links.platform_links import PLATFORM_LINKS
+from ..links.platform_links import list_platform_links
 from .programs.lfp_digital import LFP_DIGITAL
 from .programs.bb_impact import BB_IMPACT
 from .programs.idea_to_ipo import IDEA_TO_IPO
+
+# The platform API predates the full registry, where referral IDs carry
+# a suffix to distinguish them from the public pages for the same products.
+PLATFORM_LINKS = [
+    {**link, "id": link["id"].removesuffix("_ref")}
+    for link in list_platform_links()
+]
 
 ECOSYSTEM_ID = "BADA_BUSINESS_ECOSYSTEM"
 ECOSYSTEM_NAME = "BADA BUSINESS ECOSYSTEM"
