@@ -4,7 +4,7 @@
   "display_name": "Google Messages",
   "canonical_slug": "google_messages",
   "core_package": "google_messages_core_ecosystem",
-  "core_package_id": "GOOGLE-GOOGLE-MESSAGES-CORE-ECOSYSTEM",
+  "core_package_id": "GOOGLE-MESSAGES-CORE-ECOSYSTEM",
   "official_source": {
     "name": "Google products and services directory",
     "url": "https://about.google/products/",
