@@ -1,0 +1,10 @@
+{
+  "palace_id": "model_mahal",
+  "role": "independent_world",
+  "default_locale": "en",
+  "cultural_inspiration": "Diverse global-inspired fictional customs and clothing",
+  "fictional": true,
+  "main_college_character_minimum_age": 20,
+  "scope": "non_explicit_family_drama_and_cultural_education",
+  "wardrobe_exchange": "voluntary"
+}

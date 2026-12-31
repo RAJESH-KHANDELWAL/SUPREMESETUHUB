@@ -1,0 +1,10 @@
+{
+  "palace_id": "supreme_mahal",
+  "role": "shared_foundation",
+  "default_locale": "hi-IN",
+  "cultural_inspiration": "Shared fictional coordination and cultural exchange",
+  "fictional": true,
+  "main_college_character_minimum_age": 20,
+  "scope": "non_explicit_family_drama_and_cultural_education",
+  "wardrobe_exchange": "voluntary"
+}
