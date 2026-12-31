@@ -1,5 +1,5 @@
-"""schemas CORE contract for ACME Protocol; offline only."""
+"""schema CORE contract for ACME Protocol; offline only."""
 PROVIDER_ID="acme"
-MODULE="schemas"
+MODULE="schema"
 STATUS="CONTRACT_SCAFFOLD"
 NETWORK_CALLS_ENABLED=False

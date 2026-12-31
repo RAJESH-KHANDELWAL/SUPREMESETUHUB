@@ -15,7 +15,7 @@ Parent: `GLOBAL-CORE-ECOSYSTEM`
 
 Each of the 70 canonical providers has its own `<provider>_domain_core_ecosystem` package. Each provider package contains the 10 standard CORE modules:
 
-`authentication`, `capabilities`, `docs`, `events`, `lifecycle`, `models`, `schemas`, `security`, `services`, and `tests`.
+`authentication`, `capabilities`, `docs`, `event`, `lifecycle`, `model`, `schema`, `security`, `service`, and `test`.
 
 Every module contains `module.json` plus Python and PHP manager files. Each provider package also contains root-level Python/PHP managers and a README. The eight additional root directories are category/support packages; they are not additional canonical providers.
 

@@ -1,2 +1,2 @@
 <?php
-return ['provider_id'=>'acme','module'=>'models','status'=>'CONTRACT_SCAFFOLD','network_calls_enabled'=>false];
+return ['provider_id'=>'acme','module'=>'model','status'=>'CONTRACT_SCAFFOLD','network_calls_enabled'=>false];

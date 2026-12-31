@@ -7,13 +7,13 @@
     "authentication",
     "capabilities",
     "docs",
-    "events",
+    "event",
     "lifecycle",
-    "models",
-    "schemas",
+    "model",
+    "schema",
     "security",
-    "services",
-    "tests"
+    "service",
+    "test"
   ],
   "inventory_policy": "Curated canonical inventory of registrars, registry operators, DNS providers/software, dynamic DNS, deployment-domain platforms, governance, registration-data protocols and certificate authorities. Legacy directories are preserved; registration does not mean live integration.",
   "categories": [

@@ -1,5 +1,5 @@
-"""events CORE contract for FreeDNS Afraid.org; offline only."""
+"""event CORE contract for FreeDNS Afraid.org; offline only."""
 PROVIDER_ID="afraid"
-MODULE="events"
+MODULE="event"
 STATUS="CONTRACT_SCAFFOLD"
 NETWORK_CALLS_ENABLED=False

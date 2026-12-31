@@ -1,5 +1,5 @@
-"""tests CORE contract for Afilias; offline only."""
+"""test CORE contract for Afilias; offline only."""
 PROVIDER_ID="afilias"
-MODULE="tests"
+MODULE="test"
 STATUS="CONTRACT_SCAFFOLD"
 NETWORK_CALLS_ENABLED=False

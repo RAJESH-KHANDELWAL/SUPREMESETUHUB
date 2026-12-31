@@ -1,5 +1,5 @@
-"""tests CORE contract for AbeloHost; offline only."""
+"""test CORE contract for AbeloHost; offline only."""
 PROVIDER_ID="abelohost"
-MODULE="tests"
+MODULE="test"
 STATUS="CONTRACT_SCAFFOLD"
 NETWORK_CALLS_ENABLED=False

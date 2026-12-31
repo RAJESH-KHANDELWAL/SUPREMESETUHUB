@@ -1,5 +1,5 @@
-"""schemas CORE contract for AbeloHost; offline only."""
+"""schema CORE contract for AbeloHost; offline only."""
 PROVIDER_ID="abelohost"
-MODULE="schemas"
+MODULE="schema"
 STATUS="CONTRACT_SCAFFOLD"
 NETWORK_CALLS_ENABLED=False

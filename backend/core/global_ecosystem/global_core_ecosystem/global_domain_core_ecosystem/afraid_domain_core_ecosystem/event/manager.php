@@ -1,2 +1,2 @@
 <?php
-return ['provider_id'=>'afraid','module'=>'events','status'=>'CONTRACT_SCAFFOLD','network_calls_enabled'=>false];
+return ['provider_id'=>'afraid','module'=>'event','status'=>'CONTRACT_SCAFFOLD','network_calls_enabled'=>false];

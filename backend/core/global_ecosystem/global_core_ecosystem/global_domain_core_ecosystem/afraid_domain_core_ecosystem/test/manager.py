@@ -1,5 +1,5 @@
-"""tests CORE contract for FreeDNS Afraid.org; offline only."""
+"""test CORE contract for FreeDNS Afraid.org; offline only."""
 PROVIDER_ID="afraid"
-MODULE="tests"
+MODULE="test"
 STATUS="CONTRACT_SCAFFOLD"
 NETWORK_CALLS_ENABLED=False

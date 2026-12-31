@@ -10,7 +10,7 @@
   "live_connection_verified": false,
   "credentials_configured": false,
   "network_calls_enabled": false,
-  "module": "schemas",
+  "module": "schema",
   "description": "Normalized metadata and validation contracts",
   "status": "CONTRACT_SCAFFOLD"
 }

@@ -1,0 +1,5 @@
+"""service CORE contract for Akamai Edge DNS; offline only."""
+PROVIDER_ID="akamai"
+MODULE="service"
+STATUS="CONTRACT_SCAFFOLD"
+NETWORK_CALLS_ENABLED=False
