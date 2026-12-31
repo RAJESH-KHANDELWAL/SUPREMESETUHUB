@@ -1,0 +1,8 @@
+schema_version: 1
+name: CI GOOGLE ECOSYSTEM
+components:
+  google_core:
+    configuration: backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.yml
+    python_runner: backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py
+    php_runner: backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
+    executable_workflow: .github/workflows/workflow_google_core_ecosystem.yml
