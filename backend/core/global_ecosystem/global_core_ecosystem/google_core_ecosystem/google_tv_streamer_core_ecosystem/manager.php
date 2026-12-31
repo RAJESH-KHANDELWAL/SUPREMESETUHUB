@@ -2,10 +2,11 @@
 declare(strict_types=1);
 
 /** Metadata-only Core manager for Google TV Streamer. */
-final class GoogleGoogleTVStreamerCoreManager
+final class GoogleTVStreamerCoreManager
 {
     public const PRODUCT_NAME = "Google TV Streamer";
-    public const PRODUCT_ID = "GOOGLE-GOOGLE-TV-STREAMER-CORE-ECOSYSTEM";
+    public const PRODUCT_ID = "google_tv_streamer";
+    public const PACKAGE_ID = "GOOGLE-TV-STREAMER-CORE-ECOSYSTEM";
 
     public static function manifest(): array
     {
@@ -18,6 +19,7 @@ final class GoogleGoogleTVStreamerCoreManager
     {
         $data = self::manifest();
         return ['provider'=>'Google','product'=>self::PRODUCT_NAME,'product_id'=>self::PRODUCT_ID,
+                'package_id'=>self::PACKAGE_ID,
                 'layer'=>'CORE','profile_status'=>$data['verification']['product_profile'],
                 'directory_membership'=>$data['official_source']['membership'],'live_connection_verified'=>false];
     }

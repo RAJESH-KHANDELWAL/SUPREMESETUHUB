@@ -16,10 +16,15 @@ def test_core_and_api_have_identical_129_product_inventory_and_managers():
     products = catalog.GOOGLE_API_PRODUCTS
     assert len(inventory) == len(products) == 129
     assert {x["product_id"] for x in inventory} == {x["product_id"] for x in products}
+    by_id = {row["product_id"]: row for row in products}
+    assert len(by_id) == len(products)
     for item in inventory:
         core_folder = Path(item["core_path"])
-        slug = core_folder.name.removeprefix("google_").removesuffix("_core_ecosystem")
-        api_folder = f"google_{slug}_api_ecosystem"
+        # Core naming can evolve independently of stable API transport paths.
+        api = by_id[item["product_id"]]
+        assert core_folder.name == api["core_folder"]
+        assert CORE_ROOT.parents[4] / core_folder == CORE_ROOT / core_folder.name
+        api_folder = api["api_folder"]
         core_dir = CORE_ROOT / core_folder.name
         api_dir = API_ROOT / api_folder
         assert (core_dir / "manager.py").is_file(), item["product_id"]

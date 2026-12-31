@@ -5,7 +5,8 @@ declare(strict_types=1);
 final class GoogleAIForDevelopersCoreManager
 {
     public const PRODUCT_NAME = "AI for Developers";
-    public const PRODUCT_ID = "GOOGLE-GOOGLE-AI-FOR-DEVELOPERS-CORE-ECOSYSTEM";
+    public const PRODUCT_ID = "ai_for_developers";
+    public const PACKAGE_ID = "GOOGLE-AI-FOR-DEVELOPERS-CORE-ECOSYSTEM";
 
     public static function manifest(): array
     {
@@ -18,6 +19,7 @@ final class GoogleAIForDevelopersCoreManager
     {
         $data = self::manifest();
         return ['provider'=>'Google','product'=>self::PRODUCT_NAME,'product_id'=>self::PRODUCT_ID,
+                'package_id'=>self::PACKAGE_ID,
                 'layer'=>'CORE','profile_status'=>$data['verification']['product_profile'],
                 'directory_membership'=>$data['official_source']['membership'],'live_connection_verified'=>false];
     }

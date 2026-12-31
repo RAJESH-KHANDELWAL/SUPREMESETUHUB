@@ -6,7 +6,7 @@
   "category": "SUBSCRIPTION_AND_STORAGE_PLAN",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
+  "availability": "NO_GENERAL_PUBLIC_GOOGLE_ONE_API",
   "authentication": {
     "method": "Google account / plan management",
     "scopes": []

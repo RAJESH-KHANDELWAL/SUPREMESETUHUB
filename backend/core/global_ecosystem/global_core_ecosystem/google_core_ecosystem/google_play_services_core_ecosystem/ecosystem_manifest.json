@@ -6,7 +6,7 @@
   "category": "ANDROID_PLATFORM",
   "api": null,
   "integration_mode": "SDK_INTEGRATION",
-  "availability": "API_AVAILABLE",
+  "availability": "ANDROID_APP_SDK",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

@@ -4,7 +4,7 @@
   "display_name": "AI for Developers",
   "canonical_slug": "ai_for_developers",
   "core_package": "google_ai_for_developers_core_ecosystem",
-  "core_package_id": "GOOGLE-GOOGLE-AI-FOR-DEVELOPERS-CORE-ECOSYSTEM",
+  "core_package_id": "GOOGLE-AI-FOR-DEVELOPERS-CORE-ECOSYSTEM",
   "official_source": {
     "name": "Google products and services directory",
     "url": "https://about.google/products/",
@@ -39,5 +39,6 @@
     "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
     "live_connection_verified": false,
     "last_verified": "2026-12-04"
-  }
+  },
+  "product_id": "ai_for_developers"
 }

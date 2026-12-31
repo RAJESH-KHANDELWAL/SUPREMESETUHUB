@@ -6,6 +6,6 @@
   "category": "HARDWARE_COMMERCE",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
+  "availability": "NO_GENERAL_PUBLIC_RETAIL_ORDER_API",
   "live_connection": false
 }

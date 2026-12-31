@@ -3,7 +3,7 @@
 ## Identity
 - Official display name: **Digital Wellbeing**
 - Package: `google_digital_wellbeing_core_ecosystem`
-- Package ID: `GOOGLE-GOOGLE-DIGITAL-WELLBEING-CORE-ECOSYSTEM`
+- Package ID: `GOOGLE-DIGITAL-WELLBEING-CORE-ECOSYSTEM`
 - Official directory: https://about.google/products/
 - Snapshot membership: verified in the 2026-12-04 repository snapshot
 

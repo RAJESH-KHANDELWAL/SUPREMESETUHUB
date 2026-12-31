@@ -45,8 +45,12 @@ def test_each_domain_package_exports_a_working_manager():
         "backend.core.global_ecosystem.global_core_ecosystem."
         "google_core_ecosystem"
     )
-    for domain_id, package_name in DOMAIN_PACKAGES.items():
-        package = importlib.import_module(f"{package_root}.{package_name}")
+    from .domain_catalog import google_provider_work_map
+
+    for route in google_provider_work_map()["work_areas"]:
+        domain_id = route["domain_id"]
+        assert route["core_package"] == DOMAIN_PACKAGES[domain_id]
+        package = importlib.import_module(f"{package_root}.{route['manager_module']}")
         manager = package.get_manager()
         assert manager.DOMAIN_ID == domain_id
         assert manager.status()["domain_id"] == domain_id
@@ -74,6 +78,8 @@ def test_google_provider_hierarchy_routes_to_existing_core_domain_packages():
     assert hierarchy["work_area_count"] == 19
 
     core_root = Path(__file__).resolve().parent
+    for route in hierarchy["work_areas"]:
+        assert core_root.parents[4] / route["core_path"] == core_root / route["core_package"]
     package_names = [item["core_package"] for item in hierarchy["work_areas"]]
     assert len(package_names) == len(set(package_names))
     for package_name in package_names:

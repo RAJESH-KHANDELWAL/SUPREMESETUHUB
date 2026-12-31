@@ -6,7 +6,7 @@
   "category": "MAPS_AND_ROUTES",
   "api": "Directions API (Legacy)",
   "integration_mode": "API_KEY_OR_OAUTH",
-  "availability": "API_AVAILABLE",
+  "availability": "LEGACY_API_USE_NEW_ROUTES_API_FOR_NEW_WORK",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

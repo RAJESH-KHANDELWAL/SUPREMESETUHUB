@@ -4,7 +4,7 @@
   "display_name": "Chrome Enterprise",
   "canonical_slug": "chrome_enterprise",
   "core_package": "google_chrome_enterprise_core_ecosystem",
-  "core_package_id": "GOOGLE-GOOGLE-CHROME-ENTERPRISE-CORE-ECOSYSTEM",
+  "core_package_id": "GOOGLE-CHROME-ENTERPRISE-CORE-ECOSYSTEM",
   "official_source": {
     "name": "Google products and services directory",
     "url": "https://about.google/products/",
@@ -39,5 +39,6 @@
     "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
     "live_connection_verified": false,
     "last_verified": "2026-12-04"
-  }
+  },
+  "product_id": "chrome_enterprise"
 }

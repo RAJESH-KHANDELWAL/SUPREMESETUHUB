@@ -4,7 +4,8 @@ from pathlib import Path
 
 class GooglePixelWatchCoreManager:
     PRODUCT_NAME = "Pixel Watch"
-    PRODUCT_ID = "GOOGLE-GOOGLE-PIXEL-WATCH-CORE-ECOSYSTEM"
+    PRODUCT_ID = "pixel_watch"
+    PACKAGE_ID = "GOOGLE-PIXEL-WATCH-CORE-ECOSYSTEM"
 
     def manifest(self):
         return json.loads((Path(__file__).parent / "product_manifest.json").read_text(encoding="utf-8"))
@@ -12,6 +13,7 @@ class GooglePixelWatchCoreManager:
     def status(self):
         data = self.manifest()
         return {"provider": "Google", "product": self.PRODUCT_NAME, "product_id": self.PRODUCT_ID,
+                "package_id": self.PACKAGE_ID,
                 "layer": "CORE", "profile_status": data["verification"]["product_profile"],
                 "directory_membership": data["official_source"]["membership"], "live_connection_verified": False}
 

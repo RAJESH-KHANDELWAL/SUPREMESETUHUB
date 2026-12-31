@@ -3,7 +3,8 @@
   "product": {
     "name": "Google Home",
     "slug": "home",
-    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS"
+    "official_listing_status": "LISTED_ON_GOOGLE_ABOUT_PRODUCTS",
+    "product_id": "google_home"
   },
   "ecosystem": [
     "core"

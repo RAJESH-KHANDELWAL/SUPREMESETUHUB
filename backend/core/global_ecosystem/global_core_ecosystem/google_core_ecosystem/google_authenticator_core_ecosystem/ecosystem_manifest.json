@@ -6,7 +6,7 @@
   "category": "MULTI_FACTOR_AUTHENTICATION",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
+  "availability": "NO_GENERAL_PUBLIC_DEVICE_MANAGEMENT_API",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

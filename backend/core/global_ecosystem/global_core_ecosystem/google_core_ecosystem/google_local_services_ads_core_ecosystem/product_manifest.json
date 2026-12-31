@@ -4,7 +4,7 @@
   "display_name": "Local Services Ads",
   "canonical_slug": "local_services_ads",
   "core_package": "google_local_services_ads_core_ecosystem",
-  "core_package_id": "GOOGLE-GOOGLE-LOCAL-SERVICES-ADS-CORE-ECOSYSTEM",
+  "core_package_id": "GOOGLE-LOCAL-SERVICES-ADS-CORE-ECOSYSTEM",
   "official_source": {
     "name": "Google products and services directory",
     "url": "https://about.google/products/",
@@ -39,5 +39,6 @@
     "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
     "live_connection_verified": false,
     "last_verified": "2026-12-04"
-  }
+  },
+  "product_id": "local_services_ads"
 }

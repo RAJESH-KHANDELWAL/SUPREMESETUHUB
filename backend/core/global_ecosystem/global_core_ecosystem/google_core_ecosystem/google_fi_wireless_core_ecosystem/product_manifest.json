@@ -4,7 +4,7 @@
   "display_name": "Google Fi Wireless",
   "canonical_slug": "google_fi_wireless",
   "core_package": "google_fi_wireless_core_ecosystem",
-  "core_package_id": "GOOGLE-GOOGLE-FI-WIRELESS-CORE-ECOSYSTEM",
+  "core_package_id": "GOOGLE-FI-WIRELESS-CORE-ECOSYSTEM",
   "official_source": {
     "name": "Google products and services directory",
     "url": "https://about.google/products/",
@@ -39,5 +39,6 @@
     "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
     "live_connection_verified": false,
     "last_verified": "2026-12-04"
-  }
+  },
+  "product_id": "google_fi_wireless"
 }

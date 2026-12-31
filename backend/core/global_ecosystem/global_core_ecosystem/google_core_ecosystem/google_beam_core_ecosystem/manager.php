@@ -2,10 +2,11 @@
 declare(strict_types=1);
 
 /** Metadata-only Core manager for Google Beam. */
-final class GoogleGoogleBeamCoreManager
+final class GoogleBeamCoreManager
 {
     public const PRODUCT_NAME = "Google Beam";
-    public const PRODUCT_ID = "GOOGLE-GOOGLE-BEAM-CORE-ECOSYSTEM";
+    public const PRODUCT_ID = "google_beam";
+    public const PACKAGE_ID = "GOOGLE-BEAM-CORE-ECOSYSTEM";
 
     public static function manifest(): array
     {
@@ -18,6 +19,7 @@ final class GoogleGoogleBeamCoreManager
     {
         $data = self::manifest();
         return ['provider'=>'Google','product'=>self::PRODUCT_NAME,'product_id'=>self::PRODUCT_ID,
+                'package_id'=>self::PACKAGE_ID,
                 'layer'=>'CORE','profile_status'=>$data['verification']['product_profile'],
                 'directory_membership'=>$data['official_source']['membership'],'live_connection_verified'=>false];
     }

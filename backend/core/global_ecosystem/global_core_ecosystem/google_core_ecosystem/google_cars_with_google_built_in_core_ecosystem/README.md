@@ -3,7 +3,7 @@
 ## Identity
 - Official display name: **Cars with Google built-in**
 - Package: `google_cars_with_google_built_in_core_ecosystem`
-- Package ID: `GOOGLE-GOOGLE-CARS-WITH-GOOGLE-BUILT-IN-CORE-ECOSYSTEM`
+- Package ID: `GOOGLE-CARS-WITH-GOOGLE-BUILT-IN-CORE-ECOSYSTEM`
 - Official directory: https://about.google/products/
 - Snapshot membership: verified in the 2026-12-04 repository snapshot
 

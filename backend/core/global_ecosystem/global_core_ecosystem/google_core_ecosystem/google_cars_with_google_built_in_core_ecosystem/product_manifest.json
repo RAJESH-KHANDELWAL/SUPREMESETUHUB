@@ -4,7 +4,7 @@
   "display_name": "Cars with Google built-in",
   "canonical_slug": "cars_with_google_built_in",
   "core_package": "google_cars_with_google_built_in_core_ecosystem",
-  "core_package_id": "GOOGLE-GOOGLE-CARS-WITH-GOOGLE-BUILT-IN-CORE-ECOSYSTEM",
+  "core_package_id": "GOOGLE-CARS-WITH-GOOGLE-BUILT-IN-CORE-ECOSYSTEM",
   "official_source": {
     "name": "Google products and services directory",
     "url": "https://about.google/products/",
@@ -39,5 +39,6 @@
     "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
     "live_connection_verified": false,
     "last_verified": "2026-12-04"
-  }
+  },
+  "product_id": "cars_with_google_built_in"
 }

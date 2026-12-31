@@ -6,6 +6,6 @@
   "category": "SMART_HOME",
   "api": "Google Home APIs (eligible device/project use cases)",
   "integration_mode": "OAUTH_OR_DEVICE_API",
-  "availability": "API_AVAILABLE",
+  "availability": "API_AVAILABLE_WITH_DEVICE_AND_PROJECT_ELIGIBILITY",
   "live_connection": false
 }

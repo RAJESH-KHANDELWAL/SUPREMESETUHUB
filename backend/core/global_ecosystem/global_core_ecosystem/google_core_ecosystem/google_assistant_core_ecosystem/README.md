@@ -1,7 +1,7 @@
 # Google Assistant — Core Ecosystem
 
 **Provider:** Google  
-**Product ID:** `assistant`  
+**Product ID:** `google_assistant`
 **Package:** `google_assistant_core_ecosystem`  
 **Official directory:** https://about.google/products/
 

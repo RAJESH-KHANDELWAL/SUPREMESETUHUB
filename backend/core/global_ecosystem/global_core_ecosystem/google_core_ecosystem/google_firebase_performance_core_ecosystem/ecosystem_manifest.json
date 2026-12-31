@@ -6,7 +6,7 @@
   "category": "APP_PERFORMANCE",
   "api": "Firebase APIs",
   "integration_mode": "CLOUD_PROJECT_CREDENTIALS",
-  "availability": "API_AVAILABLE",
+  "availability": "API_AVAILABLE_WITH_PRODUCT_SPECIFIC_LIMITS",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

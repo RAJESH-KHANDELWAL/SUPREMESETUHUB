@@ -1,0 +1,8 @@
+"""Product metadata for Data Studio; no network or credential access."""
+PRODUCT_ID="look_studio"
+PRODUCT_NAME="Data Studio"
+CATEGORY="BUSINESS_INTELLIGENCE"
+API_NAME=None
+INTEGRATION_MODE="PRODUCT_INFORMATION_ONLY"
+AVAILABILITY="LIMITED_PUBLIC_API"
+LIVE_CONNECTION_ENABLED=False

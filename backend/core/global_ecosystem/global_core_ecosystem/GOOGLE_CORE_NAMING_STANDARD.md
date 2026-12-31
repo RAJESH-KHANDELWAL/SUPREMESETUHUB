@@ -12,7 +12,12 @@ Use the Google prefix once. Preserve official display names. Use one canonical f
 | google_google_messages | google_messages |
 | google_art_and_culture | google_arts_and_culture |
 | google_look_studio | google_looker_studio |
+| google_developers | google_for_developers |
+| google_wear_os_by_google | google_wear_os |
 
-Migration must preserve unique implementation, update registry, manifests, Python/PHP imports, API references and tests before deleting legacy paths. Do not treat these mappings as completed migrations.
+The directory label Googlebook keeps its full name in `google_googlebook_core_ecosystem`. The second word is the product name.
+The stable Core path for [Data Studio](https://docs.cloud.google.com/data-studio/welcome) is `google_looker_studio_core_ecosystem`.
+The API and engine use stable identifiers, including `look_studio`, `google_art_and_culture` and `google_developers`. Resolve their paths from the catalogues.
 
-Google master governance and provider governance are sibling packages. Keep Google-authored source material separate from locally maintained metadata and internal runtime. No credentials or live connection claims.
+Both governance directories contain only Google reference links. Domain clients use `provider_governance.py` through the work map.
+Historical audit reports in `google_core_audit` describe the revisions recorded in each report.

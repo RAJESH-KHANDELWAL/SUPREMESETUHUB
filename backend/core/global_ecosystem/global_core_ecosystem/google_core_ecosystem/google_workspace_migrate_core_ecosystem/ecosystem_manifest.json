@@ -6,7 +6,7 @@
   "category": "MIGRATION",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
+  "availability": "MIGRATION_TOOL_AND_ELIGIBILITY",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

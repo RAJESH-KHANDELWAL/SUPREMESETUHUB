@@ -16,3 +16,9 @@ Product landing page; official help/developer documentation; features and workfl
 Metadata-only Core. No OAuth execution, API transport, database writes, storage operations, compute provisioning or UI.
 
 **Status:** `DIRECTORY_LISTED_DETAILS_PENDING`.
+
+## Runtime mapping
+
+Dedicated Core package for `google_developers`. Product metadata and contracts only; no live provider connection is claimed.
+
+[Official source](https://developers.google.com/)

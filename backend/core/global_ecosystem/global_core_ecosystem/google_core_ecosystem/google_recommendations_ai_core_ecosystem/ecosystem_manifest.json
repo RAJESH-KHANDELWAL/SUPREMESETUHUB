@@ -6,7 +6,7 @@
   "category": "PERSONALIZATION",
   "api": "Recommendations AI API",
   "integration_mode": "CLOUD_PROJECT_CREDENTIALS",
-  "availability": "API_AVAILABLE",
+  "availability": "PRODUCT_NAME_AND_API_AVAILABILITY_MAY_CHANGE",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

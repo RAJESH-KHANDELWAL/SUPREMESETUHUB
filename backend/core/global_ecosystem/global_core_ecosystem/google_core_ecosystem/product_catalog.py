@@ -168,12 +168,20 @@ def list_google_offerings() -> list[dict[str, Any]]:
     results = []
     for product in GoogleEcosystemService().catalog():
         item = dict(product)
+        if item["id"] == "look_studio":
+            item["name"] = "Data Studio"
+        elif item["id"] == "google_developers":
+            item["name"] = "Google for Developers"
         family = EXACT.get(product["id"]) or CATEGORY.get(product.get("category", ""))
         item["core_family_id"] = family
         item["core_mapping_status"] = (
             "MAPPED_TO_CORE_FAMILY" if family else "SPECIALIZED_FAMILY_REVIEW_REQUIRED"
         )
-        item["api_available"] = product.get("integration_mode") not in {"PRODUCT_INFORMATION_ONLY", "SDK_INTEGRATION"} and product.get("availability") != "DISCONTINUED"
+        item["api_available"] = (
+            bool(product.get("api"))
+            and product.get("integration_mode") not in {"PRODUCT_INFORMATION_ONLY", "SDK_INTEGRATION"}
+            and product.get("availability") not in {"DISCONTINUED", "REPLACED_BY_GOOGLE_MEET"}
+        )
         results.append(item)
     return results
 

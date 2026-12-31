@@ -6,7 +6,7 @@ final class GoogleAndroidAutoCoreManager
 {
     public const PRODUCT_NAME = "Android Auto";
     public const PRODUCT_ID = "android_auto";
-    public const PACKAGE_ID = "GOOGLE-GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM";
+    public const PACKAGE_ID = "GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM";
 
     public static function manifest(): array
     {

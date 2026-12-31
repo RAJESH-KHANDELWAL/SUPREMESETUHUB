@@ -55,7 +55,7 @@
       "category": "COMMUNICATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_voice_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_CONSUMER_API",
       "live_connection": false
     },
     {
@@ -118,7 +118,7 @@
       "category": "WEBSITE_BUILDER",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_sites_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_CONTENT_MANAGEMENT_API",
       "live_connection": false
     },
     {
@@ -145,8 +145,9 @@
       "category": "COLLABORATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_jamboard_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
-      "live_connection": false
+      "availability": "DISCONTINUED",
+      "live_connection": false,
+      "official_source": "https://workspaceupdates.googleblog.com/2023/09/the-next-phase-of-digital-whiteboarding-for-google-workspace.html"
     },
     {
       "product_id": "google_workspace_admin",
@@ -163,7 +164,7 @@
       "category": "SUBSCRIPTION_AND_STORAGE_PLAN",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_one_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_GOOGLE_ONE_API",
       "live_connection": false
     },
     {
@@ -190,7 +191,7 @@
       "category": "MAPS_AND_LOCATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_maps_platform_core_ecosystem",
       "api": "Maps Platform APIs",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_BILLING_AND_RESTRICTIONS",
       "live_connection": false
     },
     {
@@ -199,7 +200,7 @@
       "category": "MAPS_AND_LOCATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_places_core_ecosystem",
       "api": "Places API",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_BILLING_AND_RESTRICTIONS",
       "live_connection": false
     },
     {
@@ -208,7 +209,7 @@
       "category": "MAPS_AND_LOCATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_routes_core_ecosystem",
       "api": "Routes API",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_BILLING_AND_RESTRICTIONS",
       "live_connection": false
     },
     {
@@ -217,7 +218,7 @@
       "category": "MAPS_AND_LOCATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_geocoding_core_ecosystem",
       "api": "Geocoding API",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_BILLING_AND_RESTRICTIONS",
       "live_connection": false
     },
     {
@@ -226,7 +227,7 @@
       "category": "MAPS_AND_GEOSPATIAL",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_earth_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_PRODUCT_CONTROL_API",
       "live_connection": false
     },
     {
@@ -235,7 +236,7 @@
       "category": "SEARCH",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_search_core_ecosystem",
       "api": "Programmable Search Engine API",
-      "availability": "API_AVAILABLE",
+      "availability": "LIMITED_API_AND_CONFIGURATION",
       "live_connection": false
     },
     {
@@ -298,7 +299,7 @@
       "category": "ANDROID_PLATFORM",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_play_services_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "ANDROID_APP_SDK",
       "live_connection": false
     },
     {
@@ -334,7 +335,7 @@
       "category": "NOTEBOOKS_AND_ML",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_colab_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_SESSION_CONTROL_API",
       "live_connection": false
     },
     {
@@ -348,12 +349,13 @@
     },
     {
       "product_id": "look_studio",
-      "product_name": "Looker Studio",
+      "product_name": "Data Studio",
       "category": "BUSINESS_INTELLIGENCE",
-      "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_look_studio_core_ecosystem",
+      "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_looker_studio_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
-      "live_connection": false
+      "availability": "LIMITED_PUBLIC_API",
+      "live_connection": false,
+      "official_source": "https://docs.cloud.google.com/data-studio/welcome"
     },
     {
       "product_id": "looker",
@@ -487,7 +489,7 @@
       "category": "NEWS",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_news_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_NEWS_READER_API",
       "live_connection": false
     },
     {
@@ -586,7 +588,7 @@
       "category": "MULTI_FACTOR_AUTHENTICATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_authenticator_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_DEVICE_MANAGEMENT_API",
       "live_connection": false
     },
     {
@@ -613,7 +615,7 @@
       "category": "TRAVEL_SEARCH",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_flights_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_FLIGHTS_SEARCH_API",
       "live_connection": false
     },
     {
@@ -622,7 +624,7 @@
       "category": "TRAVEL",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_travel_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_TRAVEL_CONTROL_API",
       "live_connection": false
     },
     {
@@ -690,12 +692,13 @@
     },
     {
       "product_id": "google_developers",
-      "product_name": "Google Developers",
+      "product_name": "Google for Developers",
       "category": "DEVELOPER_RESOURCES",
-      "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_developers_core_ecosystem",
+      "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_for_developers_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
-      "live_connection": false
+      "availability": "DOCUMENTATION_AND_PORTAL",
+      "live_connection": false,
+      "official_source": "https://developers.google.com/"
     },
     {
       "product_id": "google_play_console_reporting",
@@ -757,7 +760,7 @@
       "category": "MIGRATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_workspace_migrate_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "MIGRATION_TOOL_AND_ELIGIBILITY",
       "live_connection": false
     },
     {
@@ -811,7 +814,7 @@
       "category": "APP_QUALITY_AND_CRASH_REPORTING",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_crashlytics_core_ecosystem",
       "api": "Firebase APIs",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_PRODUCT_SPECIFIC_LIMITS",
       "live_connection": false
     },
     {
@@ -829,7 +832,7 @@
       "category": "APP_PERFORMANCE",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_firebase_performance_core_ecosystem",
       "api": "Firebase APIs",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_PRODUCT_SPECIFIC_LIMITS",
       "live_connection": false
     },
     {
@@ -1027,7 +1030,7 @@
       "category": "PERSONALIZATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_recommendations_ai_core_ecosystem",
       "api": "Recommendations AI API",
-      "availability": "API_AVAILABLE",
+      "availability": "PRODUCT_NAME_AND_API_AVAILABILITY_MAY_CHANGE",
       "live_connection": false
     },
     {
@@ -1063,7 +1066,7 @@
       "category": "MAPS_AND_IMAGERY",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_street_view_core_ecosystem",
       "api": "Street View APIs",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_BILLING_AND_RESTRICTIONS",
       "live_connection": false
     },
     {
@@ -1072,7 +1075,7 @@
       "category": "MAPS_AND_GEOSPATIAL",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_maps_elevation_core_ecosystem",
       "api": "Elevation API",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_BILLING_AND_RESTRICTIONS",
       "live_connection": false
     },
     {
@@ -1081,7 +1084,7 @@
       "category": "MAPS_AND_GEOSPATIAL",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_maps_time_zone_core_ecosystem",
       "api": "Time Zone API",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_BILLING_AND_RESTRICTIONS",
       "live_connection": false
     },
     {
@@ -1090,17 +1093,18 @@
       "category": "MAPS_AND_ROUTES",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_maps_directions_legacy_core_ecosystem",
       "api": "Directions API (Legacy)",
-      "availability": "API_AVAILABLE",
+      "availability": "LEGACY_API_USE_NEW_ROUTES_API_FOR_NEW_WORK",
       "live_connection": false
     },
     {
       "product_id": "google_art_and_culture",
       "product_name": "Google Arts & Culture",
       "category": "ARTS_AND_CULTURE",
-      "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_art_and_culture_core_ecosystem",
+      "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_arts_and_culture_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
-      "live_connection": false
+      "availability": "NO_GENERAL_PUBLIC_CONTENT_MANAGEMENT_API",
+      "live_connection": false,
+      "official_source": "https://artsandculture.google.com/"
     },
     {
       "product_id": "google_podcasts",
@@ -1108,8 +1112,9 @@
       "category": "AUDIO_AND_MEDIA",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_podcasts_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
-      "live_connection": false
+      "availability": "DISCONTINUED",
+      "live_connection": false,
+      "official_source": "https://blog.youtube/news-and-events/podcast-destination-on-youtube-music/"
     },
     {
       "product_id": "google_duo",
@@ -1117,8 +1122,9 @@
       "category": "COMMUNICATION",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_duo_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
-      "live_connection": false
+      "availability": "REPLACED_BY_GOOGLE_MEET",
+      "live_connection": false,
+      "official_source": "https://blog.google/products-and-platforms/products/duo/duo-meet/"
     },
     {
       "product_id": "google_play_games",
@@ -1135,7 +1141,7 @@
       "category": "FAMILY_AND_DEVICE_CONTROLS",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_family_link_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_PARENTAL_CONTROL_API",
       "live_connection": false
     },
     {
@@ -1144,7 +1150,7 @@
       "category": "HARDWARE_COMMERCE",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_store_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "NO_GENERAL_PUBLIC_RETAIL_ORDER_API",
       "live_connection": false
     },
     {
@@ -1153,7 +1159,7 @@
       "category": "HARDWARE",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_pixel_core_ecosystem",
       "api": null,
-      "availability": "API_AVAILABLE",
+      "availability": "DEVICE_PRODUCT_INFORMATION",
       "live_connection": false
     },
     {
@@ -1162,7 +1168,7 @@
       "category": "SMART_HOME",
       "core_path": "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_nest_core_ecosystem",
       "api": "Google Home APIs (eligible device/project use cases)",
-      "availability": "API_AVAILABLE",
+      "availability": "API_AVAILABLE_WITH_DEVICE_AND_PROJECT_ELIGIBILITY",
       "live_connection": false
     }
   ]

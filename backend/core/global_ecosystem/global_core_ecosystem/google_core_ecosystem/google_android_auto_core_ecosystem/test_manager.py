@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-from manager import get_manager
+from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.google_android_auto_core_ecosystem.manager import get_manager
 
 
 PACKAGE_DIR = Path(__file__).parent
@@ -23,6 +23,6 @@ def test_php_manager_declares_separate_product_and_package_ids():
     source = (PACKAGE_DIR / "manager.php").read_text(encoding="utf-8")
 
     assert "public const PRODUCT_ID = \"android_auto\";" in source
-    assert "public const PACKAGE_ID = \"GOOGLE-GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM\";" in source
+    assert "public const PACKAGE_ID = \"GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM\";" in source
     assert "'product_id' => self::PRODUCT_ID" in source
     assert "'package_id' => self::PACKAGE_ID" in source

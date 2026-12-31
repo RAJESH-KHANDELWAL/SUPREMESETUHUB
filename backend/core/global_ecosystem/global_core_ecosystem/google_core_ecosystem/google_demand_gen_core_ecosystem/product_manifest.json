@@ -4,7 +4,7 @@
   "display_name": "Demand Gen",
   "canonical_slug": "demand_gen",
   "core_package": "google_demand_gen_core_ecosystem",
-  "core_package_id": "GOOGLE-GOOGLE-DEMAND-GEN-CORE-ECOSYSTEM",
+  "core_package_id": "GOOGLE-DEMAND-GEN-CORE-ECOSYSTEM",
   "official_source": {
     "name": "Google products and services directory",
     "url": "https://about.google/products/",
@@ -39,5 +39,6 @@
     "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
     "live_connection_verified": false,
     "last_verified": "2026-12-04"
-  }
+  },
+  "product_id": "demand_gen"
 }

@@ -6,7 +6,7 @@ from pathlib import Path
 class GoogleAndroidAutoCoreManager:
     PRODUCT_NAME = "Android Auto"
     PRODUCT_ID = "android_auto"
-    PACKAGE_ID = "GOOGLE-GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM"
+    PACKAGE_ID = "GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM"
 
     def manifest(self):
         return json.loads((Path(__file__).parent / "product_manifest.json").read_text(encoding="utf-8"))

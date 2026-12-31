@@ -2,15 +2,10 @@
 from __future__ import annotations
 
 import json
-import sys
 import unittest
 from pathlib import Path
 
-# Ensure the sibling generator is importable when pytest collects this file
-# from the repository root.
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-from scaffold_google_official_products import REPO_ROOT, SOURCE_INDEX, class_name, render_files
+from .scaffold_google_official_products import REPO_ROOT, SOURCE_INDEX, class_name, render_files
 
 
 class GoogleProductScaffoldTests(unittest.TestCase):
@@ -45,13 +40,13 @@ class GoogleProductScaffoldTests(unittest.TestCase):
         files = render_files({"display_name": "Google Assistant", "folder": "google_assistant"})
         manifest = json.loads(files["product_manifest.json"])
 
-        self.assertIn("PRODUCT_ID = 'assistant'", files["manager.py"])
-        self.assertIn("PACKAGE_ID = 'GOOGLE-GOOGLE-ASSISTANT-CORE-ECOSYSTEM'", files["manager.py"])
-        self.assertIn('PRODUCT_ID = "assistant"', files["manager.php"])
-        self.assertIn('PACKAGE_ID = "GOOGLE-GOOGLE-ASSISTANT-CORE-ECOSYSTEM"', files["manager.php"])
+        self.assertIn("PRODUCT_ID = 'google_assistant'", files["manager.py"])
+        self.assertIn("PACKAGE_ID = 'GOOGLE-ASSISTANT-CORE-ECOSYSTEM'", files["manager.py"])
+        self.assertIn('PRODUCT_ID = "google_assistant"', files["manager.php"])
+        self.assertIn('PACKAGE_ID = "GOOGLE-ASSISTANT-CORE-ECOSYSTEM"', files["manager.php"])
         self.assertIn('"product_id": self.PRODUCT_ID', files["manager.py"])
         self.assertIn("'product_id' => self::PRODUCT_ID", files["manager.php"])
-        self.assertEqual(manifest["product_id"], "assistant")
+        self.assertEqual(manifest["product_id"], "google_assistant")
 
     def test_class_name_does_not_duplicate_google_prefix(self):
         self.assertEqual(class_name("Google Calendar"), "GoogleCalendarCoreManager")

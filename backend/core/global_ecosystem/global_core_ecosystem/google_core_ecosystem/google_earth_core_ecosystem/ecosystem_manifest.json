@@ -6,7 +6,7 @@
   "category": "MAPS_AND_GEOSPATIAL",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
+  "availability": "NO_GENERAL_PUBLIC_PRODUCT_CONTROL_API",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

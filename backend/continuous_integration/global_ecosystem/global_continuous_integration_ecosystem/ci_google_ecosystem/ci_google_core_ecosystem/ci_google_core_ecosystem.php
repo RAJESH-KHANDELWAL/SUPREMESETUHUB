@@ -36,7 +36,7 @@ function runCommand(array $command, string $cwd): int
 $start = __DIR__;
 $repoRoot = null;
 for ($candidate = $start; ; $candidate = dirname($candidate)) {
-    if (is_file($candidate . DIRECTORY_SEPARATOR . 'backend/test/test_google_core_ecosystem.py')) {
+    if (is_file($candidate . DIRECTORY_SEPARATOR . 'backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/manager.py')) {
         $repoRoot = $candidate;
         break;
     }
@@ -47,7 +47,7 @@ for ($candidate = $start; ; $candidate = dirname($candidate)) {
 }
 
 if ($repoRoot === null) {
-    fail('Repository root not found (backend/test/test_google_core_ecosystem.py missing).');
+    fail('Repository root not found (backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/manager.py missing).');
 }
 
 $pythonRunner = __DIR__ . DIRECTORY_SEPARATOR . 'ci_google_core_ecosystem.py';
@@ -64,6 +64,7 @@ if ($pythonExit !== 0) {
 echo "PYTHON GOOGLE CORE TESTS: PASS\n";
 
 $scanRoots = [
+    $repoRoot . '/backend/php/global_ecosystem/global_php_ecosystem/google_php_ecosystem',
     $repoRoot . '/backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem',
     $repoRoot . '/backend/global_ecosystem/google_ecosystem',
 ];

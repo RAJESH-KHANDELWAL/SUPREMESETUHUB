@@ -6,7 +6,7 @@
   "category": "MAPS_AND_IMAGERY",
   "api": "Street View APIs",
   "integration_mode": "API_KEY_OR_OAUTH",
-  "availability": "API_AVAILABLE",
+  "availability": "API_AVAILABLE_WITH_BILLING_AND_RESTRICTIONS",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

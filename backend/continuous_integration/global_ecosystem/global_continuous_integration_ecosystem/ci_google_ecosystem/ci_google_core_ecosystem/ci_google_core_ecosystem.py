@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 """Run the repository offline Google Core regression suite.
 
-Mirrored in both CI directories. Run from repository root with either:
-    python continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py
-    python backend/continuous_integration/ci_google_core_ecosystem/ci_google_core_ecosystem.py
+Run from the repository root with python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py
 """
 from __future__ import annotations
 
@@ -13,24 +11,23 @@ import subprocess
 import sys
 from pathlib import Path
 
+CORE = "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem"
+TEST_ROOT = "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py"
 TEST_PATHS = (
-    "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_core_domains.py",
-    "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_google_product_parity.py",
-    "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/test_scaffold_google_official_products.py",
-    "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/tests/test_four_layer_runtime.py",
-    "backend/test/test_google_core_ecosystem.py",
-    "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_core_ecosystem.py",
-    "backend/test/test_google_ecosystem/test_official_inventory.py",
-    "backend/test/test_google_ecosystem/test_official_source_sync.py",
+    CORE,
+    f"{TEST_ROOT}/py_google_core_ecosystem/test_google_core_ecosystem.py",
+    f"{TEST_ROOT}/legacy_transfer/py_google_core_ecosystem/test_google_core_ecosystem.py",
+    f"{TEST_ROOT}/test_official_inventory.py",
+    f"{TEST_ROOT}/test_official_source_sync.py",
 )
 
 
 def find_repository_root(start: Path) -> Path:
     for candidate in (start, *start.parents):
-        if (candidate / "backend" / "test" / "test_google_core_ecosystem.py").is_file():
+        if (candidate / CORE / "manager.py").is_file():
             return candidate
     raise FileNotFoundError(
-        "Repository root not found: expected backend/test/test_google_core_ecosystem.py"
+        "Repository root not found: expected Google Core manager"
     )
 
 
@@ -49,7 +46,7 @@ def main() -> int:
         print(f"CI ERROR: {exc}", file=sys.stderr)
         return 2
 
-    missing = [path for path in TEST_PATHS if not (repo_root / path).is_file()]
+    missing = [path for path in TEST_PATHS if not (repo_root / path).exists()]
     if missing:
         print("CI ERROR: Required Google Core test files are missing:", file=sys.stderr)
         for path in missing:
@@ -72,10 +69,11 @@ def main() -> int:
         print(f"CI ERROR: Python executable not found: {python}", file=sys.stderr)
         return 2
 
-    command = [python, "-m", "pytest", "-q", *TEST_PATHS]
+    command = [python, "-m", "pytest", "-q", "--import-mode=importlib",
+               "-o", "python_files=test_*.py test.py", *TEST_PATHS]
     print("GOOGLE CORE CI")
     print(f"Repository: {repo_root}")
-    print("Test groups: 7")
+    print(f"Test groups: {len(TEST_PATHS)}")
     print("Command:", " ".join(command))
     result = subprocess.run(command, cwd=repo_root, check=False)
     if result.returncode == 0:

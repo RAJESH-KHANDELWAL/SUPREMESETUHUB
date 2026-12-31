@@ -6,6 +6,6 @@
   "category": "FAMILY_AND_DEVICE_CONTROLS",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
+  "availability": "NO_GENERAL_PUBLIC_PARENTAL_CONTROL_API",
   "live_connection": false
 }

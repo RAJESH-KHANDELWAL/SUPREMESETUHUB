@@ -3,7 +3,7 @@
 ## Identity
 - Official display name: **Android TV**
 - Package: `google_android_tv_core_ecosystem`
-- Package ID: `GOOGLE-GOOGLE-ANDROID-TV-CORE-ECOSYSTEM`
+- Package ID: `GOOGLE-ANDROID-TV-CORE-ECOSYSTEM`
 - Official directory: https://about.google/products/
 - Snapshot membership: verified in the 2026-12-04 repository snapshot
 

@@ -36,7 +36,7 @@ class GoogleWorkspaceCorePackageTest(unittest.TestCase):
         self.assertIn("core", data["runtime_boundary"])
 
     def test_python_manager_reports_read_only_mode(self):
-        import manager
+        from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.google_workspace_core_ecosystem import manager
         result = manager.status()
         self.assertEqual(result["manager_mode"], "READ_ONLY_METADATA")
         self.assertFalse(result["live_connection_verified"])

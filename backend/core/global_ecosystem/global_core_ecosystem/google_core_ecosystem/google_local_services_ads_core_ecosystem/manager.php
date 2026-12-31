@@ -5,7 +5,8 @@ declare(strict_types=1);
 final class GoogleLocalServicesAdsCoreManager
 {
     public const PRODUCT_NAME = "Local Services Ads";
-    public const PRODUCT_ID = "GOOGLE-GOOGLE-LOCAL-SERVICES-ADS-CORE-ECOSYSTEM";
+    public const PRODUCT_ID = "local_services_ads";
+    public const PACKAGE_ID = "GOOGLE-LOCAL-SERVICES-ADS-CORE-ECOSYSTEM";
 
     public static function manifest(): array
     {
@@ -18,6 +19,7 @@ final class GoogleLocalServicesAdsCoreManager
     {
         $data = self::manifest();
         return ['provider'=>'Google','product'=>self::PRODUCT_NAME,'product_id'=>self::PRODUCT_ID,
+                'package_id'=>self::PACKAGE_ID,
                 'layer'=>'CORE','profile_status'=>$data['verification']['product_profile'],
                 'directory_membership'=>$data['official_source']['membership'],'live_connection_verified'=>false];
     }

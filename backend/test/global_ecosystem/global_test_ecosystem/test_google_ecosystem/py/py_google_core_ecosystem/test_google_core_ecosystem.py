@@ -126,12 +126,13 @@ def test_all_109_official_directory_packages_have_a_valid_core_file_contract():
 
     assert inventory["folder_count"] == 109
     assert len(products) == 109
+    from backend.core.global_ecosystem.global_core_ecosystem.google_core_ecosystem.scaffold_google_official_products import core_package_name
+
     seen_folders = set()
 
     for product in products:
         slug = product["folder"]
-        package_folder = slug if slug.startswith("google_") else f"google_{slug}"
-        package_folder = f"{package_folder}_core_ecosystem"
+        package_folder = core_package_name(slug)
         assert package_folder not in seen_folders, package_folder
         seen_folders.add(package_folder)
 

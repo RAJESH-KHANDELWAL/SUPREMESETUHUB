@@ -2,10 +2,11 @@
 declare(strict_types=1);
 
 /** Metadata-only Core manager for Google Identity Platform. */
-final class GoogleGoogleIdentityPlatformCoreManager
+final class GoogleIdentityPlatformCoreManager
 {
     public const PRODUCT_NAME = "Google Identity Platform";
-    public const PRODUCT_ID = "GOOGLE-GOOGLE-IDENTITY-PLATFORM-CORE-ECOSYSTEM";
+    public const PRODUCT_ID = "google_identity_platform";
+    public const PACKAGE_ID = "GOOGLE-IDENTITY-PLATFORM-CORE-ECOSYSTEM";
 
     public static function manifest(): array
     {
@@ -18,6 +19,7 @@ final class GoogleGoogleIdentityPlatformCoreManager
     {
         $data = self::manifest();
         return ['provider'=>'Google','product'=>self::PRODUCT_NAME,'product_id'=>self::PRODUCT_ID,
+                'package_id'=>self::PACKAGE_ID,
                 'layer'=>'CORE','profile_status'=>$data['verification']['product_profile'],
                 'directory_membership'=>$data['official_source']['membership'],'live_connection_verified'=>false];
     }

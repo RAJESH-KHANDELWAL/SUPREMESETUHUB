@@ -6,6 +6,7 @@
   "category": "AUDIO_AND_MEDIA",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
-  "live_connection": false
+  "availability": "DISCONTINUED",
+  "live_connection": false,
+  "official_source": "https://blog.youtube/news-and-events/podcast-destination-on-youtube-music/"
 }

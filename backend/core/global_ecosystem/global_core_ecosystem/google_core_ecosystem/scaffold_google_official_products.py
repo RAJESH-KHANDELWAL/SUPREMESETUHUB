@@ -26,18 +26,45 @@ def class_name(display_name: str) -> str:
     return "Google" + "".join(word[:1].upper() + word[1:] for word in words) + "CoreManager"
 
 
+def core_package_name(slug: str) -> str:
+    """Resolve directory slugs to one product folder without repeating the provider."""
+    while slug.startswith("google_"):
+        slug = slug.removeprefix("google_")
+    aliases = {
+        "wear_os_by_google": "wear_os",
+        "art_and_culture": "arts_and_culture",
+        "developers": "for_developers",
+        "look_studio": "looker_studio",
+    }
+    if not re.fullmatch(r"[a-z0-9]+(?:_[a-z0-9]+)*", slug):
+        raise ValueError(f"Invalid Google product slug: {slug!r}")
+    return f"google_{aliases.get(slug, slug)}_core_ecosystem"
+
+
+def product_identity(folder: str, directory_slug: str) -> str:
+    """Honor stable runtime keys, then preserve the directory identity."""
+    for filename in ("ecosystem_manifest.json", "product_manifest.json", "catalog_scope.json"):
+        path = OUTPUT_ROOT / folder / filename
+        if path.is_file():
+            data = json.loads(path.read_text(encoding="utf-8"))
+            identifier = data.get("product_id") or data.get("product", {}).get("product_id")
+            if identifier:
+                return identifier
+    return directory_slug
+
+
 def render_files(product: dict[str, Any]) -> dict[str, str]:
     name = product["display_name"]
     slug = product["folder"]
-    package_folder = slug if slug.startswith("google_") else "google_" + slug
-    package_folder += "_core_ecosystem"
-    product_id = slug.removeprefix("google_")
-    package_id = "GOOGLE-" + package_folder.upper().replace("_", "-")
+    package_folder = core_package_name(slug)
+    package_id = package_folder.upper().replace("_", "-")
+    product_id = product_identity(package_folder, slug)
     cls = class_name(name)
     manifest = {
         "schema_version": 1,
         "provider": "Google",
-        "product_id": slug.removeprefix("google_"),
+        "product_id": product_id,
+        "core_package_id": package_id,
         "product_name": name,
         "core_package": package_folder,
         "technical_domain": "unclassified_pending_product_research",
@@ -161,21 +188,25 @@ def main() -> int:
     args = parser.parse_args()
     index = json.loads(SOURCE_INDEX.read_text(encoding="utf-8"))
     products = index["products"]
+    folders = [core_package_name(product["folder"]) for product in products]
+    if len(set(folders)) != len(folders):
+        raise ValueError("Duplicate canonical Google Core folders in directory index")
     if args.check:
         print(f"Google official directory snapshot products: {len(products)}")
         print(f"Expected Core package folders: {len(products)}")
-        print("Files per folder: README.md, product_manifest.json, manager.py, manager.php")
+        print("Existing metadata contracts are preserved.")
         return 0
     OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
     written = 0
     for product in products:
-        slug = product["folder"]
-        package_folder = slug if slug.startswith("google_") else "google_" + slug
-        package_folder += "_core_ecosystem"
-        folder = OUTPUT_ROOT / package_folder
+        folder = OUTPUT_ROOT / core_package_name(product["folder"])
         folder.mkdir(parents=True, exist_ok=True)
         for filename, content in render_files(product).items():
             target = folder / filename
+            if filename == "product_manifest.json" and any(
+                (folder / name).is_file() for name in ("ecosystem_manifest.json", "catalog_scope.json")
+            ):
+                continue  # An established contract already supplies the metadata.
             if target.exists():
                 continue  # Preserve richer, already-maintained product files.
             target.write_text(content, encoding="utf-8")

@@ -3,7 +3,7 @@
 ## Identity
 - Official display name: **Android Auto**
 - Package: `google_android_auto_core_ecosystem`
-- Package ID: `GOOGLE-GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM`
+- Package ID: `GOOGLE-ANDROID-AUTO-CORE-ECOSYSTEM`
 - Official directory: https://about.google/products/
 - Snapshot membership: verified in the 2026-12-04 repository snapshot
 

@@ -6,6 +6,7 @@
   "category": "COMMUNICATION",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
-  "live_connection": false
+  "availability": "REPLACED_BY_GOOGLE_MEET",
+  "live_connection": false,
+  "official_source": "https://blog.google/products-and-platforms/products/duo/duo-meet/"
 }

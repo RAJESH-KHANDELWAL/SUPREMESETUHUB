@@ -3,7 +3,7 @@
 ## Identity
 - Official display name: **Chromebook and ChromeOS**
 - Package: `google_chromebook_and_chromeos_core_ecosystem`
-- Package ID: `GOOGLE-GOOGLE-CHROMEBOOK-AND-CHROMEOS-CORE-ECOSYSTEM`
+- Package ID: `GOOGLE-CHROMEBOOK-AND-CHROMEOS-CORE-ECOSYSTEM`
 - Official directory: https://about.google/products/
 - Snapshot membership: verified in the 2026-12-04 repository snapshot
 

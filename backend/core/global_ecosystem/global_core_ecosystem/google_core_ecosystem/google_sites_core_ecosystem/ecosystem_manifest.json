@@ -6,7 +6,7 @@
   "category": "WEBSITE_BUILDER",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
+  "availability": "NO_GENERAL_PUBLIC_CONTENT_MANAGEMENT_API",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []

@@ -6,6 +6,6 @@
   "category": "HARDWARE",
   "api": null,
   "integration_mode": "PRODUCT_INFORMATION_ONLY",
-  "availability": "API_AVAILABLE",
+  "availability": "DEVICE_PRODUCT_INFORMATION",
   "live_connection": false
 }

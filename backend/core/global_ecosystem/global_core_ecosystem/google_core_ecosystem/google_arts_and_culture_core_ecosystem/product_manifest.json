@@ -4,7 +4,7 @@
   "display_name": "Google Arts & Culture",
   "canonical_slug": "google_arts_and_culture",
   "core_package": "google_arts_and_culture_core_ecosystem",
-  "core_package_id": "GOOGLE-GOOGLE-ARTS-AND-CULTURE-CORE-ECOSYSTEM",
+  "core_package_id": "GOOGLE-ARTS-AND-CULTURE-CORE-ECOSYSTEM",
   "official_source": {
     "name": "Google products and services directory",
     "url": "https://about.google/products/",
@@ -14,7 +14,8 @@
   },
   "product_specific_sources": {
     "status": "pending_individual_official_documentation_review",
-    "note": "Directory listing verifies catalogue membership only; product capabilities, APIs, plans and availability require product-specific official sources."
+    "note": "Directory listing verifies catalogue membership only; product capabilities, APIs, plans and availability require product-specific official sources.",
+    "url": "https://artsandculture.google.com/"
   },
   "core_layer": {
     "responsibilities": [
@@ -39,5 +40,6 @@
     "product_profile": "DIRECTORY_LISTED_DETAILS_PENDING",
     "live_connection_verified": false,
     "last_verified": "2026-12-04"
-  }
+  },
+  "product_id": "google_art_and_culture"
 }

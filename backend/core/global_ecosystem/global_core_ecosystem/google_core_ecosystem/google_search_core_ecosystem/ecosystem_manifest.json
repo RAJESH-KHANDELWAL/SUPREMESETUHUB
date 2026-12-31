@@ -6,7 +6,7 @@
   "category": "SEARCH",
   "api": "Programmable Search Engine API",
   "integration_mode": "API_KEY",
-  "availability": "API_AVAILABLE",
+  "availability": "LIMITED_API_AND_CONFIGURATION",
   "authentication": {
     "method": "Product-specific authentication; verify before enabling",
     "scopes": []
