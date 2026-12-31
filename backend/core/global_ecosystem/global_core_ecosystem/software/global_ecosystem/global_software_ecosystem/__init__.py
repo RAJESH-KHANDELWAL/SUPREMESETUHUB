@@ -1,0 +1,1 @@
+"""Internal software ownership boundary."""

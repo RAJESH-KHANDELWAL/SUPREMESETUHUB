@@ -1,0 +1,1 @@
+"""Internal website ownership boundary."""

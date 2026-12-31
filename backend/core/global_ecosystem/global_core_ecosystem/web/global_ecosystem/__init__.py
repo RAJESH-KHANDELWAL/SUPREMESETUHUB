@@ -1,0 +1,1 @@
+"""Internal web ecosystem namespace."""
