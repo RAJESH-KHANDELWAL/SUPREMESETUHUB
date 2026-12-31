@@ -8,8 +8,8 @@
   "package_directory": "corporate_group_relationships_core_ecosystem",
   "implementation_level": "REFERENCE_MODULES",
   "modules": [
-    "models",
-    "schemas",
+    "model",
+    "schema",
     "capabilities",
     "authentication",
     "security",

@@ -4,11 +4,11 @@ from __future__ import annotations
 
 from fastapi import APIRouter, Header, HTTPException
 
-from backend.auth.service import AuthenticationService
+from backend.authentication import AuthenticationService
 from backend.identity.controller import IdentityController
-from backend.profiles.controller import ProfileController
-from backend.businesses.controller import BusinessController
-from backend.projects.controller import ProjectController
+from backend.profile.controller import ProfileController
+from backend.business.controller import BusinessController
+from backend.project.controller import ProjectController
 
 router = APIRouter(prefix="/user-hub", tags=["User Hub"])
 

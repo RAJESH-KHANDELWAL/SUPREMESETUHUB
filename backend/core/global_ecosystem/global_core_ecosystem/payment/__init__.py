@@ -1,0 +1,1 @@
+"""Internal payment domain."""

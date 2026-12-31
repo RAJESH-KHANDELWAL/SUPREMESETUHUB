@@ -6,7 +6,7 @@ Canonical provider-owned Oracle Cloud Infrastructure (OCI) API catalog.
 - Provider metadata: `oracle_api_ecosystem.py`
 - Service-family catalogs: 17
 - Authentication: OCI Request Signature Version 1 (RSA-SHA256)
-- Shared readiness adapter: `backend/integrations/providers/oracle.py`
+- Shared readiness adapter: `backend/integration/provider/oracle.py`
 - Live connection: **not verified**; configuration readiness is not proof of authenticated OCI access.
 
 ## Structure

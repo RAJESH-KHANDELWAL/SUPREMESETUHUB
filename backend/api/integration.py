@@ -1,4 +1,4 @@
-from backend.engine.integrations.manager import IntegrationManager
+from backend.engine.integration.manager import IntegrationManager
 
 
 class IntegrationsAPI:

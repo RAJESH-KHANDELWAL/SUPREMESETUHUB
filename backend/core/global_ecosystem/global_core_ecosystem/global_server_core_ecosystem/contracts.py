@@ -1,7 +1,7 @@
 """Stable provider-neutral contracts for SERVER CORE."""
 from __future__ import annotations
 from typing import Any, Protocol, runtime_checkable
-from .models import ServerIdentity, ServerLifecycleState
+from .model import ServerIdentity, ServerLifecycleState
 
 @runtime_checkable
 class ServerProviderContract(Protocol):

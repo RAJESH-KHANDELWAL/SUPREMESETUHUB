@@ -8,7 +8,7 @@ API area: `/v1/batch`
 Submit and inspect asynchronous batch processing jobs.
 
 ## Setup
-Configure `MISTRAL_API_KEY` in backend deployment secrets. Never put credentials in source code or frontend configuration. Shared adapter: `backend/integrations/providers/mistral.py`.
+Configure `MISTRAL_API_KEY` in backend deployment secrets. Never put credentials in source code or frontend configuration. Shared adapter: `backend/integration/provider/mistral.py`.
 
 ## Implementation boundary
 This directory is a service-family catalog and setup boundary. It does not claim all operations are implemented. Confirm current official endpoint, model, schema, account entitlement, limits and pricing before enabling production use.

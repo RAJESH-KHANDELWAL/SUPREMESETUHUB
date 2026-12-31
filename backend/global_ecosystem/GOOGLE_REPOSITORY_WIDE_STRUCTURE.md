@@ -38,7 +38,7 @@ These locations exist and must be audited by responsibility before adding Google
 - `backend/ai/global_ecosystem/global_ai_ecosystem/` — AI boundary.
 - `frontend/foundation/global_ecosystem/global_foundation_ecosystem/` — frontend foundation boundary.
 - `frontend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/` — frontend infrastructure boundary.
-- `backend/providers/` — provider abstractions and registry.
+- `backend/provider/global_ecosystem/global_provider_ecosystem/` — provider abstractions and registry.
 - `backend/integration/provider/` and `backend/integration/connector/` — integration/connector boundaries.
 - `backend/global_hub/` and `backend/global_setu/` — global hub/Setu boundaries.
 - `foundation/registry/` — repository foundation registry.

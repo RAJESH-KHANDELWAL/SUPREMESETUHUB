@@ -43,7 +43,7 @@ class AIEngine(BaseEngine):
         self._providers: dict[str, dict[str, Any]] = {}
 
         # Existing image and video provider services
-        from backend.creation.providers.photo_provider import PhotoProvider
+        from backend.creation.provider.photo_provider import PhotoProvider
         from backend.creation.video_service import VideoCreationService
 
         self.photo_provider = PhotoProvider()

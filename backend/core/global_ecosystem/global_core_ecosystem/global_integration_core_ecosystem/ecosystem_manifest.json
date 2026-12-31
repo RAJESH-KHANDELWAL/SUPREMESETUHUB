@@ -20,7 +20,7 @@
     {
       "id": "ADULT_AGE_VERIFICATION_CONSENT",
       "name": "Adult Age Verification & Consent",
-      "folder": "adult_age_verification_consent_integrations_core_ecosystem",
+      "folder": "adult_age_verification_consent_integration_core_ecosystem",
       "category": "TRUST_AND_SAFETY",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -34,7 +34,7 @@
     {
       "id": "ADULT_CONTENT_DISTRIBUTION_LICENSING",
       "name": "Adult Content Distribution & Licensing",
-      "folder": "adult_content_distribution_licensing_integrations_core_ecosystem",
+      "folder": "adult_content_distribution_licensing_integration_core_ecosystem",
       "category": "TRUST_AND_SAFETY",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -48,7 +48,7 @@
     {
       "id": "ADULT_CONTENT_PRODUCTION_STUDIO",
       "name": "Adult Content Production Studio",
-      "folder": "adult_content_production_studio_integrations_core_ecosystem",
+      "folder": "adult_content_production_studio_integration_core_ecosystem",
       "category": "CREATOR_AND_MEDIA",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -62,7 +62,7 @@
     {
       "id": "ADULT_CREATOR_BUSINESS",
       "name": "Adult Creator Business",
-      "folder": "adult_creator_business_integrations_core_ecosystem",
+      "folder": "adult_creator_business_integration_core_ecosystem",
       "category": "CREATOR_AND_MEDIA",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -76,7 +76,7 @@
     {
       "id": "ADULT_ENTERTAINMENT_PLATFORM",
       "name": "Adult Entertainment Platform",
-      "folder": "adult_entertainment_platform_integrations_core_ecosystem",
+      "folder": "adult_entertainment_platform_integration_core_ecosystem",
       "category": "CREATOR_AND_MEDIA",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -90,7 +90,7 @@
     {
       "id": "ADULT_LEGAL_REGIONAL_COMPLIANCE",
       "name": "Adult Legal & Regional Compliance",
-      "folder": "adult_legal_regional_compliance_integrations_core_ecosystem",
+      "folder": "adult_legal_regional_compliance_integration_core_ecosystem",
       "category": "TRUST_AND_SAFETY",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -104,7 +104,7 @@
     {
       "id": "ADULT_LIVE_STREAMING",
       "name": "Adult Live Streaming",
-      "folder": "adult_live_streaming_integrations_core_ecosystem",
+      "folder": "adult_live_streaming_integration_core_ecosystem",
       "category": "CREATOR_AND_MEDIA",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -118,7 +118,7 @@
     {
       "id": "ADULT_MODERATION_SAFETY_TAKEDOWN",
       "name": "Adult Moderation, Safety & Takedown",
-      "folder": "adult_moderation_safety_takedown_integrations_core_ecosystem",
+      "folder": "adult_moderation_safety_takedown_integration_core_ecosystem",
       "category": "TRUST_AND_SAFETY",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -132,7 +132,7 @@
     {
       "id": "ADULT_PAYMENTS_PAYOUTS",
       "name": "Adult Payments & Payouts",
-      "folder": "adult_payments_payouts_integrations_core_ecosystem",
+      "folder": "adult_payments_payouts_integration_core_ecosystem",
       "category": "PAYMENTS_AND_COMMERCE",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -146,7 +146,7 @@
     {
       "id": "ADULT_PRIVACY_SECURITY",
       "name": "Adult Privacy & Security",
-      "folder": "adult_privacy_security_integrations_core_ecosystem",
+      "folder": "adult_privacy_security_integration_core_ecosystem",
       "category": "TRUST_AND_SAFETY",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,
@@ -160,7 +160,7 @@
     {
       "id": "AI_ML_DATA",
       "name": "AI, Machine Learning & Data",
-      "folder": "ai_ml_data_integrations_core_ecosystem",
+      "folder": "ai_ml_data_integration_core_ecosystem",
       "category": "AI_AND_DATA",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -174,7 +174,7 @@
     {
       "id": "APPLE",
       "name": "Apple Provider Integrations",
-      "folder": "apple_integrations_core_ecosystem",
+      "folder": "apple_integration_core_ecosystem",
       "category": "PROVIDER_ECOSYSTEMS",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -188,7 +188,7 @@
     {
       "id": "AUTOMATION_WORKFLOW",
       "name": "Automation & Workflow",
-      "folder": "automation_workflow_integrations_core_ecosystem",
+      "folder": "automation_workflow_integration_core_ecosystem",
       "category": "WORKFLOW_AND_PRODUCTIVITY",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -202,7 +202,7 @@
     {
       "id": "AWS",
       "name": "Amazon Web Services Provider Integrations",
-      "folder": "aws_integrations_core_ecosystem",
+      "folder": "aws_integration_core_ecosystem",
       "category": "PROVIDER_ECOSYSTEMS",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -216,7 +216,7 @@
     {
       "id": "BUSINESS_ENTERPRISE",
       "name": "Business & Enterprise",
-      "folder": "business_enterprise_integrations_core_ecosystem",
+      "folder": "business_enterprise_integration_core_ecosystem",
       "category": "BUSINESS_AND_OPERATIONS",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -230,7 +230,7 @@
     {
       "id": "COMMERCE_MARKETPLACE",
       "name": "Commerce & Marketplace",
-      "folder": "commerce_marketplace_integrations_core_ecosystem",
+      "folder": "commerce_marketplace_integration_core_ecosystem",
       "category": "PAYMENTS_AND_COMMERCE",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -244,7 +244,7 @@
     {
       "id": "COMMUNICATION_SOCIAL_MEDIA",
       "name": "Communication & Social Media",
-      "folder": "communication_social_media_integrations_core_ecosystem",
+      "folder": "communication_social_media_integration_core_ecosystem",
       "category": "COMMUNICATION_AND_IDENTITY",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -258,7 +258,7 @@
     {
       "id": "DATABASE_STORAGE",
       "name": "Database & Storage",
-      "folder": "database_storage_integrations_core_ecosystem",
+      "folder": "database_storage_integration_core_ecosystem",
       "category": "DATA_AND_INFRASTRUCTURE",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -272,7 +272,7 @@
     {
       "id": "DATING_RELATIONSHIPS",
       "name": "Dating & Relationships",
-      "folder": "dating_relationships_integrations_core_ecosystem",
+      "folder": "dating_relationships_integration_core_ecosystem",
       "category": "PERSONAL_AND_COMMUNITY",
       "sensitivity": "RESTRICTED",
       "age_restricted": false,
@@ -286,7 +286,7 @@
     {
       "id": "DEVELOPER_API",
       "name": "Developer & API Platforms",
-      "folder": "developer_api_integrations_core_ecosystem",
+      "folder": "developer_api_integration_core_ecosystem",
       "category": "DEVELOPER_AND_INFRASTRUCTURE",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -300,7 +300,7 @@
     {
       "id": "GLOBAL_CLOUD",
       "name": "Global Cloud",
-      "folder": "global_cloud_integrations_core_ecosystem",
+      "folder": "global_cloud_integration_core_ecosystem",
       "category": "DATA_AND_INFRASTRUCTURE",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -314,7 +314,7 @@
     {
       "id": "GLOBAL_INTEGRATIONS",
       "name": "Global Integration Governance",
-      "folder": "global_integrations_core_ecosystem",
+      "folder": "global_integration_core_ecosystem",
       "category": "GOVERNANCE_AND_CATALOG",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -328,7 +328,7 @@
     {
       "id": "GOOGLE",
       "name": "Google Provider Integrations",
-      "folder": "google_integrations_core_ecosystem",
+      "folder": "google_integration_core_ecosystem",
       "category": "PROVIDER_ECOSYSTEMS",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -342,7 +342,7 @@
     {
       "id": "IDENTITY_AUTHENTICATION",
       "name": "Identity & Authentication",
-      "folder": "identity_authentication_integrations_core_ecosystem",
+      "folder": "identity_authentication_integration_core_ecosystem",
       "category": "COMMUNICATION_AND_IDENTITY",
       "sensitivity": "RESTRICTED",
       "age_restricted": false,
@@ -356,7 +356,7 @@
     {
       "id": "INDIA",
       "name": "India Regional Integrations",
-      "folder": "india_integrations_core_ecosystem",
+      "folder": "india_integration_core_ecosystem",
       "category": "REGIONAL_ECOSYSTEMS",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -370,7 +370,7 @@
     {
       "id": "INDIVIDUAL_PERSONAL",
       "name": "Individual & Personal Integrations",
-      "folder": "individual_personal_integrations_core_ecosystem",
+      "folder": "individual_personal_integration_core_ecosystem",
       "category": "PERSONAL_AND_COMMUNITY",
       "sensitivity": "RESTRICTED",
       "age_restricted": false,
@@ -398,7 +398,7 @@
     {
       "id": "MICROSOFT",
       "name": "Microsoft Provider Integrations",
-      "folder": "microsoft_integrations_core_ecosystem",
+      "folder": "microsoft_integration_core_ecosystem",
       "category": "PROVIDER_ECOSYSTEMS",
       "sensitivity": "STANDARD",
       "age_restricted": false,
@@ -412,7 +412,7 @@
     {
       "id": "PAYMENTS_BANKING_FINANCE",
       "name": "Payments, Banking & Finance",
-      "folder": "payments_banking_finance_integrations_core_ecosystem",
+      "folder": "payments_banking_finance_integration_core_ecosystem",
       "category": "PAYMENTS_AND_COMMERCE",
       "sensitivity": "RESTRICTED",
       "age_restricted": false,
@@ -426,7 +426,7 @@
     {
       "id": "SECURITY_PRIVACY_COMPLIANCE",
       "name": "Security, Privacy & Compliance",
-      "folder": "security_privacy_compliance_integrations_core_ecosystem",
+      "folder": "security_privacy_compliance_integration_core_ecosystem",
       "category": "TRUST_AND_SAFETY",
       "sensitivity": "RESTRICTED",
       "age_restricted": false,
@@ -440,7 +440,7 @@
     {
       "id": "SEXUAL_WELLNESS_EDUCATION",
       "name": "Sexual Wellness Education",
-      "folder": "sexual_wellness_education_integrations_core_ecosystem",
+      "folder": "sexual_wellness_education_integration_core_ecosystem",
       "category": "PERSONAL_AND_COMMUNITY",
       "sensitivity": "RESTRICTED",
       "age_restricted": true,

@@ -12,4 +12,4 @@ Store credentials, signing keys and certificates only in server-side environment
 
 ## Canonical provider
 
-See the parent [Apple API Ecosystem](../README.md) and shared adapter `backend/integrations/providers/apple.py`.
+See the parent [Apple API Ecosystem](../README.md) and shared adapter `backend/integration/provider/apple.py`.

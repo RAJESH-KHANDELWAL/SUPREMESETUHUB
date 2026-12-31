@@ -6,7 +6,7 @@ SERVICE_FAMILY = {
     "family_name": "Audio",
     "api_area": "/v1/audio",
     "purpose": "Audio capabilities where currently supported for the account.",
-    "adapter_path": "backend/integrations/providers/mistral.py",
+    "adapter_path": "backend/integration/provider/mistral.py",
     "implementation_status": "CATALOG_AND_SETUP_SCAFFOLD",
     "family_live_connection_verified": False,
 }

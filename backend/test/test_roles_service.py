@@ -1,5 +1,5 @@
 from backend.database.service import DatabaseService
-from backend.roles.service import RoleService
+from backend.role.service import RoleService
 
 
 def test_role_service_persists_and_updates_role(tmp_path):

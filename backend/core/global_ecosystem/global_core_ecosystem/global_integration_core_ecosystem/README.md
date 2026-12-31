@@ -9,7 +9,7 @@ Provider-neutral control plane for provider-family identity, integration-domain 
 
 ## Canonical files
 - `registry.py`: single curated source for domain and provider-family definitions.
-- `models.py` / `contracts.py`: validated immutable metadata contracts and stable exports.
+- `model.py` / `contracts.py`: validated immutable metadata contracts and stable exports.
 - `catalog.py`: normalized domain/provider catalog, lookup and search.
 - `manager.py`: canonical Python entry point; `manager.php`: PHP metadata interoperability facade.
 - `domain_runtime.py`: shared runtime for all domain-scoped managers.
@@ -17,7 +17,7 @@ Provider-neutral control plane for provider-family identity, integration-domain 
 - `service.py`: public service facade and safe metadata inspection.
 - `policy.py`: metadata redaction and restricted-domain guardrails.
 - `ecosystem_manifest.json`: machine-readable domain/provider inventory.
-- `test_global_integrations_core.py`: structural and behavior tests.
+- `test_global_integration_core.py`: structural and behavior tests.
 - Each domain package contains a small `README.md`, `__init__.py` and `manager.py`; shared logic is not duplicated.
 
 ## Master catalogue relationship
@@ -51,5 +51,5 @@ OAuth exchange, provider API calls, SDK execution, webhook processing, secret re
 
 ## Validation
 ```bash
-python -m pytest backend/core/global_ecosystem/global_core_ecosystem/global_integrations_core_ecosystem/test_global_integrations_core.py -q
+python -m pytest backend/core/global_ecosystem/global_core_ecosystem/global_integration_core_ecosystem/test_global_integration_core.py -q
 ```

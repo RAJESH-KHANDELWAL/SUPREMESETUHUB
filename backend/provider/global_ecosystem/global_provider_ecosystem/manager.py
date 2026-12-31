@@ -2,7 +2,7 @@
 
 from typing import Dict
 
-from .models import Provider
+from .model import Provider
 
 
 class ProviderManager:

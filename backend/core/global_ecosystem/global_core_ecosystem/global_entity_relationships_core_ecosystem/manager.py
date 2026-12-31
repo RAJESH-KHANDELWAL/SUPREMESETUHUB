@@ -55,7 +55,7 @@ class GlobalEntityRelationshipsCoreManager:
                 "catalog": "catalog.py",
                 "registry": "registry.py",
                 "policy": "policy.py",
-                "contracts": "models.py",
+                "contracts": "model.py",
                 "manager": "manager.py",
                 "service": "service.py",
                 "orchestrator": "orchestrator.py",
@@ -116,7 +116,7 @@ class GlobalEntityRelationshipsCoreManager:
             "success": True,
             "edges": [
                 {"component": component, "relationship": "USES_READ_ONLY_METADATA"}
-                for component in ("catalog.py", "registry.py", "policy.py", "models.py")
+                for component in ("catalog.py", "registry.py", "policy.py", "model.py")
             ],
             "external_api_dependencies": [],
             "persistence_dependencies": [],

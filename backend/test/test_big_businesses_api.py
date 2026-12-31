@@ -2,7 +2,7 @@ import pytest
 from fastapi import HTTPException
 
 from backend.api import big_businesses
-from backend.schemas.business import BusinessCreateRequest
+from backend.schema.global_ecosystem.global_schema_ecosystem.business import BusinessCreateRequest
 
 
 def test_big_business_listing_excludes_small_and_medium_businesses(monkeypatch):

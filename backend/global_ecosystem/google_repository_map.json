@@ -54,7 +54,7 @@
     "backend/ai/global_ecosystem/global_ai_ecosystem/",
     "frontend/foundation/global_ecosystem/global_foundation_ecosystem/",
     "frontend/infrastructure/global_ecosystem/global_infrastructure_ecosystem/",
-    "backend/providers/",
+    "backend/provider/global_ecosystem/global_provider_ecosystem/",
     "backend/integration/provider/",
     "backend/integration/connector/",
     "backend/global_hub/",

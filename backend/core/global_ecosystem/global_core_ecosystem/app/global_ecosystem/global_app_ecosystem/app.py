@@ -6,8 +6,8 @@ from backend.authentication import AuthenticationService, UserService
 from backend.status.service import StatusService
 from backend.storage.service import StorageService
 from backend.security.service import SecurityService
-from backend.organizations.service import OrganizationService
-from backend.roles.service import RoleService
+from backend.organization.service import OrganizationService
+from backend.role.service import RoleService
 
 
 class MainBaseFoundation:

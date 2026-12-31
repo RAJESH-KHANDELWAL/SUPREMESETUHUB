@@ -1,6 +1,6 @@
 import pytest
 
-from backend.core.payments.payee_verification import (
+from backend.core.global_ecosystem.global_core_ecosystem.payment.global_ecosystem.global_payment_ecosystem import (
     parse_upi_qr,
     precheck_payee_details,
 )
@@ -76,7 +76,19 @@ def test_global_methods_fail_closed_when_provider_not_configured():
 
 
 def test_provider_registry_is_empty_until_authorized_adapter_is_configured():
-    from backend.core.payments.provider_registry import configured_providers, find_provider
+    from backend.core.global_ecosystem.global_core_ecosystem.payment.global_ecosystem.global_payment_ecosystem import configured_providers, find_provider
 
     assert configured_providers() == []
     assert find_provider(country_code="IN", payment_method="UPI_ID") is None
+
+
+def test_payment_routes_and_provider_registry_survive_the_package_move():
+    from backend.api import payee_verification as api
+    from backend.core.global_ecosystem.global_core_ecosystem.payment.global_ecosystem import (
+        global_payment_ecosystem as payment,
+    )
+
+    assert api.router.prefix == "/api/v1/payments/payee-verification"
+    assert api.find_provider is payment.find_provider
+    assert api.configured_providers is payment.configured_providers
+    assert api.precheck_payee_details is payment.precheck_payee_details

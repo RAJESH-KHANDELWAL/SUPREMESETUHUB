@@ -15,7 +15,8 @@ class IntegrationDomainManager:
           "name":r["display_name"],"category":r["category"],"sensitivity":r["sensitivity"],
           "status":STATUS,"age_restricted":r["age_restricted"],"consent_required":r["consent_required"],
           "capability_count":len(r["capabilities"]),"live_connection_verified":False,"api_calls_performed":0}
-    def describe(self): return dict(self._record)
+    def describe(self):
+        return {**self._record, "capabilities": self.capabilities()}
     def capabilities(self): return list(self._record["capabilities"])
     def dependencies(self):
         return {"domain_id":self.DOMAIN_ID,"delegates_to":["API","ADAPTERS","SECURITY_CONFIGURATION","DATABASE_STORAGE","ENGINE"],"execution_enabled":False}

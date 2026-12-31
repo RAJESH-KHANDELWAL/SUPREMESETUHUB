@@ -21,7 +21,7 @@ No commission percentage, referral reward, joining fee, eligibility condition or
 ## Package files
 - `__init__.py`: public exports and identity constants.
 - `manager.py`: identity/status manager.
-- `models.py`: immutable identity model.
+- `model.py`: immutable identity model.
 - `module_service.py`: read-only discovery facade.
 - `policies.py`: platform identity and activation validation.
 - `service.py`: repository-injected affiliate workflows.

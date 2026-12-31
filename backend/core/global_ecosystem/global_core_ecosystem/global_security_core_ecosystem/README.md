@@ -19,7 +19,7 @@ Provider-neutral, read-only security CORE for canonical security-domain taxonomy
 - `orchestrator.py`: Google-Core-style discovery, inventory, health, offerings and dependency summaries.
 - `service.py`: read-only public facade.
 - `jurisdictions/india/` and `jurisdictions/global/`: jurisdiction profiles; legal review must be dated and source-backed.
-- `shared_support/`, `integrations/`, `services/`, `tools/`: owned shared/capability namespaces.
+- `shared_support/`, `integration/`, `services/`, `tools/`: owned shared/capability namespaces.
 
 ## Master catalog alignment (2468 reference)
 

@@ -2,7 +2,7 @@
 from __future__ import annotations
 from typing import Any
 from .constants import CAPABILITIES, ECOSYSTEM_ID, ECOSYSTEM_NAME
-from .models import ServerIdentity
+from .model import ServerIdentity
 from .policy import SUPPORTED_ENVIRONMENTS, SUPPORTED_SERVER_TYPES
 from .registry import ServerCoreRegistry
 from .catalog import get_catalog

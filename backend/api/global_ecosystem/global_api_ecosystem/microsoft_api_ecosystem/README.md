@@ -4,7 +4,7 @@ Canonical provider-owned Microsoft ecosystem catalog and shared backend adapter.
 
 - Provider ID: `microsoft`
 - Service-family directories: 16
-- Shared live-verification adapter: `backend/integrations/providers/microsoft.py`
+- Shared live-verification adapter: `backend/integration/provider/microsoft.py`
 - Verification route: `POST /api/v1/integrations/providers/microsoft/verify` (authenticated)
 - Authentication mode implemented: Entra ID OAuth 2.0 client credentials (application permissions)
 - Live connection: verified only when the verification route successfully obtains a token and calls Microsoft Graph.

@@ -25,7 +25,7 @@ APPLE_API_ECOSYSTEM = {
         {"id": "mapkit_js", "name": "APPLE MAPKIT JS API ECOSYSTEM", "folder": "apple_mapkit_js_api_ecosystem", "status": "catalog_only"},
     ],
     "related_ecosystems": ["APP", "COMPANIES", "DEVELOPER", "INTEGRATIONS", "PAYMENT", "PLATFORMS", "SECURITY", "SOFTWARE", "SYSTEM"],
-    "adapter_path": "backend/integrations/providers/apple.py",
+    "adapter_path": "backend/integration/provider/apple.py",
     "credential_source": "environment_or_managed_secret_store",
 }
 

@@ -14,7 +14,7 @@ final class GlobalCoreEcosystemManager
         '__init__.py',
         'global_core_ecosystem.py',
         'manager.py',
-        'models.py',
+        'model.py',
         'registry.py',
         'manager.php',
         'global_core_ecosystem.php',

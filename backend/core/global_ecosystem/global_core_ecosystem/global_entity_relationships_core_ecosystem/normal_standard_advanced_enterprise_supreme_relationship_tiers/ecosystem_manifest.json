@@ -8,8 +8,8 @@
   "package_directory": "normal_standard_advanced_enterprise_supreme_relationship_tiers",
   "implementation_level": "REFERENCE_MODULES",
   "modules": [
-    "models",
-    "schemas",
+    "model",
+    "schema",
     "capabilities",
     "authentication",
     "security",

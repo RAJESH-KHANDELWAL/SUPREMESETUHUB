@@ -8,7 +8,7 @@ from fastapi import APIRouter, Depends, Header, HTTPException
 
 from backend.authentication import AuthenticationController
 from backend.security.dependencies import get_current_user
-from backend.schemas.auth import AuthenticateRequest, SignInRequest, TokenRequest
+from backend.schema.global_ecosystem.global_schema_ecosystem.auth import AuthenticateRequest, SignInRequest, TokenRequest
 
 
 router = APIRouter(

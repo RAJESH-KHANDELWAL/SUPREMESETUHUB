@@ -3,7 +3,7 @@
 ## Control plane
 `catalog.py` → `registry.py` → `manager.py` → `service.py`
 
-`models.py` defines relationship metadata. `policy.py` validates metadata shape, relationship types, verification-state labels, self-edge restrictions, and evidence URL format. `orchestrator.py` provides discovery and health coordination.
+`model.py` defines relationship metadata. `policy.py` validates metadata shape, relationship types, verification-state labels, self-edge restrictions, and evidence URL format. `orchestrator.py` provides discovery and health coordination.
 
 ## Data boundary
 - Taxonomy and metadata are read-only.

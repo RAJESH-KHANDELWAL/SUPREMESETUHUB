@@ -39,7 +39,7 @@ META_API_ECOSYSTEM = {
         "GLOBAL SOCIAL MEDIA API ECOSYSTEM", "GLOBAL SECURITY API ECOSYSTEM",
         "GLOBAL DEVELOPER API ECOSYSTEM", "GLOBAL BUSINESS API ECOSYSTEM",
     ],
-    "adapter_path": "backend/integrations/providers/meta.py",
+    "adapter_path": "backend/integration/provider/meta.py",
     "credential_source": "oauth_and_managed_secret_store",
     "security_requirements": [
         "server_side_oauth_code_exchange", "tenant_scoped_encrypted_token_storage",

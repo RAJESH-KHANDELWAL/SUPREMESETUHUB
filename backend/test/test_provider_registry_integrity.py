@@ -2,7 +2,7 @@ from backend.integration.registry import IntegrationRegistry
 from backend.integration.provider.apple import AppleProvider
 from backend.integration.provider.bada_business import BadaBusinessProvider
 from backend.integration.provider.esa import ESAProvider
-from backend.engine.integrations.registry import IntegrationRegistry as EngineIntegrationRegistry
+from backend.engine.integration.registry import IntegrationRegistry as EngineIntegrationRegistry
 
 
 def test_provider_registry_imports_and_contains_requested_ecosystems():
@@ -54,3 +54,19 @@ def test_bada_business_provider_exposes_catalog_without_claiming_live_connection
     assert health["status"] == "CATALOG_AVAILABLE"
     assert health["connection"] == "NOT_CONNECTED"
     assert health["live_connection_verified"] is False
+
+
+def test_provider_package_exposes_the_same_model_as_the_registry():
+    from backend.provider import Provider, ProviderManager
+    from backend.provider.global_ecosystem.global_provider_ecosystem.model import (
+        Provider as RegisteredProvider,
+    )
+
+    assert Provider is RegisteredProvider
+    manager = ProviderManager()
+    result = manager.register("sample", "Example", "CLOUD", "IN", "test", "test")
+    assert result["success"]
+    assert isinstance(manager.providers["sample"], Provider)
+    assert manager.list()["count"] == 1
+    assert manager.authorize("sample")["provider"]["authorized"]
+    assert not manager.disable("sample")["provider"]["enabled"]

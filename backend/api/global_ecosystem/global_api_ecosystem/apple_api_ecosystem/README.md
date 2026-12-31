@@ -14,9 +14,9 @@ Canonical provider root for Apple developer APIs and platform integrations in SU
 - `apple_device_management_api_ecosystem/` — device management and MDM protocol boundary.
 - `apple_icloud_cloudkit_api_ecosystem/` — CloudKit and supported iCloud app-data services.
 
-Shared provider adapter: `backend/integrations/providers/apple.py`.
+Shared provider adapter: `backend/integration/provider/apple.py`.
 
-Shared integration registration: `backend/integrations/registry.py` (provider key: `APPLE`).
+Shared integration registration: `backend/integration/registry.py` (provider key: `APPLE`).
 
 ## API family overview
 

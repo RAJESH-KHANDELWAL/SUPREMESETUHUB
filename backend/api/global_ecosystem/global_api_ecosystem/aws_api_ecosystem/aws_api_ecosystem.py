@@ -41,7 +41,7 @@ AWS_API_ECOSYSTEM = {
         "AI", "CLOUD", "DATABASE", "DEVELOPER", "DOMAIN", "HOSTING",
         "SECURITY", "SERVER", "STORAGE", "WEB", "WEBSITE",
     ],
-    "adapter_path": "backend/integrations/providers/aws.py",
+    "adapter_path": "backend/integration/provider/aws.py",
     "credential_source": "iam_role_or_web_identity_or_managed_secret_store",
 }
 

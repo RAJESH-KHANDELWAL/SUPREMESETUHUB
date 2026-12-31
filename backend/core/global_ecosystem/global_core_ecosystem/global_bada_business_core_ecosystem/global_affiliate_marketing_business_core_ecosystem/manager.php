@@ -78,7 +78,7 @@ final class GlobalAffiliateMarketingCoreManager
     public function health(): array
     {
         $required = ['README.md', '__init__.py', 'catalog.py', 'contracts.py',
-            'manager.py', 'manager.php', 'models.py', 'module_service.py',
+            'manager.py', 'manager.php', 'model.py', 'module_service.py',
             'orchestrator.py', 'policies.py', 'service.py'];
         $checks = [];
         foreach ($required as $file) {

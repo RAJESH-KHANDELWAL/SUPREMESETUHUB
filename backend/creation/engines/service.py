@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from typing import Any, Dict
 from uuid import uuid4
 
-from backend.creation.providers.photo_provider import (
+from backend.creation.provider.photo_provider import (
     PhotoProvider,
 )
 

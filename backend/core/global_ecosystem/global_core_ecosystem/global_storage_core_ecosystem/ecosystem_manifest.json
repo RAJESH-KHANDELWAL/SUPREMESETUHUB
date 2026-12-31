@@ -12,7 +12,7 @@
   "product_count": 25,
   "domain_count": 17,
   "shared_root_areas": [
-    "integrations",
+    "integration",
     "services",
     "tools"
   ],

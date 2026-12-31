@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from .models import IDigitalPreneurIdentity
+from .model import IDigitalPreneurIdentity
 from .policies import PLATFORM_ID, validate_platform_id
 
 

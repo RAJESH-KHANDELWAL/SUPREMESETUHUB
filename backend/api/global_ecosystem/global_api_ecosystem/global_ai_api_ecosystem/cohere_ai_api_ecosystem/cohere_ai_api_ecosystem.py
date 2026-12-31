@@ -5,6 +5,6 @@ PROVIDER_AI_ECOSYSTEM = {
     "category": "AI",
     "scope": "Language model inference, embeddings, reranking and related official AI APIs.",
     "status": "CONFIGURATION_READINESS_SCAFFOLD",
-    "adapter_path": "backend/integrations/providers/cohere.py",
+    "adapter_path": "backend/integration/provider/cohere.py",
     "live_connection_verified": False,
 }

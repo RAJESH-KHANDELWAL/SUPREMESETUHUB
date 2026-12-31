@@ -6,7 +6,7 @@ SERVICE_FAMILY = {
     "family_name": "FIM Completions",
     "api_area": "POST /v1/fim/completions",
     "purpose": "Fill-in-the-middle completions for code and text.",
-    "adapter_path": "backend/integrations/providers/mistral.py",
+    "adapter_path": "backend/integration/provider/mistral.py",
     "implementation_status": "CATALOG_AND_SETUP_SCAFFOLD",
     "family_live_connection_verified": False,
 }

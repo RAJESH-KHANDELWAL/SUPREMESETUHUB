@@ -8,7 +8,7 @@ API area: `/v1/audio`
 Audio capabilities where currently supported for the account.
 
 ## Setup
-Configure `MISTRAL_API_KEY` in backend deployment secrets. Never put credentials in source code or frontend configuration. Shared adapter: `backend/integrations/providers/mistral.py`.
+Configure `MISTRAL_API_KEY` in backend deployment secrets. Never put credentials in source code or frontend configuration. Shared adapter: `backend/integration/provider/mistral.py`.
 
 ## Implementation boundary
 This directory is a service-family catalog and setup boundary. It does not claim all operations are implemented. Confirm current official endpoint, model, schema, account entitlement, limits and pricing before enabling production use.

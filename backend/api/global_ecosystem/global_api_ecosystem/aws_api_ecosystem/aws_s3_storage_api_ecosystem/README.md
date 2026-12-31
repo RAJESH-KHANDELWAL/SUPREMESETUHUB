@@ -9,7 +9,7 @@ S3 buckets, objects, lifecycle, encryption, access policies and storage controls
 ## Implementation contract
 
 - Keep AWS-owned API definitions and service metadata in this child ecosystem.
-- Use the shared AWS provider adapter at `backend/integrations/providers/aws.py` for provider readiness.
+- Use the shared AWS provider adapter at `backend/integration/provider/aws.py` for provider readiness.
 - Use IAM least privilege, short-lived credentials and tenant-scoped authorization.
 - Keep credentials in the deployment secret manager; never commit keys or tokens.
 - Add service-specific schemas, request validation, audit logging, timeouts, quotas and tests before enabling operations.

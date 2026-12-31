@@ -3,7 +3,7 @@ from __future__ import annotations
 from copy import deepcopy
 from threading import RLock
 from typing import Any
-from .models import ServerIdentity
+from .model import ServerIdentity
 
 class ServerCoreRegistry:
     """Validates and catalogs server identity, not remote compute state."""

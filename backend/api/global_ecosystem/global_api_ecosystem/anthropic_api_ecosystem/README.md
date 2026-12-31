@@ -10,7 +10,7 @@ Canonical provider catalog for Anthropic Claude and developer APIs in SUPREMESET
 - API-key and Workload Identity Federation setup paths
 
 ## Backend integration
-The shared provider adapter is backend/integrations/providers/anthropic.py, registered as ANTHROPIC in backend/integrations/registry.py. It reports configuration readiness only. A configured key is not proof of a successful API request.
+The shared provider adapter is backend/integration/provider/anthropic.py, registered as ANTHROPIC in backend/integration/registry.py. It reports configuration readiness only. A configured key is not proof of a successful API request.
 
 ## Setup
 1. Create an API key in the Claude Console: https://platform.claude.com/settings/keys

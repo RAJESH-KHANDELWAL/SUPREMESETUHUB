@@ -47,7 +47,7 @@ Provider-neutral control plane for storage provider identity, curated product-fa
 - `service.py`: public read-only service.
 - `manager.py`: canonical Python entry point.
 - `manager.php`: thin PHP interoperability facade.
-- `integrations/registry.py`: adapter reference registry only; no API transport.
+- `integration/registry.py`: adapter reference registry only; no API transport.
 - `services/storage_inventory_service.py`: read-only product inventory facade.
 - `tools/validate_storage_catalog.py`: offline catalog validation.
 - `global_*_core_ecosystem/`: responsibility-specific domain managers.

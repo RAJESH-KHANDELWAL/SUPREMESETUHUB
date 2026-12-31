@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from .catalog import get_platform, list_platforms
-from .models import AffiliatePlatformIdentity
+from .model import AffiliatePlatformIdentity
 
 class AffiliatePlatformModuleService:
     """Expose canonical platform identities without provider API calls."""

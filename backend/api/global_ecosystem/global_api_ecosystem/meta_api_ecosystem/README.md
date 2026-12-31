@@ -5,7 +5,7 @@ Canonical provider root for Meta-owned developer APIs and platform integrations 
 ## Provider structure
 - `meta_api_ecosystem.py` — provider registry, service-family metadata and safe catalog listing.
 - Each `meta_*_api_ecosystem/` child directory owns its service-family catalog and future adapter boundary.
-- Shared integration readiness adapter: `backend/integrations/providers/meta.py`, registered in `backend/integrations/registry.py` and exposed in the Global API provider catalog.
+- Shared integration readiness adapter: `backend/integration/provider/meta.py`, registered in `backend/integration/registry.py` and exposed in the Global API provider catalog.
 - Server-side configuration names: `META_APP_ID`, `META_APP_SECRET`, `META_REDIRECT_URI`. The readiness check only confirms that these values are present; it does not exchange OAuth codes or validate a live API call.
 - Provider credentials must use shared integration and tenant-secret infrastructure.
 

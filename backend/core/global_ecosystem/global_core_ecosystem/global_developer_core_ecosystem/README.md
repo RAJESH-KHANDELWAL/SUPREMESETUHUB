@@ -22,7 +22,7 @@ Provider-neutral developer control plane for discovery, classification, capabili
 ## Inventory
 - 29 existing domain/provider directories represented in the catalog.
 - 19 normalized developer domains.
-- Directories `integrations`, `services`, and `tools` remain support namespaces, not falsely counted as provider implementations.
+- Directories `integration`, `services`, and `tools` remain support namespaces, not falsely counted as provider implementations.
 - No live provider adapters are claimed.
 
 ## Master catalog

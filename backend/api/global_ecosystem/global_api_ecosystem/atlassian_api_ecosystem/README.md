@@ -11,9 +11,9 @@ Canonical provider root for Atlassian cloud products and developer/business work
 - `atlassian_bitbucket_api_ecosystem/` — Bitbucket Cloud.
 - `atlassian_admin_identity_api_ecosystem/` — Atlassian Administration and identity APIs.
 
-Shared provider adapter: `backend/integrations/providers/atlassian.py`.
+Shared provider adapter: `backend/integration/provider/atlassian.py`.
 
-Shared integration registration: `backend/integrations/registry.py` (provider key: `ATLASSIAN`).
+Shared integration registration: `backend/integration/registry.py` (provider key: `ATLASSIAN`).
 
 ## Product/API overview
 

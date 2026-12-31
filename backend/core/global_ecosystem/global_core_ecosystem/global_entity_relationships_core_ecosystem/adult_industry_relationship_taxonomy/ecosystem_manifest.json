@@ -8,8 +8,8 @@
   "package_directory": "adult_industry_relationship_taxonomy",
   "implementation_level": "REFERENCE_MODULES",
   "modules": [
-    "models",
-    "schemas",
+    "model",
+    "schema",
     "capabilities",
     "authentication",
     "security",

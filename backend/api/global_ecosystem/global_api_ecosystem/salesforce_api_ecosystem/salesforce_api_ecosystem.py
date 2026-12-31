@@ -12,7 +12,7 @@ PROVIDER_API_ECOSYSTEM = {
     ],
     "scope": "CRM records, platform APIs, identity, events, metadata, and Salesforce cloud product APIs subject to org configuration, entitlements, and OAuth scopes.",
     "status": "LIVE_VERIFICATION_IMPLEMENTED",
-    "adapter_path": "backend/integrations/providers/salesforce.py",
+    "adapter_path": "backend/integration/provider/salesforce.py",
     "live_connection_verified": False,
     "service_family_count": 14,
     "credential_source": "deployment_secret_manager",

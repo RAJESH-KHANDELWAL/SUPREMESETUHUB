@@ -14,7 +14,7 @@ The inventory is a curated repository-aligned baseline, not an exhaustive census
 
 ## Architecture
 
-`catalog.py` owns provider identity; `product_catalog.py` and the JSON index own product discovery; `domain_catalog.py` and `domain_runtime.py` own domain classification; `contracts.py` and `policy.py` own tenant/result contracts and metadata guardrails; `module_service.py` and `integrations/registry.py` resolve provider metadata; `orchestrator.py`, `service.py`, and `manager.py` provide discovery and the public entry point; `manager.php` is a thin metadata facade; `services/inventory_service.py`, `tools/validate_tools_catalog.py`, and `test_global_tools_core.py` support inventory and verification. Each provider family has one thin manager facade; shared logic is not duplicated.
+`catalog.py` owns provider identity; `product_catalog.py` and the JSON index own product discovery; `domain_catalog.py` and `domain_runtime.py` own domain classification; `contracts.py` and `policy.py` own tenant/result contracts and metadata guardrails; `module_service.py` and `integration/registry.py` resolve provider metadata; `orchestrator.py`, `service.py`, and `manager.py` provide discovery and the public entry point; `manager.php` is a thin metadata facade; `services/inventory_service.py`, `tools/validate_tools_catalog.py`, and `test_global_tools_core.py` support inventory and verification. Each provider family has one thin manager facade; shared logic is not duplicated.
 
 ## Layer boundaries
 

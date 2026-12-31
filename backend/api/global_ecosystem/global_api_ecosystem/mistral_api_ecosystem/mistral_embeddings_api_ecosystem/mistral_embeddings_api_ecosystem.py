@@ -6,7 +6,7 @@ SERVICE_FAMILY = {
     "family_name": "Embeddings",
     "api_area": "POST /v1/embeddings",
     "purpose": "Generate text embeddings using an enabled embedding model.",
-    "adapter_path": "backend/integrations/providers/mistral.py",
+    "adapter_path": "backend/integration/provider/mistral.py",
     "implementation_status": "CATALOG_AND_SETUP_SCAFFOLD",
     "family_live_connection_verified": False,
 }

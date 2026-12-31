@@ -12,7 +12,7 @@ from backend.core.global_ecosystem.global_core_ecosystem import (
     tree as package_tree,
 )
 from backend.core.global_ecosystem.global_core_ecosystem.manager import get_catalog
-from backend.core.global_ecosystem.global_core_ecosystem.models import (
+from backend.core.global_ecosystem.global_core_ecosystem.model import (
     GlobalEcosystemIdentity,
 )
 from backend.core.global_ecosystem.global_core_ecosystem.registry import (

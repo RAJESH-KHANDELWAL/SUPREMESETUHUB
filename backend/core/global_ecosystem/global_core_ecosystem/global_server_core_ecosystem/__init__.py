@@ -1,7 +1,7 @@
 """Public exports for GLOBAL SERVER CORE ECOSYSTEM."""
 from .constants import LAYER, CATEGORY, ECOSYSTEM_NAME, ECOSYSTEM_ID, CAPABILITIES, PROVIDER_DOMAINS
 from .contracts import ServerInventoryContract, ServerLifecycleContract, ServerProviderContract
-from .models import ServerIdentity, ServerLifecycleState, ServerResourceDescriptor
+from .model import ServerIdentity, ServerLifecycleState, ServerResourceDescriptor
 from .policy import (
     SUPPORTED_ENVIRONMENTS, SUPPORTED_LIFECYCLE_STATES,
     SUPPORTED_SERVER_TYPES, ServerPolicy,

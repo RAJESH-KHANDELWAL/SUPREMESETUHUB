@@ -8,7 +8,7 @@ import sqlite3
 from fastapi import APIRouter, HTTPException
 
 from backend.authentication import UserController
-from backend.schemas.user import PasswordVerifyRequest, UserCreateRequest, UserUpdateRequest
+from backend.schema.global_ecosystem.global_schema_ecosystem.user import PasswordVerifyRequest, UserCreateRequest, UserUpdateRequest
 
 
 router = APIRouter(

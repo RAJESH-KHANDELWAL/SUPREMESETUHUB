@@ -21,7 +21,7 @@ def test_master_catalog_is_referenced_not_duplicated():
     assert data["integration_domain_count"]==31
 
 def test_lookup_search_and_all_domain_managers():
-    assert get_integration("GOOGLE")["folder"]=="google_integrations_core_ecosystem"
+    assert get_integration("GOOGLE")["folder"]=="google_integration_core_ecosystem"
     assert get_provider("google")["display_name"]=="Google"
     assert search_catalog("identity")
     package=__package__

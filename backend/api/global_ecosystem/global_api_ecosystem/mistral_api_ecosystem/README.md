@@ -13,7 +13,7 @@ Canonical Mistral AI provider catalog for SUPREMESETUHUB.
 - `mistral_fim_completions_api_ecosystem/` — fill-in-the-middle/code completions.
 - `mistral_audio_api_ecosystem/` — supported audio endpoints.
 
-Shared runtime adapter: `backend/integrations/providers/mistral.py`. Registry key: `MISTRAL`.
+Shared runtime adapter: `backend/integration/provider/mistral.py`. Registry key: `MISTRAL`.
 
 ## Setup and verification
 Create a Mistral API key and add it to backend deployment secrets as `MISTRAL_API_KEY`. Never commit it or expose it in frontend code.

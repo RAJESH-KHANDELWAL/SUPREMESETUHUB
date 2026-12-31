@@ -52,7 +52,7 @@ These packages are related, but they are not duplicate taxonomies:
 
 | Capability / records | Owner | Boundary |
 |---|---|---|
-| Business profiles and owner-scoped business records | `backend/businesses/` | General business entity records and persistence |
+| Business profiles and owner-scoped business records | `backend/business/` | General business entity records and persistence |
 | Business profile API | `backend/api/businesses.py` | API over the canonical Business domain |
 | Large/enterprise business view | `backend/api/big_businesses.py` | Filtered API view over the same Business records; not a second database |
 | General Global Business connection facade | `backend/api/global_business_ecosystem.py` | Connection/search facade; not the Bada Business taxonomy master |
@@ -69,7 +69,7 @@ These packages are related, but they are not duplicate taxonomies:
 
 - Canonical implementation: `backend/api/global_ecosystem/global_api_ecosystem/global_bada_business_api_ecosystem/`
 - Deprecated duplicate path: `backend/api/global_api_ecosystem/global_bada_business_api_ecosystem/`. It now contains only a README pointer. Do not add code or new catalogues there.
-- The separate `backend/businesses/`, `backend/freelancer/`, `backend/platform/linksetu/` and `backend/supreme/` packages have distinct operational responsibilities. Do not delete or merge them into the taxonomy package.
+- The separate `backend/business/`, `backend/freelancer/`, `backend/platform/linksetu/` and `backend/supreme/` packages have distinct operational responsibilities. Do not delete or merge them into the taxonomy package.
 - `backend/global_ecosystem/global_bada_business_ecosystem/` is the sole canonical Bada Business product/domain root for provider-specific resources. The API router remains independently owned by `backend/api/global_ecosystem/global_api_ecosystem/global_bada_business_api_ecosystem/`.
 
 ## 4. Router and deployment notes

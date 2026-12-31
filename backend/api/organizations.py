@@ -5,8 +5,8 @@ from __future__ import annotations
 from uuid import uuid4
 
 from fastapi import APIRouter, Depends, HTTPException
-from backend.organizations.service import OrganizationService
-from backend.schemas.organization import (
+from backend.organization.service import OrganizationService
+from backend.schema.global_ecosystem.global_schema_ecosystem.organization import (
     OrganizationCreateRequest,
     OrganizationUpdateRequest,
 )

@@ -17,7 +17,7 @@ Reads Section 2, `human_individual_ecosystem`, directly from the canonical 2468-
 - `catalog.py`: module inventory and lookup.
 - `master_catalog.py`: read-only master JSON loader.
 - `domain_catalog.py`: source taxonomy mapping and coverage summary.
-- `contracts.py`, `models.py`: typed context and metadata contracts.
+- `contracts.py`, `model.py`: typed context and metadata contracts.
 - `policy.py`: metadata redaction and adult-safety boundaries.
 - `module_service.py`: reusable module metadata service.
 - `orchestrator.py`: discovery, health and domain mapping.

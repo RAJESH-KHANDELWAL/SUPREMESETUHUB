@@ -8,8 +8,8 @@
   "package_directory": "global_entity_relationships_core_ecosystem",
   "implementation_level": "REFERENCE_MODULES",
   "modules": [
-    "models",
-    "schemas",
+    "model",
+    "schema",
     "capabilities",
     "authentication",
     "security",

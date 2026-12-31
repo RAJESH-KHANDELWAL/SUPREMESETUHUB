@@ -8,7 +8,7 @@ PROVIDER_API_ECOSYSTEM = {
     "service_families": SERVICE_FAMILIES,
     "service_family_count": len(SERVICE_FAMILIES),
     "scope": "Mistral inference, model discovery, embeddings, agents, OCR, fine-tuning, batch, FIM completions and supported audio APIs.",
-    "adapter_path": "backend/integrations/providers/mistral.py",
+    "adapter_path": "backend/integration/provider/mistral.py",
     "setup_guide": "backend/api/global_ecosystem/global_api_ecosystem/mistral_api_ecosystem/README.md",
     "required_configuration": ["MISTRAL_API_KEY"],
     "implementation_status": "LIVE_MODELS_ENDPOINT_VERIFICATION_IMPLEMENTED",

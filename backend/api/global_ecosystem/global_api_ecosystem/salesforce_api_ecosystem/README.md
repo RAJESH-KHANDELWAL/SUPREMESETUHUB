@@ -4,7 +4,7 @@ Canonical provider-owned Salesforce ecosystem catalog and shared backend adapter
 
 - Provider ID: `salesforce`
 - Service-family directories: 14
-- Shared live-verification adapter: `backend/integrations/providers/salesforce.py`
+- Shared live-verification adapter: `backend/integration/provider/salesforce.py`
 - Verification route: `POST /api/v1/integrations/providers/salesforce/verify` (authenticated)
 - Authentication mode implemented: Salesforce Connected App OAuth 2.0 client credentials
 - Live connection: verified only when OAuth token exchange and an authenticated Salesforce REST request both succeed.

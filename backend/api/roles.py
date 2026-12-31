@@ -1,6 +1,6 @@
 from fastapi import APIRouter
 
-from backend.roles.controller import RoleController
+from backend.role.controller import RoleController
 
 
 router = APIRouter(

@@ -8,8 +8,8 @@
   "package_directory": "sexual_health_relationships_resource_core_ecosystem",
   "implementation_level": "REFERENCE_MODULES",
   "modules": [
-    "models",
-    "schemas",
+    "model",
+    "schema",
     "capabilities",
     "authentication",
     "security",

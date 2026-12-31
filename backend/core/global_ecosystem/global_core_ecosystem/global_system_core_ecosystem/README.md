@@ -20,7 +20,7 @@ A provider-neutral, read-only control plane for operating-system families, syste
 - `orchestrator.py`: provider, product, domain, health and dependency discovery.
 - `service.py` and `manager.py`: public service and canonical entry point.
 - `manager.php`: read-only PHP interoperability facade.
-- `integrations/registry.py`: explicit boundaries to API, Security, Server and Software layers.
+- `integration/registry.py`: explicit boundaries to API, Security, Server and Software layers.
 - `services/system_inventory_service.py`: read-only inventory service.
 - `tools/validate_system_catalog.py`: structural and referential integrity validation.
 - `global_*_core_ecosystem/`: domain facades backed by the shared runtime.

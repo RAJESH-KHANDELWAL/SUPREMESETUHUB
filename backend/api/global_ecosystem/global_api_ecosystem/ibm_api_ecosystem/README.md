@@ -6,8 +6,8 @@ Canonical provider root for IBM-owned enterprise, AI, cloud and infrastructure A
 
 - `ibm_api_ecosystem.py` — provider registry metadata, family inventory and safe catalog listing.
 - Each `ibm_*_api_ecosystem/` child directory owns its IBM service-family catalog and future adapter boundary.
-- Shared provider readiness adapter: `backend/integrations/providers/ibm.py`.
-- Shared integration registration: `backend/integrations/registry.py`.
+- Shared provider readiness adapter: `backend/integration/provider/ibm.py`.
+- Shared integration registration: `backend/integration/registry.py`.
 - IBM company profile discovery is maintained separately under the Companies ecosystem.
 - IBM hosting and VPS cross-references remain in the shared Hosting/VPS category ecosystems.
 
@@ -55,7 +55,7 @@ Do not add service-specific secrets to source control. Use workload identity or 
 
 ## Shared integration adapter
 
-The shared adapter at `backend/integrations/providers/ibm.py` reports configuration readiness only. It does not exchange IAM keys for tokens, validate credentials with IBM, or make a live service API request.
+The shared adapter at `backend/integration/provider/ibm.py` reports configuration readiness only. It does not exchange IAM keys for tokens, validate credentials with IBM, or make a live service API request.
 
 ## Status semantics
 

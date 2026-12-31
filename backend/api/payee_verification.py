@@ -10,8 +10,11 @@ from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
-from backend.core.payments.payee_verification import precheck_payee_details
-from backend.core.payments.provider_registry import configured_providers, find_provider
+from backend.core.global_ecosystem.global_core_ecosystem.payment.global_ecosystem.global_payment_ecosystem import (
+    configured_providers,
+    find_provider,
+    precheck_payee_details,
+)
 from backend.security.dependencies import require_admin
 
 router = APIRouter(

@@ -641,7 +641,7 @@ _CATALOG_JSON = r'''{
     }
   ],
   "shared_components": {
-    "integrations": "Provider adapter registration and contract metadata only; API transport and credentials remain in API/auth layers.",
+    "integration": "Provider adapter registration and contract metadata only; API transport and credentials remain in API/auth layers.",
     "services": "Read-only catalog, product, domain and dependency services.",
     "tools": "Offline validation and diagnostics; no destructive storage actions."
   },

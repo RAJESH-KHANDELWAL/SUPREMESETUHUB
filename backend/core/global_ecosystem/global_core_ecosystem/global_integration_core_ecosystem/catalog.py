@@ -1,6 +1,6 @@
 """Canonical provider-neutral integrations catalog; metadata only."""
-from .constants import ECOSYSTEM_ID, MASTER_CATALOG_REF, STATUS
-from .models import IntegrationDescriptor, ProviderDescriptor
+from .constants import ECOSYSTEM_ID, MASTER_CATALOG_POLICY, MASTER_CATALOG_REF, STATUS
+from .model import IntegrationDescriptor, ProviderDescriptor
 from .registry import INTEGRATION_DOMAIN_ROWS, PROVIDER_ROWS
 INTEGRATION_CATALOG=tuple(IntegrationDescriptor(
     integration_id=r["id"],display_name=r["name"],domain_id=r["id"],folder=r["folder"],

@@ -2,7 +2,7 @@
 
 from typing import Dict, List
 
-from .models import IntegrationDefinition, IntegrationStatus
+from .model import IntegrationDefinition, IntegrationStatus
 
 
 class IntegrationRegistry:

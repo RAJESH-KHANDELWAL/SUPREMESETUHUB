@@ -5,7 +5,7 @@ from fastapi import APIRouter, Depends, HTTPException
 
 from backend.api import businesses as business_api
 from backend.security.dependencies import get_current_user
-from backend.schemas.business import BusinessCreateRequest
+from backend.schema.global_ecosystem.global_schema_ecosystem.business import BusinessCreateRequest
 
 router = APIRouter(prefix="/big-businesses", tags=["Big Businesses"])
 

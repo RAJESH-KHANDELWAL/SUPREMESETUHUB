@@ -1,5 +1,7 @@
 # Global Schema Ecosystem
 
-Purpose: backend-wide schema boundary for request, response, validation, and shared data contracts.
+Shared request validation lives in this package. Import account requests from
+`user.py`, authentication requests from `auth.py`, business requests from
+`business.py` and organization requests from `organization.py`.
 
-The canonical request schemas remain in `backend/schemas/`. This ecosystem package re-exports the canonical user request schemas. The user update contract intentionally excludes username and email because those identity attributes are immutable.
+Username and email are immutable, so the user update contract excludes them.

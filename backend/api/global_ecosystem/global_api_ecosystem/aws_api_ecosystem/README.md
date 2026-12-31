@@ -6,8 +6,8 @@ Canonical provider root for Amazon Web Services APIs and cloud services in SUPRE
 
 - `aws_api_ecosystem.py` — provider registry, API-family metadata and safe catalog listing.
 - Each `aws_*_api_ecosystem/` child directory owns its AWS service-family catalog and future adapter boundary.
-- Shared provider readiness adapter: `backend/integrations/providers/aws.py`.
-- Shared integration registration: `backend/integrations/registry.py`.
+- Shared provider readiness adapter: `backend/integration/provider/aws.py`.
+- Shared integration registration: `backend/integration/registry.py`.
 
 ## AWS API family tree
 

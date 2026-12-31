@@ -6,7 +6,7 @@ Read-only CORE control plane for canonical entity references, relationship taxon
 
 - `catalog.py`: root and 38 implemented domain package entries.
 - `registry.py`: deterministic in-memory category registry.
-- `models.py`: typed metadata contract.
+- `model.py`: typed metadata contract.
 - `policy.py`: relationship and evidence validation.
 - `manager.py`: status, category inventory and policy entry point.
 - `service.py`: application-facing read-only facade.

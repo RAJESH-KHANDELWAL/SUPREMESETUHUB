@@ -13,7 +13,7 @@
   "registry": "registry.py",
   "service": "service.py",
   "orchestrator": "orchestrator.py",
-  "models": "models.py",
+  "models": "model.py",
   "contracts": "contracts.py",
   "policy": "policy.py",
   "live_provider_connections_verified": false,

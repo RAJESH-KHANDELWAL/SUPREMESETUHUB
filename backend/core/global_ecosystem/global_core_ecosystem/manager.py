@@ -1050,7 +1050,7 @@ GOOGLE_CORE_ECOSYSTEMS: tuple[dict[str, Any], ...] = (
             "provider_id": "google",
             "api_catalog_module": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_api_ecosystem.py",
             "product_catalog_module": "backend/global_ecosystem/google_ecosystem/runtime/service.py",
-            "provider_adapter_module": "backend/integrations/providers/google.py",
+            "provider_adapter_module": "backend/integration/provider/google.py",
             "gemini_adapter_module": "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/google_gemini_api_ecosystem/google_gemini_api_ecosystem.py",
             "cloud_readiness_module": "backend/global_ecosystem/google_ecosystem/runtime/cloud/connection.py",
             "live_connection_verified": False,
@@ -1129,7 +1129,7 @@ GOOGLE_CORE_ECOSYSTEMS: tuple[dict[str, Any], ...] = (
 
 # Anthropic CORE ecosystem registry (metadata only; no credentials are stored).
 ANTHROPIC_CORE_ECOSYSTEMS: tuple[dict[str, Any], ...] = (
-    {"ecosystem_id": "GLOBAL-ANTHROPIC-CORE-ECOSYSTEM", "name": "GLOBAL ANTHROPIC CORE ECOSYSTEM", "ecosystem_type": "PROVIDER_CORE", "capabilities": ["ANTHROPIC_PROVIDER_REGISTRY", "ANTHROPIC_PRODUCT_DISCOVERY", "ANTHROPIC_API_ECOSYSTEM_MAPPING", "TENANT_CONTEXT_POLICY", "CAPABILITY_LIFECYCLE"], "parent_id": "GLOBAL-CORE-ECOSYSTEM", "metadata": {"provider_id": "anthropic", "core_catalog": "backend/core/global_ecosystem/global_core_ecosystem/anthropic_core_ecosystem", "api_catalog": "backend/api/global_ecosystem/global_api_ecosystem/anthropic_api_ecosystem", "provider_adapter_module": "backend/integrations/providers/anthropic.py", "live_connection_verified": False, "credential_storage": "EXTERNAL_SECRET_STORE_ONLY", "status": "CORE_CATALOG_ONLY"}},
+    {"ecosystem_id": "GLOBAL-ANTHROPIC-CORE-ECOSYSTEM", "name": "GLOBAL ANTHROPIC CORE ECOSYSTEM", "ecosystem_type": "PROVIDER_CORE", "capabilities": ["ANTHROPIC_PROVIDER_REGISTRY", "ANTHROPIC_PRODUCT_DISCOVERY", "ANTHROPIC_API_ECOSYSTEM_MAPPING", "TENANT_CONTEXT_POLICY", "CAPABILITY_LIFECYCLE"], "parent_id": "GLOBAL-CORE-ECOSYSTEM", "metadata": {"provider_id": "anthropic", "core_catalog": "backend/core/global_ecosystem/global_core_ecosystem/anthropic_core_ecosystem", "api_catalog": "backend/api/global_ecosystem/global_api_ecosystem/anthropic_api_ecosystem", "provider_adapter_module": "backend/integration/provider/anthropic.py", "live_connection_verified": False, "credential_storage": "EXTERNAL_SECRET_STORE_ONLY", "status": "CORE_CATALOG_ONLY"}},
     {"ecosystem_id": "GLOBAL-ANTHROPIC-API-CORE-ECOSYSTEM", "name": "GLOBAL ANTHROPIC API CORE ECOSYSTEM", "ecosystem_type": "PROVIDER_CORE_SERVICE", "capabilities": ["API_CATALOG_REFERENCE", "API_FAMILY_DISCOVERY", "PROVIDER_STATUS_METADATA"], "parent_id": "GLOBAL-ANTHROPIC-CORE-ECOSYSTEM", "metadata": {"source_module": "backend/api/global_ecosystem/global_api_ecosystem/anthropic_api_ecosystem/anthropic_api_ecosystem.py", "api_family_count": 9, "live_connection_verified": False}},
     {"ecosystem_id": "GLOBAL-ANTHROPIC-PRODUCT-CORE-ECOSYSTEM", "name": "GLOBAL ANTHROPIC PRODUCT CORE ECOSYSTEM", "ecosystem_type": "PROVIDER_CORE_SERVICE", "capabilities": ["PRODUCT_CATALOG", "PRODUCT_CAPABILITY_METADATA", "AVAILABILITY_METADATA"], "parent_id": "GLOBAL-ANTHROPIC-CORE-ECOSYSTEM", "metadata": {"source_module": "backend/core/global_ecosystem/global_core_ecosystem/anthropic_core_ecosystem/catalog.py", "product_count": 9, "live_connection_verified": False}},
     {"ecosystem_id": "GLOBAL-ANTHROPIC-MESSAGES-CORE-ECOSYSTEM", "name": "GLOBAL ANTHROPIC MESSAGES CORE ECOSYSTEM", "ecosystem_type": "PROVIDER_CORE_SERVICE", "capabilities": ["ANTHROPIC_MESSAGES_CREATE", "ANTHROPIC_MESSAGES_STREAM", "ANTHROPIC_MESSAGES_TOOL_USE"], "parent_id": "GLOBAL-ANTHROPIC-CORE-ECOSYSTEM", "metadata": {"core_module": "backend/core/global_ecosystem/global_core_ecosystem/anthropic_core_ecosystem/anthropic_messages_core_ecosystem", "api_module": "backend/api/global_ecosystem/global_api_ecosystem/anthropic_api_ecosystem/anthropic_messages_api_ecosystem", "status": "CORE_CATALOG_ONLY", "live_connection_verified": False}},
@@ -1473,7 +1473,7 @@ def get_catalog() -> list[dict[str, Any]]:
         "ecosystem_type": "CORE_SERVICE",
         "capabilities": ["PROVIDER_REGISTRY", "INTEGRATION_DOMAIN_DISCOVERY", "CAPABILITY_CONTRACTS", "PROVIDER_POLICY_METADATA", "TENANT_AND_SCOPE_BOUNDARIES", "SECRET_REFERENCE_BOUNDARY", "INTEGRATION_LIFECYCLE_METADATA", "AUDIT_AND_COMPLIANCE_METADATA"],
         "parent_id": "GLOBAL-CORE-ECOSYSTEM",
-        "metadata": {"core_module": "backend/core/global_ecosystem/global_core_ecosystem/global_integrations_core_ecosystem", "status": "CORE_CATALOG_ONLY", "integration_domain_count": 31, "api_available": None, "live_connection_verified": False, "credential_storage": "EXTERNAL_SECRET_STORE_ONLY"},
+        "metadata": {"core_module": "backend/core/global_ecosystem/global_core_ecosystem/global_integration_core_ecosystem", "status": "CORE_CATALOG_ONLY", "integration_domain_count": 31, "api_available": None, "live_connection_verified": False, "credential_storage": "EXTERNAL_SECRET_STORE_ONLY"},
     }
     agriculture_food_natural_resources_core = {
         "ecosystem_id": "GLOBAL-AGRICULTURE-FOOD-NATURAL-RESOURCES-HUMAN-ANIMAL-CORE-ECOSYSTEM",

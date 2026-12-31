@@ -1,6 +1,6 @@
 from backend.api.businesses import BusinessService
 from backend.database.service import DatabaseService
-from backend.schemas.business import BusinessCreateRequest
+from backend.schema.global_ecosystem.global_schema_ecosystem.business import BusinessCreateRequest
 
 
 def test_enterprise_profile_fields_are_preserved(tmp_path):

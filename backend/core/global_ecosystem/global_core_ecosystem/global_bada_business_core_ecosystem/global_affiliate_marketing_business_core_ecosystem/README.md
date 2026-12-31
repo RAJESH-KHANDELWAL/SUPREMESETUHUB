@@ -14,7 +14,7 @@ It does not perform provider authentication, API transport, click redirect hosti
 
 - `catalog.py`: canonical platform inventory, regional classification and lookup.
 - `contracts.py`: repository and record contracts shared by CORE services.
-- `models.py`: immutable platform identity model.
+- `model.py`: immutable platform identity model.
 - `policies.py`: URL, disclosure, commission, status and activation guardrails.
 - `service.py`: repository-injected program, referral and event business workflows.
 - `module_service.py`: read-only platform discovery service.

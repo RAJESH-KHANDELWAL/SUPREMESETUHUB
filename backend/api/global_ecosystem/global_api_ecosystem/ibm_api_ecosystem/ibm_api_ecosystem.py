@@ -41,7 +41,7 @@ IBM_API_ECOSYSTEM = {
         "GLOBAL BUSINESS API ECOSYSTEM", "GLOBAL SECURITY API ECOSYSTEM",
         "GLOBAL VPS API ECOSYSTEM", "GLOBAL HOSTING API ECOSYSTEM",
     ],
-    "adapter_path": "backend/integrations/providers/ibm.py",
+    "adapter_path": "backend/integration/provider/ibm.py",
     "credential_source": "environment_or_managed_secret_store",
     "official_documentation": [
         "https://www.ibm.com/docs/",

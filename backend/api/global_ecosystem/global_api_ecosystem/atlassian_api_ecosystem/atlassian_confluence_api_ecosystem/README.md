@@ -24,4 +24,4 @@ Use the minimum required scopes. Keep client secrets and access/refresh tokens i
 
 Catalog and documentation scaffold only. No live API request, token exchange or credential validation is implemented in this family yet.
 
-Canonical provider adapter (configuration readiness only): `backend/integrations/providers/atlassian.py`.
+Canonical provider adapter (configuration readiness only): `backend/integration/provider/atlassian.py`.

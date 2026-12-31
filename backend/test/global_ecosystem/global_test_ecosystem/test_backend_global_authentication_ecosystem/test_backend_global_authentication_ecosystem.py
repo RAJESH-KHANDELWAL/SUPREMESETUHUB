@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 
 from fastapi import FastAPI, HTTPException
 from fastapi.testclient import TestClient
-from backend.schemas.auth import AuthenticateRequest, SignInRequest
+from backend.schema.global_ecosystem.global_schema_ecosystem.auth import AuthenticateRequest, SignInRequest
 
 from backend.authentication.global_ecosystem.global_authentication_ecosystem.authentication_service import AuthenticationService
 

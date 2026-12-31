@@ -12,7 +12,7 @@ from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_co
 from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_core_ecosystem.global_affiliate_marketing_business_core_ecosystem.manager import (
     GlobalAffiliateMarketingCoreManager,
 )
-from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_core_ecosystem.global_affiliate_marketing_business_core_ecosystem.models import (
+from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_core_ecosystem.global_affiliate_marketing_business_core_ecosystem.model import (
     AffiliatePlatformIdentity,
 )
 from backend.core.global_ecosystem.global_core_ecosystem.global_bada_business_core_ecosystem.global_affiliate_marketing_business_core_ecosystem.policies import (

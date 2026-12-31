@@ -1,7 +1,7 @@
 """Offline tests for GLOBAL SERVER CORE domain contracts and metadata."""
 import unittest
 
-from .models import ServerIdentity
+from .model import ServerIdentity
 from .registry import ServerCoreRegistry
 from .service import ServerCoreService
 from .policy import ServerPolicy

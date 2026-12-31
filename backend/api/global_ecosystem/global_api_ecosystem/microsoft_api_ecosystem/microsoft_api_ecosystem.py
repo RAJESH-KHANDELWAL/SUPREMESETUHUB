@@ -25,6 +25,6 @@ MICROSOFT_API_ECOSYSTEM = {
         "DEVELOPER", "HOSTING", "SECURITY", "SERVER", "STORAGE",
         "WEB", "WEBSITE"
     ],
-    "adapter_path": "backend/integrations/providers/microsoft.py",
+    "adapter_path": "backend/integration/provider/microsoft.py",
     "credential_source": "environment_or_managed_secret_store",
 }
