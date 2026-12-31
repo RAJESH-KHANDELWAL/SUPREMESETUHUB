@@ -25,7 +25,7 @@ if (!is_file($rootPython) || strpos((string) file_get_contents($rootPython), 'ru
 if (!is_file($rootPhp) || strpos((string) file_get_contents($rootPhp), '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem/') === false) fail('Root PHP compatibility wrapper does not delegate to backend runner.');
 $python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
 echo "GOOGLE STORAGE CI: canonical Python regression suite (executed once)\n";
-$pythonExit = runCommand([$python, $canonicalCi . '/ci_google_storage_ecosystem.py'], $repoRoot);
+$pythonExit = runCommand([$python, $backendCi . '/ci_google_storage_ecosystem.py'], $repoRoot);
 if ($pythonExit !== 0) fail('Python regression suite failed.', $pythonExit);
 $packageRoot = $repoRoot . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $packageRelative);
 $iterator = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($packageRoot, FilesystemIterator::SKIP_DOTS));
@@ -38,7 +38,7 @@ $managerContract = $packageRoot . '/tests/test_manager.php';
 if (!is_file($managerContract)) fail('Google Storage PHP manager contract test is missing.');
 $managerExit = runCommand([PHP_BINARY, $managerContract], $repoRoot);
 if ($managerExit !== 0) fail('Google Storage PHP manager contract test failed.', $managerExit);
-$phpRegression = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_storage_ecosystem.php';
+$phpRegression = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_storage_ecosystem/test_google_storage_ecosystem.php';
 if (!is_file($phpRegression)) fail('Google Storage PHP regression test is missing.');
 $testExit = runCommand([PHP_BINARY, $phpRegression], $repoRoot);
 if ($testExit !== 0) fail('Google Storage PHP regression test failed.', $testExit);

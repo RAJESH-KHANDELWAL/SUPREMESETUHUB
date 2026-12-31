@@ -6,27 +6,31 @@ on:
     paths:
       - "backend/cloud/global_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
-      - "backend/test/test_google_cloud_connection.py"
       - "backend/test/test_global_cloud_package_contracts.py"
       - "backend/test/test_global_cloud_provider_packages.py"
       - "backend/test/test_google_cloud_structure_audit.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-      - "backend/ci_google_cloud_ecosystem/**"
-      - "ci_google_cloud_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_cloud_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/legacy_transfer/py_google_cloud_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_cloud_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/legacy_transfer/php_google_cloud_ecosystem/**"
+      - ".github/workflows/workflow_google_cloud_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/cloud/global_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
-      - "backend/test/test_google_cloud_connection.py"
       - "backend/test/test_global_cloud_package_contracts.py"
       - "backend/test/test_global_cloud_provider_packages.py"
       - "backend/test/test_google_cloud_structure_audit.py"
-      - "continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-      - "backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
-      - "backend/ci_google_cloud_ecosystem/**"
-      - "ci_google_cloud_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_cloud_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/legacy_transfer/py_google_cloud_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_cloud_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/legacy_transfer/php_google_cloud_ecosystem/**"
+      - ".github/workflows/workflow_google_cloud_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
@@ -54,14 +58,14 @@ jobs:
         env:
           PYTHONPATH: .
         run: |
-          python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem continuous_integration/ci_google_cloud_ecosystem
+          python -m compileall -q backend/cloud/global_ecosystem/global_cloud_ecosystem/google_cloud_ecosystem backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem
       - name: Run root Google CLOUD CI
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+        run: php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
       - name: Run backend Google CLOUD CI independently
         env:
           PYTHON: python
           PYTHONPATH: .
-        run: php backend/continuous_integration/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php

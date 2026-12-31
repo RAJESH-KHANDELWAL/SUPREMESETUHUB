@@ -18,7 +18,7 @@ TESTS = {
 TESTS["storage"] += ["backend/test/test_s3_storage_adapter.py", "backend/test/test_storage_engine.py", "backend/test/test_storage_http_api.py"]
 TESTS["server"] += ["backend/test/test_global_server_service_types.py"]
 TESTS["cloud"] += ["backend/test/test_google_cloud_connection.py", "backend/test/test_global_cloud_package_contracts.py", "backend/test/test_global_cloud_provider_packages.py"]
-TESTS["database"] += ["backend/test/test_database_core_ecosystem.py", "backend/test/test_global_database_ecosystem_contracts.py"]
+TESTS["database"] += ["backend/test/test_database_core_ecosystem.py", "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_database_ecosystem/test_global_database_ecosystem_contracts.py"]
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)

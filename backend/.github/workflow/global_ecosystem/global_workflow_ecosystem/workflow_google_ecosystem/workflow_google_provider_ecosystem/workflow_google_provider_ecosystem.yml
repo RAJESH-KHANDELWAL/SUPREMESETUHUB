@@ -5,21 +5,24 @@ on:
     branches: [main]
     paths:
       - "backend/global_ecosystem/google_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_provider_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_provider_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/legacy_transfer/py_google_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/legacy_transfer/php_google_provider_ecosystem/**"
+      - ".github/workflows/workflow_google_provider_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/global_ecosystem/google_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_provider_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/legacy_transfer/py_google_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_provider_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/legacy_transfer/php_google_provider_ecosystem/**"
+      - ".github/workflows/workflow_google_provider_ecosystem.yml"
   workflow_dispatch:
 
 permissions:

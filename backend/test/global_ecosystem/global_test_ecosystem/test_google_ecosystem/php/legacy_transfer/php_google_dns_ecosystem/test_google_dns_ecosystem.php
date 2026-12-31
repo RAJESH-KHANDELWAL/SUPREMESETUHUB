@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 9);
+$repoRoot = dirname(__DIR__, 8);
 require_once $repoRoot . '/backend/dns/global_ecosystem/global_dns_ecosystem/google_dns/manager.php';
 
 function expectGoogleDns(bool $condition, string $message): void { if (!$condition) throw new RuntimeException($message); }

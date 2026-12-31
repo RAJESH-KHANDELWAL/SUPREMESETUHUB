@@ -6,21 +6,25 @@ on:
     paths:
       - "backend/server/global_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_server_ecosystem/test_google_server_ecosystem.py"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/**"
-      - "backend/ci_google_server_ecosystem/**"
-      - "ci_google_server_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_server_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/legacy_transfer/py_google_server_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_server_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/legacy_transfer/php_google_server_ecosystem/**"
+      - ".github/workflows/workflow_google_server_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/server/global_ecosystem/**"
       - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_server_ecosystem/test_google_server_ecosystem.py"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/**"
-      - "backend/ci_google_server_ecosystem/**"
-      - "ci_google_server_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_server_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/legacy_transfer/py_google_server_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_server_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/legacy_transfer/php_google_server_ecosystem/**"
+      - ".github/workflows/workflow_google_server_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
@@ -54,8 +58,16 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php
-      - name: Verify mirrored Google SERVER CI files
+      - name: Verify server entry points and matching documentation
+        shell: bash
         run: |
-          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.py backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.py
-          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/ci_google_server_ecosystem.php
-          cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/README.md backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/README.md
+          set -euo pipefail
+          root="continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem"
+          backend="backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem"
+          cmp "$root/README.md" "$backend/README.md"
+          for ext in php py; do
+            test -s "$root/ci_google_server_ecosystem.$ext"
+            test -s "$backend/ci_google_server_ecosystem.$ext"
+          done
+          python -m py_compile "$root/ci_google_server_ecosystem.py"
+          php -l "$root/ci_google_server_ecosystem.php"

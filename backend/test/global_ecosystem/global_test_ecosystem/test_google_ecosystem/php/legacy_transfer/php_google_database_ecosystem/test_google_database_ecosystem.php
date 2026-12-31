@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 9);
+$repoRoot = dirname(__DIR__, 8);
 $managerPath = $repoRoot . '/backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem/manager.php';
 ob_start();
 require $managerPath;

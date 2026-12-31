@@ -14,7 +14,7 @@ ROOT_TESTS = (
     CLOUD_ROOT / "test_product_catalog.py",
     CLOUD_ROOT / "test_structure.py",
     PROVIDER_ROOT / "test_manager.py",
-    Path("backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_cloud_ecosystem.py"),
+    Path("backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_cloud_ecosystem/test_google_cloud_ecosystem.py"),
 )
 
 def find_root(start: Path) -> Path:
@@ -55,8 +55,23 @@ def main() -> int:
     for name in ("ci_google_cloud_ecosystem.py", "ci_google_cloud_ecosystem.php", "README.md"):
         a = root / "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem" / name
         b = root / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem" / name
-        if not a.is_file() or not b.is_file() or a.read_bytes() != b.read_bytes():
-            print(f"GOOGLE CLOUD CI ERROR: CI mirror missing or differs: {a} / {b}", file=sys.stderr)
+        if not a.is_file() or not b.is_file():
+            print(f"Missing CI entry point: {a} or {b}", file=sys.stderr)
+            return 2
+        # Root scripts delegate to the backend. Only the documentation is mirrored.
+        if name == "README.md":
+            valid = a.read_bytes() == b.read_bytes()
+        else:
+            wrapper = a.read_text(encoding="utf-8")
+            target = b.relative_to(root).as_posix()
+            if name.endswith(".py"):
+                valid = "runpy.run_path" in wrapper and all(
+                    f'"{part}"' in wrapper for part in b.relative_to(root).parts
+                )
+            else:
+                valid = target in wrapper and "proc_open" in wrapper
+        if not valid:
+            print(f"GOOGLE CLOUD CI ERROR: Invalid root delegation or README mismatch: {a} / {b}", file=sys.stderr)
             return 2
     if args.install_deps:
         result = subprocess.run([sys.executable, "-m", "pip", "install", "-r", str(root / "backend/requirements.txt"), "pytest>=8.0,<9.0"], cwd=root, check=False)

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 9);
+$repoRoot = dirname(__DIR__, 8);
 $legacyManager = $repoRoot . '/backend/global_ecosystem/google_ecosystem/google_server_ecosystem/manager.php';
 if (!is_file($legacyManager)) { fwrite(STDERR, "Google SERVER legacy metadata manager.php is missing\n"); exit(1); }
 ob_start();

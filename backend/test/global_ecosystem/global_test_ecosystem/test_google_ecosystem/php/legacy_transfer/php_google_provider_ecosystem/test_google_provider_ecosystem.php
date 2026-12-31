@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 9);
+$repoRoot = dirname(__DIR__, 8);
 $manifestPath = $repoRoot . '/backend/global_ecosystem/google_ecosystem/provider_manifest.json';
 $manifest = json_decode((string) file_get_contents($manifestPath), true, 512, JSON_THROW_ON_ERROR);
 

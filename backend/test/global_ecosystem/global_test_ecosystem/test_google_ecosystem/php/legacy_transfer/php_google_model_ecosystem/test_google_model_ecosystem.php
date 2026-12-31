@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 9);
+$repoRoot = dirname(__DIR__, 8);
 require_once $repoRoot . '/backend/model/global_ecosystem/global_model_ecosystem/google_model_ecosystem/manager.php';
 
 function expectGoogleModel(bool $condition, string $message): void { if (!$condition) throw new RuntimeException($message); }

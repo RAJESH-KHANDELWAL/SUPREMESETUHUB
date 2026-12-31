@@ -49,7 +49,7 @@ foreach ($phpFiles as $file) {
 }
 echo 'PHP SYNTAX CHECK: ' . count($phpFiles) . " file(s) passed\n";
 
-$phpRegression = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/test_google_engine_ecosystem.php';
+$phpRegression = $repoRoot . '/backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_engine_ecosystem/test_google_engine_ecosystem.php';
 if (!is_file($phpRegression)) fail('Google ENGINE PHP regression test is missing: ' . $phpRegression);
 echo "GOOGLE ENGINE CI: PHP ecosystem regression test\n";
 $phpTestExit = runCommand([PHP_BINARY, $phpRegression], $repoRoot);

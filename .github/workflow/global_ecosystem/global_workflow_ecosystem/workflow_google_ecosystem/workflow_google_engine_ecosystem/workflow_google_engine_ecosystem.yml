@@ -5,21 +5,26 @@ on:
     branches: [main]
     paths:
       - "backend/engine/global_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_engine_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_engine_ecosystem/test_backend_global_engine_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/legacy_transfer/py_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/legacy_transfer/php_google_engine_ecosystem/**"
+      - ".github/workflows/workflow_google_engine_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/engine/global_ecosystem/**"
-      - "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/test_google_engine_ecosystem.py"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_backend_global_engine_ecosystem/test_backend_global_engine_ecosystem.py"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/legacy_transfer/py_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_engine_ecosystem/**"
+      - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/legacy_transfer/php_google_engine_ecosystem/**"
+      - ".github/workflows/workflow_google_engine_ecosystem.yml"
   workflow_dispatch:
 
 permissions:
@@ -49,7 +54,7 @@ jobs:
       - name: Run Google ENGINE Python ecosystem tests
         env:
           PYTHONPATH: .
-        run: python -m pytest backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_engine_ecosystem/test_google_engine_ecosystem.py -q
+        run: python -m pytest backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_engine_ecosystem/test_google_engine_ecosystem.py -q
       - name: Run every Google ENGINE package test
         env:
           PYTHONPATH: .
@@ -70,7 +75,7 @@ jobs:
           python -m pytest --import-mode=importlib -q "${package_tests[@]}"
 
       - name: Run Google ENGINE PHP ecosystem tests
-        run: php backend/test/global_ecosystem/global_test_ecosystem/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_engine_ecosystem/test_google_engine_ecosystem.php
+        run: php backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_engine_ecosystem/test_google_engine_ecosystem.php
       - name: Run root Google ENGINE CI runner
         env:
           PYTHON: python

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 9);
+$repoRoot = dirname(__DIR__, 8);
 require_once $repoRoot . '/backend/integration/global_ecosystem/global_integration_ecosystem/google_integration_ecosystem/manager.php';
 
 function expectGoogleIntegration(bool $condition, string $message): void { if (!$condition) throw new RuntimeException($message); }

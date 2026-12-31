@@ -1,10 +1,6 @@
-from pathlib import Path
-
-REPOSITORY_ROOT = Path(__file__).resolve().parents[7]
-SOURCE = REPOSITORY_ROOT / "backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_database_ecosystem/test_google_database_ecosystem.py"
-if not SOURCE.is_file():
-    raise FileNotFoundError(f"Canonical Google DATABASE tests are missing: {SOURCE}")
-_WRAPPER_FILE = __file__
-__file__ = str(SOURCE)
-exec(compile(SOURCE.read_text(encoding="utf-8"), str(SOURCE), "exec"), globals())
-__file__ = _WRAPPER_FILE
+"""Expose the existing regression cases at the public test path."""
+from backend.test.global_ecosystem.global_test_ecosystem.test_google_ecosystem.py.legacy_transfer.py_google_database_ecosystem.test_google_database_ecosystem import (
+    test_database_manager_identifies_google_database_layer,
+    test_database_catalog_keeps_live_connection_unverified,
+    test_database_namespaces_are_google_database_packages,
+)

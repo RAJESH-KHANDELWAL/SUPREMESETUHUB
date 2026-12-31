@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$repoRoot = dirname(__DIR__, 9);
+$repoRoot = dirname(__DIR__, 8);
 require_once $repoRoot . '/backend/monitoring/global_ecosystem/global_monitoring_ecosystem/google_monitoring_ecosystem/manager.php';
 
 function expectGoogleMonitoring(bool $condition, string $message): void { if (!$condition) throw new RuntimeException($message); }

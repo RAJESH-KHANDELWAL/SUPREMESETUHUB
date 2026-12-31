@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 STORAGE_ROOT = Path("backend/storage/global_ecosystem/global_storage_ecosystem/google_storage_ecosystem")
-REGRESSION_TEST = Path("backend/test/global_ecosystem/global_test_ecosystem/py/global_ecosystem/global_py_ecosystem/test_google_storage_ecosystem.py")
+REGRESSION_TEST = Path("backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_storage_ecosystem/test_google_storage_ecosystem.py")
 CI_ROOT = Path("continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem")
 BACKEND_CI_ROOT = Path("backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_storage_ecosystem")
 TEST_PATHS = (
