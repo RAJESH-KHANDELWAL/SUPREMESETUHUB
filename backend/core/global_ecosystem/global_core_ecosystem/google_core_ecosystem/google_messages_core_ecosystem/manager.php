@@ -5,7 +5,7 @@ declare(strict_types=1);
 final class GoogleGoogleMessagesCoreManager
 {
     public const PRODUCT_NAME = "Google Messages";
-    public const PRODUCT_ID = "GOOGLE-GOOGLE-MESSAGES-CORE-ECOSYSTEM";
+    public const PRODUCT_ID = "GOOGLE-MESSAGES-CORE-ECOSYSTEM";
 
     public static function manifest(): array
     {
