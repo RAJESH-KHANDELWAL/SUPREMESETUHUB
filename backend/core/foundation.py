@@ -1,4 +1,4 @@
-from backend.foundation.core.bootstrap import FoundationBootstrap
+from backend.foundation.manager import BackendFoundationManager
 
 
 class CoreFoundation:
@@ -12,10 +12,10 @@ class CoreFoundation:
     NAME = "CORE FOUNDATION BRIDGE"
 
     def __init__(self):
-        self.foundation = FoundationBootstrap()
+        self.foundation = BackendFoundationManager()
 
     def initialize(self):
-        return self.foundation.boot()
+        return self.foundation.initialize()
 
     def health(self):
         return self.foundation.health()
