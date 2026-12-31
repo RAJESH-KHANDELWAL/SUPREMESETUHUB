@@ -6,3 +6,6 @@ components:
     python_runner: backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.py
     php_runner: backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php
     executable_workflow: .github/workflows/workflow_google_core_ecosystem.yml
+    governance:
+      master: backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_master_governance_core_ecosystem/ci_google_master_governance_core_ecosystem.yml
+      provider: backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_provider_governance_core_ecosystem/ci_google_provider_governance_core_ecosystem.yml
