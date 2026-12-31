@@ -125,6 +125,14 @@ class DatabaseEngine:
         self.last_check = self._now()
         return self.status()
 
+    def start(self) -> dict:
+        """Connect through the existing engine lifecycle."""
+        return self.connect()
+
+    def stop(self) -> dict:
+        """Release the existing engine connection."""
+        return self.disconnect()
+
     def ensure_connected(self) -> sqlite3.Connection:
         """Return an active database connection."""
         if not self.connected or self.connection is None:
