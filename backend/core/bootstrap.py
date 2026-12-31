@@ -1,6 +1,6 @@
 from backend.engine.manager import EngineManager
 
-from backend.engine.database.manager import DatabaseEngine
+from backend.database.engine import DatabaseEngine
 from backend.engine.storage.manager import StorageEngine
 from backend.engine.security.manager import SecurityEngine
 from backend.engine.ai.manager import AIEngine
