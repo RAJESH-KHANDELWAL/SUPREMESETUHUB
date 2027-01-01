@@ -9,7 +9,7 @@ on:
       - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
-      - "workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
       - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/**"
   workflow_dispatch:
@@ -42,7 +42,7 @@ jobs:
           locations=(
             ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
             ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
-            "workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem"
+            "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
             "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
             "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
             "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
@@ -59,6 +59,9 @@ jobs:
           for scope in master provider; do
             package="workflow_google_${scope}_governance_core_ecosystem"
             test -s ".github/workflows/$package.yml"
+            for location in "${locations[@]}"; do
+              cmp ".github/workflows/$package.yml" "$location/workflow_google_core_ecosystem/$package/$package.yml"
+            done
           done
           for ecosystem in core api engine provider storage server cloud database; do
             filename="workflow_google_${ecosystem}_ecosystem.yml"

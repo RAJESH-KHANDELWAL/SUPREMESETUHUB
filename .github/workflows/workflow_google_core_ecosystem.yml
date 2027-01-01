@@ -77,4 +77,4 @@ jobs:
           cmp .github/workflows/workflow_google_core_ecosystem.yml backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_core_ecosystem/workflow_google_core_ecosystem.yml
           cmp .github/workflows/workflow_google_core_ecosystem.yml backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_core_ecosystem/workflow_google_core_ecosystem.yml
           cmp .github/workflows/workflow_google_core_ecosystem.yml frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_core_ecosystem/workflow_google_core_ecosystem.yml
-          cmp .github/workflows/workflow_google_core_ecosystem.yml workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem/workflow_google_core_ecosystem/workflow_google_core_ecosystem.yml
+          cmp .github/workflows/workflow_google_core_ecosystem.yml workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_core_ecosystem/workflow_google_core_ecosystem.yml

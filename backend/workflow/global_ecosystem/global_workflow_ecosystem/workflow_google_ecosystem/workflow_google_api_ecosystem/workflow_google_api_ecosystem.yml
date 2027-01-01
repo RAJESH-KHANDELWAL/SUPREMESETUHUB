@@ -18,7 +18,7 @@ on:
       - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
       - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
       - "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
-      - "workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
@@ -36,7 +36,7 @@ on:
       - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
       - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
       - "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
-      - "workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_api_ecosystem/**"
   workflow_dispatch:
 
 permissions:
@@ -88,6 +88,6 @@ jobs:
             .github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem \
             .github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem \
             frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem \
-            workflow/global_ecosystem/workflow_global_ecosystem/workflow_google_ecosystem; do
+            workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem; do
             cmp "$source" "$location/workflow_google_api_ecosystem/workflow_google_api_ecosystem.yml"
           done
