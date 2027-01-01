@@ -61,18 +61,12 @@ final class GoogleEcosystemManager
             ],
         ];
 
-        $layerNamespaces = [
-            'google_core_ecosystem',
-            'google_api_ecosystem',
-            'google_engine_ecosystem',
-            'google_database_ecosystem',
-            'google_storage_ecosystem',
-            'google_server_ecosystem',
-        ];
-        $productNamespaces = array_values(array_filter(
-            glob(__DIR__ . '/google_*_ecosystem', GLOB_ONLYDIR) ?: [],
-            static fn(string $path): bool => !in_array(basename($path), $layerNamespaces, true)
-        ));
+        $classification = json_decode(file_get_contents(__DIR__ . '/namespace_classification.json'), true, 512, JSON_THROW_ON_ERROR);
+        $productNamespaces = $classification['products'];
+        $governance = [];
+        foreach ($classification['governance'] as $name) {
+            $governance[$name] = json_decode(file_get_contents(__DIR__ . '/' . $name . '/official_sources.json'), true, 512, JSON_THROW_ON_ERROR);
+        }
 
         return [
             'success' => true,
@@ -80,6 +74,9 @@ final class GoogleEcosystemManager
             'ecosystem' => self::NAME,
             'root_path' => self::ROOT_PATH,
             'existing_product_namespace_count' => count($productNamespaces),
+            'technical_layer_count' => count($classification['technical_layers']),
+            'governance_ecosystem_count' => count($classification['governance']),
+            'governance' => $governance,
             'official_source_count' => count($catalogs),
             'official_global_total' => null,
             'catalogs' => $catalogs,

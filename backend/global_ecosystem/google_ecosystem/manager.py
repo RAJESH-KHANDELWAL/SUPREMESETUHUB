@@ -1,8 +1,9 @@
 """Root manager for Google's provider-level ecosystem catalog."""
 from __future__ import annotations
 from typing import Any
+import json
+from pathlib import Path
 
-from .catalog import GOOGLE_PRODUCT_ECOSYSTEMS
 from .official_inventory import get_official_inventory
 
 
@@ -11,6 +12,13 @@ class GoogleEcosystemManager:
     PROVIDER = "Google"
     ROOT_PATH = "backend/global_ecosystem/google_ecosystem"
 
+    def classification(self) -> dict[str, Any]:
+        return json.loads(Path(__file__).with_name("namespace_classification.json").read_text(encoding="utf-8"))
+
+    def governance(self) -> dict[str, Any]:
+        root = Path(__file__).parent
+        return {name: json.loads((root / name / "official_sources.json").read_text(encoding="utf-8")) for name in self.classification()["governance"]}
+
     def status(self) -> dict[str, Any]:
         inventory = get_official_inventory()
         return {
@@ -18,7 +26,10 @@ class GoogleEcosystemManager:
             "provider": self.PROVIDER,
             "ecosystem": self.NAME,
             "root_path": self.ROOT_PATH,
-            "existing_product_namespace_count": len(GOOGLE_PRODUCT_ECOSYSTEMS),
+            "existing_product_namespace_count": len(self.classification()["products"]),
+            "technical_layer_count": len(self.classification()["technical_layers"]),
+            "governance_ecosystem_count": len(self.classification()["governance"]),
+            "governance": self.governance(),
             "official_source_count": len(inventory["sources"]),
             "official_global_total": inventory["single_official_global_total"],
             "catalogs": inventory["sources"],
@@ -37,7 +48,7 @@ class GoogleEcosystemManager:
         return sync_all()
 
     def list_product_namespaces(self) -> list[str]:
-        return list(GOOGLE_PRODUCT_ECOSYSTEMS)
+        return list(self.classification()["products"])
 
 
 def get_manager() -> GoogleEcosystemManager:
