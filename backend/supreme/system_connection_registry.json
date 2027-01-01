@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "coordinator": "SUPREMEBASESETUHUB",
+  "nodes": [
+    {
+      "id": "SUPREMEBASESETUHUB",
+      "name": "SUPREME BASE SETU HUB",
+      "identity_path": "backend/supreme/supreme_base_setu_hub/system_identity.json"
+    },
+    {
+      "id": "SUPREMEBASESETU",
+      "name": "SUPREME BASE SETU",
+      "identity_path": "backend/supreme/supreme_base_setu/system_identity.json"
+    },
+    {
+      "id": "SUPREMEBASEHUB",
+      "name": "SUPREME BASE HUB",
+      "identity_path": "backend/supreme/supreme_base_hub/system_identity.json"
+    },
+    {
+      "id": "SUPREMESETUHUB",
+      "name": "SUPREME SETU HUB",
+      "identity_path": "backend/supreme/supreme_setu_hub/system_identity.json"
+    },
+    {
+      "id": "SUPREMEBASE",
+      "name": "SUPREME BASE",
+      "identity_path": "backend/supreme/supreme_base/system_identity.json"
+    },
+    {
+      "id": "SUPREMESETU",
+      "name": "SUPREME SETU",
+      "identity_path": "backend/supreme/supreme_setu/system_identity.json"
+    },
+    {
+      "id": "SUPREMEHUB",
+      "name": "SUPREME HUB",
+      "identity_path": "backend/supreme/supreme_hub/system_identity.json"
+    }
+  ],
+  "edges": [
+    {
+      "source": "SUPREMEBASESETUHUB",
+      "target": "SUPREMEBASESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETUHUB",
+      "target": "SUPREMEBASEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETUHUB",
+      "target": "SUPREMESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETUHUB",
+      "target": "SUPREMEBASE",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETUHUB",
+      "target": "SUPREMESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETUHUB",
+      "target": "SUPREMEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETU",
+      "target": "SUPREMEBASESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETU",
+      "target": "SUPREMEBASEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETU",
+      "target": "SUPREMESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETU",
+      "target": "SUPREMEBASE",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETU",
+      "target": "SUPREMESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASESETU",
+      "target": "SUPREMEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASEHUB",
+      "target": "SUPREMEBASESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASEHUB",
+      "target": "SUPREMEBASESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASEHUB",
+      "target": "SUPREMESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASEHUB",
+      "target": "SUPREMEBASE",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASEHUB",
+      "target": "SUPREMESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASEHUB",
+      "target": "SUPREMEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETUHUB",
+      "target": "SUPREMEBASESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETUHUB",
+      "target": "SUPREMEBASESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETUHUB",
+      "target": "SUPREMEBASEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETUHUB",
+      "target": "SUPREMEBASE",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETUHUB",
+      "target": "SUPREMESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETUHUB",
+      "target": "SUPREMEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASE",
+      "target": "SUPREMEBASESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASE",
+      "target": "SUPREMEBASESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASE",
+      "target": "SUPREMEBASEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASE",
+      "target": "SUPREMESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASE",
+      "target": "SUPREMESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEBASE",
+      "target": "SUPREMEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETU",
+      "target": "SUPREMEBASESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETU",
+      "target": "SUPREMEBASESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETU",
+      "target": "SUPREMEBASEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETU",
+      "target": "SUPREMESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETU",
+      "target": "SUPREMEBASE",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMESETU",
+      "target": "SUPREMEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEHUB",
+      "target": "SUPREMEBASESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": null,
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEHUB",
+      "target": "SUPREMEBASESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEHUB",
+      "target": "SUPREMEBASEHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEHUB",
+      "target": "SUPREMESETUHUB",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEHUB",
+      "target": "SUPREMEBASE",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "source": "SUPREMEHUB",
+      "target": "SUPREMESETU",
+      "modes": [
+        "DIRECT",
+        "INDIRECT",
+        "HYBRID"
+      ],
+      "indirect_via": "SUPREMEBASESETUHUB",
+      "status": "NOT_CONFIGURED"
+    }
+  ],
+  "policy": {
+    "default_deny": true,
+    "require_authentication": true,
+    "require_authorization": true,
+    "automatic_sync": false,
+    "independent_operation": true,
+    "live_transport_configured": false
+  }
+}
