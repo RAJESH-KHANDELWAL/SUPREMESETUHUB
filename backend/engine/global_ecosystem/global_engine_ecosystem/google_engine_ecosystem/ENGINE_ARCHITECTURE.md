@@ -24,8 +24,9 @@ Each direct `google_*_engine_ecosystem/` package should contain:
 - `README.md` — scope, source evidence and known limitations.
 - `catalog_scope.json` — product identity, source URLs and mapping status.
 - `manager.py` and `manager.php` — local metadata facade only unless a separately reviewed adapter is implemented.
-- `test_manager.py` — offline package metadata tests.
-- `test.py` — directly runnable offline package smoke test.
+
+The provider-level `test_product_packages.py` checks each indexed product by folder.
+Keep product-specific cases in their package when the shared tests cannot express them.
 
 The root `structure_audit.py` checks package/file parity. Missing evidence is reported as pending; it must not be silently filled with guessed engine internals.
 

@@ -11,6 +11,8 @@ ENGINE_ROOT = Path(
     "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
 )
 ROOT_TESTS = (
+    ENGINE_ROOT / "official_catalog/test.py",
+    ENGINE_ROOT / "google_official_data/test_manager.py",
     ENGINE_ROOT / "test_product_packages.py",
     ENGINE_ROOT / "test_google_engine_ecosystem.py",
     ENGINE_ROOT / "test_product_engine_registry.py",
