@@ -1,0 +1,21 @@
+{
+  "name": "SUPREME BASE",
+  "organization": "SUPREME-BASE",
+  "repository": "SUPREMEBASE",
+  "branch": "main",
+  "role": "INDEPENDENT_MAIN",
+  "status": "PLANNED",
+  "runtime_connection": "NOT_CONFIGURED",
+  "overall_main": "SUPREME BASE SETU HUB",
+  "connection_modes": [
+    "DIRECT",
+    "INDIRECT",
+    "HYBRID"
+  ],
+  "dependency_modes": [
+    "INDEPENDENT",
+    "DEPENDENT",
+    "INTERDEPENDENT"
+  ],
+  "automatic_sync": false
+}
