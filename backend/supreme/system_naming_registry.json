@@ -1,0 +1,1048 @@
+{
+  "schema_version": 1,
+  "overall_main": "SUPREME BASE SETU HUB",
+  "systems": [
+    {
+      "name": "SUPREME BASE SETU HUB",
+      "organization": "SUPREME-BASE-SETU-HUB",
+      "repository": "SUPREMEBASESETUHUB",
+      "branch": "main",
+      "role": "OVERALL_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SUPREME BASE SETU",
+      "organization": "SUPREME-BASE-SETU",
+      "repository": "SUPREMEBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SUPREME BASE HUB",
+      "organization": "SUPREME-BASE-HUB",
+      "repository": "SUPREMEBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SUPREME SETU HUB",
+      "organization": "SUPREME-SETU-HUB",
+      "repository": "SUPREMESETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED",
+      "existing_repository": "RAJESH-KHANDELWAL/SUPREMESETUHUB"
+    },
+    {
+      "name": "SUPREME BASE",
+      "organization": "SUPREME-BASE",
+      "repository": "SUPREMEBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SUPREME SETU",
+      "organization": "SUPREME-SETU",
+      "repository": "SUPREMESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SUPREME HUB",
+      "organization": "SUPREME-HUB",
+      "repository": "SUPREMEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "GLOBAL BASE SETU HUB",
+      "organization": "GLOBAL-BASE-SETU-HUB",
+      "repository": "GLOBALBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "GLOBAL BASE SETU",
+      "organization": "GLOBAL-BASE-SETU",
+      "repository": "GLOBALBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "GLOBAL BASE HUB",
+      "organization": "GLOBAL-BASE-HUB",
+      "repository": "GLOBALBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "GLOBAL SETU HUB",
+      "organization": "GLOBAL-SETU-HUB",
+      "repository": "GLOBALSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "GLOBAL BASE",
+      "organization": "GLOBAL-BASE",
+      "repository": "GLOBALBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "GLOBAL SETU",
+      "organization": "GLOBAL-SETU",
+      "repository": "GLOBALSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "GLOBAL HUB",
+      "organization": "GLOBAL-HUB",
+      "repository": "GLOBALHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CODE BASE SETU HUB",
+      "organization": "CODE-BASE-SETU-HUB",
+      "repository": "CODEBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CODE BASE SETU",
+      "organization": "CODE-BASE-SETU",
+      "repository": "CODEBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CODE BASE HUB",
+      "organization": "CODE-BASE-HUB",
+      "repository": "CODEBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CODE SETU HUB",
+      "organization": "CODE-SETU-HUB",
+      "repository": "CODESETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CODE BASE",
+      "organization": "CODE-BASE",
+      "repository": "CODEBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CODE SETU",
+      "organization": "CODE-SETU",
+      "repository": "CODESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CODE HUB",
+      "organization": "CODE-HUB",
+      "repository": "CODEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "WEB BASE SETU HUB",
+      "organization": "WEB-BASE-SETU-HUB",
+      "repository": "WEBBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "WEB BASE SETU",
+      "organization": "WEB-BASE-SETU",
+      "repository": "WEBBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "WEB BASE HUB",
+      "organization": "WEB-BASE-HUB",
+      "repository": "WEBBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "WEB SETU HUB",
+      "organization": "WEB-SETU-HUB",
+      "repository": "WEBSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "WEB BASE",
+      "organization": "WEB-BASE",
+      "repository": "WEBBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "WEB SETU",
+      "organization": "WEB-SETU",
+      "repository": "WEBSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "WEB HUB",
+      "organization": "WEB-HUB",
+      "repository": "WEBHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DATA BASE SETU HUB",
+      "organization": "DATA-BASE-SETU-HUB",
+      "repository": "DATABASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DATA BASE SETU",
+      "organization": "DATA-BASE-SETU",
+      "repository": "DATABASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DATA BASE HUB",
+      "organization": "DATA-BASE-HUB",
+      "repository": "DATABASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DATA SETU HUB",
+      "organization": "DATA-SETU-HUB",
+      "repository": "DATASETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DATA BASE",
+      "organization": "DATA-BASE",
+      "repository": "DATABASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DATA SETU",
+      "organization": "DATA-SETU",
+      "repository": "DATASETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DATA HUB",
+      "organization": "DATA-HUB",
+      "repository": "DATAHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "AI BASE SETU HUB",
+      "organization": "AI-BASE-SETU-HUB",
+      "repository": "AIBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "AI BASE SETU",
+      "organization": "AI-BASE-SETU",
+      "repository": "AIBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "AI BASE HUB",
+      "organization": "AI-BASE-HUB",
+      "repository": "AIBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "AI SETU HUB",
+      "organization": "AI-SETU-HUB",
+      "repository": "AISETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "AI BASE",
+      "organization": "AI-BASE",
+      "repository": "AIBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "AI SETU",
+      "organization": "AI-SETU",
+      "repository": "AISETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "AI HUB",
+      "organization": "AI-HUB",
+      "repository": "AIHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "APP BASE SETU HUB",
+      "organization": "APP-BASE-SETU-HUB",
+      "repository": "APPBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "APP BASE SETU",
+      "organization": "APP-BASE-SETU",
+      "repository": "APPBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "APP BASE HUB",
+      "organization": "APP-BASE-HUB",
+      "repository": "APPBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "APP SETU HUB",
+      "organization": "APP-SETU-HUB",
+      "repository": "APPSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "APP BASE",
+      "organization": "APP-BASE",
+      "repository": "APPBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "APP SETU",
+      "organization": "APP-SETU",
+      "repository": "APPSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "APP HUB",
+      "organization": "APP-HUB",
+      "repository": "APPHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CLOUD BASE SETU HUB",
+      "organization": "CLOUD-BASE-SETU-HUB",
+      "repository": "CLOUDBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CLOUD BASE SETU",
+      "organization": "CLOUD-BASE-SETU",
+      "repository": "CLOUDBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CLOUD BASE HUB",
+      "organization": "CLOUD-BASE-HUB",
+      "repository": "CLOUDBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CLOUD SETU HUB",
+      "organization": "CLOUD-SETU-HUB",
+      "repository": "CLOUDSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CLOUD BASE",
+      "organization": "CLOUD-BASE",
+      "repository": "CLOUDBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CLOUD SETU",
+      "organization": "CLOUD-SETU",
+      "repository": "CLOUDSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "CLOUD HUB",
+      "organization": "CLOUD-HUB",
+      "repository": "CLOUDHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "BUSINESS BASE SETU HUB",
+      "organization": "BUSINESS-BASE-SETU-HUB",
+      "repository": "BUSINESSBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "BUSINESS BASE SETU",
+      "organization": "BUSINESS-BASE-SETU",
+      "repository": "BUSINESSBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "BUSINESS BASE HUB",
+      "organization": "BUSINESS-BASE-HUB",
+      "repository": "BUSINESSBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "BUSINESS SETU HUB",
+      "organization": "BUSINESS-SETU-HUB",
+      "repository": "BUSINESSSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "BUSINESS BASE",
+      "organization": "BUSINESS-BASE",
+      "repository": "BUSINESSBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "BUSINESS SETU",
+      "organization": "BUSINESS-SETU",
+      "repository": "BUSINESSSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "BUSINESS HUB",
+      "organization": "BUSINESS-HUB",
+      "repository": "BUSINESSHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "API BASE SETU HUB",
+      "organization": "API-BASE-SETU-HUB",
+      "repository": "APIBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "API BASE SETU",
+      "organization": "API-BASE-SETU",
+      "repository": "APIBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "API BASE HUB",
+      "organization": "API-BASE-HUB",
+      "repository": "APIBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "API SETU HUB",
+      "organization": "API-SETU-HUB",
+      "repository": "APISETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "API BASE",
+      "organization": "API-BASE",
+      "repository": "APIBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "API SETU",
+      "organization": "API-SETU",
+      "repository": "APISETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "API HUB",
+      "organization": "API-HUB",
+      "repository": "APIHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SERVER BASE SETU HUB",
+      "organization": "SERVER-BASE-SETU-HUB",
+      "repository": "SERVERBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SERVER BASE SETU",
+      "organization": "SERVER-BASE-SETU",
+      "repository": "SERVERBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SERVER BASE HUB",
+      "organization": "SERVER-BASE-HUB",
+      "repository": "SERVERBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SERVER SETU HUB",
+      "organization": "SERVER-SETU-HUB",
+      "repository": "SERVERSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SERVER BASE",
+      "organization": "SERVER-BASE",
+      "repository": "SERVERBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SERVER SETU",
+      "organization": "SERVER-SETU",
+      "repository": "SERVERSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SERVER HUB",
+      "organization": "SERVER-HUB",
+      "repository": "SERVERHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SECURITY BASE SETU HUB",
+      "organization": "SECURITY-BASE-SETU-HUB",
+      "repository": "SECURITYBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SECURITY BASE SETU",
+      "organization": "SECURITY-BASE-SETU",
+      "repository": "SECURITYBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SECURITY BASE HUB",
+      "organization": "SECURITY-BASE-HUB",
+      "repository": "SECURITYBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SECURITY SETU HUB",
+      "organization": "SECURITY-SETU-HUB",
+      "repository": "SECURITYSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SECURITY BASE",
+      "organization": "SECURITY-BASE",
+      "repository": "SECURITYBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SECURITY SETU",
+      "organization": "SECURITY-SETU",
+      "repository": "SECURITYSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "SECURITY HUB",
+      "organization": "SECURITY-HUB",
+      "repository": "SECURITYHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "KNOWLEDGE BASE SETU HUB",
+      "organization": "KNOWLEDGE-BASE-SETU-HUB",
+      "repository": "KNOWLEDGEBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "KNOWLEDGE BASE SETU",
+      "organization": "KNOWLEDGE-BASE-SETU",
+      "repository": "KNOWLEDGEBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "KNOWLEDGE BASE HUB",
+      "organization": "KNOWLEDGE-BASE-HUB",
+      "repository": "KNOWLEDGEBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "KNOWLEDGE SETU HUB",
+      "organization": "KNOWLEDGE-SETU-HUB",
+      "repository": "KNOWLEDGESETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "KNOWLEDGE BASE",
+      "organization": "KNOWLEDGE-BASE",
+      "repository": "KNOWLEDGEBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "KNOWLEDGE SETU",
+      "organization": "KNOWLEDGE-SETU",
+      "repository": "KNOWLEDGESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "KNOWLEDGE HUB",
+      "organization": "KNOWLEDGE-HUB",
+      "repository": "KNOWLEDGEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DIGITAL BASE SETU HUB",
+      "organization": "DIGITAL-BASE-SETU-HUB",
+      "repository": "DIGITALBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DIGITAL BASE SETU",
+      "organization": "DIGITAL-BASE-SETU",
+      "repository": "DIGITALBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DIGITAL BASE HUB",
+      "organization": "DIGITAL-BASE-HUB",
+      "repository": "DIGITALBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DIGITAL SETU HUB",
+      "organization": "DIGITAL-SETU-HUB",
+      "repository": "DIGITALSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DIGITAL BASE",
+      "organization": "DIGITAL-BASE",
+      "repository": "DIGITALBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DIGITAL SETU",
+      "organization": "DIGITAL-SETU",
+      "repository": "DIGITALSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "DIGITAL HUB",
+      "organization": "DIGITAL-HUB",
+      "repository": "DIGITALHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "TECHNOLOGY BASE SETU HUB",
+      "organization": "TECHNOLOGY-BASE-SETU-HUB",
+      "repository": "TECHNOLOGYBASESETUHUB",
+      "branch": "main",
+      "role": "DOMAIN_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "TECHNOLOGY BASE SETU",
+      "organization": "TECHNOLOGY-BASE-SETU",
+      "repository": "TECHNOLOGYBASESETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "TECHNOLOGY BASE HUB",
+      "organization": "TECHNOLOGY-BASE-HUB",
+      "repository": "TECHNOLOGYBASEHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "TECHNOLOGY SETU HUB",
+      "organization": "TECHNOLOGY-SETU-HUB",
+      "repository": "TECHNOLOGYSETUHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "TECHNOLOGY BASE",
+      "organization": "TECHNOLOGY-BASE",
+      "repository": "TECHNOLOGYBASE",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "TECHNOLOGY SETU",
+      "organization": "TECHNOLOGY-SETU",
+      "repository": "TECHNOLOGYSETU",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    },
+    {
+      "name": "TECHNOLOGY HUB",
+      "organization": "TECHNOLOGY-HUB",
+      "repository": "TECHNOLOGYHUB",
+      "branch": "main",
+      "role": "INDEPENDENT_MAIN",
+      "status": "PLANNED",
+      "runtime_connection": "NOT_CONFIGURED"
+    }
+  ],
+  "connection_modes": [
+    "DIRECT",
+    "INDIRECT",
+    "HYBRID"
+  ],
+  "dependency_modes": [
+    "INDEPENDENT",
+    "DEPENDENT",
+    "INTERDEPENDENT"
+  ],
+  "scope": [
+    "INTERNAL",
+    "EXTERNAL"
+  ],
+  "direction": [
+    "INBOUND",
+    "OUTBOUND",
+    "UNIDIRECTIONAL",
+    "BIDIRECTIONAL",
+    "MULTIDIRECTIONAL"
+  ],
+  "topology": [
+    "CENTRALIZED",
+    "DECENTRALIZED",
+    "DISTRIBUTED",
+    "FEDERATED"
+  ],
+  "additional_domain_candidates": [
+    "LOCAL",
+    "STORAGE",
+    "DATABASE",
+    "SOFTWARE",
+    "HARDWARE",
+    "IDENTITY",
+    "ACCESS",
+    "INFORMATION",
+    "COMMUNICATION",
+    "AUTOMATION",
+    "PEOPLE",
+    "COMMUNITY",
+    "EDUCATION",
+    "HEALTH",
+    "WEALTH",
+    "FINANCE",
+    "COMMERCE",
+    "MARKETPLACE",
+    "PARTNERSHIP",
+    "COLLABORATION",
+    "SUPPORT"
+  ],
+  "technical_keywords": [
+    "FOUNDATION",
+    "INFRASTRUCTURE",
+    "CORE",
+    "ENGINE",
+    "SYSTEM",
+    "PLATFORM",
+    "FRAMEWORK",
+    "ARCHITECTURE",
+    "ECOSYSTEM",
+    "NETWORK",
+    "NODE",
+    "GRID",
+    "MODULE",
+    "COMPONENT",
+    "SERVICE",
+    "INTERFACE",
+    "PROTOCOL",
+    "GATEWAY",
+    "BRIDGE",
+    "CONNECTOR"
+  ],
+  "governance_keywords": [
+    "MASTER",
+    "PROVIDER",
+    "GOVERNANCE",
+    "CONTROL",
+    "MANAGEMENT",
+    "ADMINISTRATION",
+    "AUTHENTICATION",
+    "AUTHORIZATION",
+    "REGISTRATION",
+    "VERIFICATION",
+    "VALIDATION",
+    "MONITORING",
+    "AUDIT",
+    "COMPLIANCE",
+    "ORCHESTRATION"
+  ],
+  "policy": {
+    "independent_ownership": true,
+    "interconnection_supported": true,
+    "portability_required": true,
+    "automatic_sync": false,
+    "provisioning_verified": false
+  }
+}
