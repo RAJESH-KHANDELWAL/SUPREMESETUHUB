@@ -166,6 +166,31 @@ jobs:
         env:
           PYTHONPATH: .
         run: python -m pytest -q --import-mode=importlib -o "python_files=test_*.py test.py" backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem
+      - name: Set up PHP for Google API contracts
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Run Google API package tests and PHP contracts
+        env:
+          PYTHON: python
+          PYTHONPATH: .
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php
+      - name: Compare Python and PHP product inventories
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+          from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.manager import get_manager
+
+          root = Path("backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/")
+          code = 'require "manager.php"; echo json_encode(GoogleApiEcosystemManager::listProducts(), JSON_THROW_ON_ERROR);'
+          output = subprocess.check_output(["php", "-r", code], cwd=root)
+          if json.loads(output) != get_manager().list_products():
+              raise SystemExit("Python and PHP Google product inventories differ")
+          PY
       - name: Run canonical Google ecosystem Python orchestrator
         env:
           PYTHONPATH: .
