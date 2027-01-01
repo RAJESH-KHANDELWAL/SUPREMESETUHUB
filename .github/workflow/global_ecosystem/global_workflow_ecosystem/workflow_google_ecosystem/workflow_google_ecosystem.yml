@@ -35,7 +35,7 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Verify eight suite packages and six-location mirrors
+      - name: Verify 13 Google suites, governance and all six workflow mirrors
         shell: bash
         run: |
           set -euo pipefail
@@ -47,54 +47,28 @@ jobs:
             "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
             "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem"
           )
-          canonical="${locations[0]}"
-          cmp .github/workflows/workflow_google_ecosystem.yml "${canonical}/workflow_google_ecosystem.yml"
-          test -f "${canonical}/google-ecosystem-master.yml"
-          for location in "${locations[@]}"; do
-            test -f "${location}/workflow_google_ecosystem.yml"
-            cmp "${canonical}/workflow_google_ecosystem.yml" "${location}/workflow_google_ecosystem.yml"
-            test -f "${location}/google-ecosystem-master.yml"
-            cmp "${canonical}/google-ecosystem-master.yml" "${location}/google-ecosystem-master.yml"
-          done
+          files=()
+          check_workflow() {
+            local relative="$1" source=".github/workflows/${1##*/}" location
+            test -s "$source"
+            for location in "${locations[@]}"; do
+              cmp "$source" "$location/$relative"
+            done
+            files+=("$source")
+          }
+          check_workflow workflow_google_ecosystem.yml
+          check_workflow google-ecosystem-master.yml
           for scope in master provider; do
             package="workflow_google_${scope}_governance_core_ecosystem"
-            test -s ".github/workflows/$package.yml"
-            for location in "${locations[@]}"; do
-              cmp ".github/workflows/$package.yml" "$location/workflow_google_core_ecosystem/$package/$package.yml"
-            done
+            check_workflow "workflow_google_core_ecosystem/$package/$package.yml"
           done
-          for ecosystem in core api engine provider storage server cloud database; do
-            filename="workflow_google_${ecosystem}_ecosystem.yml"
-            top_source=".github/workflows/${filename}"
-            backend_source="backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/${filename%.yml}/${filename}"
-            package="${canonical}/${filename%.yml}/${filename}"
-            test -f "${top_source}"
-            test -f "${backend_source}"
-            cmp "${top_source}" "${backend_source}"
-            test -f "${package}"
-            cmp "${top_source}" "${package}"
-            for location in "${locations[@]}"; do
-              mirror="${location}/${filename%.yml}/${filename}"
-              test -f "${mirror}"
-              cmp "${package}" "${mirror}"
-            done
-          done
-      - name: Verify Google workflow YAML syntax
-        shell: bash
-        run: |
-          set -euo pipefail
-          files=(
-            .github/workflows/workflow_google_ecosystem.yml
-            backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_ecosystem.yml
-            .github/workflows/workflow_google_core_ecosystem.yml
-            .github/workflows/workflow_google_master_governance_core_ecosystem.yml
-            .github/workflows/workflow_google_provider_governance_core_ecosystem.yml
-            .github/workflows/workflow_google_api_ecosystem.yml
-            .github/workflows/workflow_google_engine_ecosystem.yml
-            .github/workflows/workflow_google_provider_ecosystem.yml
-            .github/workflows/workflow_google_storage_ecosystem.yml
-            .github/workflows/workflow_google_server_ecosystem.yml
-            .github/workflows/workflow_google_cloud_ecosystem.yml
-            .github/workflows/workflow_google_database_ecosystem.yml
+          suites=(
+            core api engine provider storage server cloud database
+            configuration integration dns monitoring model
           )
+          for ecosystem in "${suites[@]}"; do
+            package="workflow_google_${ecosystem}_ecosystem"
+            check_workflow "$package/$package.yml"
+          done
+          # All six copies match each source, so parse each workflow once.
           ruby -e 'require "yaml"; ARGV.each { |file| YAML.parse_file(file) }' "${files[@]}"

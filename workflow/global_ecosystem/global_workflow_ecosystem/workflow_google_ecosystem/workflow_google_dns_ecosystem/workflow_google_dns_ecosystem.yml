@@ -1,0 +1,54 @@
+name: GOOGLE DNS ECOSYSTEM CI
+
+# Master covers source and test changes. Exercise this runner when its wiring changes.
+on:
+  workflow_dispatch:
+  workflow_call:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/workflow_google_dns_ecosystem.yml"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_dns_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_dns_ecosystem/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - ".github/workflows/workflow_google_dns_ecosystem.yml"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_dns_ecosystem/**"
+      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_dns_ecosystem/**"
+
+permissions:
+  contents: read
+
+jobs:
+  google-dns-ci:
+    name: Google DNS Python and PHP tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install backend test dependencies
+        run: python -m pip install -r backend/requirements.txt
+      - name: Check root and backend entry points
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m py_compile continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_dns_ecosystem/ci_google_dns_ecosystem.py
+          php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_dns_ecosystem/ci_google_dns_ecosystem.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_dns_ecosystem/ci_google_dns_ecosystem.php
+      - name: Run DNS Python suite
+        env:
+          PYTHONPATH: .
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_dns_ecosystem/ci_google_dns_ecosystem.py
+      - name: Run DNS PHP contracts
+        run: php backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_dns_ecosystem/test_google_dns_ecosystem.php
