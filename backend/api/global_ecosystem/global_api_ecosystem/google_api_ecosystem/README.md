@@ -21,6 +21,13 @@ These are repository-defined responsibility boundaries, not Google's published i
 ## Product structure
 Each Google product has a corresponding direct child folder named `google_<product_slug>_api_ecosystem/`, matching the Core product slug where a verified mapping exists. Its product-level entry points are `manager.py` and `manager.php`. Preserve existing adapters and supporting files where they are correct; do not create nested product-name or parallel API trees.
 
+## Shared API index
+
+Python and PHP read `product_ecosystem_index.json` offline. Keep product IDs,
+names, categories and Core links aligned with the Core index. API folder
+names are stable transport paths. The index records catalog coverage only.
+A product manager may document a verified API without having a live connection.
+
 ## Canonical inventory reconciliation
 - The current API product catalog contains **129** unique product IDs and **129** unique API package folders.
 - Those 129 product IDs match the canonical Google Core `product_ecosystem_index.json` exactly.

@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import pytest
+
 from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.product_catalog import GOOGLE_API_PRODUCTS
 
 from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem import (
@@ -119,6 +121,15 @@ def test_canonical_api_product_catalog_matches_core_and_existing_packages():
     assert len(product_ids) == len(set(product_ids)) == 129
     assert len(api_folders) == len(set(api_folders)) == 129
     assert set(product_ids) == core_ids
+
+    identities = {row["product_id"]: row for row in core_index["product_ecosystems"]}
+    assert len(identities) == len(core_index["product_ecosystems"]) == core_index["source_offering_count"]
+    for row in GOOGLE_API_PRODUCTS:
+        identity = identities[row["product_id"]]
+        assert row["product_name"] == identity["product_name"]
+        assert row["category"] == identity["category"]
+        assert row["core_folder"] == Path(identity["core_path"]).name
+        assert row["legacy_api_name"] == identity["api"]
 
     for folder in api_folders:
         package = api_root / folder
@@ -1016,3 +1027,72 @@ def test_google_search_console_manager_separates_official_api_from_live_status()
     )
     assert status["live_connection_verified"] is False
 
+
+
+# An explicit inventory prevents a missing scope file from silently dropping its test.
+@pytest.mark.parametrize("folder", [
+    "google_ad_manager_api_ecosystem",
+    "google_admob_api_ecosystem",
+    "google_ads_api_ecosystem",
+    "google_adsense_api_ecosystem",
+    "google_analytics_api_ecosystem",
+    "google_android_api_ecosystem",
+    "google_android_enterprise_api_ecosystem",
+    "google_authenticator_api_ecosystem",
+    "google_blogger_api_ecosystem",
+    "google_business_profile_api_ecosystem",
+    "google_chat_api_ecosystem",
+    "google_chrome_api_ecosystem",
+    "google_chromeos_api_ecosystem",
+    "google_classroom_api_ecosystem",
+    "google_cloud_api_ecosystem",
+    "google_docs_api_ecosystem",
+    "google_earth_api_ecosystem",
+    "google_family_link_api_ecosystem",
+    "google_firebase_api_ecosystem",
+    "google_fit_api_ecosystem",
+    "google_fitbit_api_ecosystem",
+    "google_flights_api_ecosystem",
+    "google_flutter_api_ecosystem",
+    "google_fonts_api_ecosystem",
+    "google_forms_api_ecosystem",
+    "google_home_api_ecosystem",
+    "google_keep_api_ecosystem",
+    "google_maps_api_ecosystem",
+    "google_maps_platform_api_ecosystem",
+    "google_meet_api_ecosystem",
+    "google_nest_api_ecosystem",
+    "google_news_api_ecosystem",
+    "google_one_api_ecosystem",
+    "google_pay_api_ecosystem",
+    "google_photos_api_ecosystem",
+    "google_pixel_api_ecosystem",
+    "google_play_api_ecosystem",
+    "google_search_api_ecosystem",
+    "google_search_console_api_ecosystem",
+    "google_sheets_api_ecosystem",
+    "google_shopping_api_ecosystem",
+    "google_sites_api_ecosystem",
+    "google_slides_api_ecosystem",
+    "google_tasks_api_ecosystem",
+    "google_tensorflow_api_ecosystem",
+    "google_translate_api_ecosystem",
+    "google_trends_api_ecosystem",
+    "google_tv_api_ecosystem",
+    "google_voice_api_ecosystem",
+    "google_wallet_api_ecosystem",
+    "google_waze_api_ecosystem",
+    "google_wear_os_api_ecosystem",
+    "google_youtube_api_ecosystem",
+    "google_youtube_kids_api_ecosystem",
+    "google_youtube_music_api_ecosystem",
+])
+def test_unmapped_api_scope(folder):
+    import json
+
+    path = Path(__file__).resolve().parent / folder / "catalog_scope.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    assert data["product"]["name"]
+    assert data["official_sources"]
+    assert data["mapping_status"] == "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED"
+    assert data["ecosystem"] == ["api"]

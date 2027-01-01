@@ -14,6 +14,10 @@ from pathlib import Path
 
 API_ROOT = "backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem"
 TEST_PATHS = (
+    f"{API_ROOT}/google_calendar_api_ecosystem/test_manager.py",
+    f"{API_ROOT}/google_drive_api_ecosystem/test_manager.py",
+    f"{API_ROOT}/google_gmail_api_ecosystem/test_manager.py",
+    f"{API_ROOT}/google_official_data/test_manager.py",
     f"{API_ROOT}/test.py",
     f"{API_ROOT}/test_google_api_ecosystem.py",
     f"{API_ROOT}/official_catalog/test.py",
@@ -106,10 +110,10 @@ def main() -> int:
             print("GOOGLE API CI ERROR: Dependency installation failed.", file=sys.stderr)
             return install.returncode
 
-    command = [sys.executable, "-m", "pytest", "-q", *TEST_PATHS]
+    command = [sys.executable, "-m", "pytest", "-q", "--import-mode=importlib", *TEST_PATHS]
     print("GOOGLE API ECOSYSTEM CI")
     print(f"Repository: {repo_root}")
-    print("Test groups: 4 (provider smoke tests + API registry/catalog/adapter tests + official Discovery catalog tests + Google Provider API contracts)")
+    print(f"Test files: {len(TEST_PATHS)}")
     print("Coverage: 129-product Core parity, 23 API families, adapter imports, transport safeguards")
     print("Command:", " ".join(command))
     result = subprocess.run(command, cwd=repo_root, check=False)

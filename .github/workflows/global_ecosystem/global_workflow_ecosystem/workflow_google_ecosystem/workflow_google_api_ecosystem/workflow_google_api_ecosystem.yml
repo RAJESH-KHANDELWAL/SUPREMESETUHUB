@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "backend/api/global_ecosystem/**"
+      - "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/product_ecosystem_index.json"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_api_ecosystem/**"
@@ -23,6 +24,7 @@ on:
     branches: [main]
     paths:
       - "backend/api/global_ecosystem/**"
+      - "backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/product_ecosystem_index.json"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/**"
       - "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/py_google_api_ecosystem/**"
@@ -72,6 +74,20 @@ jobs:
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.php
       - name: Run Google API PHP regression contract
         run: php backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_api_ecosystem/test_google_api_ecosystem.php
+      - name: Compare Python and PHP product inventories
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+          from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.manager import get_manager
+
+          root = Path("backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/")
+          code = 'require "manager.php"; echo json_encode(GoogleApiEcosystemManager::listProducts(), JSON_THROW_ON_ERROR);'
+          output = subprocess.check_output(["php", "-r", code], cwd=root)
+          if json.loads(output) != get_manager().list_products():
+              raise SystemExit("Python and PHP Google product inventories differ")
+          PY
       - name: Verify mirrored CI runners
         run: |
           test -f continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py && test -f backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_api_ecosystem/ci_google_api_ecosystem.py

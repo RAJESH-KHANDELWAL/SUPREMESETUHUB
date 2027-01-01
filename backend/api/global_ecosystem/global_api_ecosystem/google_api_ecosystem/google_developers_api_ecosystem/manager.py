@@ -2,7 +2,7 @@
 from __future__ import annotations
 import json
 
-API = json.loads("{\"provider\":\"google\",\"product_id\":\"google_developers\",\"product_name\":\"Google Developers\",\"api_folder\":\"google_developers_api_ecosystem\",\"official_api_name\":null,\"api_status\":\"NO_OFFICIAL_API_RECORDED\",\"official_documentation_url\":null,\"verification_note\":\"No official API is recorded in the legacy index; do not invent endpoints or scopes.\",\"live_connection_verified\":false}")
+API = json.loads("{\"provider\":\"google\",\"product_id\":\"google_developers\",\"product_name\":\"Google for Developers\",\"api_folder\":\"google_developers_api_ecosystem\",\"official_api_name\":null,\"api_status\":\"NO_OFFICIAL_API_RECORDED\",\"official_documentation_url\":null,\"verification_note\":\"No official API is recorded in the legacy index; do not invent endpoints or scopes.\",\"live_connection_verified\":false}")
 
 class GoogleProductAPIManager:
     def get_api(self):
