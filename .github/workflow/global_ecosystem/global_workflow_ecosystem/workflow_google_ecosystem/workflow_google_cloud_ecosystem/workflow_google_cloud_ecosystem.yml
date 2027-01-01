@@ -1,10 +1,20 @@
-name: GOOGLE CLOUD ECOSYSTEM WORKFLOW
+name: GOOGLE CLOUD ECOSYSTEM COMPLETE CI
 
 on:
   push:
     branches: [main]
     paths:
       - "backend/cloud/global_ecosystem/**"
+      - "backend/requirements.txt"
+      - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
+      - "test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_cloud_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
       - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
       - "backend/test/test_global_cloud_package_contracts.py"
       - "backend/test/test_global_cloud_provider_packages.py"
@@ -20,6 +30,16 @@ on:
     branches: [main]
     paths:
       - "backend/cloud/global_ecosystem/**"
+      - "backend/requirements.txt"
+      - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
+      - "test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_cloud_ecosystem/**"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
       - "backend/global_ecosystem/google_ecosystem/google_cloud_ecosystem/**"
       - "backend/test/test_global_cloud_package_contracts.py"
       - "backend/test/test_global_cloud_provider_packages.py"
@@ -69,3 +89,25 @@ jobs:
           PYTHON: python
           PYTHONPATH: .
         run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem/ci_google_cloud_ecosystem.php
+      - name: Verify root and backend Google CLOUD CI entry points
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem"
+          backend="backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_cloud_ecosystem"
+          cmp "$root/README.md" "$backend/README.md"
+          for location in "$root" "$backend"; do
+            python -m py_compile "$location/ci_google_cloud_ecosystem.py"
+            php -l "$location/ci_google_cloud_ecosystem.php"
+          done
+      - name: Verify all seven Google CLOUD workflow mirrors
+        shell: bash
+        run: |
+          set -euo pipefail
+          cmp ".github/workflows/workflow_google_cloud_ecosystem.yml" "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_cloud_ecosystem.yml" "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_cloud_ecosystem.yml" "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_cloud_ecosystem.yml" ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_cloud_ecosystem.yml" ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_cloud_ecosystem.yml" "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_cloud_ecosystem.yml" "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_cloud_ecosystem/workflow_google_cloud_ecosystem.yml"
