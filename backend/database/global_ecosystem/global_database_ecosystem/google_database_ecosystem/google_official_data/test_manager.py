@@ -1,4 +1,5 @@
 """Tests for the DATABASE official Google data view."""
+import json
 from pathlib import Path
 import importlib.util
 
@@ -18,6 +19,9 @@ def test_domain_scope_and_count_policy():
 
 def test_manager_reads_canonical_google_source_registry():
     status = MODULE.get_status()
-    assert status["official_source_count"] == 6
+    registry = Path(__file__).resolve().parents[5] / "global_ecosystem/google_ecosystem/official_source_registry.json"
+    sources = json.loads(registry.read_text(encoding="utf-8"))["sources"]
+    assert sources and status["official_sources"] == sources
+    assert status["official_source_count"] == len(sources)
     assert all(source["url"].startswith("https://") for source in status["official_sources"])
     assert status["live_sync_performed"] is False

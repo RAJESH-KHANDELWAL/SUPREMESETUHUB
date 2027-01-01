@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Vertex AI",
+    "slug": "vertex_ai"
+  },
+  "ecosystem": [
+    "database"
+  ],
+  "classification_note": "Repository identity reference only. Database capabilities have not been mapped.",
+  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "official_sources": [
+    {
+      "name": "Gemini Enterprise Agent Platform REST API reference",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Google's current Cloud documentation presents Gemini Enterprise Agent Platform API REST resources for endpoints, models, deployments, prediction, embeddings and generation. Existing Vertex AI terminology and service compatibility must be checked per API/version; do not assume a simple product rename for every feature."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No database component count asserted."
+}

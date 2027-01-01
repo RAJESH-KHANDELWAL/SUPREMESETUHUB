@@ -3,13 +3,17 @@
 **Provider:** Google  
 **Root:** `backend/database/global_ecosystem/global_database_ecosystem/google_database_ecosystem/`
 
-## Current verified root contents
+## Package inventory
 
-The Google-specific DATABASE root currently contains:
-- `__init__.py`
-- `service.py`
+The root Python and PHP managers report 64 database namespaces. Each product
+has a source scope and read-only managers. Shared checks in `test_manager.py`
+exercise each package and compare Python and PHP output. Add new slugs to
+the test inventory when adding a package.
 
-The root is intentionally documented as a lean provider adapter boundary at this stage. This README does not imply that a complete Google database runtime, migration system, transaction engine, backup service or live database connection exists.
+`google_official_data` reads the shared source registry. The separate
+`official_catalog` module prepares snapshots and checks their consistency
+before passing them to an explicitly supplied repository. No live database
+is configured by this package.
 
 ## Responsibility
 

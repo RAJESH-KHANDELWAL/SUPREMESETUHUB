@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google People API",
+    "slug": "people"
+  },
+  "ecosystem": [
+    "database"
+  ],
+  "classification_note": "Repository identity reference only. Database capabilities have not been mapped.",
+  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "official_sources": [
+    {
+      "name": "Google People API REST reference",
+      "url": "https://developers.google.com/people/api/rest",
+      "source_owner": "Google",
+      "evidence": "Documents profile, people connections, contacts, contact groups and directory people resources. Data access is constrained by user consent, OAuth scopes and Workspace directory permissions."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No database component count asserted."
+}

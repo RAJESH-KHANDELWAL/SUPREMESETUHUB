@@ -19,6 +19,28 @@ class GoogleOfficialCatalogDatabaseManagerTests(unittest.TestCase):
         self.assertEqual(rows[0]["provider"], "GOOGLE")
         self.assertEqual(rows[0]["verification_status"], "SOURCE_ATTRIBUTED_NOT_LIVE_VERIFIED")
 
+    def test_invalid_urls_do_not_block_valid_discovery_rows(self):
+        rows = GoogleOfficialCatalogDatabaseManager.normalize_records(
+            [{"api_id": "drive", "source_url": url} for url in (
+                "https://[invalid", "https://about.google:wrong/",
+                "https://@about.google/", "https://about.google:8080/",
+                "https://discovery.googleapis.com/discovery/v1/apis",
+            )], record_type="api",
+        )
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["source_url"], "https://discovery.googleapis.com/discovery/v1/apis")
+
+    def test_modified_snapshots_never_reach_repository(self):
+        from unittest.mock import Mock
+        repository = Mock()
+        manager = GoogleOfficialCatalogDatabaseManager(repository)
+        snapshot = manager.prepare_snapshot("example", [], [])
+        for change in ({"counts": {}}, {"products": [{}]}, {"apis": None},
+                       {"live_google_connection_verified": True}):
+            with self.assertRaisesRegex(ValueError, "INVALID_GOOGLE_CATALOG_SNAPSHOT"):
+                manager.save_snapshot({**snapshot, **change})
+        repository.save_snapshot.assert_not_called()
+
     def test_rejects_unknown_record_type(self):
         with self.assertRaisesRegex(ValueError, "RECORD_TYPE_MUST_BE_PRODUCT_OR_API"):
             GoogleOfficialCatalogDatabaseManager.normalize_records([], record_type="database")

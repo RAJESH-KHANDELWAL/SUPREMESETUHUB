@@ -12,6 +12,7 @@ GOOGLE_OFFICIAL_SOURCES = {
     "cloud_products": "https://cloud.google.com/products",
     "cloud_documentation": "https://docs.cloud.google.com/docs/product-list",
     "api_discovery": "https://www.googleapis.com/discovery/v1/apis",
+    "discovery_directory": "https://discovery.googleapis.com/discovery/v1/apis",
     "developer_products": "https://developers.google.com/products",
 }
 
@@ -32,6 +33,7 @@ class GoogleOfficialCatalogDatabaseManager:
         identity_key = "product_name" if record_type == "product" else "api_id"
         normalized: list[dict[str, Any]] = []
         seen: set[str] = set()
+        allowed_hosts = {urlparse(url).hostname for url in GOOGLE_OFFICIAL_SOURCES.values()}
         for row in records:
             if not isinstance(row, dict):
                 continue
@@ -41,9 +43,12 @@ class GoogleOfficialCatalogDatabaseManager:
                 continue
             if not isinstance(source, str):
                 continue
-            parsed = urlparse(source.strip())
-            allowed_hosts = {urlparse(url).hostname for url in GOOGLE_OFFICIAL_SOURCES.values()}
-            if parsed.scheme != "https" or parsed.hostname not in allowed_hosts or parsed.username or parsed.password:
+            try:
+                parsed = urlparse(source.strip())
+                if (parsed.scheme != "https" or parsed.hostname not in allowed_hosts
+                        or parsed.username is not None or parsed.port not in (None, 443)):
+                    continue
+            except ValueError:
                 continue
             key = identity.strip()
             if key in seen:
@@ -95,7 +100,14 @@ class GoogleOfficialCatalogDatabaseManager:
             or snapshot.get("namespace") != self.NAMESPACE
         ):
             raise ValueError("INVALID_GOOGLE_CATALOG_SNAPSHOT")
-        return save(snapshot)
+        if not all(isinstance(snapshot.get(key), list) for key in ("products", "apis")):
+            raise ValueError("INVALID_GOOGLE_CATALOG_SNAPSHOT")
+        validated = self.prepare_snapshot(
+            snapshot.get("snapshot_id"), snapshot["products"], snapshot["apis"]
+        )
+        if validated != snapshot:
+            raise ValueError("INVALID_GOOGLE_CATALOG_SNAPSHOT")
+        return save(validated)
 
     def status(self) -> dict[str, Any]:
         return {

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Identity and OAuth",
+    "slug": "identity_oauth"
+  },
+  "ecosystem": [
+    "database"
+  ],
+  "classification_note": "Repository identity reference only. Database capabilities have not been mapped.",
+  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "official_sources": [
+    {
+      "name": "Google OpenID Connect API reference",
+      "url": "https://developers.google.com/identity/openid-connect/reference",
+      "source_owner": "Google",
+      "evidence": "Documents Google OpenID Connect authorization, token validation/discovery and the UserInfo endpoint. Scope is limited to identity protocol endpoints; it does not imply access to Google Authenticator or arbitrary account administration."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No database component count asserted."
+}

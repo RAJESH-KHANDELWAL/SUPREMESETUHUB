@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Google Workspace Admin SDK Directory API",
+    "slug": "admin_sdk"
+  },
+  "ecosystem": [
+    "database"
+  ],
+  "classification_note": "Repository identity reference only. Database capabilities have not been mapped.",
+  "mapping_status": "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED",
+  "official_sources": [
+    {
+      "name": "Admin SDK Directory API REST reference",
+      "url": "https://developers.google.com/workspace/admin/directory/reference/rest",
+      "source_owner": "Google",
+      "evidence": "Documents users, groups, members, organizational units, devices, schemas, roles, resources and related directory operations."
+    }
+  ],
+  "inventory_count": null,
+  "count_note": "No database component count asserted."
+}
