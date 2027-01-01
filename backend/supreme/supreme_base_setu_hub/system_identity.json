@@ -1,0 +1,21 @@
+{
+  "name": "SUPREME BASE SETU HUB",
+  "organization": "SUPREME-BASE-SETU-HUB",
+  "repository": "SUPREMEBASESETUHUB",
+  "branch": "main",
+  "role": "OVERALL_MAIN",
+  "status": "PLANNED",
+  "runtime_connection": "NOT_CONFIGURED",
+  "overall_main": "SUPREME BASE SETU HUB",
+  "connection_modes": [
+    "DIRECT",
+    "INDIRECT",
+    "HYBRID"
+  ],
+  "dependency_modes": [
+    "INDEPENDENT",
+    "DEPENDENT",
+    "INTERDEPENDENT"
+  ],
+  "automatic_sync": false
+}
