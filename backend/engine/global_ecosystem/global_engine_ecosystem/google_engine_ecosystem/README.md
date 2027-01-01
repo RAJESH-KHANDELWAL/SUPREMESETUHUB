@@ -6,8 +6,7 @@
 
 ## Inventory
 
-- **CORE comparison:** 129 canonical catalog records; 229 `*_core_ecosystem` product directories inside `backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/` (100 additional folders outside that canonical catalog).
-- **API comparison:** 129 canonical product records; 154 `*_api_ecosystem` product directories inside `backend/api/global_ecosystem/global_api_ecosystem/google_api_ecosystem/` (25 additional folders outside that canonical catalog).
+- **CORE and API comparison:** CI checks the 129 canonical IDs, names, categories and cross-layer paths against both product indexes.
 - **ENGINE inventory:** 147 `*_engine_ecosystem` product directories inside this Google ENGINE provider root, comprising 129 canonical CORE-aligned packages and 18 supplemental namespaces.
 - **Counting clarification:** the parent CORE/API layer roots contain 82 and 62 directories respectively, including the `google_core_ecosystem/` and `google_api_ecosystem/` provider roots. Those are not the nested Google product-folder totals.
 - CORE and API product IDs match exactly (129/129); all 129 canonical API folders and all 129 canonical CORE folders referenced by their catalogs exist.
@@ -46,7 +45,7 @@ These are repository-defined technical views, not Google's published architectur
 
 ## Package contract
 
-Every direct product namespace contains `README.md`, `catalog_scope.json`, `manager.py`, `manager.php`, `test_manager.py` and `test.py`. Managers expose local metadata only. Every inventory row has an explicit disposition: documented technical evidence, repository-contract-only, no public product-specific API documented, or retired/merged. A disposition is not proof of a deployed adapter or live connection.
+Every direct product namespace contains `README.md`, `catalog_scope.json`, `manager.py`, `manager.php` and coverage in `test_product_packages.py`. Managers expose local metadata only. Every inventory row has an explicit disposition: documented technical evidence, repository-contract-only, no public product-specific API documented, or retired/merged. A disposition is not proof of a deployed adapter or live connection.
 
 ## Evidence policy
 
@@ -73,3 +72,10 @@ Current reconciled disposition: 135 with official technical evidence, 9 `NO_PUBL
 ## Integration completion boundary
 
 The 132 package adapters are **contract-complete scaffolding, not 132 live Google API integrations**. Completing live integrations requires a verified product-specific API surface, supported authentication and scopes, externally supplied credentials or OAuth authorization, a real transport implementation, and provider-backed tests. Products without a supported public API, products with retired APIs, and documentation-only namespaces must remain explicitly classified rather than receiving invented endpoints or false live status.
+
+## Offline regression checks
+
+Run the repository or backend Google Engine CI runner. Shared checks in
+`test_product_packages.py` use package names as pytest case IDs. Product-specific
+tests stay beside their managers. The 18 supplemental namespaces are checked
+locally and excluded from the 129-product Core/API comparison.

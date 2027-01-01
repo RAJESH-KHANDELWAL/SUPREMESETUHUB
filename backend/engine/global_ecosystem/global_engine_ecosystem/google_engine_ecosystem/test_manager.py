@@ -19,8 +19,6 @@ REQUIRED = (
     "catalog_scope.json",
     "manager.py",
     "manager.php",
-    "test_manager.py",
-    "test.py",
 )
 
 

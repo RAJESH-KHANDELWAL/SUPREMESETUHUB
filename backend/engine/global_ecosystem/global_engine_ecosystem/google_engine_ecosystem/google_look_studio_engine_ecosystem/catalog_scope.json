@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "product": {
-    "name": "Looker Studio",
+    "name": "Data Studio",
     "slug": "look_studio",
     "official_listing_status": "CORE_CATALOG_LISTED_NOT_INDEPENDENTLY_VERIFIED"
   },

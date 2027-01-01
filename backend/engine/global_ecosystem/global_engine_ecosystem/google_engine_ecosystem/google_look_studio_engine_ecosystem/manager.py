@@ -1,4 +1,4 @@
-"""Read-only ENGINE metadata manager for Looker Studio."""
+"""Read-only ENGINE metadata manager for Data Studio."""
 from __future__ import annotations
 import json
 from pathlib import Path

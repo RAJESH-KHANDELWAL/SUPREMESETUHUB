@@ -11,6 +11,11 @@ ENGINE_ROOT = Path(
     "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem"
 )
 ROOT_TESTS = (
+    ENGINE_ROOT / "test_product_packages.py",
+    ENGINE_ROOT / "test_google_engine_ecosystem.py",
+    ENGINE_ROOT / "test_product_engine_registry.py",
+    ENGINE_ROOT / "test_documented_product_runtime_adapters.py",
+    ENGINE_ROOT / "test_operation_dispatcher.py",
     ENGINE_ROOT / "test_manager.py",
     ENGINE_ROOT / "test_ecosystem.py",
     ENGINE_ROOT / "test_product_catalog.py",
@@ -53,16 +58,13 @@ def main() -> int:
         and path.name.startswith("google_")
         and path.name.endswith("_engine_ecosystem")
     )
-    package_tests = [
-        test_file
-        for package in packages
-        for test_file in (package / "test_manager.py", package / "test.py")
-    ]
-    missing_package_tests = [str(path.relative_to(root)) for path in package_tests if not path.is_file()]
-    if missing_package_tests:
-        print("GOOGLE ENGINE CI ERROR: Product package smoke tests are missing:", file=sys.stderr)
-        print("\n".join(f"  - {path}" for path in missing_package_tests), file=sys.stderr)
+    if len(packages) != 147:
+        print(f"Expected 147 Google ENGINE packages, got {len(packages)}", file=sys.stderr)
         return 2
+    package_tests = [
+        path for package in packages
+        for path in sorted(package.glob("test*.py")) if path.is_file()
+    ]
 
     if args.install_deps:
         requirements = root / "backend" / "requirements.txt"
@@ -78,7 +80,7 @@ def main() -> int:
     print("GOOGLE ENGINE CI")
     print(f"Repository: {root}")
     print(f"Product packages discovered: {len(packages)}")
-    print(f"Product package contract and smoke tests: {len(package_tests)}")
+    print(f"Product-specific test files: {len(package_tests)}")
     result = subprocess.run(command, cwd=root, check=False)
     print("GOOGLE ENGINE CI RESULT: " + ("PASS" if result.returncode == 0 else f"FAIL ({result.returncode})"))
     return result.returncode

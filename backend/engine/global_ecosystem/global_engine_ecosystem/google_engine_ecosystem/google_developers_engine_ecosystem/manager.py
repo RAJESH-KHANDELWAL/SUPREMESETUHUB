@@ -1,4 +1,4 @@
-"""Read-only ENGINE metadata manager for Google Developers."""
+"""Read-only ENGINE metadata manager for Google for Developers."""
 from __future__ import annotations
 import json
 from pathlib import Path

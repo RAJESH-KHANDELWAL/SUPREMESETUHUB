@@ -11,10 +11,9 @@ REQUIRED = (
     "catalog_scope.json",
     "manager.py",
     "manager.php",
-    "test_manager.py",
-    "test.py",
 )
 ROOT_REQUIRED = (
+    "test_product_packages.py",
     "ENGINE_ARCHITECTURE.md",
     "engine_capability_taxonomy.json",
     "product_engine_mapping_matrix.json",

@@ -582,7 +582,7 @@
     },
     {
       "product_id": "look_studio",
-      "product_name": "Looker Studio",
+      "product_name": "Data Studio",
       "category": "BUSINESS_INTELLIGENCE",
       "folder": "google_look_studio_engine_ecosystem",
       "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_look_studio_engine_ecosystem",
@@ -1152,7 +1152,7 @@
     },
     {
       "product_id": "google_developers",
-      "product_name": "Google Developers",
+      "product_name": "Google for Developers",
       "category": "DEVELOPER_RESOURCES",
       "folder": "google_developers_engine_ecosystem",
       "path": "backend/engine/global_ecosystem/global_engine_ecosystem/google_engine_ecosystem/google_developers_engine_ecosystem",
