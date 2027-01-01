@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 root = Path(__file__).resolve().parents[6]
-runner = Path(__file__).resolve().parents[1] / "ci_google_ecosystem" / "ci_google_ecosystem.py"
+runner = Path(__file__).resolve().parents[1] / "ci_google_ecosystem.py"
 if not runner.is_file():
     raise SystemExit(f"Shared Google ecosystem CI runner missing: {runner}")
 

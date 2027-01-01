@@ -5,6 +5,13 @@ on:
     branches: [main]
     paths:
       - "backend/core/global_ecosystem/**"
+      - "backend/php/global_ecosystem/global_php_ecosystem/google_php_ecosystem/**"
+      - "backend/py/global_ecosystem/global_py_ecosystem/google_py_ecosystem/**"
+      - "backend/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "backend/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/api/global_ecosystem/**"
       - "backend/engine/global_ecosystem/**"
       - "backend/provider/global_ecosystem/**"
@@ -41,6 +48,13 @@ on:
     branches: [main]
     paths:
       - "backend/core/global_ecosystem/**"
+      - "backend/php/global_ecosystem/global_php_ecosystem/google_php_ecosystem/**"
+      - "backend/py/global_ecosystem/global_py_ecosystem/google_py_ecosystem/**"
+      - "backend/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "backend/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/**"
+      - "py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/**"
+      - "test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/**"
       - "backend/api/global_ecosystem/**"
       - "backend/engine/global_ecosystem/**"
       - "backend/provider/global_ecosystem/**"
@@ -144,10 +158,18 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r backend/requirements.txt "pytest>=8.0,<9.0"
+      - name: Check Root and Backend Python routes
+        run: |
+          python test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.py
+          python backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.py
+      - name: Run Google Core package tests
+        env:
+          PYTHONPATH: .
+        run: python -m pytest -q --import-mode=importlib -o "python_files=test_*.py test.py" backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem
       - name: Run canonical Google ecosystem Python orchestrator
         env:
           PYTHONPATH: .
-        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+        run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
 
   google-ecosystem-php:
     if: ${{ !inputs.governance_only }}
@@ -165,11 +187,18 @@ jobs:
           tools: none
       - name: Validate PHP CI entry points
         run: |
-          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
-          php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
+          php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
+          php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php
           php -l backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_ecosystem.php
+      - name: Check Root and Backend PHP routes
+        run: |
+          php test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.php
+          php backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.php
+      - name: Validate PHP entry point syntax
+        run: |
+          find continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem php/global_ecosystem/global_php_ecosystem/php_google_ecosystem backend/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem test/global_ecosystem/global_test_ecosystem/test_google_ecosystem backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem -type f -name '*.php' -print0 | xargs -0 -n1 php -l
       - name: Run canonical PHP contract suite
-        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
+        run: php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
 
   google-ecosystem-ci-layout:
     if: ${{ !inputs.governance_only }}
@@ -187,15 +216,19 @@ jobs:
             test -f "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/${central}/${file}"
             test -f "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/${central}/${file}"
           done
-          for ecosystem in core api engine provider storage server cloud database config integration dns monitoring model; do
+          for ecosystem in core api engine provider storage server cloud database configuration integration dns monitoring model; do
             for base in continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem; do
               folder="ci_google_${ecosystem}_ecosystem"
-              if [[ "$base" == backend/* && "$ecosystem" == config ]]; then
-                folder="ci_google_configuration_ecosystem"
-              fi
               test -f "${base}/${folder}/${folder}.py"
               test -f "${base}/${folder}/${folder}.php"
               test -f "${base}/${folder}/README.md"
             done
           done
           cmp continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/README.md backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/README.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate both Google indexes and Core managers
+        run: |
+          python -m pip install "PyYAML>=6.0.2,<7"
+          python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/validate_layout.py

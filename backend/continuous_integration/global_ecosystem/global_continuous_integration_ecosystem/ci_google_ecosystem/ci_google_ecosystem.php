@@ -1,27 +1,36 @@
 <?php
 declare(strict_types=1);
-
-/** Global CI entry point delegating to the canonical backend Google CI runner. */
-$repositoryRoot = dirname(__DIR__, 5);
-$runner = $repositoryRoot
-    . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php';
-
-if (!is_file($runner)) {
-    fwrite(STDERR, "Canonical backend Google ecosystem CI runner is missing.\n");
+/** PHP entry point for the central Google Python/PHP regression suites. */
+$root = dirname(__DIR__, 5);
+$pythonRunner = __DIR__ . '/ci_google_ecosystem.py';
+$phpTests = $root . '/backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/php_google_ecosystem.php';
+$python = getenv('PYTHON') ?: (PHP_OS_FAMILY === 'Windows' ? 'python' : 'python3');
+$ecosystem = $argv[1] ?? 'all';
+$allowed = ['core','api','engine','provider','storage','server','cloud','database','config','configuration','integration','dns','monitoring','model','new','google','php','all'];
+if (!in_array($ecosystem, $allowed, true)) {
+    fwrite(STDERR, "Usage: php ci_google_ecosystem.php [" . implode('|', $allowed) . "]\n");
     exit(2);
 }
-
-$command = [PHP_BINARY, $runner, $argv[1] ?? 'all'];
-$process = proc_open(
-    $command,
-    [0 => STDIN, 1 => STDOUT, 2 => STDERR],
-    $pipes,
-    $repositoryRoot
-);
-
+if (!is_file($pythonRunner) || !is_file($phpTests)) {
+    fwrite(STDERR, "Google Ecosystem CI runner or central PHP test suite is missing.\n");
+    exit(2);
+}
+if (in_array($ecosystem, ['google', 'php', 'all'], true)) {
+    $process = proc_open([PHP_BINARY, $phpTests], [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, $root);
+    if (!is_resource($process)) {
+        fwrite(STDERR, "Unable to start central Google PHP tests.\n");
+        exit(2);
+    }
+    $status = proc_close($process);
+    if ($status !== 0) exit($status);
+}
+if ($ecosystem === 'php') {
+    echo "GOOGLE ECOSYSTEM PHP CI: PASS\n";
+    exit(0);
+}
+$process = proc_open([$python, $pythonRunner, $ecosystem], [0 => STDIN, 1 => STDOUT, 2 => STDERR], $pipes, $root);
 if (!is_resource($process)) {
-    fwrite(STDERR, "Unable to start canonical backend Google CI entry point.\n");
+    fwrite(STDERR, "Unable to start Python regression runner.\n");
     exit(2);
 }
-
 exit(proc_close($process));

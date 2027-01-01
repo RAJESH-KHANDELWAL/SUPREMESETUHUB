@@ -1,19 +1,14 @@
-# Google Ecosystem — Global Continuous Integration
+# Google CI
 
-Canonical CI entry points live under `ci_google_ecosystem/ci_google_ecosystem/`.
-
-The CI runner now uses the central Google test package:
-
-- Python: `backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/py/`
-- PHP: `backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/php/`
-
-All 13 Google categories are represented in both languages: Core, API, Engine, Provider, Storage, Server, Cloud, Database, Config, Integration, DNS, Monitoring, and Model.
-
-Run from the repository root:
+The main runner is `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py`. Its PHP counterpart runs both languages with `all` and PHP alone with `php`. Run from the repository root with the backend dependencies installed.
 
 ```bash
-python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
-php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
+python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
+python backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.py
+php backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.php
 ```
 
-Category test wrappers delegate to the existing Python/PHP category suites. The suites remain offline by default and do not claim live Google service connectivity.
+The CI index registers 13 categories. The two governance packages under Core check the policy links offline. They require Python with PyYAML, including when called through PHP. Both `configuration` and `config` select the original configuration tests. Older nested CI paths still forward to the main runner.
+
+The Python and PHP registries describe the local implementation, tests and workflow for each category. These checks do not establish an authenticated Google connection.

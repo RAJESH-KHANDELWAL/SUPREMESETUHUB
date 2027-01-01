@@ -1,0 +1,9 @@
+schema_version: 1
+name: CI GOOGLE CONFIGURATION ECOSYSTEM
+scope: configuration
+python:
+  module: backend/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_configuration_ecosystem/py_google_configuration_ecosystem.py
+  test: backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_configuration_ecosystem/test_google_configuration_ecosystem.py
+php:
+  module: backend/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_configuration_ecosystem/php_google_configuration_ecosystem.php
+  test: backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_configuration_ecosystem/test_google_configuration_ecosystem.php

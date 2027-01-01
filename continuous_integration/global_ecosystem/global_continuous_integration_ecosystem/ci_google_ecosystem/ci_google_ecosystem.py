@@ -12,7 +12,6 @@ runner = (
     / "global_ecosystem"
     / "global_continuous_integration_ecosystem"
     / "ci_google_ecosystem"
-    / "ci_google_ecosystem"
     / "ci_google_ecosystem.py"
 )
 if not runner.is_file():

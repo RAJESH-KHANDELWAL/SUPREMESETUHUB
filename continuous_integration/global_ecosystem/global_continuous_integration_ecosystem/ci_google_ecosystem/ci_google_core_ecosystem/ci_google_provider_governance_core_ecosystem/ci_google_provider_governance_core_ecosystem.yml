@@ -1,0 +1,9 @@
+schema_version: 1
+name: CI GOOGLE PROVIDER GOVERNANCE CORE ECOSYSTEM
+source: backend/core/global_ecosystem/global_core_ecosystem/google_core_ecosystem/google_provider_governance_core_ecosystem/README.md
+required_links:
+  - https://developers.google.com/terms
+  - https://developers.google.com/terms/api-services-user-data-policy
+  - https://developers.google.com/identity/protocols/oauth2/policies
+  - https://cloud.google.com/terms
+validation: offline_reference_presence

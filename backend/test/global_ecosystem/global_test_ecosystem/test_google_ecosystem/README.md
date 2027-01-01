@@ -20,3 +20,7 @@ test_google_ecosystem/
 ```
 
 Category test files delegate to the existing canonical language-specific Google tests; test logic is not duplicated. Run both language suites through the Google CI master runner.
+
+## Package checks
+
+The sibling `test_google_<scope>_ecosystem` directories test local module paths. The Core directory also checks the master and provider policy routes. Use `test_google_ecosystem.py` or `test_google_ecosystem.php` here to verify all routes. The existing `py/` and `php/` directories continue to own the behavior tests.

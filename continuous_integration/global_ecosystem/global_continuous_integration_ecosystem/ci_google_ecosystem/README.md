@@ -1,23 +1,14 @@
-# Google Ecosystem — Global Continuous Integration Entry Points
+# Google CI
 
-This is the canonical repository-level Google CI entry point under the Global Continuous Integration Ecosystem.
+The main runner is `continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py`. Its PHP counterpart runs both languages with `all` and PHP alone with `php`. Run from the repository root with the backend dependencies installed.
 
-The single execution authority is maintained at:
-`backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem/`
-
-Run the Python suite:
 ```bash
 python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
+php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
+python test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.py
+php test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.php
 ```
 
-Run the PHP suite:
-```bash
-php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php all
-```
+The CI index registers 13 categories. The two governance packages under Core check the policy links offline. They require Python with PyYAML, including when called through PHP. Both `configuration` and `config` select the original configuration tests. Older nested CI paths still forward to the main runner.
 
-Run a selected suite with Python:
-```bash
-python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py api
-```
-
-Both repository-level entry points delegate to the backend canonical runner. The category CI definitions remain organized in this Global Continuous Integration Ecosystem directory. Tests are offline by default and do not imply live Google service connectivity.
+The Python and PHP registries describe the local implementation, tests and workflow for each category. These checks do not establish an authenticated Google connection.

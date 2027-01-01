@@ -8,13 +8,13 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/workflow_google_configuration_ecosystem.yml"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_config_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_configuration_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_configuration_ecosystem/**"
   pull_request:
     branches: [main]
     paths:
       - ".github/workflows/workflow_google_configuration_ecosystem.yml"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_config_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_configuration_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_configuration_ecosystem/**"
 
 permissions:
@@ -43,8 +43,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python -m py_compile continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_config_ecosystem/ci_google_config_ecosystem.py
-          php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_config_ecosystem/ci_google_config_ecosystem.php
+          python -m py_compile continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_configuration_ecosystem/ci_google_configuration_ecosystem.py
+          php -l continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_configuration_ecosystem/ci_google_configuration_ecosystem.php
           php -l backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_configuration_ecosystem/ci_google_configuration_ecosystem.php
       - name: Run Configuration Python suite
         env:

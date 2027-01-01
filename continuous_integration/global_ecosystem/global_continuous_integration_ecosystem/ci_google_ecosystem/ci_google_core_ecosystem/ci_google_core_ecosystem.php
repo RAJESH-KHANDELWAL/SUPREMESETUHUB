@@ -2,10 +2,6 @@
 declare(strict_types=1);
 
 /** Repository-root compatibility entry point for the canonical backend Google CORE CI runner. */
-if (strtolower((string) getenv('GITHUB_ACTIONS')) === 'true') {
-    echo "GOOGLE CORE CI: root compatibility entry point skipped; workflow runs the backend canonical runner once.\n";
-    exit(0);
-}
 $repoRoot = dirname(__DIR__, 5);
 $runner = $repoRoot . '/backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/ci_google_core_ecosystem.php';
 if (!is_file($runner)) {

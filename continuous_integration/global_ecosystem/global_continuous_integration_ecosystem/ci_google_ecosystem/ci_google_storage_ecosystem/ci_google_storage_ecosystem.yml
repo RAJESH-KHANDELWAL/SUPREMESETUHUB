@@ -1,0 +1,9 @@
+schema_version: 1
+name: CI GOOGLE STORAGE ECOSYSTEM
+scope: storage
+python:
+  module: py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_storage_ecosystem/py_google_storage_ecosystem.py
+  test: test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_storage_ecosystem/test_google_storage_ecosystem.py
+php:
+  module: php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_storage_ecosystem/php_google_storage_ecosystem.php
+  test: test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_storage_ecosystem/test_google_storage_ecosystem.php

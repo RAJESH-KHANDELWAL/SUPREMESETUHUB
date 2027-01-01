@@ -1,0 +1,9 @@
+schema_version: 1
+name: CI GOOGLE DNS ECOSYSTEM
+scope: dns
+python:
+  module: backend/py/global_ecosystem/global_py_ecosystem/py_google_ecosystem/py_google_dns_ecosystem/py_google_dns_ecosystem.py
+  test: backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_dns_ecosystem/test_google_dns_ecosystem.py
+php:
+  module: backend/php/global_ecosystem/global_php_ecosystem/php_google_ecosystem/php_google_dns_ecosystem/php_google_dns_ecosystem.php
+  test: backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_dns_ecosystem/test_google_dns_ecosystem.php
