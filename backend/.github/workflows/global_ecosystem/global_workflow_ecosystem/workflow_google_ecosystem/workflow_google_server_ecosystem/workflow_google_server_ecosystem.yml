@@ -1,10 +1,19 @@
-name: GOOGLE SERVER ECOSYSTEM WORKFLOW
+name: GOOGLE SERVER ECOSYSTEM COMPLETE CI
 
 on:
   push:
     branches: [main]
     paths:
       - "backend/server/global_ecosystem/**"
+      - "backend/requirements.txt"
+      - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
       - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/**"
@@ -17,6 +26,15 @@ on:
     branches: [main]
     paths:
       - "backend/server/global_ecosystem/**"
+      - "backend/requirements.txt"
+      - "backend/global_ecosystem/google_ecosystem/official_source_registry.json"
+      - "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+      - "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
       - "backend/global_ecosystem/google_ecosystem/google_server_ecosystem/**"
       - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_server_ecosystem/**"
@@ -71,3 +89,16 @@ jobs:
           done
           python -m py_compile "$root/ci_google_server_ecosystem.py"
           php -l "$root/ci_google_server_ecosystem.php"
+          python -m py_compile "$backend/ci_google_server_ecosystem.py"
+          php -l "$backend/ci_google_server_ecosystem.php"
+      - name: Verify all seven Google SERVER workflow mirrors
+        shell: bash
+        run: |
+          set -euo pipefail
+          cmp ".github/workflows/workflow_google_server_ecosystem.yml" "backend/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_server_ecosystem.yml" "backend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_server_ecosystem.yml" "backend/.github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_server_ecosystem.yml" ".github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_server_ecosystem.yml" ".github/workflows/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_server_ecosystem.yml" "frontend/.github/workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
+          cmp ".github/workflows/workflow_google_server_ecosystem.yml" "workflow/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_server_ecosystem/workflow_google_server_ecosystem.yml"
