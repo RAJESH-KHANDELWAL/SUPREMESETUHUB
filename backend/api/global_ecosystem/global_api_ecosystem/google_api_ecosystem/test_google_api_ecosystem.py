@@ -1087,12 +1087,30 @@ def test_google_search_console_manager_separates_official_api_from_live_status()
     "google_youtube_kids_api_ecosystem",
     "google_youtube_music_api_ecosystem",
 ])
-def test_unmapped_api_scope(folder):
+def test_product_api_scope(folder):
     import json
 
     path = Path(__file__).resolve().parent / folder / "catalog_scope.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     assert data["product"]["name"]
     assert data["official_sources"]
-    assert data["mapping_status"] == "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED"
-    assert data["ecosystem"] == ["api"]
+    mapped = {
+        "google_ads_api_ecosystem": {"api"},
+        "google_search_console_api_ecosystem": {"api"},
+        "google_analytics_api_ecosystem": {"data_api", "admin_api"},
+        "google_business_profile_api_ecosystem": {
+            "account_management", "business_information", "performance", "notifications", "legacy",
+        },
+    }
+    if folder in mapped:
+        assert data["mapping_status"] == "OFFICIAL_TECHNICAL_EVIDENCE_FOUND"
+        assert sorted(data["ecosystem"]) == sorted(mapped[folder])
+        assert any(
+            source.get("source_owner") == "Google"
+            and source.get("url", "").startswith("https://developers.google.com/")
+            and source.get("evidence")
+            for source in data["official_sources"]
+        )
+    else:
+        assert data["mapping_status"] == "SOURCE_LISTED_NOT_TECHNICALLY_MAPPED"
+        assert data["ecosystem"] == ["api"]
