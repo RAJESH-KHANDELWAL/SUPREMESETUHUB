@@ -162,5 +162,10 @@
     "consent_required_where_applicable": true
   },
   "mapping_rule": "Map each offering only to technically and officially evidenced applicable layers; do not force every product into every layer.",
-  "status": "ARCHITECTURE_REGISTERED_NOT_LIVE_CONNECTED"
+  "status": "ARCHITECTURE_REGISTERED_NOT_LIVE_CONNECTED",
+  "governance": {
+    "classification": "REPOSITORY_DEFINED_GROUPING_OF_GOOGLE_PUBLISHED_POLICIES",
+    "master": "backend/global_ecosystem/google_ecosystem/google_master_governance_ecosystem/official_sources.json",
+    "provider": "backend/global_ecosystem/google_ecosystem/google_provider_governance_ecosystem/official_sources.json"
+  }
 }

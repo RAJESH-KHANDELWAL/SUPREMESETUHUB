@@ -1,0 +1,25 @@
+{
+  "publisher": "Google",
+  "verified_on": "2027-01-01",
+  "sources": [
+    {
+      "url": "https://developers.google.com/terms/api-services-user-data-policy",
+      "published_updated": "2024-02-15",
+      "topics": [
+        "disclosure",
+        "minimum permissions",
+        "secure data handling"
+      ]
+    },
+    {
+      "url": "https://developers.google.com/identity/protocols/oauth2/policies",
+      "published_updated": "2026-08-05",
+      "topics": [
+        "client registration",
+        "token security",
+        "scope minimization",
+        "consent"
+      ]
+    }
+  ]
+}

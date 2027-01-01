@@ -1,0 +1,15 @@
+{
+  "publisher": "Google",
+  "verified_on": "2027-01-01",
+  "sources": [
+    {
+      "url": "https://policies.google.com/terms",
+      "published_effective": "2026-07-30",
+      "topics": [
+        "service terms",
+        "acceptable conduct",
+        "service-specific terms"
+      ]
+    }
+  ]
+}
