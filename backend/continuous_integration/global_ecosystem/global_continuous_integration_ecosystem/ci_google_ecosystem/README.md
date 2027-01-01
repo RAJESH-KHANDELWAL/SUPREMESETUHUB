@@ -3,6 +3,7 @@
 The main runner is `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py`. Its PHP counterpart runs both languages with `all` and PHP alone with `php`. Run from the repository root with the backend dependencies installed.
 
 ```bash
+python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py layout
 python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py all
 php backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.php php
 python backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/test_google_ecosystem.py

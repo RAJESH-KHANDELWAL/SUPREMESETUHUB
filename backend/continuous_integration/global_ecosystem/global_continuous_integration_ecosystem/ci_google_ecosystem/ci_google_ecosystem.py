@@ -45,6 +45,8 @@ def compare(actual, expected, context):
 
 
 def config(path):
+    import yaml
+
     return yaml.safe_load(require(path).read_text(encoding="utf-8"))
 
 
@@ -116,8 +118,6 @@ def check_core():
 
 
 def validate_layout():
-    import yaml
-    globals()['yaml'] = yaml
     check_layer(Path())
     check_layer(Path('backend'))
     check_core()

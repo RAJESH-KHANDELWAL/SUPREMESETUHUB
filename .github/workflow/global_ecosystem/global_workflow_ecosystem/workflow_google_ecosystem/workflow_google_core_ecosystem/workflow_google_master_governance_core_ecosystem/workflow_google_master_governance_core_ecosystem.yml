@@ -123,12 +123,12 @@ jobs:
         run: python -m pip install "PyYAML>=6.0.2,<7"
       - name: Validate registered master references offline
         run: python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_core_ecosystem/validate_governance.py master
-      - name: Verify all three backend workflow copies
+      - name: Verify all six root and backend workflow copies
         shell: bash
         run: |
           set -euo pipefail
           package=workflow_google_master_governance_core_ecosystem
-          for base in backend/workflow backend/.github/workflow backend/.github/workflows; do
+          for base in workflow .github/workflow .github/workflows backend/workflow backend/.github/workflow backend/.github/workflows; do
             core="$base/global_ecosystem/global_workflow_ecosystem/workflow_google_ecosystem/workflow_google_core_ecosystem"
             cmp ".github/workflows/$package.yml" "$core/$package/$package.yml"
           done
@@ -231,4 +231,4 @@ jobs:
       - name: Validate both Google indexes and Core managers
         run: |
           python -m pip install "PyYAML>=6.0.2,<7"
-          python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/validate_layout.py
+          python backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_google_ecosystem/ci_google_ecosystem.py layout
