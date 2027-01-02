@@ -1,0 +1,23 @@
+{
+  "name": "webpress",
+  "stage": "foundation",
+  "production_ready": false,
+  "implemented": [
+    "local content repository",
+    "draft and publish",
+    "plain text HTML rendering"
+  ],
+  "planned": [
+    "server",
+    "admin",
+    "editor",
+    "theme",
+    "plugin",
+    "api",
+    "media",
+    "security",
+    "seo",
+    "app",
+    "business"
+  ]
+}
