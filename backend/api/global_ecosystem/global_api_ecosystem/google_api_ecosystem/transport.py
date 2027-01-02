@@ -34,6 +34,11 @@ class _NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def urlopen(request: Request, *, timeout: float):
+    """Open a single request with redirects disabled, preserving the test hook."""
+    return build_opener(_NoRedirect()).open(request, timeout=timeout)
+
+
 def _urllib_transport(
     method: str,
     url: str,
@@ -43,7 +48,7 @@ def _urllib_transport(
 ) -> dict[str, Any]:
     request = Request(url, data=body, headers=headers, method=method)
     try:
-        with build_opener(_NoRedirect()).open(request, timeout=timeout) as response:
+        with urlopen(request, timeout=timeout) as response:
             raw = response.read(MAX_RESPONSE_BODY_BYTES + 1)
             if len(raw) > MAX_RESPONSE_BODY_BYTES:
                 raise GoogleAPIRequestError("GOOGLE_API_RESPONSE_TOO_LARGE")
