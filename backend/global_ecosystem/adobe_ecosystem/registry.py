@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from threading import RLock
-from .models import AdobeCapability
+from .model import AdobeCapability
 
 
 class AdobeCapabilityRegistry:

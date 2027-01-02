@@ -215,7 +215,7 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 
 ## Adobe Stock API family integration — 2026-12-21
 
-- Added `adobe_stock_api_ecosystem/` using the existing Adobe family folder convention: `api_contract.json`, `manager.py`, `manager.php`, `README.md`, `__init__.py`, and `test/test_contract.py`.
+- Added `adobe_stock_api_ecosystem/` using the existing Adobe family folder convention: `api_contract.json`, `manager.py`, `manager.php`, `README.md`, and `__init__.py`.
 - Contract registered 14 documented method/path operations across 10 distinct paths. Method breakdown: GET 10, POST 3, DELETE 1. The audit source remains `adobe_stock_api_endpoint_audit.json`.
 - Registered Adobe Stock as the tenth selected family in `adobe_api_ecosystem.py` and `official_api_catalog_inventory.json`. Selected-scope totals are now **10 families / 176 endpoint records** (162 existing + 14 Stock).
 - Authentication boundaries are recorded per operation: required `x-api-key` and `x-Product`; bearer token optional for search/metadata/category operations and required for licensing/member/Enterprise report operations; download uses the token query parameter on Adobe's returned download URL.
@@ -230,7 +230,7 @@ Next implementation work: resolve family boundaries, enumerate all official oper
 - Added dedicated `adobe_stock_api_ecosystem/client.py` and `client.php`. Stock does not reuse the shared OAuth-only transport because its search/metadata calls can omit bearer auth, licensing/member/report operations require it, and downloads use a separate host with a token query parameter.
 - Both clients enforce the operation catalog, required `x-api-key` and `x-Product` headers, per-operation bearer-token rules, safe path substitution and Stock host allowlisting. The download operation requires the exact Adobe-returned HTTPS download URL, sends the token as a query parameter and does not send an Authorization header.
 - Both clients disable automatic redirects and automatic retries. This prevents accidental credential forwarding and blind repetition of licensing or report mutations. No API request is sent by creating or testing these clients.
-- Added offline Python client tests and a PHP client contract test. Existing Adobe CI test discovery recursively includes `test_*.py` and `test_contract.php`, so the new tests are part of the normal Adobe CI suites.
+- Offline Adobe Stock client and contract checks run in `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_api_ecosystem/` with the other API families.
 - The current Adobe master CI run for the preceding commit was observed queued/pending because no runner had started the job. The new commit triggers the same workflow; test results must be checked after GitHub assigns a runner.
 - Account entitlement, Developer Console product access, credentials, scopes, live token issuance and live Stock API access remain **NOT VERIFIED**.
 

@@ -1,0 +1,58 @@
+name: ADOBE ECOSYSTEM
+
+on:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      suite:
+        description: Adobe offline suite to check
+        type: string
+        default: all
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Adobe paths, Python and PHP
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CI_BASE: continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem
+      SUITE: ${{ inputs.suite || 'all' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+          tools: none
+      - name: Install offline test dependencies
+        run: python -m pip install "pytest>=8,<9" "PyYAML>=6,<7"
+      - name: Check CI paths and all six workflow mirrors
+        run: |
+          python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_master_governance_core_ecosystem/ci_adobe_master_governance_core_ecosystem.py
+          php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_master_governance_core_ecosystem/ci_adobe_master_governance_core_ecosystem.php
+      - name: Select Adobe entry point
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$SUITE" in
+            all) runner="$CI_BASE/ci_adobe_ecosystem" ;;
+            core|api|engine|database|provider|provider_api|storage)
+              name="ci_adobe_${SUITE}_ecosystem"
+              runner="$CI_BASE/$name/$name" ;;
+            provider_governance_core) runner="continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_provider_governance_core_ecosystem/ci_adobe_provider_governance_core_ecosystem" ;;
+            *) echo "Unknown Adobe suite" >&2; exit 2 ;;
+          esac
+          echo "RUNNER=$runner" >> "$GITHUB_ENV"
+      - name: Python offline checks
+        run: python "$RUNNER.py"
+      - name: PHP offline checks
+        if: ${{ !cancelled() && env.RUNNER != '' }}
+        run: php "$RUNNER.php"

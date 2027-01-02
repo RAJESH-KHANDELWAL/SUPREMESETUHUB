@@ -1,21 +1,14 @@
-#!/usr/bin/env python3
-"""Run the complete offline Adobe API contract and shared-transport test suite."""
+"""Run Adobe api checks from any working directory."""
+
 from pathlib import Path
 import subprocess
 import sys
 
-ROOT = Path(__file__).resolve().parents[6]
-API_ROOT = ROOT / "backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem"
-TEST = ROOT / "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_api_ecosystem/test_adobe_api_ecosystem.py"
 
-if not API_ROOT.is_dir() or not TEST.is_file():
-    print("Missing Adobe API package or global test entry point.", file=sys.stderr)
-    raise SystemExit(2)
-
-raise SystemExit(
-    subprocess.run(
-        [sys.executable, "-m", "pytest", "-q", "--import-mode=importlib", str(API_ROOT), str(TEST)],
-        cwd=ROOT,
-        check=False,
-    ).returncode
-)
+if __name__ == "__main__":
+    root = Path(__file__).resolve().parents[6]
+    runner = (
+        root
+        / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py"
+    )
+    raise SystemExit(subprocess.call([sys.executable, str(runner), "api", *sys.argv[1:]], cwd=root))

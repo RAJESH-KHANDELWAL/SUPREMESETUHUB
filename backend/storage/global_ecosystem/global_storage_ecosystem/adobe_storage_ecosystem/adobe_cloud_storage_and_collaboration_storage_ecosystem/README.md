@@ -13,11 +13,10 @@
 - `ecosystem_manifest.json` — canonical machine-readable package manifest
 - `ecosystem_models.py` — typed category metadata record
 - `ecosystem_service.py` — category readiness and health contract
-- `models/record.py` — canonical model export
+- `model/record.py` — canonical model export
 - `php/adobe_cloud_storage_and_collaboration_storage_ecosystem.php` — PHP metadata reader
-- `schemas/manifest.schema.json` — manifest validation schema
+- `schema/manifest.schema.json` — manifest validation schema
 - `service.py` — Adobe-specific metadata/readiness service
-- `tests/test_foundation.py` — offline package tests
 
 Adobe-specific adapter contract, metadata registry and legacy compatibility modules are retained where present.
 

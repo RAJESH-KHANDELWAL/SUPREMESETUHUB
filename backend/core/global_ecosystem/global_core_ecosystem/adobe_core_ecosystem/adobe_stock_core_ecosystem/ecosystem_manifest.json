@@ -10,13 +10,12 @@
     "authentication",
     "capabilities",
     "docs",
-    "events",
+    "event",
     "lifecycle",
-    "models",
-    "schemas",
+    "model",
+    "schema",
     "security",
-    "services",
-    "tests"
+    "services"
   ],
   "live_connection_verified": false,
   "credentials_configured": false

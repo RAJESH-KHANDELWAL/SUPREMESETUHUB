@@ -7,7 +7,7 @@ Adobe Stock REST API family for SUPREMESETUHUB.
 - `api_contract.json` — 14 documented method/path operations across 10 distinct paths.
 - `client.py` and `client.php` — dedicated request clients with per-operation authentication, host validation, safe path substitution, no automatic retries, and redirect protection.
 - `manager.py` and `manager.php` — contract metadata and readiness managers; they do not make network calls.
-- `test/test_contract.py`, `test/test_client.py`, and `test/test_contract.php` — offline contract, client-policy, and PHP integration-seam tests.
+- Offline Adobe Stock client and contract checks run in `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_api_ecosystem/` with the other API families.
 - Parent audit: `../adobe_stock_api_endpoint_audit.json`.
 
 ## Authentication

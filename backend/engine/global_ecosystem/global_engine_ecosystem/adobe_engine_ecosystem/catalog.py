@@ -1,5 +1,5 @@
 """Independent ENGINE catalog for ADOBE."""
-from .models import EngineDescriptor
+from .model import EngineDescriptor
 PROVIDER = "ADOBE"
 CHILD_ECOSYSTEMS = [
     "ADOBE ACROBAT SIGN",

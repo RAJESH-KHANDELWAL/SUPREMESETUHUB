@@ -24,9 +24,9 @@ The Business snapshot retains the Semrush card as a partner listing, not an Adob
 - Classification: 20 official product/product-family/service identities (including XD in maintenance mode) and 12 shared capability/platform domains. These are not 32 separate commercial SKUs.
 
 ## Package-directory reconciliation
-The Core package contains 106 direct-child directories:
+The Core package contains 105 direct-child directories:
 - 103 product-named directories.
-- `php/` and singular `test/` support directories.
+- The `php/` support directory.
 - `adobe_provider_governance_core_ecosystem/` provider-governance package.
 
 The reconciliation inventory records 71 product-named metadata-only adapters outside the canonical catalog. These have product-aware Python/PHP metadata managers, but are not complete product implementations or live integrations. Nineteen former alias/subproduct/capability folders were consolidated; their identity, evidence and canonical targets remain in `ADOBE_PRODUCT_ALIAS_REGISTRY.json`.
@@ -44,13 +44,11 @@ All 16 versioned/legacy/lifecycle-review entries have been reviewed against Adob
 HTTP Dynamic Streaming remains `LIFECYCLE_UNCONFIRMED`. Adobe technical documentation references HDS, but those references do not establish a current standalone product-support policy or an EOL date.
 
 ## Test and CI evidence
-- Root Core tests: `test_adobe_core_ecosystem.py`, `test_official_adobe_catalogs.py`, and `test_adobe_product_alias_registry.py`.
-- Additional internal tests are in singular `test/`, including official-source registry and 71-manager regression coverage.
+- Python and PHP checks for domain contracts, aliases, sources, manifests and 71 metadata managers now run from `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_core_ecosystem/`.
 - Central Python/PHP launchers are in `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/`.
 - Root/backend CI runners are mirrored under the global CI paths.
 - Baseline main CI: run **50332783349** (run number **127**) on commit `2ac0f697971d94d1325d27475165d523c2842f8d` passed all three jobs.
 - PR #963 validation: Adobe Ecosystem Master CI run **50334356472** (run number **128**) on head `b6ee7fcabf7f61b36eebd7556047d0c4db3eb4e4` passed Python regression, PHP syntax/contracts and root-to-backend parity before merge. That exact PR head was merged to `main` as `cd5947332b72478c3d03b3e0ef78bc4ca8d4a242`.
-- Six mirrored Adobe Core workflow files have identical blob SHA `09fa2e00b16fce20fe317abdb3a0adb4d7728441`.
 
 ## Remaining closure work
 1. Refresh the global and Business catalog snapshots atomically from one retrieval window.

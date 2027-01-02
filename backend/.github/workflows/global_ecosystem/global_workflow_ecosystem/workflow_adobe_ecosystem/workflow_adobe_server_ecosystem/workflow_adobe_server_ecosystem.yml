@@ -5,12 +5,14 @@ on:
     paths:
       - "backend/server/global_ecosystem/global_server_ecosystem/adobe_server_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/**"
       - "**/workflow_adobe_server_ecosystem.yml"
   pull_request:
     branches: [main]
     paths:
       - "backend/server/global_ecosystem/global_server_ecosystem/adobe_server_ecosystem/**"
       - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/**"
+      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/**"
       - "**/workflow_adobe_server_ecosystem.yml"
   workflow_dispatch:
 permissions:
@@ -21,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Confirm server CI remains explicitly scaffold-only
         shell: bash
         run: |

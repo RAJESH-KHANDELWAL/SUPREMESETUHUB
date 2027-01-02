@@ -1,19 +1,13 @@
-# Adobe Ecosystem Tests
+# Adobe offline tests
 
-The repository-level Adobe test paths mirror the canonical Backend test entry points.
-The root Python and PHP launchers delegate to the corresponding Backend launchers, so
-the test implementation remains single-source and does not drift.
+The root launchers delegate to `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/`. Each suite keeps Python and PHP together in its own folder.
+Python uses pytest. PHP runs each suite in an isolated process and returns a failure if any suite fails.
 
-## Adobe API test paths
+```sh
+python test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_ecosystem.py
+php test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_ecosystem.php
+```
 
-- Python: `py/py_adobe_api_ecosystem/test_adobe_api_ecosystem.py`
-- PHP: `php/php_adobe_api_ecosystem/test_adobe_api_ecosystem.php`
-
-## Central entry points
-
-- Python: `py/py_adobe_ecosystem.py`
-- PHP: `php/php_adobe_ecosystem.php`
-
-The Backend contains the canonical Adobe API implementation and test suites.
-A passing offline test does not establish Adobe account entitlement, production
-credentials, live API connectivity, or production readiness.
+Append `core`, `api`, `engine`, `database`, `provider`, `provider_api` or `storage` to select one suite.
+For example, run `python test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_api_ecosystem/test_adobe_api_ecosystem.py` for API checks alone.
+The database checks cover the scaffold. The account, network and storage checks are offline.

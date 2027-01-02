@@ -1,0 +1,14 @@
+name: ADOBE PROVIDER ECOSYSTEM CI
+
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    uses: ./.github/workflows/workflow_adobe_ecosystem.yml
+    with:
+      suite: provider

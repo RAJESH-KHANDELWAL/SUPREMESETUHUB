@@ -1,20 +1,13 @@
-# Adobe Ecosystem — Global Continuous Integration Entry Points
+# Adobe CI
 
-This is the repository-level Adobe CI entry point. The canonical execution authority is maintained at:
+Run these commands at the repository root.
 
-`backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem/`
-
-Run the complete implemented Adobe suite:
-
-```bash
+```sh
 python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py all
 php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.php all
 ```
 
-Run the core suite only:
-
-```bash
-python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py core
-```
-
-The root Python and PHP entry points delegate to the backend canonical runners. Category CI definitions remain organized in this directory. Checks are offline by default; passing them does not establish live Adobe API authentication, account entitlements, or service connectivity.
+The root entry points invoke the backend runners and propagate failures in GitHub Actions and locally.
+Select one suite with `core`, `api`, `engine`, `database`, `provider`, `provider_api` or `storage`.
+The PHP runner also lints the API package for all, API and provider checks.
+Core governance checks the workflow copies and test paths. Cloud and Server have documentation checks only.

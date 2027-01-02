@@ -14,10 +14,10 @@ Canonical Adobe storage-domain catalog and category package collection, aligned 
 - `taxonomy/adobe_storage_taxonomy.json`: canonical grouped taxonomy.
 - `adobe_storage_capability_matrix.json`: product/API boundaries and capability notes.
 - `php/AdobeStorageCatalog.php`: PHP metadata interface.
-- `tests/`: offline foundation and taxonomy tests.
+- Offline category, catalog and taxonomy tests run in `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_storage_ecosystem/`.
 
 ## Category package layout
-Each category follows the Google category-package baseline: `README.md`, `__init__.py`, `api/`, `ecosystem_config.py`, `ecosystem_manifest.json`, `ecosystem_models.py`, `ecosystem_service.py`, `models/`, `php/`, `schemas/`, `service.py`, and `tests/`.
+Each category follows the Google category-package baseline: `README.md`, `__init__.py`, `api/`, `ecosystem_config.py`, `ecosystem_manifest.json`, `ecosystem_models.py`, `ecosystem_service.py`, `model/`, `php/`, `schema/`, and `service.py`.
 
 Adobe-specific adapter contracts, metadata registries and legacy compatibility modules are retained where useful.
 

@@ -1,6 +1,6 @@
 """Thread-safe in-memory metadata registry; production persistence belongs in central DB."""
 from threading import RLock
-from .models import StorageObjectRecord
+from .model import StorageObjectRecord
 class StorageMetadataRegistry:
     def __init__(self): self._records={}; self._lock=RLock()
     def register(self,record:StorageObjectRecord)->dict:

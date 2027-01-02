@@ -18,12 +18,11 @@ This package owns product identity, capability metadata, lifecycle state, policy
 - `authentication/`
 - `capabilities/`
 - `docs/`
-- `events/`
+- `event/`
 - `lifecycle/`
-- `models/`
-- `schemas/`
+- `model/`
+- `schema/`
 - `security/`
 - `services/`
-- `tests/`
 
 See `ecosystem_manifest.json` for machine-readable metadata.

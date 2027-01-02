@@ -1,8 +1,14 @@
-#!/usr/bin/env python3
+"""Run Adobe engine checks from any working directory."""
+
 from pathlib import Path
-import subprocess, sys
-ROOT = Path(__file__).resolve().parents[6]
-TEST = ROOT / "backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/py/py_adobe_engine_ecosystem/test_adobe_engine_ecosystem.py"
-if not TEST.is_file():
-    print(f"Missing Adobe ENGINE test: {TEST}", file=sys.stderr); raise SystemExit(2)
-raise SystemExit(subprocess.run([sys.executable, "-m", "pytest", "-q", "--import-mode=importlib", str(TEST)], cwd=ROOT, check=False).returncode)
+import subprocess
+import sys
+
+
+if __name__ == "__main__":
+    root = Path(__file__).resolve().parents[6]
+    runner = (
+        root
+        / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_ecosystem.py"
+    )
+    raise SystemExit(subprocess.call([sys.executable, str(runner), "engine", *sys.argv[1:]], cwd=root))

@@ -18,12 +18,10 @@ Adobe Core is the provider-level control plane for Adobe product-family identiti
 - `module_service.py`: shared Core facade.
 - `orchestrator.py`: discovery, domain inventory, health and dependency metadata.
 - `service.py`: public ecosystem status.
-- `test_adobe_core_ecosystem.py`: structural and behavior tests.
-- `test_official_adobe_catalogs.py`: official product/API catalog and source-registry tests.
-- `test/`: additional source-registry unit tests.
+- Python and PHP checks for domain contracts, aliases, sources, manifests and 71 metadata managers now run from `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_core_ecosystem/`.
 
 ## Package reconciliation — main branch, 2026-12-18
-- 106 direct-child directories remain after consolidation: 103 product-named folders, `php/`, `test/`, and the provider-governance package.
+- 105 direct-child directories remain after consolidation: 103 product-named folders, `php/`, and the provider-governance package.
 - The catalog maps 32 canonical entries to 32 existing package directories.
 - 71 product-named metadata-only adapters remain outside the canonical catalog.
 - 19 alias/subproduct/capability folders were consolidated into existing canonical parent packages. Their identities, classifications, evidence and canonical targets are preserved in `ADOBE_PRODUCT_ALIAS_REGISTRY.json` and `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.

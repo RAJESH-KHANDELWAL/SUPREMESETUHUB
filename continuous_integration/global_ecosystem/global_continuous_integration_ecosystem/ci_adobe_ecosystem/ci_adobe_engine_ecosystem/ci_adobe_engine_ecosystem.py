@@ -1,9 +1,14 @@
-#!/usr/bin/env python3
-"""Root Adobe ENGINE CI entry point; delegates to backend."""
+"""Run Adobe ecosystem checks from any working directory."""
+
 from pathlib import Path
-import subprocess, sys
-ROOT = Path(__file__).resolve().parents[5]
-RUNNER = ROOT / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_engine_ecosystem/ci_adobe_engine_ecosystem.py"
-if not RUNNER.is_file():
-    print(f"Missing backend Adobe ENGINE CI runner: {RUNNER}", file=sys.stderr); raise SystemExit(2)
-raise SystemExit(subprocess.run([sys.executable, str(RUNNER), *sys.argv[1:]], cwd=ROOT, check=False).returncode)
+import subprocess
+import sys
+
+
+if __name__ == "__main__":
+    root = Path(__file__).resolve().parents[5]
+    runner = (
+        root
+        / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_engine_ecosystem/ci_adobe_engine_ecosystem.py"
+    )
+    raise SystemExit(subprocess.call([sys.executable, str(runner), *sys.argv[1:]], cwd=root))

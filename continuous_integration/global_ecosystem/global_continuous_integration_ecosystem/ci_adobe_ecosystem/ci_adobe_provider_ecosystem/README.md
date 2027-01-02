@@ -1,5 +1,12 @@
-# ADOBE PROVIDER ECOSYSTEM CI
+# Adobe Provider CI
 
-Repository-root Python and PHP entry points delegate to the canonical implementation in `backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/`.
+Check provider configuration, governance and entitlement status without sending requests.
 
-Offline mode validates Adobe provider API contracts using dedicated Python and PHP regression suites. It does not claim live Adobe credentials, product entitlements, or live API connectivity. No live requests are made.
+From the repository root, run both commands.
+
+```sh
+python continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/ci_adobe_provider_ecosystem.py
+php continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/ci_adobe_provider_ecosystem.php
+```
+
+Tests live under `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_provider_ecosystem/`. Passing the suite does not verify a live Adobe connection.

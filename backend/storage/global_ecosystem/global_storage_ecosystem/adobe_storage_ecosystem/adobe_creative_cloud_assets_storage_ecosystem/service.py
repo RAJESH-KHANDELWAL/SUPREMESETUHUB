@@ -1,6 +1,6 @@
 """Adobe-specific metadata/readiness service; no remote file operations."""
 from .ecosystem_service import CategoryEcosystemService
-from .models import StorageObjectRecord
+from .model import StorageObjectRecord
 from .registry import StorageMetadataRegistry
 
 ECOSYSTEM_ID = "creative_cloud_assets"

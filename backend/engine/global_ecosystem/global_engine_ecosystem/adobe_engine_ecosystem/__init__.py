@@ -1,2 +1,2 @@
-"""ENGINE-owned namespace: adobe_api_ecosystem."""
+"""ENGINE-owned namespace: adobe_engine_ecosystem."""
 LAYER = "ENGINE"

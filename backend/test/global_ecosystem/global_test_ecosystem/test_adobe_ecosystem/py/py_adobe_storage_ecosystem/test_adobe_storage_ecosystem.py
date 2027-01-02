@@ -1,2 +1,0 @@
-from backend.storage.global_ecosystem.global_storage_ecosystem.adobe_storage_ecosystem.tests.test_adobe_storage_ecosystem import *
-from backend.storage.global_ecosystem.global_storage_ecosystem.adobe_storage_ecosystem.tests.test_adobe_storage_catalog_api import *

@@ -1,11 +1,14 @@
-#!/usr/bin/env python3
-"""Repository-root entry point for Adobe Provider Ecosystem CI."""
+"""Run Adobe ecosystem checks from any working directory."""
+
 from pathlib import Path
-import runpy
+import subprocess
 import sys
 
-runner = Path(__file__).resolve().parents[5] / "backend" / "continuous_integration" / "global_ecosystem" / "global_continuous_integration_ecosystem" / "ci_adobe_ecosystem" / "ci_adobe_provider_ecosystem" / "ci_adobe_provider_ecosystem.py"
-if not runner.is_file():
-    raise SystemExit(f"Backend Adobe Provider Ecosystem CI runner is missing: {runner}")
-sys.argv[0] = str(runner)
-runpy.run_path(str(runner), run_name="__main__")
+
+if __name__ == "__main__":
+    root = Path(__file__).resolve().parents[5]
+    runner = (
+        root
+        / "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_provider_ecosystem/ci_adobe_provider_ecosystem.py"
+    )
+    raise SystemExit(subprocess.call([sys.executable, str(runner), *sys.argv[1:]], cwd=root))

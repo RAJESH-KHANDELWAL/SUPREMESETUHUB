@@ -13,7 +13,7 @@
 - Product classification: 20 official Adobe product/product-family/service identities (including XD in maintenance mode) and 12 shared capability/platform domains.
 
 ## Package reconciliation
-- Direct-child directories: 106 = 103 product-named directories + `php/` + `test/` + provider-governance package.
+- Direct-child directories: 105 = 103 product-named directories + `php/` + provider-governance package.
 - 19 alias/subproduct/capability directories were consolidated; their identities, evidence and canonical targets remain in `ADOBE_PRODUCT_ALIAS_REGISTRY.json`.
 - 71 remaining product-named directories have product-aware metadata adapters. These expose identity, classification, provenance and readiness metadata; they are not full product implementations.
 - Lifecycle review: 16/16 entries reviewed — 6 current/supported-version references, 8 legacy/ended references, 1 external-maintenance reference (Adobe Content Server/Wipro), and 1 unconfirmed lifecycle (HTTP Dynamic Streaming).
@@ -21,14 +21,10 @@
 - Exact counts and per-entry evidence are in `ADOBE_CORE_PACKAGE_RECONCILIATION.json`.
 
 ## Test layout and CI
-- Internal Core tests use the singular `test/` directory.
-- Root-level Core regression tests remain `test_adobe_core_ecosystem.py`, `test_official_adobe_catalogs.py`, and `test_adobe_product_alias_registry.py`.
+- Python and PHP checks for domain contracts, aliases, sources, manifests and 71 metadata managers now run from `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_core_ecosystem/`.
 - The central Python and PHP launchers are under `backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/`.
-- Python CI runs the central launcher, alias-registry regression, and complete Core `test/` directory once; it does not separately rerun test modules already imported by the central launcher.
-- PHP CI runs the central PHP contract launcher and the 71-manager PHP contract suite once.
 - Baseline main CI: run **50332783349** (run number **127**) on commit `2ac0f697971d94d1325d27475165d523c2842f8d` passed all three jobs.
 - PR #963 validation: Adobe Ecosystem Master CI run **50334356472** (run number **128**) on head `b6ee7fcabf7f61b36eebd7556047d0c4db3eb4e4` passed Python regression, PHP syntax/contracts and root-to-backend parity before merge. That exact PR head was merged to `main` as `cd5947332b72478c3d03b3e0ef78bc4ca8d4a242`.
-- Six mirrored Adobe Core workflow files have identical blob SHA `09fa2e00b16fce20fe317abdb3a0adb4d7728441`.
 
 ## Data authority and runtime boundary
 - The source registry enforces `ADOBE_FIRST_PARTY_ONLY`; GitHub is code hosting/CI, not an Adobe product-data authority.
