@@ -14,6 +14,7 @@ from backend.supreme.config import (
 
 from backend.authentication import AuthenticationService
 from backend.supreme.capability_registry import get_capability_catalog
+from backend.supreme.system_work import STAGES, WorkRequest, plan_work, work_catalog
 from backend.supreme.control import SupremeControlService
 from backend.supreme.controller import SupremeController
 
@@ -274,6 +275,22 @@ def supreme_capabilities():
         "dashboard": "SUPREME",
         "access": "SUPREME_OWNER",
     }
+
+
+@router.get("/work")
+def supreme_work_catalog():
+    """List registered services, task combinations and required input labels."""
+    return {"stages": STAGES, "systems": work_catalog()}
+
+
+@router.post("/work/plan")
+def supreme_work_plan(request: WorkRequest):
+    """Prepare a proposal for owner review without sending or storing any data."""
+    try:
+        return plan_work(request)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
 
 class SupremeControlCommandRequest(BaseModel):
     command: str = Field(min_length=1, max_length=80)
