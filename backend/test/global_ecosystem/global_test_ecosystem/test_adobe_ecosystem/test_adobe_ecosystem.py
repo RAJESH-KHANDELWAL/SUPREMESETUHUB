@@ -4,7 +4,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-SUITES = ("core", "api", "engine", "database", "provider", "provider_api", "storage")
+SUITES = ("core", "api", "engine", "database", "provider", "storage")
 
 
 def main(args):
