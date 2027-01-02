@@ -66,10 +66,6 @@ $pythonSourceIds = array_column($pythonStatus['catalogs'] ?? [], 'source_id');
 $phpSourceIds = array_column($status['catalogs'] ?? [], 'source_id');
 check($phpSourceIds === $pythonSourceIds, 'Root Python/PHP manager official source IDs must match.');
 $allNamespaces = glob($root . '/backend/global_ecosystem/google_ecosystem/google_*_ecosystem', GLOB_ONLYDIR) ?: [];
-$layerNamespaceNames = ['google_core_ecosystem', 'google_api_ecosystem', 'google_engine_ecosystem', 'google_database_ecosystem', 'google_storage_ecosystem', 'google_server_ecosystem'];
-$productNamespaceCount = count(array_filter($allNamespaces, static fn(string $path): bool => !in_array(basename($path), $layerNamespaceNames, true)));
-check($status['existing_product_namespace_count'] === $productNamespaceCount, 'Root PHP namespace count must exclude layer index packages.');
-
 $layerNames = [
     'google_core_ecosystem',
     'google_api_ecosystem',
@@ -79,6 +75,12 @@ $layerNames = [
     'google_database_ecosystem',
     'google_cloud_ecosystem',
 ];
+$governanceNames = ['google_master_governance_ecosystem', 'google_provider_governance_ecosystem'];
+check($status['technical_layer_count'] === count($layerNames), 'Layer count mismatch.');
+check($status['governance_ecosystem_count'] === count($governanceNames), 'Governance count mismatch.');
+check(canonicalize($status['governance']) === canonicalize($pythonStatus['governance']), 'Governance metadata mismatch.');
+$products = array_diff(array_map('basename', $allNamespaces), $layerNames, $governanceNames);
+check($status['existing_product_namespace_count'] === count($products), 'Product count must exclude layers and governance.');
 foreach ($layerNames as $name) {
     $directory = $root . '/backend/global_ecosystem/google_ecosystem/' . $name;
     $pythonStatus = json_decode(runCommand([$python, $directory . '/manager.py'], $root), true);

@@ -4,6 +4,19 @@ Canonical global hierarchy: `backend/global_ecosystem/google_ecosystem/`
 
 This is the top-level Google ecosystem package in SUPREMESETUHUB. It maintains the provider-level product namespace index, official source registry, source-scoped snapshots, inventory manager, technical-layer mapping policy and audit roadmap.
 
+## Where to start
+
+| Location | Purpose |
+|---|---|
+| [Namespace classification](namespace_classification.json) | Directory membership for products, layers and governance |
+| [Gmail](google_gmail_ecosystem/) and [Drive](google_drive_ecosystem/) | Product packages with managers and tests |
+| Other product folders containing only `__init__.py` | Reserved Python import paths. These do not demonstrate service access or implementation. |
+| [Master governance](google_master_governance_ecosystem/) and [provider governance](google_provider_governance_ecosystem/) | Governance references |
+| [Provider manifest](provider_manifest.json) | Seven technical layers, including Cloud |
+| [Official data](google_official_data/) and [runtime](runtime/) | Source records and runtime code |
+
+Use dated audits as historical records. Directory counts describe this project only.
+
 ## Canonical provider architecture
 
 - `GOOGLE_PROVIDER_ARCHITECTURE.md` — seven-layer ownership, canonical paths, evidence rules and security boundaries.
@@ -43,12 +56,5 @@ The managers report repository metadata. They do not imply an authenticated Goog
 
 ## Central CI and test ownership
 
-The provider-level Google ecosystem is validated by the central Google Ecosystem CI workflow rather than a standalone provider workflow.
-
-- Canonical GitHub Actions workflow: `.github/workflows/google-ecosystem.yml`
-- Mirrored workflow definitions: `.github/workflow/test_google_ecosystem/test_google_ecosystem.yml`, `workflow/test_google_ecosystem/test_google_ecosystem.yml`, and `backend/workflow/test_google_ecosystem/test_google_ecosystem.yml`
-- Root CI runner: `continuous_integration/ci_google_ecosystem/`
-- Backend mirror CI runner: `backend/continuous_integration/ci_google_ecosystem/`
-- All provider, inventory, source-sync, runtime-service and subsystem tests live only in `backend/test/test_google_ecosystem/`.
-
-Both CI runners are kept byte-for-byte mirrored. The workflow runs the root and backend entrypoints and checks the mirror copies.
+- [Master governance workflow](../../../.github/workflows/workflow_google_master_governance_core_ecosystem.yml)
+- [Central Google tests](../../test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/)

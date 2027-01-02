@@ -35,7 +35,7 @@
       "catalog_scope.json",
       "manager.py",
       "manager.php",
-      "test_manager.py"
+      "namespace_classification.json"
     ],
     "additional_files": [
       "GOOGLE_ECOSYSTEM_MASTER_BLUEPRINT.md",
@@ -43,16 +43,15 @@
       "official_catalog_manifest.json",
       "official_source_registry.json",
       "official_source_sync.py",
-      "official_inventory.py",
-      "test_official_inventory.py",
-      "test_official_source_sync.py"
+      "official_inventory.py"
     ],
     "manager_behavior": "Read-only metadata by default; remote synchronization only through an explicit method call.",
-    "secrets_policy": "Never store credentials, API keys, OAuth tokens or service-account private keys in source control."
+    "secrets_policy": "Never store credentials, API keys, OAuth tokens or service-account private keys in source control.",
+    "central_test_directory": "backend/test/global_ecosystem/global_test_ecosystem/test_google_ecosystem"
   },
   "verification_status": "DOCUMENTED_METADATA; LIVE_SOURCE_REFRESH_AND_FULL_PRODUCT_LAYER_AUDIT_PENDING",
   "counts": {
-    "existing_product_namespace_folders": 129,
+    "existing_product_namespace_folders": 128,
     "google_engine_direct_product_folders": 64,
     "google_server_direct_namespace_folders": 66,
     "google_cloud_documentation_reference_entries": 188,
