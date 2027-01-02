@@ -1,0 +1,10 @@
+{
+  "name": "code_base_hub",
+  "domain": "Software engineering services",
+  "responsibilities": [
+    "resource planning",
+    "service operations"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
