@@ -1,0 +1,11 @@
+{
+  "name": "global_base_setu_hub",
+  "domain": "International business and expansion",
+  "responsibilities": [
+    "resource planning",
+    "partner integration",
+    "service operations"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
