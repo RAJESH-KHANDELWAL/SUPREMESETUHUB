@@ -47,6 +47,16 @@ class GoogleEcosystemManager:
         from .official_source_sync import sync_all
         return sync_all()
 
+    def product_scope(self, slug: str) -> dict[str, Any]:
+        """Read a registered product reference without contacting Google."""
+        if slug not in self.list_product_namespaces():
+            raise ValueError("Unknown Google product namespace")
+        path = Path(__file__).parent / slug / "catalog_scope.json"
+        scope = json.loads(path.read_text(encoding="utf-8"))
+        if scope.get("slug") != slug:
+            raise ValueError("Product scope mismatch")
+        return scope
+
     def list_product_namespaces(self) -> list[str]:
         return list(self.classification()["products"])
 

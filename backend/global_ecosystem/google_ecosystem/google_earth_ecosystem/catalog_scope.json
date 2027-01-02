@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_earth_ecosystem",
+  "product": "Google Earth",
+  "official_sources": {
+    "reference_url": "https://developers.google.com/maps/documentation/earth/navigate-the-globe"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Google Earth",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

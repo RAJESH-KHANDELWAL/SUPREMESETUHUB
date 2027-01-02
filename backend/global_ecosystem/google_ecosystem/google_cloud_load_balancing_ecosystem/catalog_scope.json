@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_cloud_load_balancing_ecosystem",
+  "product": "Cloud Load Balancing",
+  "official_sources": {
+    "reference_url": "https://cloud.google.com/load-balancing"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Cloud Load Balancing",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

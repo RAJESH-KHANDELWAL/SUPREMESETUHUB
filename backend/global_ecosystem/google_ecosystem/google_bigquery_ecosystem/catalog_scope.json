@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_bigquery_ecosystem",
+  "product": "BigQuery",
+  "official_sources": {
+    "reference_url": "https://cloud.google.com/bigquery"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "BigQuery",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

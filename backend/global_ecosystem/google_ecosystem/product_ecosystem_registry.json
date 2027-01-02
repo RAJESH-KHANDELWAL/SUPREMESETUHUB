@@ -54,12 +54,13 @@
       ]
     }
   ],
-  "rollout_status": "seven_shared_technical_layer_indexes_present; product_by_product_official_evidence_audit_pending",
+  "rollout_status": "product_references_indexed; product_layer_audit_pending",
   "rules": [
     "Each product has its own ecosystem folder.",
     "Shared layers are separate Google architecture packages.",
     "Map applicability per product; use unknown where public evidence is insufficient.",
     "Do not infer private Google internals.",
     "Repository directory counts are not Google's official product count."
-  ]
+  ],
+  "reference_index": "documentation/README.md"
 }

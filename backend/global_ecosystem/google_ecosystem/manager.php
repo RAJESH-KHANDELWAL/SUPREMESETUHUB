@@ -14,6 +14,19 @@ final class GoogleEcosystemManager
     public const ROOT_PATH = 'backend/global_ecosystem/google_ecosystem';
 
     /** @return array<string, mixed> */
+    public function productScope(string $slug): array
+    {
+        $groups = json_decode(file_get_contents(__DIR__ . '/namespace_classification.json'), true, 512, JSON_THROW_ON_ERROR);
+        if (!in_array($slug, $groups['products'], true)) {
+            throw new InvalidArgumentException('Unknown Google product namespace');
+        }
+        $scope = json_decode(file_get_contents(__DIR__ . '/' . $slug . '/catalog_scope.json'), true, 512, JSON_THROW_ON_ERROR);
+        if (($scope['slug'] ?? null) !== $slug) {
+            throw new RuntimeException('Product scope mismatch');
+        }
+        return $scope;
+    }
+
     public function status(): array
     {
         $catalogs = [

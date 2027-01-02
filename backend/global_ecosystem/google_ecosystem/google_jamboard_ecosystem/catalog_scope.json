@@ -1,0 +1,24 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_jamboard_ecosystem",
+  "product": "Jamboard device",
+  "official_sources": {
+    "reference_url": "https://support.google.com/jamboard/answer/14084927"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Jamboard device",
+    "checked_on": "2027-01-02",
+    "scope": "historical_or_legacy",
+    "note": "Jamboard 55-inch device reached end of life on 2024-10-01. This date applies to hardware only."
+  }
+}

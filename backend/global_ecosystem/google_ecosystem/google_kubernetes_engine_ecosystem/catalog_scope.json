@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_kubernetes_engine_ecosystem",
+  "product": "Google Kubernetes Engine",
+  "official_sources": {
+    "reference_url": "https://cloud.google.com/kubernetes-engine"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Google Kubernetes Engine",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

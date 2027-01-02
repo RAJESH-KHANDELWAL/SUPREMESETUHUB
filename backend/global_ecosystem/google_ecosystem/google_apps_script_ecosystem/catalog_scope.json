@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_apps_script_ecosystem",
+  "product": "Apps Script",
+  "official_sources": {
+    "reference_url": "https://developers.google.com/apps-script"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Apps Script",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

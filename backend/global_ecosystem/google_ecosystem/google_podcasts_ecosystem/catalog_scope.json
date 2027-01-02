@@ -1,0 +1,24 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_podcasts_ecosystem",
+  "product": "Google Podcasts",
+  "official_sources": {
+    "reference_url": "https://blog.youtube/news-and-events/migrating-your-podcasts/"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Google Podcasts",
+    "checked_on": "2027-01-02",
+    "scope": "historical_or_legacy",
+    "note": "US discontinuation and migration notice. No global cutoff inferred."
+  }
+}

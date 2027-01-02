@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_art_and_culture_ecosystem",
+  "product": "Google Arts & Culture",
+  "official_sources": {
+    "reference_url": "https://artsandculture.google.com"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Google Arts & Culture",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

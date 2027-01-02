@@ -6,7 +6,8 @@
   "classification": "official_google_product_ecosystem",
   "official_sources": {
     "product_url": "https://www.google.com/drive/",
-    "developer_documentation_url": "https://developers.google.com/drive/api"
+    "developer_documentation_url": "https://developers.google.com/drive/api",
+    "reference_url": "https://developers.google.com/workspace/drive/api"
   },
   "layer_applicability": {
     "CORE": "applicable",
@@ -17,10 +18,15 @@
     "DATABASE": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "source_seeded_not_fully_audited",
+  "evidence_status": "reference_checked_only",
   "notes": [
     "Repository taxonomy is not Google's internal architecture.",
     "Unknown means not verified from public documentation.",
     "No live Google account or infrastructure access is implied."
-  ]
+  ],
+  "reference": {
+    "subject": "Google Drive",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
 }

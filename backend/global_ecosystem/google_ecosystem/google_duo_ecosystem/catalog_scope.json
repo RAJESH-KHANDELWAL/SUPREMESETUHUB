@@ -1,0 +1,24 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_duo_ecosystem",
+  "product": "Legacy Duo calling",
+  "official_sources": {
+    "reference_url": "https://support.google.com/meet/answer/15226472"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Legacy Duo calling",
+    "checked_on": "2027-01-02",
+    "scope": "historical_or_legacy",
+    "note": "Google Meet guidance on the transition from legacy Duo calls."
+  }
+}

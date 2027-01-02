@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_cloud_functions_ecosystem",
+  "product": "Cloud Run functions",
+  "official_sources": {
+    "reference_url": "https://cloud.google.com/functions"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Cloud Run functions",
+    "checked_on": "2027-01-02",
+    "scope": "related_reference"
+  }
+}

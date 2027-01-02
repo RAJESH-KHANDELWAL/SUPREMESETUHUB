@@ -10,12 +10,14 @@ This is the top-level Google ecosystem package in SUPREMESETUHUB. It maintains t
 |---|---|
 | [Namespace classification](namespace_classification.json) | Directory membership for products, layers and governance |
 | [Gmail](google_gmail_ecosystem/) and [Drive](google_drive_ecosystem/) | Product packages with managers and tests |
-| Other product folders containing only `__init__.py` | Reserved Python import paths. These do not demonstrate service access or implementation. |
+| [Product reference index and historical audits](documentation/) | Each product folder has a `catalog_scope.json` with an official reference and evidence boundary. |
 | [Master governance](google_master_governance_ecosystem/) and [provider governance](google_provider_governance_ecosystem/) | Governance references |
 | [Provider manifest](provider_manifest.json) | Seven technical layers, including Cloud |
 | [Official data](google_official_data/) and [runtime](runtime/) | Source records and runtime code |
 
 Use dated audits as historical records. Directory counts describe this project only.
+
+Read any registered product through Python `get_manager().product_scope("google_gmail_ecosystem")` or PHP `$manager->productScope("google_gmail_ecosystem")`. Both read local records only. Unknown layer mappings still need evidence.
 
 ## Canonical provider architecture
 

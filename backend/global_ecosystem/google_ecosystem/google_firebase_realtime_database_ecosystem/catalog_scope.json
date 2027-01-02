@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_firebase_realtime_database_ecosystem",
+  "product": "Firebase Realtime Database",
+  "official_sources": {
+    "reference_url": "https://firebase.google.com/docs/database"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Firebase Realtime Database",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

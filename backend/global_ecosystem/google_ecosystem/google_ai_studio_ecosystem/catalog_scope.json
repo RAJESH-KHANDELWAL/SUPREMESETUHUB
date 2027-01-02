@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_ai_studio_ecosystem",
+  "product": "Google AI Studio",
+  "official_sources": {
+    "reference_url": "https://ai.google.dev/gemini-api/docs/aistudio-build-mode"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Google AI Studio",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

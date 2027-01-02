@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_news_ecosystem",
+  "product": "Google News",
+  "official_sources": {
+    "reference_url": "https://news.google.com"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Google News",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

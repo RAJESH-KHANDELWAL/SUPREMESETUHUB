@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_play_console_ecosystem",
+  "product": "Google Play Console",
+  "official_sources": {
+    "reference_url": "https://play.google.com/console/about"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Google Play Console",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

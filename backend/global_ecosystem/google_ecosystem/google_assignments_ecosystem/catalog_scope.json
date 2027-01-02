@@ -1,0 +1,23 @@
+{
+  "ecosystem": "Google",
+  "slug": "google_assignments_ecosystem",
+  "product": "Assignments",
+  "official_sources": {
+    "reference_url": "https://edu.google.com/workspace-for-education/assignments"
+  },
+  "layer_applicability": {
+    "CORE": "unknown",
+    "API": "unknown",
+    "ENGINE": "unknown",
+    "DATABASE": "unknown",
+    "STORAGE": "unknown",
+    "SERVER": "unknown",
+    "CLOUD": "unknown"
+  },
+  "evidence_status": "reference_checked_only",
+  "reference": {
+    "subject": "Assignments",
+    "checked_on": "2027-01-02",
+    "scope": "product_reference"
+  }
+}

@@ -81,6 +81,16 @@ check($status['governance_ecosystem_count'] === count($governanceNames), 'Govern
 check(canonicalize($status['governance']) === canonicalize($pythonStatus['governance']), 'Governance metadata mismatch.');
 $products = array_diff(array_map('basename', $allNamespaces), $layerNames, $governanceNames);
 check($status['existing_product_namespace_count'] === count($products), 'Product count must exclude layers and governance.');
+foreach ($products as $slug) {
+    $scope = $manager->productScope($slug);
+    check($scope['slug'] === $slug && !empty($scope['official_sources']['reference_url']), 'Invalid reference for ' . $slug);
+}
+try {
+    $manager->productScope('../');
+    throw new RuntimeException('Unexpected product namespace accepted');
+} catch (InvalidArgumentException $expected) {
+    // Only registered product names are accepted.
+}
 foreach ($layerNames as $name) {
     $directory = $root . '/backend/global_ecosystem/google_ecosystem/' . $name;
     $pythonStatus = json_decode(runCommand([$python, $directory . '/manager.py'], $root), true);
