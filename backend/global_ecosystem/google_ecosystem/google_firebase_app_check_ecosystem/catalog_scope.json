@@ -33,5 +33,8 @@
       "evidence_note": "Firebase App Check documented API surface",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "firebaseappcheck"
+  ]
 }

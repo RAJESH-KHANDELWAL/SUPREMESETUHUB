@@ -45,5 +45,8 @@
       "evidence_note": "Event ingestion",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "pubsub"
+  ]
 }

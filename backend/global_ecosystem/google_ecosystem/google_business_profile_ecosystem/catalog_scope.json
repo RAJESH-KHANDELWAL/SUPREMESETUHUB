@@ -33,5 +33,10 @@
       "evidence_note": "Google Business Profile APIs documented API surface",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "mybusinessaccountmanagement",
+    "mybusinessbusinessinformation",
+    "businessprofileperformance"
+  ]
 }

@@ -51,5 +51,8 @@
       "evidence_note": "Virtual machine hosting",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "compute"
+  ]
 }

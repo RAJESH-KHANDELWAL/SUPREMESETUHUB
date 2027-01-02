@@ -2,25 +2,3692 @@
   "schema_version": 1,
   "provider": "Google",
   "catalog_id": "GOOGLE_API_DISCOVERY_DIRECTORY",
-  "source_url": "https://discovery.googleapis.com/discovery/v1/apis",
+  "source_url": "https://www.googleapis.com/discovery/v1/apis",
   "documentation_url": "https://developers.google.com/discovery",
   "list_method": "GET",
   "source_resource": "discovery.apis.list",
-  "retrieved_date": "2026-12-04",
-  "snapshot_status": "LIVE_ENDPOINT_REGISTERED_PAYLOAD_NOT_CAPTURED",
-  "items": [],
+  "retrieved_date": "2027-01-02",
+  "snapshot_status": "OFFICIAL_ENDPOINT_SNAPSHOT",
+  "items": [
+    {
+      "id": "abusiveexperiencereport:v1",
+      "name": "abusiveexperiencereport",
+      "version": "v1",
+      "discoveryRestUrl": "https://abusiveexperiencereport.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "acceleratedmobilepageurl:v1",
+      "name": "acceleratedmobilepageurl",
+      "version": "v1",
+      "discoveryRestUrl": "https://acceleratedmobilepageurl.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "accessapproval:v1",
+      "name": "accessapproval",
+      "version": "v1",
+      "discoveryRestUrl": "https://accessapproval.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "accesscontextmanager:v1",
+      "name": "accesscontextmanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://accesscontextmanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "addressvalidation:v1",
+      "name": "addressvalidation",
+      "version": "v1",
+      "discoveryRestUrl": "https://addressvalidation.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "adexchangebuyer2:v2beta1",
+      "name": "adexchangebuyer2",
+      "version": "v2beta1",
+      "discoveryRestUrl": "https://adexchangebuyer.googleapis.com/$discovery/rest?version=v2beta1",
+      "preferred": true
+    },
+    {
+      "id": "adexperiencereport:v1",
+      "name": "adexperiencereport",
+      "version": "v1",
+      "discoveryRestUrl": "https://adexperiencereport.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "admin:datatransfer_v1",
+      "name": "admin",
+      "version": "datatransfer_v1",
+      "discoveryRestUrl": "https://admin.googleapis.com/$discovery/rest?version=datatransfer_v1",
+      "preferred": false
+    },
+    {
+      "id": "admin:directory_v1",
+      "name": "admin",
+      "version": "directory_v1",
+      "discoveryRestUrl": "https://admin.googleapis.com/$discovery/rest?version=directory_v1",
+      "preferred": false
+    },
+    {
+      "id": "admin:reports_v1",
+      "name": "admin",
+      "version": "reports_v1",
+      "discoveryRestUrl": "https://admin.googleapis.com/$discovery/rest?version=reports_v1",
+      "preferred": true
+    },
+    {
+      "id": "admob:v1beta",
+      "name": "admob",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://admob.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "admob:v1",
+      "name": "admob",
+      "version": "v1",
+      "discoveryRestUrl": "https://admob.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "adsense:v2",
+      "name": "adsense",
+      "version": "v2",
+      "discoveryRestUrl": "https://adsense.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "adsenseplatform:v1alpha",
+      "name": "adsenseplatform",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://adsenseplatform.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "adsenseplatform:v1",
+      "name": "adsenseplatform",
+      "version": "v1",
+      "discoveryRestUrl": "https://adsenseplatform.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "advisorynotifications:v1",
+      "name": "advisorynotifications",
+      "version": "v1",
+      "discoveryRestUrl": "https://advisorynotifications.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "agenciesandbrands:v1",
+      "name": "agenciesandbrands",
+      "version": "v1",
+      "discoveryRestUrl": "https://agenciesandbrands.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "agentidentity:v1alpha",
+      "name": "agentidentity",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://agentidentity.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "agentidentity:v1beta",
+      "name": "agentidentity",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://agentidentity.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "agentidentity:v1",
+      "name": "agentidentity",
+      "version": "v1",
+      "discoveryRestUrl": "https://agentidentity.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "agentidentitycredentials:v1alpha",
+      "name": "agentidentitycredentials",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://agentidentitycredentials.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "agentidentitycredentials:v1beta",
+      "name": "agentidentitycredentials",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://agentidentitycredentials.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "agentidentitycredentials:v1",
+      "name": "agentidentitycredentials",
+      "version": "v1",
+      "discoveryRestUrl": "https://agentidentitycredentials.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "agentregistry:v1alpha",
+      "name": "agentregistry",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://agentregistry.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "agentregistry:v1",
+      "name": "agentregistry",
+      "version": "v1",
+      "discoveryRestUrl": "https://agentregistry.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "aiplatform:v1beta1",
+      "name": "aiplatform",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://aiplatform.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "aiplatform:v1",
+      "name": "aiplatform",
+      "version": "v1",
+      "discoveryRestUrl": "https://aiplatform.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "airquality:v1",
+      "name": "airquality",
+      "version": "v1",
+      "discoveryRestUrl": "https://airquality.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "alertcenter:v1beta1",
+      "name": "alertcenter",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://alertcenter.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": true
+    },
+    {
+      "id": "alloydb:v1alpha",
+      "name": "alloydb",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://alloydb.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "alloydb:v1beta",
+      "name": "alloydb",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://alloydb.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "alloydb:v1",
+      "name": "alloydb",
+      "version": "v1",
+      "discoveryRestUrl": "https://alloydb.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "analyticsadmin:v1alpha",
+      "name": "analyticsadmin",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://analyticsadmin.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "analyticsadmin:v1beta",
+      "name": "analyticsadmin",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://analyticsadmin.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": true
+    },
+    {
+      "id": "analyticsdata:v1beta",
+      "name": "analyticsdata",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://analyticsdata.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": true
+    },
+    {
+      "id": "analyticshub:v1beta1",
+      "name": "analyticshub",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://analyticshub.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "analyticshub:v1",
+      "name": "analyticshub",
+      "version": "v1",
+      "discoveryRestUrl": "https://analyticshub.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "androiddeveloperidstatus:v1",
+      "name": "androiddeveloperidstatus",
+      "version": "v1",
+      "discoveryRestUrl": "https://androiddeveloperidstatus.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "androiddeviceprovisioning:v1",
+      "name": "androiddeviceprovisioning",
+      "version": "v1",
+      "discoveryRestUrl": "https://androiddeviceprovisioning.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "androidenterprise:v1",
+      "name": "androidenterprise",
+      "version": "v1",
+      "discoveryRestUrl": "https://androidenterprise.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "androidmanagement:v1",
+      "name": "androidmanagement",
+      "version": "v1",
+      "discoveryRestUrl": "https://androidmanagement.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "androidpublisher:v3",
+      "name": "androidpublisher",
+      "version": "v3",
+      "discoveryRestUrl": "https://androidpublisher.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "apigateway:v1beta",
+      "name": "apigateway",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://apigateway.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "apigateway:v1",
+      "name": "apigateway",
+      "version": "v1",
+      "discoveryRestUrl": "https://apigateway.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "apigee:v1",
+      "name": "apigee",
+      "version": "v1",
+      "discoveryRestUrl": "https://apigee.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "apihub:v1",
+      "name": "apihub",
+      "version": "v1",
+      "discoveryRestUrl": "https://apihub.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "apikeys:v2",
+      "name": "apikeys",
+      "version": "v2",
+      "discoveryRestUrl": "https://apikeys.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "apim:v1alpha",
+      "name": "apim",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://apim.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": true
+    },
+    {
+      "id": "appengine:v1alpha",
+      "name": "appengine",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://appengine.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "appengine:v1beta",
+      "name": "appengine",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://appengine.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "appengine:v1",
+      "name": "appengine",
+      "version": "v1",
+      "discoveryRestUrl": "https://appengine.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "apphub:v1alpha",
+      "name": "apphub",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://apphub.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "apphub:v1",
+      "name": "apphub",
+      "version": "v1",
+      "discoveryRestUrl": "https://apphub.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "appsmarket:v2",
+      "name": "appsmarket",
+      "version": "v2",
+      "discoveryRestUrl": "https://appsmarket.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "areainsights:v1",
+      "name": "areainsights",
+      "version": "v1",
+      "discoveryRestUrl": "https://areainsights.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "artifactregistry:v1beta1",
+      "name": "artifactregistry",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://artifactregistry.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "artifactregistry:v1beta2",
+      "name": "artifactregistry",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://artifactregistry.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "artifactregistry:v1",
+      "name": "artifactregistry",
+      "version": "v1",
+      "discoveryRestUrl": "https://artifactregistry.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "assuredworkloads:v1beta1",
+      "name": "assuredworkloads",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://assuredworkloads.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "assuredworkloads:v1",
+      "name": "assuredworkloads",
+      "version": "v1",
+      "discoveryRestUrl": "https://assuredworkloads.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "auditmanager:v1",
+      "name": "auditmanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://auditmanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "authorizedbuyersmarketplace:v1alpha",
+      "name": "authorizedbuyersmarketplace",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://authorizedbuyersmarketplace.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "authorizedbuyersmarketplace:v1beta",
+      "name": "authorizedbuyersmarketplace",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://authorizedbuyersmarketplace.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "authorizedbuyersmarketplace:v1",
+      "name": "authorizedbuyersmarketplace",
+      "version": "v1",
+      "discoveryRestUrl": "https://authorizedbuyersmarketplace.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "backupdr:v1beta",
+      "name": "backupdr",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://backupdr.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "backupdr:v1",
+      "name": "backupdr",
+      "version": "v1",
+      "discoveryRestUrl": "https://backupdr.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "baremetalsolution:v2",
+      "name": "baremetalsolution",
+      "version": "v2",
+      "discoveryRestUrl": "https://baremetalsolution.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "batch:v1",
+      "name": "batch",
+      "version": "v1",
+      "discoveryRestUrl": "https://batch.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "beyondcorp:v1alpha",
+      "name": "beyondcorp",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://beyondcorp.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "beyondcorp:v1",
+      "name": "beyondcorp",
+      "version": "v1",
+      "discoveryRestUrl": "https://beyondcorp.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "biglake:v1",
+      "name": "biglake",
+      "version": "v1",
+      "discoveryRestUrl": "https://biglake.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "bigquery:v2",
+      "name": "bigquery",
+      "version": "v2",
+      "discoveryRestUrl": "https://bigquery.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "bigqueryconnection:v1beta1",
+      "name": "bigqueryconnection",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://bigqueryconnection.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "bigqueryconnection:v1",
+      "name": "bigqueryconnection",
+      "version": "v1",
+      "discoveryRestUrl": "https://bigqueryconnection.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "bigquerydatapolicy:v1",
+      "name": "bigquerydatapolicy",
+      "version": "v1",
+      "discoveryRestUrl": "https://bigquerydatapolicy.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "bigquerydatapolicy:v2",
+      "name": "bigquerydatapolicy",
+      "version": "v2",
+      "discoveryRestUrl": "https://bigquerydatapolicy.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "bigquerydatatransfer:v1",
+      "name": "bigquerydatatransfer",
+      "version": "v1",
+      "discoveryRestUrl": "https://bigquerydatatransfer.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "bigqueryreservation:v1",
+      "name": "bigqueryreservation",
+      "version": "v1",
+      "discoveryRestUrl": "https://bigqueryreservation.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "bigtableadmin:v2",
+      "name": "bigtableadmin",
+      "version": "v2",
+      "discoveryRestUrl": "https://bigtableadmin.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "billingbudgets:v1beta1",
+      "name": "billingbudgets",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://billingbudgets.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "billingbudgets:v1",
+      "name": "billingbudgets",
+      "version": "v1",
+      "discoveryRestUrl": "https://billingbudgets.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "binaryauthorization:v1beta1",
+      "name": "binaryauthorization",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://binaryauthorization.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "binaryauthorization:v1",
+      "name": "binaryauthorization",
+      "version": "v1",
+      "discoveryRestUrl": "https://binaryauthorization.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "blogger:v3",
+      "name": "blogger",
+      "version": "v3",
+      "discoveryRestUrl": "https://blogger.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "books:v1",
+      "name": "books",
+      "version": "v1",
+      "discoveryRestUrl": "https://books.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "businessprofileperformance:v1",
+      "name": "businessprofileperformance",
+      "version": "v1",
+      "discoveryRestUrl": "https://businessprofileperformance.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "businessprofilereviews:v1alpha",
+      "name": "businessprofilereviews",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://businessprofilereviews.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": true
+    },
+    {
+      "id": "calendar:v3",
+      "name": "calendar",
+      "version": "v3",
+      "discoveryRestUrl": "https://calendar-json.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "certificatemanager:v1",
+      "name": "certificatemanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://certificatemanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "ces:v1beta",
+      "name": "ces",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://ces.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "ces:v1",
+      "name": "ces",
+      "version": "v1",
+      "discoveryRestUrl": "https://ces.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "chat:v1",
+      "name": "chat",
+      "version": "v1",
+      "discoveryRestUrl": "https://chat.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "checks:v1alpha",
+      "name": "checks",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://checks.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": true
+    },
+    {
+      "id": "chromemanagement:v1",
+      "name": "chromemanagement",
+      "version": "v1",
+      "discoveryRestUrl": "https://chromemanagement.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "chromepolicy:v1",
+      "name": "chromepolicy",
+      "version": "v1",
+      "discoveryRestUrl": "https://chromepolicy.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "chromeuxreport:v1",
+      "name": "chromeuxreport",
+      "version": "v1",
+      "discoveryRestUrl": "https://chromeuxreport.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "chromewebstore:v1.1",
+      "name": "chromewebstore",
+      "version": "v1.1",
+      "discoveryRestUrl": "https://chromewebstore.googleapis.com/$discovery/rest?version=v1.1",
+      "preferred": false
+    },
+    {
+      "id": "chromewebstore:v2",
+      "name": "chromewebstore",
+      "version": "v2",
+      "discoveryRestUrl": "https://chromewebstore.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "civicinfo:v2",
+      "name": "civicinfo",
+      "version": "v2",
+      "discoveryRestUrl": "https://civicinfo.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "classroom:v1",
+      "name": "classroom",
+      "version": "v1",
+      "discoveryRestUrl": "https://classroom.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudasset:v1p1beta1",
+      "name": "cloudasset",
+      "version": "v1p1beta1",
+      "discoveryRestUrl": "https://cloudasset.googleapis.com/$discovery/rest?version=v1p1beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudasset:v1p5beta1",
+      "name": "cloudasset",
+      "version": "v1p5beta1",
+      "discoveryRestUrl": "https://cloudasset.googleapis.com/$discovery/rest?version=v1p5beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudasset:v1p7beta1",
+      "name": "cloudasset",
+      "version": "v1p7beta1",
+      "discoveryRestUrl": "https://cloudasset.googleapis.com/$discovery/rest?version=v1p7beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudasset:v1beta1",
+      "name": "cloudasset",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://cloudasset.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudasset:v1",
+      "name": "cloudasset",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudasset.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudbilling:v1beta",
+      "name": "cloudbilling",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://cloudbilling.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "cloudbilling:v1",
+      "name": "cloudbilling",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudbilling.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudbuild:v1",
+      "name": "cloudbuild",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudbuild.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "cloudbuild:v2",
+      "name": "cloudbuild",
+      "version": "v2",
+      "discoveryRestUrl": "https://cloudbuild.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "cloudchannel:v1",
+      "name": "cloudchannel",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudchannel.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudcommerceprocurement:v1",
+      "name": "cloudcommerceprocurement",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudcommerceprocurement.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudcontrolspartner:v1beta",
+      "name": "cloudcontrolspartner",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://cloudcontrolspartner.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "cloudcontrolspartner:v1",
+      "name": "cloudcontrolspartner",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudcontrolspartner.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "clouddeploy:v1",
+      "name": "clouddeploy",
+      "version": "v1",
+      "discoveryRestUrl": "https://clouddeploy.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "clouderrorreporting:v1beta1",
+      "name": "clouderrorreporting",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://clouderrorreporting.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": true
+    },
+    {
+      "id": "cloudfunctions:v2alpha",
+      "name": "cloudfunctions",
+      "version": "v2alpha",
+      "discoveryRestUrl": "https://cloudfunctions.googleapis.com/$discovery/rest?version=v2alpha",
+      "preferred": false
+    },
+    {
+      "id": "cloudfunctions:v2beta",
+      "name": "cloudfunctions",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://cloudfunctions.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "cloudfunctions:v1",
+      "name": "cloudfunctions",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudfunctions.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "cloudfunctions:v2",
+      "name": "cloudfunctions",
+      "version": "v2",
+      "discoveryRestUrl": "https://cloudfunctions.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "cloudidentity:v1beta1",
+      "name": "cloudidentity",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://cloudidentity.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudidentity:v1",
+      "name": "cloudidentity",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudidentity.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudkms:v1",
+      "name": "cloudkms",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudkms.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudlocationfinder:v1alpha",
+      "name": "cloudlocationfinder",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://cloudlocationfinder.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "cloudlocationfinder:v1",
+      "name": "cloudlocationfinder",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudlocationfinder.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudnumberregistry:v1alpha",
+      "name": "cloudnumberregistry",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://cloudnumberregistry.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": true
+    },
+    {
+      "id": "cloudproductregistry:v1",
+      "name": "cloudproductregistry",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudproductregistry.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudprofiler:v2",
+      "name": "cloudprofiler",
+      "version": "v2",
+      "discoveryRestUrl": "https://cloudprofiler.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "cloudresourcemanager:v1beta1",
+      "name": "cloudresourcemanager",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://cloudresourcemanager.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudresourcemanager:v2beta1",
+      "name": "cloudresourcemanager",
+      "version": "v2beta1",
+      "discoveryRestUrl": "https://cloudresourcemanager.googleapis.com/$discovery/rest?version=v2beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudresourcemanager:v1",
+      "name": "cloudresourcemanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudresourcemanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "cloudresourcemanager:v2",
+      "name": "cloudresourcemanager",
+      "version": "v2",
+      "discoveryRestUrl": "https://cloudresourcemanager.googleapis.com/$discovery/rest?version=v2",
+      "preferred": false
+    },
+    {
+      "id": "cloudresourcemanager:v3",
+      "name": "cloudresourcemanager",
+      "version": "v3",
+      "discoveryRestUrl": "https://cloudresourcemanager.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "cloudscheduler:v1beta1",
+      "name": "cloudscheduler",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://cloudscheduler.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudscheduler:v1",
+      "name": "cloudscheduler",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudscheduler.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudsearch:v1",
+      "name": "cloudsearch",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudsearch.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudshell:v1",
+      "name": "cloudshell",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudshell.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "cloudsupport:v2beta",
+      "name": "cloudsupport",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://cloudsupport.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "cloudsupport:v2",
+      "name": "cloudsupport",
+      "version": "v2",
+      "discoveryRestUrl": "https://cloudsupport.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "cloudtasks:v2beta2",
+      "name": "cloudtasks",
+      "version": "v2beta2",
+      "discoveryRestUrl": "https://cloudtasks.googleapis.com/$discovery/rest?version=v2beta2",
+      "preferred": false
+    },
+    {
+      "id": "cloudtasks:v2beta3",
+      "name": "cloudtasks",
+      "version": "v2beta3",
+      "discoveryRestUrl": "https://cloudtasks.googleapis.com/$discovery/rest?version=v2beta3",
+      "preferred": false
+    },
+    {
+      "id": "cloudtasks:v2",
+      "name": "cloudtasks",
+      "version": "v2",
+      "discoveryRestUrl": "https://cloudtasks.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "cloudtrace:v2beta1",
+      "name": "cloudtrace",
+      "version": "v2beta1",
+      "discoveryRestUrl": "https://cloudtrace.googleapis.com/$discovery/rest?version=v2beta1",
+      "preferred": false
+    },
+    {
+      "id": "cloudtrace:v1",
+      "name": "cloudtrace",
+      "version": "v1",
+      "discoveryRestUrl": "https://cloudtrace.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "cloudtrace:v2",
+      "name": "cloudtrace",
+      "version": "v2",
+      "discoveryRestUrl": "https://cloudtrace.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "colaboratory:v1beta",
+      "name": "colaboratory",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://colaboratory.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "colaboratory:v1",
+      "name": "colaboratory",
+      "version": "v1",
+      "discoveryRestUrl": "https://colaboratory.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "composer:v1beta1",
+      "name": "composer",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://composer.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "composer:v1",
+      "name": "composer",
+      "version": "v1",
+      "discoveryRestUrl": "https://composer.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "compute:2026-09-01",
+      "name": "compute",
+      "version": "2026-09-01",
+      "discoveryRestUrl": "https://compute.googleapis.com/$discovery/rest?version=2026-09-01",
+      "preferred": false
+    },
+    {
+      "id": "compute:2026-10-01-preview",
+      "name": "compute",
+      "version": "2026-10-01-preview",
+      "discoveryRestUrl": "https://compute.googleapis.com/$discovery/rest?version=2026-10-01-preview",
+      "preferred": false
+    },
+    {
+      "id": "compute:2026-11-01",
+      "name": "compute",
+      "version": "2026-11-01",
+      "discoveryRestUrl": "https://compute.googleapis.com/$discovery/rest?version=2026-11-01",
+      "preferred": false
+    },
+    {
+      "id": "compute:2026-12-01-preview",
+      "name": "compute",
+      "version": "2026-12-01-preview",
+      "discoveryRestUrl": "https://compute.googleapis.com/$discovery/rest?version=2026-12-01-preview",
+      "preferred": false
+    },
+    {
+      "id": "compute:alpha",
+      "name": "compute",
+      "version": "alpha",
+      "discoveryRestUrl": "https://www.googleapis.com/discovery/v1/apis/compute/alpha/rest",
+      "preferred": false
+    },
+    {
+      "id": "compute:beta",
+      "name": "compute",
+      "version": "beta",
+      "discoveryRestUrl": "https://www.googleapis.com/discovery/v1/apis/compute/beta/rest",
+      "preferred": false
+    },
+    {
+      "id": "compute:preview",
+      "name": "compute",
+      "version": "preview",
+      "discoveryRestUrl": "https://compute.googleapis.com/$discovery/rest?version=preview",
+      "preferred": false
+    },
+    {
+      "id": "compute:stable",
+      "name": "compute",
+      "version": "stable",
+      "discoveryRestUrl": "https://compute.googleapis.com/$discovery/rest?version=stable",
+      "preferred": false
+    },
+    {
+      "id": "compute:v1",
+      "name": "compute",
+      "version": "v1",
+      "discoveryRestUrl": "https://www.googleapis.com/discovery/v1/apis/compute/v1/rest",
+      "preferred": true
+    },
+    {
+      "id": "config:v1",
+      "name": "config",
+      "version": "v1",
+      "discoveryRestUrl": "https://config.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "connectors:v1",
+      "name": "connectors",
+      "version": "v1",
+      "discoveryRestUrl": "https://connectors.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "connectors:v2",
+      "name": "connectors",
+      "version": "v2",
+      "discoveryRestUrl": "https://connectors.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "contactcenteraiplatform:v1alpha1",
+      "name": "contactcenteraiplatform",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://contactcenteraiplatform.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": true
+    },
+    {
+      "id": "contactcenterinsights:v1",
+      "name": "contactcenterinsights",
+      "version": "v1",
+      "discoveryRestUrl": "https://contactcenterinsights.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "container:v1beta1",
+      "name": "container",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://container.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "container:v1",
+      "name": "container",
+      "version": "v1",
+      "discoveryRestUrl": "https://container.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "containeranalysis:v1alpha1",
+      "name": "containeranalysis",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://containeranalysis.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "containeranalysis:v1beta1",
+      "name": "containeranalysis",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://containeranalysis.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "containeranalysis:v1",
+      "name": "containeranalysis",
+      "version": "v1",
+      "discoveryRestUrl": "https://containeranalysis.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "contentwarehouse:v1",
+      "name": "contentwarehouse",
+      "version": "v1",
+      "discoveryRestUrl": "https://contentwarehouse.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "css:v1",
+      "name": "css",
+      "version": "v1",
+      "discoveryRestUrl": "https://css.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "curationpartners:v1",
+      "name": "curationpartners",
+      "version": "v1",
+      "discoveryRestUrl": "https://curationpartners.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "customsearch:v1",
+      "name": "customsearch",
+      "version": "v1",
+      "discoveryRestUrl": "https://customsearch.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "databasecenter:v1beta",
+      "name": "databasecenter",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://databasecenter.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": true
+    },
+    {
+      "id": "datacatalog:v1beta1",
+      "name": "datacatalog",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://datacatalog.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "datacatalog:v1",
+      "name": "datacatalog",
+      "version": "v1",
+      "discoveryRestUrl": "https://datacatalog.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "dataflow:v1b3",
+      "name": "dataflow",
+      "version": "v1b3",
+      "discoveryRestUrl": "https://dataflow.googleapis.com/$discovery/rest?version=v1b3",
+      "preferred": true
+    },
+    {
+      "id": "dataform:v1beta1",
+      "name": "dataform",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://dataform.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "dataform:v1",
+      "name": "dataform",
+      "version": "v1",
+      "discoveryRestUrl": "https://dataform.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "datafusion:v1beta1",
+      "name": "datafusion",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://datafusion.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "datafusion:v1",
+      "name": "datafusion",
+      "version": "v1",
+      "discoveryRestUrl": "https://datafusion.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "datalabeling:v1beta1",
+      "name": "datalabeling",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://datalabeling.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": true
+    },
+    {
+      "id": "datalineage:v1",
+      "name": "datalineage",
+      "version": "v1",
+      "discoveryRestUrl": "https://datalineage.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "datamanager:v1",
+      "name": "datamanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://datamanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "datamigration:v1beta1",
+      "name": "datamigration",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://datamigration.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "datamigration:v1",
+      "name": "datamigration",
+      "version": "v1",
+      "discoveryRestUrl": "https://datamigration.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "datapipelines:v1",
+      "name": "datapipelines",
+      "version": "v1",
+      "discoveryRestUrl": "https://datapipelines.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "dataplex:v1",
+      "name": "dataplex",
+      "version": "v1",
+      "discoveryRestUrl": "https://dataplex.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "dataportability:v1beta",
+      "name": "dataportability",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://dataportability.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "dataportability:v1",
+      "name": "dataportability",
+      "version": "v1",
+      "discoveryRestUrl": "https://dataportability.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "dataproc:v1",
+      "name": "dataproc",
+      "version": "v1",
+      "discoveryRestUrl": "https://dataproc.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "datastore:v1beta1",
+      "name": "datastore",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://datastore.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "datastore:v1beta3",
+      "name": "datastore",
+      "version": "v1beta3",
+      "discoveryRestUrl": "https://datastore.googleapis.com/$discovery/rest?version=v1beta3",
+      "preferred": false
+    },
+    {
+      "id": "datastore:v1",
+      "name": "datastore",
+      "version": "v1",
+      "discoveryRestUrl": "https://datastore.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "datastream:v1alpha1",
+      "name": "datastream",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://datastream.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "datastream:v1",
+      "name": "datastream",
+      "version": "v1",
+      "discoveryRestUrl": "https://datastream.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "deepreview:v1",
+      "name": "deepreview",
+      "version": "v1",
+      "discoveryRestUrl": "https://deepreview.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "deploymentmanager:alpha",
+      "name": "deploymentmanager",
+      "version": "alpha",
+      "discoveryRestUrl": "https://deploymentmanager.googleapis.com/$discovery/rest?version=alpha",
+      "preferred": false
+    },
+    {
+      "id": "deploymentmanager:v2beta",
+      "name": "deploymentmanager",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://deploymentmanager.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "deploymentmanager:v2",
+      "name": "deploymentmanager",
+      "version": "v2",
+      "discoveryRestUrl": "https://deploymentmanager.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "developerconnect:v1",
+      "name": "developerconnect",
+      "version": "v1",
+      "discoveryRestUrl": "https://developerconnect.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "developerknowledge:v1alpha",
+      "name": "developerknowledge",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://developerknowledge.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "developerknowledge:v1",
+      "name": "developerknowledge",
+      "version": "v1",
+      "discoveryRestUrl": "https://developerknowledge.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "devicerun:v1alpha",
+      "name": "devicerun",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://devicerun.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "devicerun:v1",
+      "name": "devicerun",
+      "version": "v1",
+      "discoveryRestUrl": "https://devicerun.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "dfareporting:v3.5",
+      "name": "dfareporting",
+      "version": "v3.5",
+      "discoveryRestUrl": "https://dfareporting.googleapis.com/$discovery/rest?version=v3.5",
+      "preferred": false
+    },
+    {
+      "id": "dfareporting:v5",
+      "name": "dfareporting",
+      "version": "v5",
+      "discoveryRestUrl": "https://dfareporting.googleapis.com/$discovery/rest?version=v5",
+      "preferred": true
+    },
+    {
+      "id": "dialogflow:v2beta1",
+      "name": "dialogflow",
+      "version": "v2beta1",
+      "discoveryRestUrl": "https://dialogflow.googleapis.com/$discovery/rest?version=v2beta1",
+      "preferred": false
+    },
+    {
+      "id": "dialogflow:v3beta1",
+      "name": "dialogflow",
+      "version": "v3beta1",
+      "discoveryRestUrl": "https://dialogflow.googleapis.com/$discovery/rest?version=v3beta1",
+      "preferred": false
+    },
+    {
+      "id": "dialogflow:v2",
+      "name": "dialogflow",
+      "version": "v2",
+      "discoveryRestUrl": "https://dialogflow.googleapis.com/$discovery/rest?version=v2",
+      "preferred": false
+    },
+    {
+      "id": "dialogflow:v3",
+      "name": "dialogflow",
+      "version": "v3",
+      "discoveryRestUrl": "https://dialogflow.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "digitalassetlinks:v1",
+      "name": "digitalassetlinks",
+      "version": "v1",
+      "discoveryRestUrl": "https://digitalassetlinks.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "discovery:v1",
+      "name": "discovery",
+      "version": "v1",
+      "discoveryRestUrl": "https://discovery.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "discoveryengine:v1alpha",
+      "name": "discoveryengine",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://discoveryengine.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "discoveryengine:v1beta",
+      "name": "discoveryengine",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://discoveryengine.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "discoveryengine:v1",
+      "name": "discoveryengine",
+      "version": "v1",
+      "discoveryRestUrl": "https://discoveryengine.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "displayvideo:v2",
+      "name": "displayvideo",
+      "version": "v2",
+      "discoveryRestUrl": "https://displayvideo.googleapis.com/$discovery/rest?version=v2",
+      "preferred": false
+    },
+    {
+      "id": "displayvideo:v3",
+      "name": "displayvideo",
+      "version": "v3",
+      "discoveryRestUrl": "https://displayvideo.googleapis.com/$discovery/rest?version=v3",
+      "preferred": false
+    },
+    {
+      "id": "displayvideo:v4",
+      "name": "displayvideo",
+      "version": "v4",
+      "discoveryRestUrl": "https://displayvideo.googleapis.com/$discovery/rest?version=v4",
+      "preferred": false
+    },
+    {
+      "id": "displayvideo:v5",
+      "name": "displayvideo",
+      "version": "v5",
+      "discoveryRestUrl": "https://displayvideo.googleapis.com/$discovery/rest?version=v5",
+      "preferred": true
+    },
+    {
+      "id": "dlp:v2",
+      "name": "dlp",
+      "version": "v2",
+      "discoveryRestUrl": "https://dlp.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "dns:v1beta2",
+      "name": "dns",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://dns.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "dns:v1",
+      "name": "dns",
+      "version": "v1",
+      "discoveryRestUrl": "https://dns.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "docs:v1",
+      "name": "docs",
+      "version": "v1",
+      "discoveryRestUrl": "https://docs.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "documentai:v1beta3",
+      "name": "documentai",
+      "version": "v1beta3",
+      "discoveryRestUrl": "https://documentai.googleapis.com/$discovery/rest?version=v1beta3",
+      "preferred": false
+    },
+    {
+      "id": "documentai:v1",
+      "name": "documentai",
+      "version": "v1",
+      "discoveryRestUrl": "https://documentai.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "domains:v1alpha2",
+      "name": "domains",
+      "version": "v1alpha2",
+      "discoveryRestUrl": "https://domains.googleapis.com/$discovery/rest?version=v1alpha2",
+      "preferred": false
+    },
+    {
+      "id": "domains:v1beta1",
+      "name": "domains",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://domains.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "domains:v1",
+      "name": "domains",
+      "version": "v1",
+      "discoveryRestUrl": "https://domains.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "doubleclickbidmanager:v2",
+      "name": "doubleclickbidmanager",
+      "version": "v2",
+      "discoveryRestUrl": "https://doubleclickbidmanager.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "doubleclicksearch:v2",
+      "name": "doubleclicksearch",
+      "version": "v2",
+      "discoveryRestUrl": "https://doubleclicksearch.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "drive:v2",
+      "name": "drive",
+      "version": "v2",
+      "discoveryRestUrl": "https://www.googleapis.com/discovery/v1/apis/drive/v2/rest",
+      "preferred": false
+    },
+    {
+      "id": "drive:v3",
+      "name": "drive",
+      "version": "v3",
+      "discoveryRestUrl": "https://www.googleapis.com/discovery/v1/apis/drive/v3/rest",
+      "preferred": true
+    },
+    {
+      "id": "driveactivity:v2",
+      "name": "driveactivity",
+      "version": "v2",
+      "discoveryRestUrl": "https://driveactivity.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "drivelabels:v2beta",
+      "name": "drivelabels",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://drivelabels.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "drivelabels:v2",
+      "name": "drivelabels",
+      "version": "v2",
+      "discoveryRestUrl": "https://drivelabels.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "essentialcontacts:v1",
+      "name": "essentialcontacts",
+      "version": "v1",
+      "discoveryRestUrl": "https://essentialcontacts.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "eventarc:v1",
+      "name": "eventarc",
+      "version": "v1",
+      "discoveryRestUrl": "https://eventarc.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "factchecktools:v1alpha1",
+      "name": "factchecktools",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://factchecktools.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": true
+    },
+    {
+      "id": "fcm:v1",
+      "name": "fcm",
+      "version": "v1",
+      "discoveryRestUrl": "https://fcm.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "fcmdata:v1beta1",
+      "name": "fcmdata",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://fcmdata.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": true
+    },
+    {
+      "id": "file:v1beta1",
+      "name": "file",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://file.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "file:v1",
+      "name": "file",
+      "version": "v1",
+      "discoveryRestUrl": "https://file.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebase:v1beta1",
+      "name": "firebase",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://firebase.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": true
+    },
+    {
+      "id": "firebaseappcheck:v1beta",
+      "name": "firebaseappcheck",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://firebaseappcheck.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "firebaseappcheck:v1",
+      "name": "firebaseappcheck",
+      "version": "v1",
+      "discoveryRestUrl": "https://firebaseappcheck.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebaseappdistribution:v1alpha",
+      "name": "firebaseappdistribution",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://firebaseappdistribution.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "firebaseappdistribution:v1",
+      "name": "firebaseappdistribution",
+      "version": "v1",
+      "discoveryRestUrl": "https://firebaseappdistribution.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebaseapphosting:v1beta",
+      "name": "firebaseapphosting",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://firebaseapphosting.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "firebaseapphosting:v1",
+      "name": "firebaseapphosting",
+      "version": "v1",
+      "discoveryRestUrl": "https://firebaseapphosting.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebasecrashlytics:v1alpha",
+      "name": "firebasecrashlytics",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://firebasecrashlytics.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": true
+    },
+    {
+      "id": "firebasedatabase:v1beta",
+      "name": "firebasedatabase",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://firebasedatabase.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": true
+    },
+    {
+      "id": "firebasedataconnect:v1beta",
+      "name": "firebasedataconnect",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://firebasedataconnect.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "firebasedataconnect:v1",
+      "name": "firebasedataconnect",
+      "version": "v1",
+      "discoveryRestUrl": "https://firebasedataconnect.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebasedynamiclinks:v1",
+      "name": "firebasedynamiclinks",
+      "version": "v1",
+      "discoveryRestUrl": "https://firebasedynamiclinks.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebasehosting:v1beta1",
+      "name": "firebasehosting",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://firebasehosting.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "firebasehosting:v1",
+      "name": "firebasehosting",
+      "version": "v1",
+      "discoveryRestUrl": "https://firebasehosting.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebaseml:v1beta2",
+      "name": "firebaseml",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://firebaseml.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "firebaseml:v2beta",
+      "name": "firebaseml",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://firebaseml.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "firebaseml:v1",
+      "name": "firebaseml",
+      "version": "v1",
+      "discoveryRestUrl": "https://firebaseml.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebaserules:v1",
+      "name": "firebaserules",
+      "version": "v1",
+      "discoveryRestUrl": "https://firebaserules.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "firebasestorage:v1beta",
+      "name": "firebasestorage",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://firebasestorage.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": true
+    },
+    {
+      "id": "firestore:v1beta1",
+      "name": "firestore",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://firestore.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "firestore:v1beta2",
+      "name": "firestore",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://firestore.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "firestore:v1",
+      "name": "firestore",
+      "version": "v1",
+      "discoveryRestUrl": "https://firestore.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "fitness:v1",
+      "name": "fitness",
+      "version": "v1",
+      "discoveryRestUrl": "https://fitness.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "forms:v1",
+      "name": "forms",
+      "version": "v1",
+      "discoveryRestUrl": "https://forms.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "ftp:v1alpha",
+      "name": "ftp",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://ftp.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "ftp:v1",
+      "name": "ftp",
+      "version": "v1",
+      "discoveryRestUrl": "https://ftp.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "games:v1",
+      "name": "games",
+      "version": "v1",
+      "discoveryRestUrl": "https://games.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "gamesConfiguration:v1configuration",
+      "name": "gamesConfiguration",
+      "version": "v1configuration",
+      "discoveryRestUrl": "https://gamesconfiguration.googleapis.com/$discovery/rest?version=v1configuration",
+      "preferred": true
+    },
+    {
+      "id": "gamesManagement:v1management",
+      "name": "gamesManagement",
+      "version": "v1management",
+      "discoveryRestUrl": "https://gamesmanagement.googleapis.com/$discovery/rest?version=v1management",
+      "preferred": true
+    },
+    {
+      "id": "gkebackup:v1",
+      "name": "gkebackup",
+      "version": "v1",
+      "discoveryRestUrl": "https://gkebackup.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "gkehub:v1alpha",
+      "name": "gkehub",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://gkehub.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "gkehub:v2alpha",
+      "name": "gkehub",
+      "version": "v2alpha",
+      "discoveryRestUrl": "https://gkehub.googleapis.com/$discovery/rest?version=v2alpha",
+      "preferred": false
+    },
+    {
+      "id": "gkehub:v1beta",
+      "name": "gkehub",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://gkehub.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "gkehub:v1beta1",
+      "name": "gkehub",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://gkehub.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "gkehub:v2beta",
+      "name": "gkehub",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://gkehub.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "gkehub:v1",
+      "name": "gkehub",
+      "version": "v1",
+      "discoveryRestUrl": "https://gkehub.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "gkehub:v2",
+      "name": "gkehub",
+      "version": "v2",
+      "discoveryRestUrl": "https://gkehub.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "gkeonprem:v1",
+      "name": "gkeonprem",
+      "version": "v1",
+      "discoveryRestUrl": "https://gkeonprem.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "gmail:v1",
+      "name": "gmail",
+      "version": "v1",
+      "discoveryRestUrl": "https://gmail.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "gmailpostmastertools:v2",
+      "name": "gmailpostmastertools",
+      "version": "v2",
+      "discoveryRestUrl": "https://gmailpostmastertools.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "groupsmigration:v1",
+      "name": "groupsmigration",
+      "version": "v1",
+      "discoveryRestUrl": "https://groupsmigration.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "groupssettings:v1",
+      "name": "groupssettings",
+      "version": "v1",
+      "discoveryRestUrl": "https://groupssettings.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "health:v4beta",
+      "name": "health",
+      "version": "v4beta",
+      "discoveryRestUrl": "https://health.googleapis.com/$discovery/rest?version=v4beta",
+      "preferred": false
+    },
+    {
+      "id": "health:v4",
+      "name": "health",
+      "version": "v4",
+      "discoveryRestUrl": "https://health.googleapis.com/$discovery/rest?version=v4",
+      "preferred": true
+    },
+    {
+      "id": "healthcare:v1beta1",
+      "name": "healthcare",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://healthcare.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "healthcare:v1",
+      "name": "healthcare",
+      "version": "v1",
+      "discoveryRestUrl": "https://healthcare.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "homegraph:v1",
+      "name": "homegraph",
+      "version": "v1",
+      "discoveryRestUrl": "https://homegraph.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "hypercomputecluster:v1",
+      "name": "hypercomputecluster",
+      "version": "v1",
+      "discoveryRestUrl": "https://hypercomputecluster.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "iam:v2beta",
+      "name": "iam",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://iam.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "iam:v1",
+      "name": "iam",
+      "version": "v1",
+      "discoveryRestUrl": "https://iam.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "iam:v2",
+      "name": "iam",
+      "version": "v2",
+      "discoveryRestUrl": "https://iam.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "iamcredentials:v1",
+      "name": "iamcredentials",
+      "version": "v1",
+      "discoveryRestUrl": "https://iamcredentials.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "iap:v1beta1",
+      "name": "iap",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://iap.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "iap:v1",
+      "name": "iap",
+      "version": "v1",
+      "discoveryRestUrl": "https://iap.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "identitytoolkit:v1",
+      "name": "identitytoolkit",
+      "version": "v1",
+      "discoveryRestUrl": "https://identitytoolkit.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "identitytoolkit:v2",
+      "name": "identitytoolkit",
+      "version": "v2",
+      "discoveryRestUrl": "https://identitytoolkit.googleapis.com/$discovery/rest?version=v2",
+      "preferred": false
+    },
+    {
+      "id": "identitytoolkit:v3",
+      "name": "identitytoolkit",
+      "version": "v3",
+      "discoveryRestUrl": "https://identitytoolkit.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "ids:v1",
+      "name": "ids",
+      "version": "v1",
+      "discoveryRestUrl": "https://ids.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "indexing:v3",
+      "name": "indexing",
+      "version": "v3",
+      "discoveryRestUrl": "https://indexing.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "integrations:v1",
+      "name": "integrations",
+      "version": "v1",
+      "discoveryRestUrl": "https://integrations.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "integrations:v2",
+      "name": "integrations",
+      "version": "v2",
+      "discoveryRestUrl": "https://integrations.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "jobs:v3p1beta1",
+      "name": "jobs",
+      "version": "v3p1beta1",
+      "discoveryRestUrl": "https://jobs.googleapis.com/$discovery/rest?version=v3p1beta1",
+      "preferred": false
+    },
+    {
+      "id": "jobs:v3",
+      "name": "jobs",
+      "version": "v3",
+      "discoveryRestUrl": "https://jobs.googleapis.com/$discovery/rest?version=v3",
+      "preferred": false
+    },
+    {
+      "id": "jobs:v4",
+      "name": "jobs",
+      "version": "v4",
+      "discoveryRestUrl": "https://jobs.googleapis.com/$discovery/rest?version=v4",
+      "preferred": true
+    },
+    {
+      "id": "keep:v1",
+      "name": "keep",
+      "version": "v1",
+      "discoveryRestUrl": "https://keep.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "kgsearch:v1",
+      "name": "kgsearch",
+      "version": "v1",
+      "discoveryRestUrl": "https://kgsearch.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "kmsinventory:v1",
+      "name": "kmsinventory",
+      "version": "v1",
+      "discoveryRestUrl": "https://kmsinventory.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "language:v1beta2",
+      "name": "language",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://language.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "language:v1",
+      "name": "language",
+      "version": "v1",
+      "discoveryRestUrl": "https://language.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "language:v2",
+      "name": "language",
+      "version": "v2",
+      "discoveryRestUrl": "https://language.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "libraryagent:v1",
+      "name": "libraryagent",
+      "version": "v1",
+      "discoveryRestUrl": "https://libraryagent.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "licensing:v1",
+      "name": "licensing",
+      "version": "v1",
+      "discoveryRestUrl": "https://licensing.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "localservices:v1",
+      "name": "localservices",
+      "version": "v1",
+      "discoveryRestUrl": "https://localservices.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "logging:v2",
+      "name": "logging",
+      "version": "v2",
+      "discoveryRestUrl": "https://logging.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "looker:v1",
+      "name": "looker",
+      "version": "v1",
+      "discoveryRestUrl": "https://looker.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "managedidentities:v1alpha1",
+      "name": "managedidentities",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://managedidentities.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "managedidentities:v1beta1",
+      "name": "managedidentities",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://managedidentities.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "managedidentities:v1",
+      "name": "managedidentities",
+      "version": "v1",
+      "discoveryRestUrl": "https://managedidentities.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "managedkafka:v1",
+      "name": "managedkafka",
+      "version": "v1",
+      "discoveryRestUrl": "https://managedkafka.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "manufacturers:v1",
+      "name": "manufacturers",
+      "version": "v1",
+      "discoveryRestUrl": "https://manufacturers.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "marketingplatformadmin:v1alpha",
+      "name": "marketingplatformadmin",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://marketingplatformadmin.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": true
+    },
+    {
+      "id": "meet:v2",
+      "name": "meet",
+      "version": "v2",
+      "discoveryRestUrl": "https://meet.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "memcache:v1beta2",
+      "name": "memcache",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://memcache.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "memcache:v1",
+      "name": "memcache",
+      "version": "v1",
+      "discoveryRestUrl": "https://memcache.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "merchantapi:accounts_v1",
+      "name": "merchantapi",
+      "version": "accounts_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=accounts_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:conversions_v1",
+      "name": "merchantapi",
+      "version": "conversions_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=conversions_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:datasources_v1",
+      "name": "merchantapi",
+      "version": "datasources_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=datasources_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:inventories_v1",
+      "name": "merchantapi",
+      "version": "inventories_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=inventories_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:issueresolution_v1",
+      "name": "merchantapi",
+      "version": "issueresolution_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=issueresolution_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:lfp_v1",
+      "name": "merchantapi",
+      "version": "lfp_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=lfp_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:loyaltycustomers_v1",
+      "name": "merchantapi",
+      "version": "loyaltycustomers_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=loyaltycustomers_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:notifications_v1",
+      "name": "merchantapi",
+      "version": "notifications_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=notifications_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:ordertracking_v1",
+      "name": "merchantapi",
+      "version": "ordertracking_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=ordertracking_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:products_v1",
+      "name": "merchantapi",
+      "version": "products_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=products_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:promotions_v1",
+      "name": "merchantapi",
+      "version": "promotions_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=promotions_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:quota_v1",
+      "name": "merchantapi",
+      "version": "quota_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=quota_v1",
+      "preferred": false
+    },
+    {
+      "id": "merchantapi:reports_v1",
+      "name": "merchantapi",
+      "version": "reports_v1",
+      "discoveryRestUrl": "https://merchantapi.googleapis.com/$discovery/rest?version=reports_v1",
+      "preferred": true
+    },
+    {
+      "id": "metastore:v1alpha",
+      "name": "metastore",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://metastore.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "metastore:v1beta",
+      "name": "metastore",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://metastore.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "metastore:v1",
+      "name": "metastore",
+      "version": "v1",
+      "discoveryRestUrl": "https://metastore.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "migrationcenter:v1alpha1",
+      "name": "migrationcenter",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://migrationcenter.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "migrationcenter:v1",
+      "name": "migrationcenter",
+      "version": "v1",
+      "discoveryRestUrl": "https://migrationcenter.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "ml:v1",
+      "name": "ml",
+      "version": "v1",
+      "discoveryRestUrl": "https://ml.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "monitoring:v1",
+      "name": "monitoring",
+      "version": "v1",
+      "discoveryRestUrl": "https://monitoring.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "monitoring:v3",
+      "name": "monitoring",
+      "version": "v3",
+      "discoveryRestUrl": "https://monitoring.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "mybusinessaccountmanagement:v1",
+      "name": "mybusinessaccountmanagement",
+      "version": "v1",
+      "discoveryRestUrl": "https://mybusinessaccountmanagement.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "mybusinessbusinessinformation:v1alpha",
+      "name": "mybusinessbusinessinformation",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://mybusinessbusinessinformation.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "mybusinessbusinessinformation:v1",
+      "name": "mybusinessbusinessinformation",
+      "version": "v1",
+      "discoveryRestUrl": "https://mybusinessbusinessinformation.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "mybusinesslodging:v1",
+      "name": "mybusinesslodging",
+      "version": "v1",
+      "discoveryRestUrl": "https://mybusinesslodging.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "mybusinessnotifications:v1",
+      "name": "mybusinessnotifications",
+      "version": "v1",
+      "discoveryRestUrl": "https://mybusinessnotifications.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "mybusinessplaceactions:v1",
+      "name": "mybusinessplaceactions",
+      "version": "v1",
+      "discoveryRestUrl": "https://mybusinessplaceactions.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "mybusinessqanda:v1",
+      "name": "mybusinessqanda",
+      "version": "v1",
+      "discoveryRestUrl": "https://mybusinessqanda.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "mybusinessverifications:v1",
+      "name": "mybusinessverifications",
+      "version": "v1",
+      "discoveryRestUrl": "https://mybusinessverifications.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "netapp:v1beta1",
+      "name": "netapp",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://netapp.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "netapp:v1",
+      "name": "netapp",
+      "version": "v1",
+      "discoveryRestUrl": "https://netapp.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "networkconnectivity:v1alpha1",
+      "name": "networkconnectivity",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://networkconnectivity.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "networkconnectivity:v1",
+      "name": "networkconnectivity",
+      "version": "v1",
+      "discoveryRestUrl": "https://networkconnectivity.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "networkmanagement:v1beta1",
+      "name": "networkmanagement",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://networkmanagement.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "networkmanagement:v1",
+      "name": "networkmanagement",
+      "version": "v1",
+      "discoveryRestUrl": "https://networkmanagement.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "networksecurity:v1beta1",
+      "name": "networksecurity",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://networksecurity.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "networksecurity:v1",
+      "name": "networksecurity",
+      "version": "v1",
+      "discoveryRestUrl": "https://networksecurity.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "networkservices:v1beta1",
+      "name": "networkservices",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://networkservices.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "networkservices:v1",
+      "name": "networkservices",
+      "version": "v1",
+      "discoveryRestUrl": "https://networkservices.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "notebooks:v1",
+      "name": "notebooks",
+      "version": "v1",
+      "discoveryRestUrl": "https://notebooks.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "notebooks:v2",
+      "name": "notebooks",
+      "version": "v2",
+      "discoveryRestUrl": "https://notebooks.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "oauth2:v2",
+      "name": "oauth2",
+      "version": "v2",
+      "discoveryRestUrl": "https://www.googleapis.com/discovery/v1/apis/oauth2/v2/rest",
+      "preferred": true
+    },
+    {
+      "id": "observability:v1",
+      "name": "observability",
+      "version": "v1",
+      "discoveryRestUrl": "https://observability.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "ondemandscanning:v1beta1",
+      "name": "ondemandscanning",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://ondemandscanning.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "ondemandscanning:v1",
+      "name": "ondemandscanning",
+      "version": "v1",
+      "discoveryRestUrl": "https://ondemandscanning.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "oracledatabase:v1",
+      "name": "oracledatabase",
+      "version": "v1",
+      "discoveryRestUrl": "https://oracledatabase.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "orgpolicy:v2",
+      "name": "orgpolicy",
+      "version": "v2",
+      "discoveryRestUrl": "https://orgpolicy.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "osconfig:v1alpha",
+      "name": "osconfig",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://osconfig.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "osconfig:v1beta",
+      "name": "osconfig",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://osconfig.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "osconfig:v2beta",
+      "name": "osconfig",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://osconfig.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "osconfig:v1",
+      "name": "osconfig",
+      "version": "v1",
+      "discoveryRestUrl": "https://osconfig.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "osconfig:v2",
+      "name": "osconfig",
+      "version": "v2",
+      "discoveryRestUrl": "https://osconfig.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "oslogin:v1alpha",
+      "name": "oslogin",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://oslogin.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "oslogin:v1beta",
+      "name": "oslogin",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://oslogin.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "oslogin:v1",
+      "name": "oslogin",
+      "version": "v1",
+      "discoveryRestUrl": "https://oslogin.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "pagespeedonline:v5",
+      "name": "pagespeedonline",
+      "version": "v5",
+      "discoveryRestUrl": "https://pagespeedonline.googleapis.com/$discovery/rest?version=v5",
+      "preferred": true
+    },
+    {
+      "id": "parallelstore:v1beta",
+      "name": "parallelstore",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://parallelstore.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "parallelstore:v1",
+      "name": "parallelstore",
+      "version": "v1",
+      "discoveryRestUrl": "https://parallelstore.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "parametermanager:v1",
+      "name": "parametermanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://parametermanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "paymentsresellersubscription:v1",
+      "name": "paymentsresellersubscription",
+      "version": "v1",
+      "discoveryRestUrl": "https://paymentsresellersubscription.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "people:v1",
+      "name": "people",
+      "version": "v1",
+      "discoveryRestUrl": "https://people.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "places:v1",
+      "name": "places",
+      "version": "v1",
+      "discoveryRestUrl": "https://places.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "playcustomapp:v1",
+      "name": "playcustomapp",
+      "version": "v1",
+      "discoveryRestUrl": "https://playcustomapp.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "playdeveloperreporting:v1alpha1",
+      "name": "playdeveloperreporting",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://playdeveloperreporting.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "playdeveloperreporting:v1beta1",
+      "name": "playdeveloperreporting",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://playdeveloperreporting.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": true
+    },
+    {
+      "id": "playgrouping:v1alpha1",
+      "name": "playgrouping",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://playgrouping.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": true
+    },
+    {
+      "id": "playintegrity:v1",
+      "name": "playintegrity",
+      "version": "v1",
+      "discoveryRestUrl": "https://playintegrity.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "policyanalyzer:v1beta1",
+      "name": "policyanalyzer",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://policyanalyzer.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "policyanalyzer:v1",
+      "name": "policyanalyzer",
+      "version": "v1",
+      "discoveryRestUrl": "https://policyanalyzer.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "policysimulator:v1alpha",
+      "name": "policysimulator",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://policysimulator.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "policysimulator:v1beta",
+      "name": "policysimulator",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://policysimulator.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "policysimulator:v1",
+      "name": "policysimulator",
+      "version": "v1",
+      "discoveryRestUrl": "https://policysimulator.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "policytroubleshooter:v1beta",
+      "name": "policytroubleshooter",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://policytroubleshooter.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "policytroubleshooter:v3beta",
+      "name": "policytroubleshooter",
+      "version": "v3beta",
+      "discoveryRestUrl": "https://policytroubleshooter.googleapis.com/$discovery/rest?version=v3beta",
+      "preferred": false
+    },
+    {
+      "id": "policytroubleshooter:v1",
+      "name": "policytroubleshooter",
+      "version": "v1",
+      "discoveryRestUrl": "https://policytroubleshooter.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "policytroubleshooter:v3",
+      "name": "policytroubleshooter",
+      "version": "v3",
+      "discoveryRestUrl": "https://policytroubleshooter.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "pollen:v1",
+      "name": "pollen",
+      "version": "v1",
+      "discoveryRestUrl": "https://pollen.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "poly:v1",
+      "name": "poly",
+      "version": "v1",
+      "discoveryRestUrl": "https://poly.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "privateca:v1beta1",
+      "name": "privateca",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://privateca.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "privateca:v1",
+      "name": "privateca",
+      "version": "v1",
+      "discoveryRestUrl": "https://privateca.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "prod_tt_sasportal:v1alpha1",
+      "name": "prod_tt_sasportal",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://prod-tt-sasportal.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": true
+    },
+    {
+      "id": "publicca:v1alpha1",
+      "name": "publicca",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://publicca.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "publicca:v1beta1",
+      "name": "publicca",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://publicca.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "publicca:v1",
+      "name": "publicca",
+      "version": "v1",
+      "discoveryRestUrl": "https://publicca.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "pubsub:v1beta1a",
+      "name": "pubsub",
+      "version": "v1beta1a",
+      "discoveryRestUrl": "https://pubsub.googleapis.com/$discovery/rest?version=v1beta1a",
+      "preferred": false
+    },
+    {
+      "id": "pubsub:v1beta2",
+      "name": "pubsub",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://pubsub.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "pubsub:v1",
+      "name": "pubsub",
+      "version": "v1",
+      "discoveryRestUrl": "https://pubsub.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "pubsublite:v1",
+      "name": "pubsublite",
+      "version": "v1",
+      "discoveryRestUrl": "https://pubsublite.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "rapidmigrationassessment:v1",
+      "name": "rapidmigrationassessment",
+      "version": "v1",
+      "discoveryRestUrl": "https://rapidmigrationassessment.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "readerrevenuesubscriptionlinking:v1",
+      "name": "readerrevenuesubscriptionlinking",
+      "version": "v1",
+      "discoveryRestUrl": "https://readerrevenuesubscriptionlinking.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "realtimebidding:v1",
+      "name": "realtimebidding",
+      "version": "v1",
+      "discoveryRestUrl": "https://realtimebidding.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "recaptchaenterprise:v1",
+      "name": "recaptchaenterprise",
+      "version": "v1",
+      "discoveryRestUrl": "https://recaptchaenterprise.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "recommendationengine:v1beta1",
+      "name": "recommendationengine",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://recommendationengine.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": true
+    },
+    {
+      "id": "recommender:v1beta1",
+      "name": "recommender",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://recommender.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "recommender:v1",
+      "name": "recommender",
+      "version": "v1",
+      "discoveryRestUrl": "https://recommender.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "redis:v1beta1",
+      "name": "redis",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://redis.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "redis:v1",
+      "name": "redis",
+      "version": "v1",
+      "discoveryRestUrl": "https://redis.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "reseller:v1",
+      "name": "reseller",
+      "version": "v1",
+      "discoveryRestUrl": "https://reseller.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "retail:v2alpha",
+      "name": "retail",
+      "version": "v2alpha",
+      "discoveryRestUrl": "https://retail.googleapis.com/$discovery/rest?version=v2alpha",
+      "preferred": false
+    },
+    {
+      "id": "retail:v2beta",
+      "name": "retail",
+      "version": "v2beta",
+      "discoveryRestUrl": "https://retail.googleapis.com/$discovery/rest?version=v2beta",
+      "preferred": false
+    },
+    {
+      "id": "retail:v2",
+      "name": "retail",
+      "version": "v2",
+      "discoveryRestUrl": "https://retail.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "run:v1",
+      "name": "run",
+      "version": "v1",
+      "discoveryRestUrl": "https://run.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "run:v2",
+      "name": "run",
+      "version": "v2",
+      "discoveryRestUrl": "https://run.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "runtimeconfig:v1beta1",
+      "name": "runtimeconfig",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://runtimeconfig.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "runtimeconfig:v1",
+      "name": "runtimeconfig",
+      "version": "v1",
+      "discoveryRestUrl": "https://runtimeconfig.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "saasservicemgmt:v1beta1",
+      "name": "saasservicemgmt",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://saasservicemgmt.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "saasservicemgmt:v1",
+      "name": "saasservicemgmt",
+      "version": "v1",
+      "discoveryRestUrl": "https://saasservicemgmt.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "safebrowsing:v4",
+      "name": "safebrowsing",
+      "version": "v4",
+      "discoveryRestUrl": "https://safebrowsing.googleapis.com/$discovery/rest?version=v4",
+      "preferred": false
+    },
+    {
+      "id": "safebrowsing:v5",
+      "name": "safebrowsing",
+      "version": "v5",
+      "discoveryRestUrl": "https://safebrowsing.googleapis.com/$discovery/rest?version=v5",
+      "preferred": true
+    },
+    {
+      "id": "sasportal:v1alpha1",
+      "name": "sasportal",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://sasportal.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": true
+    },
+    {
+      "id": "script:v1",
+      "name": "script",
+      "version": "v1",
+      "discoveryRestUrl": "https://script.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "searchads360:v0",
+      "name": "searchads360",
+      "version": "v0",
+      "discoveryRestUrl": "https://searchads360.googleapis.com/$discovery/rest?version=v0",
+      "preferred": false
+    },
+    {
+      "id": "searchads360:v23",
+      "name": "searchads360",
+      "version": "v23",
+      "discoveryRestUrl": "https://searchads360.googleapis.com/$discovery/rest?version=v23",
+      "preferred": true
+    },
+    {
+      "id": "searchconsole:v1",
+      "name": "searchconsole",
+      "version": "v1",
+      "discoveryRestUrl": "https://searchconsole.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "secretmanager:v1beta1",
+      "name": "secretmanager",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://secretmanager.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "secretmanager:v1beta2",
+      "name": "secretmanager",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://secretmanager.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "secretmanager:v1",
+      "name": "secretmanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://secretmanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "securesourcemanager:v1",
+      "name": "securesourcemanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://securesourcemanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "securitycenter:v1beta1",
+      "name": "securitycenter",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://securitycenter.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "securitycenter:v1beta2",
+      "name": "securitycenter",
+      "version": "v1beta2",
+      "discoveryRestUrl": "https://securitycenter.googleapis.com/$discovery/rest?version=v1beta2",
+      "preferred": false
+    },
+    {
+      "id": "securitycenter:v1",
+      "name": "securitycenter",
+      "version": "v1",
+      "discoveryRestUrl": "https://securitycenter.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "securityposture:v1",
+      "name": "securityposture",
+      "version": "v1",
+      "discoveryRestUrl": "https://securityposture.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "serviceconsumermanagement:v1beta1",
+      "name": "serviceconsumermanagement",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://serviceconsumermanagement.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "serviceconsumermanagement:v1",
+      "name": "serviceconsumermanagement",
+      "version": "v1",
+      "discoveryRestUrl": "https://serviceconsumermanagement.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "servicecontrol:v1",
+      "name": "servicecontrol",
+      "version": "v1",
+      "discoveryRestUrl": "https://servicecontrol.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "servicecontrol:v2",
+      "name": "servicecontrol",
+      "version": "v2",
+      "discoveryRestUrl": "https://servicecontrol.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "servicedirectory:v1beta1",
+      "name": "servicedirectory",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://servicedirectory.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "servicedirectory:v1",
+      "name": "servicedirectory",
+      "version": "v1",
+      "discoveryRestUrl": "https://servicedirectory.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "servicemanagement:v1",
+      "name": "servicemanagement",
+      "version": "v1",
+      "discoveryRestUrl": "https://servicemanagement.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "servicenetworking:v1beta",
+      "name": "servicenetworking",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://servicenetworking.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "servicenetworking:v1",
+      "name": "servicenetworking",
+      "version": "v1",
+      "discoveryRestUrl": "https://servicenetworking.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "serviceusage:v1beta1",
+      "name": "serviceusage",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://serviceusage.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "serviceusage:v1",
+      "name": "serviceusage",
+      "version": "v1",
+      "discoveryRestUrl": "https://serviceusage.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "sheets:v4",
+      "name": "sheets",
+      "version": "v4",
+      "discoveryRestUrl": "https://sheets.googleapis.com/$discovery/rest?version=v4",
+      "preferred": true
+    },
+    {
+      "id": "siteVerification:v1",
+      "name": "siteVerification",
+      "version": "v1",
+      "discoveryRestUrl": "https://siteverification.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "slides:v1",
+      "name": "slides",
+      "version": "v1",
+      "discoveryRestUrl": "https://slides.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "smartdevicemanagement:v1",
+      "name": "smartdevicemanagement",
+      "version": "v1",
+      "discoveryRestUrl": "https://smartdevicemanagement.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "solar:v1",
+      "name": "solar",
+      "version": "v1",
+      "discoveryRestUrl": "https://solar.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "spanner:v1",
+      "name": "spanner",
+      "version": "v1",
+      "discoveryRestUrl": "https://spanner.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "speech:v1p1beta1",
+      "name": "speech",
+      "version": "v1p1beta1",
+      "discoveryRestUrl": "https://speech.googleapis.com/$discovery/rest?version=v1p1beta1",
+      "preferred": false
+    },
+    {
+      "id": "speech:v1",
+      "name": "speech",
+      "version": "v1",
+      "discoveryRestUrl": "https://speech.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "sqladmin:v1beta4",
+      "name": "sqladmin",
+      "version": "v1beta4",
+      "discoveryRestUrl": "https://sqladmin.googleapis.com/$discovery/rest?version=v1beta4",
+      "preferred": false
+    },
+    {
+      "id": "sqladmin:v1",
+      "name": "sqladmin",
+      "version": "v1",
+      "discoveryRestUrl": "https://sqladmin.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "storage:v1",
+      "name": "storage",
+      "version": "v1",
+      "discoveryRestUrl": "https://storage.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "storagebatchoperations:v1",
+      "name": "storagebatchoperations",
+      "version": "v1",
+      "discoveryRestUrl": "https://storagebatchoperations.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "storagetransfer:v1",
+      "name": "storagetransfer",
+      "version": "v1",
+      "discoveryRestUrl": "https://storagetransfer.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "streetviewpublish:v1",
+      "name": "streetviewpublish",
+      "version": "v1",
+      "discoveryRestUrl": "https://streetviewpublish.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "sts:v1beta",
+      "name": "sts",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://sts.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "sts:v1",
+      "name": "sts",
+      "version": "v1",
+      "discoveryRestUrl": "https://sts.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "tagmanager:v1",
+      "name": "tagmanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://tagmanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "tagmanager:v2",
+      "name": "tagmanager",
+      "version": "v2",
+      "discoveryRestUrl": "https://tagmanager.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "tasks:v1",
+      "name": "tasks",
+      "version": "v1",
+      "discoveryRestUrl": "https://tasks.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "testing:v1",
+      "name": "testing",
+      "version": "v1",
+      "discoveryRestUrl": "https://testing.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "texttospeech:v1beta1",
+      "name": "texttospeech",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://texttospeech.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "texttospeech:v1",
+      "name": "texttospeech",
+      "version": "v1",
+      "discoveryRestUrl": "https://texttospeech.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "threatintelligence:v1beta",
+      "name": "threatintelligence",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://threatintelligence.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": true
+    },
+    {
+      "id": "toolresults:v1beta3",
+      "name": "toolresults",
+      "version": "v1beta3",
+      "discoveryRestUrl": "https://toolresults.googleapis.com/$discovery/rest?version=v1beta3",
+      "preferred": true
+    },
+    {
+      "id": "tpu:v1alpha1",
+      "name": "tpu",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://tpu.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "tpu:v2alpha1",
+      "name": "tpu",
+      "version": "v2alpha1",
+      "discoveryRestUrl": "https://tpu.googleapis.com/$discovery/rest?version=v2alpha1",
+      "preferred": false
+    },
+    {
+      "id": "tpu:v1",
+      "name": "tpu",
+      "version": "v1",
+      "discoveryRestUrl": "https://tpu.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "tpu:v2",
+      "name": "tpu",
+      "version": "v2",
+      "discoveryRestUrl": "https://tpu.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "trafficdirector:v2",
+      "name": "trafficdirector",
+      "version": "v2",
+      "discoveryRestUrl": "https://trafficdirector.googleapis.com/$discovery/rest?version=v2",
+      "preferred": false
+    },
+    {
+      "id": "trafficdirector:v3",
+      "name": "trafficdirector",
+      "version": "v3",
+      "discoveryRestUrl": "https://trafficdirector.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "transcoder:v1",
+      "name": "transcoder",
+      "version": "v1",
+      "discoveryRestUrl": "https://transcoder.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "translate:v3beta1",
+      "name": "translate",
+      "version": "v3beta1",
+      "discoveryRestUrl": "https://translation.googleapis.com/$discovery/rest?version=v3beta1",
+      "preferred": false
+    },
+    {
+      "id": "translate:v2",
+      "name": "translate",
+      "version": "v2",
+      "discoveryRestUrl": "https://translation.googleapis.com/$discovery/rest?version=v2",
+      "preferred": false
+    },
+    {
+      "id": "translate:v3",
+      "name": "translate",
+      "version": "v3",
+      "discoveryRestUrl": "https://translation.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "travelimpactmodel:v1",
+      "name": "travelimpactmodel",
+      "version": "v1",
+      "discoveryRestUrl": "https://travelimpactmodel.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "vault:v1",
+      "name": "vault",
+      "version": "v1",
+      "discoveryRestUrl": "https://vault.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "verifiedaccess:v1",
+      "name": "verifiedaccess",
+      "version": "v1",
+      "discoveryRestUrl": "https://verifiedaccess.googleapis.com/$discovery/rest?version=v1",
+      "preferred": false
+    },
+    {
+      "id": "verifiedaccess:v2",
+      "name": "verifiedaccess",
+      "version": "v2",
+      "discoveryRestUrl": "https://verifiedaccess.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "versionhistory:v1",
+      "name": "versionhistory",
+      "version": "v1",
+      "discoveryRestUrl": "https://versionhistory.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "vision:v1p1beta1",
+      "name": "vision",
+      "version": "v1p1beta1",
+      "discoveryRestUrl": "https://vision.googleapis.com/$discovery/rest?version=v1p1beta1",
+      "preferred": false
+    },
+    {
+      "id": "vision:v1p2beta1",
+      "name": "vision",
+      "version": "v1p2beta1",
+      "discoveryRestUrl": "https://vision.googleapis.com/$discovery/rest?version=v1p2beta1",
+      "preferred": false
+    },
+    {
+      "id": "vision:v1",
+      "name": "vision",
+      "version": "v1",
+      "discoveryRestUrl": "https://vision.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "vmmigration:v1alpha1",
+      "name": "vmmigration",
+      "version": "v1alpha1",
+      "discoveryRestUrl": "https://vmmigration.googleapis.com/$discovery/rest?version=v1alpha1",
+      "preferred": false
+    },
+    {
+      "id": "vmmigration:v1",
+      "name": "vmmigration",
+      "version": "v1",
+      "discoveryRestUrl": "https://vmmigration.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "vmwareengine:v1",
+      "name": "vmwareengine",
+      "version": "v1",
+      "discoveryRestUrl": "https://vmwareengine.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "vpcaccess:v1beta1",
+      "name": "vpcaccess",
+      "version": "v1beta1",
+      "discoveryRestUrl": "https://vpcaccess.googleapis.com/$discovery/rest?version=v1beta1",
+      "preferred": false
+    },
+    {
+      "id": "vpcaccess:v1",
+      "name": "vpcaccess",
+      "version": "v1",
+      "discoveryRestUrl": "https://vpcaccess.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "walletobjects:v1",
+      "name": "walletobjects",
+      "version": "v1",
+      "discoveryRestUrl": "https://walletobjects.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "weather:v1",
+      "name": "weather",
+      "version": "v1",
+      "discoveryRestUrl": "https://weather.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "webcontentpublisher:v1",
+      "name": "webcontentpublisher",
+      "version": "v1",
+      "discoveryRestUrl": "https://webcontentpublisher.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "webfonts:v1",
+      "name": "webfonts",
+      "version": "v1",
+      "discoveryRestUrl": "https://webfonts.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "webrisk:v1",
+      "name": "webrisk",
+      "version": "v1",
+      "discoveryRestUrl": "https://webrisk.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "websecurityscanner:v1alpha",
+      "name": "websecurityscanner",
+      "version": "v1alpha",
+      "discoveryRestUrl": "https://websecurityscanner.googleapis.com/$discovery/rest?version=v1alpha",
+      "preferred": false
+    },
+    {
+      "id": "websecurityscanner:v1beta",
+      "name": "websecurityscanner",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://websecurityscanner.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "websecurityscanner:v1",
+      "name": "websecurityscanner",
+      "version": "v1",
+      "discoveryRestUrl": "https://websecurityscanner.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "workflowexecutions:v1beta",
+      "name": "workflowexecutions",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://workflowexecutions.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "workflowexecutions:v1",
+      "name": "workflowexecutions",
+      "version": "v1",
+      "discoveryRestUrl": "https://workflowexecutions.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "workflows:v1beta",
+      "name": "workflows",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://workflows.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "workflows:v1",
+      "name": "workflows",
+      "version": "v1",
+      "discoveryRestUrl": "https://workflows.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "workloadmanager:v1",
+      "name": "workloadmanager",
+      "version": "v1",
+      "discoveryRestUrl": "https://workloadmanager.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "workspaceevents:v1",
+      "name": "workspaceevents",
+      "version": "v1",
+      "discoveryRestUrl": "https://workspaceevents.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "workstations:v1beta",
+      "name": "workstations",
+      "version": "v1beta",
+      "discoveryRestUrl": "https://workstations.googleapis.com/$discovery/rest?version=v1beta",
+      "preferred": false
+    },
+    {
+      "id": "workstations:v1",
+      "name": "workstations",
+      "version": "v1",
+      "discoveryRestUrl": "https://workstations.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    },
+    {
+      "id": "youtube:v3",
+      "name": "youtube",
+      "version": "v3",
+      "discoveryRestUrl": "https://youtube.googleapis.com/$discovery/rest?version=v3",
+      "preferred": true
+    },
+    {
+      "id": "youtubeAnalytics:v2",
+      "name": "youtubeAnalytics",
+      "version": "v2",
+      "discoveryRestUrl": "https://youtubeanalytics.googleapis.com/$discovery/rest?version=v2",
+      "preferred": true
+    },
+    {
+      "id": "youtubereporting:v1",
+      "name": "youtubereporting",
+      "version": "v1",
+      "discoveryRestUrl": "https://youtubereporting.googleapis.com/$discovery/rest?version=v1",
+      "preferred": true
+    }
+  ],
   "item_schema": {
     "id": "string",
     "name": "string",
     "version": "string",
-    "title": "string",
-    "description": "string",
     "discoveryRestUrl": "uri",
-    "documentationLink": "uri",
     "preferred": "boolean"
   },
-  "count": null,
-  "count_semantics": "The endpoint returns API-version entries; one API may have multiple versions. No item count is asserted until the official endpoint payload is captured.",
-  "next_action": "Fetch the official endpoint payload, archive the raw response, then normalize each API/version record.",
-  "live_fetch_performed": false
+  "count": 524,
+  "count_semantics": "Selected directory fields, one record per API version. The backend reads this snapshot offline.",
+  "live_fetch_performed": false,
+  "api_version_entry_count": 524,
+  "unique_api_names": 316
 }

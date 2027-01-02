@@ -85,7 +85,7 @@ final class GoogleEcosystemManager
                 'title' => 'Google API Discovery Service',
                 'url' => 'https://discovery.googleapis.com/discovery/v1/apis',
                 'count_semantics' => 'API/version directory entries; one API can have multiple versions',
-                'status' => 'DYNAMIC_OFFICIAL_ENDPOINT_NOT_SNAPSHOTTED',
+                'status' => 'OFFICIAL_ENDPOINT_SNAPSHOT',
             ],
         ];
 

@@ -45,5 +45,8 @@
       "evidence_note": "Object storage",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "storage"
+  ]
 }

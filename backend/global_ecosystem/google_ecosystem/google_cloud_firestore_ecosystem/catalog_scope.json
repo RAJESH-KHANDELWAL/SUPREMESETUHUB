@@ -39,5 +39,8 @@
       "evidence_note": "Document database",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "firestore"
+  ]
 }

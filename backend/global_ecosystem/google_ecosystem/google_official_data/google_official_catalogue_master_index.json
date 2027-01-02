@@ -50,15 +50,17 @@
       "endpoint": "https://discovery.googleapis.com/discovery/v1/apis",
       "scope": "Machine-readable Google API directory and per-API discovery documents",
       "snapshot_file": "google_api_discovery_directory.json",
-      "api_version_entry_count": null,
-      "status": "OFFICIAL_ENDPOINT_AND_COUNTING_SEMANTICS_VERIFIED_PAYLOAD_NOT_ARCHIVED",
-      "count_semantics": "Count API-version entries only after capturing and archiving the official endpoint payload; one API may have multiple versions.",
+      "api_version_entry_count": 524,
+      "status": "OFFICIAL_ENDPOINT_SNAPSHOT",
+      "count_semantics": "Selected directory fields, one record per API version. The backend reads this snapshot offline.",
       "entry_semantics": "Each directory entry is an API name/version pair. One API may appear more than once when multiple versions are supported.",
       "official_list_method": "GET https://discovery.googleapis.com/discovery/v1/apis",
       "official_reference_urls": [
         "https://developers.google.com/discovery/v1/reference/apis/list",
         "https://developers.google.com/discovery/v1/getting_started"
-      ]
+      ],
+      "snapshot_url": "https://www.googleapis.com/discovery/v1/apis",
+      "snapshot_date": "2027-01-02"
     }
   ],
   "google_cloud_documentation_categories": [
@@ -156,12 +158,12 @@
       "Audit the 109 product package folders for consistent README, manifest, manager, PHP parity and tests; preserve richer existing implementations.",
       "Complete product-specific official source research and capability inventories; do not infer features from the directory listing.",
       "Reconcile the 188 Google Cloud documentation references by entity type and map them to existing packages or create distinct packages only where justified.",
-      "Capture and archive the live Google API Discovery directory payload; count API-version entries separately from unique API names.",
+      "Refresh the normalized Discovery snapshot and report changes separately from product counts.",
       "Expand and verify the Google Cloud commercial catalogue against its official 150+ headline."
     ]
   },
   "next_audit_actions": [
-    "Capture and archive the live Google API Discovery directory payload and normalize API/version records.",
+    "Refresh the normalized Discovery snapshot and report changes separately from product counts.",
     "Reconcile the 109 Google Products Directory entries against existing Google Core package folders using canonical product aliases, not naive slug equality.",
     "Expand the partial Google Cloud commercial extract from the official catalogue and preserve the 150+ headline as a rounded marketing claim.",
     "Map the 188 Cloud documentation references to service, tool, feature, and product-family entity types before creating independent Core packages.",

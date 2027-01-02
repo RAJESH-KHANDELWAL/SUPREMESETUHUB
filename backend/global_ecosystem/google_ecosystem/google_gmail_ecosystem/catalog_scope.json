@@ -48,5 +48,8 @@
       "evidence_note": "Mailbox content",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "gmail"
+  ]
 }

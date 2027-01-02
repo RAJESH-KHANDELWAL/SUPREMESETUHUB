@@ -27,6 +27,29 @@ class GoogleAPIError(RuntimeError):
 Transport = HTTPTransport
 
 
+# Fixed GET targets. Directory data never supplies an authenticated URL.
+METADATA_GETS = {
+    "google_docs_ecosystem": ("https://docs.googleapis.com/v1/documents/{}", "documentId"),
+    "google_sheets_ecosystem": ("https://sheets.googleapis.com/v4/spreadsheets/{}", "spreadsheetId"),
+    "google_slides_ecosystem": ("https://slides.googleapis.com/v1/presentations/{}", "presentationId"),
+    "google_forms_ecosystem": ("https://forms.googleapis.com/v1/forms/{}", "formId"),
+    "google_calendar_ecosystem": ("https://www.googleapis.com/calendar/v3/calendars/{}", "id"),
+    "google_tasks_ecosystem": ("https://tasks.googleapis.com/tasks/v1/users/@me/lists/{}", "id"),
+    "google_classroom_ecosystem": ("https://classroom.googleapis.com/v1/courses/{}", "id"),
+    "google_apps_script_ecosystem": ("https://script.googleapis.com/v1/projects/{}", "scriptId"),
+    "google_bigquery_ecosystem": ("https://bigquery.googleapis.com/bigquery/v2/projects/{}/datasets/{}", "id"),
+    "google_pub_sub_ecosystem": ("https://pubsub.googleapis.com/v1/projects/{}/topics/{}", "name"),
+    "google_secret_manager_ecosystem": ("https://secretmanager.googleapis.com/v1/projects/{}/secrets/{}", "name"),
+    "google_cloud_dns_ecosystem": ("https://dns.googleapis.com/dns/v1/projects/{}", "id"),
+    "google_cloud_iam_ecosystem": ("https://iam.googleapis.com/v1/projects/{}/serviceAccounts/{}", "name"),
+    "google_meet_ecosystem": ("https://meet.googleapis.com/v2/spaces/{}", "name"),
+    "google_chat_ecosystem": ("https://chat.googleapis.com/v1/spaces/{}", "name"),
+    "google_keep_ecosystem": ("https://keep.googleapis.com/v1/notes/{}", "name"),
+}
+RESOURCE_CHECKS = frozenset(METADATA_GETS) | {"google_compute_engine_ecosystem", "google_cloud_storage_ecosystem"}
+ACCESS_CHECKS = RESOURCE_CHECKS | {"google_gmail_ecosystem", "google_drive_ecosystem"}
+
+
 class GoogleAPIClient:
     """Authenticated Google API client sharing the ecosystem HTTP transport."""
 
@@ -64,7 +87,17 @@ class GoogleAPIClient:
 
     def check_access(self, slug: str, resource: str | None = None) -> dict[str, Any]:
         """Perform one explicit metadata GET. Return no tokens or account data."""
-        if slug == "google_gmail_ecosystem":
+        if slug in METADATA_GETS:
+            template, field = METADATA_GETS[slug]
+            parts = resource.split("/") if isinstance(resource, str) else []
+            if len(parts) != template.count("{}") or any(
+                not re.fullmatch(r"[A-Za-z0-9_@-][A-Za-z0-9_.@-]{0,253}", part)
+                for part in parts
+            ):
+                raise ValueError("INVALID_RESOURCE")
+            url = template.format(*parts)
+            expected = resource
+        elif slug == "google_gmail_ecosystem":
             url = "https://gmail.googleapis.com/gmail/v1/users/me/profile"
             field, expected = "emailAddress", None
         elif slug == "google_drive_ecosystem":
@@ -88,7 +121,13 @@ class GoogleAPIClient:
             return {"slug": slug, "verified": False, "status_code": exc.status_code}
         body = result["body"]
         value = body.get(field) if isinstance(body, dict) else None
-        valid = (isinstance(value, str) and "@" in value) if expected is None else value == expected
+        if slug in METADATA_GETS:
+            # Some methods resolve aliases or return a canonical resource name.
+            valid = isinstance(value, str) and bool(value.strip())
+            if field in {"documentId", "spreadsheetId", "presentationId", "formId", "scriptId"}:
+                valid = valid and value == expected
+        else:
+            valid = (isinstance(value, str) and "@" in value) if expected is None else value == expected
         return {"slug": slug, "verified": valid, "status_code": result["status_code"]}
 
     def request(

@@ -33,5 +33,9 @@
       "evidence_note": "YouTube Analytics and Reporting APIs documented API surface",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "youtubeAnalytics",
+    "youtubereporting"
+  ]
 }

@@ -7,7 +7,7 @@
   },
   "layer_applicability": {
     "CORE": "applicable",
-    "API": "unknown",
+    "API": "applicable",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
     "STORAGE": "unknown",
@@ -26,6 +26,15 @@
       "retrieved_at_utc": "2027-01-02T04:51:33Z",
       "evidence_note": "Managed Service for Apache Spark — related reference",
       "verification_status": "APPLICABLE"
+    },
+    "API": {
+      "source_url": "https://www.googleapis.com/discovery/v1/apis",
+      "retrieved_at_utc": "2027-01-02T05:17:37Z",
+      "evidence_note": "Directory association only: dataproc. Check product scope before use.",
+      "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "dataproc"
+  ]
 }

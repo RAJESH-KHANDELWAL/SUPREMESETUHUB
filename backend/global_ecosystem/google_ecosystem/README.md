@@ -73,5 +73,39 @@ Python callers may explicitly call `get_manager().check_access(slug, token_provi
 | google_drive_ecosystem | None | [About](https://developers.google.com/workspace/drive/api/reference/rest/v3/about/get) |
 | google_compute_engine_ecosystem | Project ID | [Project](https://cloud.google.com/compute/docs/reference/rest/v1/projects/get) |
 | google_cloud_storage_ecosystem | Bucket name | [Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets/get) |
+| google_docs_ecosystem | Document ID | [GET method](https://developers.google.com/workspace/docs/api/reference/rest/v1/documents/get) |
+| google_sheets_ecosystem | Spreadsheet ID | [GET method](https://developers.google.com/workspace/sheets/api/reference/rest/v4/spreadsheets/get) |
+| google_slides_ecosystem | Presentation ID | [GET method](https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations/get) |
+| google_forms_ecosystem | Form ID | [GET method](https://developers.google.com/workspace/forms/api/reference/rest/v1/forms/get) |
+| google_calendar_ecosystem | Calendar ID or primary | [GET method](https://developers.google.com/workspace/calendar/api/v3/reference/calendars/get) |
+| google_tasks_ecosystem | Task list ID | [GET method](https://developers.google.com/workspace/tasks/reference/rest/v1/tasklists/get) |
+| google_classroom_ecosystem | Course ID | [GET method](https://developers.google.com/workspace/classroom/reference/rest/v1/courses/get) |
+| google_apps_script_ecosystem | Script ID | [GET method](https://developers.google.com/apps-script/api/reference/rest/v1/projects/get) |
+| google_bigquery_ecosystem | project/dataset | [GET method](https://cloud.google.com/bigquery/docs/reference/rest/v2/datasets/get) |
+| google_pub_sub_ecosystem | project/topic | [GET method](https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.topics/get) |
+| google_secret_manager_ecosystem | project/secret (metadata only) | [GET method](https://cloud.google.com/secret-manager/docs/reference/rest/v1/projects.secrets/get) |
+| google_cloud_dns_ecosystem | Project ID | [GET method](https://cloud.google.com/dns/docs/reference/rest/v1/projects/get) |
+| google_cloud_iam_ecosystem | project/service-account-email | [GET method](https://cloud.google.com/iam/docs/reference/rest/v1/projects.serviceAccounts/get) |
+| google_meet_ecosystem | Space ID | [GET method](https://developers.google.com/workspace/meet/api/reference/rest/v2/spaces/get) |
+| google_chat_ecosystem | Space ID | [GET method](https://developers.google.com/workspace/chat/api/reference/rest/v1/spaces/get) |
+| google_keep_ecosystem | Note ID | [GET method](https://developers.google.com/workspace/keep/api/reference/rest/v1/notes/get) |
 
 Success applies only to that GET. An HTTP failure or malformed response returns false. Unsupported products and invalid inputs raise ValueError. CI uses simulated responses only. Authenticated requests reject redirects. A timeout returns `verified=False` with status code 0 because no HTTP response was received.
+
+## Batch audit
+
+Run `python -m backend.global_ecosystem.google_ecosystem.manager` from the project root for an offline JSON report. It checks every registered package against the [Google Discovery snapshot](google_official_data/google_api_discovery_directory.json). A missing directory match does not rule out an API. The [product index](documentation/README.md) distinguishes documented APIs, Discovery associations and implemented access checks.
+
+The host can opt into selected metadata reads in one call. Supply only authorized callbacks, one per selected slug. The example uses host-provided callables and a spreadsheet ID.
+
+```python
+from backend.global_ecosystem.google_ecosystem.manager import get_manager
+
+report = get_manager().audit_all(
+    providers={"google_drive_ecosystem": drive_token,
+               "google_sheets_ecosystem": sheets_token},
+    resources={"google_sheets_ecosystem": spreadsheet_id},
+)
+```
+
+Missing inputs appear in `missing`. A failed provider does not stop the remaining checks. The report omits IDs supplied as resources, account content, response bodies and credentials. A successful read confirms access only to the requested metadata at the time of the call.

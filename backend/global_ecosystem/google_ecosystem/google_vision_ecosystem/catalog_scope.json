@@ -45,5 +45,8 @@
       "evidence_note": "Image analysis",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "vision"
+  ]
 }

@@ -65,10 +65,12 @@
       "id": "google_api_discovery",
       "url": "https://discovery.googleapis.com/discovery/v1/apis",
       "type": "official_api_version_directory",
-      "status": "DYNAMIC_ENDPOINT_PAYLOAD_NOT_ARCHIVED",
-      "count_semantics": "Official API/version directory; payload is not yet archived. One API can have multiple versions.",
+      "status": "OFFICIAL_ENDPOINT_SNAPSHOT",
+      "count_semantics": "Selected directory fields, one record per API version. The backend reads this snapshot offline.",
       "repository_snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json",
-      "snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json"
+      "snapshot_path": "backend/global_ecosystem/google_ecosystem/google_official_data/google_api_discovery_directory.json",
+      "snapshot_url": "https://www.googleapis.com/discovery/v1/apis",
+      "snapshot_date": "2027-01-02"
     },
     {
       "id": "android_developers",
@@ -114,7 +116,7 @@
     }
   ],
   "repository_snapshot": {
-    "product_namespace_folders": 129,
+    "product_namespace_folders": 128,
     "namespace_semantics": "Repository folder count; not a verified count of current official Google products.",
     "google_engine_direct_product_folders": 64,
     "google_server_direct_namespace_folders": 66,

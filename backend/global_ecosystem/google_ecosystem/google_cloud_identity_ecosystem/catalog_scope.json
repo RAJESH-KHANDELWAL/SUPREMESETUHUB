@@ -39,5 +39,8 @@
       "evidence_note": "Cloud Identity in the Google Cloud catalog",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "cloudidentity"
+  ]
 }

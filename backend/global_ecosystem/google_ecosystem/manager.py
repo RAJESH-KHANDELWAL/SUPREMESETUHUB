@@ -66,6 +66,70 @@ class GoogleEcosystemManager:
         client = GoogleAPIClient(token_provider, transport=transport)
         return client.check_access(slug, resource)
 
+    def audit_all(self, *, providers=None, resources=None, transport=None):
+        """Audit every package. Only explicitly selected slugs can contact Google."""
+        from collections import Counter, defaultdict
+        from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.client import (
+            ACCESS_CHECKS, RESOURCE_CHECKS,
+        )
+
+        providers = providers or {}
+        resources = resources or {}
+        if set(providers) - ACCESS_CHECKS or set(resources) - RESOURCE_CHECKS:
+            raise ValueError("UNSUPPORTED_CHECK")
+        source = Path(__file__).parent / "google_official_data" / "google_api_discovery_directory.json"
+        directory = json.loads(source.read_text(encoding="utf-8"))
+        versions = defaultdict(list)
+        for item in directory["items"]:
+            versions[item["name"]].append(item["id"])
+        rows = []
+        for slug in self.list_product_namespaces():
+            row = {"slug": slug, "verified": False}
+            rows.append(row)
+            try:
+                scope = self.product_scope(slug)
+                names = scope.get("discovery_api_names", [])
+                row["api_ids"] = sorted(key for name in names for key in versions.get(name, []))
+                row["layers"] = sorted(scope["layer_evidence"])
+                row["scope"] = scope["reference"]["scope"]
+                if set(names) - versions.keys():
+                    row["status"] = "directory_mismatch"
+                elif row["scope"] == "historical_or_legacy":
+                    row["status"] = "historical_or_legacy"
+                elif slug not in ACCESS_CHECKS:
+                    row["status"] = "no_metadata_check"
+                else:
+                    missing = []
+                    if not callable(providers.get(slug)):
+                        missing.append("token_provider")
+                    if slug in RESOURCE_CHECKS and not resources.get(slug):
+                        missing.append("resource")
+                    if missing:
+                        row.update(status="not_configured", missing=missing)
+                        continue
+                    try:
+                        row.update(self.check_access(slug, providers[slug],
+                                                     resource=resources.get(slug), transport=transport))
+                    except Exception:
+                        # Provider errors can contain credentials. Do not serialize them.
+                        row["status"] = "input_or_provider_error"
+                        continue
+                    code = row["status_code"]
+                    row["status"] = "verified" if row["verified"] else {
+                        0: "transport_error", 401: "authentication_failed", 403: "access_denied",
+                        404: "not_found", 429: "rate_limited",
+                    }.get(code, "invalid_response" if 200 <= code < 300 else "http_error")
+            except (OSError, KeyError, TypeError, ValueError):
+                row["status"] = "invalid_scope"
+        return {
+            "directory_date": directory["retrieved_date"],
+            "api_versions": len(directory["items"]), "api_names": len(versions),
+            "product_count": len(rows),
+            "mapped_products": sum(bool(row.get("api_ids")) for row in rows),
+            "counts": dict(Counter(row["status"] for row in rows)),
+            "products": rows,
+        }
+
     def layer_coverage(self) -> dict[str, list[str]]:
         """List documented mappings independently of live connectivity."""
         groups = self.classification()
@@ -84,3 +148,7 @@ def get_manager() -> GoogleEcosystemManager:
 
 
 __all__ = ["GoogleEcosystemManager", "get_manager"]
+
+
+if __name__ == "__main__":
+    print(json.dumps(get_manager().audit_all(), indent=2))

@@ -7,7 +7,7 @@ Canonical research catalogue for publicly documented Google products, services, 
 - Google Products Directory: **109 unique exact-display-name entries**, deduplicated across three overlapping filters (all, business, developers). There are now **109 matching product research folders** under `products/`. This is a snapshot count, not Google's complete lifetime inventory.
 - Google Cloud commercial catalogue: **79 visible names in the checked-in partial extract**; Google's official page headline states 150+. The extract is not exhaustive.
 - Google Cloud documentation product list: **188 documentation references across 14 categories**; these are not necessarily 188 distinct commercial products.
-- Google API Discovery: official endpoint and refresh workflow recorded; no archived payload count is claimed yet.
+- [Discovery snapshot](google_api_discovery_directory.json) retrieved 2027-01-02 from [Google APIs](https://www.googleapis.com/discovery/v1/apis). The normalized records retain IDs, names, versions, discovery URLs and preferred flags. Counts describe the captured directory only.
 - These catalogues overlap and have different scopes. **Never sum their counts into one Google total.**
 
 ## Structure

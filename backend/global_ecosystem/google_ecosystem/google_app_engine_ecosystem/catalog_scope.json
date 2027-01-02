@@ -51,5 +51,8 @@
       "evidence_note": "Web application hosting",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "appengine"
+  ]
 }

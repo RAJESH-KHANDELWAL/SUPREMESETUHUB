@@ -51,5 +51,8 @@
       "evidence_note": "Container deployment",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "container"
+  ]
 }

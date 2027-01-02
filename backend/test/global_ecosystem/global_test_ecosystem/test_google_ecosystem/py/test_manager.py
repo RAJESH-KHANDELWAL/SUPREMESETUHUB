@@ -73,7 +73,7 @@ def test_google_layer_evidence_matches_status():
         for evidence in record["layer_evidence"].values():
             source = urlsplit(evidence["source_url"])
             assert source.scheme == "https"
-            assert source.hostname.endswith(".google.com") or source.hostname in {
+            assert source.geturl() == "https://www.googleapis.com/discovery/v1/apis" or source.hostname.endswith(".google.com") or source.hostname in {
                 "google.com", "ai.google.dev", "blog.google", "families.google",
                 "blog.youtube", "developer.android.com", "about.appsheet.com"
             }
@@ -123,3 +123,51 @@ def test_google_access_checks_refuse_redirects_and_timeouts():
         handler = build.call_args.args[0]
         for code in (301, 302, 303, 307, 308):
             assert handler.redirect_request(None, None, code, "", {}, "https://example.invalid/") is None
+
+
+def test_complete_directory_and_offline_audit():
+    import json
+    manager = get_manager()
+    root = Path(manager.ROOT_PATH)
+    directory = json.loads((root / "google_official_data/google_api_discovery_directory.json").read_text())
+    records = directory["items"]
+    assert len(records) == len({r["id"] for r in records}) == directory["count"] > 0
+    assert len({r["name"] for r in records}) == directory["unique_api_names"]
+    for item in records:
+        assert item["id"] == item["name"] + ":" + item["version"]
+        assert item["discoveryRestUrl"].startswith("https://")
+    report = manager.audit_all()
+    assert [r["slug"] for r in report["products"]] == manager.list_product_namespaces()
+    assert not set(report["counts"]) - {"historical_or_legacy", "no_metadata_check", "not_configured"}
+    assert report["mapped_products"] > 0
+    assert all(not r["verified"] for r in report["products"])
+
+
+def test_explicit_batch_does_not_disclose_provider_data():
+    import json
+    from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.client import METADATA_GETS
+    from unittest import TestCase
+    manager = get_manager()
+    calls = []
+
+    def send(method, url, headers, body, timeout):
+        assert method == "GET" and body is None
+        calls.append(url)
+        field = url.split("?fields=")[1]
+        return {"status_code": 200, "body": {field: "privateID"}}
+
+    def broken():
+        raise RuntimeError("privateToken")
+
+    providers = {slug: lambda: "privateToken" for slug in METADATA_GETS}
+    resources = {slug: "/".join(["privateID"] * url.count("{}"))
+                 for slug, (url, _) in METADATA_GETS.items()}
+    providers["google_gmail_ecosystem"] = broken
+    result = manager.audit_all(providers=providers, resources=resources, transport=send)
+    assert len(calls) == result["counts"]["verified"] == len(METADATA_GETS)
+    assert result["counts"]["input_or_provider_error"] == 1
+    assert "private" not in json.dumps(result)
+    for slug in METADATA_GETS:
+        with TestCase().assertRaises(ValueError):
+            manager.check_access(slug, lambda: "fixture", resource="../unsafe", transport=send)
+    assert len(calls) == len(METADATA_GETS)

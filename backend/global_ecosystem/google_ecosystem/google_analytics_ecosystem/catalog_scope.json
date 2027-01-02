@@ -33,5 +33,9 @@
       "evidence_note": "Google Analytics documented API surface",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "analyticsadmin",
+    "analyticsdata"
+  ]
 }

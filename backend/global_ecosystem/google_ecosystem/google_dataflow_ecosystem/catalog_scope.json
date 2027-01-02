@@ -45,5 +45,8 @@
       "evidence_note": "Streaming and batch processing",
       "verification_status": "APPLICABLE"
     }
-  }
+  },
+  "discovery_api_names": [
+    "dataflow"
+  ]
 }
