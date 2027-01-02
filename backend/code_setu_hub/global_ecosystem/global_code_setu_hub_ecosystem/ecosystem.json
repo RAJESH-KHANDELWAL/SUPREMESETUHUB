@@ -1,0 +1,10 @@
+{
+  "name": "code_setu_hub",
+  "domain": "Software engineering services",
+  "responsibilities": [
+    "partner integration",
+    "service operations"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
