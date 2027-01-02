@@ -1,35 +1,14 @@
-name: ADOBE SERVER ECOSYSTEM WORKFLOW
+name: ADOBE SERVER ECOSYSTEM CI
+
 on:
-  push:
-    branches: [main]
-    paths:
-      - "backend/server/global_ecosystem/global_server_ecosystem/adobe_server_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/**"
-      - "**/workflow_adobe_server_ecosystem.yml"
-  pull_request:
-    branches: [main]
-    paths:
-      - "backend/server/global_ecosystem/global_server_ecosystem/adobe_server_ecosystem/**"
-      - "backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/**"
-      - "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/**"
-      - "**/workflow_adobe_server_ecosystem.yml"
   workflow_dispatch:
+  workflow_call:
+
 permissions:
   contents: read
+
 jobs:
-  verify-adobe-server-scaffold:
-    name: Verify Adobe Server CI scaffold status
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Confirm server CI remains explicitly scaffold-only
-        shell: bash
-        run: |
-          set -euo pipefail
-          readme="backend/continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_server_ecosystem/README.md"
-          test -f "$readme"
-          grep -q 'SCAFFOLD_ONLY' "$readme"
-          echo "Adobe Server CI is scaffold-only; no executable suite is claimed."
+  check:
+    uses: ./.github/workflows/workflow_adobe_ecosystem.yml
+    with:
+      suite: server

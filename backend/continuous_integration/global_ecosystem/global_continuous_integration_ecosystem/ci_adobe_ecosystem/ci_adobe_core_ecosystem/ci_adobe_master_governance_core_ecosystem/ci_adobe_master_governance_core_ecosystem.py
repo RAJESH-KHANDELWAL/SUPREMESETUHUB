@@ -10,7 +10,7 @@ CI = Path(
     "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem"
 )
 WORKFLOW = Path("global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem")
-SUITES = ("core", "api", "engine", "database", "provider", "storage")
+SUITES = ("core", "api", "engine", "database", "provider", "storage", "cloud", "configuration", "dns", "integration", "model", "monitoring", "server")
 GOVERNANCE = ("master_governance_core", "provider_governance_core")
 
 
@@ -51,18 +51,13 @@ def verify_index(prefix):
             if data[f"{language}_runner"] != str(runner):
                 raise ValueError(f"Incorrect runner for {name}")
             check_file(runner)
-            if key in GOVERNANCE:
-                continue
             test_name = f"test_adobe_{suffix}ecosystem"
-            target = TEST / test_name if key else TEST
+            base_test = TEST / "test_adobe_core_ecosystem" if key in GOVERNANCE else TEST
+            target = base_test / test_name if key else TEST
             target = target / f"{test_name}.{ext}"
             check_file(prefix / target)
             if key and data[f"{language}_test"] != str(Path("backend") / target):
                 raise ValueError(f"Incorrect test for {name}")
-    for service in ("cloud", "server"):
-        readme = check_file(base / f"ci_adobe_{service}_ecosystem" / "README.md")
-        if "SCAFFOLD_ONLY" not in readme.read_text(encoding="utf-8"):
-            raise ValueError(f"Review the implementation status of {service}")
 
 
 def verify_workflow(key):
@@ -87,6 +82,6 @@ def verify_workflow(key):
 if __name__ == "__main__":
     for prefix in (Path("."), Path("backend")):
         verify_index(prefix)
-    for key in ("", *SUITES, *GOVERNANCE, "cloud", "server"):
+    for key in ("", *SUITES, *GOVERNANCE):
         verify_workflow(key)
     print("Adobe CI indexes, test paths and all six workflow mirrors passed.")

@@ -6,3 +6,6 @@ executable_workflow: .github/workflows/workflow_adobe_provider_governance_core_e
 suites:
 - provider
 - api
+- provider_governance_core
+python_test: backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_core_ecosystem/test_adobe_provider_governance_core_ecosystem/test_adobe_provider_governance_core_ecosystem.py
+php_test: backend/test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_core_ecosystem/test_adobe_provider_governance_core_ecosystem/test_adobe_provider_governance_core_ecosystem.php

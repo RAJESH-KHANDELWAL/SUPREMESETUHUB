@@ -4,7 +4,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-SUITES = ("core", "api", "engine", "database", "provider", "storage")
+SUITES = ("core", "api", "engine", "database", "provider", "storage", "cloud", "configuration", "dns", "integration", "model", "monitoring", "server", "master_governance_core", "provider_governance_core")
 
 
 def main(args):
@@ -17,7 +17,8 @@ def main(args):
     targets = []
     for key in SUITES if suite == "all" else [suite]:
         name = f"test_adobe_{key}_ecosystem"
-        target = directory / name / f"{name}.py"
+        base = directory / "test_adobe_core_ecosystem" if key.endswith("_governance_core") else directory
+        target = base / name / f"{name}.py"
         if not target.is_file():
             print(f"Missing Adobe suite {target}", file=sys.stderr)
             return 2

@@ -8,6 +8,6 @@ php continuous_integration/global_ecosystem/global_continuous_integration_ecosys
 ```
 
 The root entry points invoke the backend runners and propagate failures in GitHub Actions and locally.
-Select one suite with `core`, `api`, `engine`, `database`, `provider` or `storage`.
+Select one suite with `core`, `api`, `engine`, `database`, `provider`, `storage`, `cloud`, `configuration`, `dns`, `integration`, `model`, `monitoring`, `server`, `provider_governance_core`.
 The PHP runner also lints the API package for all, API and provider checks.
-Core governance checks the workflow copies and test paths. Cloud and Server have documentation checks only.
+Core governance checks the workflow copies and test paths. Cloud and Server check documented operations and routes offline.

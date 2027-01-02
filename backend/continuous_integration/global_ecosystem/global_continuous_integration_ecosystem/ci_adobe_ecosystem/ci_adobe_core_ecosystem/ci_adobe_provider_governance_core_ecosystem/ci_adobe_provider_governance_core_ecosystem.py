@@ -6,5 +6,5 @@ import sys
 
 if __name__ == "__main__":
     runner = Path(__file__).resolve().parents[2] / "ci_adobe_ecosystem.py"
-    for suite in ("provider", "api"):
+    for suite in ("provider", "api", "provider_governance_core"):
         subprocess.run([sys.executable, str(runner), suite], check=True)
