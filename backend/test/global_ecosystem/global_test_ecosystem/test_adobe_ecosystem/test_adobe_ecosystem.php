@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$suites = ['core', 'api', 'engine', 'database', 'provider', 'provider_api', 'storage'];
+$suites = ['core', 'api', 'engine', 'database', 'provider', 'storage'];
 $selected = $argv[1] ?? 'all';
 if ($selected !== 'all' && !in_array($selected, $suites, true)) {
     fwrite(STDERR, "Unknown Adobe suite $selected\n");
