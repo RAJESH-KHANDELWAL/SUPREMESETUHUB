@@ -17,6 +17,8 @@ class ValidationResult:
 
 
 def validate_workflow_request(payload: dict[str, Any]) -> ValidationResult:
+    if not isinstance(payload, dict):
+        return ValidationResult(False, ("payload must be a dictionary",))
     errors: list[str] = []
     product = payload.get("product")
     operation = payload.get("operation")
@@ -26,8 +28,8 @@ def validate_workflow_request(payload: dict[str, Any]) -> ValidationResult:
         errors.append("product must be a non-empty string")
     if not isinstance(operation, str) or not operation.strip():
         errors.append("operation must be a non-empty string")
-    if maturity not in ALLOWED_MATURITY:
+    if not isinstance(maturity, str) or maturity not in ALLOWED_MATURITY:
         errors.append("maturity is not a supported level")
-    if not isinstance(regions, list) or not regions or any(r not in ALLOWED_REGIONS for r in regions):
+    if not isinstance(regions, list) or not regions or any(not isinstance(r, str) or r not in ALLOWED_REGIONS for r in regions):
         errors.append("regions must be a non-empty list containing India and/or Global")
     return ValidationResult(not errors, tuple(errors))
