@@ -1,0 +1,9 @@
+{
+  "name": "code_hub",
+  "domain": "Software engineering services",
+  "responsibilities": [
+    "service operations"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
