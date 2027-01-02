@@ -1,0 +1,9 @@
+{
+  "name": "supreme_base",
+  "domain": "Business coordination and solutions",
+  "responsibilities": [
+    "resource planning"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
