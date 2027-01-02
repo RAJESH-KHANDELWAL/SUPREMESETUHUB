@@ -1,0 +1,9 @@
+{
+  "name": "code_base",
+  "domain": "Software engineering services",
+  "responsibilities": [
+    "resource planning"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
