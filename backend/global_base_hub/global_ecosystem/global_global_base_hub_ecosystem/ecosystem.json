@@ -1,0 +1,10 @@
+{
+  "name": "global_base_hub",
+  "domain": "International business and expansion",
+  "responsibilities": [
+    "resource planning",
+    "service operations"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
