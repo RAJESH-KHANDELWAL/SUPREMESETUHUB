@@ -1,0 +1,9 @@
+{
+  "name": "web_base",
+  "domain": "Website and digital services",
+  "responsibilities": [
+    "resource planning"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
