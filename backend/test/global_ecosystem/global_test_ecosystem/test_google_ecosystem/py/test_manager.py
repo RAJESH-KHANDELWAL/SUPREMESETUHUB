@@ -108,3 +108,18 @@ def test_google_read_only_checks():
             manager.check_access("google_" + name + "_ecosystem", lambda: "fixture",
                                  resource="../", transport=transport)
     assert len(calls) == 12
+
+
+def test_google_access_checks_refuse_redirects_and_timeouts():
+    from unittest.mock import patch
+    from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem import transport
+
+    manager = get_manager()
+    with patch.object(transport, "build_opener") as build:
+        build.return_value.open.side_effect = TimeoutError
+        result = manager.check_access("google_drive_ecosystem", lambda: "fixture")
+        assert result == {"slug": "google_drive_ecosystem", "status_code": 0, "verified": False}
+        build.return_value.open.assert_called_once()
+        handler = build.call_args.args[0]
+        for code in (301, 302, 303, 307, 308):
+            assert handler.redirect_request(None, None, code, "", {}, "https://example.invalid/") is None

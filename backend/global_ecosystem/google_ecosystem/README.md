@@ -74,4 +74,4 @@ Python callers may explicitly call `get_manager().check_access(slug, token_provi
 | google_compute_engine_ecosystem | Project ID | [Project](https://cloud.google.com/compute/docs/reference/rest/v1/projects/get) |
 | google_cloud_storage_ecosystem | Bucket name | [Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets/get) |
 
-Success applies only to that GET. An HTTP failure or malformed response returns false. Unsupported products and invalid inputs raise ValueError. CI uses simulated responses only.
+Success applies only to that GET. An HTTP failure or malformed response returns false. Unsupported products and invalid inputs raise ValueError. CI uses simulated responses only. Authenticated requests reject redirects. A timeout returns `verified=False` with status code 0 because no HTTP response was received.
