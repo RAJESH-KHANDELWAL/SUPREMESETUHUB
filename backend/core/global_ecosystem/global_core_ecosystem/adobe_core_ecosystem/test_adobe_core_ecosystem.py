@@ -124,3 +124,15 @@ def test_global_and_business_product_catalogs_are_separate_and_source_scoped():
     assert [entry["name"] for entry in partner_entries] == ["Semrush"]
     assert all(entry["api_status"] == "not_assessed" for entry in global_catalog["entries"])
     assert all(entry["api_status"] == "not_assessed" for entry in business_catalog["entries"])
+
+
+def test_catalog_workflow_validation_handles_malformed_inputs():
+    from backend.global_ecosystem.adobe_ecosystem.validators import validate_workflow_request
+
+    base = {"product": "photoshop", "operation": "export"}
+    for payload in (None, [], "invalid", dict(base, maturity=[]),
+                    dict(base, regions=[{}]), dict(base, regions=[[]])):
+        result = validate_workflow_request(payload)
+        assert not result.valid
+        assert result.errors
+    assert validate_workflow_request(base).valid
