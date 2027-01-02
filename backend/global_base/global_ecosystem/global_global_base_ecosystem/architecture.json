@@ -1,0 +1,11 @@
+{
+  "ecosystem": "global_base",
+  "planned_capabilities": [
+    "regional catalog",
+    "localization system"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [],
+  "external_deployment": false
+}

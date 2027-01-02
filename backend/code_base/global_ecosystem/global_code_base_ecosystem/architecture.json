@@ -1,0 +1,11 @@
+{
+  "ecosystem": "code_base",
+  "planned_capabilities": [
+    "SDK",
+    "library registry"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [],
+  "external_deployment": false
+}

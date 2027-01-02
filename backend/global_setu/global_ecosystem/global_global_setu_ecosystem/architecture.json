@@ -1,0 +1,11 @@
+{
+  "ecosystem": "global_setu",
+  "planned_capabilities": [
+    "cross-region gateway",
+    "translation integration"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [],
+  "external_deployment": false
+}

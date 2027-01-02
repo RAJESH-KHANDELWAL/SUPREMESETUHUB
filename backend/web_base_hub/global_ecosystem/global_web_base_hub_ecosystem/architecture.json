@@ -1,0 +1,16 @@
+{
+  "ecosystem": "web_base_hub",
+  "planned_capabilities": [
+    "web server configuration",
+    "hosting resource catalog",
+    "website management",
+    "hosting control panel"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [
+    "web_base",
+    "web_hub"
+  ],
+  "external_deployment": false
+}

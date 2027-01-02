@@ -1,0 +1,11 @@
+{
+  "ecosystem": "web_hub",
+  "planned_capabilities": [
+    "website management",
+    "hosting control panel"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [],
+  "external_deployment": false
+}

@@ -1,0 +1,16 @@
+{
+  "ecosystem": "supreme_base_hub",
+  "planned_capabilities": [
+    "business knowledge database",
+    "decision engine",
+    "service operations system",
+    "management dashboard"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [
+    "supreme_base",
+    "supreme_hub"
+  ],
+  "external_deployment": false
+}

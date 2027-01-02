@@ -1,0 +1,16 @@
+{
+  "ecosystem": "code_base_hub",
+  "planned_capabilities": [
+    "SDK",
+    "library registry",
+    "developer portal",
+    "build orchestration"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [
+    "code_base",
+    "code_hub"
+  ],
+  "external_deployment": false
+}

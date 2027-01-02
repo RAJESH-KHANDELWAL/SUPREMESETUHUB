@@ -1,0 +1,16 @@
+{
+  "ecosystem": "supreme_setu_hub",
+  "planned_capabilities": [
+    "partner directory",
+    "integration gateway",
+    "service operations system",
+    "management dashboard"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [
+    "supreme_setu",
+    "supreme_hub"
+  ],
+  "external_deployment": false
+}

@@ -1,0 +1,16 @@
+{
+  "ecosystem": "web_base_setu",
+  "planned_capabilities": [
+    "web server configuration",
+    "hosting resource catalog",
+    "domain integration",
+    "web gateway"
+  ],
+  "implementation_status": "planned",
+  "isolation": "separate ownership and access boundaries; shared infrastructure by explicit contract",
+  "composition": [
+    "web_base",
+    "web_setu"
+  ],
+  "external_deployment": false
+}
