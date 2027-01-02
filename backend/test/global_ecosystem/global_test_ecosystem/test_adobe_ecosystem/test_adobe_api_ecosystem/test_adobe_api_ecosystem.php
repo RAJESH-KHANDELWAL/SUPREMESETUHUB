@@ -95,7 +95,7 @@ if (($backgroundStatus['base_url'] ?? null) !== 'https://image.adobe.io'
     throw new RuntimeException('Firefly/Photoshop status operations must retain their distinct official hosts.');
 }
 
-$expectedDirectories = array_merge(array_keys($expectedCounts), ['adobe_provider_api_ecosystem', 'shared']);
+$expectedDirectories = array_merge(array_keys($expectedCounts), ['shared']);
 $actualDirectories = array_values(array_filter(
     scandir($apiRoot),
     static fn(string $name): bool => $name !== '.'

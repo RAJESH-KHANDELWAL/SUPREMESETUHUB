@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 $root = dirname(__DIR__, 5);
 $selected = $argv[1] ?? 'all';
-if (in_array($selected, ['all', 'api', 'provider', 'provider_api'], true)) {
+if (in_array($selected, ['all', 'api', 'provider'], true)) {
     $files = new RecursiveIteratorIterator(new RecursiveDirectoryIterator(
         $root . '/backend/api/global_ecosystem/global_api_ecosystem/adobe_api_ecosystem',
         FilesystemIterator::SKIP_DOTS

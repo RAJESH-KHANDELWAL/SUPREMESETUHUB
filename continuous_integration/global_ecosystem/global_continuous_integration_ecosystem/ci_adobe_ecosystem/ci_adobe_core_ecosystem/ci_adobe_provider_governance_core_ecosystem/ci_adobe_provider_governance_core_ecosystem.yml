@@ -5,4 +5,4 @@ php_runner: continuous_integration/global_ecosystem/global_continuous_integratio
 executable_workflow: .github/workflows/workflow_adobe_provider_governance_core_ecosystem.yml
 suites:
 - provider
-- provider_api
+- api

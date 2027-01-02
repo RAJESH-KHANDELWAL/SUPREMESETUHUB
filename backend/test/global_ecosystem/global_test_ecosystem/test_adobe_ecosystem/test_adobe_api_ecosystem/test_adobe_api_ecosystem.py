@@ -87,7 +87,7 @@ def test_adobe_api_catalog_is_unique_and_source_backed():
 
 def test_only_canonical_api_families_provider_registry_and_shared_package_are_directories():
     actual = {path.name for path in API_ROOT.iterdir() if path.is_dir() and path.name != "__pycache__"}
-    assert actual == EXPECTED_FAMILIES | {"adobe_provider_api_ecosystem", "shared"}
+    assert actual == EXPECTED_FAMILIES | {"shared"}
 
 
 def test_all_ten_family_contracts_have_audited_partial_catalogs():

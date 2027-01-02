@@ -8,6 +8,6 @@ python test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_ado
 php test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_ecosystem.php
 ```
 
-Append `core`, `api`, `engine`, `database`, `provider`, `provider_api` or `storage` to select one suite.
+Append `core`, `api`, `engine`, `database`, `provider` or `storage` to select one suite.
 For example, run `python test/global_ecosystem/global_test_ecosystem/test_adobe_ecosystem/test_adobe_api_ecosystem/test_adobe_api_ecosystem.py` for API checks alone.
 The database checks cover the scaffold. The account, network and storage checks are offline.

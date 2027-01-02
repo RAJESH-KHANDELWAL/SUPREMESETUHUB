@@ -44,7 +44,7 @@ jobs:
           set -euo pipefail
           case "$SUITE" in
             all) runner="$CI_BASE/ci_adobe_ecosystem" ;;
-            core|api|engine|database|provider|provider_api|storage)
+            core|api|engine|database|provider|storage)
               name="ci_adobe_${SUITE}_ecosystem"
               runner="$CI_BASE/$name/$name" ;;
             provider_governance_core) runner="continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem/ci_adobe_core_ecosystem/ci_adobe_provider_governance_core_ecosystem/ci_adobe_provider_governance_core_ecosystem" ;;

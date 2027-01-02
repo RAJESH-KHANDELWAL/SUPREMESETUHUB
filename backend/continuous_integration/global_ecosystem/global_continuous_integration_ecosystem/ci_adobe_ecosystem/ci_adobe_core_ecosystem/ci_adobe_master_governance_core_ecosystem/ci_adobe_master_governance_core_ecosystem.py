@@ -10,7 +10,7 @@ CI = Path(
     "continuous_integration/global_ecosystem/global_continuous_integration_ecosystem/ci_adobe_ecosystem"
 )
 WORKFLOW = Path("global_ecosystem/global_workflow_ecosystem/workflow_adobe_ecosystem")
-SUITES = ("core", "api", "engine", "database", "provider", "provider_api", "storage")
+SUITES = ("core", "api", "engine", "database", "provider", "storage")
 GOVERNANCE = ("master_governance_core", "provider_governance_core")
 
 
