@@ -1,0 +1,9 @@
+{
+  "name": "web_hub",
+  "domain": "Website and digital services",
+  "responsibilities": [
+    "service operations"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
