@@ -1,0 +1,11 @@
+{
+  "name": "web_base_setu_hub",
+  "domain": "Website and digital services",
+  "responsibilities": [
+    "resource planning",
+    "partner integration",
+    "service operations"
+  ],
+  "stage": "foundation",
+  "production_ready": false
+}
