@@ -6,18 +6,50 @@
     "reference_url": "https://cloud.google.com/appengine"
   },
   "layer_applicability": {
-    "CORE": "unknown",
-    "API": "unknown",
-    "ENGINE": "unknown",
+    "CORE": "applicable",
+    "API": "applicable",
+    "ENGINE": "applicable",
     "DATABASE": "unknown",
     "STORAGE": "unknown",
-    "SERVER": "unknown",
-    "CLOUD": "unknown"
+    "SERVER": "applicable",
+    "CLOUD": "applicable"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "App Engine",
     "checked_on": "2027-01-02",
     "scope": "product_reference"
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://cloud.google.com/appengine",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "App Engine — product reference",
+      "verification_status": "APPLICABLE"
+    },
+    "API": {
+      "source_url": "https://cloud.google.com/appengine/docs/admin-api/reference/rest",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "App Engine documented API surface",
+      "verification_status": "APPLICABLE"
+    },
+    "CLOUD": {
+      "source_url": "https://cloud.google.com/appengine",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "App Engine in the Google Cloud catalog",
+      "verification_status": "APPLICABLE"
+    },
+    "ENGINE": {
+      "source_url": "https://cloud.google.com/appengine",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Application runtime",
+      "verification_status": "APPLICABLE"
+    },
+    "SERVER": {
+      "source_url": "https://cloud.google.com/appengine",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Web application hosting",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

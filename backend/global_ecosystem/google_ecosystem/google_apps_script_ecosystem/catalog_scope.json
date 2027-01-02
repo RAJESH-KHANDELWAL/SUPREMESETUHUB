@@ -6,18 +6,38 @@
     "reference_url": "https://developers.google.com/apps-script"
   },
   "layer_applicability": {
-    "CORE": "unknown",
-    "API": "unknown",
-    "ENGINE": "unknown",
+    "CORE": "applicable",
+    "API": "applicable",
+    "ENGINE": "applicable",
     "DATABASE": "unknown",
     "STORAGE": "unknown",
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Apps Script",
     "checked_on": "2027-01-02",
     "scope": "product_reference"
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://developers.google.com/apps-script",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Apps Script — product reference",
+      "verification_status": "APPLICABLE"
+    },
+    "API": {
+      "source_url": "https://developers.google.com/apps-script/api/reference/rest",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Apps Script documented API surface",
+      "verification_status": "APPLICABLE"
+    },
+    "ENGINE": {
+      "source_url": "https://developers.google.com/apps-script",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Script execution",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

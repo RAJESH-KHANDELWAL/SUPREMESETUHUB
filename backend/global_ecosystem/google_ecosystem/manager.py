@@ -57,6 +57,24 @@ class GoogleEcosystemManager:
             raise ValueError("Product scope mismatch")
         return scope
 
+    def check_access(self, slug: str, token_provider, *, resource: str | None = None,
+                     transport=None) -> dict[str, Any]:
+        """Explicit read-only check with a token supplied by the host application."""
+        from backend.api.global_ecosystem.global_api_ecosystem.google_api_ecosystem.client import GoogleAPIClient
+
+        self.product_scope(slug)
+        client = GoogleAPIClient(token_provider, transport=transport)
+        return client.check_access(slug, resource)
+
+    def layer_coverage(self) -> dict[str, list[str]]:
+        """List documented mappings independently of live connectivity."""
+        groups = self.classification()
+        result = {name[7:-10].upper(): [] for name in groups["technical_layers"]}
+        for slug in groups["products"]:
+            for layer in self.product_scope(slug)["layer_evidence"]:
+                result[layer].append(slug)
+        return result
+
     def list_product_namespaces(self) -> list[str]:
         return list(self.classification()["products"])
 

@@ -60,3 +60,18 @@ The managers report repository metadata. They do not imply an authenticated Goog
 
 - [Master governance workflow](../../../.github/workflows/workflow_google_master_governance_core_ecosystem.yml)
 - [Central Google tests](../../test/global_ecosystem/global_test_ecosystem/test_google_ecosystem/)
+
+## Evidence and access checks
+
+[Product and layer index](documentation/README.md) shows repository classifications based on Google references. Python `get_manager().layer_coverage()` and PHP `$manager->layerCoverage()` list the same documented mappings. Unknown means more evidence is needed. CORE includes historical identities. API coverage can include SDKs and does not guarantee a REST method or an enabled account.
+
+Python callers may explicitly call `get_manager().check_access(slug, token_provider, resource=resource)` with a callable returning a short-lived access token from the host's authorized credential store. Never commit tokens. Each check makes a single metadata GET and returns only the slug, HTTP status and verification flag. No automatic probe, token refresh or grant is performed.
+
+| Slug | Resource | Google method |
+|---|---|---|
+| google_gmail_ecosystem | None | [Profile](https://developers.google.com/workspace/gmail/api/reference/rest/v1/users/getProfile) |
+| google_drive_ecosystem | None | [About](https://developers.google.com/workspace/drive/api/reference/rest/v3/about/get) |
+| google_compute_engine_ecosystem | Project ID | [Project](https://cloud.google.com/compute/docs/reference/rest/v1/projects/get) |
+| google_cloud_storage_ecosystem | Bucket name | [Bucket](https://cloud.google.com/storage/docs/json_api/v1/buckets/get) |
+
+Success applies only to that GET. An HTTP failure or malformed response returns false. Unsupported products and invalid inputs raise ValueError. CI uses simulated responses only.

@@ -27,6 +27,21 @@ final class GoogleEcosystemManager
         return $scope;
     }
 
+    public function layerCoverage(): array
+    {
+        $groups = json_decode(file_get_contents(__DIR__ . '/namespace_classification.json'), true, 512, JSON_THROW_ON_ERROR);
+        $result = [];
+        foreach ($groups['technical_layers'] as $name) {
+            $result[strtoupper(substr($name, 7, -10))] = [];
+        }
+        foreach ($groups['products'] as $slug) {
+            foreach ($this->productScope($slug)['layer_evidence'] as $layer => $evidence) {
+                $result[$layer][] = $slug;
+            }
+        }
+        return $result;
+    }
+
     public function status(): array
     {
         $catalogs = [

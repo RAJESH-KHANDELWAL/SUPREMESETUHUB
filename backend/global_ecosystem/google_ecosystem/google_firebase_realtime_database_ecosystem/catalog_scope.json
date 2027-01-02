@@ -6,18 +6,38 @@
     "reference_url": "https://firebase.google.com/docs/database"
   },
   "layer_applicability": {
-    "CORE": "unknown",
-    "API": "unknown",
+    "CORE": "applicable",
+    "API": "applicable",
     "ENGINE": "unknown",
-    "DATABASE": "unknown",
+    "DATABASE": "applicable",
     "STORAGE": "unknown",
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Firebase Realtime Database",
     "checked_on": "2027-01-02",
     "scope": "product_reference"
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://firebase.google.com/docs/database",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Firebase Realtime Database — product reference",
+      "verification_status": "APPLICABLE"
+    },
+    "API": {
+      "source_url": "https://firebase.google.com/docs/database/rest/start",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Firebase Realtime Database documented API surface",
+      "verification_status": "APPLICABLE"
+    },
+    "DATABASE": {
+      "source_url": "https://firebase.google.com/docs/database",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Realtime database",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

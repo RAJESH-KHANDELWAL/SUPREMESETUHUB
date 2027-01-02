@@ -6,18 +6,32 @@
     "reference_url": "https://developer.android.com/google/play/integrity"
   },
   "layer_applicability": {
-    "CORE": "unknown",
-    "API": "unknown",
+    "CORE": "applicable",
+    "API": "applicable",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
     "STORAGE": "unknown",
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Play Integrity API",
     "checked_on": "2027-01-02",
     "scope": "product_reference"
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://developer.android.com/google/play/integrity",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Play Integrity API — product reference",
+      "verification_status": "APPLICABLE"
+    },
+    "API": {
+      "source_url": "https://developer.android.com/google/play/integrity",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Play Integrity API documented API surface",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

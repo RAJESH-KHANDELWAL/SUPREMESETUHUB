@@ -55,3 +55,56 @@ def test_all_google_product_references():
     for invalid in ("../", "google_cloud_ecosystem", "google_master_governance_ecosystem"):
         with TestCase().assertRaises(ValueError):
             manager.product_scope(invalid)
+
+
+def test_google_layer_evidence_matches_status():
+    from urllib.parse import urlsplit
+    from datetime import datetime
+
+    manager = get_manager()
+    coverage = manager.layer_coverage()
+    assert len(coverage) == 7
+    assert coverage["CORE"] == manager.list_product_namespaces()
+    for slug in coverage["CORE"]:
+        record = manager.product_scope(slug)
+        for layer, state in record["layer_applicability"].items():
+            assert state in ("applicable", "unknown")
+            assert (slug in coverage[layer]) == (state == "applicable")
+        for evidence in record["layer_evidence"].values():
+            source = urlsplit(evidence["source_url"])
+            assert source.scheme == "https"
+            assert source.hostname.endswith(".google.com") or source.hostname in {
+                "google.com", "ai.google.dev", "blog.google", "families.google",
+                "blog.youtube", "developer.android.com", "about.appsheet.com"
+            }
+            assert evidence["evidence_note"]
+            assert datetime.fromisoformat(evidence["retrieved_at_utc"].replace("Z", "+00:00")).tzinfo
+            assert evidence["verification_status"] == "APPLICABLE"
+
+
+def test_google_read_only_checks():
+    from unittest import TestCase
+    manager = get_manager()
+    calls = []
+
+    def transport(method, url, headers, body, timeout):
+        calls.append((method, url, body))
+        return response
+
+    for name, resource, result, suffix in [
+        ("gmail", None, {"emailAddress": "fixture@example.invalid"}, "/users/me/profile?fields=emailAddress"),
+        ("drive", None, {"kind": "drive#about"}, "/about?fields=kind"),
+        ("compute_engine", "test-project", {"name": "test-project"}, "/projects/test-project?fields=name"),
+        ("cloud_storage", "test-bucket", {"name": "test-bucket"}, "/b/test-bucket?fields=name"),
+    ]:
+        slug = "google_" + name + "_ecosystem"
+        for code, body, valid in [(200, result, True), (200, {}, False), (403, result, False)]:
+            response = {"status_code": code, "body": body}
+            output = manager.check_access(slug, lambda: "fixture", resource=resource, transport=transport)
+            assert output == {"slug": slug, "verified": valid, "status_code": code}
+            assert calls[-1][0] == "GET" and calls[-1][1].endswith(suffix) and calls[-1][2] is None
+    for name in ("cloud_storage", "compute_engine", "jamboard"):
+        with TestCase().assertRaises(ValueError):
+            manager.check_access("google_" + name + "_ecosystem", lambda: "fixture",
+                                 resource="../", transport=transport)
+    assert len(calls) == 12

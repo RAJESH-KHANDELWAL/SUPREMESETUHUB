@@ -6,7 +6,7 @@
     "reference_url": "https://support.google.com/jamboard/answer/14084927"
   },
   "layer_applicability": {
-    "CORE": "unknown",
+    "CORE": "applicable",
     "API": "unknown",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
@@ -14,11 +14,19 @@
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Jamboard device",
     "checked_on": "2027-01-02",
     "scope": "historical_or_legacy",
     "note": "Jamboard 55-inch device reached end of life on 2024-10-01. This date applies to hardware only."
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://support.google.com/jamboard/answer/14084927",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Jamboard device — Jamboard 55-inch device reached end of life on 2024-10-01. This date applies to hardware only.",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

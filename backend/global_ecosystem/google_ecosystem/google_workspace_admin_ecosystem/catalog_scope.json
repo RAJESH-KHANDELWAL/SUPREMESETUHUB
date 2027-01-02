@@ -6,18 +6,32 @@
     "reference_url": "https://developers.google.com/workspace/admin"
   },
   "layer_applicability": {
-    "CORE": "unknown",
-    "API": "unknown",
+    "CORE": "applicable",
+    "API": "applicable",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
     "STORAGE": "unknown",
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Admin console",
     "checked_on": "2027-01-02",
     "scope": "product_reference"
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://developers.google.com/workspace/admin",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Admin console — product reference",
+      "verification_status": "APPLICABLE"
+    },
+    "API": {
+      "source_url": "https://developers.google.com/workspace/admin",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Admin console documented API surface",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

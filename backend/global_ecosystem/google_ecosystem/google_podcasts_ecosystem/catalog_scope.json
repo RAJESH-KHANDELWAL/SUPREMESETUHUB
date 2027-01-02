@@ -6,7 +6,7 @@
     "reference_url": "https://blog.youtube/news-and-events/migrating-your-podcasts/"
   },
   "layer_applicability": {
-    "CORE": "unknown",
+    "CORE": "applicable",
     "API": "unknown",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
@@ -14,11 +14,19 @@
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Google Podcasts",
     "checked_on": "2027-01-02",
     "scope": "historical_or_legacy",
     "note": "US discontinuation and migration notice. No global cutoff inferred."
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://blog.youtube/news-and-events/migrating-your-podcasts/",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Google Podcasts — US discontinuation and migration notice. No global cutoff inferred.",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

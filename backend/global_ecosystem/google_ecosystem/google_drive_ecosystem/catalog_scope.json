@@ -18,7 +18,7 @@
     "DATABASE": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "notes": [
     "Repository taxonomy is not Google's internal architecture.",
     "Unknown means not verified from public documentation.",
@@ -28,5 +28,25 @@
     "subject": "Google Drive",
     "checked_on": "2027-01-02",
     "scope": "product_reference"
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://developers.google.com/workspace/drive/api",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Google Drive — product reference",
+      "verification_status": "APPLICABLE"
+    },
+    "API": {
+      "source_url": "https://developers.google.com/workspace/drive/api",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Google Drive documented API surface",
+      "verification_status": "APPLICABLE"
+    },
+    "STORAGE": {
+      "source_url": "https://developers.google.com/workspace/drive/api",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "File storage",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

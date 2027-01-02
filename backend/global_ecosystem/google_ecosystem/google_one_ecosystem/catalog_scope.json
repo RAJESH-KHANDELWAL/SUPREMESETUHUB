@@ -6,18 +6,32 @@
     "reference_url": "https://one.google.com"
   },
   "layer_applicability": {
-    "CORE": "unknown",
+    "CORE": "applicable",
     "API": "unknown",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
-    "STORAGE": "unknown",
+    "STORAGE": "applicable",
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Google One",
     "checked_on": "2027-01-02",
     "scope": "product_reference"
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://one.google.com",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Google One — product reference",
+      "verification_status": "APPLICABLE"
+    },
+    "STORAGE": {
+      "source_url": "https://one.google.com",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Account storage",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

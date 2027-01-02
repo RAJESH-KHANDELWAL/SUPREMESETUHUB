@@ -4,6 +4,7 @@ OAuth consent, token refresh and secret storage remain host-application duties.
 """
 from __future__ import annotations
 
+import re
 from typing import Any, Callable
 from urllib.parse import parse_qsl, urlencode, urlsplit
 
@@ -60,6 +61,35 @@ class GoogleAPIClient:
         ):
             raise ValueError("GOOGLE_API_URL_MUST_USE_HTTPS_GOOGLEAPIS_COM_HOST")
         return parsed
+
+    def check_access(self, slug: str, resource: str | None = None) -> dict[str, Any]:
+        """Perform one explicit metadata GET. Return no tokens or account data."""
+        if slug == "google_gmail_ecosystem":
+            url = "https://gmail.googleapis.com/gmail/v1/users/me/profile"
+            field, expected = "emailAddress", None
+        elif slug == "google_drive_ecosystem":
+            url = "https://www.googleapis.com/drive/v3/about"
+            field, expected = "kind", "drive#about"
+        elif slug == "google_compute_engine_ecosystem":
+            if not isinstance(resource, str) or not re.fullmatch(r"[a-z][a-z0-9-]{4,28}[a-z0-9]", resource):
+                raise ValueError("PROJECT_ID_REQUIRED")
+            url = f"https://compute.googleapis.com/compute/v1/projects/{resource}"
+            field, expected = "name", resource
+        elif slug == "google_cloud_storage_ecosystem":
+            if not isinstance(resource, str) or not re.fullmatch(r"[a-z0-9][a-z0-9._-]{1,220}[a-z0-9]", resource):
+                raise ValueError("BUCKET_NAME_REQUIRED")
+            url = f"https://storage.googleapis.com/storage/v1/b/{resource}"
+            field, expected = "name", resource
+        else:
+            raise ValueError("NO_ACCESS_CHECK_FOR_PRODUCT")
+        try:
+            result = self.request("GET", url, params={"fields": field})
+        except GoogleAPIError as exc:
+            return {"slug": slug, "verified": False, "status_code": exc.status_code}
+        body = result["body"]
+        value = body.get(field) if isinstance(body, dict) else None
+        valid = (isinstance(value, str) and "@" in value) if expected is None else value == expected
+        return {"slug": slug, "verified": valid, "status_code": result["status_code"]}
 
     def request(
         self,

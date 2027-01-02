@@ -6,18 +6,38 @@
     "reference_url": "https://cloud.google.com/iam"
   },
   "layer_applicability": {
-    "CORE": "unknown",
-    "API": "unknown",
+    "CORE": "applicable",
+    "API": "applicable",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
     "STORAGE": "unknown",
     "SERVER": "unknown",
-    "CLOUD": "unknown"
+    "CLOUD": "applicable"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Identity and Access Management",
     "checked_on": "2027-01-02",
     "scope": "product_reference"
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://cloud.google.com/iam",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Identity and Access Management — product reference",
+      "verification_status": "APPLICABLE"
+    },
+    "API": {
+      "source_url": "https://cloud.google.com/iam/docs/reference/rest",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Identity and Access Management documented API surface",
+      "verification_status": "APPLICABLE"
+    },
+    "CLOUD": {
+      "source_url": "https://cloud.google.com/iam",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Identity and Access Management in the Google Cloud catalog",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

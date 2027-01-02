@@ -6,7 +6,7 @@
     "reference_url": "https://developers.google.com/maps/documentation/directions"
   },
   "layer_applicability": {
-    "CORE": "unknown",
+    "CORE": "applicable",
     "API": "unknown",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
@@ -14,11 +14,19 @@
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Directions API (Legacy)",
     "checked_on": "2027-01-02",
     "scope": "historical_or_legacy",
     "note": "Google labels these directions docs as legacy."
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://developers.google.com/maps/documentation/directions",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Directions API (Legacy) — Google labels these directions docs as legacy.",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

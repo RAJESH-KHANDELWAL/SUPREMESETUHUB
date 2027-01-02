@@ -6,7 +6,7 @@ import socket
 from typing import Any, Callable
 from urllib.error import HTTPError, URLError
 from urllib.parse import unquote, urlencode, urlsplit
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 class GoogleAPIRequestError(RuntimeError):
@@ -27,6 +27,13 @@ HTTPTransport = Callable[
 ]
 
 
+class _NoRedirect(HTTPRedirectHandler):
+    """Authenticated requests must stay on the selected endpoint."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
 def _urllib_transport(
     method: str,
     url: str,
@@ -36,7 +43,7 @@ def _urllib_transport(
 ) -> dict[str, Any]:
     request = Request(url, data=body, headers=headers, method=method)
     try:
-        with urlopen(request, timeout=timeout) as response:
+        with build_opener(_NoRedirect()).open(request, timeout=timeout) as response:
             raw = response.read(MAX_RESPONSE_BODY_BYTES + 1)
             if len(raw) > MAX_RESPONSE_BODY_BYTES:
                 raise GoogleAPIRequestError("GOOGLE_API_RESPONSE_TOO_LARGE")

@@ -6,7 +6,7 @@
     "reference_url": "https://support.google.com/meet/answer/15226472"
   },
   "layer_applicability": {
-    "CORE": "unknown",
+    "CORE": "applicable",
     "API": "unknown",
     "ENGINE": "unknown",
     "DATABASE": "unknown",
@@ -14,11 +14,19 @@
     "SERVER": "unknown",
     "CLOUD": "unknown"
   },
-  "evidence_status": "reference_checked_only",
+  "evidence_status": "documented_layers_only",
   "reference": {
     "subject": "Legacy Duo calling",
     "checked_on": "2027-01-02",
     "scope": "historical_or_legacy",
     "note": "Google Meet guidance on the transition from legacy Duo calls."
+  },
+  "layer_evidence": {
+    "CORE": {
+      "source_url": "https://support.google.com/meet/answer/15226472",
+      "retrieved_at_utc": "2027-01-02T04:51:33Z",
+      "evidence_note": "Legacy Duo calling — Google Meet guidance on the transition from legacy Duo calls.",
+      "verification_status": "APPLICABLE"
+    }
   }
 }

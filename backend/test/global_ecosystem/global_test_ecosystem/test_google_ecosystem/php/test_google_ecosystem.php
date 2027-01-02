@@ -55,6 +55,9 @@ require_once $clientPath;
 
 $manager = new GoogleEcosystemManager();
 $status = $manager->status();
+$coverageCode = 'import json; from backend.global_ecosystem.google_ecosystem.manager import get_manager; print(json.dumps(get_manager().layer_coverage()))';
+$coverage = json_decode(runCommand([$python, '-c', $coverageCode], $root), true, 512, JSON_THROW_ON_ERROR);
+check($manager->layerCoverage() === $coverage, 'Google layer coverage must match between Python and PHP.');
 $pythonCode = 'import json; from backend.global_ecosystem.google_ecosystem.manager import get_manager; print(json.dumps(get_manager().status()))';
 $pythonStatus = json_decode(runCommand([$python, '-c', $pythonCode], $root), true);
 check(is_array($pythonStatus), 'Python root manager must return JSON status.');
